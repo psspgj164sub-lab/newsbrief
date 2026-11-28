@@ -2,14 +2,14 @@
   "region": "southAsia",
   "label": "남·동남아시아",
   "range": {
-    "from": "2026-11-22",
-    "to": "2026-11-28"
+    "from": "2026-11-23",
+    "to": "2026-11-29"
   },
-  "updatedAt": "2026-11-27T21:19:14.241Z",
+  "updatedAt": "2026-11-28T21:10:29.534Z",
   "ai": false,
-  "overview": "최근 1주 남·동남아시아 관련 국내 언론 기사 239건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 정치 분야의 「한성숙 총리, 베트남 당 중앙정책전략위원장 접견」(기사 8건)입니다.",
+  "overview": "최근 1주 남·동남아시아 관련 국내 언론 기사 256건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 정치 분야의 「한성숙 총리, 베트남 당 중앙정책전략위원장 접견」(기사 9건)입니다.",
   "stats": {
-    "articles": 239
+    "articles": 256
   },
   "themes": {
     "economy": {
@@ -17,39 +17,93 @@
       "summary": "",
       "keywords": [
         {
-          "word": "무역협상",
-          "count": 12
-        },
-        {
           "word": "미국",
           "count": 10
         },
         {
-          "word": "마무리",
+          "word": "협력",
+          "count": 10
+        },
+        {
+          "word": "무역협상",
           "count": 9
         },
         {
-          "word": "한국",
-          "count": 8
-        },
-        {
           "word": "기업",
-          "count": 8
+          "count": 7
         },
         {
-          "word": "과잉생산",
-          "count": 8
+          "word": "마무리",
+          "count": 7
         },
         {
-          "word": "논의",
-          "count": 8
+          "word": "협상",
+          "count": 6
         },
         {
           "word": "상승",
-          "count": 7
+          "count": 5
+        },
+        {
+          "word": "최고",
+          "count": 5
         }
       ],
       "items": [
+        {
+          "title": "한성숙 국무총리, 베트남 중앙정책전략위원장 접견…경제·첨단산업 협력 강화",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "한성숙 총리, 베트남 당 고위 인사 접견…경제·첨단산업 협력 강화",
+              "source": "코리아포스트 한글판"
+            },
+            {
+              "title": "산업부 장관, 베트남 중앙정책전략위원장 만나 첨단산업·원전·공급망 등 전략적 경제 협력 논의",
+              "source": "헬로티"
+            },
+            {
+              "title": "산업장관, 베트남과 첨단산업 전략적 경제 협력 논의",
+              "source": "뉴시스"
+            }
+          ],
+          "span": "11.27~11.28",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 4,
+          "articleCount": 4,
+          "articles": [
+            {
+              "title": "한성숙 총리, 베트남 당 고위 인사 접견…경제·첨단산업 협력 강화",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1SaEs1TGRnMEVrY2h2VDk0cy03Y1k5SzhfdWRhZmFXTWl3d1Z3YUp2RjNKTktNMHJEbFMyanFjVGRJT2dpeVlCek1wNFlfX2ZnMTNUY192MkpCWGtIQUNvTWlTcWt1V2pEVFlZeS1n?oc=5",
+              "source": "코리아포스트 한글판",
+              "publishedAt": "2026-11-28T05:15:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "한성숙 국무총리, 베트남 중앙정책전략위원장 접견…경제·첨단산업 협력 강화",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ldENCTjE4blpsY2QzY3ZOY3JXUDJNdm1qelViZUc0cEtkRUw3NllaZ0NYMVhrdERqRUxHMmJnSTRBMVhVVU1jSWh6TC0wZUkzUEhFSzRocWJkUQ?oc=5",
+              "source": "여성종합뉴스",
+              "publishedAt": "2026-11-27T11:40:06.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "산업부 장관, 베트남 중앙정책전략위원장 만나 첨단산업·원전·공급망 등 전략적 경제 협력 논의",
+              "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB4YU14TXFUNVJ5THdFa2JSeGF4a3dfN1pndVZoc3ptUzhzSnJiZjJoZ2hoeVJSQXFVQ1NlNUNzSHJEbjg3UWZRTTRPSmxzMmw3MGJCSnlJZzFCMWt6RDU0?oc=5",
+              "source": "헬로티",
+              "publishedAt": "2026-11-27T05:05:15.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "산업장관, 베트남과 첨단산업 전략적 경제 협력 논의",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JYV9JN19DWjl3LUdWYkRoUTZaNEdSWWtLMWZiMjFJaThvQ2l0Mm1EUUFFUnptVTlTQWJjNDJUUC1sdjBtSW8zY25oQ0RtZlEzN3l1cWI0M3BzczRNdHlZRdIBeEFVX3lxTE0zQm04dndEdmk0THhXVW0wbnIwNEZTbFBiYlRIdmU3bWFHUUU0SUt5WXFJS1llSVhHMm51cHBRSmFFcUU3ckRHeHI0WDFOQWhyODBMNFVXYjV4eGxtTmlUOVhxNmpFSUpuUnczT3QtU0t2WmJSbi1tbA?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-11-27T01:45:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
         {
           "title": "35% 관세 표적 베트남 美우려 해소·무역협상 마무리 노력",
           "summary": "",
@@ -62,17 +116,13 @@
             {
               "title": "美 '최고 35% 관세' 예고에…베트남 \"무역협상 조속히 마무리\"",
               "source": "아시아경제"
-            },
-            {
-              "title": "베트남, 미국 관세 압박에 무역협상 조속 마무리 추진",
-              "source": "스페셜타임스"
             }
           ],
           "span": "11.26",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 5,
-          "articleCount": 6,
+          "sourceCount": 3,
+          "articleCount": 3,
           "articles": [
             {
               "title": "‘35% 관세 표적’ 베트남 “미국 우려 해소·무역협상 마무리 노력”",
@@ -93,91 +143,6 @@
               "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBEVHRkbnR5blhKMjU1d1JCVHotMk1CdmdkX25xUVhfY0ZUTVAwVWl6clZ1R3ROdTNJTWVYWmwwa19ZVy1Cc0dtTXk1d2REZ09ZV2VtNzN2TUlxd9IBWEFVX3lxTE9YWXdkX3g1LUFzSFItcV9GQi1zcUNGdW1wZnRTbXloaHFtOFd1YzRKdXdDY0pkMXZ2Rk9FczdQLW9yeWhwTGJZMHl2ODNjSWp6a2ZvNS1XLW0?oc=5",
               "source": "아주경제",
               "publishedAt": "2026-11-26T12:12:39.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "베트남, 미국 관세 압박에 무역협상 조속 마무리 추진",
-              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1DWEh2RHNuOWMyNThYUTZDdFFndFdTY3pjZEtIN3ZSTzZpOWo2WG5IY1Zsand2TGNsZjdOZXdPZURwVW9obFZpQTBiWGtabkhOQkhOcUhPUFR4cU9POEhTa1Qta3lTUm5LTElQdkFBakpORlU?oc=5",
-              "source": "스페셜타임스",
-              "publishedAt": "2026-11-26T11:58:05.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "'35% 관세 표적' 베트남 \"美우려 해소·무역협상 마무리 노력\"(종합)",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9jcmFjZkNBZWU0LWQ3TjREbkQ0VUJEd1JhY2lVQ1J3VHpJandicEV4eVkwUU1fcWdha1BhNzhzSWpnWmdpckdTOFFSdGFOakdMN3FiTnlpbEprU2R2eUxXVtIBYEFVX3lxTE9jcmFjZkNBZWU0LWQ3TjREbkQ0VUJEd1JhY2lVQ1J3VHpJandicEV4eVkwUU1fcWdha1BhNzhzSWpnWmdpckdTOFFSdGFOakdMN3FiTnlpbEprU2R2eUxXVg?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-11-26T11:55:22.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "'35% 관세 표적' 베트남 \"美우려 해소·무역협상 마무리 노력\"",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMZGR0YlZFREhxVEVmODJpcXFDUzFUd3d4ZnQyZTRpLXNnT29XcGgzNUxfU3FmU3FjYnFDZlVZeU01WlczN3JYMWhwZmxoUXQ3dlYxS2NjNjh6UC1KU05JadIBYEFVX3lxTFBMZGR0YlZFREhxVEVmODJpcXFDUzFUd3d4ZnQyZTRpLXNnT29XcGgzNUxfU3FmU3FjYnFDZlVZeU01WlczN3JYMWhwZmxoUXQ3dlYxS2NjNjh6UC1KU05JaQ?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-11-26T05:14:21.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "산업부 장관, 베트남 중앙정책전략위원장 만나 첨단산업·원전·공급망 등 전략적 경제 협력 논의",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "한·베트남, 첨단산업·원전·공급망 등 전략적 경제 협력 논의",
-              "source": "인사이트에너지뉴스"
-            }
-          ],
-          "span": "11.27",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "산업부 장관, 베트남 중앙정책전략위원장 만나 첨단산업·원전·공급망 등 전략적 경제 협력 논의",
-              "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB4YU14TXFUNVJ5THdFa2JSeGF4a3dfN1pndVZoc3ptUzhzSnJiZjJoZ2hoeVJSQXFVQ1NlNUNzSHJEbjg3UWZRTTRPSmxzMmw3MGJCSnlJZzFCMWt6RDU0?oc=5",
-              "source": "헬로티",
-              "publishedAt": "2026-11-27T05:05:15.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "한·베트남, 첨단산업·원전·공급망 등 전략적 경제 협력 논의",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA5SndIdUx3UnB0dFpiYlBiMUk4c2tDWWZPZ0RjbWFVWXpXMmFpWFlGc1E5NkNOZkR1anZNRDY2Y2lTeTRkb3RSYmFZaldISjhSM3ZvT040Z1ZYR3FiYWZ3bFhTX1liUkHSAWtBVV95cUxObS1xVC11aUFIaThmaVlJWVlobzM3Wk4wS2E2ejgxRkhXZ2FhaU1KN0x2Z3BlRFpZcm4wenJVR0xLNmU4aUgyU19veHFtMDN5NXpSZVMtQW9jQWRSSE5EcHBScUJfRWpGaWg5VQ?oc=5",
-              "source": "인사이트에너지뉴스",
-              "publishedAt": "2026-11-27T02:12:41.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "한중일 재무차관 회의 \"AI 불확실성 등 역내 경제동향 공유\"",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "한중일, AI 불확실성 속 경제동향 공유…재경부 \"협력 중요\"",
-              "source": "연합뉴스"
-            }
-          ],
-          "span": "11.27",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "한중일 재무차관 회의 \"AI 불확실성 등 역내 경제동향 공유\"",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9hZks0dHYzYUw1MUxadmh5eEo0MDVhbXBmRldLa0t5R2xvVHlwOGRxRW1BZkhoVV9sTXY1b2pwR0dLeE1rZVV3dlF5Yy1oZ0FIcWhuTnAxY3NsejJuVFVNZ3BGRjAxeFJOY3ZBMDNET2lZb1ph?oc=5",
-              "source": "부산일보",
-              "publishedAt": "2026-11-27T02:59:52.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "한중일, AI 불확실성 속 경제동향 공유…재경부 \"협력 중요\"",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHZzdXeFhmanJ4NEoxWHhnODJQZjVXQUNCazQxbEhVMXNWNTFwTWNteVhKTkx1eFFmV25Ebk1GaHR3RFdHLTg0d1gzQzBqcFFrMFdVbVA4LXhpUXkzVS05V9IBYEFVX3lxTFBHZzdXeFhmanJ4NEoxWHhnODJQZjVXQUNCazQxbEhVMXNWNTFwTWNteVhKTkx1eFFmV25Ebk1GaHR3RFdHLTg0d1gzQzBqcFFrMFdVbVA4LXhpUXkzVS05Vw?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-11-27T01:00:03.000Z",
               "kind": "news"
             }
           ]
@@ -215,65 +180,97 @@
           ]
         },
         {
-          "title": "외교부, 제6차 인도 진출 우리 기업 간담회 개최",
+          "title": "베트남, 5,300억 원 규모 ‘북남고속철 설계' 韓3개사 컨소시엄과 계약 체결",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "외교부, 인도 진출기업 간담회 개최…한·인도 경제협력 확대 논의",
-              "source": "뉴스후플러스"
+              "title": "국가철도공단 참여 컨소시엄, 베트남 고속철 설계계약 체결",
+              "source": "아주경제"
             }
           ],
-          "span": "11.25~11.26",
-          "days": 2,
+          "span": "11.26",
+          "days": 1,
           "hasPress": false,
           "sourceCount": 2,
           "articleCount": 2,
           "articles": [
             {
-              "title": "외교부, 제6차 인도 진출 우리 기업 간담회 개최",
-              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9WbmZhSzdHTE1VN1JsdDBPb1ZyelNPcEJacGkxTkV3UlM3OFhOMVFBZFNhc3p5aGFFampjRXp6cTJPYnhKdmdZdU5YU2F6eHZwZXVVbjkwR1U5bkFpYzhURzVSQ3JBRm5I?oc=5",
-              "source": "DWBNEWS",
-              "publishedAt": "2026-11-26T01:40:00.000Z",
+              "title": "베트남, 5,300억 원 규모 ‘북남고속철 설계' 韓3개사 컨소시엄과 계약 체결",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83UHhDTDMtY3E5X1pzQ1htYlpPYjBvbW9Mcm1RU0FaSjZUZENuWVpNWF8zRXFwUXozX2tkVXJtSFNGelpwcjJfZl9iUUVaTFNiZ0JrdDNqVmtibUc4VzVrQXNCVkVnb2lydzJwcw?oc=5",
+              "source": "인사이드비나",
+              "publishedAt": "2026-11-26T07:55:11.000Z",
               "kind": "news"
             },
             {
-              "title": "외교부, 인도 진출기업 간담회 개최…한·인도 경제협력 확대 논의",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zbXEzR0FweWMxMG1IZkE2Ti1JYWY5ZjNUb25EY2lDd3VRdGdKbGloNDhWa2NxcUY5R2tHQ3FvSEtERnNwZW0wUDYycXBJS0tYSnl1T1hKTXR4VjF4bkRDdS11MGlUM0Z0R0M4dWV3?oc=5",
-              "source": "뉴스후플러스",
-              "publishedAt": "2026-11-25T07:26:00.000Z",
+              "title": "국가철도공단 참여 컨소시엄, 베트남 고속철 설계계약 체결",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JelRkOFRLa2NGSjRrZWxnTjM0c1hESC1xSHlFdWh5bmZqRXp3LV9KRXhqV3BiMlVNWmlMRm1zZ2dFdG4yWmNjRlA5ZGVGRWZjQWZPN0JkZzkzZ9IBWEFVX3lxTE5JUlJCNWpnSXhYUkRyU1RwUmNMWUtPbzhBUmFWMXctT010TUpMbXczZFdaR2hxZEFYc2UyRl9iMUdnaXBWandBaXBrSmlWekhUV1Q1T1pWMHA?oc=5",
+              "source": "아주경제",
+              "publishedAt": "2026-11-26T00:35:50.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "국가철도공단, 베트남 북남 고속철도 설계용역 수주",
+          "title": "한·아세안 경제·통상 연구기관 한자리에…공급망 협력 논의",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "韓기업 참여한 컨소, 베트남 고속철도 설계용역 5600억 수주",
-              "source": "한국경제"
+              "title": "韓·아세안 싱크탱크 한자리에…경제·통상 협력 확대 논의",
+              "source": "뉴시스"
             }
           ],
-          "span": "11.22~11.26",
+          "span": "11.26",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "한·아세안 경제·통상 연구기관 한자리에…공급망 협력 논의",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBuczBoZkcya2VZeVN1ZWgzZUhfZTBmM1EzU3pLZ3I0QWRKWlhTRjM4b3Nud2IwTDlaSXNIWVNuZjRCQmdtaTFSWXpnOGoxSmRmTmh6cXF1M3M1UdIBWEFVX3lxTE13UEV5WXlmVmpzWmVSVlB0VndKSlM0WXZZUkU4QXpZS3Z5NGpjOHZmNklTM05GeHk3aGlnNDE2QjFxSXduX2RYd1dLNU9tVTk1RnV1cTR2ejk?oc=5",
+              "source": "아주경제",
+              "publishedAt": "2026-11-25T21:00:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "韓·아세안 싱크탱크 한자리에…경제·통상 협력 확대 논의",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1UTlRDd3pqWEpNbU1VMjVQckFpT080NEhCR1puVW41NzdwZENOSE5GRnN1SnQ2QzZHeFZhVEItaWd2QThjQW1hcFRyX1ZuMDRNUUk0Q2hjTVFrZlZ0SWdrctIBeEFVX3lxTFBBM1FCVDNUbVBjSEo5WmsycDl3aFdsY29jZW9oRnNNbDhyVmVKa2gwVHVmaDhHX1FuMGs2b1gycFJHbWpaS0dsZEpMRDhyb2JKOG4yN1BSdGU2ZFBrdDRFempmVkg1VTZnTDFpOHIwUmZhWTF0NjY0RA?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-11-25T21:00:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "EU, 인도네시아 무역협정 체결…관세 90％ 이상 철폐",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "EU·인도네시아 무역협정 체결…관세 90％ 이상 철폐",
+              "source": "한국무역협회-KITA.NET"
+            }
+          ],
+          "span": "11.22~11.23",
           "days": 2,
           "hasPress": false,
           "sourceCount": 2,
           "articleCount": 2,
           "articles": [
             {
-              "title": "국가철도공단, 베트남 북남 고속철도 설계용역 수주",
-              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE42eTBDRW5RQWFWMWs3cjRsZnhxaGx4bl8xZzV0UFNfSUlpV1RBMXFxWUZ5Rld3RmV0Z1h3Q0RGTjZoNlFUUHNWZ0xRSGZ1M0N2UllCNVplbWNKNTdvb191bFBDMWdDSmhuM004?oc=5",
-              "source": "BBS불교방송",
-              "publishedAt": "2026-11-26T01:00:33.000Z",
+              "title": "EU, 인도네시아 무역협정 체결…관세 90％ 이상 철폐",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xR0xtRnZiS0t3Qy1IMHRxR05YZ0JfNWppOVdjQ0pKTTJmMWtwaUxubVhqbnNtY3ZNVWZOZ0JKYXFvWFlYNnpKdEIwQ2wtZTNhYTJfV3d5S21uLXc?oc=5",
+              "source": "KBS 뉴스",
+              "publishedAt": "2026-11-23T00:27:00.000Z",
               "kind": "news"
             },
             {
-              "title": "韓기업 참여한 컨소, 베트남 고속철도 설계용역 5600억 수주",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KTUtWWi1kQ2tMUGZEZGJvSU1RdGNqaVVaajBrS29FSVdOSHVoZHBQMTZ1VmhQTmUxQUM2eWZWOUVVQ3dMNmVEV1ZBYTBqRTRTbjZlS2k2aDh1Zw?oc=5",
-              "source": "한국경제",
-              "publishedAt": "2026-11-22T02:54:38.000Z",
+              "title": "EU·인도네시아 무역협정 체결…관세 90％ 이상 철폐",
+              "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTHRtSGQ1TzNURW1iTEVUd3ZtOWlKNWJZaXc4SlBtTWZjOU9HRjZQNW9YSWRQdVltYUExZ1BjcThzcUdpYVVhelJHTVc2YlBwYmdOSVowS1Z4YnVrb2oyZlY4VjFFSVA2YXl3c0VsdFNrcEh3T18zYzN0QWJnVmtWVzBESFQ1WDVnRm1pMmZFNmllWjRTcWxvTEU3OXNEdEhYTk44d3hEVWdPYjZaZktHVDVGRjhlWlo1bHRldG9nNGJxd1dRSlhPTnRCd1I5dmlJMmNfVTd3?oc=5",
+              "source": "한국무역협회-KITA.NET",
+              "publishedAt": "2026-11-22T13:24:44.000Z",
               "kind": "news"
             }
           ]
@@ -286,35 +283,35 @@
       "keywords": [
         {
           "word": "국방",
-          "count": 8
+          "count": 9
         },
         {
           "word": "베트남전",
-          "count": 7
-        },
-        {
-          "word": "역사",
-          "count": 6
+          "count": 8
         },
         {
           "word": "안규태",
-          "count": 6
+          "count": 7
         },
         {
           "word": "병장",
-          "count": 6
+          "count": 7
         },
         {
           "word": "전사자",
-          "count": 5
+          "count": 6
         },
         {
           "word": "이론",
           "count": 5
         },
         {
-          "word": "박물관",
-          "count": 5
+          "word": "고국",
+          "count": 4
+        },
+        {
+          "word": "귀환",
+          "count": 4
         }
       ],
       "items": [
@@ -324,36 +321,29 @@
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "베트남전 국군전사자 유해봉환식",
-              "source": "뉴데일리"
-            },
-            {
-              "title": "국방부, 베트남전쟁 전사자 고(故) 안규태 병장 유해봉환식 거행",
-              "source": "cpbc News"
+              "title": "베트남전 전사자, 59년 만에 고국으로",
+              "source": "세계일보"
             },
             {
               "title": "베트남전 전사 안규태 병장 유해 귀환",
               "source": "아틀라스뉴스"
+            },
+            {
+              "title": "반세기 해외 표류 딛고…베트남전 전사자 故 안규태 병장, 59년 만의 귀환",
+              "source": "헤럴드경제"
             }
           ],
           "span": "11.25~11.26",
           "days": 2,
           "hasPress": false,
-          "sourceCount": 6,
-          "articleCount": 7,
+          "sourceCount": 7,
+          "articleCount": 8,
           "articles": [
             {
-              "title": "베트남전 국군전사자 유해봉환식",
-              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWEhDbks4Qlg5SUQ5YXl3bk9telFaSWxzMk05TUYwS2F1OUI0R1EzdzVNeFFxR2tiVEhiSC15TlZxNWVzcXNnU01uWUYtSEtja28tNl9EMUdkR045ZHJkLV9lUXFVLTRkZkdIZzctSmJuUjRMZElRZUlySm10TDdfZtIBgAFBVV95cUxOWEhDbks4Qlg5SUQ5YXl3bk9telFaSWxzMk05TUYwS2F1OUI0R1EzdzVNeFFxR2tiVEhiSC15TlZxNWVzcXNnU01uWUYtSEtja28tNl9EMUdkR045ZHJkLV9lUXFVLTRkZkdIZzctSmJuUjRMZElRZUlySm10TDdfZg?oc=5",
-              "source": "뉴데일리",
-              "publishedAt": "2026-11-26T04:14:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "국방부, 베트남전쟁 전사자 고(故) 안규태 병장 유해봉환식 거행",
-              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9nMGZ3LXFIQWZ3S1FxU05jN3JrOTJyX1N0QnBMaUhmdmZ1VXk3TFdkSVNkaTdQQ0VEd1N5SERxSjhodjhLM0FwNXZKUmw0UmIx?oc=5",
-              "source": "cpbc News",
-              "publishedAt": "2026-11-26T00:14:00.000Z",
+              "title": "베트남전 전사자, 59년 만에 고국으로",
+              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBieE1laWw2UzZZRW9zMUtuUXBTdHgyTk1ZQ29xQVFtMFpQSDlfeTctTHNwN2gyUXdyMUFfRkpaWHVOZHhHbnFUdHkwZ1E2LXhBbURQelZZNTHSAVRBVV95cUxQdmk4WFJmU25DQTd1R3IxQkhFQkJqcnI3UnNKLXFicW52ckpfampadHZhVUtxOFVCNUZnZTBRV3RtbGR0OUZUTEk3OU0wRkxqOXBMX2Q?oc=5",
+              "source": "세계일보",
+              "publishedAt": "2026-11-25T21:00:00.000Z",
               "kind": "news"
             },
             {
@@ -378,6 +368,13 @@
               "kind": "news"
             },
             {
+              "title": "‘베트남전 파병 국군 전사자’, 59년 만에 돌아온다",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4xU192OWdKRVFwQjNlTm9ubG10amFtdEUtZnR3S1luTzVtQUYxdnFrM2I1OUtMQnVyX0lLS1VKZXc1UWZPU2c5M3pRTVRXVTk2anBFV0NEUVdBN09ESzZVUHZtU25iLUd3TjVJNGtR?oc=5",
+              "source": "통일뉴스",
+              "publishedAt": "2026-11-25T04:18:34.000Z",
+              "kind": "news"
+            },
+            {
               "title": "베트남전 전사 故안규태 병장, 59년 만에 고국으로 귀환",
               "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBwa194ck10T2FiZXVSVkZhalNqRkp6VW9pV2JvcFNLcnBGaXViZUJEcnJCVnY5dDNtTDI5TXZIc2JNbXFYeF9uaHJGUjFkQU9UZk1KRDdaQXYzcE9lTzRKOUxPWGlmRHB5VzdR?oc=5",
               "source": "SPN 서울평양뉴스",
@@ -387,20 +384,24 @@
           ]
         },
         {
-          "title": "미국 국방장관, 대금 지불 완료 패트리어트 미사일 우크라이나 인도 보류",
+          "title": "\"우크라이나 패트리엇 미사일 급한데…미 국방장관이 인도 지연\"",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "미 국방부는 우크라이나에 대한 패트리어트 미사일 인도를 연기하고 있다.",
-              "source": "Vietnam.vn"
+              "title": "미국 국방장관, 대금 지불 완료 패트리어트 미사일 우크라이나 인도 보류",
+              "source": "글로벌이코노믹"
+            },
+            {
+              "title": "\"패트리엇 미사일 우크라 인도 지연…미 국방이 승인 안 해\"",
+              "source": "연합뉴스TV"
             }
           ],
-          "span": "11.25~11.26",
+          "span": "11.24~11.26",
           "days": 2,
           "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
+          "sourceCount": 3,
+          "articleCount": 3,
           "articles": [
             {
               "title": "미국 국방장관, 대금 지불 완료 패트리어트 미사일 우크라이나 인도 보류",
@@ -410,10 +411,49 @@
               "kind": "news"
             },
             {
-              "title": "미 국방부는 우크라이나에 대한 패트리어트 미사일 인도를 연기하고 있다.",
-              "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYmEzb0lPTHdwLW5lMEYzNWVaZUkxcXBrNjk0bzlOaEl3endVREMycGEyaVFuVGkzTGFMQVZjby1lNVQ0ZkNJQU1DN1JOYVhNMnVKWW4wQmxVdjFWYUJOYV9hSmZZZmYyV2JaSnZfNlFob2MtZHJOSzROOWdSSDNsb0hNWThVUmdFakE3NA?oc=5",
-              "source": "Vietnam.vn",
-              "publishedAt": "2026-11-24T16:48:57.000Z",
+              "title": "\"우크라이나 패트리엇 미사일 급한데…미 국방장관이 인도 지연\"",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9yVEdGTXhGTTdsLWZCTWtGWnlfRWZZZ21yZDNuSFBvVE5uLWRQUlpyM18yamhXRkNXaUZQLURFS1FvRTZNUENHQ0V4OXFqQVgxZzA2TTVva29yTHQzTGNoY2hYeC1lWWhzZWc?oc=5",
+              "source": "SBS 뉴스",
+              "publishedAt": "2026-11-24T08:02:47.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "\"패트리엇 미사일 우크라 인도 지연…미 국방이 승인 안 해\"",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBRZURKb3pvM05VMmhpeXo0c29GQzlQXzYtV25uOU1kYkU1YVlabm4xLWY4R1ZTendBQkc3WDVwTkRJTVVoQ0dxSWZxRE9yZTlBRWtwV0FMUXpPN2VHQlhkdi0wWVFnbkE?oc=5",
+              "source": "연합뉴스TV",
+              "publishedAt": "2026-11-24T07:43:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "베트남전 국군전사자 유해봉환식",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "국방부, 베트남전쟁 전사자 고(故) 안규태 병장 유해봉환식 거행",
+              "source": "cpbc News"
+            }
+          ],
+          "span": "11.26",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "베트남전 국군전사자 유해봉환식",
+              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWEhDbks4Qlg5SUQ5YXl3bk9telFaSWxzMk05TUYwS2F1OUI0R1EzdzVNeFFxR2tiVEhiSC15TlZxNWVzcXNnU01uWUYtSEtja28tNl9EMUdkR045ZHJkLV9lUXFVLTRkZkdIZzctSmJuUjRMZElRZUlySm10TDdfZtIBgAFBVV95cUxOWEhDbks4Qlg5SUQ5YXl3bk9telFaSWxzMk05TUYwS2F1OUI0R1EzdzVNeFFxR2tiVEhiSC15TlZxNWVzcXNnU01uWUYtSEtja28tNl9EMUdkR045ZHJkLV9lUXFVLTRkZkdIZzctSmJuUjRMZElRZUlySm10TDdfZg?oc=5",
+              "source": "뉴데일리",
+              "publishedAt": "2026-11-26T04:14:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "국방부, 베트남전쟁 전사자 고(故) 안규태 병장 유해봉환식 거행",
+              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9nMGZ3LXFIQWZ3S1FxU05jN3JrOTJyX1N0QnBMaUhmdmZ1VXk3TFdkSVNkaTdQQ0VEd1N5SERxSjhodjhLM0FwNXZKUmw0UmIx?oc=5",
+              "source": "cpbc News",
+              "publishedAt": "2026-11-26T00:14:00.000Z",
               "kind": "news"
             }
           ]
@@ -478,7 +518,7 @@
           ]
         },
         {
-          "title": "후티 반군 “사우디 공습으로 11명 사망”…사우디·튀르키예·파키스탄, 방위 회담 개최",
+          "title": "인도가 파키스탄과의 국경에 S-400 방공 시스템을 추가로 배치할 예정이라는 보도가 나오고 있다.",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
@@ -489,30 +529,10 @@
           "articleCount": 1,
           "articles": [
             {
-              "title": "후티 반군 “사우디 공습으로 11명 사망”…사우디·튀르키예·파키스탄, 방위 회담 개최",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1KOGNkQlBNNy1BQUVNNG1tdWhOdzRpWXlTcFV0bi1rWjdlazU5dHBOZnE3UVdaakgwMWIzdXF4M0FfemxvZTM1Q2szdWV1bnhtNE5qUUlzTzlESXVkRnVYclpvZS12eEdoR2dxRUtB0gFwQVVfeXFMTnpDbE9seEYzTFJkSURKSmtucVJoZ0kwWTFablZfeGhjS0RRNUhjRFhYczhuSlNqWkJpZ3BlNV9ZVFFvV09EM1BaUkZyVUxSX0VwTHlkMk4tbmZRWHhEd2hFRG5CdHZvNE95NC0teG05cA?oc=5",
-              "source": "VOA 한국어 홈페이지",
-              "publishedAt": "2026-11-27T19:00:38.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "방산업계 뉴스, 11월 27일: 일본이 인도에서 미사일 시험 발사를 할 수도 있다.",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "11.27",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 1,
-          "articles": [
-            {
-              "title": "방산업계 뉴스, 11월 27일: 일본이 인도에서 미사일 시험 발사를 할 수도 있다.",
-              "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcFZMckZEaVNfVXllajA1SFN4Tjh6c3pfd0JpVVNab21uYW5vY2ZkWDlfd0phUXJaOWtsOXB2OEtkNnZYRUpEWEUyTUNXTG54dnBENWE1LWxZZndxSC1rOFpqUmpmeFhxOHlNSlgzUFdkRUxVM2R1Z1JvM29ENll1Y1h0SjBPaDJoUmJQdFU2M2NmMjYtMlVZN1Nn?oc=5",
+              "title": "인도가 파키스탄과의 국경에 S-400 방공 시스템을 추가로 배치할 예정이라는 보도가 나오고 있다.",
+              "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcUFDVVhaVW11c1lPaGtKbll3VWt2QV9TejFjX1huRjdkekpTWTk3UG5qTTduY05LNzBKb2ptTjg1aVM0WThTS3R4VlBtTnpzcWgwSDk2U2x3cjZpWElNRmN6ZG5JTFVTTXl1cXRvcU82ZDJvNURDTWNsV0tIblBoV0QxQmZTRjE0aXpORnEzTWlaQUpqMFJDNHk1S1h3ZV9JVV9ma1BnOUg4azN5M1dkV1J3?oc=5",
               "source": "Vietnam.vn",
-              "publishedAt": "2026-11-27T13:45:33.000Z",
+              "publishedAt": "2026-11-28T08:04:46.000Z",
               "kind": "news"
             }
           ]
@@ -525,35 +545,35 @@
       "keywords": [
         {
           "word": "협력",
-          "count": 13
+          "count": 18
         },
         {
           "word": "관세",
           "count": 11
         },
         {
+          "word": "접견",
+          "count": 9
+        },
+        {
+          "word": "라오스",
+          "count": 9
+        },
+        {
           "word": "중앙정책전략위원장",
           "count": 8
         },
         {
-          "word": "접견",
-          "count": 8
-        },
-        {
-          "word": "무역협상",
+          "word": "국제",
           "count": 7
         },
         {
-          "word": "마무리",
-          "count": 6
-        },
-        {
           "word": "한성숙",
-          "count": 6
+          "count": 7
         },
         {
-          "word": "경제",
-          "count": 5
+          "word": "무역협상",
+          "count": 6
         }
       ],
       "items": [
@@ -563,24 +583,31 @@
           "whyItMatters": "",
           "headlines": [
             {
+              "title": "한성숙 총리, 베트남 당 고위 인사 접견…경제·첨단산업 협력 강화",
+              "source": "코리아포스트 한글판"
+            },
+            {
               "title": "한성숙 국무총리, 베트남 중앙정책전략위원장 접견…경제·첨단산업 협력 강화",
               "source": "여성종합뉴스"
             },
             {
               "title": "한성숙 국무총리, 베트남 당 중앙정책전략위원장 접견",
               "source": "뉴시스"
-            },
-            {
-              "title": "한성숙 국무총리, 응이 베트남 당 중앙정책전략위원장 접견",
-              "source": "서울Pn"
             }
           ],
-          "span": "11.27",
-          "days": 1,
+          "span": "11.27~11.28",
+          "days": 2,
           "hasPress": false,
-          "sourceCount": 7,
-          "articleCount": 8,
+          "sourceCount": 8,
+          "articleCount": 9,
           "articles": [
+            {
+              "title": "한성숙 총리, 베트남 당 고위 인사 접견…경제·첨단산업 협력 강화",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1SaEs1TGRnMEVrY2h2VDk0cy03Y1k5SzhfdWRhZmFXTWl3d1Z3YUp2RjNKTktNMHJEbFMyanFjVGRJT2dpeVlCek1wNFlfX2ZnMTNUY192MkpCWGtIQUNvTWlTcWt1V2pEVFlZeS1n?oc=5",
+              "source": "코리아포스트 한글판",
+              "publishedAt": "2026-11-28T05:15:00.000Z",
+              "kind": "news"
+            },
             {
               "title": "한성숙 국무총리, 베트남 중앙정책전략위원장 접견…경제·첨단산업 협력 강화",
               "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ldENCTjE4blpsY2QzY3ZOY3JXUDJNdm1qelViZUc0cEtkRUw3NllaZ0NYMVhrdERqRUxHMmJnSTRBMVhVVU1jSWh6TC0wZUkzUEhFSzRocWJkUQ?oc=5",
@@ -590,7 +617,7 @@
             },
             {
               "title": "한성숙 국무총리, 베트남 당 중앙정책전략위원장 접견",
-              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE16YmZLRjlmMTlLWUZrNW93V1Z6UHBTbU9iRGVoak5qdG9Pdk16YzlPbnJtVHd6aWx4UXE2R0hTWDFEOTJSWmk3a3NmcjNuNDZsTkRvZUR5cDRUd2NQLUZMak5TdC1TbmNsbTQtajIyRXJLbVNqTjRYUNIBeEFVX3lxTE16YmZLRjlmMTlLWUZrNW93V1Z6UHBTbU9iRGVoak5qdG9Pdk16YzlPbnJtVHd6aWx4UXE2R0hTWDFEOTJSWmk3a3NmcjNuNDZsTkRvZUR5cDRUd2NQLUZMak5TdC1TbmNsbTQtajIyRXJLbVNqTjRYUA?oc=5",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0zQm1yclc2NzdJSXVUUEs4M1NRbzJ2cHdRYjBoUXZsczhwb2p6blpYRnFiMDNVaUpLMDNZZlVrY0ktZTdYaWlVQjRhSEwzbTJJQ2hrNkR5ZVVjazBLZXhMRA?oc=5",
               "source": "뉴시스",
               "publishedAt": "2026-11-27T10:17:17.000Z",
               "kind": "news"
@@ -611,16 +638,9 @@
             },
             {
               "title": "응이 베트남 당 중앙정책전략위원장 접견하는 한성숙 총리",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GeWczZm1YamNLWE5tZVpSeTFiTjRIT0tZdkJKNURwUDl6LXFZcm5pV08yT1lpODdQQk1OYXNuSW91eG1sbG5sT0NOVm5kZWljYVRUY0d4bHhrZjDSAWBBVV95cUxOVW1NLVNta1RQVWZuR0stRS1FYjJWQzBEQUtPT2N3VmMycEJrYnIzSzlSQlZPV0dBTEo2dWRCZThKR2hxV0hmXzJVZHhJLUhBNkNhbE5Gb3FkOWFvdlA2Mmo?oc=5",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5VbU0tU21rVFBVZm5HSy1FLUViMlZDMERBS09PY3dWYzJwQmticjNLOVJCVk9XR0FMSjZ1ZEJlOEpHaHFXSGZfMlVkeEktSEE2Q2FsTkZvcWQ5YW92UDYyatIBYEFVX3lxTE5VbU0tU21rVFBVZm5HSy1FLUViMlZDMERBS09PY3dWYzJwQmticjNLOVJCVk9XR0FMSjZ1ZEJlOEpHaHFXSGZfMlVkeEktSEE2Q2FsTkZvcWQ5YW92UDYyag?oc=5",
               "source": "연합뉴스",
               "publishedAt": "2026-11-27T09:16:53.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "한성숙 총리, 베트남 당 중앙정책전략위원장 접견",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1vUVJGd3dTWVJpUFZBcHloU3F6SXBaNFhlc3dfblFyQlpNU1FQN3E3YVdvSXFvX0JyMUFESG0xV2xYV3Z3ZWh4WnhKNA?oc=5",
-              "source": "뉴스1",
-              "publishedAt": "2026-11-27T09:14:28.000Z",
               "kind": "news"
             }
           ]
@@ -676,151 +696,139 @@
           ]
         },
         {
-          "title": "파키스탄 펀자브주, 신성모독법 처벌 강화 결의안 채택",
+          "title": "국회 대표단, 제47차 아세안의회연맹(AIPA) 총회 참석... 한-아세안 협력 강화",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "파키스탄 펀자브주, 신성모독 처벌 강화 결의안 채택…기독교계 우려",
-              "source": "데일리굿뉴스"
+              "title": "아세안의회연맹 제47차 총회, 국회 대표단 마닐라서 디지털·핵심광물 협력 제안",
+              "source": "창업일보"
             },
             {
-              "title": "파키스탄 펀자브주 의회, 신성모독 처벌 강화 결의안 만장일치 통과 : 국제",
-              "source": "크리스천투데이"
+              "title": "국회, 아세안의회연맹 총회 참석…한-아세안 협력 강화",
+              "source": "아시아경제"
             }
           ],
-          "span": "11.26~11.27",
-          "days": 2,
+          "span": "11.23",
+          "days": 1,
           "hasPress": false,
           "sourceCount": 3,
           "articleCount": 3,
           "articles": [
             {
-              "title": "파키스탄 펀자브주, 신성모독 처벌 강화 결의안 채택…기독교계 우려",
-              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0ydmpaMzFlbi15QzNrWUUyV25mVnRsNFFXZVoyWUVjcHJER3pQZTk0UHhTbGNNeTdCbF9CTTJwVGtabjh4V3ZOYVRrc2pQaHN5bUl6SnFiaFJzQmZmVlg5bS1mc2tXVWZDZkRWZE8xMFbSAXBBVV95cUxNMnZqWjMxZW4teUMza1lFMlduZlZ0bDRRV2VaMllFY3ByREd6UGU5NFB4U2xjTXk3QmxfQk0ycFRrWm44eFd2TmFUa3NqUGhzeW1JekpxYmhSc0JmZlZYOW0tZnNrV1VmQ2ZEVmRPMTBW?oc=5",
-              "source": "데일리굿뉴스",
-              "publishedAt": "2026-11-26T20:55:54.000Z",
+              "title": "아세안의회연맹 제47차 총회, 국회 대표단 마닐라서 디지털·핵심광물 협력 제안",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8zRGhoYndXYUQ0THdJQ215WkNIX2pYWm01dVBwQkxrdWw1ME56MGtCcFdWQ2JJUndPRmh6Y2RGU2djMnBkRnh5dFVtOWQtWjdxZG81UjU1U1pmUEEwV3E3T2R0MXhnZy1y?oc=5",
+              "source": "창업일보",
+              "publishedAt": "2026-11-23T02:24:05.000Z",
               "kind": "news"
             },
             {
-              "title": "파키스탄 펀자브주 의회, 신성모독 처벌 강화 결의안 만장일치 통과 : 국제",
-              "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9JVTBHUkNzYldsNkh4UzlJOEY1dDByRXVjaHM5d21DR2djNkxYX3hJclNSSktlQlYyV1hTRkdPM0tPd2tROWtQVEl3azVYSUZSREhUZzhGMA?oc=5",
-              "source": "크리스천투데이",
-              "publishedAt": "2026-11-26T07:01:27.000Z",
+              "title": "국회 대표단, 제47차 아세안의회연맹(AIPA) 총회 참석... 한-아세안 협력 강화",
+              "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5XZDZTUEVpdXdiQmlGMHNSSnk3NTJiVk52OXlMeXR6M0pZTTZXc1RaNmQyMGl2VnJXN255aWNJdTlSS3c?oc=5",
+              "source": "인디포커스",
+              "publishedAt": "2026-11-23T02:04:00.000Z",
               "kind": "news"
             },
             {
-              "title": "파키스탄 펀자브주, 신성모독법 처벌 강화 결의안 채택",
-              "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9oQ3VJblVXRThDQnRhNzhCZ0s3NWEwTHc3Z3J6Q2hYMlFPbUgzNF9aeWdtZHU5N0h4NWVNNkh2dXlmazA0QnhDV3NkV3JXQUVPRjhwbGN1MNIBXEFVX3lxTE1TNnAxellvdFFkbkFJaGhLMUQxSENuaHNoS3k2bWlKRUY2S0NPd1lOZzdJa1QySWl6N3d5dW9rWHFLajllVHR1NUpITUZ1SGUxU1JVSFRwc3VxY3dm?oc=5",
-              "source": "기독일보",
-              "publishedAt": "2026-11-26T06:32:01.000Z",
+              "title": "국회, 아세안의회연맹 총회 참석…한-아세안 협력 강화",
+              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWnhjUHAtNWRWcGgyVFl5N1BKTm9VcWhnaHVQd19KM2FpYllBYkthVHBrYlN6S3lPUWttWE9peFAxRFk1Zmc0Q3Q0OVFSSmtnUkhNU1ZGSXFiWW9hVVRFRzljeDlvOElKYjJoc0FyMXNkanNjbUJZcHpMbU9FQjdTRXZn?oc=5",
+              "source": "아시아경제",
+              "publishedAt": "2026-11-23T00:25:00.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "국가철도공단, 95조 베트남 북남고속철도 설계 참여…5600억 규모",
+          "title": "벨라루스 대통령 알렉산드르 루카셴코가 베트남을 공식 방문할 예정이다.",
           "summary": "",
           "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "국가철도공단, 국내기업과 95조 ‘베트남 고속철’ 밑그림 그린다",
-              "source": "충청뉴스"
-            },
-            {
-              "title": "韓기업 참여한 컨소, 베트남 고속철도 설계용역 5600억 수주",
-              "source": "한국경제"
-            }
-          ],
-          "span": "11.22~11.26",
+          "headlines": [],
+          "span": "11.27~11.28",
           "days": 2,
           "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
+          "sourceCount": 1,
+          "articleCount": 4,
           "articles": [
             {
-              "title": "국가철도공단, 국내기업과 95조 ‘베트남 고속철’ 밑그림 그린다",
-              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9oc3V0RG9YazF0RHJ1SjJvaDZrT2hoYXRKbUhpVk94VlF2SF9PVnJ6aTJ3N2g4VUcwSUxQN0Nyc0JRcW5seVdIZmdOa29YRUVhNHlwTV9QaGpZR1B0dHZSaFV2YzJDcXJaMllWSQ?oc=5",
-              "source": "충청뉴스",
-              "publishedAt": "2026-11-26T01:05:53.000Z",
+              "title": "벨라루스 공화국 대통령 알렉산드르 루카셴코가 베트남을 공식 방문할 예정이다.",
+              "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRHFsbDVuZENLS1dCbmJFamsyNV9fVl8xbmNQTTFrb0R6a1Z2MFhhQ0c1NU5XUk1BaG9YMmtWV1ZPaUJsR0QwU1Blam5Ga0NPVXp0eHl4dFFuaWQxSGdVU3dmS1VxSERIZjFvdWZvOEpvbW5EUmowMVFYb1dfVHVEc3Y3RFRDUmRlZ3JRX195eFJ2U0NsRFNaNTNIMmZvMk9oS0Q1Zw?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-11-27T23:31:03.000Z",
               "kind": "news"
             },
             {
-              "title": "국가철도공단, 95조 베트남 북남고속철도 설계 참여…5600억 규모",
-              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1KMHZZRUlhVkJwRWliWUhZQ1BVcmxlXzM3MFA0bk1TRGtMeGhlVGswTXZWLTBZRHJkZHZSOVF5UklWXzZ0RjZyOWpJQzhPcmZRY0FDMlBlX0FKUDhLU3poYV8wdXNpb01veTJGa0NqY2RZdW5GQ1BGN9IBeEFVX3lxTE1KMHZZRUlhVkJwRWliWUhZQ1BVcmxlXzM3MFA0bk1TRGtMeGhlVGswTXZWLTBZRHJkZHZSOVF5UklWXzZ0RjZyOWpJQzhPcmZRY0FDMlBlX0FKUDhLU3poYV8wdXNpb01veTJGa0NqY2RZdW5GQ1BGNw?oc=5",
-              "source": "뉴시스",
-              "publishedAt": "2026-11-26T00:31:21.000Z",
+              "title": "벨라루스 대통령 알렉산드르 루카셴코가 베트남을 방문할 예정이다.",
+              "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQm96MjlpLUtTcGZxaEtzNFRtdTMxR0ZkekdBZkZBRXpoVXVGM2FXcXVrdFFWYkJTZlRGRnF1amczQTdRSXZZRVdUTlluc016dUdpcGFUUVdlQ3ZMZ2xUOGltb2dDbjBFTGdfdW1YV0RrSU1hWEVBbHpIZGVNNVZOU0xTb2tTeTd4QjdV?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-11-27T09:39:40.000Z",
               "kind": "news"
             },
             {
-              "title": "韓기업 참여한 컨소, 베트남 고속철도 설계용역 5600억 수주",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KTUtWWi1kQ2tMUGZEZGJvSU1RdGNqaVVaajBrS29FSVdOSHVoZHBQMTZ1VmhQTmUxQUM2eWZWOUVVQ3dMNmVEV1ZBYTBqRTRTbjZlS2k2aDh1Zw?oc=5",
-              "source": "한국경제",
-              "publishedAt": "2026-11-22T02:54:38.000Z",
+              "title": "벨라루스 대통령 알렉산드르 루카셴코가 베트남을 공식 방문할 예정이다.",
+              "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYUdLcWNmN2hZMXFqM3BBM0oxczhQMVhlZTRMZno1YzlxUWFBZU5MQW8wV2JFN1hHZTVlSHFtRHA4N1hOVWlJeWhpX0lCMkVTOWM0b2ZIcmhpVDlqQ3ZOWEJoSzYwUDZoV0hseTdjMTJiR0hGWWp1MGJ5NFRudXBLdGFfeDdUOTEtQkVwRm01b0ZoUVhXY2daTw?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-11-27T09:20:26.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "벨라루스 공화국 대통령이 베트남을 공식 방문할 예정입니다.",
+              "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcTVGbC1ZclhaNDMtUXVUSHNUWUxxTFh5MWNNdU1xSWFfZ3V2WUFoSlRtT3UzbDBSQ1M4ejlLa1FxNHEydDFJWldFN19SWUFJT3dKLU05bjFqYTN4YkRUbnltbXRrdEQ0a0tKNnlzSU1EMUQ5Y3RRY0Y5bGVoOVFETTFrZmdVRzht?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-11-27T09:14:26.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "한·베트남, 첨단산업·원전·공급망 등 전략적 경제 협력 논의",
+          "title": "베트남과 캄보디아는 국방 및 안보 협력이라는 두 축을 지속적으로 강화하고 있습니다.",
           "summary": "",
           "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "산업장관, 베트남과 첨단산업 전략적 경제 협력 논의",
-              "source": "뉴시스"
-            }
-          ],
-          "span": "11.27",
+          "headlines": [],
+          "span": "11.28",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 2,
+          "sourceCount": 1,
           "articleCount": 2,
           "articles": [
             {
-              "title": "한·베트남, 첨단산업·원전·공급망 등 전략적 경제 협력 논의",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA5SndIdUx3UnB0dFpiYlBiMUk4c2tDWWZPZ0RjbWFVWXpXMmFpWFlGc1E5NkNOZkR1anZNRDY2Y2lTeTRkb3RSYmFZaldISjhSM3ZvT040Z1ZYR3FiYWZ3bFhTX1liUkHSAWtBVV95cUxObS1xVC11aUFIaThmaVlJWVlobzM3Wk4wS2E2ejgxRkhXZ2FhaU1KN0x2Z3BlRFpZcm4wenJVR0xLNmU4aUgyU19veHFtMDN5NXpSZVMtQW9jQWRSSE5EcHBScUJfRWpGaWg5VQ?oc=5",
-              "source": "인사이트에너지뉴스",
-              "publishedAt": "2026-11-27T02:12:41.000Z",
+              "title": "베트남과 캄보디아는 국방 및 안보 협력이라는 두 축을 지속적으로 강화하고 있습니다.",
+              "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWGp5MlQ5eXFXZGU3aDlDR3NYT3hKOF8yR2ZGdnVwWGZkR1RPSTgwMVVtQUNJMGFrQ3dmOEM4a3NTN0o2Uk1wemZYT28xZ0d6WndSaDBEXzNRaEpma3I5M1pDRDBiNFNUWXl1YVZtck9HR1QzbmpaUmU5LXg5RWtGU3FLcTk0WGxXZGJHbWFLS193WFZOX2h4QTdhT0c?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-11-28T13:42:32.000Z",
               "kind": "news"
             },
             {
-              "title": "산업장관, 베트남과 첨단산업 전략적 경제 협력 논의",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JYV9JN19DWjl3LUdWYkRoUTZaNEdSWWtLMWZiMjFJaThvQ2l0Mm1EUUFFUnptVTlTQWJjNDJUUC1sdjBtSW8zY25oQ0RtZlEzN3l1cWI0M3BzczRNdHlZRdIBeEFVX3lxTE0zQm04dndEdmk0THhXVW0wbnIwNEZTbFBiYlRIdmU3bWFHUUU0SUt5WXFJS1llSVhHMm51cHBRSmFFcUU3ckRHeHI0WDFOQWhyODBMNFVXYjV4eGxtTmlUOVhxNmpFSUpuUnczT3QtU0t2WmJSbi1tbA?oc=5",
-              "source": "뉴시스",
-              "publishedAt": "2026-11-27T01:45:00.000Z",
+              "title": "베트남과 캄보디아는 국방 및 안보 협력을 지속적으로 강화하고 있다.",
+              "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUnRQNW9xT19PODI4dWxzSGpiSHB3SXZZbk15OHVDM0FQX2s4RnIzSzR6OVdqcGt5WkF5TFN1U1hTMmJGZFo0ZVdZSlVFRWNjMjFIYWJtX2JIdkpKaTBVQUwwRzRoNWZ1OFlrYjg4WWx0cEl5YTFJMWJUT2dOQVFsSTlSd2lsQTNob1htYkctYWRudw?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-11-28T10:47:22.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "아이지, 베트남 TUMIKI와 대리점 계약… 동남아 교육장비 시장 진출",
+          "title": "베트남과 라오스 간의 특별한 연대감을 더욱 강화하고 새로운 동력을 창출합니다.",
           "summary": "",
           "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "아이지-베트남 TUMIKI, 독점 대리점 계약… 동남아 교육장비 시장 교두보 마련",
-              "source": "피앤피뉴스"
-            }
-          ],
-          "span": "11.27",
-          "days": 1,
+          "headlines": [],
+          "span": "11.27~11.28",
+          "days": 2,
           "hasPress": false,
-          "sourceCount": 2,
+          "sourceCount": 1,
           "articleCount": 2,
           "articles": [
             {
-              "title": "아이지, 베트남 TUMIKI와 대리점 계약… 동남아 교육장비 시장 진출",
-              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kUzVpVWtXd3ZBSjhlNlZiSnU1Q29rWEstbUxYR3FQd0lvWGgyTElXVHR2ZE1WYTVLMzBmbm5UZXhXSks3VmhVWkpPX1RFLXhkd2JQNEtLV0h0MWNkYjhZQUZJcmtlQ1dIelY0Nw?oc=5",
-              "source": "경상일보",
-              "publishedAt": "2026-11-27T01:10:33.000Z",
+              "title": "베트남과 라오스 간의 특별한 연대감을 더욱 강화하고 새로운 동력을 창출합니다.",
+              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQU1RHUHdCem1Mbzlfa0MzT1VHRFJjbTVzak1HU3dTdE9XS25sSDJXdVM0bnZid2dLSlNoRWhJTy1jb0g3YWgtbDNGUGJJdVdEN19ucXNrdHg3dTNmNjJhSlE3LUxaTVQwY3B0YU1obmQta1d3YmhlUUdFMlY5WlZjazF2NU9lR1liZjFvTVEzdWxJcTFXbk1XQUozejdsQQ?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-11-28T01:01:14.000Z",
               "kind": "news"
             },
             {
-              "title": "아이지-베트남 TUMIKI, 독점 대리점 계약… 동남아 교육장비 시장 교두보 마련",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA4ZzRkbkR1LWtXWUNjVWNzZEZfV2hEWnhvZDduZmxsX2ktS3o3eTRWMURwTDY0RmViNUVYaUxoaW1ubVU4YWtDdFZXMXJTeC1ITDh0VkZ4X3VBaEJXRkE?oc=5",
-              "source": "피앤피뉴스",
-              "publishedAt": "2026-11-27T01:06:54.000Z",
+              "title": "베트남과 라오스 간의 관계를 더욱 강화하기 위해.",
+              "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWkFJTHo3dlJWWl9aaUhpNmh6SnB0NVA4ckxNVzdpaTd4S2hUdWV0c0ExRFVGZzVjUm1sU3NKS3RBVUE0NmwzaXItMXEtYm5YTmZjY2V3Zkgyd1JVa3E4YW9STFBjTVBtdGNxOVZmd0Vmc2R0Ml9TYUxTMHJSUnB2Y2JlcW5KWkU?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-11-27T00:30:54.000Z",
               "kind": "news"
             }
           ]

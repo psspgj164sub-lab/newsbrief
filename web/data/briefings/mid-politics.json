@@ -11,7 +11,7 @@
     "monthsAvailable": 6,
     "monthsTotal": 6
   },
-  "updatedAt": "2026-11-27T21:19:10.347Z",
+  "updatedAt": "2026-11-28T21:10:25.644Z",
   "trends": {
     "months": [
       "2026-06",
@@ -31,29 +31,18 @@
           9.6,
           5.9,
           7,
-          5.5
+          6.8
         ]
       },
       {
-        "word": "조희대",
+        "word": "선관위",
         "values": [
+          7.6,
+          5.3,
           0,
-          0,
-          0,
-          0,
-          8.1,
-          17.8
-        ]
-      },
-      {
-        "word": "국힘",
-        "values": [
-          3.1,
-          6.1,
-          3.5,
           3,
-          2.2,
-          4.1
+          3.7,
+          3.1
         ]
       },
       {
@@ -68,14 +57,14 @@
         ]
       },
       {
-        "word": "선관위",
+        "word": "국힘",
         "values": [
-          7.6,
-          5.3,
-          0,
+          3.1,
+          6.1,
+          3.5,
           3,
-          3.7,
-          0
+          2.2,
+          3.4
         ]
       },
       {
@@ -86,7 +75,18 @@
           3.5,
           0,
           5.2,
-          4.1
+          5.8
+        ]
+      },
+      {
+        "word": "조희대",
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          8.1,
+          12
         ]
       },
       {
@@ -97,28 +97,24 @@
           1.7,
           6.7,
           2.6,
-          2.4
+          2.7
         ]
       },
       {
-        "word": "한국",
+        "word": "국민",
         "values": [
-          3.1,
-          0,
-          2.2,
-          5.2,
+          4,
+          4.5,
+          3.5,
           3,
-          2.1
+          0,
+          0
         ]
       }
     ],
     "rising": [
       {
         "word": "조희대",
-        "change": null
-      },
-      {
-        "word": "대법원장",
         "change": null
       },
       {
@@ -130,11 +126,15 @@
         "change": null
       },
       {
+        "word": "민주당",
+        "change": 75
+      },
+      {
         "word": "외교장관",
         "change": null
       },
       {
-        "word": "중간선거",
+        "word": "대법원장",
         "change": null
       }
     ],
@@ -144,16 +144,16 @@
         "change": -100
       },
       {
-        "word": "대통령",
-        "change": -50
-      },
-      {
         "word": "지방선거",
         "change": -100
       },
       {
-        "word": "선관위",
-        "change": -71
+        "word": "대통령",
+        "change": -45
+      },
+      {
+        "word": "국민",
+        "change": -100
       }
     ]
   },
@@ -161,28 +161,51 @@
     "articles": 1285
   },
   "ai": false,
-  "headline": "최근 6개월 정치: 「전국법관대표회의 의장 “조희대 탄핵소추 땐 법관들 행동 나서야”」",
-  "overview": "2026.06부터 2026.11까지 6개월치 정치 기사 1,285건을 월별로 묶어 이었습니다. 기간 후반으로 갈수록 조희대, 대법원장, 트럼프, 민주 언급은 늘고, 종합특검, 대통령, 지방선거 언급은 줄었습니다.",
+  "headline": "최근 6개월 정치: 「'조작기소' 특검 후보 이임성, 李 대통령 경기지사 시절 도청 고문변호사」",
+  "overview": "2026.06부터 2026.11까지 6개월치 정치 기사 1,285건을 월별로 묶어 이었습니다. 기간 후반으로 갈수록 조희대, 트럼프, 민주, 민주당 언급은 늘고, 종합특검, 지방선거, 대통령 언급은 줄었습니다.",
   "keyPoints": [],
   "issues": [
     {
-      "title": "전국법관대표회의 의장 “조희대 탄핵소추 땐 법관들 행동 나서야”",
+      "title": "'조작기소' 특검 후보 이임성, 李 대통령 경기지사 시절 도청 고문변호사",
+      "span": "2026.11",
+      "monthCount": 1,
+      "articleCount": 8,
+      "summary": "",
+      "headlines": [
+        {
+          "title": "'조작기소' 특검 후보 이임성, 李 대통령 경기지사 시절 도청 고문변호사",
+          "source": "2026.11"
+        }
+      ],
+      "articles": [
+        {
+          "title": "'조작기소' 특검 후보 이임성, 李 대통령 경기지사 시절 도청 고문변호사",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1VaXQ3Y1FTQTM1bWdfVWpqd2t1M0F4ME1nbTdsR1hRczJoZm5Lel8xVXNLVmhjSHZqTlI1a1ZiRU4wU0ZtZDNtOTFFMkUwWXdnTmFaWmZETUlsSnE0UDM2TzVPelpXdjZxd1VOQmYybWpOMUwwQ1dj0gF3QVVfeXFMTnY0UF8zNUIzQ3JrOElBTTZBYVlCUGNKSkNxNUFrWTVNcFB0RGdaM0ZsbWxUN3loNk5vRElkdDQyMTNtQjhRQ05wNXVqRGFIWjRZcjloS2lVbGdTYkpHcG41NUlkTzJ5alV1enltMksxY0tDbVlLb1U?oc=5",
+          "source": "MBC 뉴스",
+          "publishedAt": "2026-11-27T23:58:30.000Z",
+          "kind": "news"
+        }
+      ],
+      "whyItMatters": ""
+    },
+    {
+      "title": "특검, '내란 선동' 혐의 황교안 징역 10년 구형",
       "span": "2026.11",
       "monthCount": 1,
       "articleCount": 6,
       "summary": "",
       "headlines": [
         {
-          "title": "전국법관대표회의 의장 “조희대 탄핵소추 땐 법관들 행동 나서야”",
+          "title": "특검, '내란 선동' 혐의 황교안 징역 10년 구형",
           "source": "2026.11"
         }
       ],
       "articles": [
         {
-          "title": "'조희대 탄핵'에 법관회의 의장 \"행동 나서야\" [앵커리포트]",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LZmo0aGJ4a215ZGZyaTl3RzNzX3NPN2stN0ktbEdiUi1NOFJ6YzlOLW5qb0doUTJFblZxMVZuS1FZQkFMVkt3dmhXeF81VDRzQTJkWEdSd2lPQlROQ3c?oc=5",
-          "source": "YTN",
-          "publishedAt": "2026-11-23T11:39:00.000Z",
+          "title": "특검, '내란선동 혐의' 황교안에 징역 10년 구형",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5fQXRNNUdWa01XcmlhT2lqZ0Vsbmoza1Jwc2tOQUdZN0tqcTRKRnJKV1pKWUJPRWU2VzlWSFloMHNBQklZVW9qM1dHbXI2TTR4M21wSUtocms4Qi1Ec2x3UkwzNmgtdVNDOW80?oc=5",
+          "source": "주간조선",
+          "publishedAt": "2026-11-27T15:30:00.000Z",
           "kind": "news"
         }
       ],
@@ -281,46 +304,23 @@
       "whyItMatters": ""
     },
     {
-      "title": "‘조작기소 특검’ 후보에 검사 출신 이임성·판사 출신 이정훈 변호사 추천",
+      "title": "‘울릉도 표류’ 북한 어민 6명 송환…1명은 귀순",
       "span": "2026.11",
       "monthCount": 1,
       "articleCount": 4,
       "summary": "",
       "headlines": [
         {
-          "title": "‘조작기소 특검’ 후보에 검사 출신 이임성·판사 출신 이정훈 변호사 추천",
+          "title": "‘울릉도 표류’ 북한 어민 6명 송환…1명은 귀순",
           "source": "2026.11"
         }
       ],
       "articles": [
         {
-          "title": "조작기소 특검 후보 이임성·이정훈…법조인 고사 ‘구인난’",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB1M3dBX3AyNmVhdzR0X0NuWmFpSzhuZXhlMnRPS2dmV1BCNlR1WWtUVUhuV0Z2U04wSGdpdmRUazM2dUFMRGlxUVFudmdjNnVucXg2TmYxY2N2bWRvV3E2VFR6V25fQ1l0Y2JJcFR1ZGNNcE8t?oc=5",
-          "source": "한겨레",
-          "publishedAt": "2026-11-26T16:05:00.000Z",
-          "kind": "news"
-        }
-      ],
-      "whyItMatters": ""
-    },
-    {
-      "title": "與 정성호 “조희대 탄핵시 후과, 책임은 집권 여당이 져야”",
-      "span": "2026.11",
-      "monthCount": 1,
-      "articleCount": 4,
-      "summary": "",
-      "headlines": [
-        {
-          "title": "與 정성호 “조희대 탄핵시 후과, 책임은 집권 여당이 져야”",
-          "source": "2026.11"
-        }
-      ],
-      "articles": [
-        {
-          "title": "與 정성호 “조희대 탄핵시 후과, 책임은 집권 여당이 져야”",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OQzcySnlUNlA4S3FsOFJXT2VHbksxMGxlNlNTVDUxSl9OQWpGTG5QSFRkUFFNUWJMNDFKRWlpREM4dG9iVVNpbnJnbDdiTzNwZ1lOQmdR?oc=5",
-          "source": "중앙일보",
-          "publishedAt": "2026-11-26T02:29:03.000Z",
+          "title": "‘울릉도 표류’ 북한 주민 6명 송환…‘잔류’ 밝힌 1명 남아",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9NaWthYXV6aHhoVDFuSGNYeDdVakVyTlJBcFQyN3d2VTNZTkFUbkJaVWVjMlJIcEhNc1B1YVV2dWZ1ZlNqVmZ2NE5tbHQ1ek9aY1E5ZUVkSEdGRTQ?oc=5",
+          "source": "KBS 뉴스",
+          "publishedAt": "2026-11-27T12:14:00.000Z",
           "kind": "news"
         }
       ],
@@ -350,7 +350,7 @@
     },
     {
       "date": "2026.11",
-      "event": "전국법관대표회의 의장 “조희대 탄핵소추 땐 법관들 행동 나서야”"
+      "event": "'조작기소' 특검 후보 이임성, 李 대통령 경기지사 시절 도청 고문변호사"
     }
   ],
   "outlook": ""

@@ -1,66 +1,44 @@
 {
-  "updatedAt": "2026-11-27T21:19:17.670Z",
-  "date": "2026-11-28",
+  "updatedAt": "2026-11-28T21:10:32.853Z",
+  "date": "2026-11-29",
   "papers": [
     {
       "id": "chosun",
       "label": "조선일보",
-      "count": 6
+      "count": 3
     },
     {
       "id": "donga",
       "label": "동아일보",
-      "count": 6
+      "count": 3
     },
     {
       "id": "joongang",
       "label": "중앙일보",
-      "count": 3
+      "count": 1
     },
     {
       "id": "hani",
       "label": "한겨레",
-      "count": 4
+      "count": 1
     },
     {
       "id": "khan",
       "label": "경향신문",
-      "count": 4
+      "count": 1
     },
     {
       "id": "hankook",
       "label": "한국일보",
-      "count": 6
+      "count": 3
     },
     {
       "id": "imaeil",
       "label": "매일신문",
-      "count": 3
+      "count": 0
     }
   ],
   "common": [
-    {
-      "label": "국민의힘 · 꼬라지",
-      "paperCount": 2,
-      "items": [
-        {
-          "paper": "chosun",
-          "paperLabel": "조선일보",
-          "title": "“야당이라도 구실을…” 기대 걷어차는 국민의힘 ‘당 꼬라지’",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMTEzYVk2MWU1b1ZhOUZ4SWVFdFVLeGVvbGMxWkhqNTFhU3NDVm14TWd6dHNQUVZyeHZwSGZoOGdIaW1zSWZDa1dTWGRoNzVOb1FJNFpxM3BldVlQcnNFU0RNNGFzeVVyYi1uQ3BlWHBVR0toVEVWd0hIY3ZjdkxYaGV3UWtkUQ?oc=5",
-          "snippet": "",
-          "publishedAt": "2026-11-26T15:10:00.000Z"
-        },
-        {
-          "paper": "hankook",
-          "paperLabel": "한국일보",
-          "title": "국민의힘, 이런 ‘꼬라지’로 무슨 수권 정당인가",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1jcFRwX3oxcG5laDRaT282d0dybHFidUJzVHY4WHliYW82OXFjSFRVQV9qSWNkR3ZGY3NSb0VfYW93QWo1bHoydFh6aDhnOF93am56ZkZpWEpyX3g5dW5VZi0tc3lrZTRYX0VuTTRSRU9iY2PSAXNBVV95cUxNY3BUcF96MXBuZWg0Wk9vNndHcmxxYnVCc1R2OFh5YmFvNjlxY0hUVUFfakljZEd2RmNzUm9FX2Fvd0FqNWx6MnRYemg4Zzhfd2puemZGaVhKcl94OXVuVWYtLXN5a2U0WF9Fbk00UkVPYmNj?oc=5",
-          "snippet": "",
-          "publishedAt": "2026-11-27T15:10:00.000Z"
-        }
-      ]
-    },
     {
       "label": "정년연장",
       "paperCount": 2,
@@ -80,50 +58,6 @@
           "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1vMkIxc1EtbHdQWWF1V0w5UGtPX25vUjRNdm9jV05mNG5MUjdUMWN2RUFJcTJLdk51YURWcTVWZ0F0ZUw4blQ3cURqNzA4ZUhoRXlRU2dyMmRBNU1PMVdXREZiaHpaZUo0a2pSb05NSkZpc0XSAXNBVV95cUxNbzJCMXNRLWx3UFlhdVdMOVBrT19ub1I0TXZvY1dOZjRuTFI3VDFjdkVBSXEyS3ZOdWFEVnE1VmdBdGVMOG5UN3FEajcwOGVIaEV5UVNncjJkQTVNTzFXV0RGYmh6WmVKNGtqUm9OTUpGaXNF?oc=5",
           "snippet": "",
           "publishedAt": "2026-11-27T15:10:00.000Z"
-        }
-      ]
-    },
-    {
-      "label": "관세 · 인상",
-      "paperCount": 2,
-      "items": [
-        {
-          "paper": "hani",
-          "paperLabel": "한겨레",
-          "title": "미 관세 15% 선방했지만, ‘추가 인상’ 확실히 막아야",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xUVIwOV9Nb1hhMXVlSzdkTTF1S2VSeU5BVHREdExMYXdSSGZxZXNSZ3poOEZuTnktaTZocWM3LWlubDdNR0h1WnFBQlFoNmtESlAtZ2w5cTN4bTNDbV9idDNKNlJhVmMxOFE?oc=5",
-          "snippet": "",
-          "publishedAt": "2026-11-26T10:27:00.000Z"
-        },
-        {
-          "paper": "hankook",
-          "paperLabel": "한국일보",
-          "title": "주력산업 육성했다고 관세 인상 으름장 美... 치밀한 대비를",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBEbGdIN05yV1lFNEhGT2ZuWDUwYzJXRlZMOTl6Z1FvTjdLOEI4NnRPRzdMVllLUDZ5dktGWGZKUy1ZZHg1RVNrYWgzcHFRaFgtNnFqLS1UZmZTUUFHVzR1ZmVDVV9HcnZQc2YwWGV3?oc=5",
-          "snippet": "",
-          "publishedAt": "2026-11-26T15:10:00.000Z"
-        }
-      ]
-    },
-    {
-      "label": "금리 · 긴축",
-      "paperCount": 2,
-      "items": [
-        {
-          "paper": "hankook",
-          "paperLabel": "한국일보",
-          "title": "올 3번째 금리 인상에 매파 기조, 긴축 충격 최소화해야",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA1N3JZN1VrOUxFYkg3V2pUTnRUenNYRmNuSlVhbnJ5cVlabEMyTmNTS3BtZkJIYmFJbXF3R3g4QllkMVJqeXpfdnJkb2NSM3YxWXBZUTdNaDVkRVAzUXFHZE5ydUlaNXludmJxYXlEZHJJYmc?oc=5",
-          "snippet": "",
-          "publishedAt": "2026-11-26T15:10:00.000Z"
-        },
-        {
-          "paper": "imaeil",
-          "paperLabel": "매일신문",
-          "title": "성장률 4%, 금리 3.25% 긴축의 대가를 누가 치르나",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5qclVONGRESHBMVUkwVndNbE1EZjRQWlFJQmcxV1JDcmdvelNZMnhzU3FnQzdTUGtUYnVxVDkwVHF6UnZhcExsMVA5bTlNV0JGMjA5c1dMd3hTT3JQOUdBWEpn?oc=5",
-          "snippet": "",
-          "publishedAt": "2026-11-26T20:00:00.000Z"
         }
       ]
     }
@@ -153,30 +87,6 @@
         "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNDd1YXFFMmxuUjc1emNBLWdVc0ZudFprTHNyZWpkb1B0T2xhZlJEY2RGVDBEZUd6TjJ5RjBRWS14d2Jia0Y1OWprNHhDRENxeFV3akIxbEcxYzB1S1RxZ3VsSXVJMEY4YXIydFBsMEswTWFlWGFPcVA0N3E1YnFTMW05b0xwdw?oc=5",
         "snippet": "",
         "publishedAt": "2026-11-27T15:01:17.000Z"
-      },
-      {
-        "paper": "chosun",
-        "paperLabel": "조선일보",
-        "title": "판사들은 \"헌법 훼손\", 친명 중진들은 \"책임은 우리에게\"",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdldZNGR6ZnZ3RkJ4TGF2c011b00wcWZxNmQ0UnhGaEtldkJEdjhFUEJESVB4WkhISmtaeEZqWFdXdTFvZHVVZFFId25jYlVLMTZtU2F2VFNmWklrWUpYN3R0TTBrYTBsLTd6WTJpeEZxaDBfc2hWT1dELS1pR2YtaXEwLXpaZw?oc=5",
-        "snippet": "",
-        "publishedAt": "2026-11-26T15:27:47.000Z"
-      },
-      {
-        "paper": "chosun",
-        "paperLabel": "조선일보",
-        "title": "“야당이라도 구실을…” 기대 걷어차는 국민의힘 ‘당 꼬라지’",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMTEzYVk2MWU1b1ZhOUZ4SWVFdFVLeGVvbGMxWkhqNTFhU3NDVm14TWd6dHNQUVZyeHZwSGZoOGdIaW1zSWZDa1dTWGRoNzVOb1FJNFpxM3BldVlQcnNFU0RNNGFzeVVyYi1uQ3BlWHBVR0toVEVWd0hIY3ZjdkxYaGV3UWtkUQ?oc=5",
-        "snippet": "",
-        "publishedAt": "2026-11-26T15:10:00.000Z"
-      },
-      {
-        "paper": "chosun",
-        "paperLabel": "조선일보",
-        "title": "고금리로 빌려 쓴다는 미래기금, 경제원로들의 ‘레드 카드’",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUUdJQ0NCX0hsalVCUnZ1SkViejRuTGQyUWVOcGdONGZzWEo0encyRElwN2ZOdGVTOFhWVEdUdFlGZGdmYTNzUVVFbDcyMTEwT2RYNUU3Rmh5ei05SWtKa0tFYmhNSFBUT3I1ZV9JTnFkT3dmR3pGa3d1SE4yM2FDaUtFanhSQQ?oc=5",
-        "snippet": "",
-        "publishedAt": "2026-11-26T15:02:45.000Z"
       }
     ],
     "donga": [
@@ -203,30 +113,6 @@
         "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBiQTBGX3U4bThLOHdqeVJIWm9aTVFoazZjQXBjUmlLcFpXTzNoSWNUdmRNd09NZ3AtNmVPampBUXNNcUdQZlo5TUQ4UEk1eDRtWFpwUXlyOFlpby1ELTJ1aVpVMmJHWTBFR3RDdUpiS3hOQWVteGfSAWZBVV95cUxPMDlmVzdtMVdQUnVVN0tHdHNDVVpPc2tvNFpILVRrTml0LTNzS3k5VmkycFBPdzlBUXRUTlpFeTcxaEV1ejlxYXZtdGRfVGlPSkxOckJqb0JGWmxNU2RUUDZuUHc3eGc?oc=5",
         "snippet": "",
         "publishedAt": "2026-11-27T14:24:00.000Z"
-      },
-      {
-        "paper": "donga",
-        "paperLabel": "동아일보",
-        "title": "“韓은 로봇 길 건너는 데 10여 개 기관” “中에 시간에서 밀린다”",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nbFFhWFFMM3AtRjJBLUdDXzNlZVBzMUZNSDdjQnktY3ZCOUdualB3XzR0RjNZMEs4bUZ6Qi05bWdaa1VzUXB1dnpPRTV6UW9IQm5jZV9meUlranZYQkdKbDE2Wm1LSEhjSmg5ejYxM1N0S3pGMXfSAWZBVV95cUxOOFExSHg2NExvZTVoZFVLcklObnoxZkdoM0pMOVZDQkdpa09sQTMzUUR0akIzNG9BekFZYlh6ZXBtV3BvUFd6cGtULVc3dlE0bDI0a0pCblkzMFlSTnpkcUMtaFZ3Z3c?oc=5",
-        "snippet": "",
-        "publishedAt": "2026-11-26T14:30:00.000Z"
-      },
-      {
-        "paper": "donga",
-        "paperLabel": "동아일보",
-        "title": "민형사 책임에 ‘정부 광고 중단’까지… 언론자유 위축시킬 것",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBycmtFMnhaajd5STZiTnU1NTJvUGVxZEtsZjloeUlqZlU0UDlXUVUySjF0SXBPM2JjUnJuRm5DTFhXeFZDeTg1S2tTakliVVZsNnNPeXd5Z1NRbndiQ2ZLQTNqd3NjclBKc1lDbGU5aHZUdl9oTkHSAWZBVV95cUxOVlN3bUM1cnhSaVdnRDl5VE04ZktUTEg0azRMYVAzVnhDVi1VUFlDR0pFVmpQSnlTNjFqd1ZVUk5fcGJyMFgzT1NFellKLTRvOVQ0YmtUZ2VybDA0LUJKU2g4cy1LckE?oc=5",
-        "snippet": "",
-        "publishedAt": "2026-11-26T14:27:00.000Z"
-      },
-      {
-        "paper": "donga",
-        "paperLabel": "동아일보",
-        "title": "기준금리 인상, 주담대는 15년 만에 최고… ‘빚투 시대’ 저문다",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GdHR3MXZoSElJN2I1QjlKZVhDMjc5Z0IzdzdCekJXd2lZTWRHd2xqYi1iSUdQYW9fdGNaQmZUZC1zT011aUdKNlk4VGpKWk9FWFk0UWxiSFBBOGt2bUt2Uy03Y1B4azlfYnVzMUpLSGNqN2FIU1HSAWZBVV95cUxQMzhKZUdaQmVyeTR2MGpLUnJSOUtVZWVfWFpCWDFNcUpoVnJVb2YxSjZMY1ljcTRpODNqcUZVUlptdVFMT0tLNm9nVnZUQTdaZEFjeXFMWVVianJRallGMkJObEVaS3c?oc=5",
-        "snippet": "",
-        "publishedAt": "2026-11-26T14:24:00.000Z"
       }
     ],
     "joongang": [
@@ -237,22 +123,6 @@
         "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PRDhOa0Ryc0hPcXZraGdnQ0w3N1A3YThfZWlCN3VkQnBMMU1zNVRuOFBlbWJ2dDJ6cV9hMlhmamMyTkdqLWk4aTRCZ0REZGVyWlZpQTFn?oc=5",
         "snippet": "",
         "publishedAt": "2026-11-27T15:34:00.000Z"
-      },
-      {
-        "paper": "joongang",
-        "paperLabel": "중앙일보",
-        "title": "여권 추천해 대통령이 임명하는 특검, 공정한 수사 가능한가",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wSkRUWkRncEpDUzIxVWVFc1V4MFZSenJJQkdBYWhPMkp1MWRRbFhqakZ4THkwUGtZR3JpcTlHY2FQTDB3enBGWkY0ZllBMDFwUm1KaEJn?oc=5",
-        "snippet": "",
-        "publishedAt": "2026-11-26T15:24:00.000Z"
-      },
-      {
-        "paper": "joongang",
-        "paperLabel": "중앙일보",
-        "title": "노골적 핵 무력시위 나선 김정은, 불안한 한·미 공조",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ocDY1eXNER210TFpNMkQ4b1M4dmd3MTNkdml3UmRIbTZzS0s5SHg4anlDQmEtSXBXcE43bVdHc1hsd0FKbHZyYjI2Q2hJMDh4X2VENHFR?oc=5",
-        "snippet": "",
-        "publishedAt": "2026-11-26T15:20:00.000Z"
       }
     ],
     "hani": [
@@ -263,30 +133,6 @@
         "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA1UUZra09wbXpDUF9PZXltZmljMTFHVGVFcVU1VnI2VHdrT0xrQW1oUExUTUktUVFmV2lQVTV4elNkY0daem92Xzg3UEV5Tmd5R21sS2Z2Nnp1Ry1JQlZ4S09BZzN5RG5YVFE?oc=5",
         "snippet": "",
         "publishedAt": "2026-11-27T11:00:00.000Z"
-      },
-      {
-        "paper": "hani",
-        "paperLabel": "한겨레",
-        "title": "학교 비정규직 총파업, 정부는 책임감 있게 대화 나서야",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE96MzVVOTg1elVVSXU4SXdaVk1MejdtQlZIZGdva3Q2OWUyZlJEUGdNVFUyRXY0MmRnZWRyZmFPN1dreXkwWk5RNlVONk8zWHZhb1k0VEpuYmVQNmlicE9CVW1Vbl9HY3l6NGc?oc=5",
-        "snippet": "",
-        "publishedAt": "2026-11-27T08:53:00.000Z"
-      },
-      {
-        "paper": "hani",
-        "paperLabel": "한겨레",
-        "title": "‘낙수효과’ 아직인데 금리는 상승, 취약층 보호해야",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5DSDc4WVAzRlRtTXA0c0FDNEt2M0RGZnVabVNjdFBrSWdRd3l0aXY2S1U5QTI3cUYyTjZ0dXFhY0JMM3l3STZUa0NtVVpueWktR2ZXTjNiQ0FxVkVtbmJ6TWNHX0l4TWNTOWc?oc=5",
-        "snippet": "",
-        "publishedAt": "2026-11-26T11:00:00.000Z"
-      },
-      {
-        "paper": "hani",
-        "paperLabel": "한겨레",
-        "title": "미 관세 15% 선방했지만, ‘추가 인상’ 확실히 막아야",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xUVIwOV9Nb1hhMXVlSzdkTTF1S2VSeU5BVHREdExMYXdSSGZxZXNSZ3poOEZuTnktaTZocWM3LWlubDdNR0h1WnFBQlFoNmtESlAtZ2w5cTN4bTNDbV9idDNKNlJhVmMxOFE?oc=5",
-        "snippet": "",
-        "publishedAt": "2026-11-26T10:27:00.000Z"
       }
     ],
     "khan": [
@@ -297,30 +143,6 @@
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50WGVRN3FHMC04RzQ1VzBDU0Z4cnZDUUFxclNNUjhYYVVQb2t4OHBuMWk1dFNBR2gxR3JIY2NwY2JLdkk2SWtPQzZQcVNBdnlEUnNpNVpFakM0d9IBX0FVX3lxTE1jY3huWHMzVjNKeVJKa2N6bGwxZjdQTGF5UnBEMGwtWUc1UW5vMHlHdDNSMnB4ZFpOdnR5YWxkbm5kYmRSSEFfTV84ek10QjF0d2ZOOXNfS05uSGhBdVNB?oc=5",
         "snippet": "",
         "publishedAt": "2026-11-27T09:12:00.000Z"
-      },
-      {
-        "paper": "khan",
-        "paperLabel": "경향신문",
-        "title": "12·3 내란 2주년에 장외 나가겠다는 장동혁 대표 귀엔 “당 꼬라지” 탄식 안들리나",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYjRTZ3hGWWlKV3o5N1V0YXpqck01NHNOenp0Q1Z1VHFxYXIxc3Bvd0lEaFp6NFpGZjdfTkFsRURNYlR4dUtJdnlKODVKcDh6S3M4bzhYcnNXMFQtQ2JDV2UzcnNmbElwaExVM0x6TU1nbnVKYWtEdFRiOGJzUm4wcExJTmRISlZiRVZkaTZ0VW95V0JqUkNQbWstSmNMNXc0SDNTaFdLWjltUdIBX0FVX3lxTFB5RlYxMnE1TUUzZlZtYVQtLVNsVlR2VzNFd1hnajR1T2RSQmRsLVpzQ1hwUDZWOGVCWk1FaE5IeE1SdDd3aW94V0VCekpEMzhseVl1eWZ6Q2xqMy1zMzI4?oc=5",
-        "snippet": "",
-        "publishedAt": "2026-11-27T09:09:00.000Z"
-      },
-      {
-        "paper": "khan",
-        "paperLabel": "경향신문",
-        "title": "언론 자유 위축 우려 큰 여당의 언론4법 속도전 안된다",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92SmdvX1k3MzBQQmFwejY3NjU0Ukt6NVpKYTN3QVRxRUdSUUk2MFNhelFBQ2tVd09TU0V2LTQ4VWZNU0x1VURERmhnOWdxbmFuMzdIQ2ZWdDVaQdIBX0FVX3lxTFBvT1VxSkFuV1YyemFMc05MUnFMNnFlSHF2aURIcjVMSlAyNUxGektwa3Y4dUZLN0w0WWhmV0xDNWlhenJaUUU3ZjVkUDB2YnhNUzBpcHFNSloxSVluWFow?oc=5",
-        "snippet": "",
-        "publishedAt": "2026-11-26T09:45:00.000Z"
-      },
-      {
-        "paper": "khan",
-        "paperLabel": "경향신문",
-        "title": "막 오른 판사회의, 사법 신뢰 훼손 성찰도 함께 가야",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NWDdIM2QwT3lsWHpDS1I4S0xfdGFFbzBUek1pNlExMFBuLWNtZC13TVJBcjRoZFpWSUxndUFfOHFZYTBtb2ZpajRRZmREeUlaRHF0aGJRZzdid9IBX0FVX3lxTE5ZT3RZdHlTZWF1N2s4RUw2RkhnYlhhUGhQRDFVSW5jaE40X0RWRmkwLS1nTkJ5eVBMY2c2cWczaEE1QUNncnZISThTUmZaWEQ0c1d3OGE0MzBqbF90c29B?oc=5",
-        "snippet": "",
-        "publishedAt": "2026-11-26T09:30:00.000Z"
       }
     ],
     "hankook": [
@@ -347,68 +169,19 @@
         "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1vMkIxc1EtbHdQWWF1V0w5UGtPX25vUjRNdm9jV05mNG5MUjdUMWN2RUFJcTJLdk51YURWcTVWZ0F0ZUw4blQ3cURqNzA4ZUhoRXlRU2dyMmRBNU1PMVdXREZiaHpaZUo0a2pSb05NSkZpc0XSAXNBVV95cUxNbzJCMXNRLWx3UFlhdVdMOVBrT19ub1I0TXZvY1dOZjRuTFI3VDFjdkVBSXEyS3ZOdWFEVnE1VmdBdGVMOG5UN3FEajcwOGVIaEV5UVNncjJkQTVNTzFXV0RGYmh6WmVKNGtqUm9OTUpGaXNF?oc=5",
         "snippet": "",
         "publishedAt": "2026-11-27T15:10:00.000Z"
-      },
-      {
-        "paper": "hankook",
-        "paperLabel": "한국일보",
-        "title": "여당의 정부광고법, 이중 처벌에 언론 통제 우려된다",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE81RS1VZzRfRjJtTWUyTjhFd3Y0SXdtUE8weEVmU1VfSnVnNFE3TExtdzZuclk5b3YtOG5MczF2OHhsd0toM1lWZHlvZzI4dWVpdFpMRnlkVVdDREtKV1RHWC04akN3el9kbDRSanV0Qk1YQjg?oc=5",
-        "snippet": "",
-        "publishedAt": "2026-11-26T15:10:00.000Z"
-      },
-      {
-        "paper": "hankook",
-        "paperLabel": "한국일보",
-        "title": "주력산업 육성했다고 관세 인상 으름장 美... 치밀한 대비를",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBEbGdIN05yV1lFNEhGT2ZuWDUwYzJXRlZMOTl6Z1FvTjdLOEI4NnRPRzdMVllLUDZ5dktGWGZKUy1ZZHg1RVNrYWgzcHFRaFgtNnFqLS1UZmZTUUFHVzR1ZmVDVV9HcnZQc2YwWGV3?oc=5",
-        "snippet": "",
-        "publishedAt": "2026-11-26T15:10:00.000Z"
-      },
-      {
-        "paper": "hankook",
-        "paperLabel": "한국일보",
-        "title": "올 3번째 금리 인상에 매파 기조, 긴축 충격 최소화해야",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA1N3JZN1VrOUxFYkg3V2pUTnRUenNYRmNuSlVhbnJ5cVlabEMyTmNTS3BtZkJIYmFJbXF3R3g4QllkMVJqeXpfdnJkb2NSM3YxWXBZUTdNaDVkRVAzUXFHZE5ydUlaNXludmJxYXlEZHJJYmc?oc=5",
-        "snippet": "",
-        "publishedAt": "2026-11-26T15:10:00.000Z"
       }
     ],
-    "imaeil": [
-      {
-        "paper": "imaeil",
-        "paperLabel": "매일신문",
-        "title": "`만점자의 침묵`과 의료 국시 이상 징후…AI 부정행위 성역 없어야",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9pQi1rcVJBQlNJMFJGNlBHWW5XYmM3SjVyTmRhbDlwQlk0WHlhYWN2MTBIZ2JQZmt5UmNYZlMyXzFKdkZyVU85MEpqelY1OTFBWng3a2F5dDUybklzYWUxMkh3?oc=5",
-        "snippet": "",
-        "publishedAt": "2026-11-26T20:00:00.000Z"
-      },
-      {
-        "paper": "imaeil",
-        "paperLabel": "매일신문",
-        "title": "성장률 4%, 금리 3.25% 긴축의 대가를 누가 치르나",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5qclVONGRESHBMVUkwVndNbE1EZjRQWlFJQmcxV1JDcmdvelNZMnhzU3FnQzdTUGtUYnVxVDkwVHF6UnZhcExsMVA5bTlNV0JGMjA5c1dMd3hTT3JQOUdBWEpn?oc=5",
-        "snippet": "",
-        "publishedAt": "2026-11-26T20:00:00.000Z"
-      },
-      {
-        "paper": "imaeil",
-        "paperLabel": "매일신문",
-        "title": "호남반도체·쿠팡·관세, 미국의 경고 예사롭지 않다",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5FalJDNl8yQUdPMmdNVUhHYjVwYzZtRjlsYzZDcWZfQkRrVE02OThzMUdpNVRBdU5udnIwZXZVYURRT3Jld3czV2FkZUhpM2hWcElod2JGU2ZRVXlETFJmZ1p3?oc=5",
-        "snippet": "",
-        "publishedAt": "2026-11-26T20:00:00.000Z"
-      }
-    ]
+    "imaeil": []
   },
   "weekly": {
     "from": "2026-11-26",
-    "to": "2026-11-28",
-    "days": 3,
+    "to": "2026-11-29",
+    "days": 4,
     "papers": [
       {
         "id": "chosun",
         "label": "조선일보",
-        "count": 16,
+        "count": 19,
         "keywords": [
           {
             "word": "헌법",
@@ -439,7 +212,7 @@
       {
         "id": "donga",
         "label": "동아일보",
-        "count": 18,
+        "count": 21,
         "keywords": [
           {
             "word": "유지",
@@ -470,7 +243,7 @@
       {
         "id": "joongang",
         "label": "중앙일보",
-        "count": 11,
+        "count": 12,
         "keywords": [
           {
             "word": "있나",
@@ -501,7 +274,7 @@
       {
         "id": "hani",
         "label": "한겨레",
-        "count": 11,
+        "count": 12,
         "keywords": [
           {
             "word": "무분별한",
@@ -532,7 +305,7 @@
       {
         "id": "khan",
         "label": "경향신문",
-        "count": 13,
+        "count": 14,
         "keywords": [
           {
             "word": "가계대출",
@@ -563,7 +336,7 @@
       {
         "id": "hankook",
         "label": "한국일보",
-        "count": 15,
+        "count": 18,
         "keywords": [
           {
             "word": "인상",
@@ -571,7 +344,7 @@
           },
           {
             "word": "충격",
-            "count": 3
+            "count": 4
           },
           {
             "word": "대법원장",

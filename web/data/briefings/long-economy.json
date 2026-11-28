@@ -11,7 +11,7 @@
     "monthsAvailable": 36,
     "monthsTotal": 36
   },
-  "updatedAt": "2026-11-27T21:19:10.492Z",
+  "updatedAt": "2026-11-28T21:10:25.785Z",
   "trends": {
     "months": [
       "2023-12",
@@ -91,7 +91,7 @@
           3.4,
           9.9,
           3.6,
-          2
+          3.4
         ]
       },
       {
@@ -132,7 +132,7 @@
           5.2,
           12.9,
           6.6,
-          3.1
+          8.4
         ]
       },
       {
@@ -173,7 +173,7 @@
           6,
           10.9,
           0,
-          2.4
+          4.7
         ]
       },
       {
@@ -214,7 +214,7 @@
           4.5,
           6.4,
           7.1,
-          6.4
+          5.1
         ]
       },
       {
@@ -255,7 +255,7 @@
           1.9,
           3,
           2.5,
-          0
+          4.1
         ]
       },
       {
@@ -296,7 +296,7 @@
           0,
           7.9,
           0,
-          0
+          5.7
         ]
       },
       {
@@ -337,7 +337,7 @@
           9,
           0,
           2.5,
-          8.1
+          7.4
         ]
       },
       {
@@ -378,34 +378,34 @@
           2.6,
           0,
           3,
-          1.7
+          0
         ]
       }
     ],
     "rising": [
       {
+        "word": "달러",
+        "change": 150
+      },
+      {
+        "word": "돌파",
+        "change": 1175
+      },
+      {
         "word": "하락",
-        "change": 651
+        "change": 646
       },
       {
         "word": "급락",
         "change": null
       },
       {
-        "word": "달러",
-        "change": 134
-      },
-      {
-        "word": "돌파",
-        "change": 1039
+        "word": "역대",
+        "change": 231
       },
       {
         "word": "마감",
         "change": null
-      },
-      {
-        "word": "역대",
-        "change": 218
       }
     ],
     "falling": [
@@ -418,21 +418,17 @@
         "change": -92
       },
       {
-        "word": "한국",
-        "change": -43
-      },
-      {
         "word": "시장",
         "change": -52
       }
     ]
   },
   "stats": {
-    "articles": 6071
+    "articles": 6072
   },
   "ai": false,
   "headline": "최근 3년 경제: 「삼성전자, 2025년 3분기 잠정실적 발표 – 삼성전자 뉴스룸」",
-  "overview": "2023.12부터 2026.11까지 36개월치 경제 기사 6,071건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「삼성전자, 2025년 3분기 잠정실적 발표 – 삼성전자 뉴스룸」(7개월), 「한은, 기준금리 연 3%로 인상...2회 연속 인상」(6개월), 「2024년 물류기업 경영실적 분석」(5개월)입니다. 기간 후반으로 갈수록 하락, 급락, 달러, 돌파 언급은 늘고, 인하, 일본, 한국 언급은 줄었습니다.",
+  "overview": "2023.12부터 2026.11까지 36개월치 경제 기사 6,072건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「삼성전자, 2025년 3분기 잠정실적 발표 – 삼성전자 뉴스룸」(7개월), 「한은, 기준금리 연 3%로 인상...2회 연속 인상」(6개월), 「2024년 물류기업 경영실적 분석」(5개월)입니다. 기간 후반으로 갈수록 달러, 돌파, 하락, 급락 언급은 늘고, 인하, 일본, 시장 언급은 줄었습니다.",
   "keyPoints": [],
   "issues": [
     {
@@ -509,13 +505,9 @@
       "title": "한은, 기준금리 연 3%로 인상...2회 연속 인상",
       "span": "2024.10~2026.11",
       "monthCount": 6,
-      "articleCount": 35,
+      "articleCount": 32,
       "summary": "",
       "headlines": [
-        {
-          "title": "한은, 기준금리 3.25%로 인상…내년 성장률 4.1% 전망",
-          "source": "2026.11"
-        },
         {
           "title": "한은, 기준금리 연 3.25%로 0.25%p 인상",
           "source": "2026.11"
@@ -527,21 +519,18 @@
         {
           "title": "한국은행 기준금리 2회 연속 인상‥연 3.0%",
           "source": "2026.08"
+        },
+        {
+          "title": "한은, 기준금리 2.75%로 0.25%p 인상",
+          "source": "2026.07"
         }
       ],
       "articles": [
         {
-          "title": "한은, 기준금리 3.25%로 인상…내년 韓성장률 '4.1%' 파격 전망 - 머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBMZ2p6M1Z3UG8zZUdySkhLS3MwVHZRYXQ3RWxlVXk1dGE2X3RoUzZ2aTI2Q3lvQmgxSVFEb3lvS1prdDdFSVMxOC1uNFRwOWp0ekhwQWk3VTgtQ0Q5cml0dWlMUjJEazVDTF9R0gFwQVVfeXFMUHRwWlc4cHRISExFLVlYdlMwd21rTmxYZGQwblRWWE40VUpGZ1N3ZjJUb1BPZ0FVbVhBUjdrSU1SdFJzSG1GVDRyS2RoN2lKZzgwT3hEb2x0cjRyNnRMUHZLZmVzOS1SQjhTODdtU19vMQ?oc=5",
-          "source": "머니투데이",
-          "publishedAt": "2026-11-26T19:00:00.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "기준금리 연 3.25%로 인상...내년 초도 금리 오를까?",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wc1ZVSEhCcWZTTmplb0lNUGppWGd3NlQyRFVwNFpSTGNfZ1dHbXEyWXpVM1hLN0dpQjlCTHd0bk1DYjNZbWQ3RXM1d0N6SkQtQ0RWa043SGVNXy1kOUN6OTNHeExUejhkazJUMkJrT0doMzhNNlBxYmlwbkJsZ0U?oc=5",
-          "source": "YTN 사이언스",
-          "publishedAt": "2026-11-27T02:01:52.000Z",
+          "title": "한국은행, 기준금리 0.25%p 인상…내년 성장률 전망 4.1%",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1jb2stWFZ5YW1qY3czLTA0aGRON0NvM2ZxRzdvVHVHdl85Z3lmNlZuZGxENzgxM2NodXZULUxIMVFNTUpLa2pYd2JvYTl4cFlma2dJQWRtVHMtNVJBSENKSG85MmNMLVJxeHdUOWZn?oc=5",
+          "source": "국제뉴스",
+          "publishedAt": "2026-11-28T04:02:13.000Z",
           "kind": "news"
         },
         {
@@ -570,6 +559,13 @@
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12Y01xa09oZXc1YjlJX3FFcDdhclhjb18xdzV0enhnVm5tWlgzMGdUSzU4UFU3OVRjUVhxRk1xRlNEMTFhUHZrOUlHVTRUWngxQWtUNTZhWUZldw?oc=5",
           "source": "네이버페이 머니스토리",
           "publishedAt": "2026-02-26T08:00:00.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "경기부터 살린다…한은 기준금리 0.25%p 깜짝 연속 인하(종합2보)",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZeDB0VFMxNnBLWXY3cWpHN3NBWDg3OXJ2MGUxU0ZETmhfbmZyb1VrRDBzTlY2QWdmM2dhbUpzVnRPd19nLVlGT1luTWoyRUdDTW55WTM1dW5XS2fSAWBBVV95cUxNTHBDZEppVzduZkdSemlzOGYyZnBjNDh6STBOaEkzajluQWFqb01WS2ZHSmRCdERtR01JN2hPOElhRXQ4TUdwVkoyTEZwajU4UnJ1ZnBjRWZoZkxBYXdnajg?oc=5",
+          "source": "연합뉴스",
+          "publishedAt": "2024-11-28T08:00:00.000Z",
           "kind": "news"
         }
       ],

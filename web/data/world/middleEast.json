@@ -2,14 +2,14 @@
   "region": "middleEast",
   "label": "중동",
   "range": {
-    "from": "2026-11-22",
-    "to": "2026-11-28"
+    "from": "2026-11-23",
+    "to": "2026-11-29"
   },
-  "updatedAt": "2026-11-27T21:19:12.980Z",
+  "updatedAt": "2026-11-28T21:10:28.205Z",
   "ai": false,
-  "overview": "최근 1주 중동 관련 국내 언론 기사 261건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 전쟁·안보 분야의 「조현, 이란 외교장관과 통화 “청해부대, 전쟁 불개입”」(기사 5건)입니다.",
+  "overview": "최근 1주 중동 관련 국내 언론 기사 216건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 전쟁·안보 분야의 「트럼프 \"이란 전쟁, 내가 원할 때 언제든 끝낼 것\"」(기사 5건)입니다.",
   "stats": {
-    "articles": 261
+    "articles": 216
   },
   "themes": {
     "economy": {
@@ -17,250 +17,67 @@
       "summary": "",
       "keywords": [
         {
-          "word": "봉쇄",
-          "count": 9
-        },
-        {
-          "word": "전쟁",
-          "count": 7
-        },
-        {
-          "word": "공격",
-          "count": 7
-        },
-        {
-          "word": "호르무즈",
-          "count": 7
-        },
-        {
           "word": "후티",
           "count": 6
         },
         {
-          "word": "제재",
+          "word": "트럼프",
           "count": 6
         },
         {
-          "word": "피격",
-          "count": 6
+          "word": "전쟁",
+          "count": 4
+        },
+        {
+          "word": "공격",
+          "count": 4
+        },
+        {
+          "word": "폭등",
+          "count": 4
         },
         {
           "word": "수출",
-          "count": 5
+          "count": 3
+        },
+        {
+          "word": "원할",
+          "count": 3
+        },
+        {
+          "word": "봉쇄",
+          "count": 3
         }
       ],
       "items": [
         {
-          "title": "이란 \"美 봉쇄는 군사 침략…공격시 혁명수비대가 답할 것\" |",
+          "title": "트럼프 \"내가 원할 때 언제든 전쟁 끝낼 것\"…이란 압박",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "이란 \"미국의 봉쇄는 군사 침략…공격 시 혁명수비대가 답할 것\"",
-              "source": "SBS 뉴스"
-            },
-            {
-              "title": "이란 \"美 봉쇄는 군사 침략…공격시 혁명수비대가 답할 것\"",
-              "source": "연합뉴스"
-            },
-            {
-              "title": "이란 ＂美 봉쇄는 군사 침략…공격시 혁명수비대가 답할 것＂",
-              "source": "한국경제TV"
+              "title": "트럼프 “이란전 승리 눈앞…내가 원할 때 언제든”",
+              "source": "매일경제"
             }
           ],
-          "span": "11.23~11.25",
-          "days": 2,
-          "hasPress": false,
-          "sourceCount": 4,
-          "articleCount": 4,
-          "articles": [
-            {
-              "title": "이란 \"美 봉쇄는 군사 침략…공격시 혁명수비대가 답할 것\" |",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9oY2Nuc3BzZDdaOFI1cFN6SWdZS0VYTUM0d1NXWVpINm5VUGhOOEJjS2tYS2h3MEd1Z3JlVjF3Mnd6bi1rSnEyNzBLa1NGUllTam5PQ21VWE94U3dqUklkWkpkYnBLYjQ?oc=5",
-              "source": "국민기자뉴스",
-              "publishedAt": "2026-11-25T03:02:56.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "이란 \"미국의 봉쇄는 군사 침략…공격 시 혁명수비대가 답할 것\"",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15b2h0UnZVMm5EU1NIaElkWjJyR0dzcEhXYTR1UHdXbDZERk1lTTVxTXN6emtneS1HeC1GU0s4a2dibHRSemx3NER3NG5ham1SNDJzN2FTTkMySjV1SFRwS2Q1VVZPWkVjamc?oc=5",
-              "source": "SBS 뉴스",
-              "publishedAt": "2026-11-23T09:34:44.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "이란 \"美 봉쇄는 군사 침략…공격시 혁명수비대가 답할 것\"",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5wZDF6UjdwMjU3UE1mdTdIaUtjSXJ2aF9iOXBzNHlvRDNTZE1zMnNUU0FxdFVWekhqRnZEbENsaU9FcXViajl4UG1MUE5Qb0t0akpaRnc4OVJ0cTlQelQ3V9IBYEFVX3lxTE5wZDF6UjdwMjU3UE1mdTdIaUtjSXJ2aF9iOXBzNHlvRDNTZE1zMnNUU0FxdFVWekhqRnZEbENsaU9FcXViajl4UG1MUE5Qb0t0akpaRnc4OVJ0cTlQelQ3Vw?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-11-23T09:11:37.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "이란 ＂美 봉쇄는 군사 침략…공격시 혁명수비대가 답할 것＂",
-              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYU1YX0xJUlVvMmNnemdBRTF3QTRGNi1rNmMwWFUzWjhsYzY5cjVzdjB1WEs3eHNRa3ctYkItMURTU2xyVHhuTThKS1FjYkxxRVR1RTZ6Rk9Hbmk2aDVWLVhMblFTMHB1WDg1UC1PekVjN1kzNDZLNlExWU03MTcxMA?oc=5",
-              "source": "한국경제TV",
-              "publishedAt": "2026-11-23T09:11:00.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "\"이란, 호르무즈 안전통항 대가로 암호화폐 '위장 보험료' 징수\"",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "\"이란, 호르무즈 북부서 암호화폐·위안화로 보험료 징수\"",
-              "source": "뉴스1"
-            },
-            {
-              "title": "\"이란, 호르무즈 통행료 징수 중…암호화폐로 '위장 보험료' 받아\"",
-              "source": "mnews.sbs.co.kr"
-            }
-          ],
-          "span": "11.25",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
-          "articles": [
-            {
-              "title": "\"이란, 호르무즈 북부서 암호화폐·위안화로 보험료 징수\"",
-              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1qbmtOTGpnN241Tl9rTUd4bW5xSi1ZRkxfQ2RiZy1ZWDZhNUdPMS1lbFYyMnVCSGI2RlIzeUJ3a2Zfb1RjZzdvSkJid0JlVl9Wd2lCVGVmNV9Ic1lGQXRHT0dn?oc=5",
-              "source": "뉴스1",
-              "publishedAt": "2026-11-25T12:36:35.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "\"이란, 호르무즈 통행료 징수 중…암호화폐로 '위장 보험료' 받아\"",
-              "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVVFfRlh4UEtoU3NwRTE3Zm9GVlo2ejZUZnN6UnNjV2czVnh3bm90RV9pbkJqUERhTVpZQUdqQ0VvbU5fTEZYMlJITVRTQWNUV2hjdFlQR0VsS0JXai1OVkRKYm9SM2p6bUdtdHJRRkRiNnZlWm9kakp2UU9TcEdCX0FYN0VxWmJsbGZoaTBR?oc=5",
-              "source": "mnews.sbs.co.kr",
-              "publishedAt": "2026-11-25T10:36:06.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "\"이란, 호르무즈 안전통항 대가로 암호화폐 '위장 보험료' 징수\"",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBQbXhPTHFYQnkyUXFpRzk3RS02ZXM4a25mSVhDVFY4LUpJRWlCakdleUNreHd6RmprcnFmcENHYVhmOHRwMUlsM01BUnA3MG15azdxMTFydDh3c1FHNWN0btIBYEFVX3lxTFBQbXhPTHFYQnkyUXFpRzk3RS02ZXM4a25mSVhDVFY4LUpJRWlCakdleUNreHd6RmprcnFmcENHYVhmOHRwMUlsM01BUnA3MG15azdxMTFydDh3c1FHNWN0bg?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-11-25T10:13:48.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "사우디 수도 최고층 빌딩, 경보도 없이 또 피격…11명 부상(종합)",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "사우디 금융지구 최고층 빌딩, 경보도 없이 또 피격…11명 부상",
-              "source": "헤럴드경제"
-            },
-            {
-              "title": "사우디 수도 최고층 빌딩, 일주일 만에 또 발사체에 피격",
-              "source": "SBS 뉴스"
-            }
-          ],
-          "span": "11.24~11.25",
-          "days": 2,
-          "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
-          "articles": [
-            {
-              "title": "사우디 금융지구 최고층 빌딩, 경보도 없이 또 피격…11명 부상",
-              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1zazVvd2JNei1lVUN4WlJ0WDU4bjdFMl9KX09GdldmU1FRTktjcy1xcDhBdktlb29hdDB1c21ZSE05MVdtY2ZQYWdmRmFQajNQYmhhM2xB?oc=5",
-              "source": "헤럴드경제",
-              "publishedAt": "2026-11-25T05:43:12.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "사우디 수도 최고층 빌딩, 경보도 없이 또 피격…11명 부상(종합)",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5aWmRod2NUTHhxY0hCaE1BYjNaMVJPcm9SSnFSc3FCY2pLUU4zblc3WjlnRmIxRWVjd3hlMmhSb1JzR28td29wUHVzVUFCdHJlZ25EancyUWlBbDh6YTd5VNIBYEFVX3lxTE5aWmRod2NUTHhxY0hCaE1BYjNaMVJPcm9SSnFSc3FCY2pLUU4zblc3WjlnRmIxRWVjd3hlMmhSb1JzR28td29wUHVzVUFCdHJlZ25EancyUWlBbDh6YTd5VA?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-11-24T16:00:54.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "사우디 수도 최고층 빌딩, 일주일 만에 또 발사체에 피격",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8td0J3c2hDSFlCSUJjenVnS3VleDc0NW5FdkhDeTk0ZEVqUkhEenROZ0xoVml2YUllaVNFeXM3N1FXWWdsUENVUVhlSnNvcDhnek9lV3hVczI2MWpTbjR3Q1VtR0pDTTNLMEE?oc=5",
-              "source": "SBS 뉴스",
-              "publishedAt": "2026-11-24T14:49:32.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "\"마지막 돈줄 옥죈다\"…美, 이란 그림자 금융 30곳 신규 제재",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "“뱀 머리 묻을 것“…美, 이란 ’그림자 금융망’ 30곳 제재",
-              "source": "연합뉴스TV"
-            },
-            {
-              "title": "美, 이란 '그림자 금융망' 제재…\"마지막 생명줄 끊겠다\"",
-              "source": "연합뉴스"
-            }
-          ],
-          "span": "11.24",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
-          "articles": [
-            {
-              "title": "“뱀 머리 묻을 것“…美, 이란 ’그림자 금융망’ 30곳 제재",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BYTQxbW9qQXktOHVsR3JIbFVUMFVmbTRTMEtQZDU3RTh3LVRTRF90TDBzNWJhZ3VKREdkY0lzdFVWMFVFYzk2ODdsSjFsMThsaThqdGtuckliX0NBZmRkemlCZDZHSG8?oc=5",
-              "source": "연합뉴스TV",
-              "publishedAt": "2026-11-24T06:54:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "美, 이란 '그림자 금융망' 제재…\"마지막 생명줄 끊겠다\"",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1jSnRuak1qUmJVOHFpNnJoM1pUaVdDYlY4YjBvdHBLNy1QMENzZDZqY2xJcGNqZzQxYl9kakVZbW5LeTI5WU9HNEtmOVRJeGY3bWFHZ2JMOFBUVHpPWk01UdIBYEFVX3lxTE1jSnRuak1qUmJVOHFpNnJoM1pUaVdDYlY4YjBvdHBLNy1QMENzZDZqY2xJcGNqZzQxYl9kakVZbW5LeTI5WU9HNEtmOVRJeGY3bWFHZ2JMOFBUVHpPWk01UQ?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-11-24T06:23:21.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "\"마지막 돈줄 옥죈다\"…美, 이란 그림자 금융 30곳 신규 제재",
-              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBwSF95N2dsS05RUkVCcnlrZEl6STktbHhRV3JyWFVob3B1Y2RUY2l2aTdvOWRlbXVIWENqSUtrc3dzQmhUOXdRS2Mza25ydDVmM293eE9IVTNRMEZ6TzRVdTZ6M0o4aEJxT29qM0pzVzBnNWdGS0ZZQ9IBeEFVX3lxTFBwSF95N2dsS05RUkVCcnlrZEl6STktbHhRV3JyWFVob3B1Y2RUY2l2aTdvOWRlbXVIWENqSUtrc3dzQmhUOXdRS2Mza25ydDVmM293eE9IVTNRMEZ6TzRVdTZ6M0o4aEJxT29qM0pzVzBnNWdGS0ZZQw?oc=5",
-              "source": "뉴시스",
-              "publishedAt": "2026-11-23T21:12:21.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "이란, 전쟁 장기화 속 물가 89% 급등…\"물가 억제 총력\"",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "전쟁 장기화 속 이란 물가 89% 급등…\"물가 억제 총력\"",
-              "source": "연합뉴스"
-            }
-          ],
-          "span": "11.25",
+          "span": "11.28",
           "days": 1,
           "hasPress": false,
           "sourceCount": 2,
           "articleCount": 2,
           "articles": [
             {
-              "title": "이란, 전쟁 장기화 속 물가 89% 급등…\"물가 억제 총력\"",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFByaTVZa3Bna3RQQnBTVEJoaXg5aGdSaE9yX3gxbDJwUy14UXhhaS1oRU1OWlBrd3EtaFM2LU9fb1pEV0JUM01wbWdlWE5XS0t1MmY4c3BMaHVxeDBSVkdIclBRRjB6MTJjR0E?oc=5",
-              "source": "SBS 뉴스",
-              "publishedAt": "2026-11-25T09:21:36.000Z",
+              "title": "트럼프 \"내가 원할 때 언제든 전쟁 끝낼 것\"…이란 압박",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrLXNrMXBzYVFYaW5ZWjBBc2Y3UlJTazdlSDhXUUtlTlZiNEFnbGxLVHgyUkkxRVh6WWh3WElmMUlhVlh4R19NQWVoRThTcjFRODlLLTNwWWdWZw?oc=5",
+              "source": "한국경제",
+              "publishedAt": "2026-11-27T22:33:36.000Z",
               "kind": "news"
             },
             {
-              "title": "전쟁 장기화 속 이란 물가 89% 급등…\"물가 억제 총력\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93bmlFTS1HUnJBdEhaTDNVUE9jT1l1VHFITEY0aDdIRHVsOGpqSUREaXJMN3hWLXVuRmNLOWE4VVVWSVVJUWExRE9GWjF3bDlfWkhOWC04U3JGdUHSAWBBVV95cUxQU01ublpONWtHVnRPalZmaC1RSG9VRnNwSkNLMDJCNXdzZVlpRE1Va01LZ0ZUdGw0ekV2bWp4Z0FSZ1N2cFNuZUxHc0FmSU9uOExoeWVFaXcxS1M5MnhMck0?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-11-25T09:10:47.000Z",
+              "title": "트럼프 “이란전 승리 눈앞…내가 원할 때 언제든”",
+              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB3RW9lT2ZkZE5McWhFVlAyLXNrV2ZwYkVkOUtqZTdFZXhsMHNXQXk2OGRRRmdwYnZtRDJRM0gwLUN4RzRGT2t5ODJ0eDBGYkota3c?oc=5",
+              "source": "매일경제",
+              "publishedAt": "2026-11-27T21:31:48.000Z",
               "kind": "news"
             }
           ]
@@ -296,6 +113,107 @@
               "kind": "news"
             }
           ]
+        },
+        {
+          "title": "사볼라그룹 사우디 증시서 2.63% 하락 마감 : 기업주식정보",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "11.26~11.28",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "사볼라그룹 사우디 증시서 2.63% 하락 마감 : 기업주식정보",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1xZ1VpTFFkTFgwYWFESEhtRHZ6eGs5ZjZwcG5lNHFBc0E3T2dXNE9la1JscWltMEUyZE84UHRYLXJZblNhSl9zYVBpYw?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-11-28T04:06:05.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "알마라이 사우디 증시서 2.70% 하락 41.04리얄 마감 : 기업주식정보",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1sRWRTU2NrTFFNUW81bFVULWM0WVFjck54eVpLUkZtVXhiNXhPVkFnNnFLaDZMSnJvV2FiNmMzVG5xU2pZVzJIOWxXSQ?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-11-28T03:59:05.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "사볼라그룹 사우디 증시서 2.98% 하락 마감 : 기업주식정보",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5TSGxqbXNwdkxmeEc5aHQ2VmtsUy1aMURVOG9GSjFqWXRMQk9ZTlhyaUFEOTFyNzN6ck9uaDR0NFp2cEYzT1BPWi1tZw?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-11-26T03:53:06.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "사우디, 무역흑자 74.5% 급증…석유 수출 증",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "11.26~11.27",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "사우디, 무역흑자 74.5% 급증…석유 수출 증",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1sd2QzMzc5S0pMaWtwaWpTc2xuYjFXUHlKUUlNX0RYVXNtVWxqcWR6Mm9YTjhXZXNickh2MUpwYVp1alJyLVNQU2l6a3h0RUtLaGRibGcyamhoc2xsUFZBbDBuY1JLa2xh?oc=5",
+              "source": "국제통상신문",
+              "publishedAt": "2026-11-26T21:01:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "사우디 무역흑자 74.5% 급증…석유 수출 늘고 비석유는 5개월째 감소",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pRDJtSm9BVWRhSXdDVmV0Ni1lWFR2M3lpNi1zNWZXN0lyZGpvMWZIdUZ2NmVhN3RCWHhPN3dGaU5uNDdZOFI2cUNUSmdWOExYRzMtaVVKUngxaldRQXJZVmxvaWVXOEE4?oc=5",
+              "source": "국제통상신문",
+              "publishedAt": "2026-11-26T09:00:50.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "이란 통화 가치, 끝 모르는 추락…美 달러당 300만 리알",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "11.29",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 1,
+          "articles": [
+            {
+              "title": "이란 통화 가치, 끝 모르는 추락…美 달러당 300만 리알",
+              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBtVGV2MEZlYXJuY2dSUWloQ1FOVkZRSEh3eVNkcmQ3YmkwQ2pQQnRtRVVhdEpJZ2NodlFVTl9QU2o1SWU0NmRaajVUOEltZ2laVTIwSC1yS2hCcV8wcDJfU3Nn?oc=5",
+              "source": "뉴스1",
+              "publishedAt": "2026-11-28T20:17:48.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "추락하는 이란 리알화…사상 최저치 또 갈아치워",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "11.29",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 1,
+          "articles": [
+            {
+              "title": "추락하는 이란 리알화…사상 최저치 또 갈아치워",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yTFpSWFQzLU55ZzNIOGhzQWczd0tFT2l4MnJxVm1FRllSWG1FNU1LZFlSRk83RExKRmx1T0V3OXhZOE0zWmxETFVER1Z5Z0VSLUFOU0hTUFBHQUXSAWBBVV95cUxOQnJOc1NBNmllclZnRG50eGZEeko0VkZ1VWlDUExFeDBiUS1LS2dhMmx6dzYyZGsyY29WV3hhbjB5LWZXZkNyVDFMalAwc3pIVkVrbldPYmI5aXhtX3EzZmo?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-11-28T17:33:55.000Z",
+              "kind": "news"
+            }
+          ]
         }
       ]
     },
@@ -304,15 +222,11 @@
       "summary": "",
       "keywords": [
         {
-          "word": "사망",
-          "count": 13
-        },
-        {
-          "word": "공격",
-          "count": 11
-        },
-        {
           "word": "트럼프",
+          "count": 15
+        },
+        {
+          "word": "사망",
           "count": 10
         },
         {
@@ -320,123 +234,84 @@
           "count": 8
         },
         {
-          "word": "하마스",
+          "word": "이란전쟁",
           "count": 7
         },
         {
-          "word": "중동전쟁",
+          "word": "공격",
           "count": 7
+        },
+        {
+          "word": "원할",
+          "count": 6
         },
         {
           "word": "청해부대",
-          "count": 7
+          "count": 6
         },
         {
-          "word": "유럽",
+          "word": "급등",
           "count": 6
         }
       ],
       "items": [
         {
-          "title": "조현, 이란 외교장관과 통화 “청해부대, 전쟁 불개입”",
+          "title": "트럼프 \"이란 전쟁, 내가 원할 때 언제든 끝낼 것\"",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "韓-이란 외교장관 통화…청해부대 관련 '전쟁 불개입' 원칙 설명",
-              "source": "아시아경제"
+              "title": "트럼프 “이란전쟁, 내가 원할 때 끝낸다”…협상 압박 속 추가공격 경고",
+              "source": "https://www.sisaworld.kr/"
             },
             {
-              "title": "조현, 이란에 청해부대 전쟁불개입 설명..아락치 외교장관과 통화",
-              "source": "파이낸셜뉴스"
+              "title": "트럼프 \"내가 원할 때 언제든 전쟁 끝낼 것\"…이란 압박",
+              "source": "한국경제"
             },
             {
-              "title": "조현, 이란 외교장관에 청해부대 확대 설명…'전쟁 불개입' 강조",
-              "source": "뉴스1"
+              "title": "트럼프 \"이란전, 내가 원할 때 언제든 승리\"",
+              "source": "뉴스핌"
             }
           ],
-          "span": "11.25~11.26",
+          "span": "11.27~11.28",
           "days": 2,
           "hasPress": false,
           "sourceCount": 5,
           "articleCount": 5,
           "articles": [
             {
-              "title": "조현, 이란 외교장관과 통화 “청해부대, 전쟁 불개입”",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9sVTJwYUZvZG5xNy1zclh5R0lmV1RaMjMtSU5femRvYVZMb1N4ZEF3U0J6YmdTSDVwQ0xKY2RCNjVFaWFrOEJyR3RnbVZ5R1FpckJfa25icXBIbnVYbXBid2cxNVdXNmhqeHVFY1NmXzVxQTJY?oc=5",
-              "source": "한겨레",
-              "publishedAt": "2026-11-26T10:45:00.000Z",
+              "title": "트럼프 “이란전쟁, 내가 원할 때 끝낸다”…협상 압박 속 추가공격 경고",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1lTWJJZmlmVE16bDl6Tm1zbGlLakxVWDRZQ09nelliQ2lwSm8tUXBjZ1BIY0Z1OGpMNXg1V1B1eHo0dWZidDR4WlVUb2swcWZIRHphQk5Md0txSW5jYmxZdXJFQzhtMEFnSXc?oc=5",
+              "source": "https://www.sisaworld.kr/",
+              "publishedAt": "2026-11-28T03:56:08.000Z",
               "kind": "news"
             },
             {
-              "title": "韓-이란 외교장관 통화…청해부대 관련 '전쟁 불개입' 원칙 설명",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Eb0V6THBjSWtLVTEycGM3ZGhFYWJhVFFUcUdRNlZnYVBFZlhMU256bloyemVraVJjcERFQnVPTXozMjVnTUdCRldsS0dUd3pma3RYbVVyampCNnd4emRFXw?oc=5",
-              "source": "아시아경제",
-              "publishedAt": "2026-11-26T08:18:56.000Z",
+              "title": "트럼프 \"이란 전쟁, 내가 원할 때 언제든 끝낼 것\"",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4xSllQaC1CcmhjcjNITW5KbUVWYU02VmpEeU5ub3p3b2NsM1JCX0lJQmlzNnAzY0dneHEzUmJvU1lBV0pqU0dCYzU2bTdfNThjeDRqMlYyQ3duelVsa0RTQ19SMTd1ak11eXp30gFvQVVfeXFMTVJST2xfUmhuSTZCR0kyV3B1U09EQnJJTVplcDFuQ1QxYnpjeXFRMmRFTmZsY0VIZ0stRWpFbkhfdWNCZlY4YTQxVlVEblViNzRvWGdWV0o5dHhfTUZCX25BMlBxWVVOUDlGTkc5UUVF?oc=5",
+              "source": "펜앤마이크",
+              "publishedAt": "2026-11-28T00:53:31.000Z",
               "kind": "news"
             },
             {
-              "title": "조현, 이란에 청해부대 전쟁불개입 설명..아락치 외교장관과 통화",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BVXluVGhZVGx0Yk1haUtZbHFWdlU2NGZjSlFwc3lES3N6NGJDeEJONmFIcHVhN3BTdjhTWTJESkJueFhCckRiUzlnTWozYklRb0VlRVR2WDVnQQ?oc=5",
-              "source": "파이낸셜뉴스",
-              "publishedAt": "2026-11-26T07:41:08.000Z",
+              "title": "트럼프 \"내가 원할 때 언제든 전쟁 끝낼 것\"…이란 압박",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrLXNrMXBzYVFYaW5ZWjBBc2Y3UlJTazdlSDhXUUtlTlZiNEFnbGxLVHgyUkkxRVh6WWh3WElmMUlhVlh4R19NQWVoRThTcjFRODlLLTNwWWdWZw?oc=5",
+              "source": "한국경제",
+              "publishedAt": "2026-11-27T22:33:36.000Z",
               "kind": "news"
             },
             {
-              "title": "조현, 이란 외교장관에 청해부대 확대 설명…'전쟁 불개입' 강조",
-              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1VdGVPVFp3bTNmbXRWWmJLSjBLalFVTGpqTTJEdnRGOFFVSTFnRWw0d19Ta0hyZEEyQ3U4a0Q0VjR3S1RVOTdPd1RnbU8tUTdGalB5YTdWNkJUWkVtbVNOOTNB?oc=5",
-              "source": "뉴스1",
-              "publishedAt": "2026-11-26T07:21:27.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "청해부대 ‘미·이란 전쟁 불개입 원칙’ 명시",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNeklvR2xrSkJRcW42MGUybkVEc1lrWkRWbzhocE80cE9VQ21nMDdaWkJRLVprTDlTZTZrYU5aUFhSUlVUaWhjNG01MURubV9iSFp2dFd6LVJyQdIBX0FVX3lxTE45ZTJxdmlucHJQd1A4YzByRmRFUjlOMDhXZFByalk4cmd6RVNGU2xObnBjWkc4QnhSaGZGcjVyV0NPT2NiLWRqMlV0X1Rrc0NzYzFmTkpILTRXX3RzdXJB?oc=5",
-              "source": "경향신문",
-              "publishedAt": "2026-11-25T12:00:00.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "\"쿠웨이트서 이란 드론 공격으로 이탈리아인 2명 사망\"",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "쿠웨이트 드론 공격에 이탈리아인 2명 사망…이란 \"전쟁 각본\" 부인",
-              "source": "매일신문"
-            },
-            {
-              "title": "쿠웨이트서 이탈리아인 2명 사망…쿠웨이트 \"이란 공격 여파\", 이란은 부인",
-              "source": "뉴스핌"
-            }
-          ],
-          "span": "11.27",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
-          "articles": [
-            {
-              "title": "쿠웨이트 드론 공격에 이탈리아인 2명 사망…이란 \"전쟁 각본\" 부인",
-              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wZWdCM241YTJXalZnckxIZXl2SnZHREdKXzdWTDdpMjZqQU9RTHpVMUVKT0hhMVN3MHhCY3JSRERNSEFSUTNyeDRRM3JjSFJ2MjJEbkhla3B6VlZkek9IY2ZR?oc=5",
-              "source": "매일신문",
-              "publishedAt": "2026-11-27T08:16:41.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "쿠웨이트서 이탈리아인 2명 사망…쿠웨이트 \"이란 공격 여파\", 이란은 부인",
-              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Ya1BxNUFSQUlJVjRTWkEwMjN0bi15bVpjNlphbGMzaGM0ZXVSTWtXLVVzQUhMNlNOMUZVZ2lSU3F6MFpadkFjVVNQRUZyMl9mMGxsbl94U2IzOERK?oc=5",
+              "title": "트럼프 \"이란전, 내가 원할 때 언제든 승리\"",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1DWmdsRlRiOTVLcjdDdnFrYjRrRDVRX0tVX01TTmlzbEtfMWtYZm55THdyYnBHUlhOZXBhUmJ3aDlGZjdqalVsaTJKMGQ3ZkYxN0lGWlVnME9HUFU1?oc=5",
               "source": "뉴스핌",
-              "publishedAt": "2026-11-27T03:55:00.000Z",
+              "publishedAt": "2026-11-27T21:19:00.000Z",
               "kind": "news"
             },
             {
-              "title": "\"쿠웨이트서 이란 드론 공격으로 이탈리아인 2명 사망\"",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA4RnRHdk1uWkxRQmlSSnNwZzVfMDBqa0FtWFYxYlhHUEJMQTlvM1JkTC1valhpQlRrcEVYNXExZnBtQmtJUmhKTVFfbHdhRll1elJyMHg3dXNOMTE1NHhselk4dWNKTGtSSnc?oc=5",
-              "source": "SBS 뉴스",
-              "publishedAt": "2026-11-26T15:43:51.000Z",
+              "title": "트럼프 \"이란과 전쟁 승리 목전…내가 원할 때 승리할 것\"",
+              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1jUzJrc0I4LWU0eXNDcHUwV3FhVlVsQXNLeFJzbEpLOHhPMER2QTA1SElkTnV6UUFNbzgzLWxIQkhaVklNTmRIZFU5YzBQNWh2YVBncUpPNTQ?oc=5",
+              "source": "뉴스1",
+              "publishedAt": "2026-11-27T01:34:14.000Z",
               "kind": "news"
             }
           ]
@@ -477,7 +352,7 @@
             },
             {
               "title": "유럽 항공업계 줄파산…전쟁 탓 연료비 급등에 직격탄",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsUzAwNFBtb1I4M0ZzalZaRDBoQms0Vjl4eU9fMkl4TVl0RTNnWWNwcmtOaHU3cnQyUGhEZ1k2U1JfM1JpS0NxSTFzWndCd3dzVHAyODRqNDhNWGvSAWBBVV95cUxOU3RjNTFkV08tYmYtc05Kb0JpMHRoLXRYdFZOQ3lsWTZSY2Z6Y203WVZSS3ZLMW1vYkZBV0pGaFphSnQwUzc2VDdEOW4tZkxPZVdDMzFCZ25zMVVza3V5QnE?oc=5",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5TdGM1MWRXTy1iZi1zTkpvQmkwdGgtdFh0Vk5DeWxZNlJjZnpjbTdZVlJLdksxbW9iRkFXSkZoWmFKdDBTNzZUN0Q5bi1mTE9lV0MzMUJnbnMxVXNrdXlCcdIBYEFVX3lxTE5TdGM1MWRXTy1iZi1zTkpvQmkwdGgtdFh0Vk5DeWxZNlJjZnpjbTdZVlJLdksxbW9iRkFXSkZoWmFKdDBTNzZUN0Q5bi1mTE9lV0MzMUJnbnMxVXNrdXlCcQ?oc=5",
               "source": "연합뉴스",
               "publishedAt": "2026-11-27T06:18:21.000Z",
               "kind": "news"
@@ -485,119 +360,140 @@
           ]
         },
         {
-          "title": "하마스 고위 보안 관리, 이스라엘 가자지구 공습으로 사망",
+          "title": "조현, 이란 외교장관과 통화 “청해부대, 전쟁 불개입”",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "이스라엘, 가자지구 아파트 공습…하마스 고위 보안 간부 일가족 사망",
+              "title": "조현, 이란 외교장관에 청해부대 확대 설명…'전쟁 불개입' 강조",
               "source": "뉴스1"
             },
             {
-              "title": "이스라엘, 가자지구 공습해 하마스 고위 보안관리 사살",
-              "source": "연합뉴스"
+              "title": "청해부대 ‘미·이란 전쟁 불개입 원칙’ 명시",
+              "source": "경향신문"
             }
           ],
-          "span": "11.24~11.25",
+          "span": "11.25~11.26",
           "days": 2,
           "hasPress": false,
           "sourceCount": 3,
           "articleCount": 3,
           "articles": [
             {
-              "title": "이스라엘, 가자지구 아파트 공습…하마스 고위 보안 간부 일가족 사망",
-              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE15WnkxeEsxR2tGUWJ2UFNXSkJPNl9pWl9VN3kyaFU2ZmdLRndMQ2VGbm1PVXBKdEE0dThkMHhCbWs0eG94dkJLR2RiaHdiYzJXdVZZRFc3bjFJeGltS3BIYjJB?oc=5",
-              "source": "뉴스1",
-              "publishedAt": "2026-11-25T12:06:55.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "하마스 고위 보안 관리, 이스라엘 가자지구 공습으로 사망",
-              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5vcHBXWHdUa2V5ejFCeG94QTc2NzE2cVp6R2EzRlh1Zk1mVjROQ2hLZDMxcDNHMWV3VmZBc2ZhU09YZ2lhWjNXT19oeGpWWGx6SzBieHBwY3VMLW5wTFZhT2JMOEk5NXVLUEZmUTY0d2Zvb0E?oc=5",
+              "title": "조현, 이란 외교장관과 통화 “청해부대, 전쟁 불개입”",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9sVTJwYUZvZG5xNy1zclh5R0lmV1RaMjMtSU5femRvYVZMb1N4ZEF3U0J6YmdTSDVwQ0xKY2RCNjVFaWFrOEJyR3RnbVZ5R1FpckJfa25icXBIbnVYbXBid2cxNVdXNmhqeHVFY1NmXzVxQTJY?oc=5",
               "source": "한겨레",
-              "publishedAt": "2026-11-24T14:14:00.000Z",
+              "publishedAt": "2026-11-26T10:45:00.000Z",
               "kind": "news"
             },
             {
-              "title": "이스라엘, 가자지구 공습해 하마스 고위 보안관리 사살",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5KUFJDNFJtdHJpUkRLLTRBcE5xNzM2Mlp3YS1KMC1Qcy1xWjNTQ0laeDBpNDdCVUZNRElwWTB2bWpEaDRJUUZJMllFU3RaVXEzX3Uxa1lPV2VFRFp2cUE2YdIBYEFVX3lxTE5KUFJDNFJtdHJpUkRLLTRBcE5xNzM2Mlp3YS1KMC1Qcy1xWjNTQ0laeDBpNDdCVUZNRElwWTB2bWpEaDRJUUZJMllFU3RaVXEzX3Uxa1lPV2VFRFp2cUE2YQ?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-11-24T13:00:02.000Z",
+              "title": "조현, 이란 외교장관에 청해부대 확대 설명…'전쟁 불개입' 강조",
+              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1VdGVPVFp3bTNmbXRWWmJLSjBLalFVTGpqTTJEdnRGOFFVSTFnRWw0d19Ta0hyZEEyQ3U4a0Q0VjR3S1RVOTdPd1RnbU8tUTdGalB5YTdWNkJUWkVtbVNOOTNB?oc=5",
+              "source": "뉴스1",
+              "publishedAt": "2026-11-26T07:21:27.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "청해부대 ‘미·이란 전쟁 불개입 원칙’ 명시",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNeklvR2xrSkJRcW42MGUybkVEc1lrWkRWbzhocE80cE9VQ21nMDdaWkJRLVprTDlTZTZrYU5aUFhSUlVUaWhjNG01MURubV9iSFp2dFd6LVJyQdIBX0FVX3lxTE45ZTJxdmlucHJQd1A4YzByRmRFUjlOMDhXZFByalk4cmd6RVNGU2xObnBjWkc4QnhSaGZGcjVyV0NPT2NiLWRqMlV0X1Rrc0NzYzFmTkpILTRXX3RzdXJB?oc=5",
+              "source": "경향신문",
+              "publishedAt": "2026-11-25T12:00:00.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "이란, 미사일 2발 동시 발사대 첫 공개…미국에 경고",
+          "title": "이란전쟁에 연료비 급등…노르웨이 저비용항공사 파산 신청",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "이란, 미사일 2발 동시발사대 첫 공개…\"적에게 굴욕 줄 것\"",
-              "source": "한국경제"
-            },
-            {
-              "title": "이란, 미사일 2기 동시 발사 가능한 신형 발사대 공개",
-              "source": "YTN"
-            }
-          ],
-          "span": "11.23",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
-          "articles": [
-            {
-              "title": "이란, 미사일 2발 동시 발사대 첫 공개…미국에 경고",
-              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5sTkM1MHVDblNfdE0tY3BqNGhBM0pZWmY5UVNweEtGU05mOGFjTlhUM0JId0tRSmJQVWNwTHJ3Y1FfbW16VEJHa1hwSW8xQVlfNmx6N1JYeXBQX0cwY3R1RHdwdUs1V1VEU1Rr?oc=5",
-              "source": "BBS불교방송",
-              "publishedAt": "2026-11-23T02:04:13.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "이란, 미사일 2발 동시발사대 첫 공개…\"적에게 굴욕 줄 것\"",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FZkxOTGV5NlF0MmUteUVBTVA2LWFfSTU0dm4wNFNhWndOdnJZa2xvV0NHVTZka2V1N0NCanEzZV85Q280ZUNGd2ltTHdldXNlOU1ibEpWclo5UQ?oc=5",
-              "source": "한국경제",
-              "publishedAt": "2026-11-23T00:00:23.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "이란, 미사일 2기 동시 발사 가능한 신형 발사대 공개",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zb0dMekM1enExNzlLQzFwX0NuaDRzMTVXYXZ1OWNqdm9fY1l6WElGQWNfcW9jU19ZTy1iZTUxM1BhT0VUdXc4SGxHSGVqdWgyS3FtOVZReV9PNDhCSmc?oc=5",
-              "source": "YTN",
-              "publishedAt": "2026-11-22T21:27:00.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "이란 혁명수비대, 미국 해상봉쇄 돌파 결의…\"공중·해상서 행동\"",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "이란 혁명수비대, 美 해상봉쇄 돌파 결의…\"공중·해상서 행동\"",
+              "title": "노르웨이 저비용항공사, 파산 신청…이란전쟁에 날개 꺾여",
               "source": "연합뉴스"
             }
           ],
-          "span": "11.28",
+          "span": "11.27~11.28",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "이란전쟁에 연료비 급등…노르웨이 저비용항공사 파산 신청",
+              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1qanJCTVVMc0NuMXplMk9Yamw1emlVN2FBWG0yZll6eHIwYVhEeXNySTVhWVZ2TXJnNlpUYTFPUW45Q0JDaHE2Y2QtMjI1SktWcWZKb2pVUzFLcy04ak8tZmR3?oc=5",
+              "source": "미주중앙일보",
+              "publishedAt": "2026-11-27T15:28:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "노르웨이 저비용항공사, 파산 신청…이란전쟁에 날개 꺾여",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GTkRvd0lwTW1vSm5BZ3o0SlBKckF4UHp5T3B1ZWtqa1NiVUpyU3VZaGw1MmRybzBQakd0TW5WWHVreVNRSUNRbk8teVhxY0hnU25NXzBsVHlHeXPSAWBBVV95cUxNZTc0NkRzQ25CQW5RSVhXcXZ1SEoxWHNzLTZoSWFjWnZwa25wV25VSElTRzNZZGZ5U1FuNV93SWt4RXZxRGN1YldzNFlmdVJleDVQT2luV2lGbVpVS1ZNaVQ?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-11-27T14:13:06.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "쿠웨이트 드론 공격에 이탈리아인 2명 사망…이란 \"전쟁 각본\" 부인",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "쿠웨이트서 이탈리아인 2명 사망…쿠웨이트 \"이란 공격 여파\", 이란은 부인",
+              "source": "뉴스핌"
+            }
+          ],
+          "span": "11.27",
           "days": 1,
           "hasPress": false,
           "sourceCount": 2,
           "articleCount": 2,
           "articles": [
             {
-              "title": "이란 혁명수비대, 미국 해상봉쇄 돌파 결의…\"공중·해상서 행동\"",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1NNWpPUlVQN0ljUUVmVm1Tb0ZpUW0yRGdpNTFQdnIweUhReWZBQUhkb3k0VVZlNjZJd1pCeGJkRW5tNnlNdWV6U0llWEtqaDN4VG9uTU1QSV9fMlhoVHp0MTc1bUx0WGlLc0E?oc=5",
-              "source": "SBS 뉴스",
-              "publishedAt": "2026-11-27T18:34:01.000Z",
+              "title": "쿠웨이트 드론 공격에 이탈리아인 2명 사망…이란 \"전쟁 각본\" 부인",
+              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wZWdCM241YTJXalZnckxIZXl2SnZHREdKXzdWTDdpMjZqQU9RTHpVMUVKT0hhMVN3MHhCY3JSRERNSEFSUTNyeDRRM3JjSFJ2MjJEbkhla3B6VlZkek9IY2ZR?oc=5",
+              "source": "매일신문",
+              "publishedAt": "2026-11-27T08:16:41.000Z",
               "kind": "news"
             },
             {
-              "title": "이란 혁명수비대, 美 해상봉쇄 돌파 결의…\"공중·해상서 행동\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwRjZxYXNoZmJodEF1T0xCRzJZdEpXZjdqa0I3aXhHTm5LbnM0eW5VT05UTmJRQmdtb2FEcTR4cElXdEJzVWNaN3dsbFZsMnd1NXphLXBoSl9KU00?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-11-27T17:16:00.000Z",
+              "title": "쿠웨이트서 이탈리아인 2명 사망…쿠웨이트 \"이란 공격 여파\", 이란은 부인",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Ya1BxNUFSQUlJVjRTWkEwMjN0bi15bVpjNlphbGMzaGM0ZXVSTWtXLVVzQUhMNlNOMUZVZ2lSU3F6MFpadkFjVVNQRUZyMl9mMGxsbl94U2IzOERK?oc=5",
+              "source": "뉴스핌",
+              "publishedAt": "2026-11-27T03:55:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "'청해부대 임무 확대' 조현, 이란에 \"한국 전쟁 참여 의도 없다\" 전달",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "한국, 이란에 청해부대 임무 확대 설명…“전쟁 개입 없다”",
+              "source": "해사신문"
+            }
+          ],
+          "span": "11.26~11.27",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "'청해부대 임무 확대' 조현, 이란에 \"한국 전쟁 참여 의도 없다\" 전달",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8wdy1Kb1Q1aHBwTkZFRmQ5dXRZd3hpTjdHUlUwdUtid2VXMC1MZndQaTloc3B2M1U2SjFOd2htS2NQR0RvUW1ET2JycXBkd1JPYldBZ3gtY2NtWmpSaTEwZDA0MnRaTlZqWXJGa2RfZEwwSkU?oc=5",
+              "source": "한국일보",
+              "publishedAt": "2026-11-27T00:57:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "한국, 이란에 청해부대 임무 확대 설명…“전쟁 개입 없다”",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Wel9LanJXMFdPOWh6MFpLR3Y1enlHZXE2eVZTMGJDQTZnWWRHU2lOLUtzN0NoSUx3VDQ2WlJoVnl6b1V1R1gtZWRyRGViSFJxZWdmUUVNLVJDSG44dGctc3huUTBpV25uZjFz?oc=5",
+              "source": "해사신문",
+              "publishedAt": "2026-11-26T09:26:00.000Z",
               "kind": "news"
             }
           ]
@@ -610,35 +506,35 @@
       "keywords": [
         {
           "word": "없다",
-          "count": 18
+          "count": 16
+        },
+        {
+          "word": "트럼프",
+          "count": 16
         },
         {
           "word": "네타냐후",
-          "count": 14
+          "count": 13
+        },
+        {
+          "word": "아이젠코트",
+          "count": 9
         },
         {
           "word": "경제난",
           "count": 9
         },
         {
-          "word": "돈이",
+          "word": "압박",
           "count": 9
         },
         {
-          "word": "아이젠코트",
+          "word": "돈이",
           "count": 8
         },
         {
-          "word": "트럼프",
-          "count": 7
-        },
-        {
-          "word": "구성",
-          "count": 7
-        },
-        {
-          "word": "보조금",
-          "count": 6
+          "word": "전쟁",
+          "count": 8
         }
       ],
       "items": [
@@ -704,69 +600,141 @@
           ]
         },
         {
-          "title": "정부, 이란 다야니 국제투자분쟁 최종승소…7천700억 배상안한다",
+          "title": "트럼프 \"이란전, 언제든 원할때 끝내…분명히 곡괭이산 타격\"",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "정부, 이란 다야니 국제투자분쟁 승소 확정…\"7,700억 유출 차단\"",
-              "source": "연합뉴스TV"
+              "title": "트럼프 “이란戰, 언제든 원할 때 끝낼 것...네타냐후와 통화”",
+              "source": "서울경제"
             },
             {
-              "title": "韓정부, 이란 다야니에 7천700억 국제투자분쟁 최종 승소",
-              "source": "티제이비"
+              "title": "트럼프 “이란전, 언제든 원할 때 끝내…곡괭이산 타격할 것”",
+              "source": "KBS 뉴스"
             },
             {
-              "title": "정부, 이란 재벌가 상대 국제투자분쟁 승소‥7700억 지켜",
-              "source": "MBC 뉴스"
+              "title": "트럼프 \"이란전, 언제든 원할 때 끝내…분명히 핵시설 의심 장소 타격\"",
+              "source": "SBS 뉴스"
             }
           ],
-          "span": "11.26",
+          "span": "11.28",
           "days": 1,
           "hasPress": false,
           "sourceCount": 4,
-          "articleCount": 6,
+          "articleCount": 4,
           "articles": [
             {
-              "title": "정부, 이란 다야니 국제투자분쟁 승소 확정…\"7,700억 유출 차단\"",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qNktnbGxjcjBjV0RhWk1VbjF2YXV3UHF5Ry1SbjM3Y1pDeHNJNzM3YW9KS3ZLXzZyLTI4bUZVb3FicWNOaU0yTUN5RXNxNTQyZGIyc25kRkRlNHk4dEV0azNJY1ZWUWc?oc=5",
-              "source": "연합뉴스TV",
-              "publishedAt": "2026-11-26T08:56:00.000Z",
+              "title": "트럼프 “이란戰, 언제든 원할 때 끝낼 것...네타냐후와 통화”",
+              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0tR3p2UGM4WmRfa2tYZWpjMjJrLTd2bEFjY2tEcUFlV0gwVzJnRzlQdzNreFhZWUNoVGtOUzlVdjlFenRHcDdrQTZpVXloMXl5M3fSAVNBVV95cUxObU9fV1Y2cEJxT2xHb3BKalMtZjZxUHVnWGR3R21uOFFlWHhIblpiTTdoVl81ZWpWWXI3bE9xSDhOclhuLVFkLUhFNk9fMGpnN0EwTQ?oc=5",
+              "source": "서울경제",
+              "publishedAt": "2026-11-27T22:46:20.000Z",
               "kind": "news"
             },
             {
-              "title": "韓정부, 이란 다야니에 7천700억 국제투자분쟁 최종 승소",
-              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWTmM4OTNOOGdBQ2JyZmFzcFpoMUZPd2hZQXAzd0ZEa28zZ0xQMklydG1ESXFWbmwySDVuamVaOXpLQml4QkFtdVJMWG5FLXhoUlFPWk02aUw0R1Bh?oc=5",
-              "source": "티제이비",
-              "publishedAt": "2026-11-26T08:04:20.000Z",
+              "title": "트럼프 “이란전, 언제든 원할 때 끝내…곡괭이산 타격할 것”",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pRDl1MXlhUzFqZ3hIbFlUMG5TbGJ2Y3ZtMmxHR0EzSHdvY0c5X2N4Wm5YdU9NRTdvcFl1eURUUmJGT3l5ZkM5OEhUWkRlTjBmWXhlOU1oMkQtbzA?oc=5",
+              "source": "KBS 뉴스",
+              "publishedAt": "2026-11-27T21:10:00.000Z",
               "kind": "news"
             },
             {
-              "title": "정부, 이란 재벌가 상대 국제투자분쟁 승소‥7700억 지켜",
-              "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0zY3RYOFQyV2VMODlSTW80TnpraEFPemFaUThFUzRRS2h3MlZ3UUd6MkM1bU1KM0JNcTdPSVFCQlc3alFWS1hPeHNVaFVvcFJ0cG5fTm5hZHVGTkVYR0hEQ0JxSFc3MnpVQ1hoQWUzNjZQLUV2MmRv0gF3QVVfeXFMUHZVWXdJak83dFlkeWZ1X0t4WDhkMVNqa2tLV2JYVlozNHZPdTN3cG1ZRzhVc29HeW92Tlp1Q1k4VmlYVWdWZ0RsdWVpWEFXdHp6aHc0QUtWMlE0YnJKSGtEeUwwOWdMY3B5dTRFXzhrZXFkMWRfbFk?oc=5",
-              "source": "MBC 뉴스",
-              "publishedAt": "2026-11-26T07:42:06.000Z",
+              "title": "트럼프 \"이란전, 언제든 원할 때 끝내…분명히 핵시설 의심 장소 타격\"",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBjVWRCSlZBRHFkNUhBTUFSNXd2Q0NnV1gyS0lvclg0REppQ1llNmlENEJrSlRzcWxQWXFxVVV5eGpoVG1GbkFsZ2N6Rk9zMy1aUjY5NGltREtzLVpRZUlEclVuMW95d3dqRnc?oc=5",
+              "source": "SBS 뉴스",
+              "publishedAt": "2026-11-27T18:26:36.000Z",
               "kind": "news"
             },
             {
-              "title": "정부, 이란 다야니 국제투자분쟁 최종승소…7천700억 국고 지켜",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE94cnhLbmRDcEROSzJmVmdYcUJyamlodkNaaWw1OW1tVXlITkVqSzRPQTcwakRMMWpYUE5SX3RCV2wxNllOdzdYdkRZelBINm1KV0FaNV9kMXd4MjJCV3Z0UdIBYEFVX3lxTE94cnhLbmRDcEROSzJmVmdYcUJyamlodkNaaWw1OW1tVXlITkVqSzRPQTcwakRMMWpYUE5SX3RCV2wxNllOdzdYdkRZelBINm1KV0FaNV9kMXd4MjJCV3Z0UQ?oc=5",
+              "title": "트럼프 \"이란전, 언제든 원할때 끝내…분명히 곡괭이산 타격\"",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxSzhsY2NaYW9TN0gzT2NvRzhfaUpySW1GeGlka1hTRHhLWC1VLXZ2ckFhdUt4bTBSV256Rm50SnBLZ29sSGZaN285SWFPalJMdnlnVlJac2FtYjlFcUczU9IBYEFVX3lxTFBxSzhsY2NaYW9TN0gzT2NvRzhfaUpySW1GeGlka1hTRHhLWC1VLXZ2ckFhdUt4bTBSV256Rm50SnBLZ29sSGZaN285SWFPalJMdnlnVlJac2FtYjlFcUczUw?oc=5",
               "source": "연합뉴스",
-              "publishedAt": "2026-11-26T07:01:10.000Z",
+              "publishedAt": "2026-11-27T16:29:17.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "네타냐후 \"아이젠코트 통합정부서 먼저 총리 수행 가능\"",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "네타냐후 \"거국 정부서 먼저 총리하라\"…아이젠코트에 제안",
+              "source": "뉴스1"
+            },
+            {
+              "title": "네타냐후 \"국민통합정부서 아이젠코트 먼저 총리 가능\"",
+              "source": "연합뉴스 한민족센터"
+            }
+          ],
+          "span": "11.29",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "네타냐후 \"거국 정부서 먼저 총리하라\"…아이젠코트에 제안",
+              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE85Y3lEdzJSOUlSQlhNVkU3QmlfTlcxMERKM2lndVVyN1VTTld5ZnpKNUM1bEYyQWl5em1aN2ZvNU40TDVmZkNMc091NHNZMVRHbkxTMHpVdFBiMHozT1A1Snhn?oc=5",
+              "source": "뉴스1",
+              "publishedAt": "2026-11-28T19:43:26.000Z",
               "kind": "news"
             },
             {
-              "title": "정부, 이란 다야니 국제투자분쟁 최종 승소…7,700억 배상 안 한다",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBKWVA1V0w5NkdaV0djaTNBeU4wbkNNOU55eGgzWnlCN1ZUcmozSS03cWRDSk1ZN2JRTTEzOTdOZ0RROUdWeEdjWXViTS04aHp1TVBhU3lGV1JEZGR3Y3FoS29NenI1aUE?oc=5",
-              "source": "연합뉴스TV",
-              "publishedAt": "2026-11-26T06:14:00.000Z",
+              "title": "네타냐후 \"아이젠코트 통합정부서 먼저 총리 수행 가능\"",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QMENBbm9iMjhNQkFZZE1ySEhJYjdMMmQxbm1kbTFyVlVYX0xtTmxTb2hVN3J4OEdnZ0lsTFdkUVhHQ3lmV24tbzNPd21pelVUMFl1azQxQndNVnVLUDBpUdIBeEFVX3lxTE1IS296NW5rSUlhUEJoNEdlZUFJV2pSWW1zbmFFNC1HSFNLU2RyX25yQ25pOHA4MjFha3pKZEZqMmx5MjkyQnplUkI2dEdXOHF1NjdqMnZQNGlDQUFILUwwWXk4ZXRUWmRPTE43VXFjZXVUaVh4TlZMUw?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-11-28T18:46:25.000Z",
               "kind": "news"
             },
             {
-              "title": "정부, 이란 다야니 국제투자분쟁 최종승소…7천700억 배상안한다",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVazF2NlBtT0pUQW5xMXJsbnlLNFpJenhhcEFhZ2puMzJiYXY3SWYwNU5BRWhuVHY5X0VnR0JtVkZ6X1R4Z3AtbXpIZGsxaExyb012RUV4aHhkMmvSAWBBVV95cUxQX0NOcWdrZE1rdlVtd0poMzlraHRWcm9PMDRnYWRSdk5KSlhJelU3RHZ2d2JsNWhFSUdvVlFMV0JGME1lbWUtelEwYzI4RUZJajdvZWUwNzhGV1VwOG45Mkw?oc=5",
+              "title": "네타냐후 \"국민통합정부서 아이젠코트 먼저 총리 가능\"",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBFTm9IdFhjc1EyTEJnZEM1d1Zub1VpYjZBWGdQRnZhSnltYjFFR0Jlbk1lZ183VHJTd0pKYWF3QVM2Q2NVM0FJeFdIWmwybV9JbXNBLUxPT1hlakFveER5MGpBb0x6YURZaHdiNlVOREtXOVpL?oc=5",
+              "source": "연합뉴스 한민족센터",
+              "publishedAt": "2026-11-28T17:01:44.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "트럼프, 이라크 석유·무기 통제 강화 지지…친이란 세력 우회 압박",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "트럼프, 이라크 정부의 석유·무기 통제 강화 지지…친이란 세력 압박",
+              "source": "경향신문"
+            },
+            {
+              "title": "트럼프 \"강력한 이라크\" 지지…친이란 무장세력 우회 압박",
+              "source": "연합뉴스"
+            }
+          ],
+          "span": "11.28",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "트럼프, 이라크 석유·무기 통제 강화 지지…친이란 세력 우회 압박",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9nMmVaSER6M1VYd1JTRnpuNXFPel9NV1lBWC1qcFJwMHlqRldBUnkyTk03blFUdFl2R3RZLXdBdGdybVZJeVRqTFByX3NIeWRsS2FOdkcxVmZ6RjF5ZFNLdtIBeEFVX3lxTE9DQ0FmSEhMNmxWTEtTU2xfczRHM2RROHZZVGdmdTU1WG1vS1c1TjNoN0h5ckdZUkRpMHdIVFM2dDBaalloQktBNGNXd2tvMHRxMUZ3TS1YZXhLdFIxQ1cwYmVUMGhOM29kbnRGTUJFaEFGazB2cnZpMA?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-11-28T13:06:49.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프, 이라크 정부의 석유·무기 통제 강화 지지…친이란 세력 압박",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FTXljOWUzZW5OLTdKWlNWcTlnVWlaSVFsVWFSOVNuQUg0OVF3N2FlTnFLZzY5ZkIzMmY2NHdYSm5RM1ozQU5aWVJjM2RTWkJIeUdYcnJfdWh6d9IBX0FVX3lxTE83WVRPVDhMYjdmdV83c2xGQk1Dby1ZVDBrVk1ZMkxOdGFGaWx3UnRxTlJ3SGI5ckFSd212X1YxNy1HcVdHTEE2WjN3bW80VElRdGs0VDZRVmkzdnB4YXEw?oc=5",
+              "source": "경향신문",
+              "publishedAt": "2026-11-28T12:33:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프 \"강력한 이라크\" 지지…친이란 무장세력 우회 압박",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EVVFLSjlHb296encwb3ZILTNjemVTRXF3NHJjYVZlaWF6ZmtkX2F5bmZRcENrZmFsbkZHQXdwblZ6ODBSd1BScndvQ2pDYUFDR0FERkNlRXg3RkHSAWBBVV95cUxQVS1jTTM0ems2RDAtTWFGSlRfZnpEenhrdU5kNFV5SkdlTEFIZm1UaERhYkxDdXNhd2ZvNzVDVElBX3pfWk1RREFHZ3U1cTBMbmp5VkFLakNmRmpYSnpPelk?oc=5",
               "source": "연합뉴스",
-              "publishedAt": "2026-11-26T06:03:50.000Z",
+              "publishedAt": "2026-11-28T11:33:51.000Z",
               "kind": "news"
             }
           ]
@@ -783,17 +751,13 @@
             {
               "title": "이란 대통령 “우리에게는 돈이 없다”…빵값·전기료 압박 : 국제",
               "source": "재경일보"
-            },
-            {
-              "title": "“우리에게는 돈이 없다”...이란 대통령, 미국 봉쇄 속 빵 보조금 축소",
-              "source": "한국면세뉴스"
             }
           ],
           "span": "11.26~11.27",
           "days": 2,
           "hasPress": false,
-          "sourceCount": 4,
-          "articleCount": 4,
+          "sourceCount": 3,
+          "articleCount": 3,
           "articles": [
             {
               "title": "“우리에게는 돈이 없다” 경제난 실토한 대통령…빵값 오르고 전기마저 끊기는 이란",
@@ -810,13 +774,6 @@
               "kind": "news"
             },
             {
-              "title": "“우리에게는 돈이 없다”...이란 대통령, 미국 봉쇄 속 빵 보조금 축소",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE90ZXdqNmxFWThLWDlnOVEtcVNzNFNnY1pJdjU3NlZjajR1ZWRDR1lKRU5fQ2RERW11cWVOVDBzdjRsZjVqNElvX0ZNZG8xNVB1NTY2ZXRBbEE1WWE0ZGtPRTlSYWNSRG9Qanc?oc=5",
-              "source": "한국면세뉴스",
-              "publishedAt": "2026-11-26T06:59:25.000Z",
-              "kind": "news"
-            },
-            {
               "title": "우리에게는 돈이 없다 이란 대통령",
               "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9LMzBhQUYzLUlVZHpMUEI2SW0yUDJpMFUtLU1Cd2wwQ3U0WjVqU2pLXzdwZHMteTVpUkhpdUc2VFFRSHh5TkZfUzV2M3c0VHpGOFRr0gFYQVVfeXFMT3d6SllSVW1qUWxTOVVYdjU3dGxnLUZXenNoQ1g1UkVIYU1tU3Y1SGk0TWFneFF2cFU2T05fcThVd1ZOUTRZODVsQm1DdzBMNEJLanYyOV9BUA?oc=5",
               "source": "SBS Biz",
@@ -826,108 +783,33 @@
           ]
         },
         {
-          "title": "이스라엘 야권 아이젠코트 \"8일 내 차기 정부 구성할 것\"",
+          "title": "트럼프 “내가 원할 때 언제든 전쟁 끝낼 것”…이란에 종전 합의 압박",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "아이젠코트 “8일 안에 이스라엘 새 정부 세우겠다” : 국제",
-              "source": "재경일보"
-            },
-            {
-              "title": "이스라엘 총리 후보 아이젠코트 \"남은 8일 이내 연정 구성할 것\"",
-              "source": "연합뉴스"
+              "title": "트럼프 \"내가 원할 때 언제든 전쟁 끝낼 것\"…이란 압박",
+              "source": "한국경제"
             }
           ],
           "span": "11.28",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
-          "articles": [
-            {
-              "title": "이스라엘 야권 아이젠코트 \"8일 내 차기 정부 구성할 것\"",
-              "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE0zMHFaeHFJSnpTMWZKS1pkeGMtQk1CSEk0VUFxcGlIaGEzRVFZQjc5c2laQ3RpMmxicTkw?oc=5",
-              "source": "Howl.Link",
-              "publishedAt": "2026-11-27T18:05:14.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "아이젠코트 “8일 안에 이스라엘 새 정부 세우겠다” : 국제",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9id3JOR1h5VE9URXM5dzh1YzFoblowN0pTRkFVZjlhSnRkMjZsMExaV2lVVENlbzRLdUxTdkhsR2FjMWdkdElfcTZ5NA?oc=5",
-              "source": "재경일보",
-              "publishedAt": "2026-11-27T17:15:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "이스라엘 총리 후보 아이젠코트 \"남은 8일 이내 연정 구성할 것\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NQ1o4QXM3RURqRkVGU1FmNVlodVA5RlpOTzJyeTNIZENpQnA2dkFYUElLcnJnVExVM1ppMFFiMlQ2bFl0TFVLeGlCWDFJU2ItQ2lvOXpyaVgzcHPSAWBBVV95cUxOT3pmQW1QTENVVW1TS0pZX3NaYUVVN2NheWtVdFI1NENzUmhfcGNjZzBtdTd3cDhUeFJkM2k5MUdnVTZKUFlxTnVnYklBZ2xfcDU3SmNqNGk4b0xrSkF0ZEQ?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-11-27T16:57:21.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "“우리에겐 돈이 없다” 이란 대통령, 국영방송에서 경제난 시인 [자막뉴스]",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "\"우리에겐 돈이 없다\"…이란 대통령, 전쟁 여파 경제난 인정 - 머니투데이",
-              "source": "머니투데이"
-            }
-          ],
-          "span": "11.26~11.27",
-          "days": 2,
-          "hasPress": false,
           "sourceCount": 2,
           "articleCount": 2,
           "articles": [
             {
-              "title": "“우리에겐 돈이 없다” 이란 대통령, 국영방송에서 경제난 시인 [자막뉴스]",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBfMmg1SzFCNy0tODZiR3RYZUV3YTBkN3Nzc2JYeWZRdmFnZWJJS1NHLTFaSUJoLURTbDJOOGQzdmRrbWtDei1MZmp3RFRyVXcyTzJzc1diZlhVVklfTlHSAWNBVV95cUxQX3NSZWdsT1lBbURiT0FzWHRRRlR6eFpKd1ZTd25aQ2E0dWdLX2JjTnVfekxlWndWZk83MjFsQlBRQUJ0S041NHVWRU5Jb2Npa0NKbmVYVmFUZVdja2gyVjIyWXM?oc=5",
-              "source": "채널A",
-              "publishedAt": "2026-11-27T01:11:00.000Z",
+              "title": "트럼프 “내가 원할 때 언제든 전쟁 끝낼 것”…이란에 종전 합의 압박",
+              "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1lV2lCemVwdnFkZ3FNNHlTQzZFX1lxZURUdHpubjhEbDdrZDBHLU9NV09PWlZBTkt0WkgybVc3U2kxRXBENzFYbktnYWJEczVScnpVNmEzTFI2SWlzb1diNV9KMA?oc=5",
+              "source": "쿠키뉴스",
+              "publishedAt": "2026-11-28T00:02:45.000Z",
               "kind": "news"
             },
             {
-              "title": "\"우리에겐 돈이 없다\"…이란 대통령, 전쟁 여파 경제난 인정 - 머니투데이",
-              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13OWtNYUhYemFxVExVblpvcnNLVlRDSldjTGpkV2JYNFhXV1NJamxNVzR1MlZJMFZldnV2TWkxV0ZsS3RoOC1wcGtRTnVUV1N5T2JDSFNkTE1RQmhyR1NZQk9VclNVc3Iz0gFuQVVfeXFMUGJGWlhpTVpoNzYtYkpobWJpSWFsYTZ3R0pzUXVicHphcDhydV9KZVota3h2VG93LTRpNmx0eThuWF81VHhBOUE1Nng4T2JQZ09qSmZTdEstTkQxNUZzelVRb0laVnRURlJiUzRZdUE?oc=5",
-              "source": "머니투데이",
-              "publishedAt": "2026-11-26T11:54:25.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "조현, 이란 외교장관과 통화 “청해부대, 전쟁 불개입”",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "조현, 이란 외교장관과 통화…청해부대 확대 정부 입장 설명",
-              "source": "연합뉴스"
-            }
-          ],
-          "span": "11.26",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "조현, 이란 외교장관과 통화 “청해부대, 전쟁 불개입”",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9sVTJwYUZvZG5xNy1zclh5R0lmV1RaMjMtSU5femRvYVZMb1N4ZEF3U0J6YmdTSDVwQ0xKY2RCNjVFaWFrOEJyR3RnbVZ5R1FpckJfa25icXBIbnVYbXBid2cxNVdXNmhqeHVFY1NmXzVxQTJY?oc=5",
-              "source": "한겨레",
-              "publishedAt": "2026-11-26T10:45:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "조현, 이란 외교장관과 통화…청해부대 확대 정부 입장 설명",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xSjRNdHZpcURPbTNnZWY4dGJCcjJnQ1ZEcmlTc3dydDNHZ2NXNVE3R2FUel9rUXd3OG1OS2RHYVE1ZS1zZTI4ZlpWa3ItMTdyaGdraDZMdWZSN0HSAWBBVV95cUxOakVjdmZlQ1B2TXFHT2ZrakdoYXhFWm8xbUFmZHhHbFVlSjI5SGc4MUdGUENhUG1mUmdsVkluY0JmZTZRZlc3UTRsZTZYbFZQSGk1MnlITE9MakMzNmY0cm8?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-11-26T07:09:03.000Z",
+              "title": "트럼프 \"내가 원할 때 언제든 전쟁 끝낼 것\"…이란 압박",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrLXNrMXBzYVFYaW5ZWjBBc2Y3UlJTazdlSDhXUUtlTlZiNEFnbGxLVHgyUkkxRVh6WWh3WElmMUlhVlh4R19NQWVoRThTcjFRODlLLTNwWWdWZw?oc=5",
+              "source": "한국경제",
+              "publishedAt": "2026-11-27T22:33:36.000Z",
               "kind": "news"
             }
           ]
