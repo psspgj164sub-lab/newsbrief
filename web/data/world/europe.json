@@ -2,14 +2,14 @@
   "region": "europe",
   "label": "유럽",
   "range": {
-    "from": "2026-11-23",
-    "to": "2026-11-29"
+    "from": "2026-11-24",
+    "to": "2026-11-30"
   },
-  "updatedAt": "2026-11-28T21:10:27.151Z",
+  "updatedAt": "2026-11-29T21:12:44.548Z",
   "ai": false,
-  "overview": "최근 1주 유럽 관련 국내 언론 기사 223건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 경제 분야의 「美 USTR “한국, 일본, EU 등 관세 15% 상한 유지”」(기사 6건)입니다.",
+  "overview": "최근 1주 유럽 관련 국내 언론 기사 227건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 정치 분야의 「S&P, 프랑스 신용등급 전망 '부정적' 하향…재정 건전화 경고(상보) |」(기사 9건)입니다.",
   "stats": {
-    "articles": 223
+    "articles": 227
   },
   "themes": {
     "economy": {
@@ -18,106 +18,38 @@
       "keywords": [
         {
           "word": "상승",
-          "count": 15
-        },
-        {
-          "word": "한국",
-          "count": 14
-        },
-        {
-          "word": "상한",
-          "count": 14
+          "count": 22
         },
         {
           "word": "유럽증시",
-          "count": 14
-        },
-        {
-          "word": "과잉생산",
-          "count": 13
-        },
-        {
-          "word": "유지",
-          "count": 12
+          "count": 19
         },
         {
           "word": "휴장",
+          "count": 10
+        },
+        {
+          "word": "코스피",
+          "count": 10
+        },
+        {
+          "word": "완화",
           "count": 9
         },
         {
-          "word": "일본",
-          "count": 9
+          "word": "기술주",
+          "count": 8
+        },
+        {
+          "word": "반등",
+          "count": 8
+        },
+        {
+          "word": "출발",
+          "count": 7
         }
       ],
       "items": [
-        {
-          "title": "美 USTR “한국, 일본, EU 등 관세 15% 상한 유지”",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "미 USTR, 한국·일본·EU 관세 15% 상한 유지…최대 20~25% 인상 여지",
-              "source": "아시아투데이"
-            },
-            {
-              "title": "미국 USTR \"한국, 일본, EU 등 관세 15% 상한 유지\"",
-              "source": "JTBC"
-            },
-            {
-              "title": "미 “한국·일본·유럽연합 관세 15% 상한 유지”",
-              "source": "KBS 뉴스"
-            }
-          ],
-          "span": "11.25~11.27",
-          "days": 3,
-          "hasPress": false,
-          "sourceCount": 6,
-          "articleCount": 6,
-          "articles": [
-            {
-              "title": "미 USTR, 한국·일본·EU 관세 15% 상한 유지…최대 20~25% 인상 여지",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB5Y2ZWWF9tVFlCOURoMndRTVlSUUd6QXFmR1hvNEtfelRZSTVuQkFLS2xuRllOSTJNeEtzTkZVTmVYUmZIVU1nME9XNnNMVGI4VENMdzFScU1ONVZGS3JMdktVMTMxTTFzYUsxZTh3?oc=5",
-              "source": "아시아투데이",
-              "publishedAt": "2026-11-26T22:21:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "미국 USTR \"한국, 일본, EU 등 관세 15% 상한 유지\"",
-              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Sd1dYVV9BNlhsckNjQXRfZHJGdHhBcEIzaHVTMFVQMWhlbkNDMURxZ3VQTE00YjJsOGEwVEl0dExtRG1WbGtpYjRUc0Z1bGEzUkJsSQ?oc=5",
-              "source": "JTBC",
-              "publishedAt": "2026-11-25T15:28:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "미 “한국·일본·유럽연합 관세 15% 상한 유지”",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Jd0RBZU82RWJIU0JMc3B6dlBCOGRqS1BwMEV4WXhOWWlVcWw4SHY2OFRONWk3NElYRGo5ZTlIU3VJckFPcC1NSGJjdmxraHgwNXRtX19NSldKVTQ?oc=5",
-              "source": "KBS 뉴스",
-              "publishedAt": "2026-11-25T14:43:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "미 USTR, 14개 경제주체에 과잉생산 관세···“한국·일본·EU 등은 관세 15% 상한 유지”",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5od2xiQmxRLW16ZFV1aWxqTWJPcm96eWFNYkszak1RZ1FSbllpbkF2aC1FRHgyWDlqSjR4ZFo5N2NucUpSQlkwaDNtclR6U3Y3S3VqbGdoQkg5d9IBX0FVX3lxTE5OMzMyQmd2OW41LXB4VjNXLW4xVDNDNjFSMUpiT0JzeDV4TzBVYmhlazBtZkdVSF9KanAwbzBBSGtsRnUxclJ3OXJUNzFidkt6Unh0QURBbEdKSm5mU1Iw?oc=5",
-              "source": "경향신문",
-              "publishedAt": "2026-11-25T13:26:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "美 USTR “한국, 일본, EU 등 관세 15% 상한 유지”",
-              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ydk5tTVBnMmNlNlRRRTNkN1ZjT29meUxIUW5HR1RnSFdTT2p3NmFvUTgxYnlaLTVJd1BpUVBFRU02c21qYm9QSExseHdLX0VnSEE?oc=5",
-              "source": "매일경제",
-              "publishedAt": "2026-11-25T13:23:43.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "美 USTR \"한국·일본·EU 등 관세 15% 상한 유지\"",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HdklncHlpUUhmRzNMSlZPcTE4dVhTM282UkJ1YUVDYVlEUEplUm1WUnFqNDF4ZHV3SjBJbE1SX0haclFuXy1hVTNUUmdKamJHM3lfRHY3WjZHUQ?oc=5",
-              "source": "한국경제",
-              "publishedAt": "2026-11-25T13:23:04.000Z",
-              "kind": "news"
-            }
-          ]
-        },
         {
           "title": "추수감사절 맞아 휴장…유럽증시 관세 우려 완화에 일제히 상승",
           "summary": "",
@@ -173,64 +105,32 @@
           ]
         },
         {
-          "title": "EU, 새 美관세에 \"유럽, 과잉생산 원천 아냐…15% 상한 준수돼야\"",
+          "title": "신용평가사 S&P, 프랑스 신용등급 전망 '부정적' 강등",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "EU, 미국 ‘과잉생산 관세’ 반발…15% 상한 준수 촉구",
-              "source": "KBS 뉴스"
+              "title": "무디스·피치 이어 S&P도 프랑스 신용등급 전망 '부정적'",
+              "source": "뉴시안"
             },
-            {
-              "title": "EU, 새 미 관세에 \"유럽, 과잉생산 원천 아냐‥15% 상한 준수돼야\"",
-              "source": "MBC 뉴스"
-            }
-          ],
-          "span": "11.26",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
-          "articles": [
-            {
-              "title": "EU, 미국 ‘과잉생산 관세’ 반발…15% 상한 준수 촉구",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1JNVlGUlpDVEczNVlyWnFjRmQ5YzlQblg4M2plY3MtVzRwaF82UHdfU2VqMi12MDZKZWl0alN3THVuOWFST1pXcE41bmRmSUVZaE1WX0l2RDdWd0U?oc=5",
-              "source": "KBS 뉴스",
-              "publishedAt": "2026-11-25T17:52:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "EU, 새 미 관세에 \"유럽, 과잉생산 원천 아냐‥15% 상한 준수돼야\"",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1pdUtVZVphREgxcWViSExydkdINmhKRkZ2VDNQeWlhNC1WY1FDeF9fdnl2WHJac1lWQ21xZmsyeXczRFB3QXdKNnFDRGNjaUNwY2tSREtnclFpQnR1UnJWWE02MkxfN0lLYXI5dHZFdm01NnRj0gF0QVVfeXFMUFBIUnlWVTU2S3QtV2luVjFFdjktWVhQd3FQQTRWQ05yMWtWdGp0QVFmS3B4N3psWEVfXzhnYnlJdTZmeW5yMHNIbXZIZ0FJcnN1d3gtX1RrMjk4MjN5M2pHZFpvRWFfbldQYlg0SWE1MWI4TDc?oc=5",
-              "source": "MBC 뉴스",
-              "publishedAt": "2026-11-25T17:01:10.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "EU, 새 美관세에 \"유럽, 과잉생산 원천 아냐…15% 상한 준수돼야\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fWnV3ekZiMEFwaUJNclEzcjlKcWJpV09KVVhHWlNmbDNnXzJ5QS1mVkpyNFFGZkQ2Nm9LcDdqdTZQVnU1aVU1SFQ0UEg3TUQ4MHVhcUFPRGZkVDTSAWBBVV95cUxQNmJNcTBOaHU3Y1Z6bWc4ZUxIUXVQT3Q1OGZLaVBuODRoR0g2R1N4RW0tZXVQYlByQ3BkUjZYTllLLWtRUTIxZmFzbS1YSElxd0tTSjVNaWljYXQtTzZpUWk?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-11-25T16:11:34.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "무디스·피치 이어 S&P도 프랑스 신용등급 전망 '부정적'",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
             {
               "title": "S&P, 프랑스 신용등급 전망 '부정적' 하향…재정악화·정치불안 우려 - 머니투데이",
               "source": "머니투데이"
             }
           ],
-          "span": "11.28",
-          "days": 1,
+          "span": "11.28~11.29",
+          "days": 2,
           "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
+          "sourceCount": 3,
+          "articleCount": 3,
           "articles": [
+            {
+              "title": "신용평가사 S&P, 프랑스 신용등급 전망 '부정적' 강등",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iYU5qTTJBSW5SblV0emNzZVA4OWNCRkFmeU84MWJtWThkRENZOEtYWnJUSmRlNzdoZUx5WEhJUHdtQnFBbTBaU2laRExNbmpJLTdGa1R5QjhXZw?oc=5",
+              "source": "파이낸셜뉴스",
+              "publishedAt": "2026-11-28T18:24:35.000Z",
+              "kind": "news"
+            },
             {
               "title": "무디스·피치 이어 S&P도 프랑스 신용등급 전망 '부정적'",
               "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1waWdSTUFCbFd5cXJpdHcwbk9xTVpjLTZwcW5tVXBCOGR3Um8teDNUVjl2bkE1WVhQb3dEeHlrNmpJWDJodjRVU2tDQ0tIOHpyQWlGVHdjZk5tWEtMLXFTWTFGMXh3ZXFuQzR5dw?oc=5",
@@ -240,9 +140,84 @@
             },
             {
               "title": "S&P, 프랑스 신용등급 전망 '부정적' 하향…재정악화·정치불안 우려 - 머니투데이",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1Z3VkYW9rdUNwdlN5d1JHcHBhR1c1QzlFLUFVM0JCT1RDZ1h2cDBEeHVRakdZRGhhbEY0aDNzNnZNV0RhTFRwN2dPOTluTTlVRmg5bnBUR1VMUklnT3J5YVkxZDAyVFBkV1BvZU130gFuQVVfeXFMUDVndWRhb2t1Q3B2U3l3UkdwcGFHVzVDOUUtQVUzQkJPVENnWHZwMER4dVFqR1lEaGFsRjRoM3M2dk1XRGFMVHA3Z085OW5NOVVGaDlucFRHVUxSSWdPcnlhWTFkMDJUUGRXUG9lTXc?oc=5",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCclQ0VmZnX0tEQVdPaXE1RTNSUlM0WDk4M3QtczRPUmlDbURibS1Cam5DQjJhRzUzdUYzVndjT2tEV2dETWZvcmYwOURsVmw1ejZ6aElmZnhzSkFsT252RGtzSGZocWJs0gFuQVVfeXFMUDVndWRhb2t1Q3B2U3l3UkdwcGFHVzVDOUUtQVUzQkJPVENnWHZwMER4dVFqR1lEaGFsRjRoM3M2dk1XRGFMVHA3Z085OW5NOVVGaDlucFRHVUxSSWdPcnlhWTFkMDJUUGRXUG9lTXc?oc=5",
               "source": "머니투데이",
               "publishedAt": "2026-11-28T01:08:02.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "뉴욕 휴장 속 유럽증시 일제 상승…코스피 반등 기대감",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "유럽증시 일제 상승… 27일 코스피 반등 기대",
+              "source": "기독일보"
+            },
+            {
+              "title": "미 휴장 속 유럽 증시 상승",
+              "source": "KB Think"
+            }
+          ],
+          "span": "11.27~11.28",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "유럽증시 일제 상승… 27일 코스피 반등 기대",
+              "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAxU1o3NklMekhELURWblVPRWlFVEhKejZWeUVYUnRQb2VzTC1wYmFSVUtkeC0xQ1JtSi1haFpZMk9pZmdvY3NYZy1nbmVaRENBa1BYS0xwRdIBXEFVX3lxTE9uc2lSVUczeVlqWEhVRDNleUZrNEJOWU91VzNpNXF2WkdENTNLMUFWMGFCbnZxTHZDbGlPeE0tUy1ZRzFIcG9lQ2J4bzNPOGFERTdjaDJwdGtqbUhI?oc=5",
+              "source": "기독일보",
+              "publishedAt": "2026-11-28T01:35:27.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "뉴욕 휴장 속 유럽증시 일제 상승…코스피 반등 기대감",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0ydkMxV2pFV092UEswemxOa3BzREEtdUdpZWtpVF9yamR4TDktdzQ2X19WZTh4cjhKd1BnOUE4czF4MDNQRVBEMGxYajNxZHI1RzQ2TkVnd3VHalphWV9Jd9IBeEFVX3lxTE5OMHpaSWNMTkFIcFpERHdhRUM4ZTZ0dVIySmRTT3kxdDhqMXh1cjVrTzNIN184ckQ3YzJZOXhRbFVXN3psTmdiYUp4QWJHZmJZcjEwdWFnTzhrdmQwRXVRYnI1bVgwOHJzWDRQalhFNHpFMWhkUTRReg?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-11-26T22:49:28.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "미 휴장 속 유럽 증시 상승",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9iUkliWlhHd2dNQ1BqYWoyMVlvdWZfX3JZd2xKTnN0NjN3SmxpVHp3MVFYRUY1SXMtRUdvRF9TNUp6TEZENnFPMmpsejNQa2E2RlJTWHY5U2FlODVhZW1IVlN3YW81R2o4QWJHcA?oc=5",
+              "source": "KB Think",
+              "publishedAt": "2026-11-26T22:48:51.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "10년 이내 영국·EU 약속 깨면 비용 물어야...무역합의에 '패라지 조항'",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "영국·EU 무역합의에 '패라지 조항'…10년 내 파기시 비용 물어야",
+              "source": "연합뉴스"
+            }
+          ],
+          "span": "11.27",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "10년 이내 영국·EU 약속 깨면 비용 물어야...무역합의에 '패라지 조항'",
+              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5lZ1FWaWtVX1NwdFhydGpybGFNUUQ4SzZsVTRaQ0pORm94QnBkQ3FmaHVkQ1pDa3dsNklHX1VkUXllN3Z6UXpVbGhLODlTRXA3SDdZ0gFYQVVfeXFMTXJHcWRJTzZCUXN0RUVMSG5aelVxQU9xQ2lvOWRWal9DcHJzWndIa1AxRkRQRDIxSjZqdlE1NFFpTmozdC1NVjdGRUd3TE5jZ290alJadmFWTA?oc=5",
+              "source": "SBS Biz",
+              "publishedAt": "2026-11-27T05:26:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "영국·EU 무역합의에 '패라지 조항'…10년 내 파기시 비용 물어야",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnakl1V29na2dOQmdNTUo3aTl4M2N2c1Z1bGM0YUdxbXB1eXlmODJqb2I3NTVTSUFsel9hUk11YzBEWlVvNVRMSEVIM2F4dERSNTJRZmFUOGZfcEXSAWBBVV95cUxNUFAxODNUWmxwUC1XQWR3N1hKNVI2R1ZrdlI1dWFoS002QnVDMlA3UVBxbVJpTXk2bGw4UjRaXzA3R3o2MzhlZnFlbXpzWEc5Q25UakxibC1MbHJ1UkxrbGo?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-11-26T17:47:16.000Z",
               "kind": "news"
             }
           ]
@@ -297,9 +272,9 @@
           "articles": [
             {
               "title": "유럽 증시 반등에도 반도체주 약세… '하락 전환' 코스피 4690선",
-              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1HNkNpTzdDUHduOEJoZGZhcTBMazNNd05aVWdQaGJQcmFodTVaQ2VPRm0wYTNWcmVsQS1wdXVKNVdFbW04TEsxTk9EMUpHaUZ3c0JyRUhjY1NsSy1JUW9hOHFVTEphOTRUc0hocUpMNWJqeTTSAXNBVV95cUxNRzZDaU83Q1B3bjhCaGRmYXEwTGszTXdOWlVnUGhiUHJhaHU1WkNlT0ZtMGEzVnJlbEEtcHV1SjVXRW1tOExLMU5PRDFKR2lGd3NCckVIY2NTbEstSVFvYThxVUxKYTk0VHNIaHFKTDViank0?oc=5",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9LZC1HYUZLMlZCbTJnZmoyUjJhSFN2NEoyN2pGOGhINFI3MDhvVTY2OEFEUVA4b0VMSW5rTVVkbEwyUWh5eUZwTDA3WnltOTdTdHByTGE3bElTZ1VjcU1JckwwTExTSHp5ZEZkLXZxd9IBc0FVX3lxTE1HNkNpTzdDUHduOEJoZGZhcTBMazNNd05aVWdQaGJQcmFodTVaQ2VPRm0wYTNWcmVsQS1wdXVKNVdFbW04TEsxTk9EMUpHaUZ3c0JyRUhjY1NsSy1JUW9hOHFVTEphOTRUc0hocUpMNWJqeTQ?oc=5",
               "source": "대전일보",
-              "publishedAt": "2026-11-27T00:48:27.000Z",
+              "publishedAt": "2026-11-27T00:40:00.000Z",
               "kind": "news"
             },
             {
@@ -319,50 +294,50 @@
       "keywords": [
         {
           "word": "트럼프",
-          "count": 6
+          "count": 7
         },
         {
           "word": "푸틴",
-          "count": 6
+          "count": 7
         },
         {
           "word": "중단",
-          "count": 6
-        },
-        {
-          "word": "러시아",
-          "count": 4
+          "count": 7
         },
         {
           "word": "미국",
-          "count": 4
+          "count": 5
+        },
+        {
+          "word": "우크라이나",
+          "count": 3
         },
         {
           "word": "종전",
           "count": 3
         },
         {
-          "word": "확산",
-          "count": 2
+          "word": "러시아",
+          "count": 3
         },
         {
-          "word": "예비군",
+          "word": "재배치",
           "count": 2
         }
       ],
       "items": [
         {
-          "title": "트럼프, 푸틴에 유럽 군사행동 중단 요구…‘우크라이나 종전’ 압박",
+          "title": "트럼프, 푸틴에 ‘유럽 군사행동 중단’ 촉구",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "트럼프, 푸틴에 ‘유럽 군사행동 중단’ 촉구",
-              "source": "토큰포스트"
-            },
-            {
               "title": "미국, 러시아에 유럽 군사 작전 중단 촉구",
               "source": "Laodong.vn"
+            },
+            {
+              "title": "트럼프, 푸틴에 유럽 군사행동 중단 요구…‘우크라이나 종전’ 압박",
+              "source": "아시아투데이"
             },
             {
               "title": "트럼프 대통령, 푸틴에 \"유럽 군사 공격 중단\" 요구했다고 공개… 우크라 종전 가능성은? 🕊️",
@@ -372,8 +347,8 @@
           "span": "11.27~11.28",
           "days": 2,
           "hasPress": false,
-          "sourceCount": 6,
-          "articleCount": 6,
+          "sourceCount": 7,
+          "articleCount": 7,
           "articles": [
             {
               "title": "트럼프, 푸틴에 ‘유럽 군사행동 중단’ 촉구",
@@ -444,7 +419,7 @@
             },
             {
               "title": "\"美, 유럽 병력 재배치 검토결과 내년으로 발표 미룰 듯\"",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBoTUt6cEpvOTQxYXRqQmxIb2tTTUdtRE5qQmt3aU0wVmQtdUJJYzNTMDRVRFNndGJ3NHhLeDF1Ymg1X2I3YXdBVUF2X1E1R3Z4THdFTkYtYW5MaE9ya1FpadIBYEFVX3lxTFBoTUt6cEpvOTQxYXRqQmxIb2tTTUdtRE5qQmt3aU0wVmQtdUJJYzNTMDRVRFNndGJ3NHhLeDF1Ymg1X2I3YXdBVUF2X1E1R3Z4THdFTkYtYW5MaE9ya1FpaQ?oc=5",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoZkVNQlNVVFNKWmhmNGtXTGVQUEJXcDJkSExZLXZWWVNreklpaVkzYnNvMXB2dmpmM0tJZXBDYl95bko0MU56Z2RRUXlNTDFaUjVaVU5tbl82ZjDSAWBBVV95cUxQaE1LenBKbzk0MWF0akJsSG9rU01HbUROakJrd2lNMFZkLXVCSWMzUzA0VURTZ3RidzR4S3gxdWJoNV9iN2F3QVVBdl9RNUd2eEx3RU5GLWFuTGhPcmtRaWk?oc=5",
               "source": "연합뉴스",
               "publishedAt": "2026-11-26T23:10:19.000Z",
               "kind": "news"
@@ -452,81 +427,81 @@
           ]
         },
         {
-          "title": "미국, 영국 군사기지에 접근하는 미확인 무인항공기 요격.",
+          "title": "프랑스 전문가: 우크라이나는 스타링크와 스타쉴드에 크게 의존하고 있다.",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
-          "span": "11.28",
+          "span": "11.29",
           "days": 1,
           "hasPress": false,
           "sourceCount": 1,
           "articleCount": 1,
           "articles": [
             {
-              "title": "미국, 영국 군사기지에 접근하는 미확인 무인항공기 요격.",
-              "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUnE2UjdPMURUWk14YVc0b1lNVHB2dVNpRnJUbXZiVUlnRndPR0JlWlNSMDBFTVl3Sm1lbFpOdWVUc0lQd0N1dU5aNmlFaFpIZGE0ZVF0RktiSDNlZGtwdTAwWjVBdlhPY3FvRWZmbEJwYU5SVXJsMmtLTEJTUUFuVXVCWQ?oc=5",
+              "title": "프랑스 전문가: 우크라이나는 스타링크와 스타쉴드에 크게 의존하고 있다.",
+              "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPR2ZCR1NRZWZxanFjMlFKRU12MG9DaVlWeVF4VFNwMWVQZnlCZklRSl9ZV3RYRmJRNkdWenhMN2dHQTBPVkJrcG9fQjN3LVpiNXVOdkhzXy1Ncml6ZUx6bFdyRFZTd0hDYmcxM0NKMTlydUxxeWNsUmJ0WUtiWXQ2Vk5vNDNhNXpUSk5idzBGblF1X3YtM2tWN09hWVc?oc=5",
               "source": "Vietnam.vn",
-              "publishedAt": "2026-11-28T07:46:37.000Z",
+              "publishedAt": "2026-11-29T12:22:40.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "흑해 문제가 미국을 유럽 전쟁으로 끌어들일 수 있을까?",
+          "title": "수원특례시의회, 프랑스군 참전 추념식 참석…6·25전쟁 참전 장병 희생 기려",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
-          "span": "11.28",
+          "span": "11.29",
           "days": 1,
           "hasPress": false,
           "sourceCount": 1,
           "articleCount": 1,
           "articles": [
             {
-              "title": "흑해 문제가 미국을 유럽 전쟁으로 끌어들일 수 있을까?",
-              "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1SRllDalQwZ3ozY1Y3N2FraVdmVE1Qd3NOUnpwSlU0ZG1ieHd6WGtOVVNHTXFUdjBVZDJ0YWlxS29xWURJVTl6OUllY2ZLdHBFNXJEUGp2aGpKMlJobFRwODRlbG92QkU1MWFrN01wMENFa0E0MzZVc3Y5V2xzZw?oc=5",
+              "title": "수원특례시의회, 프랑스군 참전 추념식 참석…6·25전쟁 참전 장병 희생 기려",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA5U0xNYlYtRzFFMXdVck5WM0p2ZU1XVzRRTDFpRDhPeEFWNGRfNnRpR1VSWU5kcG5xV2U1ZDFYWkxuN0JiVGNrQ0xlRnhiSThGcWljdkVUU25adk5lRlQxRHB4cXNjZjFEcm5rcTlTbw?oc=5",
+              "source": "월드장애인사랑뉴스",
+              "publishedAt": "2026-11-29T11:20:36.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "우크라이나의 넵튠 미사일은 새로운 독일제 유도 시스템 덕분에 훨씬 더 강력해졌습니다.",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "11.29",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 1,
+          "articles": [
+            {
+              "title": "우크라이나의 넵튠 미사일은 새로운 독일제 유도 시스템 덕분에 훨씬 더 강력해졌습니다.",
+              "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQkhwZmJOUVRzMTdBZ21sU3BfWlhGZ3dmdEpadnQ2aGxjaFludy1UY3liMHNOclpHdzQ3b2lPY3dkbzNOZnFBaFdNQktpOEVYMnY3U2xqSjZQRDNKVXZ0RlpzcGkwLVMySkxkLVAyc3Y0dGxCRk16RTYtTGVWcW9iNkVKV3F3MWN5N0dRTFplc3M?oc=5",
               "source": "Vietnam.vn",
-              "publishedAt": "2026-11-28T04:15:27.000Z",
+              "publishedAt": "2026-11-29T10:34:56.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "랜드연구소, 이번엔 2030년에 유럽-러시아 전면전?",
+          "title": "미국은 영국 공군 기지에 접근하는 드론 편대를 요격했습니다.",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
-          "span": "11.28",
+          "span": "11.29",
           "days": 1,
           "hasPress": false,
           "sourceCount": 1,
           "articleCount": 1,
           "articles": [
             {
-              "title": "랜드연구소, 이번엔 2030년에 유럽-러시아 전면전?",
-              "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5hQnRKRGxoYkRoTkJzVFRmbkxBX2gzWmJTbFQwMWsyelgyN2NEenRyOVI5d2dLNk9ld2x5dkRZODFIRzA?oc=5",
-              "source": "자주시보",
-              "publishedAt": "2026-11-27T23:00:00.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "독일 국방예산 급증, 프랑스는 방산 생산·중고 장비 수출로 격차 좁힐 수 있나",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "11.28",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 1,
-          "articles": [
-            {
-              "title": "독일 국방예산 급증, 프랑스는 방산 생산·중고 장비 수출로 격차 좁힐 수 있나",
-              "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1wRWx1dVEwOHNLcWZ3cGthWlo2SnJjMlRvQTBJYlB1Q2RtbEJFRm5USm93bEpoMklmVW5VaVlGWXBPakMzeUlpRDZvZ0ZwUXY0RWdjeGJLLVhHU0hoQTIxU0RLQjA5dFF3OTRNSU5mMUhqQUxyU3A0Tm1MbDNfUQ?oc=5",
-              "source": "Meta-Defense",
-              "publishedAt": "2026-11-27T15:56:10.000Z",
+              "title": "미국은 영국 공군 기지에 접근하는 드론 편대를 요격했습니다.",
+              "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMk1HajQyWnFVdjA4NVFZZmRZRWFaSGN6cE5iY3BFMndXN0RvSHZUMUZkWDdhZGpRZGdrVWFZR09OZlNLS2c1QUZDcjJaa24tdHFCRUFXSDNyNkFKcHhhMk1nU3lzajVXbEtXc3NUTjZUVHBUQ2x1cktFMXFXM0dheWQxYW1CSDN3aWc?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-11-29T09:20:15.000Z",
               "kind": "news"
             }
           ]
@@ -539,11 +514,15 @@
       "keywords": [
         {
           "word": "르펜",
-          "count": 12
+          "count": 11
         },
         {
           "word": "우크라",
-          "count": 11
+          "count": 9
+        },
+        {
+          "word": "부정적",
+          "count": 9
         },
         {
           "word": "마크롱",
@@ -554,28 +533,28 @@
           "count": 7
         },
         {
-          "word": "합의",
-          "count": 6
+          "word": "신용등급",
+          "count": 7
         },
         {
-          "word": "부정적",
+          "word": "스페인",
           "count": 6
         },
         {
           "word": "예산안",
           "count": 6
-        },
-        {
-          "word": "중단",
-          "count": 6
         }
       ],
       "items": [
         {
-          "title": "S&P, 프랑스 신용 등급 전망 ‘부정적’…재정 적자·정치 갈등 우려",
+          "title": "S&P, 프랑스 신용등급 전망 '부정적' 하향…재정 건전화 경고(상보) |",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
+            {
+              "title": "적자·부채·경기둔화 겹친 프랑스…S&P, 신용등급 전망 '부정적' 하향",
+              "source": "조세일보"
+            },
             {
               "title": "무디스·피치 이어 S&P도 프랑스 신용등급 전망 '부정적'",
               "source": "뉴시안"
@@ -583,18 +562,21 @@
             {
               "title": "S&P, 프랑스 신용등급 전망 '부정적' 하향…재정악화·정치불안 우려 - 머니투데이",
               "source": "머니투데이"
-            },
-            {
-              "title": "S&P, 프랑스 국가신용등급 전망 ‘부정적’ 하향⋯재정악화·정치불안 우려",
-              "source": "브릿지경제"
             }
           ],
           "span": "11.28",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 6,
-          "articleCount": 6,
+          "sourceCount": 9,
+          "articleCount": 9,
           "articles": [
+            {
+              "title": "적자·부채·경기둔화 겹친 프랑스…S&P, 신용등급 전망 '부정적' 하향",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1rd2txOF9XM2N2Z1JDemUxckhyYlFOZ0p3UG42cTJaOC1vejNzaE9mZVg3Vkw3b1M4WElmZjZHUWgzdWo3ZGJ5NUlJNmYwaTNhd25qcHl3SHFjT1NVcTI5MF9Qb25pRnFuclp6MUhBSQ?oc=5",
+              "source": "조세일보",
+              "publishedAt": "2026-11-28T03:50:34.000Z",
+              "kind": "news"
+            },
             {
               "title": "무디스·피치 이어 S&P도 프랑스 신용등급 전망 '부정적'",
               "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1waWdSTUFCbFd5cXJpdHcwbk9xTVpjLTZwcW5tVXBCOGR3Um8teDNUVjl2bkE1WVhQb3dEeHlrNmpJWDJodjRVU2tDQ0tIOHpyQWlGVHdjZk5tWEtMLXFTWTFGMXh3ZXFuQzR5dw?oc=5",
@@ -617,40 +599,33 @@
               "kind": "news"
             },
             {
+              "title": "S&P, 프랑스 신용등급 전망 '부정적' 하향…\"재정 압박·정치 양극화\"",
+              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9jUk9ham5nSURYOGwtWWFYQXNCc2hnSlVtRHpna1pDcUlaX0dkaGdhZnJndTkxVmhlaFRLUFQ0SnJyR0ZFSS1mVzk4cnNUeTI1Wk5r?oc=5",
+              "source": "뉴스1",
+              "publishedAt": "2026-11-28T00:37:43.000Z",
+              "kind": "news"
+            },
+            {
               "title": "S&P, 프랑스 국가신용등급 전망 ‘부정적’ 하향⋯재정악화·정치불안 우려",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kOG9iZnZIR2psWlQxYmZ6bzZKcU9DeVJtWVNnVEEzTnpxZklOc1BTanpPZUhrVEFhNmxKRXF5bzFTdXJ1aFQ5UURyeWk3bVlEVlpDYnZXOHFtdw?oc=5",
+              "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBEbGJjVEhhb2tDZ2ZYN3QtZTRLNWdRSkx5SU1ET0RsSUFFeksyempobjdMUloyR0lvMkcwNFktTmxEZ2JDNm1pejNyXzNtSHRreXZKWkJiWQ?oc=5",
               "source": "브릿지경제",
               "publishedAt": "2026-11-28T00:34:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "S&P, 프랑스 신용등급전망 '부정적'…재정적자·정치혼란 경고",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9DVFpfNEtJcThucWQxSjBBNjRTY0xweGpfb3RGT2JVLTd3QTBWYU5WeEEyRGxfendsM205cDRTM1UzZWhQSVVEUzNJNlM0OHV6eW5GbVQ5alhFYnpTUU5LdNIBYEFVX3lxTE9DVFpfNEtJcThucWQxSjBBNjRTY0xweGpfb3RGT2JVLTd3QTBWYU5WeEEyRGxfendsM205cDRTM1UzZWhQSVVEUzNJNlM0OHV6eW5GbVQ5alhFYnpTUU5LdA?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-11-27T23:59:35.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "S&P, 프랑스 신용등급 전망 '부정적' 하향…재정 건전화 경고(상보) |",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBUUWU5aTZKVkxQdGNPQlZQTVhnX3RjaXdXS3Iwd0kxRXRtbklLQW1oVkZHaXoxVW5xVHFxMUtPRjYyeFE1VExYOHUta0pnRmdXZWJocnFFVjdhdXRJUFRvcVRlM1pyZndTNHpidk9FcUJUa040?oc=5",
-              "source": "연합인포맥스",
-              "publishedAt": "2026-11-27T23:42:24.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "트럼프 \"푸틴에 유럽 침략 중단 요구…우크라 종전 충분히 가능\"",
+          "title": "EU, 장기예산안 이견 못 좁혀…정상회의 조기 종료(종합)",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "트럼프 대통령, 푸틴에 \"유럽 군사 공격 중단\" 요구했다고 공개… 우크라 종전 가능성은? 🕊️",
-              "source": "뉴닉"
+              "title": "예산안 이견 못 좁혀…EU 정상회의, 결국 조기 종료",
+              "source": "마켓인"
             },
             {
-              "title": "트럼프 “푸틴에 유럽 전역 군사 공격 중단 요청…합의 가능성 크다”",
-              "source": "Chosunbiz"
+              "title": "EU, 3천조원 장기예산안 이견 재확인…정상회의 절충 실패",
+              "source": "연합뉴스"
             }
           ],
           "span": "11.27",
@@ -660,67 +635,24 @@
           "articleCount": 3,
           "articles": [
             {
-              "title": "트럼프 대통령, 푸틴에 \"유럽 군사 공격 중단\" 요구했다고 공개… 우크라 종전 가능성은? 🕊️",
-              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE85YnU4d2xBYjZlQUxOa2ZPaHNqZDlMRzlmc0FnNS1YdzF4Y040N2xsbE9kaXFsYzY3NDBodVIxY25pUlNHNDhMdXZWRm80S2F5R2FN?oc=5",
-              "source": "뉴닉",
-              "publishedAt": "2026-11-27T02:41:00.000Z",
+              "title": "EU, 장기예산안 이견 못 좁혀…정상회의 조기 종료(종합)",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5veUpYVW1aMXZoTVZKRFp0TWEwRXNtVnhaWm5oRDh5dmNGbUxEaEp2QV9nSGljUzlnUVNyNTRjTjlzdTJZVzM3QldtU0pVU2tGRjAwSlpYdDR1WFNlOUV2VdIBeEFVX3lxTE9TZWlVbzVGcWNwSjZsOTUzY29ndXd2amsxR0dfMFZCLV9FZWJnQXdodXd3REU1d2d2SlROTTlxSnFRUnNjWjVTQ2ZxQlNSVFNYZWFiQ00wT2tpSlJ2R3hDcnVRYngwdGtXeXF3VGg0aktiQ2p6aElXMg?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-11-27T04:49:51.000Z",
               "kind": "news"
             },
             {
-              "title": "트럼프 \"푸틴에 유럽 침략 중단 요구…우크라 종전 충분히 가능\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sX19GVnlyUXowbUk3QWZXMGdxcmJYZU9udzlYWHFQLTNvYmdqSDRlRndwS25KeDk0S2NnUjVnRS1IZTdsbV9RSEVXdVRrc2VHNmk0N2hyTS1HVW_SAWBBVV95cUxQbXRNYzV1NVp5SXVDcUswVWxyV1RZY0dETE5qOW51MEdDSjFmMHJSX01aOXFxcUJXLUMwX05OZ1pzRWR4QzIyRWViZTg4ekNMemI5YXB3cUpZSHBSUUlyTmk?oc=5",
+              "title": "예산안 이견 못 좁혀…EU 정상회의, 결국 조기 종료",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1GMWtzMWo4ZTB5Zmp0YW1tYjN1dHVBV1NtQzFRdFFFS1ZsOExUZUNOV1lMOTNJcHFyMzkzTS1CQk1xU1V6MEFiblg5NnE0Vi1PUVFFWkRfZkZrbVlCQ1p0Skoxb0tkclZPNU5KQ1poNmRQSTQ?oc=5",
+              "source": "마켓인",
+              "publishedAt": "2026-11-27T02:48:29.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "EU, 3천조원 장기예산안 이견 재확인…정상회의 절충 실패",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lOUVSY3RYeEY3SDZmOVZoNkpHWGpNV1B6MDlxdm04OEVlQXJuUzhwS01ZTHRuTmVSRzMzRm8yQkgybllwQl9CajRPbnVFSVBHLUZGRVJsS19EaHp1S2pwLdIBYEFVX3lxTE5lOUVSY3RYeEY3SDZmOVZoNkpHWGpNV1B6MDlxdm04OEVlQXJuUzhwS01ZTHRuTmVSRzMzRm8yQkgybllwQl9CajRPbnVFSVBHLUZGRVJsS19EaHp1S2pwLQ?oc=5",
               "source": "연합뉴스",
-              "publishedAt": "2026-11-26T19:18:04.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "트럼프 “푸틴에 유럽 전역 군사 공격 중단 요청…합의 가능성 크다”",
-              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZVlVelZ6RkExRzZVOTctRksxenl0bDBVWE5nU01CWTNjS21nRFVrLWd0cnFna3g5N3VTR0RJZlE4X0JjR19pSkN2Z09DNnAxNmJqUk9oMWNhMGlUYWJYVDRqY1l1bGY1NDluTHV3SUh5U3Npc0pscDNaWUV5VWcza0g5aGYzRHA1UTc0clpTVVFlZi1qeEtDUXVaN0V3Z9IBsgFBVV95cUxNdUFKZ0hZTWVRVExxeDcxSWt0VEtoRWg3TVc0a1ZZeVZlZldtd0NJS0ZESUxCV0x5UmZuNWtVc2lYLXZBVldFSDdDa00tcm12bi0wdHNTT2dodU4wZG12SGdTdjVYZmxMaldoV0Y5SG9hRDZjSlFDclZXSE14b1NUcUdmc0JibFNVUXlBSnBNSEU3Zjk0cnh6NGVjRmg0LWQtNkppdVJrNVpVNDdram93cHR3?oc=5",
-              "source": "Chosunbiz",
-              "publishedAt": "2026-11-26T16:43:00.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "차기 ECB 총재 '비둘기파' 스페인 데코스 낙점",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "'비둘기파' 데 코스 차기 ECB 총재로 낙점…ECB 금리 경로 바뀔까",
-              "source": "KB Think"
-            },
-            {
-              "title": "차기 ECB 총재에 '비둘기파' 스페인 데코스(종합)",
-              "source": "연합뉴스"
-            }
-          ],
-          "span": "11.26~11.27",
-          "days": 2,
-          "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
-          "articles": [
-            {
-              "title": "'비둘기파' 데 코스 차기 ECB 총재로 낙점…ECB 금리 경로 바뀔까",
-              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5BWFd0U1J4VkEzdWpJd0VYWmZTN1Y2aWtwdjlmUENqVlgwZ0NUM2xacVJfMmFQNjJlVmpYNnhtYVhOMGZJZDhjQ1hsWTJxbi13Qm15WkVTSHRnampRMDFwZjRrNGhCZDBINjR6ZGxPVjIxdw?oc=5",
-              "source": "KB Think",
-              "publishedAt": "2026-11-27T00:51:39.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "차기 ECB 총재에 '비둘기파' 스페인 데코스(종합)",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YNExYZWlxUl9sTWlOSFV6dzZMOFUxdV80YWZTdjNJNkNSZjI0S09pWVJVeXB4bVlNMDZnb01vWDMxTnRlSVVHVzBRZEFfX0g3WG5xNnByZDVKYjRUMVVZN9IBYEFVX3lxTE5YNExYZWlxUl9sTWlOSFV6dzZMOFUxdV80YWZTdjNJNkNSZjI0S09pWVJVeXB4bVlNMDZnb01vWDMxTnRlSVVHVzBRZEFfX0g3WG5xNnByZDVKYjRUMVVZNw?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-11-26T16:56:59.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "차기 ECB 총재 '비둘기파' 스페인 데코스 낙점",
-              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB2eXQ3VEFOWTNwSnJ3TUl1eU9XRkVoQW9UeW1CeE1DcEhLVjMyazJ1RlAtQ3JPVG1pVGExNGRrQUFTTzlSaUN2dHIxNlgzTjEzVGc?oc=5",
-              "source": "매일경제 마켓",
-              "publishedAt": "2026-11-26T14:44:39.000Z",
+              "publishedAt": "2026-11-27T01:23:07.000Z",
               "kind": "news"
             }
           ]
@@ -772,79 +704,97 @@
           ]
         },
         {
-          "title": "\"프랑스 극우 집권 전에 꼭\"…EU, 연말까지 예산안 합의 분투(종합)",
+          "title": "외교부, 독일에 EU 산업가속화법 관련 한국 기업 차별 방지 요청",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "佛 극우 집권에 대비하나…EU 연말까지 장기예산안 합의 시도",
-              "source": "뉴시스"
+              "title": "정부, 독일에 “EU 산업가속화법서 한국 기업도 동등 대우”",
+              "source": "경북매일"
             }
           ],
-          "span": "11.26~11.27",
-          "days": 2,
+          "span": "11.28",
+          "days": 1,
           "hasPress": false,
           "sourceCount": 2,
-          "articleCount": 3,
+          "articleCount": 2,
           "articles": [
             {
-              "title": "佛 극우 집권에 대비하나…EU 연말까지 장기예산안 합의 시도",
-              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1FazZoQkdKbXhmck83M2tvNHppNEd6V09KRExINFhTR2Q3SHU2LU9sRFJ0X3Q3c2pZTUxGb2hOVHJsNHR3d3NFRVB2MlBKRk4tX0d0Q0dRRUFZTjloR0dyQ2JNbjEycEF4bWZzelRUWm9GeXNYaWs0YtIBeEFVX3lxTE1FazZoQkdKbXhmck83M2tvNHppNEd6V09KRExINFhTR2Q3SHU2LU9sRFJ0X3Q3c2pZTUxGb2hOVHJsNHR3d3NFRVB2MlBKRk4tX0d0Q0dRRUFZTjloR0dyQ2JNbjEycEF4bWZzelRUWm9GeXNYaWs0Yg?oc=5",
-              "source": "뉴시스",
-              "publishedAt": "2026-11-27T03:17:29.000Z",
+              "title": "외교부, 독일에 EU 산업가속화법 관련 한국 기업 차별 방지 요청",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE52NjFVZ0psRXQ3NU9keEo3TDZuTkZGZGtxVzBoYWtlWkJQa2kxRHZmSFNOZmhjUmtER2RaSmhicGcxc3M0OUwwZ1JWYkxKVmJYWXdURjNXQXJwUGZ2OXlmMVNoMXBOUXVI?oc=5",
+              "source": "강원도민일보",
+              "publishedAt": "2026-11-28T06:58:14.000Z",
               "kind": "news"
             },
             {
-              "title": "\"프랑스 극우 집권 전에 꼭\"…EU, 연말까지 예산안 합의 분투(종합)",
-              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxNW5WbF9kTlhESVNBQ2tPNFZlUUo2eXdJanM2MV9KQXZBWjUzZ2RjN2hob19ZNDVkZmgyWTh1UC1EU3AxRjRvamtIRUJvREhBbzNj?oc=5",
-              "source": "뉴스1",
-              "publishedAt": "2026-11-26T22:18:19.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "\"프랑스 극우 집권 전에 꼭\"…EU, 연말까지 예산안 합의 분투",
-              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Bckk4cExtSjVsYlNXWjltSlMxUlNmUWdDTEFtblpPeUh2eEVJdXF4MkFjZFBZb3ZnSWVzS3NEOE9QOC1hSjQ3ZmNiMGdjbENqallV?oc=5",
-              "source": "뉴스1",
-              "publishedAt": "2026-11-26T12:12:07.000Z",
+              "title": "정부, 독일에 “EU 산업가속화법서 한국 기업도 동등 대우”",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5jV1ZyTFU0cDRIVjUyQldoRmlMUkItbHkzQmVRR2txbjRuRmJjbTNMeVVLT1laYjUyODBON0kxNHdMVGNjQ0FDRERveXM3MUdkazBGVFlWUlhJZw?oc=5",
+              "source": "경북매일",
+              "publishedAt": "2026-11-28T04:02:00.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "독일 총리 \"2008년 우크라 나토 가입 막은 건 실수\"(종합)",
+          "title": "'재무장' 독일, 국방비 200조원…의회, 사상 최대 예산안 승인",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "\"2008년 우크라 가입시켰어야\" 나토의 후회",
-              "source": "조선일보"
+              "title": "독일 내년 국방비 사상 최대 160조원…예산안 확정(종합)",
+              "source": "연합뉴스"
             }
           ],
-          "span": "11.24~11.25",
-          "days": 2,
+          "span": "11.28",
+          "days": 1,
           "hasPress": false,
           "sourceCount": 2,
-          "articleCount": 3,
+          "articleCount": 2,
           "articles": [
             {
-              "title": "\"2008년 우크라 가입시켰어야\" 나토의 후회",
-              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMVZHOUt3XzVQakpwaVpKWGJtWUw5V3FxNWFmQ2J1Qy1zYTdRdFFSdklDZU1uOVlCZVprMTgzUGw2UHhwbTQzejRHQk1iN0pUYXFwbmhSTXdjTUR4bWRqbk9WLWFNYW5wZzFmRDVwajRTZjlzUXVwNHdrVmRhU19zamZOM0JpWDFLLTdZeG9WZF92Y0p5VlVnUU1SV3VJQQ?oc=5",
-              "source": "조선일보",
-              "publishedAt": "2026-11-24T15:46:39.000Z",
+              "title": "'재무장' 독일, 국방비 200조원…의회, 사상 최대 예산안 승인",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1McGw1bDQwYVVsbmZmbGdWTmdfdnNweDBTUVFaUHVRTlNfQTViS0lMbVFJWmwyajVyY3hnZ3JlQnc3amF3MnlobUt2TklZMU01Qk1zdGJqNEE2YzhBYUxFeNIBeEFVX3lxTFBkOGh4OWo0QUdhekZYQVhRZWtjblJnZ1ZaeTNBNndlSFl0RGNDS1RZOXlUN3FQeHB3ZGVHNk4wT21XU1dtT3lSRFFFTHVIV3pfY040V1pDdk4taEpxLTM0V3NvVlJxQ3FLd0NMR1FuQVZFUmQ0RkxiUQ?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-11-27T21:01:58.000Z",
               "kind": "news"
             },
             {
-              "title": "독일 총리 \"2008년 우크라 나토 가입 막은 건 실수\"(종합)",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yZFB6V3ZBbm9rc1pXVWwyX1Z0UnM1eFpGdm9oaF9YTm5NVU5yNHlBN2k3cFdzVkRCa0hZRmRqcm9LbkVhM0tmTm1zY1BvRVAzOVk3clF4YVp5NG_SAWBBVV95cUxQVWF4T09hOWE0Q0xjaEF5RTFTa2xFQmF6d1N4TEZzNW43T2p3ZG9CcnF6SEUwVjN0YVl3cmp3TF9NRzVfekpKNnhJRVZrYXM2TzlMT09ERDNoalg4VktXd1c?oc=5",
+              "title": "독일 내년 국방비 사상 최대 160조원…예산안 확정(종합)",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE93dHhEbHF4MFlqVURTT0lHRTU5Nk9DcDY5YUdIaDBCbGdmNS1aRGpkWGJMaVdYcFdhM051SXRMTHFieGVfU2Y2UEp3bHNEVXhjZ09RQjg5ZU51VkswTUxHddIBYEFVX3lxTE93dHhEbHF4MFlqVURTT0lHRTU5Nk9DcDY5YUdIaDBCbGdmNS1aRGpkWGJMaVdYcFdhM051SXRMTHFieGVfU2Y2UEp3bHNEVXhjZ09RQjg5ZU51VkswTUxHdQ?oc=5",
               "source": "연합뉴스",
-              "publishedAt": "2026-11-23T19:13:53.000Z",
+              "publishedAt": "2026-11-27T18:23:56.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "마크롱, 르펜 향해 ‘겸손’ 요구…“벌써 대통령 된 듯 오만”",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "\"르펜 벌써 대통령 된듯 오만\"…마크롱 발끈",
+              "source": "연합뉴스"
+            }
+          ],
+          "span": "11.27",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "마크롱, 르펜 향해 ‘겸손’ 요구…“벌써 대통령 된 듯 오만”",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ra2xTd2VqTDFNYXJiUGRrMGtjdUhUOFVEdk9hbkhUdXNQeVpJNTVyZ0IzVGJpWS1peHNWRUdIYVZiNERMS2xIY1ZXQ1NsS3l5Yk5VcFNua1pPVWM?oc=5",
+              "source": "KBS 뉴스",
+              "publishedAt": "2026-11-27T08:39:00.000Z",
               "kind": "news"
             },
             {
-              "title": "독일 총리 \"2008년 우크라 나토 가입 막은 건 실수\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9RY3QxZzFLaVZ3OGtPNjl1dkVrT20xUFdGSkx5MWdXQlRnQ2MxSWdHQXU0NmNoLVQ1VHdQVjlycEhXUDhmREtncHFLbV8yUXg1Nl91enNsWVFOTDTSAWBBVV95cUxQWGViR2ZUTEZHQnlfQ2FaalEwd0VsN2JpcFdJOEdxaWJWeXFvTmZyTW5lS0g3MlZodmkyczZHYXNsTFBhc2lGRmZhMi1LY0FPa0VpcV9FNHBhWDFUMlhlUDc?oc=5",
+              "title": "\"르펜 벌써 대통령 된듯 오만\"…마크롱 발끈",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1HUmlYdjdvdVRiMmMwbndVby1wbVJOTmpkWWlJX1NWSnM0WDhQektMMU40TTNVbDRKTDlUUlBFUUcxbTR5S3FBZlNkTTFhQVZGZ3hURXF4bTdBQ1I0NzdMdNIBYEFVX3lxTE1HUmlYdjdvdVRiMmMwbndVby1wbVJOTmpkWWlJX1NWSnM0WDhQektMMU40TTNVbDRKTDlUUlBFUUcxbTR5S3FBZlNkTTFhQVZGZ3hURXF4bTdBQ1I0NzdMdA?oc=5",
               "source": "연합뉴스",
-              "publishedAt": "2026-11-23T16:50:30.000Z",
+              "publishedAt": "2026-11-27T08:26:24.000Z",
               "kind": "news"
             }
           ]

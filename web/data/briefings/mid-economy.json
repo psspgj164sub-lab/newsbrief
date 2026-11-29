@@ -11,7 +11,7 @@
     "monthsAvailable": 6,
     "monthsTotal": 6
   },
-  "updatedAt": "2026-11-28T21:10:25.652Z",
+  "updatedAt": "2026-11-29T21:12:43.248Z",
   "trends": {
     "months": [
       "2026-06",
@@ -42,7 +42,7 @@
           10.4,
           10.9,
           8.6,
-          3
+          5.1
         ]
       },
       {
@@ -53,7 +53,7 @@
           3.7,
           0,
           11.2,
-          7.1
+          6.1
         ]
       },
       {
@@ -64,7 +64,7 @@
           6,
           5.9,
           7.1,
-          5.7
+          5.4
         ]
       },
       {
@@ -75,6 +75,17 @@
           6,
           10.9,
           0,
+          5.1
+        ]
+      },
+      {
+        "word": "최대",
+        "values": [
+          5.4,
+          2.2,
+          3.4,
+          9.9,
+          3.6,
           4.7
         ]
       },
@@ -86,18 +97,7 @@
           11.2,
           0,
           3.6,
-          10.8
-        ]
-      },
-      {
-        "word": "최대",
-        "values": [
-          5.4,
-          2.2,
-          3.4,
-          9.9,
-          3.6,
-          3.4
+          6.4
         ]
       },
       {
@@ -108,34 +108,34 @@
           3.4,
           4.5,
           8.6,
-          6.1
+          6.4
         ]
       }
     ],
     "rising": [
       {
+        "word": "AI",
+        "change": 309
+      },
+      {
         "word": "상승",
         "change": null
-      },
-      {
-        "word": "AI",
-        "change": 300
-      },
-      {
-        "word": "인상",
-        "change": 144
       },
       {
         "word": "한국",
         "change": null
       },
       {
-        "word": "한은",
-        "change": 171
+        "word": "인상",
+        "change": 70
       },
       {
         "word": "반등",
-        "change": 102
+        "change": 70
+      },
+      {
+        "word": "급등",
+        "change": 161
       }
     ],
     "falling": [
@@ -148,12 +148,12 @@
         "change": -100
       },
       {
-        "word": "역대",
-        "change": -56
-      },
-      {
         "word": "기대",
         "change": -100
+      },
+      {
+        "word": "역대",
+        "change": -53
       }
     ]
   },
@@ -162,19 +162,19 @@
   },
   "ai": false,
   "headline": "최근 6개월 경제: 「한은, 기준금리 연 3%로 인상...2회 연속 인상」",
-  "overview": "2026.06부터 2026.11까지 6개월치 경제 기사 1,155건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「한은, 기준금리 연 3%로 인상...2회 연속 인상」(3개월), 「코스피 4.3% 상승 4,900선 회복…코스닥 8%대 급등 700선 탈환(종합)」(3개월), 「8월 수출 983억달러로 역대 3위…반도체 사상 최대」(2개월)입니다. 기간 후반으로 갈수록 상승, AI, 인상, 한국 언급은 늘고, 발동, 사상, 역대 언급은 줄었습니다.",
+  "overview": "2026.06부터 2026.11까지 6개월치 경제 기사 1,155건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「한은, 기준금리 연 3%로 인상...2회 연속 인상」(2개월), 「8월 수출 983억달러로 역대 3위…반도체 사상 최대」(2개월), 「코스피, 6,300선 회복…코스닥 매수 사이드카」(2개월)입니다. 기간 후반으로 갈수록 AI, 상승, 한국, 인상 언급은 늘고, 발동, 사상, 기대 언급은 줄었습니다.",
   "keyPoints": [],
   "issues": [
     {
       "title": "한은, 기준금리 연 3%로 인상...2회 연속 인상",
-      "span": "2026.07~2026.11",
-      "monthCount": 3,
+      "span": "2026.07~2026.08",
+      "monthCount": 2,
       "articleCount": 19,
       "summary": "",
       "headlines": [
         {
-          "title": "한은, 기준금리 연 3.25%로 0.25%p 인상",
-          "source": "2026.11"
+          "title": "기준금리 3% 시대‥한은, 두 달 연속 인상",
+          "source": "2026.08"
         },
         {
           "title": "한은, 기준금리 연 3%로 인상...2회 연속 인상",
@@ -191,10 +191,10 @@
       ],
       "articles": [
         {
-          "title": "한국은행, 기준금리 0.25%p 인상…내년 성장률 전망 4.1%",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1jb2stWFZ5YW1qY3czLTA0aGRON0NvM2ZxRzdvVHVHdl85Z3lmNlZuZGxENzgxM2NodXZULUxIMVFNTUpLa2pYd2JvYTl4cFlma2dJQWRtVHMtNVJBSENKSG85MmNMLVJxeHdUOWZn?oc=5",
-          "source": "국제뉴스",
-          "publishedAt": "2026-11-28T04:02:13.000Z",
+          "title": "한은 두 달 연속 기준금리 인상, 연 2.75%→3%로",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJVFoxckxWa3U2T05GZXRpdXVKd2pjLTR6U2h1V1dNRGhIeWtUOXZLRWpFbjY0M1BsUlFhaU0yZ0hlWHM5LXBtWUxVSS13Z3RZU2lFOVlwSWtOd9IBX0FVX3lxTE91eE9HeHp5TFJreTJzZU9EUThYbUYxcDhUTk0yXy1XNDFZR1o0VHJrX25QWmV1ZmZkb2h0UVMwWWZFVXdRUEY0YjJFNVlLVnRrSHVDRV9FemN5d3VndVdr?oc=5",
+          "source": "경향신문",
+          "publishedAt": "2026-08-27T07:00:00.000Z",
           "kind": "news"
         },
         {
@@ -216,51 +216,6 @@
           "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rV01VY3dycW5IRHd6U1lRck51YzdpSWt4NWtGQnJ6ZjV5QmI2WUlJaTl2ZUE5MmpFcUExN0NoUXU2cEZSbndhTEhVSGl0Y216ZkRDTV9uejFDZkJGUmI5WDRjclZvYVk?oc=5",
           "source": "연합뉴스TV",
           "publishedAt": "2026-07-16T07:00:00.000Z",
-          "kind": "news"
-        }
-      ],
-      "whyItMatters": ""
-    },
-    {
-      "title": "코스피 4.3% 상승 4,900선 회복…코스닥 8%대 급등 700선 탈환(종합)",
-      "span": "2026.07~2026.11",
-      "monthCount": 3,
-      "articleCount": 9,
-      "summary": "",
-      "headlines": [
-        {
-          "title": "코스피 4.3% 상승 4,900선 회복…코스닥 8%대 급등 700선 탈환(종합)",
-          "source": "2026.11"
-        },
-        {
-          "title": "코스피, 6,300선 회복…코스닥 매수 사이드카",
-          "source": "2026.08"
-        },
-        {
-          "title": "코스피 급등에 매수 사이드카 발동",
-          "source": "2026.07"
-        }
-      ],
-      "articles": [
-        {
-          "title": "코스피, 4%대 올라 4,900 탈환...코스닥, 8.1% 급등",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBiN05fMENwQzk0bXpZdnlFNUlIeDgzRV9nbl9xQm1xTlh1Z1pHOGt2VkFjWF81cjd5SXN0dm1SOUprd3p4dmdCeDJzc2dXUkw1QUtRd2xmSGtOOE1tWmllbXRyZXIwR0lHRTJoLXU4dw?oc=5",
-          "source": "YTN",
-          "publishedAt": "2026-11-27T07:34:00.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "코스피, 6,300선 회복…코스닥 매수 사이드카",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kM3hqMGRwdkpmSmEyWlRoVXgyT3ZrQnlRallFbEpzNldTTUQxSlFXU1o3dFlIMzBFN3JkcHZxUFFBbTlqdW1DU0FDOGh5RExtc29NT2czVk5sWFR1LVlTOENUU1NMYTg?oc=5",
-          "source": "연합뉴스TV",
-          "publishedAt": "2026-08-10T07:00:00.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "'매수 사이드카' 발동에도 코스피, 발목 잡힌 배경은",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9kVVhycHZNeDE5eVYyT0l4eWZNZnJaVldiUS1iS296Vl9CVDE5TXU2OGZqaEE5Y1pqdlJnSldZaDgxZnBsTThTTTkyNUtqeHFMSV9xNUlpcU93TktTRmJyS0ZLcmhhRHVjRFdDcldPYU4?oc=5",
-          "source": "연합인포맥스",
-          "publishedAt": "2026-07-22T07:00:00.000Z",
           "kind": "news"
         }
       ],
@@ -295,6 +250,40 @@
           "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBFLUVjcGVSTnQ2dEs4QTd6dm9IVV9FUG5fS0NZYkZoQUEyNHIxS1ROMG44MlBJYTNINlE4RGFjUndnYXI3MVZnQ1ZrbHB2MEFvTGdCdjY4d2Jjdmp6dnpTVkdiOE02b09pbXZFR0hB0gFyQVVfeXFMTU84UFhqbWdCcDlyZ2FWZXZKdTZ3ZU1nYWNrcVBxRjNqbGtFeWIxbWNtNnpWVWNYdDA5RWNKOWFEN1F5WFVIOUpobmdxTmk1Qlhhd2IybU15aE5RaS0tcGtnaGJVR3dEOVpnWDZKQi0xa2J3?oc=5",
           "source": "테크데일리",
           "publishedAt": "2026-08-04T07:00:00.000Z",
+          "kind": "news"
+        }
+      ],
+      "whyItMatters": ""
+    },
+    {
+      "title": "코스피, 6,300선 회복…코스닥 매수 사이드카",
+      "span": "2026.07~2026.08",
+      "monthCount": 2,
+      "articleCount": 6,
+      "summary": "",
+      "headlines": [
+        {
+          "title": "코스피, 6,300선 회복…코스닥 매수 사이드카",
+          "source": "2026.08"
+        },
+        {
+          "title": "코스피 급등에 매수 사이드카 발동",
+          "source": "2026.07"
+        }
+      ],
+      "articles": [
+        {
+          "title": "코스피, 6,300선 회복…코스닥 매수 사이드카",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kM3hqMGRwdkpmSmEyWlRoVXgyT3ZrQnlRallFbEpzNldTTUQxSlFXU1o3dFlIMzBFN3JkcHZxUFFBbTlqdW1DU0FDOGh5RExtc29NT2czVk5sWFR1LVlTOENUU1NMYTg?oc=5",
+          "source": "연합뉴스TV",
+          "publishedAt": "2026-08-10T07:00:00.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "'매수 사이드카' 발동에도 코스피, 발목 잡힌 배경은",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9kVVhycHZNeDE5eVYyT0l4eWZNZnJaVldiUS1iS296Vl9CVDE5TXU2OGZqaEE5Y1pqdlJnSldZaDgxZnBsTThTTTkyNUtqeHFMSV9xNUlpcU93TktTRmJyS0ZLcmhhRHVjRFdDcldPYU4?oc=5",
+          "source": "연합인포맥스",
+          "publishedAt": "2026-07-22T07:00:00.000Z",
           "kind": "news"
         }
       ],
@@ -403,23 +392,23 @@
       "whyItMatters": ""
     },
     {
-      "title": "원/달러 환율 1,310원대 근접…명목실효환율 2년만에 최고",
-      "span": "2026.10",
+      "title": "금융당국, 10년 고정금리 주담대 확대 추진…은행권 규제 완화 검토",
+      "span": "2026.11",
       "monthCount": 1,
-      "articleCount": 6,
+      "articleCount": 7,
       "summary": "",
       "headlines": [
         {
-          "title": "원/달러 환율 1,310원대 근접…명목실효환율 2년만에 최고",
-          "source": "2026.10"
+          "title": "금융당국, 10년 고정금리 주담대 확대 추진…은행권 규제 완화 검토",
+          "source": "2026.11"
         }
       ],
       "articles": [
         {
-          "title": "’1,310원대 근접’ 원·달러 환율…명목실효환율 2년 만에 최고",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE93M1h6SUhDYnRsN0dpNFRkQU5hOEI1Zzc2MXVwbnlWQkdpS0dPTTJiQTlBU3pJQXRXWGlqQjFVMk1tM2RJR0NWc2U1S1VtZVJhalBKMUlZSEJoR2pkOUg4eDdkS2JMdHM?oc=5",
-          "source": "연합뉴스TV",
-          "publishedAt": "2026-10-26T07:00:00.000Z",
+          "title": "10년 고정금리 주담대 출시…금융당국, 은행 촉진책 추진",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOb2NQZ3hnMjFUVFlUc29CTk5EbWtnVWRmZWVfZjh1cjFyMW1sRDYwTDA2NkROVUlGUGNta2lVYnRDaWVSNjZOclJmNUtsaVFtMWltOTFiaWxWYkdJQXBnNTdjVGc5UjR5azhLNXAtWFY3emVFQllpZDM2cDVzb21hWXBSWmktaU1ndURjbUpB?oc=5",
+          "source": "국제신문",
+          "publishedAt": "2026-11-29T10:10:00.000Z",
           "kind": "news"
         }
       ],
@@ -449,7 +438,7 @@
     },
     {
       "date": "2026.11",
-      "event": "한은, 기준금리 연 3.25%로 0.25%p 인상"
+      "event": "금융당국, 10년 고정금리 주담대 확대 추진…은행권 규제 완화 검토"
     }
   ],
   "outlook": ""

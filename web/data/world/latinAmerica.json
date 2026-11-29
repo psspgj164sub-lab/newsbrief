@@ -2,14 +2,14 @@
   "region": "latinAmerica",
   "label": "중남미",
   "range": {
-    "from": "2026-11-23",
-    "to": "2026-11-29"
+    "from": "2026-11-24",
+    "to": "2026-11-30"
   },
-  "updatedAt": "2026-11-28T21:10:30.428Z",
+  "updatedAt": "2026-11-29T21:12:48.091Z",
   "ai": false,
-  "overview": "최근 1주 중남미 관련 국내 언론 기사 179건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 정치 분야의 「“미국, 베네수엘라·이라크에 OPEC 탈퇴 압박”」(기사 11건)입니다.",
+  "overview": "최근 1주 중남미 관련 국내 언론 기사 248건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 정치 분야의 「“미국, 베네수엘라·이라크에 OPEC 탈퇴 압박”」(기사 12건)입니다.",
   "stats": {
-    "articles": 179
+    "articles": 248
   },
   "themes": {
     "economy": {
@@ -17,58 +17,62 @@
       "summary": "",
       "keywords": [
         {
+          "word": "미국",
+          "count": 10
+        },
+        {
+          "word": "교두보",
+          "count": 9
+        },
+        {
+          "word": "과테말라",
+          "count": 9
+        },
+        {
+          "word": "개통",
+          "count": 8
+        },
+        {
+          "word": "통계",
+          "count": 8
+        },
+        {
           "word": "룰라",
           "count": 7
         },
         {
           "word": "상승",
-          "count": 6
+          "count": 7
         },
         {
-          "word": "기업주식정보",
-          "count": 6
-        },
-        {
-          "word": "미국",
-          "count": 5
-        },
-        {
-          "word": "헤알화",
-          "count": 4
-        },
-        {
-          "word": "급등",
-          "count": 4
-        },
-        {
-          "word": "재정",
-          "count": 4
-        },
-        {
-          "word": "마감",
-          "count": 4
+          "word": "수출",
+          "count": 7
         }
       ],
       "items": [
         {
-          "title": "과테말라 유니패스 개통...K-관세행정 중남미 수출 교두보",
+          "title": "K-관세행정시스템, 중남미 수출 교두보 확보... 과테말라 전자통관시스템 개통",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "K-관세행정, 중남미 수출 교두보 확보했다",
-              "source": "한국세정신문"
+              "title": "과테말라 유니패스 개통...K-관세행정 중남미 수출 교두보",
+              "source": "퍼블릭타임스"
             },
             {
-              "title": "K-관세행정시스템, 중남미 수출 교두보 확보..과테말라 전자통관시스템 개통",
-              "source": "Daily NTN"
+              "title": "K-전자통관시스템 과테말라 개통…중남미 수출 교두보 확보",
+              "source": "뉴시스"
+            },
+            {
+              "title": "K-관세행정시스템, 중남미 수출 교두보 확보",
+              "source": "뉴스파이어"
             }
           ],
           "span": "11.27",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
+          "sourceCount": 11,
+          "articleCount": 11,
           "articles": [
             {
               "title": "과테말라 유니패스 개통...K-관세행정 중남미 수출 교두보",
@@ -78,17 +82,38 @@
               "kind": "news"
             },
             {
-              "title": "K-관세행정, 중남미 수출 교두보 확보했다",
-              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5wYjhUZ3poaGh1ZlY0OHpSOVlEUzcyMGtucW5waEZfbDlYY3FfZGtub3p4d2ZEWUpGdU5JZ2ZiMkladXd3azFOUjJFX05Kb2FaMHJ6X2RHU1ZQRUd5S2hUTERpTmU?oc=5",
-              "source": "한국세정신문",
-              "publishedAt": "2026-11-27T02:30:24.000Z",
+              "title": "K-전자통관시스템 과테말라 개통…중남미 수출 교두보 확보",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4xWkw0RXpGbktsUW5NMkc4aEZ1UkJKVlhGZ2d2SlliRk9zU3VvUmNXbFFfcjNDVmNkRHpuMVR0ZDBRLW1YN0xjYkMzckI3aDQ3R21fOEN4NlplbVA5Z1puetIBeEFVX3lxTE8wUlUtM0poWXZHU3IzZDdBNndBVGM1Q1psaGJ4RFZoNWRBYWhVUU84aHlxN2FZbml3dTlmMUF5N1NHY2xsM3FRNUVMVmU1ekNDOFJiTTZEZFUyUHdxMGswVnd1Z2VBZGpUMV9leHZabkxGT29rSkVMdg?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-11-27T07:04:49.000Z",
               "kind": "news"
             },
             {
-              "title": "K-관세행정시스템, 중남미 수출 교두보 확보..과테말라 전자통관시스템 개통",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CaXBGZlVVejd0SlgzZU10TkVfTVpIbXpBNUlZdkp1UDJYQWNFSW4wMVhucmdfaTRaWERTZ3VBM3FIalF3Z214a2lvcExtMkRFTVpITHJnUVZ4ZVhDLURJakpnT2g0dGVnSnc?oc=5",
-              "source": "Daily NTN",
-              "publishedAt": "2026-11-27T02:11:55.000Z",
+              "title": "K-관세행정시스템, 중남미 수출 교두보 확보... 과테말라 전자통관시스템 개통",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBZTGdCaHhhbjBEb19XMmFPbWJ1UU54dGZMTzdwM1VYRVRiNmFDX1FpU3pXenAzdWV5RUlVNlZndy1VdVJBOHgtaEFrUVBPV21HaDRqUGpKU1VaVzFWVGVVOFhyYTVDdmlPZWQtYW5R?oc=5",
+              "source": "데일리중앙",
+              "publishedAt": "2026-11-27T05:31:16.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "K-관세행정시스템, 중남미 수출 교두보 확보",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5sM2paU2pZSU9zYzRKUGZ6VEJNSUpxdTZ3MXBVcGNTYlV0NVhjMTdvSG0zX05mSHQwdDM0a1RsY282NWd1LTgyVHJoUC1QOVk3VGVLUkoyY1Bvb3R2WElNSlhxZ00tZGNxRGI3TUdfcw?oc=5",
+              "source": "뉴스파이어",
+              "publishedAt": "2026-11-27T03:32:59.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "‘K-관세행정’ 중남미 진출 속도…관세청, 과테말라에 한국형 전자통관시스템 개통",
+              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8tQXhzdm40cldwVXk0ZmVTajV4UDJEc2tqUkZHMmNENEZGOXhwSzJqMFg5VnBWNEw2ZzNoVTdGSEdDbUhhTldBeEUzb2kzZU1m?oc=5",
+              "source": "문화일보",
+              "publishedAt": "2026-11-27T02:45:52.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "K-관세행정시스템, 과테말라 전자통관시스템 개통으로 중남미 진출",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9DT3dxUXdmUVVzYzRYd0FXWFdQOFdnM3ZpMkdBbnNBa2Z1S3hpQU5NV3phV19kd0tVLTJUSWZNNGNlbWtOSVNNdnlBZHJfdnZjeUkwZGk4QXM3Zw?oc=5",
+              "source": "서남투데이",
+              "publishedAt": "2026-11-27T02:43:09.000Z",
               "kind": "news"
             }
           ]
@@ -101,13 +126,17 @@
             {
               "title": "멕시코, 미국 압박 속 \"관세회피 막자\" 아시아에 촉구",
               "source": "연합뉴스"
+            },
+            {
+              "title": "멕시코, 아시아 무역 파트너국들에 관세 회피 단속 촉구",
+              "source": "TradingView"
             }
           ],
           "span": "11.27",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
+          "sourceCount": 3,
+          "articleCount": 3,
           "articles": [
             {
               "title": "멕시코, 아시아에 관세 회피 단속 촉구…美 대중 압박 동참",
@@ -122,111 +151,154 @@
               "source": "연합뉴스",
               "publishedAt": "2026-11-27T00:56:03.000Z",
               "kind": "news"
+            },
+            {
+              "title": "멕시코, 아시아 무역 파트너국들에 관세 회피 단속 촉구",
+              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBKMm9fTGN2X1NWVmNGNnVGZG43QWlwdFpVLXVfTTh5a05JelU1WGpTdHlGbEgtQVB2cF9ZdjNzNjRLR0Z2cEsxZW4tUnkyVXlfMzFfTk00TU9DaUstT1duTnhhRU9VRktTR2NqdWN0Q2xNV1NQSWFBYw?oc=5",
+              "source": "TradingView",
+              "publishedAt": "2026-11-26T17:01:43.000Z",
+              "kind": "news"
             }
           ]
         },
         {
-          "title": "한화에어로스페이스, 브라질 방산기업과 현지 사업 협력",
+          "title": "멕시코 대통령, 쿠바와의 연대 재확인.",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "한화에어로, 브라질 방산기업과 MOU…남미 공략 확대",
-              "source": "더팩트"
+              "title": "멕시코대통령, \"쿠바와의 연대 재확인\"..모든 쿠바 봉쇄 비난",
+              "source": "뉴시스"
             }
           ],
-          "span": "11.25",
+          "span": "11.27~11.28",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 4,
+          "articles": [
+            {
+              "title": "멕시코는 쿠바와의 연대를 재확인합니다.",
+              "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBESnNqcU5LSmw5cGxHWHJ6UFRHYVhabU0yb2pXYWFKUzBydmtVaXlac0hFUzVHZFQxRDNjcDdJVmxuOVl1QzRVQmljWEFCdUpDWmIxMFZTZVptMmhCQ3ZWVzVqQmpsSUFuRE96MXB3OS1WRlZhXzd6YUJB?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-11-28T00:31:05.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "멕시코대통령, \"쿠바와의 연대 재확인\"..모든 쿠바 봉쇄 비난",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE94akNuMG44cHpselJ0X3FpWG54bWdlQjc3Y0dyb3FmSG1uTHZfYjZOSU1ROS1EVzIzYm4tbFJFUHlfX1hHS3V5ai1lVWRRVHNHdlR0a0JHS0hOZ2VUVlJNRNIBeEFVX3lxTE1vZVFyV3IwX0lpQVNpV3pFLXB3Vm1sWE5uVTdURkpTdzRNTDEzcEJyRWk2ampLTld1TlVYaXpPWVpuWjJzaHdGMUItUmV2T3pCd3paSjBIZnQzWlEwblBYanI1bDhfOHdhamZjeEhRc244UUhxV0w1bw?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-11-27T00:05:04.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "멕시코는 쿠바와의 연대를 재확인하고 금수 조치에 반대한다.",
+              "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMVQwaGNPcjBINXZiT3FqRWJPT0hRa2prTUQxVDFzb09KWkdFZEIyUFlpVE9ZYTZTZ25Od2lkWVEtdEtvMHl6YjI1RW1MaDBTUFhyM1J0cTNzbG5WXzFLV3ZORDJRbDRkd200VVpNOXFKeV8tR1Q0R29id1B1MmhXLXo4WFJkdHItR0VzcndqYWI?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-11-27T17:06:10.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "멕시코 대통령, 쿠바와의 연대 재확인.",
+              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQy1tanN2eUJRaURNYWhCN21CZWx4dHQ4Q0F5RXU1eTl0UFZVbnhxQWZsTFVhM2ZpYzMzYlVFSExjdHotcHZRTy1qYnNTVEtydHZnaGNjdndBRzFodlM5aDFvZ2NJcU8zWGFsRzBubzBKN2tMODdFSWl3VXJidmhwSFBn?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-11-27T03:37:35.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "브라질 한국상공회의소, 한·브라질 파트너십 포럼 개최",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "브라질한국상공회의소, ‘한-브 파트너십 포럼 2026’ 개최",
+              "source": "월드코리안뉴스"
+            }
+          ],
+          "span": "11.24~11.27",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "브라질 한국상공회의소, 한·브라질 파트너십 포럼 개최",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE14Sncxd0JueGQwZGNGZERhM25sRXRYUnRmWlE0aGp2NVNwdlRkSE5tbjNFbWdyLWNUdTctSW41LUh0MktiM2JDNXhuVWJ0eG1hLTY2c2lkY09aX2txSEZIbnJvbzhISjNuRWhOOA?oc=5",
+              "source": "재외동포신문",
+              "publishedAt": "2026-11-27T01:21:03.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "브라질한국상공회의소, ‘한-브 파트너십 포럼 2026’ 개최",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAwaGZGWGFUVk9oVEJzRUlFRGlpMUs3TWRsRVJsR0dZck91TjVwS1hLSlhBbnNud2tJc1drQklQMWxCTmZiakJNYzNiUmlOWS1yUnM4U2xkSWFaOTRMMzN5ZnBXaFU2enFHanV6Y2hn?oc=5",
+              "source": "월드코리안뉴스",
+              "publishedAt": "2026-11-24T02:20:17.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "한·중남미협회, ‘2026 라틴아메리카 협력센터 심포지엄’ 참석",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "외교부, 2026 라틴아메리카 협력센터 심포지엄 개최",
+              "source": "리더스타임즈"
+            }
+          ],
+          "span": "11.26",
           "days": 1,
           "hasPress": false,
           "sourceCount": 2,
           "articleCount": 2,
           "articles": [
             {
-              "title": "한화에어로스페이스, 브라질 방산기업과 현지 사업 협력",
-              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE84bkdqVjZ0dGM3eXBOVEFkN1NCY0VxT3QwaVBra3pzUndWUXNjNkhwQ0FjS083ZVp0bWFuT25IUVRvM3d0YkM3clM5WVNiZ3Q4X1VONzFoTWVIZHNPQWhsN2JabmxJcEg1Ni1n?oc=5",
-              "source": "BBS 불교방송",
-              "publishedAt": "2026-11-25T09:51:36.000Z",
+              "title": "한·중남미협회, ‘2026 라틴아메리카 협력센터 심포지엄’ 참석",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB5a3RWeEZtWHJFRmVub0hTNU9uZjE0NDhuNmMxX1luTFBkQjh1TjNUX3hDUUVUT2hkYWtOZmw3bWE5UFI0TzF6aHRGLTJPZGdnbm4teWtiWmpweXpYaDJsa0lrbmllUQ?oc=5",
+              "source": "더블유타임즈",
+              "publishedAt": "2026-11-26T08:27:25.000Z",
               "kind": "news"
             },
             {
-              "title": "한화에어로, 브라질 방산기업과 MOU…남미 공략 확대",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aOFozeFM3RGtfM2dRM2VEMlNjR0pmQjN2OC1IUWVneHRXdUVoR25wWmNXNjNBZkJTTFdKTnh4MU9OeHBQN3pUNXBBWVlrc1FtcWtnMEF4MDdad9IBVEFVX3lxTFBzeWxLcFFEaXZlc1V1dW5JQTk5NVZrNnJUTVVDR0hsbjQycjBLS01VcXMtd1d4Z053UFBrRnpsbmJPamNQbTI4LTRrUlFfd0YxczQ0Mw?oc=5",
-              "source": "더팩트",
-              "publishedAt": "2026-11-25T06:04:35.000Z",
+              "title": "외교부, 2026 라틴아메리카 협력센터 심포지엄 개최",
+              "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5HWEZfNXBjN1RQV3F5dXNPV1d0QlFIZjAzTzNVY3MyVTB0X1hsUlJjOHduY0Nkb2lCVWFiNUFZdEdteExoSkVKajlCNm9mZjV6UThmNjdtbTVFY1p0eUMwb2ZuWQ?oc=5",
+              "source": "리더스타임즈",
+              "publishedAt": "2026-11-26T06:21:00.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "멕시코 증시 그루포멕시코, 5%대 상승 마감 : 기업주식정보",
+          "title": "브라질, 美 추가 관세 추진에 강력 반발…\"굴복하지 않을 것\"",
           "summary": "",
           "whyItMatters": "",
-          "headlines": [],
-          "span": "11.24~11.28",
-          "days": 2,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 2,
-          "articles": [
+          "headlines": [
             {
-              "title": "멕시코 증시 그루포멕시코, 5%대 상승 마감 : 기업주식정보",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB5dHBHUXdjTk5WOW9OUkxyZ2FrRjFBb09iV1JOeFZySDhKZnVmbUpxRmZ1YU5lVHlFVkRWWG9KVUJrck11YlZ4N0JTbw?oc=5",
-              "source": "재경일보",
-              "publishedAt": "2026-11-28T04:27:05.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "그루포멕시코, 멕시코 증시서 3.21% 상승 마감 : 기업주식정보",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBpUmNrZXlraVNEZW1kTG13bTl3T1hTek5zVWJlQkQ1MGRldDRoQVhKWUV2Nm5PVG9nM00wU3c5ekNqR0dWY0ZPTE1kdw?oc=5",
-              "source": "재경일보",
-              "publishedAt": "2026-11-24T04:17:06.000Z",
-              "kind": "news"
+              "title": "브라질, 美 항공기·설탕 추가 관세 예고에 강력 반발",
+              "source": "연합뉴스"
             }
-          ]
-        },
-        {
-          "title": "인두스트리아스페뇰레스, 멕시코 증시 약세 속 6%대 급등 : 기업주식정보",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "11.26~11.28",
-          "days": 2,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "인두스트리아스페뇰레스, 멕시코 증시 약세 속 6%대 급등 : 기업주식정보",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB3OWtjWEVhUFAzMVpvVC1MSG1ZX090N3J3RjU1dFJLRTZ2RTFtWkxWMWY4cE01Q05LV0hVNi1nRU82aXBjaFNDcnRzUQ?oc=5",
-              "source": "재경일보",
-              "publishedAt": "2026-11-28T04:23:05.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "인두스트리아스페뇰레스, 멕시코 증시 상승세 속 급등 : 기업주식정보",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBvcTVoUjlDR3NtWXZ1eXBlZXZvSE4xQ29lVWdrS0RPV0pWSnhlWnlpU1ZUNVlqQ3EzS1ZaNzVKYnJVSGtZMEh4cVQ1aw?oc=5",
-              "source": "재경일보",
-              "publishedAt": "2026-11-26T04:17:06.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "불안 달래려 꺼낸 금융 수장 카드…흔들리던 브라질 헤알화 고개 들었다",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "11.29",
+          ],
+          "span": "11.26",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 1,
+          "sourceCount": 2,
+          "articleCount": 2,
           "articles": [
             {
-              "title": "불안 달래려 꺼낸 금융 수장 카드…흔들리던 브라질 헤알화 고개 들었다",
-              "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOU01JaG5KSTZqVFFoNEM3RHBlVHJxMlEtVFBQd1o5M01GUmVHLUUzWmt4b2h3ZG1FaWtiMEdtMUs1LTk0VENPOEFrQWQ2aTREOWh2aUFQM0t5am43MTJDeUM0eUlVTnVDQmhxYzdUTEZON1QtV2FIY2l6Zk93dkZ6VE9aTm5yUS1o?oc=5",
-              "source": "글로벌이코노믹",
-              "publishedAt": "2026-11-28T20:00:00.000Z",
+              "title": "브라질, 美 추가 관세 추진에 강력 반발…\"굴복하지 않을 것\"",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IRDM1ZWdDMFN1bFdJeExQazdNZG9meFRNUGtRYjN2eFBvUFpRQ3lZUWYxX2s0azJDOWJtdzBtNXFrSUVfdWdEcWRNck9aMmVTYXdRa3BTS05BSzdzNEZQWQ?oc=5",
+              "source": "아시아경제",
+              "publishedAt": "2026-11-26T05:26:14.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "브라질, 美 항공기·설탕 추가 관세 예고에 강력 반발",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MaGhvMkxtS3NzRzVIU04ySTJBVGhKdDFfZ3hJVTltQndzRUktQkhLNzlpdVp6QUV0ejM5SFNRakM1c09aUTdUZ1BFeFliSnlQMmFjUEs4ZEpIZzjSAWBBVV95cUxQUXo0M0pwMkpUa2J0YTZhcF9rZnpkQWQ5Z3c0a1ZueGhLMnJwdmtlb3JDaW1ybUpTZnpiNFlGcHdrNk5BMnh3dE12LWxMbVVlaWdsQWxldF9ZOFZtQmlaQzA?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-11-25T23:56:26.000Z",
               "kind": "news"
             }
           ]
@@ -238,67 +310,78 @@
       "summary": "",
       "keywords": [
         {
+          "word": "트럼프",
+          "count": 9
+        },
+        {
           "word": "미국",
-          "count": 5
+          "count": 7
         },
         {
-          "word": "체포",
-          "count": 5
+          "word": "한국",
+          "count": 6
         },
         {
-          "word": "마약왕",
+          "word": "원유",
           "count": 4
         },
         {
-          "word": "트럼프",
+          "word": "이라크",
+          "count": 4
+        },
+        {
+          "word": "OPEC",
+          "count": 4
+        },
+        {
+          "word": "상원",
           "count": 3
         },
         {
-          "word": "현상금",
+          "word": "밴스",
           "count": 3
-        },
-        {
-          "word": "두목",
-          "count": 2
-        },
-        {
-          "word": "거물",
-          "count": 2
-        },
-        {
-          "word": "검거",
-          "count": 2
         }
       ],
       "items": [
         {
-          "title": "헬기 기관총 '다다다'…'현상금 67억' 멕시코 마약왕 체포 작전",
+          "title": "로이터 통신: 미국, 베네수엘라와 이라크에 OPEC 탈퇴 촉구.",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "현상금 67억원 마약왕도 체포… 멕시코 ‘킹핀 제거작전’ 통했다",
+              "title": "로이터 \"美, 베네수엘라·이라크에 OPEC 탈퇴 압박\"",
               "source": "조선일보"
+            },
+            {
+              "title": "미국, 베네수엘라와 이라크의 OPEC 탈퇴 압박, 사우디아라비아 개입",
+              "source": "IDNFinancials"
             }
           ],
-          "span": "11.23~11.24",
+          "span": "11.27~11.28",
           "days": 2,
           "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
+          "sourceCount": 3,
+          "articleCount": 3,
           "articles": [
             {
-              "title": "헬기 기관총 '다다다'…'현상금 67억' 멕시코 마약왕 체포 작전",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WT0lDSkxoTXBkcnFyY05WR0RKQ3hTc2NtVjVfRlE0RV9uQ25lX0FkYWVUZ1hEeW9EWElJLXNqNEh2bUItenRLN3VLaFVQbmpiVjJab0todWxpZzDSAWBBVV95cUxNMDZKMGxOcVpTR3gzNlBub1FCZFdnQ0JoMi1wenB6YVZMbXRadGVBc29sSkk1dWNfSmctNUphU1V4bllSbk1wMTlfbGoxTXFPUGtScGRGYjdtTXNHZHdvUlI?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-11-24T08:18:55.000Z",
+              "title": "로이터 \"美, 베네수엘라·이라크에 OPEC 탈퇴 압박\"",
+              "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYUlocVBUVWNMcGRzaHpIaTN3VVJJSVhMNlNnNzcxazFwN21UUldpQS1VaVAtT1ZEYTJoWkxSYjBCcnpSc1ZCRDF1Yk5nM2VnZ1g2WXBSeFByaW5lZ29CSWk1QkdVeHV2Z2dlRHQtc0laOWotWU5CTU5iMVVSVGRPOTJPeW0?oc=5",
+              "source": "조선일보",
+              "publishedAt": "2026-11-28T01:12:25.000Z",
               "kind": "news"
             },
             {
-              "title": "현상금 67억원 마약왕도 체포… 멕시코 ‘킹핀 제거작전’ 통했다",
-              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQ1I5V3h5bmxOYzFwWXNjRUVfcHczV28tcENudEtSWlVvM1Zkb1pRVlVNOVZiNVlUTXAxbWNHOHFfZW9McnIwV19wZEdMbWRXU0lEejRSRE4xODFNRjIxVFo2UVNwSkwtSzdidXAwaTRtQndqd1hXUTMwd0F1X0tjWG91YXNaS0wyOVlBRnNoNVkxSmNBWW5hTjhjT2JGZw?oc=5",
-              "source": "조선일보",
-              "publishedAt": "2026-11-22T15:53:24.000Z",
+              "title": "미국, 베네수엘라와 이라크의 OPEC 탈퇴 압박, 사우디아라비아 개입",
+              "link": "https://news.google.com/rss/articles/CBMikgNBVV95cUxPZDJzSmtBRjU2MTB2emVUalVqYmM3cG1FTUctcGo1WlRCOVVTdW1UdXRzeDZMdXBvZGM1TlduU3N6VXBjTW9WQ0UzYm5GYXowaU80VEhReHZqSWh5NEdNdU9aaFJjU1hlYTNJbjEtNFRNazNRQThBdThjRGtYblAzUW5kbGhIVGh2akRZa0IxdS15VGZYQU9tZWlrd2N3VXB6LW5IdjVmNWltT0FXYWc2azNKZENfTzE0UVlhZkY3ckFlU3ZKcEhwRGJjc0JCTDNkZDNZZ2NPS0d5Z3otUUdtYk90eU8xa2Z0Smp1SlZGcXozcU9MdzZOWmhET3phaUlXZU5hMVZyZmE3NnppWU5MSVRvQ1lFX3dwMDF1anhucHRPWXhwNnRvNl9zRVdzcU9aTS1WUG9SVUJiMlRJZG1GVFNwR0lnOWZORkpXU2NOUm9aeHdiMFc5RjFRYmMzZm9rQXdyamxWU091Z3JveEVRUFZ5eVh3MGRQN2NpR0ItZWlxcnEyM2s1UHVpNjcwWnVlTHc?oc=5",
+              "source": "IDNFinancials",
+              "publishedAt": "2026-11-27T16:20:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "로이터 통신: 미국, 베네수엘라와 이라크에 OPEC 탈퇴 촉구.",
+              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9Zd1dCSTUyLXZHUlNrWmI0YVhBRE5QTjhwMlV2eVFTdGtyOTlYcFEtMVNPVWtWNjlvR0NhemxxV1UtaFlTdTlNUE1vMy01ZDFJMXgtMjgwZGJNaEdaWm9QdVAwMm9qOWM5WnVGaW5vT29aaFl5dDNCcA?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-11-27T13:25:40.000Z",
               "kind": "news"
             }
           ]
@@ -309,6 +392,10 @@
           "whyItMatters": "",
           "headlines": [
             {
+              "title": "미 상원, 밴스 '정치 후원자에 원유 사업 특혜' 의혹 조사",
+              "source": "SBS 뉴스"
+            },
+            {
               "title": "美상원, 밴스 '정치 후원자 원유 사업 특혜' 의혹 조사",
               "source": "연합뉴스"
             }
@@ -316,9 +403,16 @@
           "span": "11.24",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
+          "sourceCount": 3,
+          "articleCount": 3,
           "articles": [
+            {
+              "title": "미 상원, 밴스 '정치 후원자에 원유 사업 특혜' 의혹 조사",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9WX2k4UFFkQTFHQjNseUQ3ZlI2X2NWdVczaGkzUFR0cWc3bWN1QWtDeXBKd012dHhqM1RMVDg4cE9lNHBHbk0tUlFzQW5KTF9MT0ZNR19hU181VG16ZWlYSmRtRk4ybnBMcHc?oc=5",
+              "source": "SBS 뉴스",
+              "publishedAt": "2026-11-24T06:24:29.000Z",
+              "kind": "news"
+            },
             {
               "title": "미 상원, 밴스 ‘정치 후원자 원유 사업 특혜’ 의혹 조사",
               "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Ga2ZYYzdEV2U2OEtfZEZNUWxhSW4tRkN0R0xRR0h6WTNNWlo2YnpucEQ0RUgtcERWLXdLZXNwWFZIbXFfYkZTYUJNdWFUMVNtc1hhdXpLUGVXSTg?oc=5",
@@ -331,6 +425,53 @@
               "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1kaEoxdUdEU0M1UC1zRC1FY1ctZzZid3d4VmF3cjR1N1JCYktUeFB3RS02QjIzc3hoMWhoTzQ3Wnd1NXhsRnF4YUF5Sm5tQVcxQWZOWXdXY0VqS0XSAWBBVV95cUxQY1FpblZvMzViWGNoaEExLW54Z3RZMDFNLU9ENmdxMWFGMl9ld290WjhaQ1p0SHJuQ04xTnhXWnFIT1NDSlFVSmkxZllmaGZUSkRDcjZEcmRTRVNuOGZ1RjY?oc=5",
               "source": "연합뉴스",
               "publishedAt": "2026-11-24T06:03:15.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "헬기 기관총 '다다다'…멕시코 마약왕 체포 작전",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "11.24",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "헬기 기관총 '다다다'…멕시코 마약왕 체포 작전",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zXzBOWmpORDkyc21BUEZ1WGZOcnNQQktmSnBPOEJTYjNCal9wWkJzSVpCVzRocVVEMkF4NEhpWWpaWEVxUHJ0X2dWNVhwcUhZSFB5RDFlX2JwSDDSAWBBVV95cUxQRC1odEhaRDBJTTlSSHpfSjNCV212RURXdnVjREcwRmoxa3pOblAwcGRNb2xNTWtWSWZ0cDh1NFhCTTNtWkdDTG5INUhIdk9GNWtiSGpFdEJnV1N1VVlGdWQ?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-11-24T08:30:52.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "헬기 기관총 '다다다'…'현상금 67억' 멕시코 마약왕 체포 작전",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1OUDUxalo1bFdVNzFQaFlwR09SRUhvaG80ZWVJV2J4WGVIa0t2YkZlajVjQjhUZU90a0hnZlNSWXk5RE91aVlXSG03dkpjbjBFaTFNeXEzMmN5bkXSAWBBVV95cUxObC01ODdvRnBSS0hWYkc3WGw3VTJ1QnJMVDBKZTRwbEw4aHAwaHdIWFd4cS1fZWJNWEtCREpHVkhTVHVYSkVOX2pUWjdERlhzZ3NsVUpKbjFxZUdwTnM1bEQ?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-11-24T08:26:51.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "여행 중 돌연 심정지… '고려거란전쟁' 故 박민재 2주기",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "11.29",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 1,
+          "articles": [
+            {
+              "title": "여행 중 돌연 심정지… '고려거란전쟁' 故 박민재 2주기",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBzZU9yVF8tMnFNVXVHNERJcWl4NDZmTWx5UmszUmNFVHZ3TjJaU2c4TlhkSVBfRVR2WGxRRU01TlpVZXJZUVZfN0xnYklnbVI0MDl6cm5HdlBNd1I0MVFWRFI4bkxzVFUyNUhfdzJR0gFzQVVfeXFMTjhwdFYxdkVRWTZFazRlaVV1b0dwYnhhQVRwTXpuUzVISUFLNWYyXy0wX3h6X2tpSnd5dkd5dk5yQ3Rud25sY1FQSG9HVExHbGNjWXFYVVJmSFlJMVJUcFJTRVEyTEtXRDVOZjNWNVVuSTZBcw?oc=5",
+              "source": "한국일보",
+              "publishedAt": "2026-11-29T05:10:00.000Z",
               "kind": "news"
             }
           ]
@@ -356,7 +497,7 @@
           ]
         },
         {
-          "title": "미국의 범죄 신고 전화가 멕시코에서 논란을 불러일으켰다.",
+          "title": "사회 한국전쟁 민간인 희생자 명예회복 최선",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
@@ -367,50 +508,10 @@
           "articleCount": 1,
           "articles": [
             {
-              "title": "미국의 범죄 신고 전화가 멕시코에서 논란을 불러일으켰다.",
-              "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbnZtM2RzRWRvUl8tb0lrZktMV0tPbWRXaUFmS0NRVU1IcEswc2dFYTJ3aV9JXzlBQklGeWhNUWNreV94WmtFQVgxR1c0YjdmOWh1dldEdkNQZGdURmw2YW5sQ0pSRUFTengtcHlabUxWQXRBcFRRamVYV1VzMVhLMGF2UWJIMFZna0xmQy02QVU?oc=5",
-              "source": "Vietnam.vn",
-              "publishedAt": "2026-11-28T04:36:01.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "167억 저택보다 안전한 군사기지...군 관사로 옮기는 미국 장관들",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "11.28",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 1,
-          "articles": [
-            {
-              "title": "167억 저택보다 안전한 군사기지...군 관사로 옮기는 미국 장관들",
-              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9vcXVCTlJNaUhDLXhlLUdCc25wQV9QSDc1ODBRZUI1eTZ2NU10ajVGd3VsUUpqZmlFb29FV3hKNHUwR1A2LVFURTl4WGthUDNvMDNWRVcxNHBySk0zNE1jM0w1Z2xiLWZ6bGlicmRVSdIBc0FVX3lxTE4zOTRGdUxFRE9WcldPUVdRY2phZUNMUEpSM1VINUxCejVzVkQtXzRZdG91bkJ4UzJ4OGlQTHYzZW11a2QyMHlYVEZTS1hVZFBmd3FLdVFXUS1lc05mWUhqa2JsbUNhODBURFN5QkFFMXlGRjg?oc=5",
-              "source": "여성신문",
-              "publishedAt": "2026-11-28T04:15:10.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "세계 네 번째 수출 '1조 달러'라는데…왜 이렇게 서민들은 살기 힘든가",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "11.28",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 1,
-          "articles": [
-            {
-              "title": "세계 네 번째 수출 '1조 달러'라는데…왜 이렇게 서민들은 살기 힘든가",
-              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00SXJtajh6LXlNdnNrVkZ4UG9rTW5NVXlFLTVHTWIxeHJpYlhXaGhyRjBvMDhTMDdjUzhSN21qZHZ2dTY1UzZCN0QydEtmNlpQcnptc0UyWG05T1hfeU4zMEpib1JtQVB4aUx3?oc=5",
-              "source": "프레시안",
-              "publishedAt": "2026-11-27T22:29:55.000Z",
+              "title": "사회 한국전쟁 민간인 희생자 명예회복 최선",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DR3JQNGZBRnQ1czVYblltYXVyUDI4UUdidjlDTWs3emJPMWhmZVBsMTdJX3BScnU2MUhqbjZUR2pTZzNjQk1weS1xUXBmVEgxNjNTS2Y5UjNqZw?oc=5",
+              "source": "뉴스케이",
+              "publishedAt": "2026-11-28T05:15:46.000Z",
               "kind": "news"
             }
           ]
@@ -423,18 +524,18 @@
       "keywords": [
         {
           "word": "미국",
-          "count": 13
+          "count": 15
         },
         {
           "word": "룰라",
+          "count": 14
+        },
+        {
+          "word": "OPEC",
           "count": 12
         },
         {
           "word": "이라크",
-          "count": 11
-        },
-        {
-          "word": "OPEC",
           "count": 11
         },
         {
@@ -446,12 +547,12 @@
           "count": 9
         },
         {
-          "word": "관세",
-          "count": 8
+          "word": "개설",
+          "count": 7
         },
         {
-          "word": "개설",
-          "count": 6
+          "word": "관세",
+          "count": 7
         }
       ],
       "items": [
@@ -476,8 +577,8 @@
           "span": "11.27~11.29",
           "days": 3,
           "hasPress": false,
-          "sourceCount": 11,
-          "articleCount": 11,
+          "sourceCount": 12,
+          "articleCount": 12,
           "articles": [
             {
               "title": "미국 정부, 베네수엘라·이라크에 OPEC 탈퇴 권유…원유 공급 변수 부상",
@@ -524,6 +625,135 @@
           ]
         },
         {
+          "title": "멕시코 대통령, 美 DEA 제보 핫라인 개설에 공식 항의...\"또 다른 간섭\"",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "멕시코, 美 DEA 제보 핫라인 개설에 공식 항의…“주권 침해이자 또 다른 간섭”",
+              "source": "뉴스아이이에스"
+            },
+            {
+              "title": "멕시코 대통령, 미국 DEA의 카르텔 신고센터 개설에 공식 항의",
+              "source": "파이낸스투데이"
+            }
+          ],
+          "span": "11.28~11.29",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "멕시코, 美 DEA 제보 핫라인 개설에 공식 항의…“주권 침해이자 또 다른 간섭”",
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5fYmxMeUctQVB2NUJTWVVNamdyOTk5RjI5UV83VmhCem1ZaTV0Y2JIM19maTk0VDJHYkV4M1VRZ2NKc09ZTkc5bXBTdmtvTnBLZlNxWk92YVBOeVB0ZDBIWDZTYi1ycE02REFJVTNfT3R6d9IBckFVX3lxTE5fYmxMeUctQVB2NUJTWVVNamdyOTk5RjI5UV83VmhCem1ZaTV0Y2JIM19maTk0VDJHYkV4M1VRZ2NKc09ZTkc5bXBTdmtvTnBLZlNxWk92YVBOeVB0ZDBIWDZTYi1ycE02REFJVTNfT3R6dw?oc=5",
+              "source": "뉴스아이이에스",
+              "publishedAt": "2026-11-29T01:11:05.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "멕시코 대통령, 美 DEA 제보 핫라인 개설에 공식 항의...\"또 다른 간섭\"",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA0al9MRTJXZThqYkVGQThCWTJqUDRaUk1rTjliNlRlS2d4NlNqdlZ5MWdLZTlEZVBfYmZDektXLXZnY2JnMXNJQzBlV0NCMVZFM1Y4UXhHV3ppZnFQREFNa3I3T3loR3hNbHNqSEhtQWZYM00?oc=5",
+              "source": "동방일보",
+              "publishedAt": "2026-11-28T03:25:33.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "멕시코 대통령, 미국 DEA의 카르텔 신고센터 개설에 공식 항의",
+              "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNUxTSEVDRTQyQmFXQjVBb092aTBNWUJVYUhQNXFDNVVvYk1PZXZCdmpzeVZnQnVCRWluMkt3UDB2VWVVSnNNb1FuWDJ2U1pvU3NzNGxkb0dRWFZ4SkZnZ3lYSEFadGlPTkc3M3M0VTcwSzEwU0RtZVhmUUljaTRNZFFkSnBFbzl2U20yczNnd3FFWWdN?oc=5",
+              "source": "파이낸스투데이",
+              "publishedAt": "2026-11-27T23:57:41.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "국제해양법재판소, 아르헨 포클랜드 유전 개발 중단 요구 기각",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "국제법정, '포클랜드 제도 英석유개발 중단' 아르헨 요구 기각",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "국제해양법재판소, 아르헨티나 유전 중단 신청 기각",
+              "source": "토큰포스트"
+            }
+          ],
+          "span": "11.28~11.29",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "국제해양법재판소, 아르헨 포클랜드 유전 개발 중단 요구 기각",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE50RVFmTUNJY2tQeUZlcmpnSnJjN01JUHo4S3l2djNnT1B6SlJSODFzZ0JwYzNqY0NPTzZEUlVMRzVxYmpMd1hMSEFfRTRhclBOOVRwdF81dGhoUHlmNFlCTdIBeEFVX3lxTE80VDFvSS05R1FKNUhBN3BPLWY3ZlQ0R19mSWw2cWRkV1NZMTdaazZFdkY5SmpFZkRTYnVBNFh1ay1TMVVPZFl1dG5leS1pWVFuUUxKYU5iNHZsSDR5NzFUUTRpTHNqRmdLd0FKSUhVY1FMZWp3OFl2Xw?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-11-28T17:08:27.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "국제법정, '포클랜드 제도 英석유개발 중단' 아르헨 요구 기각",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wU2tnVldEZFZuaml4Mk9aZ0NOWlJDeUtIODUyWDlzOGRmTXp4bEFIY1NzM3hYTERvM0s0Vk5ZXzJLRndxS3JqRnRwMXNqaVh5WVMwak40R3ExUUMxSGJ2SNIBYEFVX3lxTE1wU2tnVldEZFZuaml4Mk9aZ0NOWlJDeUtIODUyWDlzOGRmTXp4bEFIY1NzM3hYTERvM0s0Vk5ZXzJLRndxS3JqRnRwMXNqaVh5WVMwak40R3ExUUMxSGJ2SA?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-11-28T15:46:22.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "국제해양법재판소, 아르헨티나 유전 중단 신청 기각",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBBd3ZCcEhiR1JxSHdpelptT0NXdU5SdUJ4bTZ4bUxSU2MtV3I1dHI5dWJqZHZFbGdOME1iR3ZDbUxvMUprT1ZGR283QTZmc2ptaW9EVHlkRUlhOTBwNUdIWFF3TnTSAWRBVV95cUxQQXd2QnBIYkdScUh3aXpabU9DV3VOUnVCeG02eG1MUlNjLVdyNXRyOXViamR2RWxnTjBNYkd2Q21MbzFKa09WRkdvN0E2ZnNqbWlvRFR5ZEVJYTkwcDVHSFhRd050?oc=5",
+              "source": "토큰포스트",
+              "publishedAt": "2026-11-28T12:43:59.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "아르헨티나 의회, 중앙은행의 정부 지출용 화폐 발행 제한",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "아르헨티나, 중앙은행의 정부 재정 지원 금지",
+              "source": "토큰포스트"
+            },
+            {
+              "title": "아르헨 국회, 중앙은행의 정부자금 화폐발행 금지안 가결",
+              "source": "뉴시스"
+            }
+          ],
+          "span": "11.27",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "아르헨티나, 중앙은행의 정부 재정 지원 금지",
+              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5VYWItRU1KSnhmQXNTdGd6OWw1dzVwWGplcDdfdVNranpjMmttZ29KMXltaTFveG1jdHQzeWRmanFjR0FNLXk2b1dHdnZUWGlkaUMwcXdEZVrSAV5BVV95cUxPcmxEcXpUZURfMzJSR1c1S19ZYWF5U2xCSGpBN19zZEExM19ZYmFLNlpJaDYtNmpETXBmQ3JvMmU5TndzYm9ZcE0xVEQ1YXRPRGZSeW1UWENydGpMNDlR?oc=5",
+              "source": "토큰포스트",
+              "publishedAt": "2026-11-27T11:51:19.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "아르헨티나 의회, 중앙은행의 정부 지출용 화폐 발행 제한",
+              "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxPbjE1ZXBlZTM5ekppQS1JZFFYdHBrWC0yMXhqT3VPUkNrLUxVYVVHcDJmc1VVWTg5YlZseXUtb2E3OUtwWVdnbkVzWTJoVU8zLVBqY1lHbU9RQnA5aU9KOFRrR2ZlUkZUWmVkOWxXQU15YWFJM1JDN3FVNngwRE8xNElMaTdxczlHWGczdnlpa05UVDFqZ09Ia1A5MjNzVkVpN2RCY21wRmgtN1FiUWhEbE9jUVJvZVpDSldyZ3VlbmY3cEZ6bGxHYUFiTXQ5VUNsTnV5RzNibGlLTG5tY1hZV1Zrdk1hYnRTUmM4NGlnNXVUS3AwdjY1U2Y0cWpQM2VQdXkxQmhmOUxNSldOWXlLWkxRRDRVVkFvRFo2UWRDOTBzNmwxRzdNUzk0bjNWYnJ1ZVRDekZXQXBOLU1sMkl1a19YZWxoVDFrN3ZxdGhSeWE0OWZOR0dqSUIzZjFfeXNabmxtSlZ4ay0yc2VUcng1Q0tCNl8?oc=5",
+              "source": "IDNFinancials",
+              "publishedAt": "2026-11-27T09:20:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "아르헨 국회, 중앙은행의 정부자금 화폐발행 금지안 가결",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA2ZDcxdEFJdHUxejFLT2ExVWNoaFNzLXJOOC02dWt3Q2hIYmp0a1NNRjdHYWhFV2tOcUJUMHVhRXZ1VGV2RUtOM2hsb0hNMVhzYWlnbmxmSnBQY0pRMDRDdtIBeEFVX3lxTE9HbHZSV0duTGxPV0hPRUpuN2FDckl4RXNGY0lfZFdQb2pfeW1IVGdIWUNsWFI5dmUtamJmTTE2LUVRa00zVUU3WDcxN0J1R1NrRC1EZHBHNHV3cU1zY1RYV043YVNhZWZpc2ctYUFQQzB4dzlTMUE1Uw?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-11-26T23:34:18.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
           "title": "멕시코 대통령, 쿠바와의 연대 재확인.",
           "summary": "",
           "whyItMatters": "",
@@ -537,7 +767,7 @@
           "days": 2,
           "hasPress": false,
           "sourceCount": 2,
-          "articleCount": 3,
+          "articleCount": 4,
           "articles": [
             {
               "title": "멕시코는 쿠바와의 연대를 재확인합니다.",
@@ -554,106 +784,17 @@
               "kind": "news"
             },
             {
+              "title": "멕시코는 쿠바와의 연대를 재확인하고 금수 조치에 반대한다.",
+              "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMVQwaGNPcjBINXZiT3FqRWJPT0hRa2prTUQxVDFzb09KWkdFZEIyUFlpVE9ZYTZTZ25Od2lkWVEtdEtvMHl6YjI1RW1MaDBTUFhyM1J0cTNzbG5WXzFLV3ZORDJRbDRkd200VVpNOXFKeV8tR1Q0R29id1B1MmhXLXo4WFJkdHItR0VzcndqYWI?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-11-27T17:06:10.000Z",
+              "kind": "news"
+            },
+            {
               "title": "멕시코 대통령, 쿠바와의 연대 재확인.",
               "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQy1tanN2eUJRaURNYWhCN21CZWx4dHQ4Q0F5RXU1eTl0UFZVbnhxQWZsTFVhM2ZpYzMzYlVFSExjdHotcHZRTy1qYnNTVEtydHZnaGNjdndBRzFodlM5aDFvZ2NJcU8zWGFsRzBubzBKN2tMODdFSWl3VXJidmhwSFBn?oc=5",
               "source": "Vietnam.vn",
               "publishedAt": "2026-11-27T03:37:35.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "국제해양법재판소, 아르헨 포클랜드 유전 개발 중단 요구 기각",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "국제법정, '포클랜드 제도 英석유개발 중단' 아르헨 요구 기각",
-              "source": "연합뉴스"
-            }
-          ],
-          "span": "11.29",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "국제해양법재판소, 아르헨 포클랜드 유전 개발 중단 요구 기각",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE50RVFmTUNJY2tQeUZlcmpnSnJjN01JUHo4S3l2djNnT1B6SlJSODFzZ0JwYzNqY0NPTzZEUlVMRzVxYmpMd1hMSEFfRTRhclBOOVRwdF81dGhoUHlmNFlCTdIBeEFVX3lxTE80VDFvSS05R1FKNUhBN3BPLWY3ZlQ0R19mSWw2cWRkV1NZMTdaazZFdkY5SmpFZkRTYnVBNFh1ay1TMVVPZFl1dG5leS1pWVFuUUxKYU5iNHZsSDR5NzFUUTRpTHNqRmdLd0FKSUhVY1FMZWp3OFl2Xw?oc=5",
-              "source": "뉴시스",
-              "publishedAt": "2026-11-28T17:08:27.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "국제법정, '포클랜드 제도 英석유개발 중단' 아르헨 요구 기각",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wU2tnVldEZFZuaml4Mk9aZ0NOWlJDeUtIODUyWDlzOGRmTXp4bEFIY1NzM3hYTERvM0s0Vk5ZXzJLRndxS3JqRnRwMXNqaVh5WVMwak40R3ExUUMxSGJ2SNIBYEFVX3lxTE1wU2tnVldEZFZuaml4Mk9aZ0NOWlJDeUtIODUyWDlzOGRmTXp4bEFIY1NzM3hYTERvM0s0Vk5ZXzJLRndxS3JqRnRwMXNqaVh5WVMwak40R3ExUUMxSGJ2SA?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-11-28T15:46:22.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "멕시코 대통령, 美 DEA 제보 핫라인 개설에 공식 항의...\"또 다른 간섭\"",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "멕시코 대통령, 미국 DEA의 카르텔 신고센터 개설에 공식 항의",
-              "source": "파이낸스투데이"
-            }
-          ],
-          "span": "11.28",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "멕시코 대통령, 美 DEA 제보 핫라인 개설에 공식 항의...\"또 다른 간섭\"",
-              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5wVjdIdnNfVDRvMk84c081R0hKUFFtZjZvZEhjc2lOSGh6d2k3cC1TMlQxSUdERWJvQ2J4UXROVWVrbkFoTnc3c3ladmV0VG9WazFNSjdaS1Z6ZC1TRFFwQ2ExQnNuZXJXaTBJ?oc=5",
-              "source": "서울뉴스통신",
-              "publishedAt": "2026-11-28T03:25:33.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "멕시코 대통령, 미국 DEA의 카르텔 신고센터 개설에 공식 항의",
-              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9pWWVsY3FGVlUzRlhIS3NLY2Q5Uk9makxiRVhsRXdXMktzQmZDbG40RklGdlExLTR2SHA5X3ljSGxpTWFJVC1rWFkwNjFKM3dlMzJuY19TUTFWdUQtWUlsTzlUTlJ3Wl9WSmxtSA?oc=5",
-              "source": "파이낸스투데이",
-              "publishedAt": "2026-11-27T23:57:41.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "아르헨티나 의회, 중앙은행의 정부 지출용 화폐 발행 제한",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "아르헨 국회, 중앙은행의 정부자금 화폐발행 금지안 가결",
-              "source": "뉴시스"
-            }
-          ],
-          "span": "11.27",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "아르헨티나 의회, 중앙은행의 정부 지출용 화폐 발행 제한",
-              "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxPbjE1ZXBlZTM5ekppQS1JZFFYdHBrWC0yMXhqT3VPUkNrLUxVYVVHcDJmc1VVWTg5YlZseXUtb2E3OUtwWVdnbkVzWTJoVU8zLVBqY1lHbU9RQnA5aU9KOFRrR2ZlUkZUWmVkOWxXQU15YWFJM1JDN3FVNngwRE8xNElMaTdxczlHWGczdnlpa05UVDFqZ09Ia1A5MjNzVkVpN2RCY21wRmgtN1FiUWhEbE9jUVJvZVpDSldyZ3VlbmY3cEZ6bGxHYUFiTXQ5VUNsTnV5RzNibGlLTG5tY1hZV1Zrdk1hYnRTUmM4NGlnNXVUS3AwdjY1U2Y0cWpQM2VQdXkxQmhmOUxNSldOWXlLWkxRRDRVVkFvRFo2UWRDOTBzNmwxRzdNUzk0bjNWYnJ1ZVRDekZXQXBOLU1sMkl1a19YZWxoVDFrN3ZxdGhSeWE0OWZOR0dqSUIzZjFfeXNabmxtSlZ4ay0yc2VUcng1Q0tCNl8?oc=5",
-              "source": "IDNFinancials",
-              "publishedAt": "2026-11-27T09:20:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "아르헨 국회, 중앙은행의 정부자금 화폐발행 금지안 가결",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA2ZDcxdEFJdHUxejFLT2ExVWNoaFNzLXJOOC02dWt3Q2hIYmp0a1NNRjdHYWhFV2tOcUJUMHVhRXZ1VGV2RUtOM2hsb0hNMVhzYWlnbmxmSnBQY0pRMDRDdtIBeEFVX3lxTE9HbHZSV0duTGxPV0hPRUpuN2FDckl4RXNGY0lfZFdQb2pfeW1IVGdIWUNsWFI5dmUtamJmTTE2LUVRa00zVUU3WDcxN0J1R1NrRC1EZHBHNHV3cU1zY1RYV043YVNhZWZpc2ctYUFQQzB4dzlTMUE1Uw?oc=5",
-              "source": "뉴시스",
-              "publishedAt": "2026-11-26T23:34:18.000Z",
               "kind": "news"
             }
           ]

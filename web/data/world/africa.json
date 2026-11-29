@@ -2,14 +2,14 @@
   "region": "africa",
   "label": "아프리카",
   "range": {
-    "from": "2026-11-23",
-    "to": "2026-11-29"
+    "from": "2026-11-24",
+    "to": "2026-11-30"
   },
-  "updatedAt": "2026-11-28T21:10:30.531Z",
+  "updatedAt": "2026-11-29T21:12:48.124Z",
   "ai": false,
-  "overview": "최근 1주 아프리카 관련 국내 언론 기사 128건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 전쟁·안보 분야의 「남부발전, 에티오피아 참전기념비 건립 후원」(기사 7건)입니다.",
+  "overview": "최근 1주 아프리카 관련 국내 언론 기사 122건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 전쟁·안보 분야의 「참전용사 후손과 약속 지켰다… 유엔기념공원에 에티오피아 기념비 건립」(기사 6건)입니다.",
   "stats": {
-    "articles": 128
+    "articles": 122
   },
   "themes": {
     "economy": {
@@ -17,123 +17,39 @@
       "summary": "",
       "keywords": [
         {
+          "word": "수출",
+          "count": 13
+        },
+        {
+          "word": "글로벌",
+          "count": 6
+        },
+        {
+          "word": "달러",
+          "count": 5
+        },
+        {
           "word": "코트라",
           "count": 4
         },
         {
-          "word": "상승",
+          "word": "생계",
           "count": 4
         },
         {
-          "word": "증시서",
-          "count": 4
-        },
-        {
-          "word": "마감",
-          "count": 4
-        },
-        {
-          "word": "기업주식정보",
-          "count": 4
-        },
-        {
-          "word": "수출",
+          "word": "급증",
           "count": 3
         },
         {
-          "word": "역량",
-          "count": 2
+          "word": "상승",
+          "count": 3
         },
         {
-          "word": "급등",
-          "count": 2
+          "word": "결제",
+          "count": 3
         }
       ],
       "items": [
-        {
-          "title": "남부발전, 에티오피아 6·25 참전기념비 건립 후원",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "'6·25 참전' 에티오피아 기념비 부산에 세웠다",
-              "source": "매일경제"
-            },
-            {
-              "title": "남부발전, 에티오피아 참전 75주년 맞아 기념비 건립 후원",
-              "source": "핀포인트뉴스"
-            }
-          ],
-          "span": "11.26",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
-          "articles": [
-            {
-              "title": "'6·25 참전' 에티오피아 기념비 부산에 세웠다",
-              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9iRHVSdWpXNW4tSFRRZFFMaDREZUFTMmd4bWI1QThJVnBUb2ZzTjlnbC1xb19MUVRSYkJFd3dEYWd1SEZhajA1R1F2eTNnLUhVZG1hc0hn?oc=5",
-              "source": "매일경제",
-              "publishedAt": "2026-11-26T08:22:03.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "남부발전, 에티오피아 6·25 참전기념비 건립 후원",
-              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcTJoWkxlZXpZQUFuM0FCbDRFYndqaTYxc0YyRFQwVzN2S0FyRkVrOENpYjd6VE5uVFBFbTJyVnVUOTZHNV81SWJCaGktX042SnoxUHRZNEE0OHBQUW81LVlHbkRaNC1NMEFyUkp3cXlBOVJKWDgzZlJORHVzUDgxYdIBgAFBVV95cUxOcTJoWkxlZXpZQUFuM0FCbDRFYndqaTYxc0YyRFQwVzN2S0FyRkVrOENpYjd6VE5uVFBFbTJyVnVUOTZHNV81SWJCaGktX042SnoxUHRZNEE0OHBQUW81LVlHbkRaNC1NMEFyUkp3cXlBOVJKWDgzZlJORHVzUDgxYQ?oc=5",
-              "source": "뉴데일리 경제",
-              "publishedAt": "2026-11-26T07:08:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "남부발전, 에티오피아 참전 75주년 맞아 기념비 건립 후원",
-              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9KV25udVplemhPTVZEbExSVGRiNHFhQ2ZiRG9EeUlKN0tjUHVjbEJQUF9IQnBxOFFGRkN3bHRJX01VdW85VTlMVHBBVTJ5QjFmaTBJN1VFanRFdWE2MTBZSm5LSV8xT1JfS2FEQ2I5Y09ibVXSAXdBVV95cUxPVWJsNzJ6dWt0WGpTX0YzaERuMTkxZEdhNjdRa0x3bkNpMUV1VFNkY1BiZGRPOUtOUTUzNkdKTjVKTUdnNjhyZl9IQXBwZlQ2bjBFT1VVeWc0ejI3dWNLNGdPRHRnUXZqeVJJb09uRFE0dkhId2dScw?oc=5",
-              "source": "핀포인트뉴스",
-              "publishedAt": "2026-11-26T07:07:22.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "앵글로골드아샨티 남아공 증시서 4%대 상승 마감 : 기업주식정보",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "11.27~11.28",
-          "days": 2,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 4,
-          "articles": [
-            {
-              "title": "앵글로골드아샨티, 남아공 증시서 4.84% 상승 마감 : 기업주식정보",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE45bG9oVFBiYU5GTWVCQm1hMWVIS0lEUFY1S1pLcUo4c2tic3JDdUxLRHZvN3hMRWpiNENwcUgyODFwZFc3bGNnU0tuOA?oc=5",
-              "source": "재경일보",
-              "publishedAt": "2026-11-28T04:18:06.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "골드필즈 남아공 증시서 5.99% 급등 마감 : 기업주식정보",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBZWmNQaUlsbUtyRXYydE96a1hmTjBTUmdLSzdCQ3ZVRGo1eFRvcHdab1l1Sk9xQWpORzYzUkJ6cmRRWUNSdk54aUUwRQ?oc=5",
-              "source": "재경일보",
-              "publishedAt": "2026-11-28T04:11:06.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "앵글로골드아샨티 남아공 증시서 4%대 상승 마감 : 기업주식정보",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4zX1VWclZ1VjljZ1ZuUHJEa3ZCRjhvalJGeXpueFl3ZzFfYTF3aVpZVkRRZEZlQnNlQ0h1Zm9fNDItOUFldTR1VjJKOA?oc=5",
-              "source": "재경일보",
-              "publishedAt": "2026-11-27T04:03:07.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "골드필즈 남아공 증시서 4%대 상승 5만8798센트 마감 : 기업주식정보",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1SNmtGRGJuS0NaYVJIOEVLZ1pLMHp0SHczMEZURDNkUkg4Uzlsd2JIa05rYXdoYXkxSFhqeWJ0dzRKeVB0Uk9aVm5kbw?oc=5",
-              "source": "재경일보",
-              "publishedAt": "2026-11-27T03:56:05.000Z",
-              "kind": "news"
-            }
-          ]
-        },
         {
           "title": "산업부·코트라, 아프리카 7개국서 2억7000만 달러 수출·수주 상담",
           "summary": "",
@@ -141,7 +57,7 @@
           "headlines": [
             {
               "title": "K-뷰티부터 발전설비까지…코트라,아프리카 7개국서 2.7억달러 수출상담",
-              "source": "마켓인"
+              "source": "이데일리"
             }
           ],
           "span": "11.26",
@@ -159,69 +75,135 @@
             },
             {
               "title": "K-뷰티부터 발전설비까지…코트라,아프리카 7개국서 2.7억달러 수출상담",
-              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0zZXNlMFdOQzVDeEs3Zk9NQTNMZDdNejdFSzE1YTE4STJtbDhWTERXdXAtbHpxQ1dyWTNSR3AxTjNBM2N4dGRzUWZ4ZDBZVjVQQkhfZHNHd1JSX0FMcDUyLWowcmRiNWtOOGxwZHUxQnlKM0k?oc=5",
-              "source": "마켓인",
+              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOakNSTjVTWV9xMlgwandfX2lWUU1zMERiOWg4TnFITG9wVGc0ZXJlXzZwLWZ5amo3MjBTMGlhLW42YzlxNWRhNldFTHBJZnBYdzBzUHk5dWVMbThxUzRKSnFyWml6QzZ2U1N0Rk5oZGdfMUpjUlp0dGJmNVpmeHRHSg?oc=5",
+              "source": "이데일리",
               "publishedAt": "2026-11-26T02:00:04.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "아프리카 튀니지는 왜 120을 찾았을까? 서울의 민원상담 노하우, 세계가 배운다!",
+          "title": "정부, 16억 아프리카와 경제협력 박차…“글로벌 사우스 거점 확보”",
           "summary": "",
           "whyItMatters": "",
-          "headlines": [],
-          "span": "11.28",
+          "headlines": [
+            {
+              "title": "글로벌 사우스 핵심 거점 아프리카, 경제 협력 박차",
+              "source": "일간대한뉴스"
+            }
+          ],
+          "span": "11.26",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 1,
+          "sourceCount": 2,
+          "articleCount": 2,
           "articles": [
             {
-              "title": "아프리카 튀니지는 왜 120을 찾았을까? 서울의 민원상담 노하우, 세계가 배운다!",
-              "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBUdnQ4WS1INm1ObkYwWTJvWHBnSUcycGs1U1JaMkFfZk4zc1JxNWRuaWxSdHl6R25sZ3JJRUFRbEVkbTg3T1RUcnJFclVuSDBCaHNXQm9hSndPWElQYTVObU0zUdIBZ0FVX3lxTE1ZVU9tMFZXTkhwZXg2LXNmd0hfdHZyRHZLTVYyTFQ2cDlVU0lJQTRyM29rTm9iYlloajJSNUtjdXk2ckNJTFBoUEJDRjdzaFBWYzBNQTlyY3BVZFFJOHR4SjdNZnR6WnM?oc=5",
-              "source": "국민기자뉴스",
-              "publishedAt": "2026-11-28T09:00:00.000Z",
+              "title": "정부, 16억 아프리카와 경제협력 박차…“글로벌 사우스 거점 확보”",
+              "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ZR3o2SHUzMnZmcV9MdGVneUNkOFpGVFZoMDVfX1RwakpjcWRxdklXZEtMTkZBcU9wNjFob0htMExjVk5JVVRJYjlZSmx2QQ?oc=5",
+              "source": "www.dt.co.kr",
+              "publishedAt": "2026-11-26T04:51:58.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "글로벌 사우스 핵심 거점 아프리카, 경제 협력 박차",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1hRFJDWXVTMTVXT1l5OVdBdUoxWjRlRFJxRkg0VzhXa0ladjNYQi1KbnFydEsxVG9MdGxhcmJ2UlpkeV9waEpXYTVKbXREY0xzaDdXVEhCOFFXaVZtTTNRWko5OEZURTg?oc=5",
+              "source": "일간대한뉴스",
+              "publishedAt": "2026-11-26T02:50:42.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "뉴스는 넘치는데, 감시자는 사라진다",
+          "title": "골드필즈 남아공 증시서 4%대 상승 5만8798센트 마감 : 기업주식정보",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
-          "span": "11.28",
-          "days": 1,
+          "span": "11.27~11.28",
+          "days": 2,
           "hasPress": false,
           "sourceCount": 1,
-          "articleCount": 1,
+          "articleCount": 3,
           "articles": [
             {
-              "title": "뉴스는 넘치는데, 감시자는 사라진다",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rN1QzeXlDMWJrVXVGbzExUXozTVdiWWdQVXA5TlRJQVhKUjkxU1FMMUN1VzluQXdTaWREemxZQzVGeTlHVW5IT2U5QldURGZKMk41YUIxZDN3WXE3emdYetIBYEFVX3lxTE1rN1QzeXlDMWJrVXVGbzExUXozTVdiWWdQVXA5TlRJQVhKUjkxU1FMMUN1VzluQXdTaWREemxZQzVGeTlHVW5IT2U5QldURGZKMk41YUIxZDN3WXE3emdYeg?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-11-27T22:30:00.000Z",
+              "title": "앵글로골드아샨티, 남아공 증시서 4.84% 상승 마감 : 기업주식정보",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE45bG9oVFBiYU5GTWVCQm1hMWVIS0lEUFY1S1pLcUo4c2tic3JDdUxLRHZvN3hMRWpiNENwcUgyODFwZFc3bGNnU0tuOA?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-11-28T04:18:06.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "골드필즈 남아공 증시서 5.99% 급등 마감 : 기업주식정보",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBZWmNQaUlsbUtyRXYydE96a1hmTjBTUmdLSzdCQ3ZVRGo1eFRvcHdab1l1Sk9xQWpORzYzUkJ6cmRRWUNSdk54aUUwRQ?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-11-28T04:11:06.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "골드필즈 남아공 증시서 4%대 상승 5만8798센트 마감 : 기업주식정보",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1SNmtGRGJuS0NaYVJIOEVLZ1pLMHp0SHczMEZURDNkUkg4Uzlsd2JIa05rYXdoYXkxSFhqeWJ0dzRKeVB0Uk9aVm5kbw?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-11-27T03:56:05.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "동아오츠카, 남수단 한빛부대 22진에 포카리스웨트 분말 2,000포 지원",
+          "title": "[2026 대한민국 하이스트 브랜드] 북미 넘어 아프리카·중남미에 K치킨 전파",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
-          "span": "11.28",
+          "span": "11.30",
           "days": 1,
           "hasPress": false,
           "sourceCount": 1,
           "articleCount": 1,
           "articles": [
             {
-              "title": "동아오츠카, 남수단 한빛부대 22진에 포카리스웨트 분말 2,000포 지원",
-              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBqS0hHYjVlSkZkTWdaMThFREc1ejVTSzAyT01rZWRzelduWDhFNWltb3FMbnJ6MlROWlIwZWNEVHJxb3NsdzJBM0VQM1dxSXA0WjJxam92TE1heTV1NHkyUFRB?oc=5",
-              "source": "livesnews.com",
-              "publishedAt": "2026-11-27T19:52:20.000Z",
+              "title": "[2026 대한민국 하이스트 브랜드] 북미 넘어 아프리카·중남미에 K치킨 전파",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9xdHhpNER1VjIyNFdJcXBncHN2Q3pVbzZ6UEVISDY3Y0ZndGp1TTBIb2hHcnY2SHp1em9XZE1FY05GTmRrbUY5eUlzMWdubHZjTnlGY2hn?oc=5",
+              "source": "중앙일보",
+              "publishedAt": "2026-11-29T20:30:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "UAE, 아프리카 항만에서 중국과 정면승부…뱃길은 함께 연다",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "11.29",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 1,
+          "articles": [
+            {
+              "title": "UAE, 아프리카 항만에서 중국과 정면승부…뱃길은 함께 연다",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9SLW40clFJTnB2eTVZWE05Ylp3UHVkdlVfUWpMQ1RFNTB0cXNZeVNpWTFiVnAtUi1RUUVTVEczcnRZOTVmTGxwXzdwNU9sUUh3VHZJQmpoWUt4N1RubDFwTENia05VZlpuVXc?oc=5",
+              "source": "OBC 뉴스",
+              "publishedAt": "2026-11-29T10:56:08.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "까오방: 꼬사우 야시장은 지역 주민들에게 추가적인 생계 수단을 제공합니다.",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "11.29",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 1,
+          "articles": [
+            {
+              "title": "까오방: 꼬사우 야시장은 지역 주민들에게 추가적인 생계 수단을 제공합니다.",
+              "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOY0ZjNFdBZFRfcnFFTUFPUS12NU1sQXpqRWowNWlXTjhwS094cktlYkpBMUJicEE2SzE0NXFMQnN4RlI0WU84Ui1XdFY5YW5mdGIxMW1naWxXZnlpNXpnR1dxYVptNHd3M1RwLWI3eldOMGpCaFd4OTdzRHZKeXVWQ1ByZWtXSHM?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-11-29T06:35:51.000Z",
               "kind": "news"
             }
           ]
@@ -233,107 +215,39 @@
       "summary": "",
       "keywords": [
         {
-          "word": "건립",
-          "count": 10
-        },
-        {
           "word": "기념비",
-          "count": 10
+          "count": 8
         },
         {
           "word": "우크라",
           "count": 6
         },
         {
+          "word": "참전용사",
+          "count": 5
+        },
+        {
           "word": "드론",
-          "count": 6
+          "count": 4
         },
         {
-          "word": "남부발전",
-          "count": 6
+          "word": "이란",
+          "count": 4
         },
         {
-          "word": "참전기념비",
-          "count": 6
+          "word": "후손",
+          "count": 4
+        },
+        {
+          "word": "약속",
+          "count": 4
         },
         {
           "word": "유엔기념공원",
-          "count": 6
-        },
-        {
-          "word": "후원",
-          "count": 6
+          "count": 4
         }
       ],
       "items": [
-        {
-          "title": "남부발전, 에티오피아 참전기념비 건립 후원",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "남부발전, ‘에티오피아 참전기념비 건립’ 후원",
-              "source": "발전산업신문"
-            },
-            {
-              "title": "남부발전, 에티오피아 한국전쟁 참전기념비 건립 기여",
-              "source": "에너지플랫폼뉴스"
-            },
-            {
-              "title": "한국남부발전, 에티오피아 참전기념비 건립 후원",
-              "source": "로이슈"
-            }
-          ],
-          "span": "11.26",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 7,
-          "articleCount": 7,
-          "articles": [
-            {
-              "title": "남부발전, 에티오피아 참전기념비 건립 후원",
-              "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBuZ2ZlSllRRHRITzFHOE5VQnJweFoxeUEwR0lXTTZCT0ptakk3NXBnSjhUV05Qd3R5empGSnlsX0dmd0xSajVJWDNxc21ob0tLYVNKaWlSejExekwtdm1BS2lTekUtdndLN0pTSjlsZk5mQzhvbDhScVB0WQ?oc=5",
-              "source": "부산일보",
-              "publishedAt": "2026-11-26T13:51:21.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "남부발전, ‘에티오피아 참전기념비 건립’ 후원",
-              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9mMzgzMUtjQk1GMzhLV1BScmtDUktCUlA1ZWlhT196NzlCNVdQV3VrckFwS0ktdW1yUy03YkFjcXFTeWhHZ1EzRzZydDRmMmYteWV3b1JibXZEVVRFVHU2NGtIM0FVam0y?oc=5",
-              "source": "발전산업신문",
-              "publishedAt": "2026-11-26T12:42:57.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "남부발전, 에티오피아 한국전쟁 참전기념비 건립 기여",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5mX3B0LWxQTlZrOUlUTkZ3ZG4zaGd4eG5DOWt0V0R2ZW55THJlMm5JNkl3ZFhEcGdqSHM3WU5ZYlYzVnBidVh2UWpnVkY5eHNoU19XT0UwYTUwSzFQTUpmbHItX0JBcXcwLVFRNmxB0gFwQVVfeXFMTkJVZmZpQVJpdmZ3TjN6ZkMwR29XYnotM0JZWWtOQjRxdVNEbEJoQUhfYnhNdzZidFFDbjdlRTBmaWR4dW5LNVFHY1p0YWViR01SdjZfSWF1TElNOVMtZk5DX3o2cEpSbVRpWEVnSU5yYQ?oc=5",
-              "source": "에너지플랫폼뉴스",
-              "publishedAt": "2026-11-26T09:50:38.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "한국남부발전, 에티오피아 참전기념비 건립 후원",
-              "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE85NDVDNThYeUx0eTU4QWNyeDMzZjVmcmg2Uk9YcENYQnR3bjdpVkt6OUMxcFVZcXdqQ1ZFbXN4elE1X1U3cko2bmVTTGdpdzQ3RlpZWjZIVHpnQkJaYW80alNtUUNUMm9hSkhrNU9pWldncmF3SmhoT2V3?oc=5",
-              "source": "로이슈",
-              "publishedAt": "2026-11-26T07:12:16.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "남부발전, 에티오피아군 참전 75주년 기념비 건립 후원… 제막식 참석",
-              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFByRU1FU1FEVW1ycDdFY3g4UTd5cEpLT0g2am9HSFRLdHQ4NGFGZEZURklKZFllV3llQXRna2tNMEtzNTF0ekNOLWQ5SWgzQW5wclktQlAyVXlOQnZ3WW1XSUExdUE3Tzhzb3hwUi1jeDk?oc=5",
-              "source": "에너지코리아뉴스",
-              "publishedAt": "2026-11-26T07:10:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "남부발전, 에티오피아 6·25 참전기념비 건립 후원",
-              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcTJoWkxlZXpZQUFuM0FCbDRFYndqaTYxc0YyRFQwVzN2S0FyRkVrOENpYjd6VE5uVFBFbTJyVnVUOTZHNV81SWJCaGktX042SnoxUHRZNEE0OHBQUW81LVlHbkRaNC1NMEFyUkp3cXlBOVJKWDgzZlJORHVzUDgxYdIBgAFBVV95cUxOcTJoWkxlZXpZQUFuM0FCbDRFYndqaTYxc0YyRFQwVzN2S0FyRkVrOENpYjd6VE5uVFBFbTJyVnVUOTZHNV81SWJCaGktX042SnoxUHRZNEE0OHBQUW81LVlHbkRaNC1NMEFyUkp3cXlBOVJKWDgzZlJORHVzUDgxYQ?oc=5",
-              "source": "뉴데일리 경제",
-              "publishedAt": "2026-11-26T07:08:00.000Z",
-              "kind": "news"
-            }
-          ]
-        },
         {
           "title": "참전용사 후손과 약속 지켰다… 유엔기념공원에 에티오피아 기념비 건립",
           "summary": "",
@@ -344,19 +258,19 @@
               "source": "국제신문"
             },
             {
-              "title": "부산 유엔기념공원에 에티오피아 기념비 건립···6·25 파병 ‘강뉴부대’ 후손들과 약속 지켰다",
-              "source": "경향신문"
-            },
-            {
               "title": "유엔기념공원에 에티오피아 기념비…참전용사 후손과 약속 지켜",
               "source": "매일경제"
+            },
+            {
+              "title": "부산 유엔기념공원에 에티오피아 기념비 제막",
+              "source": "뉴시스"
             }
           ],
           "span": "11.26",
           "days": 1,
           "hasPress": false,
           "sourceCount": 5,
-          "articleCount": 5,
+          "articleCount": 6,
           "articles": [
             {
               "title": "참전용사 후손과 약속 지켰다, 유엔공원에 선 강뉴부대 기념비",
@@ -373,49 +287,10 @@
               "kind": "news"
             },
             {
-              "title": "부산 유엔기념공원에 에티오피아 기념비 건립···6·25 파병 ‘강뉴부대’ 후손들과 약속 지켰다",
-              "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DQkdrV2FSYV9MbXJGMmxUUlM3ZWJGaW00NF9WRGJYeXlUQ0s4V2N0SmFyQ1hRZHAwaE5ZcENRZ2JVcjhaV1BlQ3ZkZWlXeW9NSWJ0UkFrNzc2VzRxUTc40gFfQVVfeXFMT0NCR2tXYVJhX0xtckYybFRSUzdlYkZpbTQ0X1ZEYlh5eVRDSzhXY3RKYXJDWFFkcDBoTllwQ1FnYlVyOFpXUGVDdmRlaVd5b01JYnRSQWs3NzZXNHFRNzg?oc=5",
-              "source": "경향신문",
-              "publishedAt": "2026-11-26T07:15:00.000Z",
-              "kind": "news"
-            },
-            {
               "title": "유엔기념공원에 에티오피아 기념비…참전용사 후손과 약속 지켜",
               "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBGdTVDZDVsOHdmb2V6UEZIR0laWlhRWXVqMFlRMHg0MGI2ZmVRZTBsb2hMZGo3bnROZ3NWQzVnQ0RnZ1RCeVZpaWZ2ZWJmRGc0dXhRTGN3?oc=5",
               "source": "매일경제",
               "publishedAt": "2026-11-26T06:29:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "에티오피아 참전용사 후손과 약속 지킨 유엔공원…기념비 건립",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FcXdJZ1U0NmdXVk54ZnRXVU5UMVR3UElvUzB2R2RvSHVhemsyeHJGUUdJU0hQRVdNaGNVS3loZjVsNUJ1YzlvQ0IzNENmc0E2WGlBYTNWMWVCNUnSAWBBVV95cUxPNExPRnNfbjd3MEhDcml3blIxd2UzdFBYUVZPZE43MDAwMzVYbS1jV1ptbWFVYTFwWjFqeTBVblJ3Ull3U0ZiLUVoa1A3ekE3YWNhNTRxNXRRSlE2aDl1LXE?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-11-26T05:36:57.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "부산 유엔기념공원에 에티오피아 기념비 제막",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "부산 유엔기념공원에 에티오피아 참전기념비…강뉴부대 희생 기린다",
-              "source": "쿠키뉴스"
-            }
-          ],
-          "span": "11.26~11.27",
-          "days": 2,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 3,
-          "articles": [
-            {
-              "title": "부산 유엔기념공원에 에티오피아 참전기념비…강뉴부대 희생 기린다",
-              "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE11aGEtV2Rwdml1Z1dOSVJlZ0Q4clpJSnBNUXRYX3NZazhxZ2FOd2Zxb2d6Y3ZDcGlvLXo4cnhDZnppbFFyQmlwUTFzZzRIRmkydjYzNDlJLUxYenlMZ1ZOdmRMMA?oc=5",
-              "source": "쿠키뉴스",
-              "publishedAt": "2026-11-26T18:28:19.000Z",
               "kind": "news"
             },
             {
@@ -426,10 +301,60 @@
               "kind": "news"
             },
             {
+              "title": "에티오피아 참전용사 후손과 약속 지킨 유엔공원…기념비 건립",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FcXdJZ1U0NmdXVk54ZnRXVU5UMVR3UElvUzB2R2RvSHVhemsyeHJGUUdJU0hQRVdNaGNVS3loZjVsNUJ1YzlvQ0IzNENmc0E2WGlBYTNWMWVCNUnSAWBBVV95cUxPNExPRnNfbjd3MEhDcml3blIxd2UzdFBYUVZPZE43MDAwMzVYbS1jV1ptbWFVYTFwWjFqeTBVblJ3Ull3U0ZiLUVoa1A3ekE3YWNhNTRxNXRRSlE2aDl1LXE?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-11-26T05:36:57.000Z",
+              "kind": "news"
+            },
+            {
               "title": "부산 유엔기념공원 에티오피아 기념비 제막",
-              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1PNGNEMmNYWEFVRDRxeE5xNElZQ3hjb2d2eEZrN2djOHNzOWVyeEZXbkdpbG1rVTE2a0NZOXlBU1hWelB6RTVNdDFYNVlJMks1Z0NCVm1wUzBnQVBSQjRmUGZRV1ZuN193SlhqdWUyWnlEd2xFbGN6V9IBeEFVX3lxTE1PNGNEMmNYWEFVRDRxeE5xNElZQ3hjb2d2eEZrN2djOHNzOWVyeEZXbkdpbG1rVTE2a0NZOXlBU1hWelB6RTVNdDFYNVlJMks1Z0NCVm1wUzBnQVBSQjRmUGZRV1ZuN193SlhqdWUyWnlEd2xFbGN6Vw?oc=5",
+              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9raXByWUl1QWtWbnVNMG1RSkgwNzF2OFFZN01TYktuc05JX29BNzhscjVyZTROZVE5dkkzSFFZY0JFOEJ3cUpzRzg2aERxZU54ZHdWOHhOb1hGQVB3d1dlRUNFaC1kMDhZdUpSX3ZvcWk5LWZkSDNLZdIBeEFVX3lxTE9raXByWUl1QWtWbnVNMG1RSkgwNzF2OFFZN01TYktuc05JX29BNzhscjVyZTROZVE5dkkzSFFZY0JFOEJ3cUpzRzg2aERxZU54ZHdWOHhOb1hGQVB3d1dlRUNFaC1kMDhZdUpSX3ZvcWk5LWZkSDNLZQ?oc=5",
               "source": "뉴시스",
               "publishedAt": "2026-11-26T05:54:44.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "이란 \"美 봉쇄는 군사 침략…공격땐 모든 수단 동원\"",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "이란 \"美 해상봉쇄는 군사 침략…모든 수단 동원해 맞설 것\"",
+              "source": "뉴스1"
+            },
+            {
+              "title": "이란 \"美 봉쇄는 군사 침략…공격시 혁명수비대가 답할 것\"",
+              "source": "연합뉴스 한민족센터"
+            }
+          ],
+          "span": "11.23",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "이란 \"美 해상봉쇄는 군사 침략…모든 수단 동원해 맞설 것\"",
+              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8zejN2Z0t2Z2g4OXI3Y2lwbEFOU1ByTTQ5Y3RqeFRoR0VpN2J6RldMSEFNRTVGbVVwajdTWHM4SWl5UnhfYjl0UC1BVFc3YVJRalpIc083M0lTREpiNUN6eS13?oc=5",
+              "source": "뉴스1",
+              "publishedAt": "2026-11-23T14:01:03.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "이란 \"美 봉쇄는 군사 침략…공격땐 모든 수단 동원\"",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9sRVNMZjEwTUgyR2w0ZEpWa2Z5YnZkXzROUTJiVFNxbV9UY2ExdWZBSWdWcHNwZWEyQTlIS1MtRU5nQzA2X2pGSFhUV21Zc2lPTGtldEdEVG1lMkNOMmpPQw?oc=5",
+              "source": "아시아경제",
+              "publishedAt": "2026-11-23T09:51:42.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "이란 \"美 봉쇄는 군사 침략…공격시 혁명수비대가 답할 것\"",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBieW1Jclg4dGk5Y1N4MXdpQ3NDMDdHSEdPZW1HOEVGZHdlbHhEa0hZRWJCanBQbGFJNFRrMm9UeFMyT3pyUEVMQ0pRR2RCbkhkY3pvOWI4YS1kZmtfcTBxbE96ZkRfMVZMSFlSTHRHbmhvQ1U1?oc=5",
+              "source": "연합뉴스 한민족센터",
+              "publishedAt": "2026-11-23T09:11:37.000Z",
               "kind": "news"
             }
           ]
@@ -467,6 +392,46 @@
           ]
         },
         {
+          "title": "우크라, 러시아 본토 넘어 5개 바다로 전선 확대…에너지·군수망 타격으로 러 전쟁 수행능력 압박",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "11.29",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 1,
+          "articles": [
+            {
+              "title": "우크라, 러시아 본토 넘어 5개 바다로 전선 확대…에너지·군수망 타격으로 러 전쟁 수행능력 압박",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB0RWZodHpkRHBkeWtmZjd3QzltYUJBMmtKSVFJNVo4T2VPOXlBb0FLODN2WlRxeFFzU0Vxcm9aaG1GVnM2Rnpzb0NBOEdDQXBtc3Rpb2dOaVhSMnAta1RjamNwV3l1SnVzTmdJeERB?oc=5",
+              "source": "아시아투데이",
+              "publishedAt": "2026-11-29T00:30:41.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "후티-사우디, 수도 겨냥해 맞불 난타전…무력 충돌 격화",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "11.29",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 1,
+          "articles": [
+            {
+              "title": "후티-사우디, 수도 겨냥해 맞불 난타전…무력 충돌 격화",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5SeFJKbkFNRDdzbk9OQ3NiUGQwMUxDbGdUR3ZiWmtkVnFDRVNMVTl5czJUdnE4ZTVzakVlNFJQQ1EwQlJqMU4yV2tuWUxoNFkwdWdVMUhKQ21KMjlBWVE1d3Fsem5EV0JQdDctb042ekV4YTN6?oc=5",
+              "source": "연합뉴스 한민족센터",
+              "publishedAt": "2026-11-28T22:50:02.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
           "title": "사우디 연합군 \"사우디 남부 향하던 탄도미사일 요격\"",
           "summary": "",
           "whyItMatters": "",
@@ -485,26 +450,6 @@
               "kind": "news"
             }
           ]
-        },
-        {
-          "title": "호위함 끼고 가다 ‘방향 틀기’…초계함 피격 당일, 러시아 지중해 수송 작전 ‘급변경’",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "11.28",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 1,
-          "articles": [
-            {
-              "title": "호위함 끼고 가다 ‘방향 틀기’…초계함 피격 당일, 러시아 지중해 수송 작전 ‘급변경’",
-              "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8zU0NlTDlVQl9tRDdNSG9uZUo1dGItR29PVHliR2N6V29jNW51ajVqaEItazUzc2hKZUVhQURjUzRfWHFqbDR0Y0g0MEp0V2RwanJ6QXl1dw?oc=5",
-              "source": "서울신문",
-              "publishedAt": "2026-11-28T12:27:39.000Z",
-              "kind": "news"
-            }
-          ]
         }
       ]
     },
@@ -517,14 +462,6 @@
           "count": 5
         },
         {
-          "word": "탄핵",
-          "count": 4
-        },
-        {
-          "word": "지원",
-          "count": 4
-        },
-        {
           "word": "돈다발",
           "count": 3
         },
@@ -533,83 +470,27 @@
           "count": 3
         },
         {
-          "word": "의존",
+          "word": "탄핵",
           "count": 3
         },
         {
-          "word": "수출",
+          "word": "네타냐후",
           "count": 3
         },
         {
-          "word": "여성",
-          "count": 3
+          "word": "농장",
+          "count": 2
+        },
+        {
+          "word": "법원",
+          "count": 2
+        },
+        {
+          "word": "아이젠코트",
+          "count": 2
         }
       ],
       "items": [
-        {
-          "title": "충남도의회, 디지털 취약계층 공공서비스 접근성 강화 추진",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "충남도의회, 디지털 취약계층 공공서비스 접근성 강화",
-              "source": "이론경제"
-            }
-          ],
-          "span": "11.27",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "충남도의회, 디지털 취약계층 공공서비스 접근성 강화 추진",
-              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5oTmNrVEtKNk4za2JLaDRaNHk5RFB6Q0JCU3Vaa0FCOUVSaUtWTGQ1MEd1Q0NYcWNlUlgyVFJKTDJ5SVp3VWlTeWU1dmtzbERRbG93?oc=5",
-              "source": "아산데일리",
-              "publishedAt": "2026-11-27T05:48:19.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "충남도의회, 디지털 취약계층 공공서비스 접근성 강화",
-              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9JQ2tTQTFRVnhFVlFjM1k1SlJfQmZVekRtLWctTUQ3c3BDdlA5dGk3Vkc0MU1wTmozei1WZFVBc1BuWW9lc3BiUnk3UDkzQ18wS1RZYkhIRDJoVzFZam5UU2NvRzNjQmQ1VUNmdQ?oc=5",
-              "source": "이론경제",
-              "publishedAt": "2026-11-27T03:18:10.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "남아공, AGOA 배제 앞두고 수출 다변화… 미국 의존도 낮춘다",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "'美 의존도 낮춘다'...AGOA 배제 앞둔 남아공, 수출 다변화 총력-Xinhua",
-              "source": "신화망"
-            }
-          ],
-          "span": "11.26",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "남아공, AGOA 배제 앞두고 수출 다변화… 미국 의존도 낮춘다",
-              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UM3RsZE5DV0IwTVRNM3VKa0lDZk5pUmp1TjV5a3pENW5Pa1NNRVJRSHZUd2VvZ2Z4M29oN2l1NThJdlFyZ0oycDRoaWFpOTlEWjBCS0EweXNLX2JDNWtQMkFRZkh5WW5oY0Y3R3ZBd9IBckFVX3lxTE44cndKQkxmU21WUGZKRUJMVXppdnY5eHFmRnlCV29HUU1RTG1LQnlRWmxfM2pKQ2VtME1iZ05rbVVaVll5RW9lWGdzSWtUYXVSdkJaN2Zma0RyX25hS0Iwc0VUN0MwTXNwa0VvNTBNQS1RUQ?oc=5",
-              "source": "뉴스아이이에스",
-              "publishedAt": "2026-11-26T04:58:01.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "'美 의존도 낮춘다'...AGOA 배제 앞둔 남아공, 수출 다변화 총력-Xinhua",
-              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tTmV0bk9fYXlDalBFWUV0a2dBeE51SlphbkRVb2ZpUnBkU0I2THdNbWU5YWg5YUpmV1FiVDBXbzktQmRBbWZLTUQ4em1nWFVNLXptQUlkZGc3ZkFyeENmRF9hWDMtbjB5c2FjNVRHdHBJWS1iemc?oc=5",
-              "source": "신화망",
-              "publishedAt": "2026-11-26T01:44:28.000Z",
-              "kind": "news"
-            }
-          ]
-        },
         {
           "title": "‘농장 돈다발 게이트’ 남아공 대통령, 탄핵 직전 몇시간 만에 혐의 벗어",
           "summary": "",
@@ -643,39 +524,7 @@
           ]
         },
         {
-          "title": "남아공 첫 여성 부통령 음람보-응쿠카 별세…향년 71",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "남아공 첫 여성 부통령 음람보-응쿠카 별세…한국과도 인연",
-              "source": "연합뉴스"
-            }
-          ],
-          "span": "11.25",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "남아공 첫 여성 부통령 음람보-응쿠카 별세…향년 71",
-              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5UcXdZRTlUNERFZHdlM05maDRlZEg0NjJ0VlFTaXlpYy1PX1dDWnhyZG0wUzJLZmNyR3I4QVU3WnQzMWJRWUFWRHpyWDBzSlp1S0otV0x0OEdnOTdsSFpqbmxXcGx2bVhDZDdMMXl2VUNlV1U?oc=5",
-              "source": "한겨레",
-              "publishedAt": "2026-11-25T08:55:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "남아공 첫 여성 부통령 음람보-응쿠카 별세…한국과도 인연",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sQzF6ZUhDalcyLTdzTE02QXZRZ1VBeTlZdE50dXg2Q0FoTzRmcEpOMmdCdFVFaThLNW52NG1Yc1U3M1g3UWQtOUFfcDh5MlhWUWY3M2tYVUxRREnSAWBBVV95cUxNVU5IUG9IYk01R2FocXhiUHg0dEpBVHZLa3VRSDBLNHRKbS1ZSVRucU9jVlhGZFpsTTJJeFQ4OFNUbDE1enJjaklpYUgyNkplTzhhLTVUOTYtZlhkaGRhZkk?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-11-24T16:41:14.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "네타냐후 \"국민통합정부서 아이젠코트 먼저 총리 가능\"",
+          "title": "네타냐후·아이젠코트, '총리 윤번제' 놓고 거국연정 담판(종합)",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
@@ -686,16 +535,16 @@
           "articleCount": 1,
           "articles": [
             {
-              "title": "네타냐후 \"국민통합정부서 아이젠코트 먼저 총리 가능\"",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBFTm9IdFhjc1EyTEJnZEM1d1Zub1VpYjZBWGdQRnZhSnltYjFFR0Jlbk1lZ183VHJTd0pKYWF3QVM2Q2NVM0FJeFdIWmwybV9JbXNBLUxPT1hlakFveER5MGpBb0x6YURZaHdiNlVOREtXOVpL?oc=5",
+              "title": "네타냐후·아이젠코트, '총리 윤번제' 놓고 거국연정 담판(종합)",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE80SlJjeFpNRlNqQzJnWHFoZEtyUTQ2S0o2dnVoTHFUbjRUaVpVY0lxazBoVFJ3M1R1cVRiN0QzOW55a3owcjJPX3QyYmxZUTQxU0FCOGFzb2h1Q2ZINlRaV1ZraGpSc1VqamxwNHdUYmg5V2p0?oc=5",
               "source": "연합뉴스 한민족센터",
-              "publishedAt": "2026-11-28T17:01:44.000Z",
+              "publishedAt": "2026-11-29T12:49:11.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "에티오피아 Su-35 인수 발표…아프리카, 러시아 전투기 수출의 돌파구 되나",
+          "title": "조국혁신당 \"與, 연대·통합을 거래 수단으로 써…내란청산·개혁 앞에 무기력\"",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
@@ -706,10 +555,70 @@
           "articleCount": 1,
           "articles": [
             {
-              "title": "에티오피아 Su-35 인수 발표…아프리카, 러시아 전투기 수출의 돌파구 되나",
-              "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBxY2xXcVNSSGx5MTVxTWFaUndVelI5YXRxZ3pUa0hCcUtQSFRfckkxTm4waW1Na19wR29oYTBQZnh6VlRsTTR4SThNbGd1Tnpsd2VkMXozTzZEQnh5amNkbUhUclF4bjNtWUxkNU5XRFdaRHZ3bWNqZ2pqa2U?oc=5",
-              "source": "Meta-Defense",
-              "publishedAt": "2026-11-28T16:01:16.000Z",
+              "title": "조국혁신당 \"與, 연대·통합을 거래 수단으로 써…내란청산·개혁 앞에 무기력\"",
+              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1CRi1GME84ZXp5cS1HdklPN0xGT2g3NzVOSC12bW12b1FrTWZjdGhLLXhQOGctbWUxd2pObHNvSWdYR1hUZHVIX0NWVUdEelczUmF3ZldMYWxaNUNZb0xSVTZZYkZrUkNJSVhmTVlSRTdiaHZmaE05LdIBeEFVX3lxTE1CRi1GME84ZXp5cS1HdklPN0xGT2g3NzVOSC12bW12b1FrTWZjdGhLLXhQOGctbWUxd2pObHNvSWdYR1hUZHVIX0NWVUdEelczUmF3ZldMYWxaNUNZb0xSVTZZYkZrUkNJSVhmTVlSRTdiaHZmaE05LQ?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-11-29T08:44:40.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "李대통령 증안펀드, 수급 대응 수단…웬만한 규모로 실질 결과 만들지 의문",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "11.29",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 1,
+          "articles": [
+            {
+              "title": "李대통령 증안펀드, 수급 대응 수단…웬만한 규모로 실질 결과 만들지 의문",
+              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1mVG1HMF9FS1ZtYW1tNWdYMG9UNW1aRGxNMXZPcjVhWElqdERyd3p6cXBmNnM0aUtkbm9QQktDaktGaDhvU3hQaHl3anRvU3pocS1J0gFYQVVfeXFMTmJMOEdhazNBdVFxT1h4eTlvUWEyel9RbWdacG1fbTBicjZxc2dzcFh0UEc1NWlsdHBaai05UlA2VGlRVV9ybGJ0bkdlZzZHQ1p6UmJyVFpsbA?oc=5",
+              "source": "SBS Biz",
+              "publishedAt": "2026-11-29T08:41:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "오세훈 \"李대통령, '친중 논란' 국정원장 후보 지명 철회해야\"",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "11.29",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 1,
+          "articles": [
+            {
+              "title": "오세훈 \"李대통령, '친중 논란' 국정원장 후보 지명 철회해야\"",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9iNjJQdzQ2Zl9ZWlJlVGtTeHhGWnZpWmdoV3RybS10QU9vZTM0TXpTWl80Mngya3JLLXgyMTVaTk5UdHBUMzRUcG8tNTFxMVRmQUtkRU91T1RBTFdWTXFEWtIBYEFVX3lxTE9iNjJQdzQ2Zl9ZWlJlVGtTeHhGWnZpWmdoV3RybS10QU9vZTM0TXpTWl80Mngya3JLLXgyMTVaTk5UdHBUMzRUcG8tNTFxMVRmQUtkRU91T1RBTFdWTXFEWg?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-11-29T04:09:42.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "이란, '이라크 정부 지지' 트럼프에 발끈…\"외세 개입 안돼\"",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "11.29",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 1,
+          "articles": [
+            {
+              "title": "이란, '이라크 정부 지지' 트럼프에 발끈…\"외세 개입 안돼\"",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ZT2MyeWNSdVJMMmNmZDZ3cnY0aXVTcHktdmNhQk9DeWQ4TktEbm92YjM1dGV6V1hnZHdQT3JvREx5ZUhJVmh4LUFSTE1lMExCbnBnSVFVLUl5dHVrel9ReUltOFJkMHpfMXQ2ZmtxeUszczlQ?oc=5",
+              "source": "연합뉴스 한민족센터",
+              "publishedAt": "2026-11-29T02:21:34.000Z",
               "kind": "news"
             }
           ]

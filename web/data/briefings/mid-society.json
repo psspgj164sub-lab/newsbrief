@@ -11,7 +11,7 @@
     "monthsAvailable": 6,
     "monthsTotal": 6
   },
-  "updatedAt": "2026-11-28T21:10:25.649Z",
+  "updatedAt": "2026-11-29T21:12:43.246Z",
   "trends": {
     "months": [
       "2026-06",
@@ -31,7 +31,7 @@
           2.7,
           2.4,
           7.7,
-          4.1
+          3.4
         ]
       },
       {
@@ -42,7 +42,7 @@
           7.3,
           0,
           4.2,
-          2.2
+          3.7
         ]
       },
       {
@@ -64,7 +64,7 @@
           2,
           2.4,
           2.4,
-          0
+          1.7
         ]
       },
       {
@@ -86,44 +86,52 @@
           0,
           0,
           0,
-          3
+          3.7
         ]
       },
       {
-        "word": "책임",
+        "word": "부상",
         "values": [
           2.4,
+          2.7,
           0,
           0,
-          4.7,
-          0,
-          1.9
+          3,
+          2
         ]
       },
       {
-        "word": "최태원",
+        "word": "아파트",
         "values": [
           0,
-          8.2,
+          2.2,
+          2,
+          1.8,
           0,
-          0,
-          0,
-          0
+          3
         ]
       }
     ],
     "rising": [
       {
-        "word": "수능",
+        "word": "탄핵",
+        "change": null
+      },
+      {
+        "word": "한덕수",
+        "change": null
+      },
+      {
+        "word": "대치동",
         "change": null
       },
       {
         "word": "사망",
-        "change": 67
+        "change": 57
       },
       {
-        "word": "조사",
-        "change": null
+        "word": "AI",
+        "change": 73
       },
       {
         "word": "소송",
@@ -150,11 +158,11 @@
     ]
   },
   "stats": {
-    "articles": 1144
+    "articles": 1174
   },
   "ai": false,
   "headline": "최근 6개월 사회: 「법원 \"최태원, 노소영에 재산 분할 9440억 원 지급\"」",
-  "overview": "2026.06부터 2026.11까지 6개월치 사회 기사 1,144건을 월별로 묶어 이었습니다. 기간 후반으로 갈수록 수능, 사망, 조사, 소송 언급은 늘고, 최태원, 노소영, 판결문 언급은 줄었습니다.",
+  "overview": "2026.06부터 2026.11까지 6개월치 사회 기사 1,174건을 월별로 묶어 이었습니다. 기간 후반으로 갈수록 탄핵, 한덕수, 대치동, 사망 언급은 늘고, 최태원, 노소영, 판결문 언급은 줄었습니다.",
   "keyPoints": [],
   "issues": [
     {
@@ -226,6 +234,29 @@
       "whyItMatters": ""
     },
     {
+      "title": "與 \"한덕수 판결, 내용 아닌 절차가 조희대 탄핵 사유\"",
+      "span": "2026.11",
+      "monthCount": 1,
+      "articleCount": 7,
+      "summary": "",
+      "headlines": [
+        {
+          "title": "與 \"한덕수 판결, 내용 아닌 절차가 조희대 탄핵 사유\"",
+          "source": "2026.11"
+        }
+      ],
+      "articles": [
+        {
+          "title": "민주 “조희대 탄핵 사유, 판결 내용 아닌 절차 위반 문제”",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5qZ1dOSThrdlQwZFpJVTN1VzROV2ZqZno3dXRrSXUtQnV4eDRidjNTRHpRX0Q4S091QUNpQW13R0lLbHREWGdXc1NBOGR4NElma3c0ZlFmWEM5TkRPaG91RDFNTjFXM3VsSnc?oc=5",
+          "source": "한겨레",
+          "publishedAt": "2026-11-22T23:57:00.000Z",
+          "kind": "news"
+        }
+      ],
+      "whyItMatters": ""
+    },
+    {
       "title": "법원 “연락사무소 폭파한 북한, 한국에 446억 배상하라”",
       "span": "2026.09",
       "monthCount": 1,
@@ -249,23 +280,46 @@
       "whyItMatters": ""
     },
     {
-      "title": "고려아연, 주총 결의 취소 판결에 항소…“대법원 판례와 배치”",
+      "title": "휴일 아침 대치동 아파트서 화재…70대 노부부 숨져",
       "span": "2026.11",
       "monthCount": 1,
-      "articleCount": 4,
+      "articleCount": 6,
       "summary": "",
       "headlines": [
         {
-          "title": "고려아연, 주총 결의 취소 판결에 항소…“대법원 판례와 배치”",
+          "title": "휴일 아침 대치동 아파트서 화재…70대 노부부 숨져",
           "source": "2026.11"
         }
       ],
       "articles": [
         {
-          "title": "고려아연, 작년 정기주총 결의 취소 1심 판결에 항소… “대법원 판단과 배치”",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6bXF0d0IyclNpeTJNY0FwSjR4ckVpWWg5aUl5ZElfOWFKbGRZOG1qc0l2dHV0NmZ1YUJud1BPT0I5NThyMGxoaDNtMnVya0ppMFJFUUpKd2lIX2M5MHl5UV9uZ1RFaExzcnc?oc=5",
-          "source": "천지일보",
-          "publishedAt": "2026-11-25T14:03:01.000Z",
+          "title": "새벽 대치동 아파트 화재…70대 부부 숨지고 두 아들 부상",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE94aUZlcm1QeDlCMWp4OTJDOHJJdGpqNzJJYzVVWEdWNGpaOFJzdmNxbDIyWnA0WGgzT1gtUzI4aWFRc1d3MVpiSDBaUVpqOFBoVXBWUg?oc=5",
+          "source": "JTBC",
+          "publishedAt": "2026-11-29T08:08:00.000Z",
+          "kind": "news"
+        }
+      ],
+      "whyItMatters": ""
+    },
+    {
+      "title": "경찰, ‘리트 만점’ 故이진우 휴대전화 확보",
+      "span": "2026.11",
+      "monthCount": 1,
+      "articleCount": 5,
+      "summary": "",
+      "headlines": [
+        {
+          "title": "경찰, ‘리트 만점’ 故이진우 휴대전화 확보",
+          "source": "2026.11"
+        }
+      ],
+      "articles": [
+        {
+          "title": "경찰, ’리트 만점자’ 휴대전화 확보…공범 여부 수사",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RQVV1MnNlNFFUTHJ5S0s0Qk9OeDlIRlE0OGpycEZicS1MWHV5SWRCRk5lZUFjMm9PSVZjSEppNFEwTzhJWXVqWHBzY1FHMExmTzlKcnd0U1VXaDlGNkc5M1dJU2J0cGc?oc=5",
+          "source": "연합뉴스TV",
+          "publishedAt": "2026-11-29T06:28:00.000Z",
           "kind": "news"
         }
       ],
@@ -289,52 +343,6 @@
           "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RRUwxVmZpaFlDMFN1emszTzlKcUl5b2VqQl85QUdSUGxGVFg3YVJGaVRfS1RhRUlzc3VwNGY0LS1WTFlua1lTV3lrZXlaYlI4eDJuSi1fWmtJRTTSAWBBVV95cUxPZlFkRXQ5Rml2ZjNFRWFuU19Ca1lDUnBZbEFpTTRxQW9hbk1adzUxbFFEQjlWbFFocUphSEhWRzk5dFltcEUtXzlJZlMzbldXTkhmREttSTQ1S0diSDF0V3E?oc=5",
           "source": "연합뉴스",
           "publishedAt": "2026-09-17T07:00:00.000Z",
-          "kind": "news"
-        }
-      ],
-      "whyItMatters": ""
-    },
-    {
-      "title": "대전 한화에어로스페이스 폭발 사고...원인은?",
-      "span": "2026.06",
-      "monthCount": 1,
-      "articleCount": 4,
-      "summary": "",
-      "headlines": [
-        {
-          "title": "대전 한화에어로스페이스 폭발 사고...원인은?",
-          "source": "2026.06"
-        }
-      ],
-      "articles": [
-        {
-          "title": "한화에어로스페이스 폭발사고 현장 합동감식 착수···원인 규명은 시간 걸릴 듯",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBSZC1QV3JKMllHMXVaMFpxTU5nanRGUm84bGVkUXFqcEV0UHdpcEhJcUxGelp5M2NneVFHYUl3MElBQzhkZU5FclFqV21lRmlIMVhSYkVvbzI0d9IBX0FVX3lxTE1pd29Qck9hZEF3TFMtcHl2b0I0U25VU2k2WnBwZVI4YWowNERLS05PZEU2MWFueno3a1FqREFzRDFnY0lzRkx2NG13RUZYaWV6X01KOXRwc28tRkhFcmR3?oc=5",
-          "source": "경향신문",
-          "publishedAt": "2026-06-02T07:00:00.000Z",
-          "kind": "news"
-        }
-      ],
-      "whyItMatters": ""
-    },
-    {
-      "title": "역삼동 건물 2곳서 동시다발 화재...19명 부상",
-      "span": "2026.10",
-      "monthCount": 1,
-      "articleCount": 3,
-      "summary": "",
-      "headlines": [
-        {
-          "title": "역삼동 건물 2곳서 동시다발 화재...19명 부상",
-          "source": "2026.10"
-        }
-      ],
-      "articles": [
-        {
-          "title": "서울 역삼동 빌딩 2곳서 동시다발 화재...19명 부상",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAyRUlHZnljTThETVctUzkxQXlMMm1mVFQzcVk5a1NZcy1CTUxJRkYyLXlWRjFjZlhHOW82eFpMaVZWZXVsMFNpRXFOS3ZGeW5yaG5lc1ltMzdKWFl2WkE?oc=5",
-          "source": "YTN",
-          "publishedAt": "2026-10-20T07:00:00.000Z",
           "kind": "news"
         }
       ],
@@ -364,7 +372,7 @@
     },
     {
       "date": "2026.11",
-      "event": "고려아연, 주총 결의 취소 판결에 항소…“대법원 판례와 배치”"
+      "event": "與 \"한덕수 판결, 내용 아닌 절차가 조희대 탄핵 사유\""
     }
   ],
   "outlook": ""
