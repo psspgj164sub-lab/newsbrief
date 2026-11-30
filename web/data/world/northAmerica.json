@@ -2,14 +2,14 @@
   "region": "northAmerica",
   "label": "북미",
   "range": {
-    "from": "2026-11-24",
-    "to": "2026-11-30"
+    "from": "2026-11-25",
+    "to": "2026-12-01"
   },
-  "updatedAt": "2026-11-29T21:12:44.668Z",
+  "updatedAt": "2026-11-30T21:12:30.734Z",
   "ai": false,
-  "overview": "최근 1주 북미 관련 국내 언론 기사 241건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 경제 분야의 「미국, 14개 경제권에 ‘과잉생산 관세’ 예고…“한국은 15% 상한 유지”」(기사 6건)입니다.",
+  "overview": "최근 1주 북미 관련 국내 언론 기사 266건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 경제 분야의 「미, 14개국에 과잉생산 관세…“한국 15% 상한 유지”」(기사 9건)입니다.",
   "stats": {
-    "articles": 241
+    "articles": 266
   },
   "themes": {
     "economy": {
@@ -17,77 +17,63 @@
       "summary": "",
       "keywords": [
         {
-          "word": "트럼프",
+          "word": "과잉생산",
           "count": 20
+        },
+        {
+          "word": "트럼프",
+          "count": 17
         },
         {
           "word": "한국",
           "count": 13
         },
         {
-          "word": "과잉생산",
-          "count": 12
-        },
-        {
-          "word": "인상",
+          "word": "상한",
           "count": 11
         },
         {
-          "word": "급락",
-          "count": 7
-        },
-        {
-          "word": "상한",
-          "count": 7
-        },
-        {
           "word": "유지",
+          "count": 11
+        },
+        {
+          "word": "반도체",
+          "count": 11
+        },
+        {
+          "word": "AI",
           "count": 7
         },
         {
-          "word": "상승",
+          "word": "인상",
           "count": 7
         }
       ],
       "items": [
         {
-          "title": "미국, 14개 경제권에 ‘과잉생산 관세’ 예고…“한국은 15% 상한 유지”",
+          "title": "미, 14개국에 과잉생산 관세…“한국 15% 상한 유지”",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "미국 과잉생산 관세, 한국은 15% 상한 유지… 연준 12월 인상 확률 98%, 휴장일 밤에 볼 숫자 5개",
-              "source": "네이버 프리미엄콘텐츠"
-            },
-            {
-              "title": "미국, 중국 등 14개 경제주체에 '과잉생산' 관세...한국은 15% 상한 유지할듯",
-              "source": "BBC"
-            },
-            {
               "title": "‘15% 상한’ 유지한 미국…이번엔 ‘과잉생산 관세’ 예고",
               "source": "JTBC"
+            },
+            {
+              "title": "美, 한국 등에 과잉생산 관세…15% 상한 유지",
+              "source": "연합뉴스TV"
+            },
+            {
+              "title": "미, 14개국에 '과잉생산' 관세‥한국 '15% 상한' 유지",
+              "source": "MBC 뉴스"
             }
           ],
           "span": "11.25~11.26",
           "days": 2,
           "hasPress": false,
-          "sourceCount": 6,
-          "articleCount": 6,
+          "sourceCount": 7,
+          "articleCount": 9,
           "articles": [
-            {
-              "title": "미국 과잉생산 관세, 한국은 15% 상한 유지… 연준 12월 인상 확률 98%, 휴장일 밤에 볼 숫자 5개",
-              "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONUU0VlUwcDVZZnZPcWpSMmZtRF9hWF9nNXY4UG9NaVlQV2RFb1Jmdk40c0tPUUJ2WFZwWFJ3dGRiaXNfblhyRGd1aG5ELUtYQmFoc05FTENCaGd5blZwNzduMUdEZ3VBZUNLNGQ4clVIYlRjZWxWY0J6UzE3YVE3T2lKRGRmTmduZFVaOEljWERIZVhV?oc=5",
-              "source": "네이버 프리미엄콘텐츠",
-              "publishedAt": "2026-11-26T11:48:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "미국, 중국 등 14개 경제주체에 '과잉생산' 관세...한국은 15% 상한 유지할듯",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBwbG1kVTFxSl9ndnVoekZ0TGtjUFR0d045UjJtWTVsY05pTDFHZjlYX2xNbWtlVkRXNWYxNklTWTYzTkdwcGEyblVJRnJNT2kzd2RfVXZjWFpkR3cxcFHSAWNBVV95cUxQWFpEMk9aMXlRQWNQMk83NzhRcWJsTW5WYnRtSEdzbndaRTFmM09SZ3RJSUsyWURTU1F1QkVYRDdIQkRScVowN2ZMUFJBWU9RTF8zQVFrV1M2ZFRwa2xQcThERFE?oc=5",
-              "source": "BBC",
-              "publishedAt": "2026-11-26T03:54:05.000Z",
-              "kind": "news"
-            },
             {
               "title": "미국, 14개 경제권에 ‘과잉생산 관세’ 예고…“한국은 15% 상한 유지”",
               "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNXI4ZVRGWEJzZF9CaUlkUUNBd3F3SWNiaFFHSjgwVUY3amVLRlgxSzY1U2pyRlJ3c0w0M01RN05pQlZVbVlSNmQ2NERrZXNuR2VLZW02azZDVURDOHdkQWlHbWVmM2NfTDV3VEwwWVRhRHo3TW5JZGlmeUtYQTdzUXRn?oc=5",
@@ -103,188 +89,174 @@
               "kind": "news"
             },
             {
-              "title": "미국, 한국 등 14곳에 ‘과잉생산 관세’ 예고…“합의국은 15% 상한”",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoTGV6TXFTclVPVVd6LVZpUlUzUDFGQ1RkTEhvRE5BQklVeXJORUFuSjBqTy1kM25TYktTcW9OUWxNTGR6UlphUGpWZ19jMlhSdlFjeFg2dGFVV00?oc=5",
-              "source": "KBS 뉴스",
-              "publishedAt": "2026-11-25T19:01:00.000Z",
+              "title": "美, 한국 등에 과잉생산 관세…15% 상한 유지",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE83SVBRTFl4QU9MQ1BQa05raVNGZWZheXZHMTdZQkVveFZ0TjJpSlFDRVhLaU04cF9wTEhHOHg3c3diQnE2cGpLN0RrdHAtT2Nkd3BxMXgxUUxmbUlob3dFTjNpaVI5Ylk?oc=5",
+              "source": "연합뉴스TV",
+              "publishedAt": "2026-11-25T22:33:00.000Z",
               "kind": "news"
             },
             {
-              "title": "미 무역대표부, 14개 경제주체에 과잉생산 관세‥\"한국 15% 상한 유지\"",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0yaWVUMkk1cDVTTWVlbS0tZHZpOGFvSGc1MTA0anZ2ZjlYUHdSZlJuMFo1M3BqU0FHT2dzRjBHWVEwMHNvNnpwT2gtYlcwOUdkUGtoeG1uRmNyZ1dvT1BUZlBDdUdzejNTanFicnNvLUJyM1pr0gF0QVVfeXFMTkYtbnVtd3VVdW5OMnBtOGdPeVVHZWkyYzFfVGFBOTdIbm96T3RMWVUyOTRUZWw4MmsxSUc2NVBNeUdpREFWUzZpOWVaM0hiYVJaa01ad1Itc1JEendPLU03aFNRMmFoX1N6ZTBhZ2hnM084S1o?oc=5",
+              "title": "미, 14개국에 '과잉생산' 관세‥한국 '15% 상한' 유지",
+              "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE05U09Ld29mN3JiZ0FnakdmUGo4U015VTJINTFLM1NxSlNBOWZwblpZb1NLQ29tb2dGdGRDWm9jMkZramI1dkZYNDJfeXNXZHZUV2dLbkNzeEpWMS1xWHhoRTBYMnl4SFFsbUpQVnRaZVBlSjlXZ1lfZHVB0gF6QVVfeXFMUHRkVHZRV203OFZaY0FVVGlGNGhDV29ocHBhNUt6UEJpRXR6R3IzTVR4eGduX1A3a3V3aGNrazM0b0VXZ0hrZGFNVVJtenJvZzNTTTFuZ2pNUEJvb0pXdnFSRVBkODVXVTVpNGFPZWlrWjNFQ3ZNYWs5Tnc?oc=5",
               "source": "MBC 뉴스",
-              "publishedAt": "2026-11-25T13:20:58.000Z",
+              "publishedAt": "2026-11-25T21:05:47.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "美USTR, 14개 경제주체에 과잉생산 관세…韓 15% 상한 유지(종합)",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VQUlFUzZGcUVUUHpQY1JKVXV4ZzAxZEFUWXBrU3NzS1ZOamx0TzdnemlFVVlOS1paTmNCeXF5aC03T05hc0NCUDQxZDl1cWNyb0lBd2h2eVhiWUnSAWBBVV95cUxOTmx6YjFscDVCLVFmX2M0NXVKQzBRbDk4Z3Q0UUR5Y29oam9DU29ydHpmT1UxSUI0TmFpejR5aXZCYmVRREZxWERNN2s4RXU5ZXEwSmszQmpROXJrdWVZT3I?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-11-25T15:08:32.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "美 '과잉생산 관세' 발표 예고…\"한국엔 15% 상한 유지\"",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vaFA4WHMxLXFJczl0dmpFMlFnZkRfUFpTTjZnb1BkMjNDWFhVa3lVdTN3TE1CYjlQc3g4TnMxWXg5Y1hjNjZsWE1CNUN3aTRaMC1iallsaTE5UQ?oc=5",
+              "source": "한국경제",
+              "publishedAt": "2026-11-25T14:14:26.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "\"미국 '과잉 생산' 관세에 중국 반발...무역 휴전 다시 시험대\"",
+          "title": "저가 매수세 유입에 미 증시 반등",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "미 과잉생산 관세에 중국 반발…무역휴전 다시 시험대",
-              "source": "연합뉴스TV"
-            },
-            {
-              "title": "미국 과잉생산 관세에 중국 반발…미중 무역휴전 다시 ‘시험대’",
-              "source": "KBS 뉴스"
+              "title": "간밤 미국 증시 휴장...\"저가 매수세 유입 기대\"",
+              "source": "YTN"
             }
           ],
-          "span": "11.27",
-          "days": 1,
+          "span": "11.27~11.30",
+          "days": 2,
           "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
+          "sourceCount": 2,
+          "articleCount": 2,
           "articles": [
             {
-              "title": "\"미국 '과잉 생산' 관세에 중국 반발...무역 휴전 다시 시험대\"",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pVllxbDJQNV9GV3Q2MU94Sjc4b0hiWXBBSjNZaFo4Nm5rTUpFQ1pDUHBxbmIyVzA0NkVjV0IwZXl2MzI3bjdVTGI0YU95VHJidUUwX3RiSlc4c2x0RFE?oc=5",
+              "title": "저가 매수세 유입에 미 증시 반등",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kMVNfcEtBQXNUYXRVZl9DdHdMMTFNQ1JTNHJtVTRpcTBvTVRRNzUyeTJIN0RIVXU2ejF2RzI3dXc5S1A3N0hvRDVxWWlLeDVKMkJrTjkydDFtMkdic0N2MU4wS01BS1FfZkdGZQ?oc=5",
+              "source": "KB Think",
+              "publishedAt": "2026-11-29T22:46:39.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "간밤 미국 증시 휴장...\"저가 매수세 유입 기대\"",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVMkJFMlJrazlISThzay1hWlFMWFNib2NDUTdmbkJydlQwR3ZEbHdQYjdUVUt2RlNmSTM1S1pPeXExSnVWOXp4d1EwUTlnMWxsejdGdGFZR3VsTDlpaGc?oc=5",
               "source": "YTN",
-              "publishedAt": "2026-11-26T18:08:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "미 과잉생산 관세에 중국 반발…무역휴전 다시 시험대",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4yNjg2SHE0XzkyRlNLVHdOZktTaHhTc3ZwbWFYWUpMcERiTWV1UEUyU1VpVWh3cUVpUFkwbk5KWlZJNHUyZmhyYjdTXzJNT3JYRlBLNGxKYXkwYVhNU3Bod2hyTlNkYXc?oc=5",
-              "source": "연합뉴스TV",
-              "publishedAt": "2026-11-26T16:26:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "미국 과잉생산 관세에 중국 반발…미중 무역휴전 다시 ‘시험대’",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ySXpDUWcyNUhpbk9VWG15TVE4LWR4MEhJY2pYdEtZcHRvYkNoVjF2RkZ5dEdaRG53YUlMaUFWYmF1cldBSjcxbnRDQ2RoczdzWVpqTXYyaHczZk0?oc=5",
-              "source": "KBS 뉴스",
-              "publishedAt": "2026-11-26T16:04:00.000Z",
+              "publishedAt": "2026-11-27T00:00:00.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "조용히 상승, 미국증시 에너지업종 올해 들어 37% 올라",
+          "title": "‘과잉생산 관세’ 예고한 미국, 반도체·AI 육성책도 불공정 무역 근거로···최대 25% 인상 여지 으름장",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "美증시 에너지업종 올들어 37% 상승…AI에 가려진 주도주",
-              "source": "연합뉴스 한민족센터"
+              "title": "美, '韓과잉생산' 반도체·車 조준…'관세 25% 인상여지' 으름장",
+              "source": "연합뉴스"
             }
           ],
+          "span": "11.26",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "‘과잉생산 관세’ 예고한 미국, 반도체·AI 육성책도 불공정 무역 근거로···최대 25% 인상 여지 으름장",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1haWZlZGZPUUI4QXVCbHRwWXJJaENNZGg5NUg1Y1RoQWl3cEJFTnY1M2QwSWk5MjlCQUFUNTVyRjdqXzRhTS1DRWtEcDNCN0M2S1ZBMWNHVTJkQdIBX0FVX3lxTFBxaHlpZjY0NmtEcER2dDFOU0V4dGJUdm81QmI1VzBFVTNHZDZXSklVV3hKOGd2UVVFTWpWaGdRTFdaY09fdF9HWGhUMmc1MnJYVjlhQlpNUmZ0YVlqeTNJ?oc=5",
+              "source": "경향신문",
+              "publishedAt": "2026-11-25T21:51:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "美, '韓과잉생산' 반도체·車 조준…'관세 25% 인상여지' 으름장",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LaDBtd0VJSlVlemQ3VFprUXpkdkMxRkdrMy1CZU90ZUFJaWt6alVQU3BUY3kwWFJGa1JNLXFOb0dXTXMwSE5vQU5yN3JUa1p6VmZHenBPU045RE3SAWBBVV95cUxNRXJnendZbzNWMWZxSWpjTER2Rnlja2g3ZUowNUwwTWNHeElxdzNwYmdySVRvYjBmM2VReEM5RmxjdTBDanppQWlXanhCbndJU2w5UDhfSFpEVlJXZ0dGWHo?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-11-25T19:44:49.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "“트럼프 행정부, 이르면 이번 주 과잉생산 관세 발표”···외신, 한국 ‘15% 상한선’ 유지 예상",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "美 '과잉생산 관세' 이르면 오늘 발표…외신 \"韓 15% 유지 예상\"(종합2보)",
+              "source": "연합뉴스"
+            }
+          ],
+          "span": "11.25",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "“트럼프 행정부, 이르면 이번 주 과잉생산 관세 발표”···외신, 한국 ‘15% 상한선’ 유지 예상",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBiamo3WFREZW10cnluMmlmWDR1T0RpaFR1OUYxeEhON1JGTVFDbndrVHZubndkR2JMdXcxYVAwclFhYmFoOEVaOVJjQndJZDlyZjJkMmlMd041QdIBX0FVX3lxTFBWajl1TmRRdFMtTmFJR291cTh4T09yd3Juc3piYXkzTUdOcVVrOURaejRDNzl2cWVqWU5uUlFNUlJfT1pvbFN1NlZlTFBCSXV1Qzg1bzNqRzMzbUpMd0ZZ?oc=5",
+              "source": "경향신문",
+              "publishedAt": "2026-11-24T21:59:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "美 '과잉생산 관세' 이르면 오늘 발표…외신 \"韓 15% 유지 예상\"(종합2보)",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6ZmF6SndETXR1dC1WSWNpRHFhWTBJNlVNVFc2ZGVRdmc1azZsMHlwSHJfNmM3Yk9QVXA0OFZTaktLRmRRZFg5RUJTVlFhNy1KZjNQenRneFpBV1HSAWBBVV95cUxQQTc2eE54dlBBQXZWcEpYT0ZvRkZROXVmTFp5elktVjdfMHdFd2lrYnl0eHpOY0RCTEVuNHNrVnFHVFI3OERsZk9memtxdFlZeDVEeWtBMEFZbC1VZEZ0b2I?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-11-24T21:09:02.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "예년만 못한 미국 쇼핑 대목 블랙프라이데이...'롤러코스터' 증시 영향",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
           "span": "11.28",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 2,
+          "sourceCount": 1,
           "articleCount": 2,
           "articles": [
             {
-              "title": "조용히 상승, 미국증시 에너지업종 올해 들어 37% 올라",
-              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBnbVVqQ0h0a3hhVE83NmlhbU5GZWpRb29ucjhkaHJQTHB5QVhvcjFrOG9Kb1drZWJQYzduQW90YlI1eXRud1NhLVJFa1FQcS05SzdrWg?oc=5",
-              "source": "이투데이",
-              "publishedAt": "2026-11-28T00:54:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "美증시 에너지업종 올들어 37% 상승…AI에 가려진 주도주",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5PLXB4SnUxSFAwOWJNT1BkcmZTQmtvbUFOMU13X04yakE4bEl4M25CX1RtZzN2MUNiZmJ3dnNIS1dmNTVHNno4SlNPb3duWVNvYzJMSVF1dzk1WW1JVDVQN2NONFkxSEo2b09HSVNNVGN3UkhL?oc=5",
-              "source": "연합뉴스 한민족센터",
-              "publishedAt": "2026-11-27T23:20:08.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "호남 반도체와 트럼프 관세폭탄",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "다시 관세 버튼 누른 트럼프...'호남 반도체'도 트집 [뉴스UP]",
-              "source": "YTN"
-            }
-          ],
-          "span": "11.27~11.28",
-          "days": 2,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "호남 반도체와 트럼프 관세폭탄",
-              "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPR2VHWDN2T1JxZDU5UmFIcWtmV1J3WkM3Q1l0Njc4UzRsMDRHLTB0R21xSTl6bEJJdl9fNk9UWWRhR09Kd1lSbWdYNmljUHBzOWZSM1oxLVl5MHkyMDl5cXp4WlcwbzZldWVtWnRGRmZXR2FwU0pxMDRPVkVNNzJKYWxpcnc?oc=5",
-              "source": "글로벌이코노믹",
-              "publishedAt": "2026-11-27T15:00:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "다시 관세 버튼 누른 트럼프...'호남 반도체'도 트집 [뉴스UP]",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE54VVEwbGN1Ry1MUnRaWkw5U3gzU0I0VEdLaXFXVHFUUHBscXhCTDI5dXZFcllfb0F2bnJPemI1Q3FpMGxJcl9BVUhRX1JVZi03QkxVSk1xT0xRUzIzWEE?oc=5",
+              "title": "예년만 못한 미국 쇼핑 대목 블랙프라이데이...'롤러코스터' 증시 영향",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9aWWxNRFJuT2tzeVhKWGZGSTIwWHdqTHRCQkJ5UEpRZUZQWGxqSUs1dmNENmtQRVg4eGoyRUlDNkV2UDJuYzJOYmJwNnN4bTFoR2k1X29ZemhETUN1NXc?oc=5",
               "source": "YTN",
-              "publishedAt": "2026-11-26T23:39:00.000Z",
+              "publishedAt": "2026-11-28T06:11:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "예년만 못한 미국 쇼핑 대목 블랙프라이데이...뉴욕 증시 '롤러코스터' 영향",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RZm41aWVpcDlfbXRnTkIyZHZFeGFWeXYwZmNqalp3UXcwZUItcWFORWVYVzJobGNmMFJ6VmllTF9RZWMzSDVvNEdtcjZtQUlZQVFkY3RsVm1fa3h3T0E?oc=5",
+              "source": "YTN",
+              "publishedAt": "2026-11-27T22:25:00.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "물가 뛰는데 관세 걷겠다는 ‘고집불통’ 트럼프…미 언론 “경제적 자해”",
+          "title": "미국 301조 관세 관련 민관합동 TF 회의…\"사실관계 확인\"",
           "summary": "",
           "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "미국 주요 언론들 \"물가 뛰는데 트럼프 관세 인상은 경제적 자해\"",
-              "source": "YTN"
-            }
-          ],
-          "span": "11.27",
+          "headlines": [],
+          "span": "12.01",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
+          "sourceCount": 1,
+          "articleCount": 1,
           "articles": [
             {
-              "title": "물가 뛰는데 관세 걷겠다는 ‘고집불통’ 트럼프…미 언론 “경제적 자해”",
-              "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBIOVV5YnRkQml5Y3FlbUVEYUlwZ015UzVXOEdSejQ2cm83Z05VNDJwMlBjeGIyd3hLOXRsY1lDMVplZGZXdThNUHVraTZmUVdpTFg1SU9rTU4waTdfSTA5XzVyVWtxdUpsTDRXSEdxZENwTHN0RFdN?oc=5",
-              "source": "한겨레",
-              "publishedAt": "2026-11-27T06:47:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "미국 주요 언론들 \"물가 뛰는데 트럼프 관세 인상은 경제적 자해\"",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QNXhKTnNpRHN3ZWZsaVBZVVBLczEwbWJnMF9rcExocHFoU2ZNSDFCdjQ4aUJiQXlLM09ua053NnNqU1dPU3FxYVE0SHJreGZqVkllWHBpWlgwUGNiLUE?oc=5",
-              "source": "YTN",
-              "publishedAt": "2026-11-26T21:51:00.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "日, 美 관세에 유감…\"구조적 과잉생산 없어\"",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "일본 정부, 15% 미국 관세에 “유감”…“구조적 과잉생산 없어”",
-              "source": "KBS 뉴스"
-            }
-          ],
-          "span": "11.26~11.27",
-          "days": 2,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "日, 美 관세에 유감…\"구조적 과잉생산 없어\"",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9IU3kxNUd3cW5XWHNVMk5pM1NvVmRiaUtCZXRlRXNzUlgxdDJYZ0xYSmUwZi1hN3VoUFR0MmhzZTNLRjFPQzY5QjI5NjdyOUtVcnU3S3VmLXFXRE5qMGJsSWNjWEJ4dVk?oc=5",
+              "title": "미국 301조 관세 관련 민관합동 TF 회의…\"사실관계 확인\"",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5QNklLOVVkYVNacG4zeXZMQUp1b0lodHNiVDN3bUU2UDRkNENteWxzS3ZYMWFmLU9iQjFGT2ZsOVZId1AxVlNiUVlUemdTUGtfbjQ5aU1HdUNzdmtQdGVQTXlGZFZnWk0?oc=5",
               "source": "연합뉴스TV",
-              "publishedAt": "2026-11-26T20:11:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "일본 정부, 15% 미국 관세에 “유감”…“구조적 과잉생산 없어”",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5WkFrMW9wYjVQUklkSGU2SEpxbFlaMFhkY0tIaTQ5NmZTNWxiR0JmbUMwdnliWnJnTVh6dW8waUxyU3h6cGRHRHZXMDFvZ2xGVWZmUGpSclQ2MG8?oc=5",
-              "source": "KBS 뉴스",
-              "publishedAt": "2026-11-26T03:51:00.000Z",
+              "publishedAt": "2026-11-30T21:00:50.000Z",
               "kind": "news"
             }
           ]
@@ -297,38 +269,88 @@
       "keywords": [
         {
           "word": "이란",
-          "count": 11
-        },
-        {
-          "word": "관세",
-          "count": 6
+          "count": 24
         },
         {
           "word": "트럼프",
-          "count": 5
+          "count": 7
         },
         {
-          "word": "중국",
-          "count": 5
+          "word": "공격",
+          "count": 7
         },
         {
           "word": "있다",
+          "count": 7
+        },
+        {
+          "word": "중국",
+          "count": 6
+        },
+        {
+          "word": "재개시",
           "count": 4
         },
         {
-          "word": "무역휴전",
+          "word": "위기",
           "count": 4
         },
         {
-          "word": "러시아",
+          "word": "AI",
           "count": 4
-        },
-        {
-          "word": "시험대",
-          "count": 3
         }
       ],
       "items": [
+        {
+          "title": "이란 안보수장 \"美 전쟁 재개시 중동 내 데이터센터 등 공격\"",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "이란 안보수장 \"전쟁 재개시 美데이터센터 타격…최악 대공황 시작\"",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "이란 안보수장 \"전쟁 재개하면 중동 美 데이터센터 겨냥\"",
+              "source": "뉴스웍스"
+            }
+          ],
+          "span": "11.30~12.01",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 4,
+          "articles": [
+            {
+              "title": "이란 안보수장 \"美 전쟁 재개시 중동 내 데이터센터 등 공격\"",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5JNnR2dnNJQXdRVlJ0RzBEcUVPOGhhZjdmeU1MbFVzSnJSMlA3QWdEeFdTZ3V3NkRIQldneUUxZ0hIeXNjUTlMTVlhV3VFS0ZBbHlnb1JlODJmZ25fVHRNNtIBeEFVX3lxTE5TNnF3NUhFOWMxWjNISlhuQ2hpd3JiTXVwaUpmOHJBdWxCS3NCTHZod3ZHZDR4Q3pPVHFUNUxhVUszY0hIeld4MjZNdGtwdWdZdU01V2I0Z1dNeGlOSUNjdl9rTEpDOFlZaFBMUE5zM01mdnItY3dKeQ?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-11-30T17:43:08.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "이란 안보수장 \"전쟁 재개시 美데이터센터 타격…최악 대공황 시작\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yeFFsZGVIZFpDZ2FPX2llQnp4SlhwN2tfZ3h6Y21CT2pVZ3VkVUxRNDVvRFd5Uk5oSDhvSmNKQ0RJZTFmbFpPUThQS1lqdUFkOW9WWkVoenJ0VHfSAWBBVV95cUxOVm9QajdjdEZKVWxBQjlEa3N0YW1mYU1mZEZYNGRYT19kODFnejBWQ1pDRUVhOEFhdXZGb1k3Q01TVmR3bUhtdUNWUWZVd0wxc0ZhNUZ4dl8wazNpUTMtSG8?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-11-30T15:56:29.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "이란 안보수장 \"전쟁 재개하면 중동 美 데이터센터 겨냥\"",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1TdmZTdUxENmpFQi1uZmlOSnloOXpVMl9wWGFXSFVPRlBxbi01QjMyamRrUkRCZGNlQ3lTelFSeE9OcWFWSWpsckJsYWlzWk81cklNSkQ2X2drLURURk91NlhnZi1XaVZlSWxJUW9Yb9IBc0FVX3lxTE9nZ1BhSl9pVlNEN3NhRFZ6Qnc2Wk1jWkxjUWstMUR3OU52aFBNUWlFRXRyN2NiLWhadExnZ0FkazVCZGM4ZGlZRm00MWF1dmlqMmw0anN0WW5PSUQ5ZHlXTW9Vb0JHdXBIMHZnVG1ac2NtRzA?oc=5",
+              "source": "뉴스웍스",
+              "publishedAt": "2026-11-30T06:28:25.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "이란 안보수장 \"美 전쟁 땐 AI 데이터센터 공격…대공황보다 큰 위기\"",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB3VG9Yem10U244YkZoUzViUlE4ZDcyZklPTGlCTzRqYTg1R3F0b0lHZXNKRGljRmh5MXRlZnpvbE53aU9zSnFtclU5bjR4Z0hnbmFsZ2oybXBQOHdhTnZGR9IBeEFVX3lxTFBQWHE3ZUxhSXpXdWV2Qi1MeDhlZERXVEJ3ejcwWkxTUUhwYkwza3pTbVVPYmFKZVFlUWR0SW01c2xXb0gzSjdEZnFOMUFqcjNXVFk1WmZTOVUzZjNseTNxQjczQ2pxclI3eUJMRzFua2JCQWNKRDd5cw?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-11-30T07:21:39.000Z",
+              "kind": "news"
+            }
+          ]
+        },
         {
           "title": "\"미국 '과잉 생산' 관세에 중국 반발...무역 휴전 다시 시험대\"",
           "summary": "",
@@ -362,125 +384,81 @@
           ]
         },
         {
-          "title": "중국에 최대 40% 관세 예고한 미국…무역휴전 다시 고비 : 국제",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "중국, 미국 ‘최대 40% 관세’ 압박에 반발…미중 무역휴전 ‘기로’",
-              "source": "헤럴드경제 미주판"
-            }
-          ],
-          "span": "11.26~11.27",
-          "days": 2,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "중국에 최대 40% 관세 예고한 미국…무역휴전 다시 고비 : 국제",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9SdVp5S1M0ZVllSlg0c0tkUXo5cjAzaXV2TXNqVDhXS2t0dmNuMElVYTJ4Nk9YV0lCclhfdks0Nms4UHpMTk1xMDctQQ?oc=5",
-              "source": "재경일보",
-              "publishedAt": "2026-11-26T15:54:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "중국, 미국 ‘최대 40% 관세’ 압박에 반발…미중 무역휴전 ‘기로’",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5VVJ0eVJ5UkU5bnlpcndIZUZ3WUk1a1BtN2FnajVLYzM5aWp6dmZWUGxRc1lGZm1GSGcwRkl6OV9UbXFHOXJMVGd5cGZQLVBLUEJsbklMWEFrekdyQUpVMQ?oc=5",
-              "source": "헤럴드경제 미주판",
-              "publishedAt": "2026-11-26T03:58:00.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "이란 \"미국의 봉쇄는 군사 침략…공격 시 혁명수비대가 답할 것\"",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "이란 \"미국 봉쇄는 군사 침략…공격시 혁명수비대가 대응\"",
-              "source": "연합뉴스TV"
-            }
-          ],
-          "span": "11.23",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "이란 \"미국의 봉쇄는 군사 침략…공격 시 혁명수비대가 답할 것\"",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15b2h0UnZVMm5EU1NIaElkWjJyR0dzcEhXYTR1UHdXbDZERk1lTTVxTXN6emtneS1HeC1GU0s4a2dibHRSemx3NER3NG5ham1SNDJzN2FTTkMySjV1SFRwS2Q1VVZPWkVjamc?oc=5",
-              "source": "SBS 뉴스",
-              "publishedAt": "2026-11-23T09:34:44.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "이란 \"미국 봉쇄는 군사 침략…공격시 혁명수비대가 대응\"",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVamNub2lqdFo5NjdvVmhScnpkMkF3T3MybWxUVjd0clNqLXpfcFBicVcxREliOGJDWnZRaG5IQWdULVlkNFNHUjdDZnJ6SnI5RzB3VTkzNFhKRk5NQ2kwcjhjcnU5S3M?oc=5",
-              "source": "연합뉴스TV",
-              "publishedAt": "2026-11-23T09:34:00.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "미 언론 \"관세, 경제적 자해\"...중국, 무역 전쟁 재개?",
+          "title": "병사에서 장교로...‘머스탱’ 된 미 해병의 10년 공부",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
-          "span": "11.29",
+          "span": "12.01",
           "days": 1,
           "hasPress": false,
           "sourceCount": 1,
           "articleCount": 1,
           "articles": [
             {
-              "title": "미 언론 \"관세, 경제적 자해\"...중국, 무역 전쟁 재개?",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrUk9ZR0FRRzNySllUT3dlOWpOZ01xQ01GT0hZNmdxcDVfX1N5bm1fUk1CMnR0NDlkajhlTnRmbF9tMWVHc3E5RTRZd0N1Sk04VWhmRDI3SWl3NEg0dnc?oc=5",
-              "source": "YTN",
-              "publishedAt": "2026-11-29T13:23:00.000Z",
+              "title": "병사에서 장교로...‘머스탱’ 된 미 해병의 10년 공부",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkdGRod0xMOUU5Y3JSVmgzY1FjejJpV2pXOTZwX1k5X1pNSGxzbVBFWl9ORTItQjd2ZXJ1cTB2QWZFUm1raG5QUXpvQlNfbS1CM0syV2tDZlg4VUlwSVVUTllTWVB3Q03SAWpBVV95cUxOM3Vrd3dQSkFVWWdUYmdRUjZVcHNNbGdTM1UtMnR4T0ZuOVlNWjgtMlI1WFA3UndoQkQ0bWZxal9lcjZkSk1oQTJmMWFMcWxCOGRhVG5GQ0steE1wcTNlUzRnQ2stXzFPTW13?oc=5",
+              "source": "VOA 한국어 홈페이지",
+              "publishedAt": "2026-11-30T18:41:16.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "이란은 스타링크를 이용해 미군을 겨냥한 군사 작전을 지원했다는 혐의를 받고 있습니다.",
+          "title": "트럼프 \"이스라엘 새 내각 구성 전 이란 공격 안돼\"",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
-          "span": "11.29",
+          "span": "11.30",
           "days": 1,
           "hasPress": false,
           "sourceCount": 1,
           "articleCount": 1,
           "articles": [
             {
-              "title": "이란은 스타링크를 이용해 미군을 겨냥한 군사 작전을 지원했다는 혐의를 받고 있습니다.",
-              "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUXlYWURoWlhrSXVnT283VjhrVUZLbDI3TWR6ZmI0VjFfM3I1T2V6bGdCZFBkLXBRWTJ2OWREZ2llOUhDUXJLT0pGZkVQaldrOW9IQ3FUYXlRWE5ObjFPRTZlYjRLb1YtcTlLYnllVWxUbVdoRWJNaU1id29zcFlhUld6amx6am41UmEtNWNwaWRJeWxfQzhvMmpKaWNrbkg3R1FWU3FyUy1OUQ?oc=5",
+              "title": "트럼프 \"이스라엘 새 내각 구성 전 이란 공격 안돼\"",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBiR2RtMmlWS3pjUmZONFpibDlXNEVURUNrY2YwbklhZEp4TEhGQjRndG5wai1EaEUzaVc4OUl5endfZlZlTnotMjI1bzQ1dHBlRjhSSDNmSG1rLXZlY2VHN3N5cExLMzNTN0ltX3Vn0gFuQVVfeXFMUGJHZG0yaVZLemNSZk40WmJsOVc0RVRFQ2tjZjBuSWFkSnhMSEZCNGd0bnBqLURoRTNpVzg5SXl6d19mVmVOei0yMjVvNDV0cGVGOFJIM2ZIbWstdmVjZUc3c3lwTEszM1M3SW1fdWc?oc=5",
+              "source": "머니투데이",
+              "publishedAt": "2026-11-30T13:43:40.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "이란, 전쟁 재개시 1929년보다 심각한 폭락 경고…위협 현실인가?",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "11.30",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 1,
+          "articles": [
+            {
+              "title": "이란, 전쟁 재개시 1929년보다 심각한 폭락 경고…위협 현실인가?",
+              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8yc0RYaVN2SmE3NVljcVZWVkJjcV91LTBKMkFaWHhjOGRlaXBFaXVDTkJRTk4yU2l3LTNFbTZLOWt0cTRYZmxKYTdDbUFzOGpOSjVQMWhINWl5c0wzN3YtTXZ3?oc=5",
+              "source": "BeInCrypto",
+              "publishedAt": "2026-11-30T13:18:21.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "이란은 미국이 군사 작전을 재개할 경우 '미국 경제의 심장부'를 공격하겠다고 위협했다.",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "11.30",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 1,
+          "articles": [
+            {
+              "title": "이란은 미국이 군사 작전을 재개할 경우 '미국 경제의 심장부'를 공격하겠다고 위협했다.",
+              "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNV3lvaHpjSnU0NlFSbWdrZ3pHZi1kekM3UzdPeUNxX3l0OFQ5UFVIUk4yTGVVU0o4NkNDN0NOdVNpODU4NFFISE1PbWtlV0FXYlJfc0h5cXVLS1dCTlRBR20tdjB2TEx3STAwT2N6Z3lTMzJwRG1mZ2xfMjJGMFR6Wm1Lb3FRVVRDeHlyc3Z1UGpFdFRrZDlodllDRzRQTDduSkNmai1NTTZidkN1cUUydg?oc=5",
               "source": "Vietnam.vn",
-              "publishedAt": "2026-11-29T09:18:58.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "“빨리 나와” 경고 무시한 선박에 미사일 ‘펑’…미국 “호르무즈는 우리 통제 하에 있다” [현장영상]",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "11.29",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 1,
-          "articles": [
-            {
-              "title": "“빨리 나와” 경고 무시한 선박에 미사일 ‘펑’…미국 “호르무즈는 우리 통제 하에 있다” [현장영상]",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE85QzhSVzUtQ01vTDcxX1k0aTVxOUdXTWtzb0E2UXhxSGJXYzREM01DVG5COUJaSEdaSUVpZGN2bVdWT3RmU0FGSEw3VHR2YnJ4Zjh6cmhZVXVNeGh5ZmfSAWNBVV95cUxQSHI1U3BSUjhfNnM2LVdfODljTlNLWUhFNTh3eHQzTkwxM3h2SUwzNVMwUzg4MFFuVTNnRkNKdzJkN0pKUEdjcE5oSEp3V2RKNGxMYlloeS1pcllnU1BORGRMbVE?oc=5",
-              "source": "채널A",
-              "publishedAt": "2026-11-29T08:19:00.000Z",
+              "publishedAt": "2026-11-30T13:02:57.000Z",
               "kind": "news"
             }
           ]
@@ -493,270 +471,331 @@
       "keywords": [
         {
           "word": "트럼프",
-          "count": 55
+          "count": 57
         },
         {
           "word": "젠슨",
-          "count": 15
+          "count": 25
         },
         {
-          "word": "이라크",
+          "word": "이란",
+          "count": 9
+        },
+        {
+          "word": "청문회",
+          "count": 9
+        },
+        {
+          "word": "젠슨황",
           "count": 8
         },
         {
-          "word": "압박",
+          "word": "이스라엘",
           "count": 8
         },
         {
-          "word": "지지",
+          "word": "스페인",
           "count": 7
         },
         {
-          "word": "가짜",
+          "word": "공격",
           "count": 6
-        },
-        {
-          "word": "우회",
-          "count": 6
-        },
-        {
-          "word": "중간선거",
-          "count": 5
         }
       ],
       "items": [
         {
-          "title": "트럼프 \"강력한 이라크\" 지지…친이란 무장세력 우회 압박",
+          "title": "트럼프 \"이스라엘, 새 정부 구성 전까지 이란 공격 안돼\"",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "트럼프, 이라크 석유·무기 통제 강화 지지…친이란 세력 우회 압박",
-              "source": "뉴시스"
+              "title": "트럼프 “이스라엘, 새 정부 구성 전에는 이란 공격해선 안돼”",
+              "source": "미주중앙일보"
             },
             {
-              "title": "트럼프, 이라크 정부의 석유·무기 통제 강화 지지…친이란 세력 압박",
-              "source": "경향신문"
+              "title": "\"새 정부 출범 전 이란 공격 안 돼\"…미국·이스라엘 무슨 일?",
+              "source": "한국경제"
             },
             {
-              "title": "트럼프 \"강력한 이라크\" 지지‥친이란 무장세력 우회 압박",
-              "source": "MBC 뉴스"
+              "title": "이스라엘에 제동 건 트럼프…\"새 정부 구성 전 이란 공격 안된다\"",
+              "source": "마켓인"
             }
           ],
-          "span": "11.28",
+          "span": "11.30",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 4,
-          "articleCount": 4,
+          "sourceCount": 7,
+          "articleCount": 7,
           "articles": [
             {
-              "title": "트럼프, 이라크 석유·무기 통제 강화 지지…친이란 세력 우회 압박",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9nMmVaSER6M1VYd1JTRnpuNXFPel9NV1lBWC1qcFJwMHlqRldBUnkyTk03blFUdFl2R3RZLXdBdGdybVZJeVRqTFByX3NIeWRsS2FOdkcxVmZ6RjF5ZFNLdtIBeEFVX3lxTE9DQ0FmSEhMNmxWTEtTU2xfczRHM2RROHZZVGdmdTU1WG1vS1c1TjNoN0h5ckdZUkRpMHdIVFM2dDBaalloQktBNGNXd2tvMHRxMUZ3TS1YZXhLdFIxQ1cwYmVUMGhOM29kbnRGTUJFaEFGazB2cnZpMA?oc=5",
-              "source": "뉴시스",
-              "publishedAt": "2026-11-28T13:06:49.000Z",
+              "title": "트럼프 “이스라엘, 새 정부 구성 전에는 이란 공격해선 안돼”",
+              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1zRWNYUndiSTNpalpkaFUtTWRtOFNsSEZNaGZiUE4tV0phN2RJdGxDUExsRU9VVGQ0TXNkWHdnOF9fY3h0QkxDTjFPeWplR3owME9JTkxKSzhuOXIyMV81T1NB?oc=5",
+              "source": "미주중앙일보",
+              "publishedAt": "2026-11-30T13:48:00.000Z",
               "kind": "news"
             },
             {
-              "title": "트럼프, 이라크 정부의 석유·무기 통제 강화 지지…친이란 세력 압박",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FTXljOWUzZW5OLTdKWlNWcTlnVWlaSVFsVWFSOVNuQUg0OVF3N2FlTnFLZzY5ZkIzMmY2NHdYSm5RM1ozQU5aWVJjM2RTWkJIeUdYcnJfdWh6d9IBX0FVX3lxTE83WVRPVDhMYjdmdV83c2xGQk1Dby1ZVDBrVk1ZMkxOdGFGaWx3UnRxTlJ3SGI5ckFSd212X1YxNy1HcVdHTEE2WjN3bW80VElRdGs0VDZRVmkzdnB4YXEw?oc=5",
-              "source": "경향신문",
-              "publishedAt": "2026-11-28T12:33:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "트럼프 \"강력한 이라크\" 지지‥친이란 무장세력 우회 압박",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFByMC1Nb0xXcUZjM3hIdTdJaDVEcUpxbWRvM0tyLTVyODRLNTZPMVJtZ3dXYjVoWFZXTnBPNkJEREZjdGRGVU5sREJKVk0tX0QydEhaSVFreFZGTHpfcFB1VEpfczdsMnkwbTdLNk1SZ00zckhJ0gF0QVVfeXFMTWdUOGliMmNHVFdUakRqZGMtemJiLVNnay1Od2Fxa3J5cE5lSldQVnBsTU5nb2V3RTlJQVRIQVpMa1czNzNPYzNTZUlGZmxzV2RIcHBEWU9JLVRCUGpNUzNWSmVPMGFiWHpha0dSMWVVNmctajQ?oc=5",
+              "title": "트럼프 \"이스라엘, 새 정부 구성 전까지 이란 공격 안돼\"",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE43Q3RJYXpkb3hDWElIdDQ2N3o5MDN1dk5TRGhVS2pPNm1xWmRwV1NWOWJPNHp3M0hnN0F2dXRncnVJOUpfWkN6aVhtNGttaUQzbDU5Qk9OOGpyUm1MMEJvOEFfLVdfdktQM2pBeDhmZHh0aGFk0gF0QVVfeXFMTldVNHNhMmJJQWUwMEszV1lUSnc0c2wxVzRlRkV2ZHlva00zSS1UbDVabE85czBnSVRKUEx2c1JQWjhELWl6VDBPQktDdDlfMDlfbzdPajNCNlBXbjJ4MEpFaENwV19tVGFUY0lRTU12UDg0S2c?oc=5",
               "source": "MBC 뉴스",
-              "publishedAt": "2026-11-28T11:53:47.000Z",
+              "publishedAt": "2026-11-30T13:26:57.000Z",
               "kind": "news"
             },
             {
-              "title": "트럼프 \"강력한 이라크\" 지지…친이란 무장세력 우회 압박",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBVLWNNMzR6azZEMC1NYUZKVF9mekR6eGt1TmQ0VXlKR2VMQUhmbVRoRGFiTEN1c2F3Zm83NUNUSUFfel9aTVFEQUdndTVxMExuanlWQUtqQ2ZGalhKek96WdIBYEFVX3lxTFBVLWNNMzR6azZEMC1NYUZKVF9mekR6eGt1TmQ0VXlKR2VMQUhmbVRoRGFiTEN1c2F3Zm83NUNUSUFfel9aTVFEQUdndTVxMExuanlWQUtqQ2ZGalhKek96WQ?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-11-28T11:33:51.000Z",
+              "title": "\"새 정부 출범 전 이란 공격 안 돼\"…미국·이스라엘 무슨 일?",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8teG96YWhBMVpCMXMwc1Y2WjRhTXc1cjRkbjM0QnVXVTNCVTBjU21EVHY5bVFSZFZTQzdNblYyby1IV3JxS1pYdDA2ck0zdnp2dk0zdlhlRlFSQQ?oc=5",
+              "source": "한국경제",
+              "publishedAt": "2026-11-30T13:19:05.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "이스라엘에 제동 건 트럼프…\"새 정부 구성 전 이란 공격 안된다\"",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1rYThHMnhaMXZWVFI0aVFFMm5IMnlOZ2VDWC1ybWpRQUVtUUVLbWxOWkc2bnRKdmRSZlNoUmJWbmtQR1owd3JmZnFNa3U2REtGWnFWOEtSTE10Mzd2NUJpUHpiRHltbmhSQUNQaDM5MjhYN2c?oc=5",
+              "source": "마켓인",
+              "publishedAt": "2026-11-30T13:13:10.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프 “이스라엘, 새 정부 구성 전 이란 공격 안돼”",
+              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQkNfRFFVVV9VTkdlTVlaMFY5SWNYQUU0MklBeWpIaE1tUGhuWWcwdi1FR2w3a0hfSVZRclJrdF9kXzdUdmZXMW9JbG03cjZYLTZhekxEbXZtMW5MOWtoUnloNm92WFNIcFh2cFkzM0lUSEN6eUE0N0QzQ3BFUXFFYy1R?oc=5",
+              "source": "한겨레",
+              "publishedAt": "2026-11-30T12:59:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프 “이스라엘, 새 정부 구성 전까지 이란 공격 재개 안돼”",
+              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPckNtOVA2bHpXMXJIU3BicFVrYWR0RjlGYUJOTHlqUmJadW9QXzRNTDF0c3NtaXJndEFmZ3gwVGxJRVdfclJKZjhlN1MyamkxRy15X0ZHYmJtanBPNmQ4TlhTWG5UREFXa1N6M0VuT1h0R1J0ZWpNdjFaLXU5Q3ZaczMtVTNpVWkzakd4YkwwRUo4NEZYekdTS2xqU2RWd9IBsgFBVV95cUxQSzJSdTVqWGhKcGpsdTVCTXdLUWhIemYwUy1sNHhKdjV4V3J2QUdoOEtBdmVoWE02N2FzMU9lY1h6NkxoblVTazFLWk1GM2Qtd1Ruek9lMUJndGtYZGNHd3loYl9obnM3UkxFNmlmMkdLQy1ETy10b2p0RVZsRDI2b2oyQTl6VktJSEZlQ2gyZFBzNG5xemtLcnhRaHZaN215VXBBUVNWY2N3NTF4X3JOTlRn?oc=5",
+              "source": "Chosunbiz",
+              "publishedAt": "2026-11-30T12:52:00.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "’美대사 추방하라’ 캐나다 국민청원, 의회에 제출…29만명 서명",
+          "title": "트럼프 \"젠슨황은 양키스의 베이브루스 같은 인물\"",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "'캐나다 모욕하는 미국 대사 추방하라' 캐나다 국민 청원, 의회에 제출...29만 명 서명",
-              "source": "YTN"
+              "title": "트럼프 “젠슨 황은 베이브 루스” 美의회 조사 앞 공개엄호",
+              "source": "동아일보"
             },
             {
-              "title": "'美대사 추방하라' 캐나다 국민청원, 의회에 제출…29만명 서명",
-              "source": "연합뉴스"
+              "title": "트럼프 “젠슨 황은 양키스의 베이브 루스 같은 인물…우리 편에 있길”",
+              "source": "한겨레"
+            },
+            {
+              "title": "트럼프 \"젠슨황은 양키스의 베이브 루스\"…청문회 앞두고 '엄호'",
+              "source": "마켓인"
             }
           ],
-          "span": "11.28",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
-          "articles": [
-            {
-              "title": "'캐나다 모욕하는 미국 대사 추방하라' 캐나다 국민 청원, 의회에 제출...29만 명 서명",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ZRnZ2aVNXMFMzZlNPd193REFPcjdMVVRVRTFiMENjSUpxVW5JRkZCb2daUzBydTEzOFZ6NVFpRkh4RXZsNmFRUmtPU0ZnRWl3R2FIY0xNY055NDZ3blE?oc=5",
-              "source": "YTN",
-              "publishedAt": "2026-11-27T21:25:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "’美대사 추방하라’ 캐나다 국민청원, 의회에 제출…29만명 서명",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5kdm5rMzZjVmFUbEFpdEhpQUdrOVlDZE5DMThneXREbFI2ZGQ4bXhZaGhZLUQzc3M0Ul9pcS1od3BWZ3JEbUQ3dFk5VW9yTWc1cDhiN2o1LVNrVWFpU2dka0dpV3hlWTQ?oc=5",
-              "source": "연합뉴스TV",
-              "publishedAt": "2026-11-27T20:47:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "'美대사 추방하라' 캐나다 국민청원, 의회에 제출…29만명 서명",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mZGpNSTVCMDRJaWdHbUNkV0RURnpQQ29FeUh4NVQ2T1UtRWRtSmFkaGFON01paWc3U2VWQ2R2cjdLWktjN21lY2RmUkFsLWdBOFhVSGEwd2VqdlHSAWBBVV95cUxOZTZNUTBGUE9FLVZZZ1JPcGI0ZC1SWXBvTjZfemVlYU81WlZZYkFfYXJ6YU5mZmZpQmJGNUtzMjY0WEEwbllyaWx6RnhIS0tGeXNua1p1MnBUbzlhMUVQOVE?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-11-27T20:16:16.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "캐나다 총리가 공개행사 불러낸 '가짜 트럼프'…\"난 미쳤거든\" 일침",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "캐나다 총리 만찬장에 선 ’가짜 트럼프’…“난 미쳤거든“ 자학",
-              "source": "연합뉴스TV"
-            },
-            {
-              "title": "\"난 미쳤거든\"…캐나다 총리가 공개행사 불러낸 '가짜 트럼프'",
-              "source": "연합뉴스"
-            }
-          ],
-          "span": "11.23",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
-          "articles": [
-            {
-              "title": "캐나다 총리 만찬장에 선 ’가짜 트럼프’…“난 미쳤거든“ 자학",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1sam1uT0c4bm1hODJsY296QW42d1dxWXMxdnNsSGk3Mzg5YjhWWVNnMEd1TklxcHVRSzJRZ0w5dTRURS0xWTYtQ3AtQjZfd1c0Sk9pMG9MYW9EVTBrUHpsNm5tTUZLSGs?oc=5",
-              "source": "연합뉴스TV",
-              "publishedAt": "2026-11-23T04:54:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "캐나다 총리가 공개행사 불러낸 '가짜 트럼프'…\"난 미쳤거든\" 일침",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9sZVlvdkdpalJGc0xhc0tKcTcwaVlCbnBEU0JMcTQ5cFFyQkNLN0RKTi1QbHBPcjRPSHF6dGV5OWZ2SUotUm5HYk9BNmVTTlNCQ3hXN1piSHZGVEhEcjFlMmhXRUx2OHFyUEE?oc=5",
-              "source": "SBS 뉴스",
-              "publishedAt": "2026-11-23T02:27:27.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "\"난 미쳤거든\"…캐나다 총리가 공개행사 불러낸 '가짜 트럼프'",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLMTNwT2VrcjVYbE5nRXJTRE5lN29EWnJ6OTl5dDNMU1ZfajNRNklOeGF5MTNuRWVCUHZjQTB1bXpweWJleG9OSWE2MFExNUY5YlJ0T1RKU1liaFnSAWBBVV95cUxQSnV5NGJGejUwZWVwNW9qOW05V0U3NTJ1ZTBXUkg1UkJuRU1JVW9PWjMySWk0VEpqNERWNHNWdjNVTElzVE5TT2tZczUxMVdqSGxYMWpVZUNVeGQ2WFhnRkQ?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-11-23T02:16:06.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "미국 정부, 베네수엘라·이라크에 OPEC 탈퇴 권유…원유 공급 변수 부상",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "\"미국, 베네수엘라·이라크에 OPEC 탈퇴 압박\"",
-              "source": "연합뉴스"
-            }
-          ],
-          "span": "11.28~11.29",
+          "span": "11.30~12.01",
           "days": 2,
           "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
+          "sourceCount": 6,
+          "articleCount": 6,
           "articles": [
             {
-              "title": "미국 정부, 베네수엘라·이라크에 OPEC 탈퇴 권유…원유 공급 변수 부상",
-              "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZldwc1FxbzNwdHlRYkNheGFtQlYzTl9sNUhTeWg3MlpPSlp0dFRqTmdDTjYzRnhZSVVXMWIyczkzRmRfa0YwNWxtRmlsaEl2UmNZZVotZF9yTHhpR0pPZjhYYWl1S09WOXNyaGh4VXYyRWJzWGNyMUpTaFFOWk90a3dkR2dCYklY?oc=5",
-              "source": "글로벌이코노믹",
-              "publishedAt": "2026-11-28T20:00:00.000Z",
+              "title": "트럼프 “젠슨 황은 베이브 루스” 美의회 조사 앞 공개엄호",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBYWkdPMS1ScVJCUTRTcTdLdktRT1RLNW1CeXQxeW8tZFhwWC02a00wNEY4WktxLXhvVWgyZU52WEpvSC1vaHVKOElsdUw1WTV1a0VkdC1DU0htMEttQnY0UlItWkxvelRDU2JXWk5fZGc3MTDSAWZBVV95cUxQTEFjWk1mZWNGS20wWmZSUUZoTFZVMDh1UmYyd1VwRjdzMFJ5Q0tpb09yQXI2YlVELWdDTkhjMXp1eUwteWY5Wlh6NVJBYzdTSkxaeVg3RHI0YVFMdndrVmxJbTBUOWc?oc=5",
+              "source": "동아일보",
+              "publishedAt": "2026-11-30T19:30:00.000Z",
               "kind": "news"
             },
             {
-              "title": "\"미국, 베네수엘라·이라크에 OPEC 탈퇴 압박\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1QQkFDY2NVeGlBNlBIZHptZVMyMGNWN2lta2xBb2diQ24tc2ZBWGhkRjBpek1vQzEtSWtpR1VhSjBlWW81bDdSdHFBcUFpSHhlOHVJOUdQekRKYW_SAWBBVV95cUxORGZ0V0UxNnhRU3JaN3RCc2VoU296Y0VvVWVITlhDeTEzb0JGelZfYmdkUFJvSjdyemw4c29TcmEydUNjU2s3QVJSV1ZWMFFnekgwMlhnb2lmWTRTRmhXQUY?oc=5",
+              "title": "트럼프 \"젠슨황은 양키스의 베이브루스 같은 인물\"",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZWTJGX2dYRUhodzMtZGNINkVtRGRZRGs5YmRNbk9XNTNUWm9leEQ4SFZ4andaRUdkU2h0YTZVaWYxX3BmcDRnYzBvcGF4VlRqZWt6eVk1a29jLWd4Z3YzdmNmMGtXM3c?oc=5",
+              "source": "연합뉴스TV",
+              "publishedAt": "2026-11-30T02:03:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프 “젠슨 황은 양키스의 베이브 루스 같은 인물…우리 편에 있길”",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1yVmtpS0ItMGpYenVmQW1hbzAyVjhTRnd1S3FWLTlFWHdkT2p2dm1NSG5QN3ZUQ2JHSnFKRnRWNU5KTENpVjY1N18yY08yOE1rT0ZybTdWQ2ozWFloYnp2ME5Qbk1YSnhWc3FjUjh5NA?oc=5",
+              "source": "한겨레",
+              "publishedAt": "2026-11-30T01:31:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프 \"젠슨황은 양키스의 베이브 루스\"…청문회 앞두고 '엄호'",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9tMnFqZTFzOGZaZWQ3a2Zua1JWelpfU1hFOXlORDRNRDE0LVpXMFZFZlU4WkZJX3BsbjBBTjBGN082VEw5aGN2SG9CQ1BwaEJhY3VTM3Z1QXJiWXVmQUU0bWx0aEZaemsxWm9Ba1pqUnVqQ1E?oc=5",
+              "source": "마켓인",
+              "publishedAt": "2026-11-30T00:02:49.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프 “젠슨 황, 양키스 베이브 루스 같은 인물···우리의 천재 보호해야”",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzMU5qZkZoNkZOOUpWSFdaQ0RjQ0I1OG1hOVN0aXVkNlExZDMtNHZObnpUVEpSeXMzNUsyVmNWanZ2M3Q1d2dfTXlTc0I2YV9WNXJjOVJOZVh0Z9IBX0FVX3lxTFBZeFItYVdqbjBSalFKWnVwTmVrYlFXSVFOdUJJZGE4X05YaG5mTmdnRkFocHRscVdxcjBaaFh5X2w4T0lPa3kwekh0NmFqQmhtRTM5Y3BZOHVGSlRxeGhZ?oc=5",
+              "source": "경향신문",
+              "publishedAt": "2026-11-29T23:57:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프 \"젠슨황, 양키스의 베이브루스 같은 인물이자 애국자\"",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE81UTNLRk0wVEZ2OXV2MVUycVZnM3hocm4wU1BuOVRPZUJobDM0bl96b2s0eEhJWldtTTFubTZjd3dpUTFnV3lqQ3Ryb1VzOVJLSFk5NXJ1aS0xVHZJTjE0N9IBYEFVX3lxTE81UTNLRk0wVEZ2OXV2MVUycVZnM3hocm4wU1BuOVRPZUJobDM0bl96b2s0eEhJWldtTTFubTZjd3dpUTFnV3lqQ3Ryb1VzOVJLSFk5NXJ1aS0xVHZJTjE0Nw?oc=5",
               "source": "연합뉴스",
-              "publishedAt": "2026-11-28T00:19:30.000Z",
+              "publishedAt": "2026-11-29T22:54:59.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "“트럼프, 공화당이 다수일 때 ‘워싱턴 개조’ 몰아치기”",
+          "title": "스페인 우파승리에 트럼프 \"훌륭한 뉴스\"…르펜 \"애국주의 물결\"(종합2보)",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "\"트럼프, 민주당이 제동걸기 전 '워싱턴 개조공사' 몰아치기\"",
+              "title": "스페인 '우파 승리'에, 트럼프 \"훌륭한 뉴스\"‥르펜 \"애국주의 물결\" 환영",
+              "source": "MBC 뉴스"
+            },
+            {
+              "title": "스페인 정권 교체 가능성에 트럼프 “훌륭한 뉴스”···르펜도 “애국주의 유럽 휩쓸어”",
+              "source": "경향신문"
+            }
+          ],
+          "span": "11.30",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "스페인 우파승리에 트럼프 \"훌륭한 뉴스\"…르펜 \"애국주의 물결\"(종합2보)",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DLVVINlBVZVNBekM3a2JsZG9sY05LTFp0QW1iNV9jcnV5TzBseVB4aUVrck5GZTJuRkMwUklCdHVfXy1Hc2xHcTNfTXJXRDNxMnhjRHNqUU9PYzjSAWBBVV95cUxOQXBFdjNwV0ZIS2pLNENKQXhCSFlkeXh5dF9tS3VhSEN5dFAtbTNBOVRmVkstdEVMQjVwTkxWSkNmaTROY0hpODNvSWo4cHZZMXZhbVJHclFKQUhxdmJJNE8?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-11-30T06:37:38.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "스페인 '우파 승리'에, 트럼프 \"훌륭한 뉴스\"‥르펜 \"애국주의 물결\" 환영",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBtaGhNZEhSb18tTmFzMkw4WUI1cnZ6ZF9JaFFmTFFNUVVjVDFaRVpBamszczRrdFdFLWl3Y2pZeWcyREItdXRXMmZLRVJSQkpRY090VURGbkdWekh5a1ROVkxxckdZU081bGZ6cmxZU1NSZTFV0gF0QVVfeXFMUFhQeUNwci1IOFRUR0ZXc0RSYnVMb2tLZjM2cmRmbzViNGZ3c29KRzRjbE44eWtjOHhrZm52WnZZTWVlR21oRmlWVkxWUmZodmtyWE9GN2YyNDV4ZmctTVhuWVJ0SnpDNkh4d1NFbGtwbFl4bnM?oc=5",
+              "source": "MBC 뉴스",
+              "publishedAt": "2026-11-30T05:35:31.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "스페인 정권 교체 가능성에 트럼프 “훌륭한 뉴스”···르펜도 “애국주의 유럽 휩쓸어”",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBHSDFuTHB6RlJzQ1hiWUFOaXlKT3Noa3RPb2JEVXVYam16cHIyaGFmQkp5WUl6NEpDLVRzUE80Vk9YVnRlWFBPUldCekFDSWdCa0lSdW5tQ0s0UdIBX0FVX3lxTFBRYjl1V1ZSZWdaY0l2R2c3TER4N2hOMl9GMWlEQjl5LU1obkpUYTdiOFE3aV95RkZibEhfTi05UHNkMDFsVjNjaFJjdXZUY19tQU9BTk96dWFFWjl5aU9v?oc=5",
+              "source": "경향신문",
+              "publishedAt": "2026-11-30T05:21:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "트럼프, 중간선거 참패에도 ’마이웨이’…“자멸의 길“",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "‘선거 참패’에도 트럼프 마이웨이…‘강성 마가’만 믿고 직진하나",
+              "source": "중앙일보"
+            },
+            {
+              "title": "중간선거 참패 한달…트럼프, 정책 전환 없이 마이웨이 고수",
               "source": "연합뉴스"
             }
           ],
-          "span": "11.28",
+          "span": "11.30",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "‘선거 참패’에도 트럼프 마이웨이…‘강성 마가’만 믿고 직진하나",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96dXBWa0xPZVVJZi01aE5RSDBFd2U0V2txNnk5MlUxdy1LVElXZDAtQXpjMkRWZTZvTVZDV3drOEdFaEg2bDZyTEwwTWhrZS1RTVowdXBR?oc=5",
+              "source": "중앙일보",
+              "publishedAt": "2026-11-30T04:56:42.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프, 중간선거 참패에도 ’마이웨이’…“자멸의 길“",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BTlRmaVhaWU95UnJjM3NjRFVxUjJYcTZxQ0JTWHJSTllvcTNCOTJPTmUxenpRaDN6anJ5alRraVVkZTNobVRILXVuWUR3RTBlSnJCZnAtVmJUYm9MVXlVWHlxR0tEYVk?oc=5",
+              "source": "연합뉴스TV",
+              "publishedAt": "2026-11-29T22:41:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "중간선거 참패 한달…트럼프, 정책 전환 없이 마이웨이 고수",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10S255WWRETjUxTHY3eS10SVpiSnU1ODJzbHhlRThEa1J3cTZILXh6UktNSTgwZ20yR2dwcFlDMGhxY3dSV1pxMWRYZ0ozZ1Q1ajJZaDZ0VmxGNGcyODRVYdIBYEFVX3lxTE10S255WWRETjUxTHY3eS10SVpiSnU1ODJzbHhlRThEa1J3cTZILXh6UktNSTgwZ20yR2dwcFlDMGhxY3dSV1pxMWRYZ0ozZ1Q1ajJZaDZ0VmxGNGcyODRVYQ?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-11-29T16:28:47.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "트럼프·밴스, 이례적 주말 골프 회동 … 젠슨 황 의회 출석 앞두고 주목",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "'젠슨 황' 의회 조사 앞두고…트럼프·밴스, 이례적 '동반 라운딩'",
+              "source": "마켓인"
+            },
+            {
+              "title": "트럼프, 밴스와 이례적 골프 회동…'젠슨황 청문회' 앞 주목",
+              "source": "연합뉴스"
+            }
+          ],
+          "span": "11.30",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "'젠슨 황' 의회 조사 앞두고…트럼프·밴스, 이례적 '동반 라운딩'",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5LUE02NXVELUdFMGsxZnRaSHNSbE8ya1V4UnhoRUFSU2dleDdqYTE4MWNYai13MUo3MHhZWF9DREdXRlZPUG1RTXRvTnZzTHViSlV1aWg0MTdaRFlReG5nMHlzNEdVbENjTVBLMW40WVpsMmc?oc=5",
+              "source": "마켓인",
+              "publishedAt": "2026-11-30T00:22:35.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프·밴스, 이례적 주말 골프 회동 … 젠슨 황 의회 출석 앞두고 주목",
+              "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE16RDl6NmFRYWc2MEZBVnB2S0pCeVNZMi1zUFU0aktjOWNVcVZmZURCWm9ZR3dVeFVjaHVZS1F1M3Z4aEw2OGRTTTdyS1FGRUplM0lGSVBMR2FyM2FDWnFNV2VzRVFNLS11SjduNXVDYzU4b1YwZ0tZTW9XZ9IBgAFBVV95cUxPNG9HU2FueGRNcG5zZXVkLTUtUjh2Wi1qMUFEMDVkcXZRNzdMR3VuY3B1WFdJRVlycEotbVh3V1pVNXpaVUp3aTFSY0xOdFZaZV9RYVRoUkZpWE9ZT3hmaGJJam9PbnIzV1V4c19DY0NGa2s4cHVPd25DMXN5UWhFbw?oc=5",
+              "source": "뉴데일리",
+              "publishedAt": "2026-11-29T22:41:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프, 밴스와 이례적 골프 회동…'젠슨황 청문회' 앞 주목",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBybXNBcDJCWlktbUxoY2ZTYWdidlJpYWtRNXd0Tk1vbkFqRmlzVG1tZXZkYnJxSW9obnBDc0F5VnZoUVZzeDZpZXdsZ0NKR1RfOXBiMzFXZzdxTTjSAWBBVV95cUxPdmRLYXUxZ2RqUEpyZ3lycVhVbm80MW5IVmNsdURkNHdhcUdxZ044dXQzUl9PcWQ0R0RLVjZoVE9HY3VNUldSby1QQV9MckItVE1uWTBQS0VtVGo5Y1YybHA?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-11-29T21:30:51.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "2년 뒤 대선 놓고 줄 선 4조원…미래 정치에 돈 거는 월스트리트 [언팩 아메리카]",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "2년 뒤 대선 놓고 줄 선 4조원 … 미래 정치에 돈 거는 월스트리트",
+              "source": "매일경제"
+            }
+          ],
+          "span": "11.30",
           "days": 1,
           "hasPress": false,
           "sourceCount": 2,
           "articleCount": 2,
           "articles": [
             {
-              "title": "“트럼프, 공화당이 다수일 때 ‘워싱턴 개조’ 몰아치기”",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93TlBxeUQ2eGxMd2pMd2Mwai1WU2NJcXdoYU5NWDZMS1VLMWRJSkRSdG9GMmctd3M4bzQtQzB4bmtWTkUtLXlvVEpVMlR3djNiT0Y5ekpjaTFvaTg?oc=5",
-              "source": "KBS 뉴스",
-              "publishedAt": "2026-11-27T22:35:00.000Z",
+              "title": "2년 뒤 대선 놓고 줄 선 4조원…미래 정치에 돈 거는 월스트리트 [언팩 아메리카]",
+              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4xWElxOEd2cUYxWnhEZkdSRU1WSFR3cFltVEt4T3Jsdm44TkRNS0ZpS2RLYkdLS05ZZEhWYU1IV3dGMm01VkVpbDQyb0lBem9UcFE?oc=5",
+              "source": "매일경제 마켓",
+              "publishedAt": "2026-11-30T11:25:48.000Z",
               "kind": "news"
             },
             {
-              "title": "\"트럼프, 민주당이 제동걸기 전 '워싱턴 개조공사' 몰아치기\"",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBRVGlVblFLaFQxRzFhWGhGTVllcWFJYmtaaDhrTEd3WVZheFcxNFUwb3MxdUMzZENhUlgzc3JyYjdheFZQR2dBaUM5akIySHU1TlUzR1FpZUM3d2hKRXBYZdIBYEFVX3lxTFBRVGlVblFLaFQxRzFhWGhGTVllcWFJYmtaaDhrTEd3WVZheFcxNFUwb3MxdUMzZENhUlgzc3JyYjdheFZQR2dBaUM5akIySHU1TlUzR1FpZUM3d2hKRXBYZQ?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-11-27T22:13:06.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "미국 중간선거 뒤에도 통상 불확실성…업계, 정부 대응 촉구",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "미국 중간선거 뒤에도 통상 불확실성…기업들, 정부 지원책 요청",
-              "source": "연합뉴스"
-            }
-          ],
-          "span": "11.27",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "미국 중간선거 뒤에도 통상 불확실성…업계, 정부 대응 촉구",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxbUkxQW53aTdxTS1TRVRHQjYxUUt4TlR4QXJuZGJLVnhsaGJ0WXo1dG9LdWFUUzB5YXJUX1NhLUpHNF9GU2dYclpMMGh2eHJGRGJoMXRBS1VibGdCUnJ1eGN5U1JIQ3UzdWc?oc=5",
-              "source": "금융소비자뉴스",
-              "publishedAt": "2026-11-27T01:26:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "미국 중간선거 뒤에도 통상 불확실성…기업들, 정부 지원책 요청",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4Q2xsbVJZSHA2YmZVWXNacE9kSzdES25uVEJCOVk3YmlORnBBUEdIQjZIZElFUUdXZ1NiNmc4VzlNV202OHRzTlhqcTNHSS1fYW9xbFZ6Rjdnb2lpeXlta9IBYEFVX3lxTFB4Q2xsbVJZSHA2YmZVWXNacE9kSzdES25uVEJCOVk3YmlORnBBUEdIQjZIZElFUUdXZ1NiNmc4VzlNV202OHRzTlhqcTNHSS1fYW9xbFZ6Rjdnb2lpeXltaw?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-11-26T22:30:03.000Z",
+              "title": "2년 뒤 대선 놓고 줄 선 4조원 … 미래 정치에 돈 거는 월스트리트",
+              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE42V1FOQWtxR1RXSnFZVEd4dGN5QjZfOC0tUnJ6ZWRYM0dMQTltNjVhVl9xVmMwdXRKS1lSY1FWSkdQdTl3RDJFc0lvY0ZPRTEtRUE?oc=5",
+              "source": "매일경제",
+              "publishedAt": "2026-11-29T21:00:00.000Z",
               "kind": "news"
             }
           ]

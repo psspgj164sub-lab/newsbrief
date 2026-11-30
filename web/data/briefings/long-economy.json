@@ -4,17 +4,16 @@
   "category": "economy",
   "categoryLabel": "경제",
   "range": {
-    "from": "2023-12",
-    "to": "2026-11"
+    "from": "2024-01",
+    "to": "2026-12"
   },
   "coverage": {
-    "monthsAvailable": 36,
+    "monthsAvailable": 35,
     "monthsTotal": 36
   },
-  "updatedAt": "2026-11-29T21:12:43.338Z",
+  "updatedAt": "2026-11-30T21:12:29.399Z",
   "trends": {
     "months": [
-      "2023-12",
       "2024-01",
       "2024-02",
       "2024-03",
@@ -56,7 +55,6 @@
       {
         "word": "최대",
         "values": [
-          3.4,
           0,
           2.4,
           2.6,
@@ -91,13 +89,12 @@
           3.4,
           9.9,
           3.6,
-          4.7
+          5.7
         ]
       },
       {
         "word": "달러",
         "values": [
-          1.3,
           9.5,
           0,
           0,
@@ -132,13 +129,12 @@
           5.2,
           12.9,
           6.6,
-          8.4
+          7.4
         ]
       },
       {
         "word": "역대",
         "values": [
-          1.7,
           0,
           2.9,
           0,
@@ -173,13 +169,12 @@
           6,
           10.9,
           0,
-          5.1
+          6.1
         ]
       },
       {
         "word": "상승",
         "values": [
-          1.3,
           4.8,
           1.9,
           2.6,
@@ -214,13 +209,12 @@
           4.5,
           6.4,
           7.1,
-          2.4
+          4
         ]
       },
       {
         "word": "한국",
         "values": [
-          2.9,
           0,
           3.3,
           3.4,
@@ -255,13 +249,12 @@
           1.9,
           3,
           2.5,
-          4.4
+          3.4
         ]
       },
       {
         "word": "돌파",
         "values": [
-          0,
           0,
           0,
           0,
@@ -296,13 +289,12 @@
           0,
           7.9,
           0,
-          6.1
+          5.7
         ]
       },
       {
         "word": "하락",
         "values": [
-          0,
           0,
           1.9,
           0,
@@ -343,7 +335,6 @@
       {
         "word": "삼성전자",
         "values": [
-          0,
           16.7,
           0,
           0,
@@ -388,20 +379,20 @@
         "change": 673
       },
       {
-        "word": "돌파",
-        "change": 1183
-      },
-      {
-        "word": "달러",
-        "change": 150
-      },
-      {
         "word": "급락",
         "change": null
       },
       {
+        "word": "돌파",
+        "change": 1090
+      },
+      {
+        "word": "달러",
+        "change": 141
+      },
+      {
         "word": "역대",
-        "change": 233
+        "change": 247
       },
       {
         "word": "마감",
@@ -411,24 +402,28 @@
     "falling": [
       {
         "word": "인하",
-        "change": -90
+        "change": -89
       },
       {
         "word": "일본",
         "change": -92
       },
       {
+        "word": "한국",
+        "change": -35
+      },
+      {
         "word": "시장",
-        "change": -52
+        "change": -57
       }
     ]
   },
   "stats": {
-    "articles": 6072
+    "articles": 5835
   },
   "ai": false,
   "headline": "최근 3년 경제: 「삼성전자, 2025년 3분기 잠정실적 발표 – 삼성전자 뉴스룸」",
-  "overview": "2023.12부터 2026.11까지 36개월치 경제 기사 6,072건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「삼성전자, 2025년 3분기 잠정실적 발표 – 삼성전자 뉴스룸」(7개월), 「한은, 기준금리 연 3%로 인상...2회 연속 인상」(5개월), 「2024년 물류기업 경영실적 분석」(5개월)입니다. 기간 후반으로 갈수록 하락, 돌파, 달러, 급락 언급은 늘고, 인하, 일본, 시장 언급은 줄었습니다.",
+  "overview": "2024.01부터 2026.12까지 35개월치 경제 기사 5,835건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「삼성전자, 2025년 3분기 잠정실적 발표 – 삼성전자 뉴스룸」(7개월), 「한은, 기준금리 연 3%로 인상...2회 연속 인상」(5개월), 「2024년 물류기업 경영실적 분석」(5개월)입니다. 기간 후반으로 갈수록 하락, 급락, 돌파, 달러 언급은 늘고, 인하, 일본, 한국 언급은 줄었습니다.",
   "keyPoints": [],
   "issues": [
     {
@@ -642,6 +637,69 @@
       "whyItMatters": ""
     },
     {
+      "title": "코스피, 4%대 급등세…한때 매수 사이드카 발동",
+      "span": "2026.03~2026.11",
+      "monthCount": 5,
+      "articleCount": 14,
+      "summary": "",
+      "headlines": [
+        {
+          "title": "코스피, 4%대 급등세…한때 매수 사이드카 발동",
+          "source": "2026.11"
+        },
+        {
+          "title": "코스피 4%대 급락‥11거래일 만에 '매도 사이드카' 발동",
+          "source": "2026.10"
+        },
+        {
+          "title": "코스피, 6,300선 회복…코스닥 매수 사이드카",
+          "source": "2026.08"
+        },
+        {
+          "title": "코스피 급등에 매수 사이드카 발동",
+          "source": "2026.07"
+        }
+      ],
+      "articles": [
+        {
+          "title": "코스피, 4%대 급등세…한때 매수 사이드카 발동",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1FRHFCS08zME5ZTW03NUx3akJGeUFHMnlMT3B4WkxjQmMyei1MSXVSMHhsMnNMUjhXMm9aM3ZpOGt1WlFwV0JsTkxycTRKSldVcklSTVg5cWxjZjQ?oc=5",
+          "source": "KBS 뉴스",
+          "publishedAt": "2026-11-30T04:02:00.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "코스피 4%대 급락‥11거래일 만에 '매도 사이드카' 발동",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE83aklpckczTUtvVmxCUko3SVVGTXNrUzhJTjhncUp2bnRyNW5uRDk3QVJnMEZfOURqUlhHb1Z5RFJveEowQWlxWW9sZmRKaWV2QWRHZFlYczRVSVBhMFZnU2RScFMydW9xa0RCUnFmQ29nUVlz0gF0QVVfeXFMTVFCM2FNQ0h5Nkp5YmJ4YUlLX0hfTXg1SW1wNExaTEdrTDRINzB5OEZ5ZlRteldFUEJSY0lHN0xTTHFwdUZxeFFYUi01V3BSWGZoYVh4dGduaV9pZ3BFY0xMNUluUEZzY3l1eFRNX1AxVTVMT20?oc=5",
+          "source": "MBC 뉴스",
+          "publishedAt": "2026-10-30T07:00:00.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "코스피, 6,300선 회복…코스닥 매수 사이드카",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kM3hqMGRwdkpmSmEyWlRoVXgyT3ZrQnlRallFbEpzNldTTUQxSlFXU1o3dFlIMzBFN3JkcHZxUFFBbTlqdW1DU0FDOGh5RExtc29NT2czVk5sWFR1LVlTOENUU1NMYTg?oc=5",
+          "source": "연합뉴스TV",
+          "publishedAt": "2026-08-10T07:00:00.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "'매수 사이드카' 발동에도 코스피, 발목 잡힌 배경은",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9kVVhycHZNeDE5eVYyT0l4eWZNZnJaVldiUS1iS296Vl9CVDE5TXU2OGZqaEE5Y1pqdlJnSldZaDgxZnBsTThTTTkyNUtqeHFMSV9xNUlpcU93TktTRmJyS0ZLcmhhRHVjRFdDcldPYU4?oc=5",
+          "source": "연합인포맥스",
+          "publishedAt": "2026-07-22T07:00:00.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "코스피 5% 급등에 매수사이드카 발동",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vVUh4Q202WFVIQkxPRzlZLW0wSk5uODRBLTVYVzhaaUJmUTZ4WXJ0Sm9zaG5BRGpLV3ZhZGVJX1I3TzgxVkxXWTZ0c195SWxWeUVGTjlxeUN1Z9IBX0FVX3lxTE12M3J1cGdXd0N1WFFFa19NcTVnQnBhTUx3Y0F4ZXBGVklxUFNaemVPUjZOcGQycmVsZ25kNHdSNEEzNVMySkx3SG1yb1pZZklrZVN2TkQtUTM4am9rQUpr?oc=5",
+          "source": "경향신문",
+          "publishedAt": "2026-03-10T07:00:00.000Z",
+          "kind": "news"
+        }
+      ],
+      "whyItMatters": ""
+    },
+    {
       "title": "기준금리 변동 추이",
       "span": "2024.07~2025.08",
       "monthCount": 4,
@@ -692,51 +750,6 @@
           "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUTXZUWjRjWGZfU1JBOFRfMk16dzNfYkJIeUV3MHZoc3pqdVRkZjRVNm1tQ0VjbzdHbTRCZnY0eFE0dWR5VF9VSklVM3kwYmwwQnRFZFYzMTk3U3PSAWBBVV95cUxQS2RtSkllSE1GV2xVQmRGdXpkMm5OUEZlT3c2TVl1UURCZFd4bGZGT0ZFRGkxWEFycndlbVR2RkFzejJKQmZOLU1aX04ydGRNNUE4cVJXYldkZkdJY2RuYno?oc=5",
           "source": "연합뉴스",
           "publishedAt": "2024-07-31T07:00:00.000Z",
-          "kind": "news"
-        }
-      ],
-      "whyItMatters": ""
-    },
-    {
-      "title": "코스피, 6,300선 회복…코스닥 매수 사이드카",
-      "span": "2026.03~2026.08",
-      "monthCount": 3,
-      "articleCount": 9,
-      "summary": "",
-      "headlines": [
-        {
-          "title": "코스피, 6,300선 회복…코스닥 매수 사이드카",
-          "source": "2026.08"
-        },
-        {
-          "title": "코스피 급등에 매수 사이드카 발동",
-          "source": "2026.07"
-        },
-        {
-          "title": "코스피·코스닥 10% 이상 급등‥매수사이드카 발동",
-          "source": "2026.03"
-        }
-      ],
-      "articles": [
-        {
-          "title": "코스피, 6,300선 회복…코스닥 매수 사이드카",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kM3hqMGRwdkpmSmEyWlRoVXgyT3ZrQnlRallFbEpzNldTTUQxSlFXU1o3dFlIMzBFN3JkcHZxUFFBbTlqdW1DU0FDOGh5RExtc29NT2czVk5sWFR1LVlTOENUU1NMYTg?oc=5",
-          "source": "연합뉴스TV",
-          "publishedAt": "2026-08-10T07:00:00.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "'매수 사이드카' 발동에도 코스피, 발목 잡힌 배경은",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9kVVhycHZNeDE5eVYyT0l4eWZNZnJaVldiUS1iS296Vl9CVDE5TXU2OGZqaEE5Y1pqdlJnSldZaDgxZnBsTThTTTkyNUtqeHFMSV9xNUlpcU93TktTRmJyS0ZLcmhhRHVjRFdDcldPYU4?oc=5",
-          "source": "연합인포맥스",
-          "publishedAt": "2026-07-22T07:00:00.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "코스피 5% 급등에 매수사이드카 발동",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vVUh4Q202WFVIQkxPRzlZLW0wSk5uODRBLTVYVzhaaUJmUTZ4WXJ0Sm9zaG5BRGpLV3ZhZGVJX1I3TzgxVkxXWTZ0c195SWxWeUVGTjlxeUN1Z9IBX0FVX3lxTE12M3J1cGdXd0N1WFFFa19NcTVnQnBhTUx3Y0F4ZXBGVklxUFNaemVPUjZOcGQycmVsZ25kNHdSNEEzNVMySkx3SG1yb1pZZklrZVN2TkQtUTM4am9rQUpr?oc=5",
-          "source": "경향신문",
-          "publishedAt": "2026-03-10T07:00:00.000Z",
           "kind": "news"
         }
       ],
@@ -880,16 +893,16 @@
   ],
   "timeline": [
     {
-      "date": "2023.12",
-      "event": "비더스킨, 제60회 무역의 날 ‘삼백만불 수출의 탑’ 수상"
+      "date": "2024.02",
+      "event": "NH투자증권, 국내 최초 부동산 PEF 운용 개시…2천억원 규모"
     },
     {
       "date": "2024.05",
       "event": "분석/2023년 해사기업 경영실적- 외항해운 100개사"
     },
     {
-      "date": "2024.06",
-      "event": "한국 의식주 물가, OECD 평균의 1.6배…사과·티셔츠 OECD 1위"
+      "date": "2024.07",
+      "event": "'은행계' NH저축은행도 '부동산' 리스크에 신용등급 하락"
     },
     {
       "date": "2024.10",
@@ -912,20 +925,20 @@
       "event": "삼성전자, 2025년 3분기 잠정실적 발표 – 삼성전자 뉴스룸"
     },
     {
-      "date": "2025.12",
-      "event": "올해 코스피 75.6% 상승···G20·OECD 1위"
+      "date": "2026.02",
+      "event": "2025년 국가별 화장품 수출실적 분석 ③"
     },
     {
-      "date": "2026.03",
-      "event": "환율 1,530원마저 돌파…금융위기 이후 최고"
-    },
-    {
-      "date": "2026.08",
-      "event": "7월 수출 989억달러로 62.8％↑…역대 2위"
+      "date": "2026.04",
+      "event": "코스피 ‘6388.47 마감’ 사상 최고치 경신···SK하이닉스 사상 첫 ‘120만닉스’ 돌파"
     },
     {
       "date": "2026.09",
       "event": "8월 수출 983억달러로 역대 3위…반도체 사상 최대"
+    },
+    {
+      "date": "2026.10",
+      "event": "원/달러 환율 1,310원대 근접…명목실효환율 2년만에 최고"
     }
   ],
   "outlook": ""

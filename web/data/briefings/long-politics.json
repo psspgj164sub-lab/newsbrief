@@ -4,17 +4,16 @@
   "category": "politics",
   "categoryLabel": "정치",
   "range": {
-    "from": "2023-12",
-    "to": "2026-11"
+    "from": "2024-01",
+    "to": "2026-12"
   },
   "coverage": {
-    "monthsAvailable": 36,
+    "monthsAvailable": 35,
     "monthsTotal": 36
   },
-  "updatedAt": "2026-11-29T21:12:43.284Z",
+  "updatedAt": "2026-11-30T21:12:29.344Z",
   "trends": {
     "months": [
-      "2023-12",
       "2024-01",
       "2024-02",
       "2024-03",
@@ -56,7 +55,6 @@
       {
         "word": "대통령",
         "values": [
-          1.4,
           4,
           2.4,
           0,
@@ -91,13 +89,12 @@
           9.6,
           5.9,
           7,
-          9.5
+          5.8
         ]
       },
       {
         "word": "윤석열",
         "values": [
-          1.4,
           3.3,
           0,
           0,
@@ -136,50 +133,8 @@
         ]
       },
       {
-        "word": "통과",
-        "values": [
-          3.8,
-          3.6,
-          0,
-          0,
-          0,
-          1.4,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          1.7,
-          0,
-          1.4,
-          1.5,
-          0,
-          1.4,
-          0,
-          6.4,
-          8.1,
-          12.2,
-          2.4,
-          1.5,
-          6.1,
-          3.4,
-          12.7,
-          22.4,
-          1.9,
-          0,
-          0,
-          6.8,
-          4.8,
-          0,
-          0,
-          2
-        ]
-      },
-      {
         "word": "한국",
         "values": [
-          3.1,
           4.7,
           5.2,
           5.6,
@@ -218,9 +173,48 @@
         ]
       },
       {
+        "word": "통과",
+        "values": [
+          3.6,
+          0,
+          0,
+          0,
+          1.4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1.7,
+          0,
+          1.4,
+          1.5,
+          0,
+          1.4,
+          0,
+          6.4,
+          8.1,
+          12.2,
+          2.4,
+          1.5,
+          6.1,
+          3.4,
+          12.7,
+          22.4,
+          1.9,
+          0,
+          0,
+          6.8,
+          4.8,
+          0,
+          0,
+          0
+        ]
+      },
+      {
         "word": "민주당",
         "values": [
-          2.4,
           2.9,
           3.3,
           1.6,
@@ -255,13 +249,12 @@
           3.5,
           0,
           5.2,
-          4.1
+          3.1
         ]
       },
       {
         "word": "이재명",
         "values": [
-          2.1,
           2.6,
           8.1,
           0,
@@ -296,13 +289,12 @@
           0,
           0,
           1.8,
-          2.4
+          1.7
         ]
       },
       {
         "word": "정부",
         "values": [
-          2.1,
           0,
           2.9,
           0,
@@ -337,13 +329,12 @@
           1.7,
           6.7,
           2.6,
-          3.7
+          2.4
         ]
       },
       {
         "word": "국힘",
         "values": [
-          1.4,
           0,
           0,
           0,
@@ -385,41 +376,37 @@
     "rising": [
       {
         "word": "통과",
-        "change": 579
+        "change": 935
       },
       {
         "word": "대통령",
-        "change": 98
+        "change": 78
       },
       {
         "word": "국힘",
-        "change": 645
+        "change": 891
       },
       {
         "word": "종합특검",
         "change": null
       },
       {
-        "word": "지방선거",
-        "change": 2180
+        "word": "조희대",
+        "change": null
       },
       {
         "word": "본회의",
-        "change": 1409
+        "change": null
       }
     ],
     "falling": [
       {
         "word": "검사",
-        "change": -92
+        "change": -91
       },
       {
         "word": "이재명",
-        "change": -55
-      },
-      {
-        "word": "김정",
-        "change": -48
+        "change": -54
       },
       {
         "word": "민주",
@@ -428,24 +415,20 @@
     ]
   },
   "stats": {
-    "articles": 6671
+    "articles": 6383
   },
   "ai": false,
   "headline": "최근 3년 정치: 「'대미투자특별법' 국회 본회의 통과」",
-  "overview": "2023.12부터 2026.11까지 36개월치 정치 기사 6,671건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「'대미투자특별법' 국회 본회의 통과」(9개월), 「북한스러운 ‘북한판 이지스함’ – RFA 자유아시아방송」(6개월), 「윤석열 대통령 탄핵소추안 가결」(3개월)입니다. 기간 후반으로 갈수록 통과, 대통령, 국힘, 종합특검 언급은 늘고, 검사, 이재명, 김정 언급은 줄었습니다.",
+  "overview": "2024.01부터 2026.12까지 35개월치 정치 기사 6,383건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「'대미투자특별법' 국회 본회의 통과」(8개월), 「북한스러운 ‘북한판 이지스함’ – RFA 자유아시아방송」(5개월), 「윤석열 대통령 탄핵소추안 가결」(3개월)입니다. 기간 후반으로 갈수록 통과, 대통령, 국힘, 종합특검 언급은 늘고, 검사, 이재명, 민주 언급은 줄었습니다.",
   "keyPoints": [],
   "issues": [
     {
       "title": "'대미투자특별법' 국회 본회의 통과",
-      "span": "2025.07~2026.11",
-      "monthCount": 9,
-      "articleCount": 55,
+      "span": "2025.07~2026.08",
+      "monthCount": 8,
+      "articleCount": 50,
       "summary": "",
       "headlines": [
-        {
-          "title": "민주유공자법, 민주당 주도로 국회 본회의 통과…국힘 “운동권 특혜법”",
-          "source": "2026.11"
-        },
         {
           "title": "'이진숙 제명 촉구안' 민주 주도 국회 본회의 통과",
           "source": "2026.08"
@@ -457,16 +440,13 @@
         {
           "title": "'개헌 관문' 국민투표법 개정안 국회 본회의 통과",
           "source": "2026.03"
+        },
+        {
+          "title": "'대법관 증원법' 국회 본회의 통과",
+          "source": "2026.02"
         }
       ],
       "articles": [
-        {
-          "title": "민주유공자법, 與 주도 국회 통과",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBETy1ERWxrN0szMkhFaXdIT09KMmNwSlFhNzNzNk5lNnJiZkxreWprT19zMlZpN2E2SWtzRGpxdG9EQVNvdU9Ucl84Y19lUGo5cVdKRHprb2pYVkp0TnoxdmNUakltWFJkelluZHJB0gFyQVVfeXFMTlNEWDNQOE1GUnE4Xy1HYzJFR3pVcGJNZk1NODN0MmhuNC1Bd2EwRmJEaWNCNkMzNnoyenlwTFBLSHZ2dEd3Tk9ESV9sbGdYdlN2N21HRTNvbEwxVnRtdnNTSGIxbHFWcC04TGFvZVJycFBR?oc=5",
-          "source": "법률신문",
-          "publishedAt": "2026-11-20T08:00:00.000Z",
-          "kind": "news"
-        },
         {
           "title": "'이진숙 제명 촉구안' 민주 주도 국회 본회의 통과",
           "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1RRC1uaWxNTEhxVUlHbWZweUF1elJwOUZlclIzc19kb3VsOWlwMGNBTElwS0dENnpxQ0NYQW41bjBQNmxJamtVb0ZPMEMxVTFiN0JjRzRMb3JucHR3VVE?oc=5",
@@ -501,15 +481,22 @@
           "source": "법률신문",
           "publishedAt": "2026-02-27T08:00:00.000Z",
           "kind": "news"
+        },
+        {
+          "title": "‘자사주 소각 의무화’ 상법 개정안, 국회 통과",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5tNUsyamtlV095eHhoVFhaSUdWLTRyUmIzanBMMWNpYVg4b1dNM2U5blFOdGV3WDJla3NJZkVhYXBHdnUzZGYyamlFMGhnUDdDR243QnJVa1hhRzdBczhzYS03eE0wdndmNUZN?oc=5",
+          "source": "문화체육관광부 한국문화원",
+          "publishedAt": "2026-02-26T08:00:00.000Z",
+          "kind": "news"
         }
       ],
       "whyItMatters": ""
     },
     {
       "title": "북한스러운 ‘북한판 이지스함’ – RFA 자유아시아방송",
-      "span": "2023.12~2025.04",
-      "monthCount": 6,
-      "articleCount": 29,
+      "span": "2024.03~2025.04",
+      "monthCount": 5,
+      "articleCount": 23,
       "summary": "",
       "headlines": [
         {
@@ -822,28 +809,28 @@
   ],
   "timeline": [
     {
-      "date": "2023.12",
-      "event": "소고기와 북한 – RFA 자유아시아방송"
-    },
-    {
-      "date": "2024.05",
-      "event": "헌재, '유우성 보복 기소' 안동완 검사 탄핵 심판 '기각'"
+      "date": "2024.03",
+      "event": "북한의 두 국가론 – RFA 자유아시아방송"
     },
     {
       "date": "2024.06",
       "event": "도쿄도지사 선거 게시판에 ‘독도는 일본땅’ 포스터 도배"
     },
     {
-      "date": "2024.11",
-      "event": "북한의 종교 탄압 – RFA 자유아시아방송"
+      "date": "2024.09",
+      "event": "북한 여자축구, FIFA U-20 월드컵서 통산 세 번째 우승"
     },
     {
       "date": "2024.12",
       "event": "윤석열 대통령 탄핵소추안 가결"
     },
     {
-      "date": "2025.03",
-      "event": "북한스러운 ‘북한판 이지스함’ – RFA 자유아시아방송"
+      "date": "2025.01",
+      "event": "헌재, 이진숙 방통위원장 탄핵심판 '기각'"
+    },
+    {
+      "date": "2025.04",
+      "event": "윤석열 대통령 탄핵심판 선고 결과 - 쟁점별(종합)"
     },
     {
       "date": "2025.07",
@@ -854,12 +841,12 @@
       "event": "조국혁신당 ‘조희대 대법원장 탄핵소추안’ 공개"
     },
     {
-      "date": "2026.01",
-      "event": "내란특검, 윤석열 전 대통령에 사형 구형"
-    },
-    {
       "date": "2026.03",
       "event": "'대미투자특별법' 국회 본회의 통과"
+    },
+    {
+      "date": "2026.04",
+      "event": "종합특검, 검찰총장 대행 징계 요청 “자료협조 거부 수사방해”"
     },
     {
       "date": "2026.08",
@@ -867,7 +854,7 @@
     },
     {
       "date": "2026.11",
-      "event": "법관대표회의 'D-1'...'조희대 탄핵' 공동 입장 관심"
+      "event": "내일 전국법관대표회의…‘조희대 탄핵’ 공동 입장 낼까"
     }
   ],
   "outlook": ""

@@ -2,14 +2,14 @@
   "region": "eastAsia",
   "label": "동아시아",
   "range": {
-    "from": "2026-11-24",
-    "to": "2026-11-30"
+    "from": "2026-11-25",
+    "to": "2026-12-01"
   },
-  "updatedAt": "2026-11-29T21:12:46.863Z",
+  "updatedAt": "2026-11-30T21:12:33.391Z",
   "ai": false,
-  "overview": "최근 1주 동아시아 관련 국내 언론 기사 239건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 정치 분야의 「강금실 \"중국 지방정부 특별고문, 박근혜 정부 때 무보수 명예직\"」(기사 6건)입니다.",
+  "overview": "최근 1주 동아시아 관련 국내 언론 기사 258건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 정치 분야의 「청와대 \"김정은 방중 예의주시…중국 정부와 긴밀히 소통\"」(기사 10건)입니다.",
   "stats": {
-    "articles": 239
+    "articles": 258
   },
   "themes": {
     "economy": {
@@ -17,27 +17,23 @@
       "summary": "",
       "keywords": [
         {
-          "word": "상승",
-          "count": 13
+          "word": "과잉생산",
+          "count": 12
+        },
+        {
+          "word": "한국",
+          "count": 12
         },
         {
           "word": "AI",
-          "count": 10
+          "count": 11
         },
         {
-          "word": "미국",
-          "count": 8
+          "word": "유지",
+          "count": 9
         },
         {
-          "word": "급등",
-          "count": 8
-        },
-        {
-          "word": "과잉생산",
-          "count": 7
-        },
-        {
-          "word": "반등",
+          "word": "상한",
           "count": 7
         },
         {
@@ -45,243 +41,261 @@
           "count": 7
         },
         {
-          "word": "한국",
+          "word": "엔비디아",
           "count": 6
+        },
+        {
+          "word": "상승",
+          "count": 5
         }
       ],
       "items": [
         {
-          "title": "대만, AI붐에 올해 성장전망 13.28%로 상향…48년 만에 최고",
+          "title": "미 USTR, 14개 경제주체에 과잉생산 관세···“한국·일본·EU 등은 관세 15% 상한 유지”",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "대만 올해 성장률 전망 11.05%→13.28% 상향…\"AI 반도체·서버 수출 호조\"",
-              "source": "뉴시스"
+              "title": "미국, 14개 경제권에 ‘과잉생산 관세’ 예고…“한국은 15% 상한 유지”",
+              "source": "한겨레"
             },
             {
-              "title": "‘칩 생산기지’ 대만, 올해 성장률 전망 13.28%로 상향…48년만에 최고",
-              "source": "동아일보"
-            },
-            {
-              "title": "‘AI 붐’에 대만 올해 성장률 13.28% 전망…48년 만 최고",
-              "source": "세계일보"
-            }
-          ],
-          "span": "11.27",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 4,
-          "articleCount": 4,
-          "articles": [
-            {
-              "title": "대만 올해 성장률 전망 11.05%→13.28% 상향…\"AI 반도체·서버 수출 호조\"",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16MlI0Z211S2lxSWtNdjQxeko1YThxeS1fbWtqM0hBazcteTR4ZDN0MXc3WHg0UmVpV3J4WnJoQ0RkdUE0YzYwMjlsdThDTzNUQ2pqeUZjUEhjSnZ3bm9fedIBeEFVX3lxTFBZWHBlR1V1aGVmd0NpNHlOTkxTMDlmWEUxRFRZTXIwRThhWlc4Ui1NT09BbEtMV0NnR0VFZF9FRVNTaWkwWWpXZFJmanRvNzJuR1d4WG8tdE41cXpVVUY0bnJjU0h3bG1fX091Y1o1c1pmMk55RUZMZg?oc=5",
-              "source": "뉴시스",
-              "publishedAt": "2026-11-27T14:16:44.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "‘칩 생산기지’ 대만, 올해 성장률 전망 13.28%로 상향…48년만에 최고",
-              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Hbm5JaUt6ZFhuVXZQYVJTS01fSGhuTUNSMlBmN2N0NUlDSWNiTzNVSHpldjRpWENkV0VobVZsaXJ4dmlpMHItMm53MjJQUmRETDMzOXFKNk9RUm41Y1JSTklMMjQ4aHM2eVJseEgtZGZfU1HSAWZBVV95cUxQY3I5LUxTaV9wNG1LWFVienFVUGNuUHJCTWhtUGt4YTRNVHNmZ0xoQ2Y3bWtfczlNckRYWjEtdVNXOTl3djM5RTQ4TVdVZ3JZY2pSTDN1U1ZTZGN5VzNFTER3cnZ0NGc?oc=5",
-              "source": "동아일보",
-              "publishedAt": "2026-11-27T11:26:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "‘AI 붐’에 대만 올해 성장률 13.28% 전망…48년 만 최고",
-              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBJU3UxTS1nZUFqLXF4WWpRbWY3T0JNeWVISjdoRFhNN1JmWVZ3TC15X1pMQTlReGdLZnZ3ZFFldVV6aGpEaEVCSjM3c0NOc1NRREQyOUFqYkjSAVRBVV95cUxNRFBtdzJLdEtXbHQ1WVhJZWtsb0dWS1dnSG5aZ1I5dWZwTW1YaWw3YlNHdGpyVWlJb1hnY05oYlNTRkZLRS1xWlBZRmtRUVBTczZCUHY?oc=5",
-              "source": "세계일보",
-              "publishedAt": "2026-11-27T10:31:55.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "대만, AI붐에 올해 성장전망 13.28%로 상향…48년 만에 최고",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9mRjZtdWtHUG5Wb0xXamdrMXFUNEN5ZHI1Zm1FdjI4Szcxc2xxb0hXV0U4Q3dKQXIzRlJwVnktUHAtel93ZDZCVkRmTnpfYkhiZ1JGM2diRVIyallBVWszdzBJekpuSmVXa2pMVHJLZmt5WHVx?oc=5",
-              "source": "연합뉴스 한민족센터",
-              "publishedAt": "2026-11-27T09:56:52.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "\"미국 '과잉 생산' 관세에 중국 반발...무역 휴전 다시 시험대\"",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "미 과잉생산 관세에 중국 반발…무역휴전 다시 시험대",
+              "title": "美, 한국 등에 과잉생산 관세…15% 상한 유지",
               "source": "연합뉴스TV"
             },
             {
-              "title": "미국 과잉생산 관세에 중국 반발…미중 무역휴전 다시 ‘시험대’",
-              "source": "KBS 뉴스"
-            }
-          ],
-          "span": "11.27",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
-          "articles": [
-            {
-              "title": "\"미국 '과잉 생산' 관세에 중국 반발...무역 휴전 다시 시험대\"",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pVllxbDJQNV9GV3Q2MU94Sjc4b0hiWXBBSjNZaFo4Nm5rTUpFQ1pDUHBxbmIyVzA0NkVjV0IwZXl2MzI3bjdVTGI0YU95VHJidUUwX3RiSlc4c2x0RFE?oc=5",
-              "source": "YTN",
-              "publishedAt": "2026-11-26T18:08:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "미 과잉생산 관세에 중국 반발…무역휴전 다시 시험대",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4yNjg2SHE0XzkyRlNLVHdOZktTaHhTc3ZwbWFYWUpMcERiTWV1UEUyU1VpVWh3cUVpUFkwbk5KWlZJNHUyZmhyYjdTXzJNT3JYRlBLNGxKYXkwYVhNU3Bod2hyTlNkYXc?oc=5",
-              "source": "연합뉴스TV",
-              "publishedAt": "2026-11-26T16:26:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "미국 과잉생산 관세에 중국 반발…미중 무역휴전 다시 ‘시험대’",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ySXpDUWcyNUhpbk9VWG15TVE4LWR4MEhJY2pYdEtZcHRvYkNoVjF2RkZ5dEdaRG53YUlMaUFWYmF1cldBSjcxbnRDQ2RoczdzWVpqTXYyaHczZk0?oc=5",
-              "source": "KBS 뉴스",
-              "publishedAt": "2026-11-26T16:04:00.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "대만, 증시 안정 위해 국가금융안정기금 2배로 확대 검토",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "대만, 증시 안정 위해 국가금융안정기금 두 배 확대 검토",
-              "source": "연합인포맥스"
-            },
-            {
-              "title": "대만, ‘증시 안정’ 국가금융안정기금 2배로 확대 검토",
-              "source": "KBS 뉴스"
-            }
-          ],
-          "span": "11.24",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
-          "articles": [
-            {
-              "title": "대만, 증시 안정 위해 국가금융안정기금 두 배 확대 검토",
-              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9jM0J5cnNsQmNuNjVLNlliMU10YmtFVVdTRGExcmtQOFViUTJic1RnZmZsTFFJd2tuUnN3cVhlUEQ3V0dKVEVyem02YnhWT3RxdGpyV3hwRm1lOW5wNXM0dWNrazZwUWZuT2d1cXN2TmI?oc=5",
-              "source": "연합인포맥스",
-              "publishedAt": "2026-11-24T06:34:36.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "대만, ‘증시 안정’ 국가금융안정기금 2배로 확대 검토",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1IRjBEY3c4X3o2OFUtWGFTZzRsQnB4SUEySllsbFJfVXpScXBWTGJvMHJBOGFkMFBPYUI5Y1IzWklxMktfYmVlVGNCRklsZGhneUNNT0VBZlJoWVU?oc=5",
-              "source": "KBS 뉴스",
-              "publishedAt": "2026-11-24T04:07:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "대만, 증시 안정 위해 국가금융안정기금 2배로 확대 검토",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ncnkwaFU1ZFpLYUxEZFBZRWhkTzhzTGkzc3VuSW11a0xpcXFud2stblFrV2tiWFk4azBLZ19TdDQ5U0gzOXJSUjFrdy1JejMxMm85TkRZQk14Y1nSAWBBVV95cUxPUzMzbEpORW1odmpINk9oc0Q2Uy1RTWVlZEY0ZjhscGRHaUFFWXV6R0wwSG01dHNhalQzT0pmeWs2ZUZmcHVVeWl2T0NaM2ZKTnpNX1R4c3I1elctM3dRWXQ?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-11-24T03:31:26.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "중국 당국, '증시부양' 메시지에 주요지수 2년 만에 최고상승률",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "中당국, 장중 '증시부양' 메시지…주요지수 2년만에 최고상승률(종합)",
-              "source": "연합뉴스"
-            }
-          ],
-          "span": "11.27~11.28",
-          "days": 2,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "중국 당국, '증시부양' 메시지에 주요지수 2년 만에 최고상승률",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1iVGdwbElYcnhFNTREZDVhaHFMRlBKUEU3bUhLQWVTdUNtWlg1LUxJMjFPaThNX0NSVElVbkVfQ2pxVzI1ZmRqeXZ2NmNmT3BSWWQ2OS1kYzVFdXV2SjhZLUx1WEg2RkNQckp2SjgyV3lJTTR60gF0QVVfeXFMUEVteEZzYk92ZmxlQXY3cTFKQ1pBT0J2c1cxMklpMVk5ZW92cXk5NzdPTkZkOFZGWTBfS3ZJbXo2SGZxQWNudmZxWTFiWUNDbXNoYmJVWHNyNzNIWWZJcmlMQzJPNGYta2RUUUxGb2ZWLUdxc3A?oc=5",
-              "source": "MBC 뉴스",
-              "publishedAt": "2026-11-27T21:21:35.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "中당국, 장중 '증시부양' 메시지…주요지수 2년만에 최고상승률(종합)",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aaGVQLVJKazJuVlRVUkhBbnJIQTVzc2ZqSzNabGVfRlNLQW92R1gyVWNIZE9vNElVV3JRUklYM0FuTnBiUklSZDF2Z1c3aTd4N1RoY1dhZ25JVTjSAWBBVV95cUxNTENRNjczajViYjh3MmdicU9iNy1qRVRPWmRpeXhaWEcxazRlVFlpQkpNR1dFYUZlOE5ZQW5WTjdIWVJtRlhtaUxBRHNmN3BfYWVwWHVSNFJBamJraUdUc1U?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-11-27T09:05:33.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "AI에 올라탄 臺 올해 경악의 성장률 13.28% 전망",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "대만, ‘AI·반도체 특수’에 올해 경제성장률 13.28%로 상향",
-              "source": "이투데이"
-            }
-          ],
-          "span": "11.27~11.28",
-          "days": 2,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "AI에 올라탄 臺 올해 경악의 성장률 13.28% 전망",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1oMDBMdzlyWml0Rl9sVEUzOHNxTE1zSkM4cUJ1VHVGMUxkWDU3VUVQS0tEOFhtM3poeEw4Q1A5ZkxiQUlrRFBCNjljdDYyNGZGMFZYaFZWMjFMeEZ3Q3JNYkxybmxUWHdicldqcnZn?oc=5",
-              "source": "아시아투데이",
-              "publishedAt": "2026-11-27T15:36:15.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "대만, ‘AI·반도체 특수’에 올해 경제성장률 13.28%로 상향",
-              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE95T0hUcE5fZ2RxU25obmQ0VEZ0VThHQ25VRzI5anRzN3RCVVgxLVdYNVlVMnJVcWZkUFFSX1JmVTJub3NhWG96cUZ0UUJUNkQyVzNBbA?oc=5",
-              "source": "이투데이",
-              "publishedAt": "2026-11-27T10:41:00.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "미국, 중국 등 14개 경제주체에 '과잉생산' 관세...한국은 15% 상한 유지할듯",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "미 무역대표부, 14개 경제주체에 과잉생산 관세‥\"한국 15% 상한 유지\"",
+              "title": "미, 14개국에 '과잉생산' 관세‥한국 '15% 상한' 유지",
               "source": "MBC 뉴스"
             }
           ],
           "span": "11.25~11.26",
           "days": 2,
           "hasPress": false,
+          "sourceCount": 7,
+          "articleCount": 7,
+          "articles": [
+            {
+              "title": "미국, 14개 경제권에 ‘과잉생산 관세’ 예고…“한국은 15% 상한 유지”",
+              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNXI4ZVRGWEJzZF9CaUlkUUNBd3F3SWNiaFFHSjgwVUY3amVLRlgxSzY1U2pyRlJ3c0w0M01RN05pQlZVbVlSNmQ2NERrZXNuR2VLZW02azZDVURDOHdkQWlHbWVmM2NfTDV3VEwwWVRhRHo3TW5JZGlmeUtYQTdzUXRn?oc=5",
+              "source": "한겨레",
+              "publishedAt": "2026-11-26T00:38:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "美, 한국 등에 과잉생산 관세…15% 상한 유지",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE83SVBRTFl4QU9MQ1BQa05raVNGZWZheXZHMTdZQkVveFZ0TjJpSlFDRVhLaU04cF9wTEhHOHg3c3diQnE2cGpLN0RrdHAtT2Nkd3BxMXgxUUxmbUlob3dFTjNpaVI5Ylk?oc=5",
+              "source": "연합뉴스TV",
+              "publishedAt": "2026-11-25T22:33:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "미, 14개국에 '과잉생산' 관세‥한국 '15% 상한' 유지",
+              "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE05U09Ld29mN3JiZ0FnakdmUGo4U015VTJINTFLM1NxSlNBOWZwblpZb1NLQ29tb2dGdGRDWm9jMkZramI1dkZYNDJfeXNXZHZUV2dLbkNzeEpWMS1xWHhoRTBYMnl4SFFsbUpQVnRaZVBlSjlXZ1lfZHVB0gF6QVVfeXFMUHRkVHZRV203OFZaY0FVVGlGNGhDV29ocHBhNUt6UEJpRXR6R3IzTVR4eGduX1A3a3V3aGNrazM0b0VXZ0hrZGFNVVJtenJvZzNTTTFuZ2pNUEJvb0pXdnFSRVBkODVXVTVpNGFPZWlrWjNFQ3ZNYWs5Tnc?oc=5",
+              "source": "MBC 뉴스",
+              "publishedAt": "2026-11-25T21:05:47.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "美USTR, 14개 경제주체에 과잉생산 관세…韓 15% 상한 유지(종합)",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VQUlFUzZGcUVUUHpQY1JKVXV4ZzAxZEFUWXBrU3NzS1ZOamx0TzdnemlFVVlOS1paTmNCeXF5aC03T05hc0NCUDQxZDl1cWNyb0lBd2h2eVhiWUnSAWBBVV95cUxOTmx6YjFscDVCLVFmX2M0NXVKQzBRbDk4Z3Q0UUR5Y29oam9DU29ydHpmT1UxSUI0TmFpejR5aXZCYmVRREZxWERNN2s4RXU5ZXEwSmszQmpROXJrdWVZT3I?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-11-25T15:08:32.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "미 USTR, 14개 경제주체에 과잉생산 관세···“한국·일본·EU 등은 관세 15% 상한 유지”",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5od2xiQmxRLW16ZFV1aWxqTWJPcm96eWFNYkszak1RZ1FSbllpbkF2aC1FRHgyWDlqSjR4ZFo5N2NucUpSQlkwaDNtclR6U3Y3S3VqbGdoQkg5d9IBX0FVX3lxTE5OMzMyQmd2OW41LXB4VjNXLW4xVDNDNjFSMUpiT0JzeDV4TzBVYmhlazBtZkdVSF9KanAwbzBBSGtsRnUxclJ3OXJUNzFidkt6Unh0QURBbEdKSm5mU1Iw?oc=5",
+              "source": "경향신문",
+              "publishedAt": "2026-11-25T13:26:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "美 USTR “한국, 일본, EU 등 관세 15% 상한 유지”",
+              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ydk5tTVBnMmNlNlRRRTNkN1ZjT29meUxIUW5HR1RnSFdTT2p3NmFvUTgxYnlaLTVJd1BpUVBFRU02c21qYm9QSExseHdLX0VnSEE?oc=5",
+              "source": "매일경제",
+              "publishedAt": "2026-11-25T13:23:43.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "중국, 한미일 생산 PPS에 반덤핑 관세 5년 연장 결정",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "중국, 한미일 생산 PPS에 반덤핑 관세 5년 연장",
+              "source": "KBS 뉴스"
+            },
+            {
+              "title": "중국, 한국산 PPS 등에 ‘반덤핑 관세’ 5년 연장 결정",
+              "source": "경향신문"
+            }
+          ],
+          "span": "11.30",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "중국, 한미일 생산 PPS에 반덤핑 관세 5년 연장",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PYkNEaXBaNzFhZkUtTjB0SlJCSmppSW9Lc050SFphel93Tmp3bEI5R1l2VGYxdEYwdElESzdPVWNqMG9QVmZ6aEtsS0c0MjRMVFR1VXFWOWFLNmM?oc=5",
+              "source": "KBS 뉴스",
+              "publishedAt": "2026-11-30T12:50:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "중국, 한국산 PPS 등에 ‘반덤핑 관세’ 5년 연장 결정",
+              "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOXzlkUng3WFNfYkR6MUpyOHpWWXJaUHoyYWRiNXNZb3RVU1FZWjZNMXloTjFoUjVuc2Yxd05sNVREbTY5Ykl3ZXVSSldYdGR5ZkQ0cFlUQTUyMTg4RUJnSGRMckNrR2x3c2hNM1Y3MGhBX3BVNnUtd2owMXZmMDVfeHhSVlYwMzhqSy01VXc2dm9najV5QUYzQUtNZTloVmJ5MlIya1pNWmdEd9IBX0FVX3lxTE5ONnk0Y2dEYWkyS2gwb2FmZ1lLYUhiVWdzU0tQYlRoT091UjJMc3VtNkk5S1BFNE1TdjRKbWxwejJsdEpLd1VHVHlKUEZMWmQ4UUhLaEM2WVRpbzZ0ekpB?oc=5",
+              "source": "경향신문",
+              "publishedAt": "2026-11-30T12:21:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "중국, 한미일 생산 PPS에 반덤핑 관세 5년 연장 결정",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9NamxsX0hPWnVoWlFUb2lXMzJycG9ia2VGVjRROHJFdFZtbmIwZ3k3WHdXVVNSelZ4R0p4YWdKMzg2TXdZdk9qZ0NrYm44TER1NUp6Y0NteVVCS2fSAWBBVV95cUxQMXdtUHlPX3NKQ2tWTGxhU1VWdlBfMTA0VTExbmZNc0tpUDJWajFJX2FKTHgyZDRsT2ZHU1dBeHpNTkRieHljMEhDenBzVy1TaHA5MXhCQmRWa1ItNG1pbG4?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-11-30T12:03:28.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "닛케이, 보름 만에 6만선 회복...AI·반도체주 반등",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "AI·반도체주 강세에 닛케이 6만선 회복 |",
+              "source": "연합인포맥스"
+            },
+            {
+              "title": "日 금리 인상 경계에도 AI 랠리…닛케이, 보름 만에 6만엔 회복",
+              "source": "뉴스웍스"
+            }
+          ],
+          "span": "11.30",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "AI·반도체주 강세에 닛케이 6만선 회복 |",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBucF91eUFYTFFvNUhnUEFkbTFfb2dhdFdZWTFWczBGVGNYRk1hODdzeWpzSWVLREJHWi10TG9lSk5NX2ZuWm5Fb3kxdEMtdzVSM01wNjBzRUtYeEFYVHZVSUpiWnVLTHVWTW0tZVNqb2psR3Mw?oc=5",
+              "source": "연합인포맥스",
+              "publishedAt": "2026-11-30T08:52:34.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "닛케이, 보름 만에 6만선 회복...AI·반도체주 반등",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9TZG9xRTNjcHJ3QnpDVE1kanJjeXdQek42bEtaaVVSMzFaTFpCeGJ2c1B6eXViLVVfVW9ERjNxV01ULVcyYXNjTUo2X0lLc1V1Vl9EeVc5VkI2QTl2?oc=5",
+              "source": "뉴스핌",
+              "publishedAt": "2026-11-30T07:20:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "日 금리 인상 경계에도 AI 랠리…닛케이, 보름 만에 6만엔 회복",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB6c3hyVmVqbFg0OGVZdnZsaEpBa2tXMms1RkwzMi1nNmZJN1pyMWVjZ1NuNlhSak1tdDV1MzczMmNXVFBkaDZoYTVveVhZQzBmWGxzVXhFQnQ2eEFYcGV0QTB0d0lCOXpoSlEzZ3M3d9IBc0FVX3lxTE1fdnYtTmxudHVKeFZIN3hwS0RmTXZBb0V6Z1Jnend2UGF5dHhiclFxZ0VXcm9PdnVDekt3Y3dDTUFzU2Jldzd2Mm1HRHJoaldJLTI3blduX0h2N2o3Mm50Ung4Tms0VnpyMUE2OGQ0X1U4R2c?oc=5",
+              "source": "뉴스웍스",
+              "publishedAt": "2026-11-30T07:10:04.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "다카이치, 한일 경제협력 위한 IT 기반 강조...한계도 언급",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "다카이치, 한일 경제협력 위한 IT 기반 강조…한계도 언급",
+              "source": "연합뉴스"
+            }
+          ],
+          "span": "11.30",
+          "days": 1,
+          "hasPress": false,
           "sourceCount": 2,
           "articleCount": 2,
           "articles": [
             {
-              "title": "미국, 중국 등 14개 경제주체에 '과잉생산' 관세...한국은 15% 상한 유지할듯",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBwbG1kVTFxSl9ndnVoekZ0TGtjUFR0d045UjJtWTVsY05pTDFHZjlYX2xNbWtlVkRXNWYxNklTWTYzTkdwcGEyblVJRnJNT2kzd2RfVXZjWFpkR3cxcFHSAWNBVV95cUxQWFpEMk9aMXlRQWNQMk83NzhRcWJsTW5WYnRtSEdzbndaRTFmM09SZ3RJSUsyWURTU1F1QkVYRDdIQkRScVowN2ZMUFJBWU9RTF8zQVFrV1M2ZFRwa2xQcThERFE?oc=5",
-              "source": "BBC",
-              "publishedAt": "2026-11-26T03:54:05.000Z",
+              "title": "다카이치, 한일 경제협력 위한 IT 기반 강조...한계도 언급",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4xNy1mZkZLUk8ydGRFdmJwR1pQSTFwTFV2bUp2QjZiZVpnckMwMWdlSWlvM2tJazZUZWhLeFlHUHBsUFVoR2NKNW5qMERTRXBOdW8xa1ltbXRJUkg4Tnc?oc=5",
+              "source": "YTN",
+              "publishedAt": "2026-11-30T08:15:00.000Z",
               "kind": "news"
             },
             {
-              "title": "미 무역대표부, 14개 경제주체에 과잉생산 관세‥\"한국 15% 상한 유지\"",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0yaWVUMkk1cDVTTWVlbS0tZHZpOGFvSGc1MTA0anZ2ZjlYUHdSZlJuMFo1M3BqU0FHT2dzRjBHWVEwMHNvNnpwT2gtYlcwOUdkUGtoeG1uRmNyZ1dvT1BUZlBDdUdzejNTanFicnNvLUJyM1pr0gF0QVVfeXFMTkYtbnVtd3VVdW5OMnBtOGdPeVVHZWkyYzFfVGFBOTdIbm96T3RMWVUyOTRUZWw4MmsxSUc2NVBNeUdpREFWUzZpOWVaM0hiYVJaa01ad1Itc1JEendPLU03aFNRMmFoX1N6ZTBhZ2hnM084S1o?oc=5",
-              "source": "MBC 뉴스",
-              "publishedAt": "2026-11-25T13:20:58.000Z",
+              "title": "다카이치, 한일 경제협력 위한 IT 기반 강조…한계도 언급",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE51WXdTSmxZRThmekRIUmpEYUlRUGx5dlJKeVZSdThlWWRzWHpEc3FJYkhNMm1QbEpHSWE3OWFiMFI2TjBzU0VILVFzXzA2VVB5M0VpTTZLcVNxUk9qUUdaZdIBYEFVX3lxTE51WXdTSmxZRThmekRIUmpEYUlRUGx5dlJKeVZSdThlWWRzWHpEc3FJYkhNMm1QbEpHSWE3OWFiMFI2TjBzU0VILVFzXzA2VVB5M0VpTTZLcVNxUk9qUUdaZQ?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-11-30T07:43:06.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "일본은행 총재 \"금융환경 완화적\"…12월 금리인상 무게",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "일본은행 총재 \"금융환경 완화적\"…12월 日금리인상 전망 탄력",
+              "source": "연합뉴스"
+            }
+          ],
+          "span": "11.30",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "일본은행 총재 \"금융환경 완화적\"…12월 금리인상 무게",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ZckZIZjd3aV8zSTk5Z1FpbnIweVNpMnJqM0F0VUpSSzZDNEZjdUNhRFpqTFE5blIyZzV1enBIaEg2Mml0R2N1bjdRV2JJQzgtb0NHdVlKaUs0NjExR2h1ZGQxZC1SdjRP0gFuQVVfeXFMUGFxaHFHd3FxVlMwMHlZLVZnUEd0b1ZTcjlaVzl2c0NwcGxyX0VyODVXM25fSEhRci1xYXhzdjU2bG10U2FNZFBOYi1OMVk4QVV1THJUSjRLdHhZUWh5amt2aXp2S1VNeU9wdWJWYUE?oc=5",
+              "source": "머니투데이",
+              "publishedAt": "2026-11-30T06:20:45.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "일본은행 총재 \"금융환경 완화적\"…12월 日금리인상 전망 탄력",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1nY0NiNjBoN2pwT0VqNVdDWDhabzZBZS1oblpiY3dpUGJGWW9abWNyRDRhVFlBcWFIOG8wdkpodG41Z245ZWpCWjlUQlgxMF83MUUyR1p1Mlh0WE82ampQMtIBYEFVX3lxTE1nY0NiNjBoN2pwT0VqNVdDWDhabzZBZS1oblpiY3dpUGJGWW9abWNyRDRhVFlBcWFIOG8wdkpodG41Z245ZWpCWjlUQlgxMF83MUUyR1p1Mlh0WE82ampQMg?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-11-30T05:01:44.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "日 정부·도쿄거래소, 해외 스타트업 상장 유치",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "日정부·도쿄거래소, 해외 스타트업 일본 상장 지원",
+              "source": "연합뉴스"
+            }
+          ],
+          "span": "11.30",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "日 정부·도쿄거래소, 해외 스타트업 상장 유치",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5fWlpEeXdSX25PTlM4RkkzbkIzVVF6d1V1d3QtdVBtQzJhYmRwRWJyRzVUaWV1b3AxdmJUMTZtUEVjNDdlSDh4YUtNZW9JQVNHQ01VSk1OZ19FdUU4YWlNaDdOSnZvVmUtZUlDU3UtMzQ?oc=5",
+              "source": "리드경제",
+              "publishedAt": "2026-11-30T05:34:56.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "日정부·도쿄거래소, 해외 스타트업 일본 상장 지원",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9hVWZ1OHFqT2dXZkNQNDF0Q2Y5QTFCdWhYMWhaZWcyTjFyVndnM3Nvd1VZMEZGaHFURWJkZkhmVy04OE1pUXl1ZmhqQ1JJNUxrQURlZVAySDVaLURGamh1Q9IBYEFVX3lxTE9hVWZ1OHFqT2dXZkNQNDF0Q2Y5QTFCdWhYMWhaZWcyTjFyVndnM3Nvd1VZMEZGaHFURWJkZkhmVy04OE1pUXl1ZmhqQ1JJNUxrQURlZVAySDVaLURGamh1Qw?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-11-30T05:17:20.000Z",
               "kind": "news"
             }
           ]
@@ -294,30 +308,30 @@
       "keywords": [
         {
           "word": "관세",
-          "count": 8
-        },
-        {
-          "word": "반발",
           "count": 7
         },
         {
-          "word": "무역휴전",
-          "count": 6
+          "word": "미국",
+          "count": 7
         },
         {
-          "word": "미국",
+          "word": "반발",
           "count": 5
+        },
+        {
+          "word": "김정",
+          "count": 5
+        },
+        {
+          "word": "무역",
+          "count": 4
         },
         {
           "word": "시험대",
           "count": 4
         },
         {
-          "word": "사망",
-          "count": 4
-        },
-        {
-          "word": "최대",
+          "word": "도입",
           "count": 4
         },
         {
@@ -327,55 +341,44 @@
       ],
       "items": [
         {
-          "title": "미 과잉생산 관세에 중국 반발…무역휴전 다시 시험대",
+          "title": "일본, 공중 투하 미사일 도입 검토",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "미중 무역 휴전 또 시험대…美 과잉생산 관세에 中 '반발'",
-              "source": "SBS Biz"
+              "title": "일본, 공중 다발 투하 장거리 미사일 도입 추진",
+              "source": "머니투데이"
             },
             {
-              "title": "\"미국 '과잉 생산' 관세에 중국 반발...무역 휴전 다시 시험대\"",
-              "source": "YTN"
-            },
-            {
-              "title": "美 과잉생산 관세에 中 반발…미중 무역휴전 다시 '시험대'",
+              "title": "'반격능력' 키우는 日, 공중 투하 미사일 도입 검토",
               "source": "연합뉴스"
             }
           ],
-          "span": "11.27",
+          "span": "11.30",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 4,
-          "articleCount": 4,
+          "sourceCount": 3,
+          "articleCount": 3,
           "articles": [
             {
-              "title": "미중 무역 휴전 또 시험대…美 과잉생산 관세에 中 '반발'",
-              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1aZGdzM0Q4Yks0aTVUOGdXaHJvbXZINjdnYTQ0SUZ5NldTSjFrbE0yb1l4UXJ4UTJMeGUyanpYQmxHb3N2emFibnJoYkdIWjQ5YW8w0gFYQVVfeXFMT214ZXE3SGNZUHBiU0pTbkp6SmxCOS1wSjVBZGt3Ym5hTmU3S1ZxNUpfa0k5UkljOVZQcms0RnVKaHpWWHhtVUN3OTk1cEZfR1FmM2VydEpoUg?oc=5",
-              "source": "SBS Biz",
-              "publishedAt": "2026-11-26T18:58:00.000Z",
+              "title": "일본, 공중 다발 투하 장거리 미사일 도입 추진",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Db3gyZEZFSERsT3dnU2ZQN1lFYTItenlhU3Y5bFdKazQtdGFzSnhYM3lYSkVaTWMzWWJhNVo4Q2NVbHNWVGw1MXlZUkFMM0pfUk55clpVT2w0MEpmalkzNFZyV2R2RTND0gFuQVVfeXFMTi1Rc01SRi1LWVRtWW5NbWhOZVBaMUQ5ZzVaYXNaRjBIUjVnSC1BY0JkUUZLNlpZSVJ1cmc2OURJVXByZWRSdGpCTWFJZW9INTFuUWZtRklIY2ZWRFRXbFRSMWZ6TEd5S21sQl85Vnc?oc=5",
+              "source": "머니투데이",
+              "publishedAt": "2026-11-30T11:54:15.000Z",
               "kind": "news"
             },
             {
-              "title": "\"미국 '과잉 생산' 관세에 중국 반발...무역 휴전 다시 시험대\"",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pVllxbDJQNV9GV3Q2MU94Sjc4b0hiWXBBSjNZaFo4Nm5rTUpFQ1pDUHBxbmIyVzA0NkVjV0IwZXl2MzI3bjdVTGI0YU95VHJidUUwX3RiSlc4c2x0RFE?oc=5",
-              "source": "YTN",
-              "publishedAt": "2026-11-26T18:08:00.000Z",
+              "title": "일본, 공중 투하 미사일 도입 검토",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1jWnBMbjhHVlhQdVJuWk9ST0trWXBWTWo2SUdWekxCSWhmR0pLdGluQTZNOXNheFdKU0thb21IREFIc0toRVJpTGdQWkoxOHBySFVESHVEbHNFU25rOU9JNURpTFJTYVJTbGQ4ZlV4djJ6aGc30gF0QVVfeXFMT0k3bm9aVzl1YnR1U1hDRnMxRGpVTzhmTEI2YmpCa3VxNUZNNDNNdV9GZGllNUVKblNTTksxelFEZXJ5bXhFdGFESnBOMWtiWGVxMk80b0FHdm9EaFBuTWZZWXZ4Nmljc3Q3VTh2NVg4WVhsNnU?oc=5",
+              "source": "MBC 뉴스",
+              "publishedAt": "2026-11-30T00:30:51.000Z",
               "kind": "news"
             },
             {
-              "title": "미 과잉생산 관세에 중국 반발…무역휴전 다시 시험대",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4yNjg2SHE0XzkyRlNLVHdOZktTaHhTc3ZwbWFYWUpMcERiTWV1UEUyU1VpVWh3cUVpUFkwbk5KWlZJNHUyZmhyYjdTXzJNT3JYRlBLNGxKYXkwYVhNU3Bod2hyTlNkYXc?oc=5",
-              "source": "연합뉴스TV",
-              "publishedAt": "2026-11-26T16:26:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "美 과잉생산 관세에 中 반발…미중 무역휴전 다시 '시험대'",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vcVRLSm5aSUMzZ2VMUUNwNU1KZi1zRmVuaFlLMDhjYS1VSFptek8yQjBNX1Q2Mk9KRXNzYlBpUnRadHA4TnNyamp6ZUo0d2lVazBnZUF4V3Utc2PSAWBBVV95cUxOWDd0c0ZqVzZtOTR0M1c3dmFxMnNFcVNMeEdZRC1QYkRaT1Q2Nm5xR0V1d1NBU0t3WkxmSVFLa0Rla1E0MEw2TGRaQkZPdzRZTVRGWW94dEtWZXlITnRwVzY?oc=5",
+              "title": "'반격능력' 키우는 日, 공중 투하 미사일 도입 검토",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5oUm4tS19pQVh3OTc1cnhFQ3JtUG1mbi1td1NLa2hfSmgtX3o4OGY3RlNMLVY0YWw4cXNhM1daVDZ2ZzdjTkdJT2ZudlZEeTFCNlVoYjE0S3M0T0xUQUxGSNIBYEFVX3lxTE5oUm4tS19pQVh3OTc1cnhFQ3JtUG1mbi1td1NLa2hfSmgtX3o4OGY3RlNMLVY0YWw4cXNhM1daVDZ2ZzdjTkdJT2ZudlZEeTFCNlVoYjE0S3M0T0xUQUxGSA?oc=5",
               "source": "연합뉴스",
-              "publishedAt": "2026-11-26T15:45:29.000Z",
+              "publishedAt": "2026-11-30T00:05:33.000Z",
               "kind": "news"
             }
           ]
@@ -424,16 +427,16 @@
           ]
         },
         {
-          "title": "“일본, 새 국가안보전략에 ’북중러 군사협력 심화’ 명시 검토“",
+          "title": "미 과잉생산 관세에 중국 반발…무역휴전 다시 시험대",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "일본 ‘북중러 군사협력’ 경계…안보전략 개정 추진 : 국제",
-              "source": "재경일보"
+              "title": "\"미국 '과잉 생산' 관세에 중국 반발...무역 휴전 다시 시험대\"",
+              "source": "YTN"
             },
             {
-              "title": "\"日, 새 국가안보전략에 '북중러 군사 협력 심화' 명시 검토\"",
+              "title": "美 과잉생산 관세에 中 반발…미중 무역휴전 다시 '시험대'",
               "source": "연합뉴스"
             }
           ],
@@ -444,24 +447,24 @@
           "articleCount": 3,
           "articles": [
             {
-              "title": "“일본, 새 국가안보전략에 ’북중러 군사협력 심화’ 명시 검토“",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0WW1MdDhRRVNKandOa1VmWVlvSFJkRU5GdHZkUWFkbmFJYW5KcUljdndIWlNnU2xBbG9wTG1XLTRCQ0tDVjNTM1M2Qkg0bEhLX3llMlpqZ0c1R3BGMGxib0lYdVY1SE0?oc=5",
+              "title": "\"미국 '과잉 생산' 관세에 중국 반발...무역 휴전 다시 시험대\"",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pVllxbDJQNV9GV3Q2MU94Sjc4b0hiWXBBSjNZaFo4Nm5rTUpFQ1pDUHBxbmIyVzA0NkVjV0IwZXl2MzI3bjdVTGI0YU95VHJidUUwX3RiSlc4c2x0RFE?oc=5",
+              "source": "YTN",
+              "publishedAt": "2026-11-26T18:08:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "미 과잉생산 관세에 중국 반발…무역휴전 다시 시험대",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4yNjg2SHE0XzkyRlNLVHdOZktTaHhTc3ZwbWFYWUpMcERiTWV1UEUyU1VpVWh3cUVpUFkwbk5KWlZJNHUyZmhyYjdTXzJNT3JYRlBLNGxKYXkwYVhNU3Bod2hyTlNkYXc?oc=5",
               "source": "연합뉴스TV",
-              "publishedAt": "2026-11-27T02:06:00.000Z",
+              "publishedAt": "2026-11-26T16:26:00.000Z",
               "kind": "news"
             },
             {
-              "title": "일본 ‘북중러 군사협력’ 경계…안보전략 개정 추진 : 국제",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ROUo2Zm1jbG5iUjFiX2tOTGoxTGxteDJ1OUpCWVREVmtKOEtDd1EzU21OU0t5YkVJZDM1Y1pfaS1kdVJSWE5ZUWR3RQ?oc=5",
-              "source": "재경일보",
-              "publishedAt": "2026-11-27T01:53:37.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "\"日, 새 국가안보전략에 '북중러 군사 협력 심화' 명시 검토\"",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YOHYwcUlEZVVnN2ZENWdJZTVPamMyR3NHQnM0WDFjSnllQzJLTHVPZUtpaTYxRllwNkFCdWQ1c2tsNTJja3RMeG5oMXFFLUR0aXVXbjBzRU5pZ2I2cThfTtIBYEFVX3lxTE9YOHYwcUlEZVVnN2ZENWdJZTVPamMyR3NHQnM0WDFjSnllQzJLTHVPZUtpaTYxRllwNkFCdWQ1c2tsNTJja3RMeG5oMXFFLUR0aXVXbjBzRU5pZ2I2cThfTg?oc=5",
+              "title": "美 과잉생산 관세에 中 반발…미중 무역휴전 다시 '시험대'",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vcVRLSm5aSUMzZ2VMUUNwNU1KZi1zRmVuaFlLMDhjYS1VSFptek8yQjBNX1Q2Mk9KRXNzYlBpUnRadHA4TnNyamp6ZUo0d2lVazBnZUF4V3Utc2PSAWBBVV95cUxOWDd0c0ZqVzZtOTR0M1c3dmFxMnNFcVNMeEdZRC1QYkRaT1Q2Nm5xR0V1d1NBU0t3WkxmSVFLa0Rla1E0MEw2TGRaQkZPdzRZTVRGWW94dEtWZXlITnRwVzY?oc=5",
               "source": "연합뉴스",
-              "publishedAt": "2026-11-27T01:36:58.000Z",
+              "publishedAt": "2026-11-26T15:45:29.000Z",
               "kind": "news"
             }
           ]
@@ -491,7 +494,7 @@
             },
             {
               "title": "美 '다크이글' 드디어 실전배치…중국 극초음속 '따라잡기'",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE42YmFlUWFFUTFOdEhObXVIZVdlSVFWOGRSdzU2WXlnbnN5cGxpLWFrN1diNUdaU01FdjZPWE1lckJNSExlRjNYX1FTX1lDNGpIdHZTMV8zeWRxN1gwZlR6T9IBYEFVX3lxTE42YmFlUWFFUTFOdEhObXVIZVdlSVFWOGRSdzU2WXlnbnN5cGxpLWFrN1diNUdaU01FdjZPWE1lckJNSExlRjNYX1FTX1lDNGpIdHZTMV8zeWRxN1gwZlR6Tw?oc=5",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zbXZxbVpraVAweWVhVTEtTlJITDduS1JoR1haLW0yWU1NeUNyQ3kxZEVaY3VCNlJIZUxHMGx1Y2N6NndPRGpsYjdRNFVncC1JaUoyU3pma0FTd1XSAWBBVV95cUxONmJhZVFhRVExTnRITm11SGVXZUlRVjhkUnc1Nll5Z25zeXBsaS1hazdXYjVHWlNNRXY2T1hNZXJCTUhMZUYzWF9RU19ZQzRqSHR2UzFfM3lkcTdYMGZUek8?oc=5",
               "source": "연합뉴스",
               "publishedAt": "2026-11-27T01:05:53.000Z",
               "kind": "news"
@@ -499,53 +502,65 @@
           ]
         },
         {
-          "title": "중국에 최대 40% 관세 예고한 미국…무역휴전 다시 고비 : 국제",
+          "title": "“일본, 새 국가안보전략에 ’북중러 군사협력 심화’ 명시 검토“",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "중국, 미국 ‘최대 40% 관세’ 압박에 반발…미중 무역휴전 ‘기로’",
-              "source": "헤럴드경제 미주판"
+              "title": "\"日, 새 국가안보전략에 '북중러 군사 협력 심화' 명시 검토\"",
+              "source": "연합뉴스"
             }
           ],
-          "span": "11.26~11.27",
+          "span": "11.27",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "“일본, 새 국가안보전략에 ’북중러 군사협력 심화’ 명시 검토“",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0WW1MdDhRRVNKandOa1VmWVlvSFJkRU5GdHZkUWFkbmFJYW5KcUljdndIWlNnU2xBbG9wTG1XLTRCQ0tDVjNTM1M2Qkg0bEhLX3llMlpqZ0c1R3BGMGxib0lYdVY1SE0?oc=5",
+              "source": "연합뉴스TV",
+              "publishedAt": "2026-11-27T02:06:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "\"日, 새 국가안보전략에 '북중러 군사 협력 심화' 명시 검토\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rMU1KV085VU1EaThLel9kNEhnUVhBOEVxcXdTbEF3MWhPQzY0N0p2LVVuZjV1U2hmTFNZSkZXdjVnT0ZmSWZTcC1CSVlRVkhNYTh3Z1prOURUVWfSAWBBVV95cUxPWDh2MHFJRGVVZzdmRDVnSWU1T2pjMkdzR0JzNFgxY0p5ZUMyS0x1T2VLaWk2MUZZcDZBQnVkNXNrbDUyY2t0THhuaDFxRS1EdGl1V24wc0VOaWdiNnE4X04?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-11-27T01:36:58.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "‘미군서 이런 일이’ 군사기밀 중국에 팔아넘긴 현역…최대 징역 10년",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "중국에 군사기밀 팔아넘긴 현역 미군, 유죄 인정…최대 징역 10년",
+              "source": "KBS 뉴스"
+            }
+          ],
+          "span": "11.25~11.26",
           "days": 2,
           "hasPress": false,
           "sourceCount": 2,
           "articleCount": 2,
           "articles": [
             {
-              "title": "중국에 최대 40% 관세 예고한 미국…무역휴전 다시 고비 : 국제",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9SdVp5S1M0ZVllSlg0c0tkUXo5cjAzaXV2TXNqVDhXS2t0dmNuMElVYTJ4Nk9YV0lCclhfdks0Nms4UHpMTk1xMDctQQ?oc=5",
-              "source": "재경일보",
-              "publishedAt": "2026-11-26T15:54:00.000Z",
+              "title": "‘미군서 이런 일이’ 군사기밀 중국에 팔아넘긴 현역…최대 징역 10년",
+              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBsOE93THpkMi1FTl9ZTXN2VEpUNnRjNEdUYmNzOUpIX0dFdDJJTzNvXzc3VXZ2YkZXaEd2RGlqVFV0dUFpaEJ6cmFqRk9IdE1Y?oc=5",
+              "source": "문화일보",
+              "publishedAt": "2026-11-26T13:09:19.000Z",
               "kind": "news"
             },
             {
-              "title": "중국, 미국 ‘최대 40% 관세’ 압박에 반발…미중 무역휴전 ‘기로’",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5VVJ0eVJ5UkU5bnlpcndIZUZ3WUk1a1BtN2FnajVLYzM5aWp6dmZWUGxRc1lGZm1GSGcwRkl6OV9UbXFHOXJMVGd5cGZQLVBLUEJsbklMWEFrekdyQUpVMQ?oc=5",
-              "source": "헤럴드경제 미주판",
-              "publishedAt": "2026-11-26T03:58:00.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "421마력·제로백 3.9초, 이 성능에 200만원 더 싸다 [중국車 공습 ③ 가성비? 기술·상품성으로 승부]",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "11.30",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 1,
-          "articles": [
-            {
-              "title": "421마력·제로백 3.9초, 이 성능에 200만원 더 싸다 [중국車 공습 ③ 가성비? 기술·상품성으로 승부]",
-              "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0xWWYyU3h3Zl9BaHBvTTA5SnhaZVo4dUVnSndIS0hWemdNc1RScndRbXZRVzd4d3E0VW1xR1hEVkpHdUFFSXhaUmowdHEtWDFmMFFSS3IzQVhhTHBzMm5tZWpKc2RqQTRHUHlwZTRKcjcyYzZxZE10R3NtekE?oc=5",
-              "source": "한국금융신문",
-              "publishedAt": "2026-11-29T15:00:00.000Z",
+              "title": "중국에 군사기밀 팔아넘긴 현역 미군, 유죄 인정…최대 징역 10년",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XcjI4aWVDSnBkNTFUZDFTWG9qdFR4czVXdHE2LXUtV21nQS1CWXF3VVJqNTgzc0lXTDVCSEhtU3JNVkhEWTI2ZGlVVF9BbWFfcWV2UndZS2NCS1E?oc=5",
+              "source": "KBS 뉴스",
+              "publishedAt": "2026-11-25T00:32:00.000Z",
               "kind": "news"
             }
           ]
@@ -557,39 +572,107 @@
       "summary": "",
       "keywords": [
         {
-          "word": "강금실",
+          "word": "김정",
+          "count": 18
+        },
+        {
+          "word": "다카이치",
+          "count": 15
+        },
+        {
+          "word": "소통",
           "count": 14
         },
         {
-          "word": "지방선거",
-          "count": 10
+          "word": "방중",
+          "count": 13
         },
         {
-          "word": "관세",
-          "count": 9
+          "word": "예의주시",
+          "count": 11
         },
         {
-          "word": "국민당",
-          "count": 7
+          "word": "한일",
+          "count": 8
         },
         {
-          "word": "특별고문",
-          "count": 7
+          "word": "강금실",
+          "count": 8
         },
         {
-          "word": "명예직",
-          "count": 7
-        },
-        {
-          "word": "박근혜",
-          "count": 6
-        },
-        {
-          "word": "무보수",
-          "count": 6
+          "word": "변화",
+          "count": 8
         }
       ],
       "items": [
+        {
+          "title": "청와대 \"김정은 방중 예의주시…중국 정부와 긴밀히 소통\"",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "靑, 김정은 방중에 “중국 정부와 긴밀히 소통하고 있다”",
+              "source": "www.dt.co.kr"
+            },
+            {
+              "title": "靑, 김정은 방중 관련 \"中 정부와 소통 중\"",
+              "source": "연합뉴스 한민족센터"
+            },
+            {
+              "title": "靑, 김정은 중국 국빈방문에 \"中 정부와 긴밀히 소통, 변화 예의주시\"(종합)",
+              "source": "뉴스1"
+            }
+          ],
+          "span": "11.30",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 9,
+          "articleCount": 10,
+          "articles": [
+            {
+              "title": "靑, 김정은 방중에 “중국 정부와 긴밀히 소통하고 있다”",
+              "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1QVENfaEE4Ml9GZEJGeGNfa0l3R0kzMnhrS1JDSzNIV1NZcldEM1REUjd6V3BySGNicEUzMU9EQVZqN1BfUUNmcWtrdURaQQ?oc=5",
+              "source": "www.dt.co.kr",
+              "publishedAt": "2026-11-30T03:49:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "靑, 김정은 방중 관련 \"中 정부와 소통 중\"",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBjQkpxb1pZUVJyT0dmTU5sNzdlNGNzSThCdE9pUkVjSElyNFhodVBEblRydFRGaEY5VlYwV2tLMDB6Tm1LMFpUeWR6QVpfc0o0Y0RGaG1hcU9tUkN4Qkt1NjlERXo0MFVDY2U4aWhKSXFlM3Nh?oc=5",
+              "source": "연합뉴스 한민족센터",
+              "publishedAt": "2026-11-30T02:45:03.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "靑, 김정은 중국 국빈방문에 \"中 정부와 긴밀히 소통, 변화 예의주시\"(종합)",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1SeWhCcW93UTFMbzVpWTV0dVBISjBnQU0zR0V6bi1CcTdJLUxEdjdMaXJFNUJSR0JjeEdheTVaMnljZXUya2NmSFRMektDUjdMSGxUdXRiUnVyODg?oc=5",
+              "source": "뉴스1",
+              "publishedAt": "2026-11-30T02:41:24.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "`김정은 방중`에 청와대 `중국 정부와 긴밀히 소통 중`",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Tek1hc3JrQXZzcjBhWWNHZjFTU195SGtOd0dBVE1JN3lQb0QteDZQZzhtdy1FVWpXSk4xZ21qdGhSdmprdlBmeWZYT1hlTFdfT210bEhqQXdSYzJjdzZSdk1lUjBGcVJqSHYtV0F1Q1FVc3pt?oc=5",
+              "source": "부산일보",
+              "publishedAt": "2026-11-30T02:07:34.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "청와대 \"김정은 방중 예의주시…중국 정부와 긴밀히 소통\"",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kcXZ3MUx3MFY5Nmt4Q0JZVmpuZ0VudGpMTlF1ZUNoSlljcHlJWU5Mc0lGQUtlTlptZEdkYmUyUzFlcnlkcTRUc083VU9iTEZySHZERkw2dmtpQ1BKclZZNg?oc=5",
+              "source": "뉴스토마토",
+              "publishedAt": "2026-11-30T02:04:45.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "청와대 \"김정은 방중 계획 예의주시…중국과 긴밀 소통\"",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB0bFphd0xqcGdLcmp2U1VwaHhLVldGZC1wcUU0TkhPdUNtZXo3WjR6d1NYQzhrMDN1R3JneXJCczhTU1pqbXc1U0tQRTVHeUhoY2tuSUpUYkhtYzlGTHdTMkhuLXNNRmRxdmtz?oc=5",
+              "source": "SPN 서울평양뉴스",
+              "publishedAt": "2026-11-30T02:02:59.000Z",
+              "kind": "news"
+            }
+          ]
+        },
         {
           "title": "강금실 \"중국 지방정부 특별고문, 박근혜 정부 때 무보수 명예직\"",
           "summary": "",
@@ -604,15 +687,15 @@
               "source": "경향신문"
             },
             {
-              "title": "中 특별고문 논란에 입 연 강금실…“박근혜 정부 때 무보수 명예직”",
-              "source": "주간조선"
+              "title": "강금실 \"중국 특별고문, 박근혜 정부 당시 친선차원 무보수 명예직\"",
+              "source": "부산일보"
             }
           ],
           "span": "11.28~11.29",
           "days": 2,
           "hasPress": false,
-          "sourceCount": 6,
-          "articleCount": 6,
+          "sourceCount": 4,
+          "articleCount": 4,
           "articles": [
             {
               "title": "강금실 “중국 특별고문, 박근혜 정부 때 무보수 명예직”…‘친중’ 논란 반박",
@@ -629,17 +712,10 @@
               "kind": "news"
             },
             {
-              "title": "中 특별고문 논란에 입 연 강금실…“박근혜 정부 때 무보수 명예직”",
-              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XLVo3VUZFZ1B6cE9meG96cVRpMUdwT2d2ZGVqdUZsTExON01TNDVkdGRZclI2US13T0tDX2ZJTFg4Y1VsVkFCeGhfZVoycms2aDRJU3p1X1pxTDFwMkstbDBWRnhBU2ltQjhz?oc=5",
-              "source": "주간조선",
-              "publishedAt": "2026-11-28T11:42:47.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "강금실 “중국 특별고문, 박근혜 정부 시절 친선 무보수 명예직”",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5fcDM0Y0Q2eHk5Q2pWV2tLUHFkVmNlMFZvaXNXMHRNT3FiWGRZeTlmX2xRM1hMclh2bEJQZzZwUmtfRXJuQzA0ZGpkbFphenBOdDRIWEk3bjZnTFhEalE?oc=5",
-              "source": "주간경향",
-              "publishedAt": "2026-11-28T10:11:00.000Z",
+              "title": "강금실 \"중국 특별고문, 박근혜 정부 당시 친선차원 무보수 명예직\"",
+              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBUMUktdDVSZzJMMDVfd1BGZkdfVkZ6RnRGXzFzX2FWWXdIYm95NHJxUTJFY05rcVpqSXJPaU9EQ3hyLW9MUDRpOWxka3BOaGFBVF96UGNhc0ZsczhRT29nYWIyZDdvd3U1VUlKeUJmbUV6OFVqNDh0cg?oc=5",
+              "source": "부산일보",
+              "publishedAt": "2026-11-28T21:58:20.000Z",
               "kind": "news"
             },
             {
@@ -648,141 +724,112 @@
               "source": "JTBC",
               "publishedAt": "2026-11-28T09:22:00.000Z",
               "kind": "news"
-            },
-            {
-              "title": "강금실, 중국 지방정부 고문 이력 해명…\"무보수 명예직\"",
-              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UUUt2bjBfSlI3eTlMTzFDLWZEMk9vbXFUbEg4aGhORnFxSm1pbFBrMW5RTGJMZThqRjdnVmpFcDFnTVVRVXl6N3htOG5XQXRyZkVRUGlpN1JhTElvZG5ia01uQVZjbk5KNzBfMXpNcw?oc=5",
-              "source": "진일보 | 전남일보",
-              "publishedAt": "2026-11-28T09:07:21.000Z",
-              "kind": "news"
             }
           ]
         },
         {
-          "title": "조 의장, 일본·호주 순방 마무리…\"한일의회 대화채널 복원\"",
+          "title": "靑, 김정은 방중 발표에 \"中과 긴밀 소통…정세 변화 예의주시\" |",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "조정식 의장, 한일의회 대화채널 복원...일본·호주 전략적 경제협력 강화",
-              "source": "M이코노미뉴스"
+              "title": "靑, 김정은 방중 발표에 \"中과 긴밀 소통…정세 변화 예의주시\"",
+              "source": "KB Think"
             },
             {
-              "title": "趙의장, 일본·호주 순방 마무리…\"한일의회 대화채널 복원\"",
+              "title": "靑, 김정은 방중계획 발표에 \"변화 예의주시…中과 긴밀 소통\"",
               "source": "연합뉴스"
             }
           ],
-          "span": "11.29",
+          "span": "11.30",
           "days": 1,
           "hasPress": false,
           "sourceCount": 3,
           "articleCount": 3,
           "articles": [
             {
-              "title": "조정식 의장, 한일의회 대화채널 복원...일본·호주 전략적 경제협력 강화",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBMWXktb1JVWTBiMTBhOXpzQnFKb2pNWWNvLUk1V3RDZVNRU2JsZ2FLTE9waWhMczVSVzZkTGw1NWVUOGo4RktVSkUxX1NfaVBCZEMxQ1RZcFBISlNDOURFU0hOX1ROcTA?oc=5",
-              "source": "M이코노미뉴스",
-              "publishedAt": "2026-11-29T05:17:04.000Z",
+              "title": "靑, 김정은 방중 발표에 \"中과 긴밀 소통…정세 변화 예의주시\" |",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9EVzNpQk1lSHAteUxOMm94OUNCQzFlcUk5OEs2Yk1aSlMtOGlkWl9lUWdENUxyV1E4TmlzT3lBR19lbXdBTTF4RkF4dWJOXzdrYTNUWjYwZlFfalpNUXNnbzRhdzNXbDlxQ0lxaEl0MzBydzdJ?oc=5",
+              "source": "연합인포맥스",
+              "publishedAt": "2026-11-30T05:33:49.000Z",
               "kind": "news"
             },
             {
-              "title": "조 의장, 일본·호주 순방 마무리…\"한일의회 대화채널 복원\"",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBIdnVwM1FaWXl3ekdhYUJTeG9MZXhaSXN2TUFQUllzWktKVG1RVG5vcTZ0SnpEOTQzcTRLWk1XSG15b0VVN0xCS2Jyam0wYWZDY0xRdWRKakRZNC1lcFNfa1FWM2hYRlk?oc=5",
-              "source": "연합뉴스TV",
-              "publishedAt": "2026-11-29T02:18:00.000Z",
+              "title": "靑, 김정은 방중 발표에 \"中과 긴밀 소통…정세 변화 예의주시\"",
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1EZTBUbHhXUmNaSUJWcGJMa2JFUTl5bl9FcVlCanI0SzZsNjlGNVVaZXBmc211Nl9ZM0lEZHZjTEM3anhUODlZZXZvbUR2MkJSNk1nNS13WWJ2NTFjVEFSR2xYeW1SY1BhWFlCMHRjd20tZw?oc=5",
+              "source": "KB Think",
+              "publishedAt": "2026-11-30T05:28:08.000Z",
               "kind": "news"
             },
             {
-              "title": "趙의장, 일본·호주 순방 마무리…\"한일의회 대화채널 복원\"",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5RZGI2T0NlZDlZckJEbmpOR0czbUhPREc0d1NXRk85YWJyY2d0dU8xOE4zcEEtWU4xSVN5TGVnNmF0RkNueF8ydzYzeS1FTUdkMG9HTTNHRzF3eE96RmxaU9IBYEFVX3lxTE5RZGI2T0NlZDlZckJEbmpOR0czbUhPREc0d1NXRk85YWJyY2d0dU8xOE4zcEEtWU4xSVN5TGVnNmF0RkNueF8ydzYzeS1FTUdkMG9HTTNHRzF3eE96RmxaUw?oc=5",
+              "title": "靑, 김정은 방중계획 발표에 \"변화 예의주시…中과 긴밀 소통\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vdVZ1cmNUT3dYemloWmwtaUwxbzNud0R1ZnJuNzM0cml3TXVDX21MVklBYlBxdE9LVmJHTFZkMm1rckNmTmp1QUhsdG5nazA1UGM0UUpRSzJCc1XSAWBBVV95cUxPMTI0dFJIa2k2S0tOT19DNTZTYUs2X0RKcjRrWEgxWVF6VXlUSjk1TFVLd2hzLXlsX2xPXy1xTFdRd0xEczIxZ2Y2NjVQY0xaV09QUVN0Rk1NZXh1RHg1TDg?oc=5",
               "source": "연합뉴스",
-              "publishedAt": "2026-11-29T01:30:01.000Z",
+              "publishedAt": "2026-11-30T01:45:24.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "일, 새 국가안보전략에 '북중러 군사 협력 심화' 명시 검토",
+          "title": "日 정부·도쿄거래소, 해외 스타트업 상장 유치",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "“일본, 새 국가안보전략에 ’북중러 군사협력 심화’ 명시 검토“",
-              "source": "연합뉴스TV"
-            },
-            {
-              "title": "\"日, 새 국가안보전략에 '북중러 군사 협력 심화' 명시 검토\"",
+              "title": "日정부·도쿄거래소, 해외 스타트업 일본 상장 지원",
               "source": "연합뉴스"
             }
           ],
-          "span": "11.27",
+          "span": "11.30",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
+          "sourceCount": 2,
+          "articleCount": 2,
           "articles": [
             {
-              "title": "일, 새 국가안보전략에 '북중러 군사 협력 심화' 명시 검토",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5WNHhJSmhHYUlNUVBEc3c4SXFQaXVRcFd0Q1pwNHJKalBTS0JFeWtodHdjZUN0X2ZhRlk0MUlvd2NJT001RWg5Vk5CQ2NCR1ktMlpQZGdXazMxNTVRc1E?oc=5",
-              "source": "YTN",
-              "publishedAt": "2026-11-27T02:07:00.000Z",
+              "title": "日 정부·도쿄거래소, 해외 스타트업 상장 유치",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5fWlpEeXdSX25PTlM4RkkzbkIzVVF6d1V1d3QtdVBtQzJhYmRwRWJyRzVUaWV1b3AxdmJUMTZtUEVjNDdlSDh4YUtNZW9JQVNHQ01VSk1OZ19FdUU4YWlNaDdOSnZvVmUtZUlDU3UtMzQ?oc=5",
+              "source": "리드경제",
+              "publishedAt": "2026-11-30T05:34:56.000Z",
               "kind": "news"
             },
             {
-              "title": "“일본, 새 국가안보전략에 ’북중러 군사협력 심화’ 명시 검토“",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0WW1MdDhRRVNKandOa1VmWVlvSFJkRU5GdHZkUWFkbmFJYW5KcUljdndIWlNnU2xBbG9wTG1XLTRCQ0tDVjNTM1M2Qkg0bEhLX3llMlpqZ0c1R3BGMGxib0lYdVY1SE0?oc=5",
-              "source": "연합뉴스TV",
-              "publishedAt": "2026-11-27T02:06:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "\"日, 새 국가안보전략에 '북중러 군사 협력 심화' 명시 검토\"",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YOHYwcUlEZVVnN2ZENWdJZTVPamMyR3NHQnM0WDFjSnllQzJLTHVPZUtpaTYxRllwNkFCdWQ1c2tsNTJja3RMeG5oMXFFLUR0aXVXbjBzRU5pZ2I2cThfTtIBYEFVX3lxTE9YOHYwcUlEZVVnN2ZENWdJZTVPamMyR3NHQnM0WDFjSnllQzJLTHVPZUtpaTYxRllwNkFCdWQ1c2tsNTJja3RMeG5oMXFFLUR0aXVXbjBzRU5pZ2I2cThfTg?oc=5",
+              "title": "日정부·도쿄거래소, 해외 스타트업 일본 상장 지원",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9hVWZ1OHFqT2dXZkNQNDF0Q2Y5QTFCdWhYMWhaZWcyTjFyVndnM3Nvd1VZMEZGaHFURWJkZkhmVy04OE1pUXl1ZmhqQ1JJNUxrQURlZVAySDVaLURGamh1Q9IBYEFVX3lxTE9hVWZ1OHFqT2dXZkNQNDF0Q2Y5QTFCdWhYMWhaZWcyTjFyVndnM3Nvd1VZMEZGaHFURWJkZkhmVy04OE1pUXl1ZmhqQ1JJNUxrQURlZVAySDVaLURGamh1Qw?oc=5",
               "source": "연합뉴스",
-              "publishedAt": "2026-11-27T01:36:58.000Z",
+              "publishedAt": "2026-11-30T05:17:20.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "일본 정부, 15% 미국 관세에 “유감”…“구조적 과잉생산 없어”",
+          "title": "일본, 공중 투하 미사일 도입 검토",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "일 정부, 미 관세에 ‘유감’…“애초 구조적 과잉생산 없다”",
-              "source": "한겨레"
-            },
-            {
-              "title": "日정부, 15% 美관세에 \"유감\"…\"日에 구조적 과잉생산 없어\"(종합)",
+              "title": "'반격능력' 키우는 日, 공중 투하 미사일 도입 검토",
               "source": "연합뉴스"
             }
           ],
-          "span": "11.26",
+          "span": "11.30",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
+          "sourceCount": 2,
+          "articleCount": 2,
           "articles": [
             {
-              "title": "일 정부, 미 관세에 ‘유감’…“애초 구조적 과잉생산 없다”",
-              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOc09FQjJjUlF2NnlIZjJPSU1zT1BJVUxVdW1PT1BLcXE3MUtiUXc0R0kteDFFSG10RkJOd1k5Y1ZjTEoxbHRTZThVREZ0X25kTzVQWi16dUwtUEdrV1oxb1hhZ1dSMUVpZGl6OWl0LWs1M3k2QkxZRm14N0JrRWotdnh3?oc=5",
-              "source": "한겨레",
-              "publishedAt": "2026-11-26T06:57:00.000Z",
+              "title": "일본, 공중 투하 미사일 도입 검토",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1jWnBMbjhHVlhQdVJuWk9ST0trWXBWTWo2SUdWekxCSWhmR0pLdGluQTZNOXNheFdKU0thb21IREFIc0toRVJpTGdQWkoxOHBySFVESHVEbHNFU25rOU9JNURpTFJTYVJTbGQ4ZlV4djJ6aGc30gF0QVVfeXFMT0k3bm9aVzl1YnR1U1hDRnMxRGpVTzhmTEI2YmpCa3VxNUZNNDNNdV9GZGllNUVKblNTTksxelFEZXJ5bXhFdGFESnBOMWtiWGVxMk80b0FHdm9EaFBuTWZZWXZ4Nmljc3Q3VTh2NVg4WVhsNnU?oc=5",
+              "source": "MBC 뉴스",
+              "publishedAt": "2026-11-30T00:30:51.000Z",
               "kind": "news"
             },
             {
-              "title": "일본 정부, 15% 미국 관세에 “유감”…“구조적 과잉생산 없어”",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5WkFrMW9wYjVQUklkSGU2SEpxbFlaMFhkY0tIaTQ5NmZTNWxiR0JmbUMwdnliWnJnTVh6dW8waUxyU3h6cGRHRHZXMDFvZ2xGVWZmUGpSclQ2MG8?oc=5",
-              "source": "KBS 뉴스",
-              "publishedAt": "2026-11-26T03:51:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "日정부, 15% 美관세에 \"유감\"…\"日에 구조적 과잉생산 없어\"(종합)",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tUEdLSzVPcFoyNVRacXRPUWZCUG0wSzRSUUJaMXctemV3dDZKZ0JWcDd0NHZtUm5mZlRQR2xnR2VJU1N1ZHd0X2ZBY2U2QU5mYjJUYVIwT1kwUU3SAWBBVV95cUxPc3k3dVdDTXdiRWttQ1FWRURNNC0zMjExd0p0NHVPb2g5QW0tQUdXWTJ2YWV2VXNqS3hWOVQwNEZNMWdoZjBENWRBYlpXVXRGTUtiRURfd0N3alhXNzhHaFQ?oc=5",
+              "title": "'반격능력' 키우는 日, 공중 투하 미사일 도입 검토",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5oUm4tS19pQVh3OTc1cnhFQ3JtUG1mbi1td1NLa2hfSmgtX3o4OGY3RlNMLVY0YWw4cXNhM1daVDZ2ZzdjTkdJT2ZudlZEeTFCNlVoYjE0S3M0T0xUQUxGSNIBYEFVX3lxTE5oUm4tS19pQVh3OTc1cnhFQ3JtUG1mbi1td1NLa2hfSmgtX3o4OGY3RlNMLVY0YWw4cXNhM1daVDZ2ZzdjTkdJT2ZudlZEeTFCNlVoYjE0S3M0T0xUQUxGSA?oc=5",
               "source": "연합뉴스",
-              "publishedAt": "2026-11-26T03:18:12.000Z",
+              "publishedAt": "2026-11-30T00:05:33.000Z",
               "kind": "news"
             }
           ]
@@ -815,38 +862,6 @@
               "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQk9mcW1ONUFGY29heFlZQWR2bmRLaEh1YXRmR3ZXcDk4by1FVXR1THdzc0M0REx1blRLeHdVelZ5LUdhZ0Q1d0pWUUVqUWNVUG55cGFjaVFRd3NZa090WUdqR2h0Y2JXRWo4Szg4MkFhcGR5MHkyVTFXZ2FvazljUVphRlJGaVk1?oc=5",
               "source": "글로벌이코노믹",
               "publishedAt": "2026-11-29T11:25:26.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "강금실 “중국 지방정부 고문, 친선 차원 명예직”",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "강금실, 재산 2억 원 신고… 중국 지방정부 고문 경력도 기재",
-              "source": "한국일보"
-            }
-          ],
-          "span": "11.27~11.29",
-          "days": 2,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "강금실 “중국 지방정부 고문, 친선 차원 명예직”",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10NjBPblgwZmt2OEdPMmRCVHp1OWwyZmVaZXVnTmdfeWFYeHRWcUplUjh0NC04X3lNS0JmM0xOQll2NHdNUUlOZjBuSXJMTk44dW9JekpQTEpGUdIBX0FVX3lxTE5XWVVyMnp2VjdjTnFpVy1sMmtTWnpnbFFDTU11bU5YREU2TlJlVE44Z01JeDdfV3BvX0l0ay1NZF9tYUJlZUdCM1RfVXJ5aGRFZjJ3QXFFWHdLVlA4RHM4?oc=5",
-              "source": "경향신문",
-              "publishedAt": "2026-11-29T12:04:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "강금실, 재산 2억 원 신고… 중국 지방정부 고문 경력도 기재",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9kRkJZU3N6cmtzekZJRmViZVZ2MU9id2FocEdFa3RPQmFfSnR6R29zSk5MWGl0QXVuRldtZWNuX1ZkWWRPMDEyRWswZUk5UGdObjVYUE93Z2thYnlCdFU3S3p4NG9qV19rdkRMSVNB0gFzQVVfeXFMTVN0OWJnaVVOaGYtUmxxcFRtZWZzRVFxeDRVaG5UYzJDNGRYQlR5Ylk1UzhqcFdSNHJmNHl4c29CRmx0X1M1MnQyQnYwTzBuRHAzRXM5WDlFNTVBZUZIbDd6dlg1SnZJaEtoNUdtVE1RejUydw?oc=5",
-              "source": "한국일보",
-              "publishedAt": "2026-11-27T10:32:00.000Z",
               "kind": "news"
             }
           ]

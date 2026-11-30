@@ -4,17 +4,16 @@
   "category": "labor",
   "categoryLabel": "노동",
   "range": {
-    "from": "2023-12",
-    "to": "2026-11"
+    "from": "2024-01",
+    "to": "2026-12"
   },
   "coverage": {
-    "monthsAvailable": 36,
+    "monthsAvailable": 35,
     "monthsTotal": 36
   },
-  "updatedAt": "2026-11-29T21:12:43.255Z",
+  "updatedAt": "2026-11-30T21:12:29.317Z",
   "trends": {
     "months": [
-      "2023-12",
       "2024-01",
       "2024-02",
       "2024-03",
@@ -56,7 +55,6 @@
       {
         "word": "노동자",
         "values": [
-          4.4,
           4.6,
           2.5,
           2.5,
@@ -91,13 +89,12 @@
           4.6,
           7.4,
           9.2,
-          5.8
+          4.4
         ]
       },
       {
         "word": "삼성전자",
         "values": [
-          0,
           0,
           0,
           0,
@@ -138,7 +135,6 @@
       {
         "word": "사망",
         "values": [
-          2.5,
           0,
           3,
           0,
@@ -173,13 +169,12 @@
           3.5,
           6.6,
           4.3,
-          0
+          2.4
         ]
       },
       {
         "word": "총파업",
         "values": [
-          0,
           0,
           0,
           1.7,
@@ -214,13 +209,12 @@
           0,
           2.5,
           2.5,
-          14.3
+          12.9
         ]
       },
       {
         "word": "교섭",
         "values": [
-          0,
           2.3,
           0,
           0,
@@ -255,13 +249,12 @@
           3.2,
           4.9,
           3.7,
-          4.4
+          2.4
         ]
       },
       {
         "word": "법원",
         "values": [
-          0,
           1.5,
           1.3,
           0,
@@ -302,7 +295,6 @@
       {
         "word": "중대재해처벌법",
         "values": [
-          5.8,
           3.1,
           2.1,
           0,
@@ -343,7 +335,6 @@
       {
         "word": "외국인",
         "values": [
-          2.2,
           0,
           0,
           4.1,
@@ -388,34 +379,34 @@
         "change": 272
       },
       {
-        "word": "총파업",
-        "change": 866
+        "word": "교섭",
+        "change": 525
       },
       {
-        "word": "교섭",
-        "change": 663
+        "word": "총파업",
+        "change": 588
+      },
+      {
+        "word": "사망",
+        "change": 287
+      },
+      {
+        "word": "대통령",
+        "change": null
       },
       {
         "word": "성과급",
         "change": null
-      },
-      {
-        "word": "사망",
-        "change": 229
-      },
-      {
-        "word": "철도노조",
-        "change": 814
       }
     ],
     "falling": [
       {
         "word": "외국인",
-        "change": -58
+        "change": -54
       },
       {
         "word": "근로자",
-        "change": -61
+        "change": -58
       },
       {
         "word": "법원",
@@ -424,11 +415,11 @@
     ]
   },
   "stats": {
-    "articles": 6656
+    "articles": 6381
   },
   "ai": false,
   "headline": "최근 3년 노동: 「2027년 최저임금 1만700원 확정」",
-  "overview": "2023.12부터 2026.11까지 36개월치 노동 기사 6,656건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「2027년 최저임금 1만700원 확정」(7개월), 「대법 양형위, 중대재해처벌법 위반 양형기준 만든다」(5개월), 「‘중대재해처벌법 계기’ 故김용균 사건…“원청업체 무죄”」(5개월)입니다. 기간 후반으로 갈수록 삼성전자, 총파업, 교섭, 성과급 언급은 늘고, 외국인, 근로자, 법원 언급은 줄었습니다.",
+  "overview": "2024.01부터 2026.12까지 35개월치 노동 기사 6,381건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「2027년 최저임금 1만700원 확정」(7개월), 「서울지하철 노사 오늘 막판 담판…결렬 땐 내일 첫차부터 파업」(4개월), 「대법 양형위, 중대재해처벌법 위반 양형기준 만든다」(4개월)입니다. 기간 후반으로 갈수록 삼성전자, 교섭, 총파업, 사망 언급은 늘고, 외국인, 근로자, 법원 언급은 줄었습니다.",
   "keyPoints": [],
   "issues": [
     {
@@ -502,10 +493,80 @@
       "whyItMatters": ""
     },
     {
+      "title": "서울지하철 노사 오늘 막판 담판…결렬 땐 내일 첫차부터 파업",
+      "span": "2025.05~2026.11",
+      "monthCount": 4,
+      "articleCount": 29,
+      "summary": "",
+      "headlines": [
+        {
+          "title": "서울지하철 노사 오늘 막판 담판…결렬 땐 내일 첫차부터 파업",
+          "source": "2026.11"
+        },
+        {
+          "title": "경기 버스노사 오늘 최종 조정회의…결렬 시 내일 첫차부터 파업",
+          "source": "2026.10"
+        },
+        {
+          "title": "부산교통공사 노사 단체교섭 결렬…내일 첫차부터 파업",
+          "source": "2026.10"
+        },
+        {
+          "title": "경기 버스 노사 임단협 극적 타결…첫차부터 정상 운행",
+          "source": "2026.10"
+        }
+      ],
+      "articles": [
+        {
+          "title": "서울지하철 노사 간 최종교섭 난항...'인력' 쟁점",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2ZTlabkxjRy13Qkg5U0pvS1c0Ul95Y2cyMmdWSG5peDRmTGFjbnFQam9Ob1BRZzlMYW1oNHJ3MEtySHJUQjlhZnMxN1FrTTJXUkxFSVV1Y3A0Y3RyZ3c?oc=5",
+          "source": "YTN",
+          "publishedAt": "2026-11-24T13:00:00.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "경기 버스노사 오늘 최종 조정회의…결렬 시 내일 첫차부터 파업",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tVmQ1dmVCNTVVVGVSOWtJLVJCN1psYkN2LTlRSU9kRnp1bzZqNzdadjhjcl9JR0dxaEh1MWsxNXl2RzV5S0xIVDlwdUlGVlh5Z3JCeWU4OHRnZjjSAWBBVV95cUxPNFZTaDlkXzVNNmtkdGl3OXNCOGkyeDdtTVN4WDFrcWpJazJSVG9adUpad3Excmh6bkZhRURIOVVQc0VuSmk2bWhmUkVmUU5MSlVOUk12X0RmaFBqYkdjb2k?oc=5",
+          "source": "연합뉴스",
+          "publishedAt": "2026-10-29T07:00:00.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "부산교통공사 노사 단체교섭 결렬…노조 파업 선언",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBFbVlid200dEp0akR4UFlEVHFwRjR3ZVZMUnJGZmEtS0N2TVRpUU83cFJhOVNTdWVTdzYtSUlNREoyMXMtd2Y1eWdZcVZPTzNtZ19rWGFBa1dxR3BFLWlpMWxhVFdyZE0?oc=5",
+          "source": "연합뉴스TV",
+          "publishedAt": "2026-10-22T07:00:00.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "경기 버스 노사 임단협 극적 타결…첫차부터 정상 운행",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1pQ05OQ1cxc3hiMEM5YkJCNjU2YUcxLW50TDdURmd1YWE0ZHBwLUVRT19BT3ZqRllaRlhmcVpqY0xzUG85MTN5NE5oelRrUWRDaFJvVEZSYmo3ZWNvVzg0SmlLdjZSZw?oc=5",
+          "source": "KBS 뉴스",
+          "publishedAt": "2026-10-30T07:00:00.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "서울지하철 9호선 파업 철회…1~8호선은 막판교섭",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Kb0hPQkwzUndjWnZOQTBaVTFKVWlMQVplVXN5VTlHVktfUXczWmJTOVpyZkNvV0RvWEhZZnZmWUpRdXhiOXV2MkRuQTZ2NktRQ3lyQ09IdklZZw?oc=5",
+          "source": "경향신문",
+          "publishedAt": "2025-12-11T08:00:00.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "서울지하철 파업 'D-1'...노사 막판 교섭 돌입",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBhUDVFUXRJVV9XdWNfSmFlbUNrckdzZGZuYXBPWDdENWItWnJNMGZyNFVsMGpqZjMyUFhoVlJUOUhVYmh1cXJGLTdjOUdPVGNPdUFoNHhucnBVTE5iSGc?oc=5",
+          "source": "YTN",
+          "publishedAt": "2025-12-11T08:00:00.000Z",
+          "kind": "news"
+        }
+      ],
+      "whyItMatters": ""
+    },
+    {
       "title": "대법 양형위, 중대재해처벌법 위반 양형기준 만든다",
-      "span": "2023.12~2026.09",
-      "monthCount": 5,
-      "articleCount": 15,
+      "span": "2025.03~2026.09",
+      "monthCount": 4,
+      "articleCount": 9,
       "summary": "",
       "headlines": [
         {
@@ -553,29 +614,15 @@
           "source": "법조신문",
           "publishedAt": "2025-03-17T07:00:00.000Z",
           "kind": "news"
-        },
-        {
-          "title": "'중대재해처벌법 위반' 원청회사 대표, 첫 실형 확정",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA3RUdibU5MQlQtM2l3ZjRZWjh4YmVOaVZPdmVHalRKN09aRUN4TzdacjlmcndLVVVPR3dQOEx0MXdJVjE0clVBdjdYQlRFUmxGMWt1ZFpSMWxOcXltUVlqUFdFbmFrZDFJRGVOTS1n0gFyQVVfeXFMTWcxNGtEM2FJeXVaU0tPRW1JcGw3ZVhteHBVbWxKUXJVVHVOdHRVYjVBRF9DUkd0MklTcmR4czlqZG5OMTlnSnBMMTJiY19yc0NFVnVUNkphb1Y1WU9lQUFrcTFFOUd2aS12LXBmWi1jOFRn?oc=5",
-          "source": "법률신문",
-          "publishedAt": "2023-12-28T08:00:00.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "중대재해처벌법 첫 대법 판결, 한국제강 대표 ‘징역 1년’ 확정",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE43TUhnR0VxWEVvMUU5QTNjLTNBRENsdlFoVGVaMlllU1pZbkx6ZVJrT2d6Z1lyOXhBTGRRR0lHdG15OE1RTThkb1NpLXprUWJzT2xja2h4b0pRaHF3d2gxQnVFbV9zZXNubjZ5NWZhYzY?oc=5",
-          "source": "매일노동뉴스",
-          "publishedAt": "2023-12-29T08:00:00.000Z",
-          "kind": "news"
         }
       ],
       "whyItMatters": ""
     },
     {
-      "title": "‘중대재해처벌법 계기’ 故김용균 사건…“원청업체 무죄”",
-      "span": "2023.12~2026.06",
-      "monthCount": 5,
-      "articleCount": 12,
+      "title": "'중대재해처벌법 1호' 삼표산업 사건에서 무죄판결 선고",
+      "span": "2024.07~2026.06",
+      "monthCount": 4,
+      "articleCount": 7,
       "summary": "",
       "headlines": [
         {
@@ -623,12 +670,75 @@
           "source": "안전저널",
           "publishedAt": "2024-07-25T07:00:00.000Z",
           "kind": "news"
+        }
+      ],
+      "whyItMatters": ""
+    },
+    {
+      "title": "서울지하철 임단협 타결로 파업 철회…'출근길 대란' 피했다(종합3보)",
+      "span": "2024.12~2026.11",
+      "monthCount": 3,
+      "articleCount": 31,
+      "summary": "",
+      "headlines": [
+        {
+          "title": "서울지하철 임단협 타결로 파업 철회…'출근길 대란' 피했다(종합3보)",
+          "source": "2026.11"
         },
         {
-          "title": "중대재해처벌법 마중물 된 고 김용균씨 사건, 원청 무죄 확정",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUnlaMlZtcHVWcGd0Q0tWS1ZXX1NPTjU5cTU3SU53TmVETjl6WEpyTVBQNEEzVlZYVGd1YjQ0ekdmcWc3emZPbzBJa2x2djROWmtvSG84WFRPMm5CZldPT0tyaTNFaEVzcUFrRUNibWNLZWVVT0paekFQc3daMjJ4c3dyclZLQUNPcE1vZTVIQTRNTVhnRVpFVlZ0RDJMTTJ4N1ZSaVIzMURVcW5hVHlid295WUxNRkp5d3l5cmctRQ?oc=5",
-          "source": "한겨레21",
-          "publishedAt": "2023-12-08T08:00:00.000Z",
+          "title": "서울 지하철 노사협상 타결… 총파업 철회",
+          "source": "2026.11"
+        },
+        {
+          "title": "삼성전자 노사협상 파업 직전 극적 타결…“총파업 유보”",
+          "source": "2026.05"
+        },
+        {
+          "title": "삼성전자 노사 협상 재개‥노동장관 직접 중재",
+          "source": "2026.05"
+        }
+      ],
+      "articles": [
+        {
+          "title": "서울 지하철 1~8호선 파업 새벽에 극적 타결, 출근길 정상 운행된 이유는? 🚇",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9VZUE4cWFPNW81anZuUEtzaHNuRXEwSzU2aVZScGczekNOY1B1eTE5d2VVc1FkbkprMnVhUVZIek9iRWlyODNJdXViUWtIYWM5VUNz?oc=5",
+          "source": "뉴닉",
+          "publishedAt": "2026-11-25T03:21:08.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "서울지하철 노사 협상 극적 타결...총파업 철회",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBMeC1XWUlTR01HX1NWZmloZlkyNzRyaHdrM1E2UUcwYTYxUjlaclhtcGk0SGVJdEFqejJGMzhkVU9vSGs3c0V4QTdxd18tVWQ3UnBPbWU1Y1dIWDQyeFpqbHhCMHJKT0tHOVFYR3RrWQ?oc=5",
+          "source": "YTN",
+          "publishedAt": "2026-11-24T23:03:00.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "삼성전자 파업 직전 노사 협상 극적 타결…노조 “총파업 유보”",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Gd3hENUJTTFQtSWNfdWpCZFR5NVkzY0tKbjdERlh6UGtzbmMtOUJXeWdKY1pYaVB0SE0ySE8zejRXSEdKVHNjT2RmZGZhaHhrTVdPRzQ0U01rM28?oc=5",
+          "source": "강원일보",
+          "publishedAt": "2026-05-21T07:00:00.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "삼성전자 노사 협상 결과 발표...노동부 장관 브리핑",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1GSVFXUG11c1Zudy1XYzJQTzFmVWMwNGE2dnZWZ0FabEVwc0w1a1RjamVKUkNUQmQ0SDcteVp5OGRiTFRTYVVXSWYxcFFDb3NGaFQ5ZkJqR2F5cUtOM2c?oc=5",
+          "source": "YTN",
+          "publishedAt": "2026-05-20T07:00:00.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "삼성전자 노사협상 최종 결렬…21일 총파업 돌입",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeWhUMUdHblZhSVVNb1R4YktOYU1jY1ZaWnZPT3lBaEFmd1k5Nm11alI4cG9oZ0pOYWZvZU9iMXNRc2pZSVBDWGszVlc5dDJMMEplSUpCdDVfOV9zMWJFSTRodm81bjNTT0YxeTdzeFdaM0lwY3ZRZnhVcGlESGc3TGtxVQ?oc=5",
+          "source": "인베스트조선",
+          "publishedAt": "2026-05-20T07:00:00.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "삼성전자 노사 잠정합의, 노조 21일 파업 유보",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SMDE5RlVSSjBoOXZsa1pjNTJIS3hBdFdtNlRKRjZzQVRCUTU2TWFJdTlzTlVtM0Y0MEFPLUZqMlRPNWMxa0JLT1BuV1YtMUU5djVNQk5oQVZkZmtDMS1GY1hTZ0R4TXg2ZEtzN241eUk?oc=5",
+          "source": "매일노동뉴스",
+          "publishedAt": "2026-05-21T07:00:00.000Z",
           "kind": "news"
         }
       ],
@@ -638,7 +748,7 @@
       "title": "학교 비정규직 총파업…급식·돌봄 차질",
       "span": "2025.10~2026.11",
       "monthCount": 3,
-      "articleCount": 37,
+      "articleCount": 25,
       "summary": "",
       "headlines": [
         {
@@ -685,76 +795,6 @@
           "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mTWl6ck1sNFd6aHhtdzJoMVVudEZJbGtXM2s3OHF5bVhJV1JBdFItQllmOFpaSUxnXzE3ODNUbVctb1U1WGV0SFVZYmdDVnBnZDd4eGNuM0RubWPSAWBBVV95cUxOdzdTRnFkdThxdjlNU2E5cDFzSmcybG5yUkpmUXY3QmE0eVJtdkxBSW5Ya0xJdTA1MjFNNERvLTg5c29XSmp5bWUtSjc5aHNxanFzS2V6Mmc5OEZfbmQ4d18?oc=5",
           "source": "연합뉴스",
           "publishedAt": "2025-10-28T07:00:00.000Z",
-          "kind": "news"
-        }
-      ],
-      "whyItMatters": ""
-    },
-    {
-      "title": "부산 시내버스 노사 협상 결렬…28일 첫차부터 파업",
-      "span": "2024.03~2026.10",
-      "monthCount": 3,
-      "articleCount": 24,
-      "summary": "",
-      "headlines": [
-        {
-          "title": "경기 버스노사 오늘 최종 조정회의…결렬 시 내일 첫차부터 파업",
-          "source": "2026.10"
-        },
-        {
-          "title": "부산교통공사 노사 단체교섭 결렬…내일 첫차부터 파업",
-          "source": "2026.10"
-        },
-        {
-          "title": "경기 버스 노사 임단협 극적 타결…첫차부터 정상 운행",
-          "source": "2026.10"
-        },
-        {
-          "title": "부산 시내버스 노사 협상 결렬…28일 첫차부터 파업",
-          "source": "2025.05"
-        }
-      ],
-      "articles": [
-        {
-          "title": "경기 버스노사 오늘 최종 조정회의…결렬 시 내일 첫차부터 파업",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tVmQ1dmVCNTVVVGVSOWtJLVJCN1psYkN2LTlRSU9kRnp1bzZqNzdadjhjcl9JR0dxaEh1MWsxNXl2RzV5S0xIVDlwdUlGVlh5Z3JCeWU4OHRnZjjSAWBBVV95cUxPNFZTaDlkXzVNNmtkdGl3OXNCOGkyeDdtTVN4WDFrcWpJazJSVG9adUpad3Excmh6bkZhRURIOVVQc0VuSmk2bWhmUkVmUU5MSlVOUk12X0RmaFBqYkdjb2k?oc=5",
-          "source": "연합뉴스",
-          "publishedAt": "2026-10-29T07:00:00.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "부산교통공사 노사 단체교섭 결렬…노조 파업 선언",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBFbVlid200dEp0akR4UFlEVHFwRjR3ZVZMUnJGZmEtS0N2TVRpUU83cFJhOVNTdWVTdzYtSUlNREoyMXMtd2Y1eWdZcVZPTzNtZ19rWGFBa1dxR3BFLWlpMWxhVFdyZE0?oc=5",
-          "source": "연합뉴스TV",
-          "publishedAt": "2026-10-22T07:00:00.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "경기 버스 노사 임단협 극적 타결…첫차부터 정상 운행",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1pQ05OQ1cxc3hiMEM5YkJCNjU2YUcxLW50TDdURmd1YWE0ZHBwLUVRT19BT3ZqRllaRlhmcVpqY0xzUG85MTN5NE5oelRrUWRDaFJvVEZSYmo3ZWNvVzg0SmlLdjZSZw?oc=5",
-          "source": "KBS 뉴스",
-          "publishedAt": "2026-10-30T07:00:00.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "부산 시내버스 노사 협상 결렬…28일 첫차부터 파업",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ISHIxYWEyZWRackpxVExFYUdwNnJfYVVPdnRwQ185Vkl5dzAyR3hKY2F2OVlUbmlZZl9zdU1vMWVyWlBOVEpMRm1KajI1R01ETFZoLVo2X245bGEzZE1J?oc=5",
-          "source": "뉴스1",
-          "publishedAt": "2025-05-28T07:00:00.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "부산·창원 시내버스 28일 첫차부터 운행 중단…출근시간 교통대란 빚어질 듯",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQjhGdE93NEg2bXZJcWhXX0FHS0MyOWt0SVlTb3cxZmItQmFxVG1RTTM2NmZlQUJSSHFNQVpSS1lxT2pfbFh6V3kzQ2hhdkFUN3lxSEl5X2pEakM5U240MmlqclVpVTAyTWJnYXBORVV2S3RPMnlZOWZJUGlNZkVqV2w0c3F5bmltSjU1WURsWEx4UQ?oc=5",
-          "source": "조선일보",
-          "publishedAt": "2025-05-28T07:00:00.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "부산 시내버스 노사협상 타결…임금 10.48% 인상(종합)",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lNmFWb3VsZTIyQjhBbGRaUEo4czN5cUtWbE1QZmNTblNlZlBGLXlZVkVLQ05JNVhSTWhZVndtcEMweUY0VElybUp5VUN0d0M0NDB4ZUxNNjJNU2PSAWBBVV95cUxQQnhRSHAycTdWT1gwR2F5X1h5ak1VQmJtLVVPMGRVeEJ2N3NZY0U4bk1zQ3V4SGYwSEdSWWFjQ0VMU0NYMXQ3QkdHQndpQnM3RWVrc1Iwb1dDR0dCZGdMakg?oc=5",
-          "source": "연합뉴스",
-          "publishedAt": "2025-05-28T07:00:00.000Z",
           "kind": "news"
         }
       ],
@@ -867,51 +907,6 @@
         }
       ],
       "whyItMatters": ""
-    },
-    {
-      "title": "[다시 “이대로 살 수는 없다”] 한화오션 하청노동자 조선소 내 농성 돌입",
-      "span": "2024.11~2025.10",
-      "monthCount": 3,
-      "articleCount": 9,
-      "summary": "",
-      "headlines": [
-        {
-          "title": "한화오션 거제사업장서 하청노동자 사망",
-          "source": "2025.10"
-        },
-        {
-          "title": "한화오션 하청 노동자들, 본사 앞 농성 돌입",
-          "source": "2025.01"
-        },
-        {
-          "title": "[다시 “이대로 살 수는 없다”] 한화오션 하청노동자 조선소 내 농성 돌입",
-          "source": "2024.11"
-        }
-      ],
-      "articles": [
-        {
-          "title": "한화오션 거제사업장서 하청노동자 사망",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04azJzczJTQTNfVzY5akx6MWY1U1IxNndRbVhqUkRHYjFtWUhGR0xBbHN1MEtLQWxXc2cwa2swazkxeW91cWxmU3hQaVhqQmtWdDZqVUhGdTlhRzZkRWtXOHQxT0QwV0ljaXFOdVNGUkc?oc=5",
-          "source": "매일노동뉴스",
-          "publishedAt": "2025-10-17T07:00:00.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "한화오션 하청노동자 농성에 원청은 ‘뒷짐’만",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE10T0hzNFlhYVJDSnd0YUFSaHdrVkNrdlFidU9uRW1NV0Y3WjFiUjFFMHdJU0o0bVNXZ0xWMXJhU0VMeGhwdVpCbENPWGZqLVQ2R0sybnlOcVN6blY3UW9Dbm1fWlZuaG5pMXBseDF2cGQ?oc=5",
-          "source": "매일노동뉴스",
-          "publishedAt": "2025-01-12T08:00:00.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "하청 노동자들 농성에, 한화오션 원청 노동자들 “하퀴벌레 치우자” 혐오 글",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56OWJGMDVRRkFKUUtucDJ4WVVpcExnVTJySzlJaGNDY3lRSDZ0ZnpJam1pRmxxNkdKMU96VzQxNWJYRFNXcVREUjcxTVVxS1NxeHJmdE9FYlN0UdIBX0FVX3lxTFBZZXJKSmM3N0ZsVVJMejJ0WFgxLUxYVDBfcjRGQ2hGWHl2OXpRUVgwTTJwVl8xZHNNR2lsdGZUdGZ2RUxQYlpEdWttR1p5NUYxODAzX2JFdFFCelhnS1Rv?oc=5",
-          "source": "경향신문",
-          "publishedAt": "2024-11-20T08:00:00.000Z",
-          "kind": "news"
-        }
-      ],
-      "whyItMatters": ""
     }
   ],
   "timeline": [
@@ -944,8 +939,8 @@
       "event": "내년 최저임금 2.9% 오른 시간당 1만320원…17년만 합의로 결정(종합2보)"
     },
     {
-      "date": "2025.09",
-      "event": "성북구, 2026년 생활임금 시급 1만2,121원 확정"
+      "date": "2025.10",
+      "event": "정규직-비정규직 임금 격차 181만원…역대 최대 폭"
     },
     {
       "date": "2026.01",
@@ -961,7 +956,7 @@
     },
     {
       "date": "2026.11",
-      "event": "학교 비정규직 총파업…급식·돌봄 차질"
+      "event": "철도노조 준법투쟁 후 첫 주말…\"광역전철 105대 20분 이상 지연\""
     }
   ],
   "outlook": ""

@@ -4,17 +4,16 @@
   "category": "society",
   "categoryLabel": "사회",
   "range": {
-    "from": "2023-12",
-    "to": "2026-11"
+    "from": "2024-01",
+    "to": "2026-12"
   },
   "coverage": {
-    "monthsAvailable": 36,
+    "monthsAvailable": 35,
     "monthsTotal": 36
   },
-  "updatedAt": "2026-11-29T21:12:43.312Z",
+  "updatedAt": "2026-11-30T21:12:29.376Z",
   "trends": {
     "months": [
-      "2023-12",
       "2024-01",
       "2024-02",
       "2024-03",
@@ -57,7 +56,6 @@
         "word": "AI",
         "values": [
           0,
-          0,
           2.7,
           0,
           0,
@@ -91,13 +89,12 @@
           7.3,
           0,
           4.2,
-          3.7
+          5
         ]
       },
       {
         "word": "사망",
         "values": [
-          1.9,
           3.8,
           3.1,
           0,
@@ -132,13 +129,12 @@
           2.7,
           2.4,
           7.7,
-          3.4
+          2
         ]
       },
       {
         "word": "배상",
         "values": [
-          3.7,
           2.3,
           0,
           0,
@@ -173,13 +169,12 @@
           0,
           10.6,
           0,
-          0
+          1.7
         ]
       },
       {
         "word": "정부",
         "values": [
-          0,
           0,
           1.9,
           0,
@@ -218,9 +213,48 @@
         ]
       },
       {
+        "word": "아파트",
+        "values": [
+          9.8,
+          1.9,
+          5.6,
+          0,
+          0,
+          0,
+          1.6,
+          0,
+          2,
+          0,
+          0,
+          3.2,
+          0,
+          0,
+          0,
+          2.6,
+          0,
+          0,
+          5.8,
+          0,
+          0,
+          0,
+          7.9,
+          2.1,
+          0,
+          1.4,
+          0,
+          0,
+          0,
+          0,
+          2.2,
+          2,
+          1.8,
+          0,
+          1.7
+        ]
+      },
+      {
         "word": "저출산",
         "values": [
-          3.7,
           5.3,
           2.3,
           0,
@@ -259,50 +293,8 @@
         ]
       },
       {
-        "word": "아파트",
-        "values": [
-          0,
-          9.8,
-          1.9,
-          5.6,
-          0,
-          0,
-          0,
-          1.6,
-          0,
-          2,
-          0,
-          0,
-          3.2,
-          0,
-          0,
-          0,
-          2.6,
-          0,
-          0,
-          5.8,
-          0,
-          0,
-          0,
-          7.9,
-          2.1,
-          0,
-          1.4,
-          0,
-          0,
-          0,
-          0,
-          2.2,
-          2,
-          1.8,
-          0,
-          3
-        ]
-      },
-      {
         "word": "원인",
         "values": [
-          0,
           0,
           0,
           5.6,
@@ -341,90 +333,85 @@
         ]
       },
       {
-        "word": "인정",
+        "word": "대응",
         "values": [
-          1.9,
-          0,
-          2.3,
           0,
           0,
           0,
-          5.4,
           0,
           0,
+          0,
+          2.8,
+          2.2,
           2,
-          1.7,
+          5.1,
           0,
-          0,
-          1.7,
-          0,
-          0,
-          2.1,
-          0,
-          0,
-          0,
-          3.1,
-          0,
-          2,
-          0,
-          4.2,
+          3.2,
           2.2,
           0,
-          3.5,
+          0,
+          1.5,
+          2.9,
+          0,
+          5.8,
+          0,
+          0,
+          3.9,
+          0,
+          0,
+          0,
+          1.4,
+          0,
           0,
           2.4,
           0,
+          0,
           2.7,
           0,
-          5.3,
-          0,
-          0
+          1.8,
+          1.3
         ]
       }
     ],
     "rising": [
       {
-        "word": "취소",
-        "change": 600
-      },
-      {
         "word": "배상",
-        "change": 183
+        "change": 275
       },
       {
         "word": "판결문",
-        "change": 269
+        "change": 323
+      },
+      {
+        "word": "취소",
+        "change": 403
       },
       {
         "word": "AI",
-        "change": 51
+        "change": 56
       },
       {
         "word": "사망",
-        "change": 58
-      },
-      {
-        "word": "위법",
-        "change": 142
+        "change": 59
       }
     ],
     "falling": [
       {
         "word": "저출산",
-        "change": -64
+        "change": -72
       },
       {
         "word": "아파트",
-        "change": -40
+        "change": -57
       }
     ]
   },
   "stats": {
-    "articles": 5899
+    "articles": 5740
   },
   "ai": false,
   "headline": "최근 3년 사회: 「트럼프 '10% 글로벌 관세'도 위법 판결」",
-  "overview": "2023.12부터 2026.11까지 36개월치 사회 기사 5,899건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「트럼프 '10% 글로벌 관세'도 위법 판결」(3개월), 「영등포소방서, 겨울철 난방기구 화재 예방수칙 홍보」(3개월), 「대법원, ‘가습기 살균제’ 국가배상 책임 첫 인정 판결 확정」(3개월)입니다. 기간 후반으로 갈수록 취소, 배상, 판결문, AI 언급은 늘고, 저출산, 아파트 언급은 줄었습니다.",
+  "overview": "2024.01부터 2026.12까지 35개월치 사회 기사 5,740건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「트럼프 '10% 글로벌 관세'도 위법 판결」(3개월), 「영등포소방서, 겨울철 난방기구 화재 예방수칙 홍보」(3개월), 「뉴진스, 어도어에 완패…법원, 전속계약 ’유효’ 판결」(2개월)입니다. 기간 후반으로 갈수록 배상, 판결문, 취소, AI 언급은 늘고, 저출산, 아파트 언급은 줄었습니다.",
   "keyPoints": [],
   "issues": [
     {
@@ -529,51 +516,6 @@
       "whyItMatters": ""
     },
     {
-      "title": "대법원, ‘가습기 살균제’ 국가배상 책임 첫 인정 판결 확정",
-      "span": "2023.12~2024.06",
-      "monthCount": 3,
-      "articleCount": 8,
-      "summary": "",
-      "headlines": [
-        {
-          "title": "대법원, ‘가습기 살균제’ 국가배상 책임 첫 인정 판결 확정",
-          "source": "2024.06"
-        },
-        {
-          "title": "법원, 가습기살균제 피해 국가배상 책임 첫 인정",
-          "source": "2024.02"
-        },
-        {
-          "title": "법원, 옥시 가습기살균제 '천식 악화' 환자 첫 배상 판결",
-          "source": "2023.12"
-        }
-      ],
-      "articles": [
-        {
-          "title": "가습기살균제 사태 국가 배상책임 인정 판결 최종확정",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBDSWl2TGVQYmpGODQtTFhJNTZQOTJTa0lsU3dteU1qRjgtNlNJSm83WkpZQkFlRklvWGZzWUY0RjBsaS1NT0hIRzFrdkZSZHV4WnhSS2JEMnNxYzTSAWBBVV95cUxQSjFnaXRGRW9Jd1JaMkg5MERBeHdlUWEwSXVKNW0tWHE2MzVDSlBWMTZkc2VPRXFpb1BsR2E1czNTTkxyaHE3R1M5bktqelBEenVFMTBwWWRTazltcDJFcXU?oc=5",
-          "source": "연합뉴스",
-          "publishedAt": "2024-06-28T07:00:00.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "법원, 가습기살균제 피해 국가배상 책임 첫 인정",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZNzJaSzRKdVNkNUQ1b1pwR19yclVoTFFYQ2R3Q3JNcVo1YjFmX21lcXZRbENkUWRqemJqbThsMTlZMTkzVzd1UmJ2eFNFTF91UTNreXVPdENnZ3hjcFl4czhjT2t3QUpVcHhwQVlB0gFyQVVfeXFMTUdqZTZPVHhyTjFRckRQNWw4V1pISkFvNlpqSUdlUGJOR1ZtdG1UVk1aZG9VRU1Lbm8zMUg3U1RGSjd0VmFyVE81cml2TFdDVS1lU3lJUFV2Yy15SnJQNGVWWWxMSGF3NEw1OFpPbUFZblN3?oc=5",
-          "source": "법률신문",
-          "publishedAt": "2024-02-06T08:00:00.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "법원, 옥시 가습기살균제 '천식 악화' 환자 첫 배상 판결",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9iaHctd3lEWFJpcVZXSGJMclB4NG5ZWEhNSm1IcF9lcFFYS3JYR2V0WXgxS3ZrbUhXTTk0T3EwU252bmtkd2xwSWJoaV82eXkyd0dkSlBSeVVtbzJIZ3hZN0VJSDNLUm5JaEE?oc=5",
-          "source": "SBS 뉴스",
-          "publishedAt": "2023-12-13T08:00:00.000Z",
-          "kind": "news"
-        }
-      ],
-      "whyItMatters": ""
-    },
-    {
       "title": "뉴진스, 어도어에 완패…법원, 전속계약 ’유효’ 판결",
       "span": "2025.10~2025.11",
       "monthCount": 2,
@@ -642,6 +584,40 @@
       "whyItMatters": ""
     },
     {
+      "title": "대법원, ‘가습기 살균제’ 국가배상 책임 첫 인정 판결 확정",
+      "span": "2024.02~2024.06",
+      "monthCount": 2,
+      "articleCount": 6,
+      "summary": "",
+      "headlines": [
+        {
+          "title": "대법원, ‘가습기 살균제’ 국가배상 책임 첫 인정 판결 확정",
+          "source": "2024.06"
+        },
+        {
+          "title": "법원, 가습기살균제 피해 국가배상 책임 첫 인정",
+          "source": "2024.02"
+        }
+      ],
+      "articles": [
+        {
+          "title": "가습기살균제 사태 국가 배상책임 인정 판결 최종확정",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBDSWl2TGVQYmpGODQtTFhJNTZQOTJTa0lsU3dteU1qRjgtNlNJSm83WkpZQkFlRklvWGZzWUY0RjBsaS1NT0hIRzFrdkZSZHV4WnhSS2JEMnNxYzTSAWBBVV95cUxQSjFnaXRGRW9Jd1JaMkg5MERBeHdlUWEwSXVKNW0tWHE2MzVDSlBWMTZkc2VPRXFpb1BsR2E1czNTTkxyaHE3R1M5bktqelBEenVFMTBwWWRTazltcDJFcXU?oc=5",
+          "source": "연합뉴스",
+          "publishedAt": "2024-06-28T07:00:00.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "법원, 가습기살균제 피해 국가배상 책임 첫 인정",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZNzJaSzRKdVNkNUQ1b1pwR19yclVoTFFYQ2R3Q3JNcVo1YjFmX21lcXZRbENkUWRqemJqbThsMTlZMTkzVzd1UmJ2eFNFTF91UTNreXVPdENnZ3hjcFl4czhjT2t3QUpVcHhwQVlB0gFyQVVfeXFMTUdqZTZPVHhyTjFRckRQNWw4V1pISkFvNlpqSUdlUGJOR1ZtdG1UVk1aZG9VRU1Lbm8zMUg3U1RGSjd0VmFyVE81cml2TFdDVS1lU3lJUFV2Yy15SnJQNGVWWWxMSGF3NEw1OFpPbUFZblN3?oc=5",
+          "source": "법률신문",
+          "publishedAt": "2024-02-06T08:00:00.000Z",
+          "kind": "news"
+        }
+      ],
+      "whyItMatters": ""
+    },
+    {
       "title": "법원 “삼성 ’급식 몰아주기’ 2천억원대 공정위 과징금 취소“",
       "span": "2024.02~2026.04",
       "monthCount": 2,
@@ -670,40 +646,6 @@
           "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8yWWh0bzFDbUVhZS0yal93M1FZVHY0QUV0S2picmtyWXRtYVNWUVhWR2o1UWo4LTdIcjlmR183bVA3dElLdVZuYlNhNnhHM2VVRWU4VExiejB1T0N6WkVYTFhEYlpRaWc1eWszdTZvRFJsYU1nNnhCM3R3?oc=5",
           "source": "로이슈",
           "publishedAt": "2024-02-02T08:00:00.000Z",
-          "kind": "news"
-        }
-      ],
-      "whyItMatters": ""
-    },
-    {
-      "title": "상주 고속도로서 '눈길 미끄럼 추정' 32중 추돌 사고(종합)",
-      "span": "2023.12~2025.01",
-      "monthCount": 2,
-      "articleCount": 3,
-      "summary": "",
-      "headlines": [
-        {
-          "title": "상주 고속도로서 '눈길 미끄럼 추정' 32중 추돌 사고(종합)",
-          "source": "2025.01"
-        },
-        {
-          "title": "상주영천고속도로서 추돌사고…3명 사상",
-          "source": "2023.12"
-        }
-      ],
-      "articles": [
-        {
-          "title": "상주 고속도로서 '눈길 미끄럼 추정' 32중 추돌 사고(종합)",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yVmVDcmNXeFZiM2dVWTNRSndtZWxUTjVLRnd4TDQxeDNqR09LbU1xSmUyaE94Sm5BdkNNblRDOEk4X3hUeUJfZ25hLWpkU0lIaGNvVUJPSDhEdUpIeVZz?oc=5",
-          "source": "뉴스1",
-          "publishedAt": "2025-01-27T08:00:00.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "상주영천고속도로서 추돌사고…3명 사상",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83U2VVMDEtQUFfWG12OVBIa1JuTWsxT2FwaWpseUxxdUlZQ0ZrbVVMTUQtejJ0d04xcVBNcTV2SVNCOXBQSDMta0UwZnNGR2FWSS1rZFc4ZXp3bjDSAWBBVV95cUxOZzJwdUNzS1Ytc3B2Tld6NW40ZUV5Z3JZR056ZFRrNklULTgyVjB3ZU9ucDhYdThJYjgyNi16eUdxdnJuV2VoYkp2ZngtRnVqSVpScnZvLXJ5RWRDSHVQQVU?oc=5",
-          "source": "연합뉴스",
-          "publishedAt": "2023-12-29T08:00:00.000Z",
           "kind": "news"
         }
       ],
@@ -742,6 +684,40 @@
         }
       ],
       "whyItMatters": ""
+    },
+    {
+      "title": "회복 탄력성, 현대 교육의 새로운 패러다임",
+      "span": "2024.10~2024.11",
+      "monthCount": 2,
+      "articleCount": 2,
+      "summary": "",
+      "headlines": [
+        {
+          "title": "회복 탄력성, 현대 교육의 새로운 패러다임",
+          "source": "2024.11"
+        },
+        {
+          "title": "핀란드 교육의 새로운 패러다임, 교사의 역할 변화",
+          "source": "2024.10"
+        }
+      ],
+      "articles": [
+        {
+          "title": "회복 탄력성, 현대 교육의 새로운 패러다임",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5aRUpVUVpaaUZpRE1qclpXZzRmRjg2ODdmVTFiaDhTQWQxd1RxOElyNUlWZS12T0NRbWVvQk9TZ05nSWQ4VG9tMDV5cmVuM0dWQUFiaUZ4V3ZSUGlDU3FWZGVfVW9hVjQ?oc=5",
+          "source": "교육플러스",
+          "publishedAt": "2024-11-29T08:00:00.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "핀란드 교육의 새로운 패러다임, 교사의 역할 변화",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1QaVU3QnZmUnNXU1ppcmNJeGpQTzJYbmhNYVRZaTR6OU9pQmtWNHNGc0piZVoxeUxRX1FSNmUzSE1BeG9ncldWNVRCZFh2dC0xQWZFZDF4N2hLYW8zUWNIUFRrV3MtWFU?oc=5",
+          "source": "교육플러스",
+          "publishedAt": "2024-10-31T07:00:00.000Z",
+          "kind": "news"
+        }
+      ],
+      "whyItMatters": ""
     }
   ],
   "timeline": [
@@ -750,20 +726,20 @@
       "event": "법원, 가습기살균제 피해 국가배상 책임 첫 인정"
     },
     {
-      "date": "2024.04",
-      "event": "고령화 먼저 온 日 “도쿄 집값 840조 날아간다”…한국도 위기?"
-    },
-    {
       "date": "2024.06",
       "event": "대법원, ‘가습기 살균제’ 국가배상 책임 첫 인정 판결 확정"
     },
     {
-      "date": "2024.09",
-      "event": "국과수 “인천 전기차 화재, 외부 충격으로 차량 배터리셀 손상 가능성”"
+      "date": "2024.07",
+      "event": "다중 운집 인파 사고 '사회재난' 포함…\"재난관리 사각지대 해소\""
     },
     {
       "date": "2024.12",
       "event": "영등포소방서, 겨울철 난방기구 화재 예방수칙 홍보"
+    },
+    {
+      "date": "2025.01",
+      "event": "복지포인트도 소득세법상 근로소득이다"
     },
     {
       "date": "2025.05",
@@ -790,8 +766,8 @@
       "event": "법원 \"최태원, 노소영에 재산 분할 9440억 원 지급\""
     },
     {
-      "date": "2026.09",
-      "event": "법원 “연락사무소 폭파한 북한, 한국에 446억 배상하라”"
+      "date": "2026.11",
+      "event": "경찰 \"세종시 중학교서 흉기 피습 심정지 교직원, 의식 회복\""
     }
   ],
   "outlook": ""

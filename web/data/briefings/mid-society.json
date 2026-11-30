@@ -4,17 +4,16 @@
   "category": "society",
   "categoryLabel": "사회",
   "range": {
-    "from": "2026-06",
-    "to": "2026-11"
+    "from": "2026-07",
+    "to": "2026-12"
   },
   "coverage": {
-    "monthsAvailable": 6,
+    "monthsAvailable": 5,
     "monthsTotal": 6
   },
-  "updatedAt": "2026-11-29T21:12:43.246Z",
+  "updatedAt": "2026-11-30T21:12:29.305Z",
   "trends": {
     "months": [
-      "2026-06",
       "2026-07",
       "2026-08",
       "2026-09",
@@ -24,118 +23,110 @@
     "unit": "기사 100건당 언급",
     "series": [
       {
-        "word": "사망",
-        "values": [
-          4.3,
-          2.7,
-          2.7,
-          2.4,
-          7.7,
-          3.4
-        ]
-      },
-      {
         "word": "AI",
         "values": [
-          2.9,
           1.6,
           7.3,
           0,
           4.2,
-          3.7
+          5
+        ]
+      },
+      {
+        "word": "사망",
+        "values": [
+          2.7,
+          2.7,
+          2.4,
+          7.7,
+          2
         ]
       },
       {
         "word": "배상",
         "values": [
-          2.4,
           2.7,
           0,
           10.6,
           0,
-          0
+          1.7
         ]
       },
       {
         "word": "수사",
         "values": [
-          2.9,
           3.3,
           2,
           2.4,
           2.4,
-          1.7
+          2.7
         ]
       },
       {
-        "word": "판결문",
+        "word": "최태원",
         "values": [
-          6.3,
+          8.2,
           0,
           0,
-          4.7,
           0,
           0
         ]
       },
       {
-        "word": "취소",
+        "word": "의혹",
         "values": [
-          4.3,
-          2.2,
           0,
+          2,
+          3.5,
           0,
-          0,
-          3.7
+          2.7
         ]
       },
       {
-        "word": "부상",
+        "word": "없어",
         "values": [
-          2.4,
+          1.6,
+          1.3,
+          1.8,
+          1.8,
+          1.7
+        ]
+      },
+      {
+        "word": "인정",
+        "values": [
           2.7,
           0,
+          5.3,
           0,
-          3,
-          2
-        ]
-      },
-      {
-        "word": "아파트",
-        "values": [
-          0,
-          2.2,
-          2,
-          1.8,
-          0,
-          3
+          0
         ]
       }
     ],
     "rising": [
       {
-        "word": "탄핵",
-        "change": null
-      },
-      {
         "word": "한덕수",
         "change": null
       },
       {
-        "word": "대치동",
+        "word": "탄핵",
         "change": null
       },
       {
-        "word": "사망",
-        "change": 57
+        "word": "조희대",
+        "change": null
       },
       {
         "word": "AI",
-        "change": 73
+        "change": 204
       },
       {
-        "word": "소송",
-        "change": 54
+        "word": "의혹",
+        "change": null
+      },
+      {
+        "word": "교직원",
+        "change": null
       }
     ],
     "falling": [
@@ -148,21 +139,21 @@
         "change": -100
       },
       {
-        "word": "판결문",
+        "word": "지급",
         "change": -100
       },
       {
-        "word": "배상",
+        "word": "인천",
         "change": -100
       }
     ]
   },
   "stats": {
-    "articles": 1174
+    "articles": 969
   },
   "ai": false,
   "headline": "최근 6개월 사회: 「법원 \"최태원, 노소영에 재산 분할 9440억 원 지급\"」",
-  "overview": "2026.06부터 2026.11까지 6개월치 사회 기사 1,174건을 월별로 묶어 이었습니다. 기간 후반으로 갈수록 탄핵, 한덕수, 대치동, 사망 언급은 늘고, 최태원, 노소영, 판결문 언급은 줄었습니다.",
+  "overview": "2026.07부터 2026.12까지 5개월치 사회 기사 969건을 월별로 묶어 이었습니다. 기간 후반으로 갈수록 한덕수, 탄핵, 조희대, AI 언급은 늘고, 최태원, 노소영, 지급 언급은 줄었습니다.",
   "keyPoints": [],
   "issues": [
     {
@@ -200,57 +191,23 @@
       "whyItMatters": ""
     },
     {
-      "title": "법원, 정유미 검사장 ’강등’ 인사처분 취소 판결",
-      "span": "2026.06",
-      "monthCount": 1,
-      "articleCount": 9,
-      "summary": "",
-      "headlines": [
-        {
-          "title": "법원, 정유미 검사장 ’강등’ 인사처분 취소 판결",
-          "source": "2026.06"
-        },
-        {
-          "title": "법무부, ‘대장동 항소 포기 비판’ 정유미 검사 인사 취소 판결에 항소",
-          "source": "2026.06"
-        }
-      ],
-      "articles": [
-        {
-          "title": "법원, 정유미 검사 ‘강등’ 인사처분 취소 판결…“자발적 사직 유도로 보여”",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQY19vRjFnOG83UUs1cUxoa08yZ2c3WjJ5NjBJZWlNM3pLQnhOUEFsR09Ndk5RYmxtQTVHWHFZS1VGU3p6R2plOEpGOXpJUDd5V0Z5NzlyT253QdIBX0FVX3lxTE9nd0tTa0VJeEFVZDZwOGl4NUJ0TU13MktYNWkzUThKRmlIOElmVWRoM0NHem9hdTZ2b2RVdks2aG1qUUdkaUJyb2xzNjJON1pBeWtOYVltN3ljT1VtNzJ3?oc=5",
-          "source": "경향신문",
-          "publishedAt": "2026-06-11T07:00:00.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "법무부, 정유미 검사장 강등 취소 1심 판결에 항소",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Ya18wd2pQemhvMF9HR1VWWVVUTjF2bUtrbmhOd0UxQl9hZmtXcW1NNlR5SVdjXzU1ME12QnFUOXZJUW03TEFvanBFY24zR3JLaGtzZEFJczNYWXJOdkZHV25CbTd4MGVlSzR4WEVR0gFyQVVfeXFMTkVMSFVCY1RoRGl2STlqUFZEZEVWR2MwT3VQRWo0LTJKSFRwaXU2aWQ2cmMzTmlLZnlkN3pfVXVVMjI0eGkxejJQbm1POVJtX0ZlOHJuYk5wUzNXUk56SDJyZW41VlJwZ2R3VDBmZ25rM1dR?oc=5",
-          "source": "법률신문",
-          "publishedAt": "2026-06-16T07:00:00.000Z",
-          "kind": "news"
-        }
-      ],
-      "whyItMatters": ""
-    },
-    {
-      "title": "與 \"한덕수 판결, 내용 아닌 절차가 조희대 탄핵 사유\"",
+      "title": "경찰 \"세종시 중학교서 흉기 피습 심정지 교직원, 의식 회복\"",
       "span": "2026.11",
       "monthCount": 1,
-      "articleCount": 7,
+      "articleCount": 8,
       "summary": "",
       "headlines": [
         {
-          "title": "與 \"한덕수 판결, 내용 아닌 절차가 조희대 탄핵 사유\"",
+          "title": "경찰 \"세종시 중학교서 흉기 피습 심정지 교직원, 의식 회복\"",
           "source": "2026.11"
         }
       ],
       "articles": [
         {
-          "title": "민주 “조희대 탄핵 사유, 판결 내용 아닌 절차 위반 문제”",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5qZ1dOSThrdlQwZFpJVTN1VzROV2ZqZno3dXRrSXUtQnV4eDRidjNTRHpRX0Q4S091QUNpQW13R0lLbHREWGdXc1NBOGR4NElma3c0ZlFmWEM5TkRPaG91RDFNTjFXM3VsSnc?oc=5",
-          "source": "한겨레",
-          "publishedAt": "2026-11-22T23:57:00.000Z",
+          "title": "경찰 \"세종시 중학교서 흉기 피습 심정지 교직원, 의식 회복\"",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tZlQxNzIzb2QyXzRVWXFzbjJYYUlpVWdHWkxmWXZYWUZQWXJtUlUtMU80SWlXZm9iVlZaT3NVa1oxYjVpQ1ZNUUxDd0tYbTFMNGhQZm9XcW5UeDTSAWBBVV95cUxQRzRFZ2xIZUtEa2JmMVc0VlFZa0hCUllXS184SHNVWS14WHYxSzNxRnFBT193LVppMndUakxLYzV2bzZfdmp0TnZNb0ljbXVhYWFyVlUyb1RIU3JXdzlnMjU?oc=5",
+          "source": "연합뉴스",
+          "publishedAt": "2026-11-30T06:05:02.000Z",
           "kind": "news"
         }
       ],
@@ -280,46 +237,23 @@
       "whyItMatters": ""
     },
     {
-      "title": "휴일 아침 대치동 아파트서 화재…70대 노부부 숨져",
+      "title": "與 \"한덕수 판결, 내용 아닌 절차가 曺탄핵사유…연내의결 노력\"(종합)",
       "span": "2026.11",
       "monthCount": 1,
-      "articleCount": 6,
+      "articleCount": 4,
       "summary": "",
       "headlines": [
         {
-          "title": "휴일 아침 대치동 아파트서 화재…70대 노부부 숨져",
+          "title": "與 \"한덕수 판결, 내용 아닌 절차가 曺탄핵사유…연내의결 노력\"(종합)",
           "source": "2026.11"
         }
       ],
       "articles": [
         {
-          "title": "새벽 대치동 아파트 화재…70대 부부 숨지고 두 아들 부상",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE94aUZlcm1QeDlCMWp4OTJDOHJJdGpqNzJJYzVVWEdWNGpaOFJzdmNxbDIyWnA0WGgzT1gtUzI4aWFRc1d3MVpiSDBaUVpqOFBoVXBWUg?oc=5",
-          "source": "JTBC",
-          "publishedAt": "2026-11-29T08:08:00.000Z",
-          "kind": "news"
-        }
-      ],
-      "whyItMatters": ""
-    },
-    {
-      "title": "경찰, ‘리트 만점’ 故이진우 휴대전화 확보",
-      "span": "2026.11",
-      "monthCount": 1,
-      "articleCount": 5,
-      "summary": "",
-      "headlines": [
-        {
-          "title": "경찰, ‘리트 만점’ 故이진우 휴대전화 확보",
-          "source": "2026.11"
-        }
-      ],
-      "articles": [
-        {
-          "title": "경찰, ’리트 만점자’ 휴대전화 확보…공범 여부 수사",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RQVV1MnNlNFFUTHJ5S0s0Qk9OeDlIRlE0OGpycEZicS1MWHV5SWRCRk5lZUFjMm9PSVZjSEppNFEwTzhJWXVqWHBzY1FHMExmTzlKcnd0U1VXaDlGNkc5M1dJU2J0cGc?oc=5",
-          "source": "연합뉴스TV",
-          "publishedAt": "2026-11-29T06:28:00.000Z",
+          "title": "민주 “조희대 탄핵 사유, 판결 내용 아닌 절차 위반 문제”",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5qZ1dOSThrdlQwZFpJVTN1VzROV2ZqZno3dXRrSXUtQnV4eDRidjNTRHpRX0Q4S091QUNpQW13R0lLbHREWGdXc1NBOGR4NElma3c0ZlFmWEM5TkRPaG91RDFNTjFXM3VsSnc?oc=5",
+          "source": "한겨레",
+          "publishedAt": "2026-11-22T23:57:00.000Z",
           "kind": "news"
         }
       ],
@@ -347,13 +281,55 @@
         }
       ],
       "whyItMatters": ""
+    },
+    {
+      "title": "민주당 “한덕수 판결, 조희대 탄핵 사유로 삼지 않을 것”",
+      "span": "2026.11",
+      "monthCount": 1,
+      "articleCount": 3,
+      "summary": "",
+      "headlines": [
+        {
+          "title": "민주당 “한덕수 판결, 조희대 탄핵 사유로 삼지 않을 것”",
+          "source": "2026.11"
+        }
+      ],
+      "articles": [
+        {
+          "title": "조희대 탄핵 나선 민주당 “한덕수 판결은 탄핵 사유 삼지 않기로”",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5USVJ2djlOYVRWcFFnTmFzRjNZOWloUWpJRjljV1Q0Q1BjZUt0M2xOd094dkFuMmlKdDBodUlaTk9aUUhXM1phTmlBTmFLTnRYdmF5eDlESkc4ajF2aGVZVUFRYjNTT25GdnhRbzBPZF9rR0Jp?oc=5",
+          "source": "한겨레",
+          "publishedAt": "2026-11-22T08:00:00.000Z",
+          "kind": "news"
+        }
+      ],
+      "whyItMatters": ""
+    },
+    {
+      "title": "역삼동 건물 2곳서 동시다발 화재...19명 부상",
+      "span": "2026.10",
+      "monthCount": 1,
+      "articleCount": 3,
+      "summary": "",
+      "headlines": [
+        {
+          "title": "역삼동 건물 2곳서 동시다발 화재...19명 부상",
+          "source": "2026.10"
+        }
+      ],
+      "articles": [
+        {
+          "title": "서울 역삼동 빌딩 2곳서 동시다발 화재...19명 부상",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAyRUlHZnljTThETVctUzkxQXlMMm1mVFQzcVk5a1NZcy1CTUxJRkYyLXlWRjFjZlhHOW82eFpMaVZWZXVsMFNpRXFOS3ZGeW5yaG5lc1ltMzdKWFl2WkE?oc=5",
+          "source": "YTN",
+          "publishedAt": "2026-10-20T07:00:00.000Z",
+          "kind": "news"
+        }
+      ],
+      "whyItMatters": ""
     }
   ],
   "timeline": [
-    {
-      "date": "2026.06",
-      "event": "법원, 정유미 검사장 ’강등’ 인사처분 취소 판결"
-    },
     {
       "date": "2026.07",
       "event": "법원 \"최태원, 노소영에 재산 분할 9440억 원 지급\""
@@ -372,7 +348,7 @@
     },
     {
       "date": "2026.11",
-      "event": "與 \"한덕수 판결, 내용 아닌 절차가 조희대 탄핵 사유\""
+      "event": "경찰 \"세종시 중학교서 흉기 피습 심정지 교직원, 의식 회복\""
     }
   ],
   "outlook": ""
