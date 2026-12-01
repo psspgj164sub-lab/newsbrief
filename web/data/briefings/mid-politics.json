@@ -8,17 +8,18 @@
     "to": "2026-12"
   },
   "coverage": {
-    "monthsAvailable": 5,
+    "monthsAvailable": 6,
     "monthsTotal": 6
   },
-  "updatedAt": "2026-11-30T21:12:29.302Z",
+  "updatedAt": "2026-12-01T22:11:16.500Z",
   "trends": {
     "months": [
       "2026-07",
       "2026-08",
       "2026-09",
       "2026-10",
-      "2026-11"
+      "2026-11",
+      "2026-12"
     ],
     "unit": "기사 100건당 언급",
     "series": [
@@ -29,7 +30,8 @@
           9.6,
           5.9,
           7,
-          5.8
+          6.4,
+          3.2
         ]
       },
       {
@@ -39,27 +41,8 @@
           0,
           0,
           8.1,
-          19.1
-        ]
-      },
-      {
-        "word": "종합특검",
-        "values": [
-          12.9,
-          5.7,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "word": "국힘",
-        "values": [
-          6.1,
-          3.5,
-          3,
-          2.2,
-          2
+          14.2,
+          14
         ]
       },
       {
@@ -69,7 +52,30 @@
           0,
           2.2,
           2.6,
-          9.6
+          8.7,
+          12.9
+        ]
+      },
+      {
+        "word": "국힘",
+        "values": [
+          6.1,
+          3.5,
+          3,
+          2.2,
+          3.7,
+          2.2
+        ]
+      },
+      {
+        "word": "종합특검",
+        "values": [
+          12.9,
+          5.7,
+          0,
+          0,
+          0,
+          0
         ]
       },
       {
@@ -79,27 +85,30 @@
           3.5,
           0,
           5.2,
-          3.1
+          4.1,
+          2.5
         ]
       },
       {
-        "word": "정부",
+        "word": "반대",
         "values": [
           0,
-          1.7,
-          6.7,
-          2.6,
-          2.4
+          0,
+          0,
+          0,
+          11.9,
+          5.4
         ]
       },
       {
-        "word": "선관위",
+        "word": "통과",
         "values": [
-          5.3,
+          6.8,
+          4.8,
           0,
-          3,
-          3.7,
-          0
+          0,
+          2.8,
+          2.9
         ]
       }
     ],
@@ -113,19 +122,19 @@
         "change": null
       },
       {
+        "word": "반대",
+        "change": null
+      },
+      {
+        "word": "조작기소",
+        "change": null
+      },
+      {
         "word": "방중",
         "change": null
       },
       {
-        "word": "법관대표회의",
-        "change": null
-      },
-      {
-        "word": "중국",
-        "change": null
-      },
-      {
-        "word": "입장",
+        "word": "북중",
         "change": null
       }
     ],
@@ -139,75 +148,86 @@
         "change": -60
       },
       {
-        "word": "연임",
+        "word": "의혹",
         "change": -100
       },
       {
-        "word": "통과",
+        "word": "국민",
         "change": -100
       }
     ]
   },
   "stats": {
-    "articles": 1061
+    "articles": 1265
   },
   "ai": false,
-  "headline": "최근 6개월 정치: 「내일 전국법관대표회의…‘조희대 탄핵’ 공동 입장 낼까」",
-  "overview": "2026.07부터 2026.12까지 5개월치 정치 기사 1,061건을 월별로 묶어 이었습니다. 기간 후반으로 갈수록 조희대, 김정, 방중, 법관대표회의 언급은 늘고, 종합특검, 대통령, 연임 언급은 줄었습니다.",
+  "headline": "최근 6개월 정치: 「이임성 조작기소 특검 “대통령 친분 없어…진상규명까지가 역할”」",
+  "overview": "2026.07부터 2026.12까지 6개월치 정치 기사 1,265건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「이임성 조작기소 특검 “대통령 친분 없어…진상규명까지가 역할”」(2개월)입니다. 기간 후반으로 갈수록 조희대, 김정, 반대, 조작기소 언급은 늘고, 종합특검, 대통령, 의혹 언급은 줄었습니다.",
   "keyPoints": [],
   "issues": [
     {
-      "title": "내일 전국법관대표회의…‘조희대 탄핵’ 공동 입장 낼까",
-      "span": "2026.11",
-      "monthCount": 1,
+      "title": "이임성 조작기소 특검 “대통령 친분 없어…진상규명까지가 역할”",
+      "span": "2026.11~2026.12",
+      "monthCount": 2,
       "articleCount": 12,
       "summary": "",
       "headlines": [
         {
-          "title": "내일 전국법관대표회의…‘조희대 탄핵’ 공동 입장 낼까",
+          "title": "이임성 조작기소 특검 “대통령 친분 없어…진상규명까지가 역할”",
+          "source": "2026.12"
+        },
+        {
+          "title": "이 대통령, '조작기소' 특검에 이임성 변호사 임명",
           "source": "2026.11"
         }
       ],
       "articles": [
         {
-          "title": "전국법관대표회의 시작…‘조희대 탄핵’ 공동 입장 논의 중",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Lc2txLTNvOG9tZTltQ09zdVpUNFF4bWpIYk45S0FzaWdOQ1FRaEdyZEZvWGFMN1Q2VXJGZ29pZGpDZWJCdFVUNXBYdEJiQVVvY2NqVGh6VEJRdVk?oc=5",
-          "source": "KBS 뉴스",
-          "publishedAt": "2026-11-30T09:13:00.000Z",
+          "title": "이임성 특검 \"중립 수사…진상규명까지가 역할\"",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ybDg3S2w5OURTeV94M3dRd2ZnRTFaQzBmUkd5N21YdzNabllOTmhFMi1EZlVvZkFnM0hOYVRNYlVVakw5UHZLaVUtZDhUVXpmU0NIU3dwN09XNUMteWpjd2doTTJwYVU?oc=5",
+          "source": "연합뉴스TV",
+          "publishedAt": "2026-12-01T12:12:00.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "이 대통령, '조작기소' 특검에 이임성 변호사 임명",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1wTFE1dWxyb0ZSSEgzU1hjckViYTZ0dTFsSFozWlkyM3Y2cl93YmdhNm13R2dpQmc0cXhOZUliX1ROZnZnMjRhZWdaanNfZk91MEV0VjJPY3ZJY0o4Znc?oc=5",
+          "source": "YTN",
+          "publishedAt": "2026-11-30T19:57:00.000Z",
           "kind": "news"
         }
       ],
       "whyItMatters": ""
     },
     {
-      "title": "이 대통령, ‘조작 기소 특검’에 민주당 추천 이임성 변호사 임명",
+      "title": "전국법관대표 “사법권 흔드는 부당한 탄핵 반대”",
       "span": "2026.11",
       "monthCount": 1,
-      "articleCount": 8,
+      "articleCount": 18,
       "summary": "",
       "headlines": [
         {
-          "title": "이 대통령, ‘조작 기소 특검’에 민주당 추천 이임성 변호사 임명",
+          "title": "전국법관대표 “사법권 흔드는 부당한 탄핵 반대”",
           "source": "2026.11"
         },
         {
-          "title": "‘조작기소 특검’ 후보에 검사 출신 이임성·판사 출신 이정훈 변호사 추천",
+          "title": "전국법관회의 \"재판 독립 흔드는 부당한 탄핵 반대\"",
           "source": "2026.11"
         }
       ],
       "articles": [
         {
-          "title": "李 대통령, 조작기소 특검에 민주당 추천 이임성 변호사 임명",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBMOHFEazEzYkpERjhZbHVCNDBWX0pUMUNLV0dFSUU2LW1ZQ2g1LWE1bWlaVGl5Y1l6ZUVlX0ZOaWhQT2RUSUEzWUp5OEt3OTZ0cUt5TWhqd0p3cUxibmZ4R0Z6dUtZQkRWd0YxbUxR0gFyQVVfeXFMUG9YZ1FWSk9VOUp5OURxdXR6Ui1sSE1Ja0VESFNvTy1tM3N6NUc4emtGTnhiUGhtNEVLc1MwR1NldFpwb1BkT2FfQjJLcnhROTMxZGt1a2RKZVY1QjJxbkVqQ2t6RVpxX3BtSlBJbmxWUmZB?oc=5",
-          "source": "법률신문",
-          "publishedAt": "2026-11-30T10:29:25.000Z",
+          "title": "법관대표들 \"부당한 탄핵 반대\" 성명…민주 \"반성 없어\" 비난",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8xZ2hhR3VXcWNxWWhwLWliczZqRUJyclBveHdzU0FuS3hlazZ3ekZoZkd2TUtlRGhCaTRpRk1JUW9KTElJM09HaTdFUWJjY0IydVZXLQ?oc=5",
+          "source": "JTBC",
+          "publishedAt": "2026-11-30T23:10:00.000Z",
           "kind": "news"
         },
         {
-          "title": "조작기소 특검 후보 이임성·이정훈…법조인 고사 ‘구인난’",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB1M3dBX3AyNmVhdzR0X0NuWmFpSzhuZXhlMnRPS2dmV1BCNlR1WWtUVUhuV0Z2U04wSGdpdmRUazM2dUFMRGlxUVFudmdjNnVucXg2TmYxY2N2bWRvV3E2VFR6V25fQ1l0Y2JJcFR1ZGNNcE8t?oc=5",
-          "source": "한겨레",
-          "publishedAt": "2026-11-26T16:05:00.000Z",
+          "title": "법관회의 \"재판 독립 흔드는 탄핵 시도 반대\"",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1jektJWnlBUDM5MjlZMEJmRVh1Zk5lNTFWUUtlbmxyaEZ0SEF2cFhzUmd4QzkwQTFmTzN1aTdDV1BBemNhWWMzaVpFSzdQMUFEQ0NBN09LOTVZVFZEZUk1ZEdQVm5VOEwxcVBtbmdkQUlUXzJuZlAxLVZ30gF6QVVfeXFMTXRib3F1MndYRHBmdHVTa3R6TVh3YjF0VnU1eVZ4SlJhX1ktZXI4b1pEUTJuWmxYX3g4LW1HVy0xcjZxX2p2UjZMRXo0V255S3EyOGRkRmY1WEJfVjJyUU5YSWZWRkloOGtmVFIxRzFseVFQcGlGVWNxLWc?oc=5",
+          "source": "MBC 뉴스",
+          "publishedAt": "2026-11-30T21:12:18.000Z",
           "kind": "news"
         }
       ],
@@ -217,7 +237,7 @@
       "title": "국정원 \"김정은 오늘 중국행…단둥 경유해 정상외교후 내달3일 복귀\"",
       "span": "2026.11",
       "monthCount": 1,
-      "articleCount": 7,
+      "articleCount": 8,
       "summary": "",
       "headlines": [
         {
@@ -231,6 +251,52 @@
           "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEUWdSalh1Y0JhVC1LU1YxVUpmYlRvaHB2OEFXVXVyaFNMbHFMcUJjU2sxQjRUT2FMQVBuRUN6UGtJRXBseGlUUnMyTWJuVWhlZ3gtdzIybXQ0aGFmNlY5RkpiMTBIWlk?oc=5",
           "source": "연합뉴스TV",
           "publishedAt": "2026-11-30T16:09:00.000Z",
+          "kind": "news"
+        }
+      ],
+      "whyItMatters": ""
+    },
+    {
+      "title": "김정은 국빈방중에 북한 고위급 총집결…김여정, 정상회담 배석",
+      "span": "2026.12",
+      "monthCount": 1,
+      "articleCount": 6,
+      "summary": "",
+      "headlines": [
+        {
+          "title": "김정은 국빈방중에 북한 고위급 총집결…김여정, 정상회담 배석",
+          "source": "2026.12"
+        }
+      ],
+      "articles": [
+        {
+          "title": "김정은 국빈 방중...중국 외교·안보·경제 핵심 인사 총출동",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5OdU44UUxfTUxQT0h2VEJMWmlGRVJCU25MT2dXNW1YWVlPN3RTQ2k3SWtsWXJtd1I1TTEzenJXWTNYZThiaklBTWJ0bEMwckpHZ29lcGtQcjFIT005Zk15azhYZVg?oc=5",
+          "source": "라디오코리아",
+          "publishedAt": "2026-12-01T13:21:58.000Z",
+          "kind": "news"
+        }
+      ],
+      "whyItMatters": ""
+    },
+    {
+      "title": "외교차관보, 中대사 면담…\"북중 교류, 한반도 평화 기여하길\"(종합)",
+      "span": "2026.12",
+      "monthCount": 1,
+      "articleCount": 6,
+      "summary": "",
+      "headlines": [
+        {
+          "title": "외교차관보, 中대사 면담…\"북중 교류, 한반도 평화 기여하길\"(종합)",
+          "source": "2026.12"
+        }
+      ],
+      "articles": [
+        {
+          "title": "외교차관보, 中대사 면담…\"북중 교류, 韓평화 기여하길\"",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zYmR4WWtiM2x6bUdiZ3R1T2RCejlnMFMxYjN4TFBRT2NQTlZkWWllVjdXTTFSai1vQTB6V2xnRnBwM1dodFgycHYyckxuOGFXSVhsSGtPc05qVDlIWjlrTlozYWlfY2M?oc=5",
+          "source": "연합뉴스TV",
+          "publishedAt": "2026-12-01T13:11:00.000Z",
           "kind": "news"
         }
       ],
@@ -260,69 +326,23 @@
       "whyItMatters": ""
     },
     {
-      "title": "특검, 尹 ’내란 우두머리’ 항소심도 사형 구형",
-      "span": "2026.10",
+      "title": "러, ‘북한 대러 군사지원 중단설’ 일축…“북한과 관계 매우 중시”",
+      "span": "2026.11",
       "monthCount": 1,
       "articleCount": 5,
       "summary": "",
       "headlines": [
         {
-          "title": "특검, 尹 ’내란 우두머리’ 항소심도 사형 구형",
-          "source": "2026.10"
+          "title": "러, ‘북한 대러 군사지원 중단설’ 일축…“북한과 관계 매우 중시”",
+          "source": "2026.11"
         }
       ],
       "articles": [
         {
-          "title": "특검, 윤석열 ‘내란 우두머리’ 2심도 사형 구형…“국민이 막은 내란, 감형 이유 안돼”",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kdUZNRUdvZXR1RTgzNnhqd0JkTENibXJSSTRCN1RKLVdER3NucHBkdktWeFlRWVh2Z0IyaDQtemVqQnRGX28yeGsxTG43VzVMY0pJeXpManlRZ9IBX0FVX3lxTFBzRkFQcWs1OUZTbG56cFJDaTVFb2VOYklqcXpxLS15T1AyR0JIcXk3b0tzUjg2d3luc294WUFWOUxxU3JSaHdPQXFmaExFdHFyZkVFYlUxU1B0ZEFQTzFz?oc=5",
-          "source": "경향신문",
-          "publishedAt": "2026-10-29T07:00:00.000Z",
-          "kind": "news"
-        }
-      ],
-      "whyItMatters": ""
-    },
-    {
-      "title": "청와대 \"국회 권한 강화 4년 중임제, 국민 수용성 높아\"",
-      "span": "2026.08",
-      "monthCount": 1,
-      "articleCount": 5,
-      "summary": "",
-      "headlines": [
-        {
-          "title": "청와대 \"국회 권한 강화 4년 중임제, 국민 수용성 높아\"",
-          "source": "2026.08"
-        }
-      ],
-      "articles": [
-        {
-          "title": "靑 \"국회 권한 강화된 4년 중임 대통령제가 국민 수용성 높아\"",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE53Tnhac1FZU25uQ0V5cVBoM3VPQXdUNFloZUp1VDFnZ2VZM1dvUXN3aVQ3NTY3Ui1WNjhEay05Q09qLTg0TjIwd1N4QzVFZU80NnBSS1ZhdlM4YjDSAWBBVV95cUxOOVc1TVBoWjl1dnFXN3o0VTl3aHJjMFhwMlE4RkIxRENGSnNfbmxneUdiSVJtMHpTOE5pQ3Fyb2syM3J1VlhaXzI4YmVPS2xIRlcwRlNOOUMwZlpPcUV6Zjg?oc=5",
-          "source": "연합뉴스",
-          "publishedAt": "2026-08-14T07:00:00.000Z",
-          "kind": "news"
-        }
-      ],
-      "whyItMatters": ""
-    },
-    {
-      "title": "2026년 8월 27일",
-      "span": "2026.08",
-      "monthCount": 1,
-      "articleCount": 5,
-      "summary": "",
-      "headlines": [
-        {
-          "title": "2026년 8월 27일",
-          "source": "2026.08"
-        }
-      ],
-      "articles": [
-        {
-          "title": "2026년 8월 27일",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBIeXkxSFRvVDBXcHQzTWxDaFVzWlhPaHpuSDRQUDBYVmpTazZkdS1rWWRuYjhiWDNOdjVnVWlwYVM5T0ZhTl9fYTMtS3ZJRFdqZ0IxejVxSjRsX1FHZmdoYnMyLUNHRVVwcGpMTG5B0gFyQVVfeXFMTUZ6RmpaaXMwaTViOTQ5MFBiTi1FRGtxOVkzZGVGZ2JSY1kxYTVyaXl2Y1ZVSk9UN0NlZGxROU1nX1VybmgteGFiN1ZZYUtlSGJUdWhnY2lEQlVoNDFyMnhtS0lEeHN4TFREbDVrMV9EakJn?oc=5",
-          "source": "법률신문",
-          "publishedAt": "2026-08-27T07:00:00.000Z",
+          "title": "러, 북한 군사지원 중단설 일축…“양국 모두 상호 관계 중시”",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5TYUxnZ3hadkpwNmFCVjV4NmIyR0lsQUprdGp5UEcxdlVKaEhkQXB4bUpIR01MaGloVWNBRFFER1dscVpDelJZenNhMWZuenpJcG9sRWNn?oc=5",
+          "source": "중앙일보",
+          "publishedAt": "2026-11-30T15:01:43.000Z",
           "kind": "news"
         }
       ],
@@ -348,7 +368,11 @@
     },
     {
       "date": "2026.11",
-      "event": "내일 전국법관대표회의…‘조희대 탄핵’ 공동 입장 낼까"
+      "event": "전국법관대표 “사법권 흔드는 부당한 탄핵 반대”"
+    },
+    {
+      "date": "2026.12",
+      "event": "이임성 조작기소 특검 “대통령 친분 없어…진상규명까지가 역할”"
     }
   ],
   "outlook": ""

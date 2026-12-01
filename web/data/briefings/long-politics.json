@@ -8,10 +8,10 @@
     "to": "2026-12"
   },
   "coverage": {
-    "monthsAvailable": 35,
+    "monthsAvailable": 36,
     "monthsTotal": 36
   },
-  "updatedAt": "2026-11-30T21:12:29.344Z",
+  "updatedAt": "2026-12-01T22:11:16.556Z",
   "trends": {
     "months": [
       "2024-01",
@@ -48,7 +48,8 @@
       "2026-08",
       "2026-09",
       "2026-10",
-      "2026-11"
+      "2026-11",
+      "2026-12"
     ],
     "unit": "기사 100건당 언급",
     "series": [
@@ -89,7 +90,8 @@
           9.6,
           5.9,
           7,
-          5.8
+          6.4,
+          3.2
         ]
       },
       {
@@ -129,46 +131,7 @@
           0,
           0,
           0,
-          0
-        ]
-      },
-      {
-        "word": "한국",
-        "values": [
-          4.7,
-          5.2,
-          5.6,
           0,
-          0,
-          0,
-          3.7,
-          0,
-          2.7,
-          3.7,
-          8.8,
-          4.7,
-          3,
-          0,
-          6.8,
-          6.4,
-          3.8,
-          2.1,
-          2,
-          3.7,
-          0,
-          0,
-          0,
-          0,
-          6.4,
-          1.9,
-          2.6,
-          1.9,
-          7.4,
-          3.1,
-          0,
-          2.2,
-          5.2,
-          3,
           0
         ]
       },
@@ -208,6 +171,48 @@
           6.8,
           4.8,
           0,
+          0,
+          2.8,
+          2.9
+        ]
+      },
+      {
+        "word": "한국",
+        "values": [
+          4.7,
+          5.2,
+          5.6,
+          0,
+          0,
+          0,
+          3.7,
+          0,
+          2.7,
+          3.7,
+          8.8,
+          4.7,
+          3,
+          0,
+          6.8,
+          6.4,
+          3.8,
+          2.1,
+          2,
+          3.7,
+          0,
+          0,
+          0,
+          0,
+          6.4,
+          1.9,
+          2.6,
+          1.9,
+          7.4,
+          3.1,
+          0,
+          2.2,
+          5.2,
+          3,
           0,
           0
         ]
@@ -249,7 +254,8 @@
           3.5,
           0,
           5.2,
-          3.1
+          4.1,
+          2.5
         ]
       },
       {
@@ -289,7 +295,8 @@
           0,
           0,
           1.8,
-          1.7
+          0,
+          0
         ]
       },
       {
@@ -329,7 +336,8 @@
           1.7,
           6.7,
           2.6,
-          2.4
+          3.2,
+          0
         ]
       },
       {
@@ -369,44 +377,45 @@
           3.5,
           3,
           2.2,
-          2
+          3.7,
+          2.2
         ]
       }
     ],
     "rising": [
       {
         "word": "통과",
-        "change": 935
-      },
-      {
-        "word": "대통령",
-        "change": 78
-      },
-      {
-        "word": "국힘",
-        "change": 891
-      },
-      {
-        "word": "종합특검",
-        "change": null
+        "change": 755
       },
       {
         "word": "조희대",
         "change": null
       },
       {
+        "word": "국힘",
+        "change": 998
+      },
+      {
         "word": "본회의",
         "change": null
+      },
+      {
+        "word": "종합특검",
+        "change": null
+      },
+      {
+        "word": "지방선거",
+        "change": 1974
       }
     ],
     "falling": [
       {
-        "word": "검사",
-        "change": -91
+        "word": "윤석열",
+        "change": -66
       },
       {
         "word": "이재명",
-        "change": -54
+        "change": -63
       },
       {
         "word": "민주",
@@ -415,11 +424,11 @@
     ]
   },
   "stats": {
-    "articles": 6383
+    "articles": 6587
   },
   "ai": false,
   "headline": "최근 3년 정치: 「'대미투자특별법' 국회 본회의 통과」",
-  "overview": "2024.01부터 2026.12까지 35개월치 정치 기사 6,383건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「'대미투자특별법' 국회 본회의 통과」(8개월), 「북한스러운 ‘북한판 이지스함’ – RFA 자유아시아방송」(5개월), 「윤석열 대통령 탄핵소추안 가결」(3개월)입니다. 기간 후반으로 갈수록 통과, 대통령, 국힘, 종합특검 언급은 늘고, 검사, 이재명, 민주 언급은 줄었습니다.",
+  "overview": "2024.01부터 2026.12까지 36개월치 정치 기사 6,587건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「'대미투자특별법' 국회 본회의 통과」(8개월), 「북한스러운 ‘북한판 이지스함’ – RFA 자유아시아방송」(5개월), 「윤석열 대통령 탄핵소추안 가결」(3개월)입니다. 기간 후반으로 갈수록 통과, 조희대, 국힘, 본회의 언급은 늘고, 윤석열, 이재명, 민주 언급은 줄었습니다.",
   "keyPoints": [],
   "issues": [
     {
@@ -671,6 +680,40 @@
       "whyItMatters": ""
     },
     {
+      "title": "이임성 조작기소 특검 “대통령 친분 없어…진상규명까지가 역할”",
+      "span": "2026.11~2026.12",
+      "monthCount": 2,
+      "articleCount": 12,
+      "summary": "",
+      "headlines": [
+        {
+          "title": "이임성 조작기소 특검 “대통령 친분 없어…진상규명까지가 역할”",
+          "source": "2026.12"
+        },
+        {
+          "title": "이 대통령, '조작기소' 특검에 이임성 변호사 임명",
+          "source": "2026.11"
+        }
+      ],
+      "articles": [
+        {
+          "title": "이임성 특검 \"중립 수사…진상규명까지가 역할\"",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ybDg3S2w5OURTeV94M3dRd2ZnRTFaQzBmUkd5N21YdzNabllOTmhFMi1EZlVvZkFnM0hOYVRNYlVVakw5UHZLaVUtZDhUVXpmU0NIU3dwN09XNUMteWpjd2doTTJwYVU?oc=5",
+          "source": "연합뉴스TV",
+          "publishedAt": "2026-12-01T12:12:00.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "이 대통령, '조작기소' 특검에 이임성 변호사 임명",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1wTFE1dWxyb0ZSSEgzU1hjckViYTZ0dTFsSFozWlkyM3Y2cl93YmdhNm13R2dpQmc0cXhOZUliX1ROZnZnMjRhZWdaanNfZk91MEV0VjJPY3ZJY0o4Znc?oc=5",
+          "source": "YTN",
+          "publishedAt": "2026-11-30T19:57:00.000Z",
+          "kind": "news"
+        }
+      ],
+      "whyItMatters": ""
+    },
+    {
       "title": "특검, 尹 ’내란 우두머리’ 항소심도 사형 구형",
       "span": "2026.01~2026.10",
       "monthCount": 2,
@@ -771,40 +814,6 @@
         }
       ],
       "whyItMatters": ""
-    },
-    {
-      "title": "종합특검, '양평고속도로 의혹' 원희룡 압수수색",
-      "span": "2025.08~2026.07",
-      "monthCount": 2,
-      "articleCount": 6,
-      "summary": "",
-      "headlines": [
-        {
-          "title": "종합특검, '양평고속도로 의혹' 원희룡 압수수색",
-          "source": "2026.07"
-        },
-        {
-          "title": "김건희 특검, ’양평 특혜 의혹’ 양평군청 등 압수수색 착수",
-          "source": "2025.08"
-        }
-      ],
-      "articles": [
-        {
-          "title": "종합특검, '양평고속도로 의혹' 원희룡 전 장관 내달 6일 재소환",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZZ1NmdWtwcEdNUDZLaTBVdEQ0VnFaNmxMMUNKb1kwUGVzTFNRc2RXWXNxeC1xUUNLbmQ0aXNWUjRBUUJfb2FzLUIzSkRld2RRZXluZFVvZXJXZFhZc1BacmdNVmdoRTFJQy1PMktXN09mOHM0QzFr0gF3QVVfeXFMTzQzMnh0WW5IdHlpZGhaa0xXb3hpeVNJODRfVllEcW00ZThLVmNNcEdwN3E4UmV6RzRWRGFUX1NGNDFGVVIwcjBLLTdzd05hV0JoQ1QyanozZm1ZT3pWZUdBUXAzdnptb2tTTDkxZ2o4VlZEQ1Y1MUE?oc=5",
-          "source": "MBC 뉴스",
-          "publishedAt": "2026-07-29T07:00:00.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "김건희 특검, ’양평 특혜 의혹’ 양평군청 등 압수수색 착수",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9aLWxYbjlVTjF6bTNyYWxnOVpPUHVkTDJNeWFLcWQ4OENKNXhidzBQSDJhMmhGaUIzcWxuR2dULUdwMVRfbWs3blAyLUQ3MGU4QTExWjUwdUJtMEZ2dHhEdzByZFNkU2s?oc=5",
-          "source": "연합뉴스TV",
-          "publishedAt": "2025-08-22T07:00:00.000Z",
-          "kind": "news"
-        }
-      ],
-      "whyItMatters": ""
     }
   ],
   "timeline": [
@@ -854,7 +863,7 @@
     },
     {
       "date": "2026.11",
-      "event": "내일 전국법관대표회의…‘조희대 탄핵’ 공동 입장 낼까"
+      "event": "전국법관대표 “사법권 흔드는 부당한 탄핵 반대”"
     }
   ],
   "outlook": ""

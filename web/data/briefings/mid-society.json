@@ -8,30 +8,21 @@
     "to": "2026-12"
   },
   "coverage": {
-    "monthsAvailable": 5,
+    "monthsAvailable": 6,
     "monthsTotal": 6
   },
-  "updatedAt": "2026-11-30T21:12:29.305Z",
+  "updatedAt": "2026-12-01T22:11:16.506Z",
   "trends": {
     "months": [
       "2026-07",
       "2026-08",
       "2026-09",
       "2026-10",
-      "2026-11"
+      "2026-11",
+      "2026-12"
     ],
     "unit": "기사 100건당 언급",
     "series": [
-      {
-        "word": "AI",
-        "values": [
-          1.6,
-          7.3,
-          0,
-          4.2,
-          5
-        ]
-      },
       {
         "word": "사망",
         "values": [
@@ -39,37 +30,8 @@
           2.7,
           2.4,
           7.7,
-          2
-        ]
-      },
-      {
-        "word": "배상",
-        "values": [
-          2.7,
-          0,
-          10.6,
-          0,
-          1.7
-        ]
-      },
-      {
-        "word": "수사",
-        "values": [
-          3.3,
-          2,
-          2.4,
-          2.4,
-          2.7
-        ]
-      },
-      {
-        "word": "최태원",
-        "values": [
-          8.2,
-          0,
-          0,
-          0,
-          0
+          1.3,
+          7
         ]
       },
       {
@@ -79,53 +41,100 @@
           2,
           3.5,
           0,
-          2.7
+          2.2,
+          15
         ]
       },
       {
-        "word": "없어",
+        "word": "흉기",
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          2.2,
+          18
+        ]
+      },
+      {
+        "word": "AI",
         "values": [
           1.6,
-          1.3,
-          1.8,
-          1.8,
-          1.7
+          7.3,
+          0,
+          4.2,
+          6.6,
+          0
         ]
       },
       {
-        "word": "인정",
+        "word": "수사",
+        "values": [
+          3.3,
+          2,
+          2.4,
+          2.4,
+          1.7,
+          7
+        ]
+      },
+      {
+        "word": "여성",
+        "values": [
+          1.6,
+          0,
+          1.8,
+          0,
+          0,
+          13
+        ]
+      },
+      {
+        "word": "배상",
         "values": [
           2.7,
           0,
-          5.3,
+          10.6,
           0,
+          2.2,
           0
+        ]
+      },
+      {
+        "word": "대통령",
+        "values": [
+          2.7,
+          0,
+          1.8,
+          2.4,
+          0,
+          8
         ]
       }
     ],
     "rising": [
       {
-        "word": "한덕수",
+        "word": "흉기",
         "change": null
-      },
-      {
-        "word": "탄핵",
-        "change": null
-      },
-      {
-        "word": "조희대",
-        "change": null
-      },
-      {
-        "word": "AI",
-        "change": 204
       },
       {
         "word": "의혹",
+        "change": 759
+      },
+      {
+        "word": "대전",
         "change": null
       },
       {
-        "word": "교직원",
+        "word": "여성",
+        "change": 689
+      },
+      {
+        "word": "피습",
+        "change": null
+      },
+      {
+        "word": "피의자",
         "change": null
       }
     ],
@@ -139,21 +148,21 @@
         "change": -100
       },
       {
-        "word": "지급",
+        "word": "필수의료",
         "change": -100
       },
       {
-        "word": "인천",
+        "word": "지급",
         "change": -100
       }
     ]
   },
   "stats": {
-    "articles": 969
+    "articles": 999
   },
   "ai": false,
   "headline": "최근 6개월 사회: 「법원 \"최태원, 노소영에 재산 분할 9440억 원 지급\"」",
-  "overview": "2026.07부터 2026.12까지 5개월치 사회 기사 969건을 월별로 묶어 이었습니다. 기간 후반으로 갈수록 한덕수, 탄핵, 조희대, AI 언급은 늘고, 최태원, 노소영, 지급 언급은 줄었습니다.",
+  "overview": "2026.07부터 2026.12까지 6개월치 사회 기사 999건을 월별로 묶어 이었습니다. 기간 후반으로 갈수록 흉기, 의혹, 대전, 여성 언급은 늘고, 최태원, 노소영, 필수의료 언급은 줄었습니다.",
   "keyPoints": [],
   "issues": [
     {
@@ -191,23 +200,34 @@
       "whyItMatters": ""
     },
     {
-      "title": "경찰 \"세종시 중학교서 흉기 피습 심정지 교직원, 의식 회복\"",
-      "span": "2026.11",
+      "title": "대전 도심서 흉기 피습, 30대 여성 숨져",
+      "span": "2026.12",
       "monthCount": 1,
       "articleCount": 8,
       "summary": "",
       "headlines": [
         {
-          "title": "경찰 \"세종시 중학교서 흉기 피습 심정지 교직원, 의식 회복\"",
-          "source": "2026.11"
+          "title": "대전 도심서 흉기 피습, 30대 여성 숨져",
+          "source": "2026.12"
+        },
+        {
+          "title": "대전서 30대 여성 흉기 피습…경찰, 30대 용의자 긴급체포",
+          "source": "2026.12"
         }
       ],
       "articles": [
         {
-          "title": "경찰 \"세종시 중학교서 흉기 피습 심정지 교직원, 의식 회복\"",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tZlQxNzIzb2QyXzRVWXFzbjJYYUlpVWdHWkxmWXZYWUZQWXJtUlUtMU80SWlXZm9iVlZaT3NVa1oxYjVpQ1ZNUUxDd0tYbTFMNGhQZm9XcW5UeDTSAWBBVV95cUxQRzRFZ2xIZUtEa2JmMVc0VlFZa0hCUllXS184SHNVWS14WHYxSzNxRnFBT193LVppMndUakxLYzV2bzZfdmp0TnZNb0ljbXVhYWFyVlUyb1RIU3JXdzlnMjU?oc=5",
+          "title": "대전 도심서 흉기 피습, 30대 여성 숨져",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUExCRjlsRS1Xa1F1bUo4V0o4TnFMdGt2QWRWWTF5SmRQb1ZPYV9OVFgyU3ZzOFRiSUhzRk9ONlVLdVNzcll1NWVJLXhMeWxGYzhqeFNTa1FSVFVJZElnOWN2SFJDU25ZVXlTYng5cG9udThQUXlRM1d4Ny1DNWJaNmhjdGJzdldNeVdPVFU1b2k?oc=5",
+          "source": "조선일보",
+          "publishedAt": "2026-12-01T15:46:00.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "대전서 30대 여성 흉기 피습 사망…긴급체포 남성 \"금품 노렸다\"(종합3보)",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9OTk05U21FZklLZFdmT1NaV0lISXM2TGNOMXEwOXl1R01BNHhCdkJrWXdSUzNHYUxEYXEwSEVDWUlZMDZoMVBleWRvZEVSUDBQVm1MdnhjbUoxTnF1T3FJWNIBYEFVX3lxTE9OTk05U21FZklLZFdmT1NaV0lISXM2TGNOMXEwOXl1R01BNHhCdkJrWXdSUzNHYUxEYXEwSEVDWUlZMDZoMVBleWRvZEVSUDBQVm1MdnhjbUoxTnF1T3FJWA?oc=5",
           "source": "연합뉴스",
-          "publishedAt": "2026-11-30T06:05:02.000Z",
+          "publishedAt": "2026-12-01T14:35:37.000Z",
           "kind": "news"
         }
       ],
@@ -237,23 +257,80 @@
       "whyItMatters": ""
     },
     {
-      "title": "與 \"한덕수 판결, 내용 아닌 절차가 曺탄핵사유…연내의결 노력\"(종합)",
+      "title": "경찰, ‘황제골프 의혹’ 주진우 고소한 李대통령 장남 조사",
+      "span": "2026.12",
+      "monthCount": 1,
+      "articleCount": 6,
+      "summary": "",
+      "headlines": [
+        {
+          "title": "경찰, ‘황제골프 의혹’ 주진우 고소한 李대통령 장남 조사",
+          "source": "2026.12"
+        }
+      ],
+      "articles": [
+        {
+          "title": "단독 경찰, 이 대통령 장남 고소인 조사...황제 골프 의혹 반박",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pbFFPU3EyVEhQSU5yMnQ2NG1sYWt6MGtSdHNHUHBPOEFvZXVGMWZ1dFRsdU41cDdIWG5vMC1UcE5xYnAxb3NoUl81UUhUWkRTTXNMVHU1QjlCVV94ckE?oc=5",
+          "source": "YTN",
+          "publishedAt": "2026-12-01T14:22:00.000Z",
+          "kind": "news"
+        }
+      ],
+      "whyItMatters": ""
+    },
+    {
+      "title": "與 \"한덕수 판결, 내용 아닌 절차가 조희대 탄핵 사유\"",
+      "span": "2026.11",
+      "monthCount": 1,
+      "articleCount": 6,
+      "summary": "",
+      "headlines": [
+        {
+          "title": "與 \"한덕수 판결, 내용 아닌 절차가 조희대 탄핵 사유\"",
+          "source": "2026.11"
+        }
+      ],
+      "articles": [
+        {
+          "title": "조희대 탄핵 나선 민주당 “한덕수 판결은 탄핵 사유 삼지 않기로”",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5USVJ2djlOYVRWcFFnTmFzRjNZOWloUWpJRjljV1Q0Q1BjZUt0M2xOd094dkFuMmlKdDBodUlaTk9aUUhXM1phTmlBTmFLTnRYdmF5eDlESkc4ajF2aGVZVUFRYjNTT25GdnhRbzBPZF9rR0Jp?oc=5",
+          "source": "한겨레",
+          "publishedAt": "2026-11-22T08:00:00.000Z",
+          "kind": "news"
+        }
+      ],
+      "whyItMatters": ""
+    },
+    {
+      "title": "법원, 김수현 소속사에 쿠쿠 모델료 8억여원 반환 판결 : 연예",
       "span": "2026.11",
       "monthCount": 1,
       "articleCount": 4,
       "summary": "",
       "headlines": [
         {
-          "title": "與 \"한덕수 판결, 내용 아닌 절차가 曺탄핵사유…연내의결 노력\"(종합)",
+          "title": "법원, 김수현 소속사에 쿠쿠 모델료 8억여원 반환 판결 : 연예",
+          "source": "2026.11"
+        },
+        {
+          "title": "“김수현 소속사, 쿠쿠에 8억7500만원 배상”…법원 판결 나왔다",
           "source": "2026.11"
         }
       ],
       "articles": [
         {
-          "title": "민주 “조희대 탄핵 사유, 판결 내용 아닌 절차 위반 문제”",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5qZ1dOSThrdlQwZFpJVTN1VzROV2ZqZno3dXRrSXUtQnV4eDRidjNTRHpRX0Q4S091QUNpQW13R0lLbHREWGdXc1NBOGR4NElma3c0ZlFmWEM5TkRPaG91RDFNTjFXM3VsSnc?oc=5",
-          "source": "한겨레",
-          "publishedAt": "2026-11-22T23:57:00.000Z",
+          "title": "법원, 김수현 소속사에 쿠쿠 모델료 8억여원 반환 판결 : 연예",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE02SHRvUTNGa0tBU1NiekNiNUVqd0dpNnV1Q1BQX3E3YklhaFFjcnR6ZlhHWGJxdm8xM2k2RXVxV1BPTEdLbVItaDVxdw?oc=5",
+          "source": "재경일보",
+          "publishedAt": "2026-11-22T01:41:09.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "“김수현 소속사, 쿠쿠에 8억7500만원 배상”…법원 판결 나왔다",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Xb0pNS3poQmhlUmMtbnNBV1ZLdGNZQkQzWFh4SW1xcnlUNElfQkVuUXdFMWZhVEk5YzZoQ3ctdkk5UGZhdmcyWDRGU3hRaWZib1hPYw?oc=5",
+          "source": "매일경제",
+          "publishedAt": "2026-11-20T08:00:00.000Z",
           "kind": "news"
         }
       ],
@@ -281,52 +358,6 @@
         }
       ],
       "whyItMatters": ""
-    },
-    {
-      "title": "민주당 “한덕수 판결, 조희대 탄핵 사유로 삼지 않을 것”",
-      "span": "2026.11",
-      "monthCount": 1,
-      "articleCount": 3,
-      "summary": "",
-      "headlines": [
-        {
-          "title": "민주당 “한덕수 판결, 조희대 탄핵 사유로 삼지 않을 것”",
-          "source": "2026.11"
-        }
-      ],
-      "articles": [
-        {
-          "title": "조희대 탄핵 나선 민주당 “한덕수 판결은 탄핵 사유 삼지 않기로”",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5USVJ2djlOYVRWcFFnTmFzRjNZOWloUWpJRjljV1Q0Q1BjZUt0M2xOd094dkFuMmlKdDBodUlaTk9aUUhXM1phTmlBTmFLTnRYdmF5eDlESkc4ajF2aGVZVUFRYjNTT25GdnhRbzBPZF9rR0Jp?oc=5",
-          "source": "한겨레",
-          "publishedAt": "2026-11-22T08:00:00.000Z",
-          "kind": "news"
-        }
-      ],
-      "whyItMatters": ""
-    },
-    {
-      "title": "역삼동 건물 2곳서 동시다발 화재...19명 부상",
-      "span": "2026.10",
-      "monthCount": 1,
-      "articleCount": 3,
-      "summary": "",
-      "headlines": [
-        {
-          "title": "역삼동 건물 2곳서 동시다발 화재...19명 부상",
-          "source": "2026.10"
-        }
-      ],
-      "articles": [
-        {
-          "title": "서울 역삼동 빌딩 2곳서 동시다발 화재...19명 부상",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAyRUlHZnljTThETVctUzkxQXlMMm1mVFQzcVk5a1NZcy1CTUxJRkYyLXlWRjFjZlhHOW82eFpMaVZWZXVsMFNpRXFOS3ZGeW5yaG5lc1ltMzdKWFl2WkE?oc=5",
-          "source": "YTN",
-          "publishedAt": "2026-10-20T07:00:00.000Z",
-          "kind": "news"
-        }
-      ],
-      "whyItMatters": ""
     }
   ],
   "timeline": [
@@ -348,7 +379,11 @@
     },
     {
       "date": "2026.11",
-      "event": "경찰 \"세종시 중학교서 흉기 피습 심정지 교직원, 의식 회복\""
+      "event": "與 \"한덕수 판결, 내용 아닌 절차가 조희대 탄핵 사유\""
+    },
+    {
+      "date": "2026.12",
+      "event": "경찰, ‘황제골프 의혹’ 주진우 고소한 李대통령 장남 조사"
     }
   ],
   "outlook": ""

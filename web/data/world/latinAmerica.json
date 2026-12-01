@@ -2,14 +2,14 @@
   "region": "latinAmerica",
   "label": "중남미",
   "range": {
-    "from": "2026-11-25",
-    "to": "2026-12-01"
+    "from": "2026-11-26",
+    "to": "2026-12-02"
   },
-  "updatedAt": "2026-11-30T21:12:34.462Z",
+  "updatedAt": "2026-12-01T22:11:21.153Z",
   "ai": false,
-  "overview": "최근 1주 중남미 관련 국내 언론 기사 151건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 정치 분야의 「“미국, 베네수엘라·이라크에 OPEC 탈퇴 압박”」(기사 8건)입니다.",
+  "overview": "최근 1주 중남미 관련 국내 언론 기사 174건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 정치 분야의 「“미국, 베네수엘라·이라크에 OPEC 탈퇴 압박”」(기사 10건)입니다.",
   "stats": {
-    "articles": 151
+    "articles": 174
   },
   "themes": {
     "economy": {
@@ -17,39 +17,82 @@
       "summary": "",
       "keywords": [
         {
-          "word": "룰라",
-          "count": 7
-        },
-        {
-          "word": "강세",
-          "count": 5
+          "word": "상승",
+          "count": 10
         },
         {
           "word": "압박",
           "count": 5
         },
         {
-          "word": "아시아",
-          "count": 5
-        },
-        {
-          "word": "상승",
-          "count": 4
-        },
-        {
-          "word": "헤알화",
-          "count": 4
-        },
-        {
           "word": "미국",
           "count": 4
         },
         {
-          "word": "하락",
+          "word": "아시아",
+          "count": 4
+        },
+        {
+          "word": "항공기",
+          "count": 4
+        },
+        {
+          "word": "증시서",
+          "count": 4
+        },
+        {
+          "word": "기업주식정보",
+          "count": 4
+        },
+        {
+          "word": "룰라",
           "count": 3
         }
       ],
       "items": [
+        {
+          "title": "기아, 멕시코 누적 100만대 판매 돌파",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "기아, 멕시코 현지 누적 판매 100만대 달성",
+              "source": "CNB뉴스"
+            },
+            {
+              "title": "기아, 멕시코 진출 브랜드 중 최단기간 '100만대' 판매",
+              "source": "매일일보"
+            }
+          ],
+          "span": "12.01",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "기아, 멕시코 현지 누적 판매 100만대 달성",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTV2ZlTmZ5OE9MOHdGTkZaMEc0bVVSa1V5QWVibHVfVGxQYU5NWmhUeFgwRV9JVEdNcVczU19HU0tkSWFKZjg0bzBJdkVXR1cwMThHcXRFM3pEeG14Y2VEb1NoUW00NlM3NkE4?oc=5",
+              "source": "CNB뉴스",
+              "publishedAt": "2026-12-01T01:41:35.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "기아, 멕시코 진출 브랜드 중 최단기간 '100만대' 판매",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE93VFNOR1FwVzF0TFZjR2l0X3BIUXBsT3R2TmxBa0ZUV3JId2Q0V25sZmxqTnZWYzEtVDhHQUdJTHFrRUFaZE9TbGlOdHNralhvRkh2M3dFdlV1eTlOenU4SF9sZlM?oc=5",
+              "source": "매일일보",
+              "publishedAt": "2026-12-01T01:34:02.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "기아, 멕시코 누적 100만대 판매 돌파",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zbndEVnFuTE11R1FnX0tialQ5T3h6QnpBWlAxc2RNY2NSajh4ZVZ4Q3ptQUtkMmNHTnhYNWRqOExEUkFZa1lvVlRsOHpnZ3lZbGhXRlNMeENfdmJaNTZIUmZOSVloN2FucjU40gFvQVVfeXFMUE9vQkFPd242UmliZWtmN0hpYmx6MWZqclpjSDFTdTdrcFdSM19RTTVmVV85UHVhbzNfdm9aOEJRZFVQNDNHRGoyQTVZVFdkMUhNZVEtREp4a2tUanlXMWF6QUk3NnZmQl8tNTNqUURz?oc=5",
+              "source": "한국아이닷컴",
+              "publishedAt": "2026-12-01T00:05:05.000Z",
+              "kind": "news"
+            }
+          ]
+        },
         {
           "title": "멕시코, 아시아에 관세 회피 단속 촉구…美 대중 압박 동참",
           "summary": "",
@@ -72,9 +115,9 @@
           "articles": [
             {
               "title": "멕시코, 아시아에 관세 회피 단속 촉구…美 대중 압박 동참",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE12NWQ2VVR4MlhiNUR5SE9ybVo4ZzBhQWQxRXZiWnUyaTE2N2phZC1JX0xZcTVsN29VMHVURndrcDBDa1g0LWg1TkE3TjJfZ05rcm1uUzg1YXlfai1VT3J1UNIBeEFVX3lxTE83cy1McEZqU0tpdzZfWVkzQ2NmV1VGMFdBbWQ3dWhqaV9XUExaM0U3VGtBUmh6OTVpVDVfdDZrSzdCN3dSTGRDT3VDTVd1OTA4RXY3OFo1YmVuN2htdEhmOVJTYW9VRGpLTF9mdlZDblZ3aW81TVZTbw?oc=5",
-              "source": "뉴시스",
-              "publishedAt": "2026-11-27T05:54:15.000Z",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJSWpjSXZEUlhva3JxZ21QLXl0ZUlSYWw3S1R3MTY3S2c4ZklzajlEWnNsRWU3by1MNll0UVpwa2R6YTVnMzVYZm1idDNHWDFVTVhXVE9tNVVGZw?oc=5",
+              "source": "파이낸셜뉴스",
+              "publishedAt": "2026-11-27T05:54:49.000Z",
               "kind": "news"
             },
             {
@@ -89,6 +132,102 @@
               "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBMNFdlSXdHSnR6dW9vOUtVal9FbEhLSjBmczZDbmRvQWlNUG45NkhjLXowRzJkcVpkSXBxUXhtbjhjYVZZTHpCNjhQSFl5eEV1cnkwQnpvb1BPR09MSnRpYUQzWGFUdUNrdTBFT2hONUwxZDBxeWU0?oc=5",
               "source": "TradingView",
               "publishedAt": "2026-11-26T17:01:43.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "그루포수페르비엘, 아르헨티나 증시서 5.25% 상승",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "그루포수페르비엘, 아르헨티나 증시서 5.25% 상승 : 기업주식정보",
+              "source": "재경일보"
+            }
+          ],
+          "span": "12.01",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "그루포수페르비엘, 아르헨티나 증시서 5.25% 상승",
+              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA1UU4zQmFIYVhMcFg1dWd6Q0p3NDFsdElNSnN1TGljWms1MHlBejhmdVhZOE9QdzNMaVFxNkFKTnhlRTJZVnBudThfVUJKLXFEV3pR?oc=5",
+              "source": "شبكة تواصل الإخبارية",
+              "publishedAt": "2026-12-01T04:45:59.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "그루포수페르비엘, 아르헨티나 증시서 5.25% 상승 : 기업주식정보",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1Qc04wSjNiRENzZTdWc2wtcHV5TXBIc09WNVNqQ1IzdWNVNGliQ01hZlhoV01FZDZVUU9Td2p4S2VpbVZxNFV0ZFM3VQ?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-12-01T04:44:05.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "인두스트리아스페뇰레스, 멕시코 증시 상승세 속 2.45% 상승",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "인두스트리아스페뇰레스, 멕시코 증시 상승세 속 2.45% 상승 : 기업주식정보",
+              "source": "재경일보"
+            }
+          ],
+          "span": "12.01",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "인두스트리아스페뇰레스, 멕시코 증시 상승세 속 2.45% 상승",
+              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE15YVpuTnVHUDVkUEFUOU5lZlV1dXgxQ3d1ZW1RSUQ3WDZoakc0bUt2SWxuRGFJOFROc24wVG4tLUV2TU9OU1B1TnBkQ0VVWTNoMnhR?oc=5",
+              "source": "شبكة تواصل الإخبارية",
+              "publishedAt": "2026-12-01T04:12:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "인두스트리아스페뇰레스, 멕시코 증시 상승세 속 2.45% 상승 : 기업주식정보",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE52Q05mNVE1STBSakNaVFhfakVSUFFYeWc3U0VPd1ZZWGJqYXlrTXlzQlZETC1Sbi1BZzFtRzhZX0hTeHk4ai1USk0zdw?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-12-01T04:03:09.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "그루포빔보 멕시코 증시서 2.3% 상승 72.82페소 마감",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "그루포빔보 멕시코 증시서 2.3% 상승 72.82페소 마감 : 기업주식정보",
+              "source": "재경일보"
+            }
+          ],
+          "span": "12.01",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "그루포빔보 멕시코 증시서 2.3% 상승 72.82페소 마감",
+              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1tVWFTNXV5alR4LTVLVjduNzliVWpGX1VfYm9sTGFFQTloUko5OEMzUl9tMGp1aUdPZ0RSNDJDWENmdmZHeWxlb0lyNE56bFQ0M3F3?oc=5",
+              "source": "شبكة تواصل الإخبارية",
+              "publishedAt": "2026-12-01T04:09:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "그루포빔보 멕시코 증시서 2.3% 상승 72.82페소 마감 : 기업주식정보",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBDV25BTzl1akJ4RWIxcGtJYVk2NTM0UkIyUFN5OC1CUi1VNDlGNThuc0o5OFZDb0ZDRUx5VW83ekR1M2c5UWJwVWY2TQ?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-12-01T04:08:09.000Z",
               "kind": "news"
             }
           ]
@@ -124,86 +263,6 @@
               "kind": "news"
             }
           ]
-        },
-        {
-          "title": "신흥국 GDP 비중 2034년 50% 돌파…세계경제 중심의 아시아·브릭스 이동",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "12.01",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 1,
-          "articles": [
-            {
-              "title": "신흥국 GDP 비중 2034년 50% 돌파…세계경제 중심의 아시아·브릭스 이동",
-              "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOEkzZXlLeWVxRjJCOVZpZnR6dmVxVEhTdHZ2em90RDY5dXJvN1JOblI0YzRrX3hTNkl2aWdiemg1VW5GNlFSVllfSnYwNGdYRlV6MU9IZHJWM1BTZVNhaFBDMWhTdGdNVy0wSzFobzZlTmh6S0JYeWVzNmdYRGdHSXEyTWs2NEFR?oc=5",
-              "source": "글로벌이코노믹",
-              "publishedAt": "2026-11-30T20:00:00.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "브라질 헤알 환율 강세, USD/BRL 주간 7% 하락과 재무장관 인선",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "11.30",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 1,
-          "articles": [
-            {
-              "title": "브라질 헤알 환율 강세, USD/BRL 주간 7% 하락과 재무장관 인선",
-              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1fNC1ud1hsZXlGVm5DYXdNMGtLc0prbGN2RldBTkVxZnU4WjE1RkdGbENfbTlUYWNWWUtVcURRMHJWcmZuZnc4ZklsMkJleFpmWXc?oc=5",
-              "source": "EBC Financial Group",
-              "publishedAt": "2026-11-30T06:29:00.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "북미 완성차 관세 압박에 수익 소멸…중국 브랜드 멕시코 공략 가속",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "11.30",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 1,
-          "articles": [
-            {
-              "title": "북미 완성차 관세 압박에 수익 소멸…중국 브랜드 멕시코 공략 가속",
-              "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNmU4OVktdU5wTDQ3X2lZazg0SHphTVI1eGlZNEhNbHVYOTdtMjBlVExlS25GVEFDbWpDc3pRMHFuUjdadjhjNkZnd0J4Wndsdy0yM1lnY042VnJLYlBzcTVyc3FybkZWc0Y5VlpkajcxNVl0OU92eTVJc084X3lvZmdIci1Hd0o2?oc=5",
-              "source": "글로벌이코노믹",
-              "publishedAt": "2026-11-29T21:48:38.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "멕시코 대학에 가전 들인 LG전자…미래 고객 잡는다",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "11.29",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 1,
-          "articles": [
-            {
-              "title": "멕시코 대학에 가전 들인 LG전자…미래 고객 잡는다",
-              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZRXRSN2R1RDhDN2NNWUVKWEZwZ2QyOVJha0JkQ0VwazVjWkJqbFJHMXJXbHcxNW80NmdiTHdIaHhtNFpUakRMVldfWXYtWS1RTUHSAVNBVV95cUxOU2J6clNBYjV4T1BMOWJnQWgzZTl6cm9QTVFBTURmWkp1dnhldkxqZENHMUpzUnVraUZYRm1WaVZaYUN0UDZzcGNlNUZvR3FVX2J5RQ?oc=5",
-              "source": "서울경제",
-              "publishedAt": "2026-11-29T08:39:05.000Z",
-              "kind": "news"
-            }
-          ]
         }
       ]
     },
@@ -213,46 +272,78 @@
       "keywords": [
         {
           "word": "트럼프",
-          "count": 13
-        },
-        {
-          "word": "미국",
-          "count": 5
-        },
-        {
-          "word": "밴스",
-          "count": 4
-        },
-        {
-          "word": "포클랜드",
-          "count": 3
-        },
-        {
-          "word": "한국",
-          "count": 3
-        },
-        {
-          "word": "수출",
-          "count": 3
-        },
-        {
-          "word": "조사",
-          "count": 3
+          "count": 9
         },
         {
           "word": "마두",
+          "count": 2
+        },
+        {
+          "word": "축출",
+          "count": 2
+        },
+        {
+          "word": "민심",
+          "count": 2
+        },
+        {
+          "word": "기후위기",
+          "count": 2
+        },
+        {
+          "word": "이라크",
+          "count": 2
+        },
+        {
+          "word": "OPEC",
+          "count": 2
+        },
+        {
+          "word": "탈퇴",
           "count": 2
         }
       ],
       "items": [
         {
-          "title": "베네수엘라, 마두로 축출 1년에도 민심 이반…트럼프 부정평가 63%",
+          "title": "멕시코 마약전쟁 20년, 살해된 사람 53만명 넘었다",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "마두로 축출 1년…트럼프에 등 돌리는 베네수엘라 민심",
+              "title": "멕시코 '마약 전쟁' 20년…한국군 총병력 맞먹는 53만명 피살",
               "source": "연합뉴스"
+            }
+          ],
+          "span": "12.02",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "멕시코 마약전쟁 20년, 살해된 사람 53만명 넘었다",
+              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBrVExSWVR2ckJWQzlna2pKTElFVldPckJRQmlYUHIxbmczdHhVNVpwSm5KdVJoeThoVUVVaWNPVF9VWXNqenkwc2JuMzBkNXJMOWhV?oc=5",
+              "source": "شبكة تواصل الإخبارية",
+              "publishedAt": "2026-12-01T17:56:59.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "멕시코 '마약 전쟁' 20년…한국군 총병력 맞먹는 53만명 피살",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8tTjVSVjNaU09pTHBCN25UclJBUDgwbElfaUtOcmRhVEFGUWhmTHc3TEsyRVlrTWxiQzc1Mm8zSjZaYTBlblFHVk5qQXM1QmtGdEc3eDhROWFJdVJHeGhwNdIBYEFVX3lxTE8tTjVSVjNaU09pTHBCN25UclJBUDgwbElfaUtOcmRhVEFGUWhmTHc3TEsyRVlrTWxiQzc1Mm8zSjZaYTBlblFHVk5qQXM1QmtGdEc3eDhROWFJdVJHeGhwNQ?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-01T17:15:50.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "마두로 축출 1년…트럼프에 등 돌리는 베네수엘라 민심",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "베네수엘라, 마두로 축출 1년에도 민심 이반…트럼프 부정평가 63%",
+              "source": "뉴시스"
             }
           ],
           "span": "11.30",
@@ -262,29 +353,29 @@
           "articleCount": 2,
           "articles": [
             {
+              "title": "마두로 축출 1년…트럼프에 등 돌리는 베네수엘라 민심",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9OX0NkR1JjUlEySTVZYWpZd01IeUFTSlhvcElwTWhMdnVmcGVwd09pQllrMDRUY1JtQWdJRFZXTEtnMmE5alk4eWxqNE5BcjZ6OF9WVXJMVU1KRzJYVXJrcVRQQVJzSS1qSWIw0gFvQVVfeXFMUFV1V2ZiODRkT2s3UlRNU2xnTHdGM0ZJWXUya19lcVN0RGFqdExoZlpVb0RmYzRZLS0wXzk4bmdYVzBnZC1UM2JCOWN2Nmg2SHlDZWZUY0VvTGhGZHJsS2tVOHFFSThXYlY1ZmJmamRR?oc=5",
+              "source": "자유일보",
+              "publishedAt": "2026-11-30T07:13:00.000Z",
+              "kind": "news"
+            },
+            {
               "title": "베네수엘라, 마두로 축출 1년에도 민심 이반…트럼프 부정평가 63%",
               "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCa2x4MUdFc3dMV1ZvOVo2NFIzM09vVWliaVlUaEtKMkZlUjFxV0xybnRGWktYSjBsbzZ6Z29fR1lLVkxCY2Rja0laX1BucjVDYnhUV0s4aGJqenN0bmlGNNIBeEFVX3lxTE9pa3FwZzAyOEUxWFlHYVJvbzB3OGhOUk5LZjdncXlBUVN2d0NTRFF2MkVZSVZ3aHZlbUZZb24xWHgwTE1EZTVNN1pfZDNzQkw1RFNpbWtqX29mN3JZN1FDaHZrdDFBWE1IMlI1WFBZcnJOeXFWQlJiQQ?oc=5",
               "source": "뉴시스",
               "publishedAt": "2026-11-30T03:08:32.000Z",
               "kind": "news"
-            },
-            {
-              "title": "마두로 축출 1년…트럼프에 등 돌리는 베네수엘라 민심",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE90YUR5WS0ySzV4Zi00VFJ6cXRpNnBCcGh4TzdQcnh4aTBOaEQ0RUF5a0xQaWZBcVM5eGdzcnludEFvNGxXa2l0ZmtPRmRNMGNuVWlVNi1BRFlYTWU3Z3J6TtIBYEFVX3lxTE90YUR5WS0ySzV4Zi00VFJ6cXRpNnBCcGh4TzdQcnh4aTBOaEQ0RUF5a0xQaWZBcVM5eGdzcnludEFvNGxXa2l0ZmtPRmRNMGNuVWlVNi1BRFlYTWU3Z3J6Tg?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-11-29T23:39:50.000Z",
-              "kind": "news"
             }
           ]
         },
         {
-          "title": "로이터 \"美, 베네수엘라·이라크에 OPEC 탈퇴 압박\"",
+          "title": "트럼프 행정부, 베네수엘라·이라크에 OPEC 탈퇴 압박",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "미국, 베네수엘라와 이라크의 OPEC 탈퇴 압박, 사우디아라비아 개입",
-              "source": "IDNFinancials"
+              "title": "로이터 \"美, 베네수엘라·이라크에 OPEC 탈퇴 압박\"",
+              "source": "조선일보"
             }
           ],
           "span": "11.28",
@@ -294,55 +385,43 @@
           "articleCount": 2,
           "articles": [
             {
+              "title": "트럼프 행정부, 베네수엘라·이라크에 OPEC 탈퇴 압박",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CZV9qeUxZUFhSTzRIV1drS21lbjJvOFNINThBR296dUNMY2xWX0ZvTVBtTjdBMGF2U2hlQ0FqQVhFcGUwZ0pxRWNXazNCUDJwWkNhUnVMTXNtcTE0LWg0U1ZlNks0V2dX0gFuQVVfeXFMUEx0QUotZGF0QU1lVi1SaF9icmRhdzMzTEc1alBtaWNrXzBoSlBDM1FYZU9JVzdRekloODhaV0FuYmJkay1LRHUxclVpVEdEUmtLSGUtbjdNMHZ0dktrZTczY2lfQTc2enNXV0dTeUE?oc=5",
+              "source": "머니투데이",
+              "publishedAt": "2026-11-28T05:19:06.000Z",
+              "kind": "news"
+            },
+            {
               "title": "로이터 \"美, 베네수엘라·이라크에 OPEC 탈퇴 압박\"",
               "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYUlocVBUVWNMcGRzaHpIaTN3VVJJSVhMNlNnNzcxazFwN21UUldpQS1VaVAtT1ZEYTJoWkxSYjBCcnpSc1ZCRDF1Yk5nM2VnZ1g2WXBSeFByaW5lZ29CSWk1QkdVeHV2Z2dlRHQtc0laOWotWU5CTU5iMVVSVGRPOTJPeW0?oc=5",
               "source": "조선일보",
               "publishedAt": "2026-11-28T01:12:25.000Z",
               "kind": "news"
-            },
-            {
-              "title": "미국, 베네수엘라와 이라크의 OPEC 탈퇴 압박, 사우디아라비아 개입",
-              "link": "https://news.google.com/rss/articles/CBMikgNBVV95cUxPZDJzSmtBRjU2MTB2emVUalVqYmM3cG1FTUctcGo1WlRCOVVTdW1UdXRzeDZMdXBvZGM1TlduU3N6VXBjTW9WQ0UzYm5GYXowaU80VEhReHZqSWh5NEdNdU9aaFJjU1hlYTNJbjEtNFRNazNRQThBdThjRGtYblAzUW5kbGhIVGh2akRZa0IxdS15VGZYQU9tZWlrd2N3VXB6LW5IdjVmNWltT0FXYWc2azNKZENfTzE0UVlhZkY3ckFlU3ZKcEhwRGJjc0JCTDNkZDNZZ2NPS0d5Z3otUUdtYk90eU8xa2Z0Smp1SlZGcXozcU9MdzZOWmhET3phaUlXZU5hMVZyZmE3NnppWU5MSVRvQ1lFX3dwMDF1anhucHRPWXhwNnRvNl9zRVdzcU9aTS1WUG9SVUJiMlRJZG1GVFNwR0lnOWZORkpXU2NOUm9aeHdiMFc5RjFRYmMzZm9rQXdyamxWU091Z3JveEVRUFZ5eVh3MGRQN2NpR0ItZWlxcnEyM2s1UHVpNjcwWnVlTHc?oc=5",
-              "source": "IDNFinancials",
-              "publishedAt": "2026-11-27T16:20:00.000Z",
-              "kind": "news"
             }
           ]
         },
         {
-          "title": "미 상원, 밴스 '정치 후원자에 원유 사업 특혜' 의혹 조사",
+          "title": "‘브라질 위한 K2’…韓 흑표 전차, 남미 최대 시장 두드린다 [밀리터리+]",
           "summary": "",
           "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "美상원, 밴스 '정치 후원자 원유 사업 특혜' 의혹 조사",
-              "source": "연합뉴스"
-            }
-          ],
-          "span": "11.24",
+          "headlines": [],
+          "span": "12.02",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
+          "sourceCount": 1,
+          "articleCount": 1,
           "articles": [
             {
-              "title": "미 상원, 밴스 '정치 후원자에 원유 사업 특혜' 의혹 조사",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9WX2k4UFFkQTFHQjNseUQ3ZlI2X2NWdVczaGkzUFR0cWc3bWN1QWtDeXBKd012dHhqM1RMVDg4cE9lNHBHbk0tUlFzQW5KTF9MT0ZNR19hU181VG16ZWlYSmRtRk4ybnBMcHc?oc=5",
-              "source": "SBS 뉴스",
-              "publishedAt": "2026-11-24T06:24:29.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "美상원, 밴스 '정치 후원자 원유 사업 특혜' 의혹 조사",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1kaEoxdUdEU0M1UC1zRC1FY1ctZzZid3d4VmF3cjR1N1JCYktUeFB3RS02QjIzc3hoMWhoTzQ3Wnd1NXhsRnF4YUF5Sm5tQVcxQWZOWXdXY0VqS0XSAWBBVV95cUxQY1FpblZvMzViWGNoaEExLW54Z3RZMDFNLU9ENmdxMWFGMl9ld290WjhaQ1p0SHJuQ04xTnhXWnFIT1NDSlFVSmkxZllmaGZUSkRDcjZEcmRTRVNuOGZ1RjY?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-11-24T06:03:15.000Z",
+              "title": "‘브라질 위한 K2’…韓 흑표 전차, 남미 최대 시장 두드린다 [밀리터리+]",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE84UFJkZUh3Ykp6UjFVR1hNcGVWQ25NMzVMdWxaNE9CejVmRzNpWlh5cF8ydEltRmE2Y1gtUGhWT3h6NkpwSmNmOWU0MC11NzdzQjV1cUVYQ3hWaWpYNGx0SkVzcFhacTVGSF90MEhOcy0?oc=5",
+              "source": "나우뉴스",
+              "publishedAt": "2026-12-01T22:00:00.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "NYT \"3차대전 더 가까워지나\"…약육강식 국제질서속 얽히는 전선",
+          "title": "스페이스X도 탈락...트럼프 ‘골든 돔’ 요격 SW 경쟁 재편",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
@@ -353,50 +432,30 @@
           "articleCount": 1,
           "articles": [
             {
-              "title": "NYT \"3차대전 더 가까워지나\"…약육강식 국제질서속 얽히는 전선",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE83RkptZ2NvTW9vVnVhWDROYkpmS2Jhc0F1X1R4Q2hXZG95SVNCSjIxWlU1Y29UZ3lOY3ROcm95a3h1dnlZM2k5SmV3bzRSNnNyUWVGd1JxNk5KYnNCRUZHN9IBYEFVX3lxTE83RkptZ2NvTW9vVnVhWDROYkpmS2Jhc0F1X1R4Q2hXZG95SVNCSjIxWlU1Y29UZ3lOY3ROcm95a3h1dnlZM2k5SmV3bzRSNnNyUWVGd1JxNk5KYnNCRUZHNw?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-11-30T18:41:59.000Z",
+              "title": "스페이스X도 탈락...트럼프 ‘골든 돔’ 요격 SW 경쟁 재편",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUNkNkelBTeHA3eTBuWU1CY2NDWmlWbUFtTE9QXzlZeDdwdERWSklEQnI2MTdqUHMySElNaDBFTEtwUjVhaHN1UVYwMTZPUFR2eGZyZkFJYlk2aVRBRTR5WEhjSmQ?oc=5",
+              "source": "www.ppss.kr",
+              "publishedAt": "2026-12-01T10:57:12.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "Ask HN: Apple이 제 개발자 계정을 정지한 지 69일째인데 담당자가 아무도 응답하지 않습니다",
+          "title": "세계 인간개발지수 상승세 둔화...전쟁·기후위기에 국가 간 격차 심화",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
-          "span": "11.30",
+          "span": "12.01",
           "days": 1,
           "hasPress": false,
           "sourceCount": 1,
           "articleCount": 1,
           "articles": [
             {
-              "title": "Ask HN: Apple이 제 개발자 계정을 정지한 지 69일째인데 담당자가 아무도 응답하지 않습니다",
-              "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTzhYbjFBanU3eUlkVldJX1dmSGV6UmlIMTAtUGVUT2FxUHZGeUNnZHpBeUVHbVdZM3NYUXZLLWQyN2ZUZEdNWmg5YkhCUlRzWlVtdzRjOXlQempqd2lLOEQxQ25wUWlUQXp5QzFnaWZDc09iRTVkN2gtZDVwNE03U1gzX2VmRFFFQ3o3N1lhZEpnUQ?oc=5",
-              "source": "GeekNews",
-              "publishedAt": "2026-11-30T11:32:18.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "이제 토너먼트다! 32강전 스타트→크로아티아 vs 우루과이, 멕시코 vs 아르헨티나 '빅뱅'[U17월드컵]",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "11.30",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 1,
-          "articles": [
-            {
-              "title": "이제 토너먼트다! 32강전 스타트→크로아티아 vs 우루과이, 멕시코 vs 아르헨티나 '빅뱅'[U17월드컵]",
-              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5CS2t2ejRSZkFzZ3dfZTNKRlg2dWRqZlpMYUt6NU9ONXZ3R3lFcVZkSmpUdkt1NGRERHdoZlF3WXhITnFYNnFJOC1VRGpWWjIwSjI1MjdMYktVZXhxSnFRTWkwODZmSWVtTkdkR0ZZWmNtSFZoSjdmcQ?oc=5",
-              "source": "네이트",
-              "publishedAt": "2026-11-30T09:21:00.000Z",
+              "title": "세계 인간개발지수 상승세 둔화...전쟁·기후위기에 국가 간 격차 심화",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWc0FBUUpKdUlzSVdCQjctekk0TzZJQ0pJS2ljX195UkQxYldxSTRJblk0ZXU4enVzcUNOc25iaVVFMjJycTV6TXRXcDVpMnFXQ3IzRlFSeGQxRUtsLU1qcHFBV3BGWlU?oc=5",
+              "source": "M이코노미뉴스",
+              "publishedAt": "2026-12-01T07:15:37.000Z",
               "kind": "news"
             }
           ]
@@ -408,36 +467,36 @@
       "summary": "",
       "keywords": [
         {
-          "word": "룰라",
-          "count": 8
-        },
-        {
-          "word": "OPEC",
-          "count": 8
+          "word": "미국",
+          "count": 13
         },
         {
           "word": "트럼프",
-          "count": 8
-        },
-        {
-          "word": "미국",
-          "count": 7
+          "count": 12
         },
         {
           "word": "이라크",
-          "count": 7
+          "count": 10
+        },
+        {
+          "word": "OPEC",
+          "count": 10
         },
         {
           "word": "탈퇴",
-          "count": 7
+          "count": 10
+        },
+        {
+          "word": "룰라",
+          "count": 9
         },
         {
           "word": "압박",
-          "count": 6
+          "count": 9
         },
         {
-          "word": "재무장관",
-          "count": 6
+          "word": "관세",
+          "count": 7
         }
       ],
       "items": [
@@ -459,11 +518,11 @@
               "source": "뉴스1"
             }
           ],
-          "span": "11.28~11.29",
-          "days": 2,
+          "span": "11.27~11.29",
+          "days": 3,
           "hasPress": false,
-          "sourceCount": 8,
-          "articleCount": 8,
+          "sourceCount": 10,
+          "articleCount": 10,
           "articles": [
             {
               "title": "미국 정부, 베네수엘라·이라크에 OPEC 탈퇴 권유…원유 공급 변수 부상",
@@ -501,10 +560,96 @@
               "kind": "news"
             },
             {
-              "title": "베네수엘라 OPEC 회비까지 막은 미국…산유국 결속 흔들기 : 국제",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBDTzVlM1JyZUtyYXFSSkJIcndIUnVPQ2RHMjM1Q3ZkM1lmVVRxUURqWVhMMWNjSDgza2FLZTNXRXhtYnUwdTM3Mmt3MA?oc=5",
-              "source": "재경일보",
-              "publishedAt": "2026-11-28T00:36:46.000Z",
+              "title": "美, 베네수엘라·이라크에 OPEC 탈퇴 압박…산유국 결속 흔들기",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE15bDhNUXFNM1RqaFB6dFhUWEFMWFl1bmxFV2dCT1kxb3ROX3JBN0xQQm9BT2lDbllTZEtudWdfeEJvZUpXUzdjVXNzY1A1Y043TzgxNGpEQjU1ZVF0TzN1MjV1dGFORUlOWm90LTVhVQ?oc=5",
+              "source": "m.ajuabc.co.kr",
+              "publishedAt": "2026-11-28T00:40:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "中BYD, 멕시코 공장 확보 또 실패…닛산 공장, 베트남 빈패스트로",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "닛산 멕시코 공장, 베트남 빈패스트에 매각...中 비야디 고배",
+              "source": "뉴스핌"
+            },
+            {
+              "title": "BYD, 멕시코 진출 또 좌절..닛산 공장, 베트남 빈패스트가 인수",
+              "source": "파이낸셜뉴스"
+            }
+          ],
+          "span": "12.01",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "닛산 멕시코 공장, 베트남 빈패스트에 매각...中 비야디 고배",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBZVVBoMHI4akpTT1ZOTnMwTXdkVC1LXzRmN0Z0ZmttYzBzLTBkVGZiaEExV3FSMkpESzZMdkFERVFzYlZaNS14andPNHhuQ1I0NkxFakZqRzlBaW04?oc=5",
+              "source": "뉴스핌",
+              "publishedAt": "2026-12-01T05:40:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "BYD, 멕시코 진출 또 좌절..닛산 공장, 베트남 빈패스트가 인수",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByR1pyQmhWU2sxNkRBQ1BtcWVDS1hsUnF3TDRoallJbG0zOF80QU04aXBjZHYyUE01akJxeXh6cXZmeTVPWTFaMEdpanN6cjNrczR6VnJGQkxfQQ?oc=5",
+              "source": "파이낸셜뉴스",
+              "publishedAt": "2026-12-01T02:18:18.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "中BYD, 멕시코 공장 확보 또 실패…닛산 공장, 베트남 빈패스트로",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5c0tfUmR4UkJfNWFSeUNpNjBKaU0zeWtyQWJKY3lFckNrY0Z6eGFNQXVGTUJMWUI1UVJLZE1mczJaTExSZnZSR2pXWWZuUzlRUTI2c1JWUno3cTJLOFE?oc=5",
+              "source": "뉴스1",
+              "publishedAt": "2026-11-30T23:56:01.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "멕시코 남부서 규모 6.8 지진…\"지진 피해 보고 없어\"",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "멕시코 남부 규모 6.8 지진…피해 보고 아직 없어",
+              "source": "한국일보"
+            },
+            {
+              "title": "멕시코 남부서 규모 6.8 지진…수도에서도 진동 감지(종합)",
+              "source": "연합뉴스"
+            }
+          ],
+          "span": "11.30",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "멕시코 남부 규모 6.8 지진…피해 보고 아직 없어",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ST0FzME1ZM3poVjRUS0tJeWpUcUw5WGhQdndUYThtRTYzMnpxdFNTYlR4aDlhcl9mNm1yemlqVzVhRkdseEdzcGRxblMweXN4VDR3dnVvOXZxcmhkWkpkbUxCME1EaEdkRjNFcE9n0gFzQVVfeXFMUC1vNG9vYlh6Q2tPWEFOSDdPaWt5cFFNbWpLMmN1UFg5MVNnS0hCTVEycTVPRHlhYWZkNVZFSlByWjNEZFZGNXlGU2xEYW1hQTBiNV9ZaHNMRmdyRlVWOVNpaEJrY3IzeW5Mb1pPMDZrOUdMWQ?oc=5",
+              "source": "한국일보",
+              "publishedAt": "2026-11-30T14:53:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "멕시코 남부서 규모 6.8 지진…수도에서도 진동 감지(종합)",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WcU91MFYxMDNRdEt4aDhZbDRyV2Q1bDRGaHdlYjM3Umx1OW92QWxubjFXR3o0U2g2c3JZYmlvVnYtUVBrWU1kdDMxWTZzXzVtZU9FOUJUWi13ZlnSAWBBVV95cUxOMU9QNlNFY0hsVExmMnc4MkVvdk1jbW9zRE4xYmxNRHI0WXJNTGlhTnRzd0x5ZVhkWGMtM3ljZ2NDZkttQmVoc2hfVUE1Tm95S2hORVpJVzhvWnp2aVZ4dW0?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-11-30T14:33:04.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "멕시코 남부서 규모 6.8 지진…\"지진 피해 보고 없어\"",
+              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGUVNLaUZqQ0lvMXRJeGxKVk0zZGp5WjlCR1BDbFhVTk9wNTctME1DNWh5Rk0tWGFmblJqUVY4b3BfSmMtWFpUT29uOVhXT3BHVFI2bFF2c0x4a3N6Q3hXcmxsOV9RTjJtRXlUSC1hbV8yV2VWZkJYbdIBeEFVX3lxTFBGUVNLaUZqQ0lvMXRJeGxKVk0zZGp5WjlCR1BDbFhVTk9wNTctME1DNWh5Rk0tWGFmblJqUVY4b3BfSmMtWFpUT29uOVhXT3BHVFI2bFF2c0x4a3N6Q3hXcmxsOV9RTjJtRXlUSC1hbV8yV2VWZkJYbQ?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-11-30T14:20:30.000Z",
               "kind": "news"
             }
           ]
@@ -545,7 +690,7 @@
             },
             {
               "title": "국제법정, '포클랜드 제도 英석유개발 중단' 아르헨 요구 기각",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wU2tnVldEZFZuaml4Mk9aZ0NOWlJDeUtIODUyWDlzOGRmTXp4bEFIY1NzM3hYTERvM0s0Vk5ZXzJLRndxS3JqRnRwMXNqaVh5WVMwak40R3ExUUMxSGJ2SNIBYEFVX3lxTE1wU2tnVldEZFZuaml4Mk9aZ0NOWlJDeUtIODUyWDlzOGRmTXp4bEFIY1NzM3hYTERvM0s0Vk5ZXzJLRndxS3JqRnRwMXNqaVh5WVMwak40R3ExUUMxSGJ2SA?oc=5",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HbmFFbXRrY05UMFE3ZFQzM19Gd3NYM1RFLUFLX2NURzhuR3dyQlA4aUczSlRReHM3ZGFsa1M1cHNxSVB3aWZpVXJUY1J4cTBRdk1RQk1nYV9acHfSAWBBVV95cUxNcFNrZ1ZXRGRWbmppeDJPWmdDTlpSQ3lLSDg1Mlg5czhkZk16eGxBSGNTczN4WExEbzNLNFZOWV8yS0Z3cUtyakZ0cDFzamlYeVlTMGpONEdxMVFDMUhidkg?oc=5",
               "source": "연합뉴스",
               "publishedAt": "2026-11-28T15:46:22.000Z",
               "kind": "news"
@@ -553,129 +698,90 @@
           ]
         },
         {
-          "title": "멕시코 남부서 규모 6.8 지진…수도에서도 진동 감지(종합)",
+          "title": "멕시코 대통령, 美 DEA 제보 핫라인 개설에 공식 항의...\"또 다른 간섭\"",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "멕시코 남부서 규모 6.8 지진…\"지진 피해 보고 없어\"",
+              "title": "멕시코, 美 DEA 제보 핫라인 개설에 공식 항의…“주권 침해이자 또 다른 간섭”",
+              "source": "뉴스아이이에스"
+            },
+            {
+              "title": "멕시코 대통령, 미국 DEA의 카르텔 신고센터 개설에 공식 항의",
+              "source": "파이낸스투데이"
+            }
+          ],
+          "span": "11.28~11.29",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "멕시코, 美 DEA 제보 핫라인 개설에 공식 항의…“주권 침해이자 또 다른 간섭”",
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5fYmxMeUctQVB2NUJTWVVNamdyOTk5RjI5UV83VmhCem1ZaTV0Y2JIM19maTk0VDJHYkV4M1VRZ2NKc09ZTkc5bXBTdmtvTnBLZlNxWk92YVBOeVB0ZDBIWDZTYi1ycE02REFJVTNfT3R6d9IBckFVX3lxTE5fYmxMeUctQVB2NUJTWVVNamdyOTk5RjI5UV83VmhCem1ZaTV0Y2JIM19maTk0VDJHYkV4M1VRZ2NKc09ZTkc5bXBTdmtvTnBLZlNxWk92YVBOeVB0ZDBIWDZTYi1ycE02REFJVTNfT3R6dw?oc=5",
+              "source": "뉴스아이이에스",
+              "publishedAt": "2026-11-29T01:11:05.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "멕시코 대통령, 美 DEA 제보 핫라인 개설에 공식 항의...\"또 다른 간섭\"",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA0al9MRTJXZThqYkVGQThCWTJqUDRaUk1rTjliNlRlS2d4NlNqdlZ5MWdLZTlEZVBfYmZDektXLXZnY2JnMXNJQzBlV0NCMVZFM1Y4UXhHV3ppZnFQREFNa3I3T3loR3hNbHNqSEhtQWZYM00?oc=5",
+              "source": "동방일보",
+              "publishedAt": "2026-11-28T03:25:33.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "멕시코 대통령, 미국 DEA의 카르텔 신고센터 개설에 공식 항의",
+              "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNUxTSEVDRTQyQmFXQjVBb092aTBNWUJVYUhQNXFDNVVvYk1PZXZCdmpzeVZnQnVCRWluMkt3UDB2VWVVSnNNb1FuWDJ2U1pvU3NzNGxkb0dRWFZ4SkZnZ3lYSEFadGlPTkc3M3M0VTcwSzEwU0RtZVhmUUljaTRNZFFkSnBFbzl2U20yczNnd3FFWWdN?oc=5",
+              "source": "파이낸스투데이",
+              "publishedAt": "2026-11-27T23:57:41.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "멕시코 대통령, 쿠바와의 연대 재확인.",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "멕시코대통령, \"쿠바와의 연대 재확인\"..모든 쿠바 봉쇄 비난",
               "source": "뉴시스"
             }
           ],
-          "span": "11.30",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "멕시코 남부서 규모 6.8 지진…수도에서도 진동 감지(종합)",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4xT1A2U0VjSGxUTGYydzgyRW92TWNtb3NETjFibE1EcjRZck1MaWFOdHN3THllWGRYYy0zeWNnY0NmS21CZWhzaF9VQTVOb3lLaE5FWklXOG9aenZpVnh1bdIBYEFVX3lxTE4xT1A2U0VjSGxUTGYydzgyRW92TWNtb3NETjFibE1EcjRZck1MaWFOdHN3THllWGRYYy0zeWNnY0NmS21CZWhzaF9VQTVOb3lLaE5FWklXOG9aenZpVnh1bQ?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-11-30T14:33:04.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "멕시코 남부서 규모 6.8 지진…\"지진 피해 보고 없어\"",
-              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGUVNLaUZqQ0lvMXRJeGxKVk0zZGp5WjlCR1BDbFhVTk9wNTctME1DNWh5Rk0tWGFmblJqUVY4b3BfSmMtWFpUT29uOVhXT3BHVFI2bFF2c0x4a3N6Q3hXcmxsOV9RTjJtRXlUSC1hbV8yV2VWZkJYbdIBeEFVX3lxTFBGUVNLaUZqQ0lvMXRJeGxKVk0zZGp5WjlCR1BDbFhVTk9wNTctME1DNWh5Rk0tWGFmblJqUVY4b3BfSmMtWFpUT29uOVhXT3BHVFI2bFF2c0x4a3N6Q3hXcmxsOV9RTjJtRXlUSC1hbV8yV2VWZkJYbQ?oc=5",
-              "source": "뉴시스",
-              "publishedAt": "2026-11-30T14:20:30.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "아르헨티나, 중앙은행의 '정부 적자 돈 찍기' 법으로 금지",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "아르헨티나 의회, 중앙은행의 정부 지출용 화폐 발행 제한",
-              "source": "IDNFinancials"
-            }
-          ],
-          "span": "11.27~11.30",
+          "span": "11.27~11.28",
           "days": 2,
           "hasPress": false,
           "sourceCount": 2,
-          "articleCount": 2,
+          "articleCount": 4,
           "articles": [
             {
-              "title": "아르헨티나, 중앙은행의 '정부 적자 돈 찍기' 법으로 금지",
-              "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1sMDNrMnNycW9aYWtGTGxOQXhiVXBtdlZrelVYSlhwT3p4ZHZpdnM5dUE5NkpUSktpd0ZMNXBtU09KcWtTckdSMlN1RnU4dzZiUlR3amxicEktdFg2YjdWYTZoSQ?oc=5",
-              "source": "인터넷조은뉴스",
-              "publishedAt": "2026-11-30T10:11:01.000Z",
+              "title": "멕시코는 쿠바와의 연대를 재확인합니다.",
+              "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBESnNqcU5LSmw5cGxHWHJ6UFRHYVhabU0yb2pXYWFKUzBydmtVaXlac0hFUzVHZFQxRDNjcDdJVmxuOVl1QzRVQmljWEFCdUpDWmIxMFZTZVptMmhCQ3ZWVzVqQmpsSUFuRE96MXB3OS1WRlZhXzd6YUJB?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-11-28T00:31:05.000Z",
               "kind": "news"
             },
             {
-              "title": "아르헨티나 의회, 중앙은행의 정부 지출용 화폐 발행 제한",
-              "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxPbjE1ZXBlZTM5ekppQS1JZFFYdHBrWC0yMXhqT3VPUkNrLUxVYVVHcDJmc1VVWTg5YlZseXUtb2E3OUtwWVdnbkVzWTJoVU8zLVBqY1lHbU9RQnA5aU9KOFRrR2ZlUkZUWmVkOWxXQU15YWFJM1JDN3FVNngwRE8xNElMaTdxczlHWGczdnlpa05UVDFqZ09Ia1A5MjNzVkVpN2RCY21wRmgtN1FiUWhEbE9jUVJvZVpDSldyZ3VlbmY3cEZ6bGxHYUFiTXQ5VUNsTnV5RzNibGlLTG5tY1hZV1Zrdk1hYnRTUmM4NGlnNXVUS3AwdjY1U2Y0cWpQM2VQdXkxQmhmOUxNSldOWXlLWkxRRDRVVkFvRFo2UWRDOTBzNmwxRzdNUzk0bjNWYnJ1ZVRDekZXQXBOLU1sMkl1a19YZWxoVDFrN3ZxdGhSeWE0OWZOR0dqSUIzZjFfeXNabmxtSlZ4ay0yc2VUcng1Q0tCNl8?oc=5",
-              "source": "IDNFinancials",
-              "publishedAt": "2026-11-27T09:20:00.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "베네수엘라, 마두로 축출 1년에도 민심 이반…트럼프 부정평가 63%",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "베네수엘라 민심 돌아섰다…트럼프 부정평가 63% : 국제",
-              "source": "재경일보"
-            }
-          ],
-          "span": "11.30",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "베네수엘라, 마두로 축출 1년에도 민심 이반…트럼프 부정평가 63%",
-              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5DdW94TzBhdmNVWmxvWHhPcEdvV1p0X1Jla0s4Zy13Ulp5VTV2enFZWmR2UGVJeTZPQlhnSG5EaVpKRktZSzZ2R0d1b25sRWJ6UzI1eHZ1Z2ZKanVpQ0t4T3Zn?oc=5",
+              "title": "멕시코대통령, \"쿠바와의 연대 재확인\"..모든 쿠바 봉쇄 비난",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE94akNuMG44cHpselJ0X3FpWG54bWdlQjc3Y0dyb3FmSG1uTHZfYjZOSU1ROS1EVzIzYm4tbFJFUHlfX1hHS3V5ai1lVWRRVHNHdlR0a0JHS0hOZ2VUVlJNRNIBeEFVX3lxTE1vZVFyV3IwX0lpQVNpV3pFLXB3Vm1sWE5uVTdURkpTdzRNTDEzcEJyRWk2ampLTld1TlVYaXpPWVpuWjJzaHdGMUItUmV2T3pCd3paSjBIZnQzWlEwblBYanI1bDhfOHdhamZjeEhRc244UUhxV0w1bw?oc=5",
               "source": "뉴시스",
-              "publishedAt": "2026-11-30T03:08:32.000Z",
+              "publishedAt": "2026-11-27T00:05:04.000Z",
               "kind": "news"
             },
             {
-              "title": "베네수엘라 민심 돌아섰다…트럼프 부정평가 63% : 국제",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9YaTBmaWNsM2hRR05Md2h1eF9xR2YxcW5WM01yc01KV1BMWG1wbVBxSkd3TEVIa3l2cHBBR1dKNV9mejZMVks5Vk1jOA?oc=5",
-              "source": "재경일보",
-              "publishedAt": "2026-11-30T00:02:58.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "“마두로 내쫓으면 달라질 줄 알았는데”… 트럼프에 등 돌리는 베네수엘라 민심",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "마두로 축출 1년…트럼프에 등 돌리는 베네수엘라 민심",
-              "source": "연합뉴스"
-            }
-          ],
-          "span": "11.30",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "“마두로 내쫓으면 달라질 줄 알았는데”… 트럼프에 등 돌리는 베네수엘라 민심",
-              "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQ0J3WHBTUmdjdEU0XzBDUmFEV0J1Tk1SUjhpMW9nbFVxNnNjblVKY1BNeWYxSWxydU1YTF9xWnQxMnBwNTd6T3NsVklBVGdFNThwLUV2V0tpZFFDVzYtSEotZVFhTFU1XzVTdENpb3dMWHI2N2RJUGlFUF9vSzNQamVxaVdPNGpIYm9GeTROblBpU1dFb0VYY0dfQUhlMkt5SEh4OXdSR0ltQnlDcWtsX1VR0gGyAUFVX3lxTFBDQndYcFNSZ2N0RTRfMENSYURXQnVOTVJSOGkxb2dsVXE2c2NuVUpjUE15ZjFJbHJ1TVhMX3FadDEycHA1N3pPc2xWSUFUZ0U1OHAtRXZXS2lkUUNXNi1ISi1lUWFMVTVfNVN0Q2lvd0xYcjY3ZElQaUVQX29LM1BqZXFpV080akhib0Z5NE5uUGlTV0VvRVhjR19BSGUyS3lISHg5d1JHSW1CeUNxa2xfVVE?oc=5",
-              "source": "Chosunbiz",
-              "publishedAt": "2026-11-30T01:25:00.000Z",
+              "title": "멕시코는 쿠바와의 연대를 재확인하고 금수 조치에 반대한다.",
+              "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMVQwaGNPcjBINXZiT3FqRWJPT0hRa2prTUQxVDFzb09KWkdFZEIyUFlpVE9ZYTZTZ25Od2lkWVEtdEtvMHl6YjI1RW1MaDBTUFhyM1J0cTNzbG5WXzFLV3ZORDJRbDRkd200VVpNOXFKeV8tR1Q0R29id1B1MmhXLXo4WFJkdHItR0VzcndqYWI?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-11-27T17:06:10.000Z",
               "kind": "news"
             },
             {
-              "title": "마두로 축출 1년…트럼프에 등 돌리는 베네수엘라 민심",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE90YUR5WS0ySzV4Zi00VFJ6cXRpNnBCcGh4TzdQcnh4aTBOaEQ0RUF5a0xQaWZBcVM5eGdzcnludEFvNGxXa2l0ZmtPRmRNMGNuVWlVNi1BRFlYTWU3Z3J6TtIBYEFVX3lxTE90YUR5WS0ySzV4Zi00VFJ6cXRpNnBCcGh4TzdQcnh4aTBOaEQ0RUF5a0xQaWZBcVM5eGdzcnludEFvNGxXa2l0ZmtPRmRNMGNuVWlVNi1BRFlYTWU3Z3J6Tg?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-11-29T23:39:50.000Z",
+              "title": "멕시코 대통령, 쿠바와의 연대 재확인.",
+              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQy1tanN2eUJRaURNYWhCN21CZWx4dHQ4Q0F5RXU1eTl0UFZVbnhxQWZsTFVhM2ZpYzMzYlVFSExjdHotcHZRTy1qYnNTVEtydHZnaGNjdndBRzFodlM5aDFvZ2NJcU8zWGFsRzBubzBKN2tMODdFSWl3VXJidmhwSFBn?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-11-27T03:37:35.000Z",
               "kind": "news"
             }
           ]
