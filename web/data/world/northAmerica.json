@@ -2,14 +2,14 @@
   "region": "northAmerica",
   "label": "북미",
   "range": {
-    "from": "2026-11-26",
-    "to": "2026-12-02"
+    "from": "2026-11-27",
+    "to": "2026-12-03"
   },
-  "updatedAt": "2026-12-01T22:11:17.779Z",
+  "updatedAt": "2026-12-02T22:16:05.015Z",
   "ai": false,
-  "overview": "최근 1주 북미 관련 국내 언론 기사 249건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 경제 분야의 「美USTR, 14개 경제주체에 과잉생산 관세…韓 15% 상한 유지(종합)」(기사 7건)입니다.",
+  "overview": "최근 1주 북미 관련 국내 언론 기사 250건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 경제 분야의 「트럼프 “관세 없인 미국 웃음거리…한국·중국·일본서 생산하면 엄청난 관세”」(기사 6건)입니다.",
   "stats": {
-    "articles": 249
+    "articles": 250
   },
   "themes": {
     "economy": {
@@ -17,109 +17,163 @@
       "summary": "",
       "keywords": [
         {
-          "word": "과잉생산",
-          "count": 17
+          "word": "트럼프",
+          "count": 14
         },
         {
-          "word": "트럼프",
+          "word": "인상",
           "count": 11
         },
         {
-          "word": "AI",
-          "count": 10
-        },
-        {
-          "word": "반도체",
-          "count": 10
+          "word": "상승",
+          "count": 11
         },
         {
           "word": "한국",
           "count": 9
         },
         {
-          "word": "인상",
-          "count": 9
-        },
-        {
-          "word": "상한",
+          "word": "과잉생산",
           "count": 8
         },
         {
           "word": "중국",
+          "count": 7
+        },
+        {
+          "word": "국채금리",
+          "count": 6
+        },
+        {
+          "word": "AI",
           "count": 6
         }
       ],
       "items": [
         {
-          "title": "美USTR, 14개 경제주체에 과잉생산 관세…韓 15% 상한 유지(종합)",
+          "title": "트럼프 “관세 없인 미국 웃음거리…한국·중국·일본서 생산하면 엄청난 관세”",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "미국, 중국 등 14개 경제주체에 '과잉생산' 관세...한국은 15% 상한 유지할듯",
-              "source": "BBC"
+              "title": "트럼프 \"관세 없었다면 미국 웃음거리…한중일서 생산시 엄청난 관세\"",
+              "source": "뉴스핌"
             },
             {
-              "title": "‘15% 상한’ 유지한 미국…이번엔 ‘과잉생산 관세’ 예고",
-              "source": "JTBC"
+              "title": "트럼프 “한국·중국·일본서 생산하면 엄청난 관세…美에 공장 지어야”[1일1트]",
+              "source": "헤럴드경제"
             },
             {
-              "title": "미, 14개국에 '과잉생산' 관세‥한국 '15% 상한' 유지",
-              "source": "MBC 뉴스"
+              "title": "트럼프 \"관세 없으면 미국 웃음거리…한중일서 생산하면 고율 부과\"",
+              "source": "머니투데이"
             }
           ],
-          "span": "11.25~11.26",
-          "days": 2,
+          "span": "12.02",
+          "days": 1,
           "hasPress": false,
           "sourceCount": 6,
-          "articleCount": 7,
+          "articleCount": 6,
           "articles": [
             {
-              "title": "미국, 중국 등 14개 경제주체에 '과잉생산' 관세...한국은 15% 상한 유지할듯",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBwbG1kVTFxSl9ndnVoekZ0TGtjUFR0d045UjJtWTVsY05pTDFHZjlYX2xNbWtlVkRXNWYxNklTWTYzTkdwcGEyblVJRnJNT2kzd2RfVXZjWFpkR3cxcFHSAWNBVV95cUxQWFpEMk9aMXlRQWNQMk83NzhRcWJsTW5WYnRtSEdzbndaRTFmM09SZ3RJSUsyWURTU1F1QkVYRDdIQkRScVowN2ZMUFJBWU9RTF8zQVFrV1M2ZFRwa2xQcThERFE?oc=5",
-              "source": "BBC",
-              "publishedAt": "2026-11-26T03:54:05.000Z",
+              "title": "트럼프 “관세 없인 미국 웃음거리…한국·중국·일본서 생산하면 엄청난 관세”",
+              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNclVnTzhQTUlmQmVfZEFSRFRabk8xbWVPTURNN1BURWR4eFY0azhUOVpiTklmU09SbWdVQXY3b09HTmdPYU54MzFSSDJDZEJWSDBaU2pLYzlpN0RoVnlWRXRn?oc=5",
+              "source": "미주중앙일보",
+              "publishedAt": "2026-12-02T01:57:00.000Z",
               "kind": "news"
             },
             {
-              "title": "美, 한국 등에 '과잉생산' 관세…15% 상한은 유지",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wNElqOHNUUUVBZ1dReThubHR4ay1DYi1DYWFtbGdsR3pLYU9HX3BJSWlzQ3VqSWhiZ0FjM2ktRkQwNFJuMWZ4eWsxWWNKU3BWdWVwMjVreVpNZGFhTEc1VtIBYEFVX3lxTE0wNElqOHNUUUVBZ1dReThubHR4ay1DYi1DYWFtbGdsR3pLYU9HX3BJSWlzQ3VqSWhiZ0FjM2ktRkQwNFJuMWZ4eWsxWWNKU3BWdWVwMjVreVpNZGFhTEc1Vg?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-11-25T23:25:32.000Z",
+              "title": "트럼프 \"관세 없었다면 미국 웃음거리…한중일서 생산시 엄청난 관세\"",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QZE9rMWhaeVd1NmFkYkZnakpHQnpDUUgyZE4xdWJfR1A2aXhNOWNQekV4ZjJrZllrYkU2cF9od1pCajhWQkROS1dPRWNOc3FTb0swalRyZVp6UVpF?oc=5",
+              "source": "뉴스핌",
+              "publishedAt": "2026-12-01T23:26:00.000Z",
               "kind": "news"
             },
             {
-              "title": "‘15% 상한’ 유지한 미국…이번엔 ‘과잉생산 관세’ 예고",
-              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0xRUdaOGtpdERuX2ZyWVhSOGlzX2hIQmtCVTJCd3FRMG82TUQ0ZFNrZ2RVUHdJelNWR3dCX18xajNuS2dPVHdlQ2FvcUp0Mk1ndlpoZQ?oc=5",
-              "source": "JTBC",
-              "publishedAt": "2026-11-25T23:00:07.000Z",
+              "title": "트럼프 “한국·중국·일본서 생산하면 엄청난 관세…美에 공장 지어야”[1일1트]",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAtRTk0QXhCbmxrejR1UXZ3OFlsZ3VrREoyZ1VtSlBXU28xLW9lME1JeWVPSjlwZmI1bXpNdWZHYkg4U0o4LUtVZXluUEpSbUp3eU9NREtR?oc=5",
+              "source": "헤럴드경제",
+              "publishedAt": "2026-12-01T20:45:31.000Z",
               "kind": "news"
             },
             {
-              "title": "미, 14개국에 '과잉생산' 관세‥한국 '15% 상한' 유지",
-              "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE05U09Ld29mN3JiZ0FnakdmUGo4U015VTJINTFLM1NxSlNBOWZwblpZb1NLQ29tb2dGdGRDWm9jMkZramI1dkZYNDJfeXNXZHZUV2dLbkNzeEpWMS1xWHhoRTBYMnl4SFFsbUpQVnRaZVBlSjlXZ1lfZHVB0gF6QVVfeXFMUHRkVHZRV203OFZaY0FVVGlGNGhDV29ocHBhNUt6UEJpRXR6R3IzTVR4eGduX1A3a3V3aGNrazM0b0VXZ0hrZGFNVVJtenJvZzNTTTFuZ2pNUEJvb0pXdnFSRVBkODVXVTVpNGFPZWlrWjNFQ3ZNYWs5Tnc?oc=5",
-              "source": "MBC 뉴스",
-              "publishedAt": "2026-11-25T21:05:47.000Z",
+              "title": "트럼프 \"관세 없으면 미국 웃음거리…한중일서 생산하면 고율 부과\"",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBrdkl4b0tCY1Vsb0J3Z09FS0tHMk1pOThHXzBRbEtWbk8xbUV6bFZUbUlOU0ZPQzBrRGNmeWp2bWFuWV93bWlaNFg4bUxpV2gwTjZMdGdwOWZmbjE3RFBrdVZQZjNONmtq0gFuQVVfeXFMTThVbTU4VWRYczFkTzg1RW9raDZ0MXlJVFFMT2RYcHNNcGFPZmU5bHk5bkp2T1YwMW9FZGJ0Ym41emU0c1dCR1htdWdMdHN2YW1hZWZ3akhoMXhJR2VRNkJPN3QyTGlEeWVBR0k1RUE?oc=5",
+              "source": "머니투데이",
+              "publishedAt": "2026-12-01T20:33:56.000Z",
               "kind": "news"
             },
             {
-              "title": "美 '과잉생산 관세' 발표 예고…\"한국엔 15% 상한 유지\"",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vaFA4WHMxLXFJczl0dmpFMlFnZkRfUFpTTjZnb1BkMjNDWFhVa3lVdTN3TE1CYjlQc3g4TnMxWXg5Y1hjNjZsWE1CNUN3aTRaMC1iallsaTE5UQ?oc=5",
-              "source": "한국경제",
-              "publishedAt": "2026-11-25T14:14:26.000Z",
+              "title": "트럼프 \"韓·日·中서 생산하려면 엄청난 관세 내야\"",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54cUhMUU4ycmt6Z1Ayb29Cb2pIaWxYYWozOHBWZlZOZUFzQ3JuSlpXSHhVWGZSSl9XT1o5T1QybDNXN2RXcXpiaEZmNldsM0cwSWxzci10ZF9PUQ?oc=5",
+              "source": "파이낸셜뉴스",
+              "publishedAt": "2026-12-01T20:33:32.000Z",
               "kind": "news"
             },
             {
-              "title": "미 USTR, 14개 경제주체에 과잉생산 관세···“한국·일본·EU 등은 관세 15% 상한 유지”",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5od2xiQmxRLW16ZFV1aWxqTWJPcm96eWFNYkszak1RZ1FSbllpbkF2aC1FRHgyWDlqSjR4ZFo5N2NucUpSQlkwaDNtclR6U3Y3S3VqbGdoQkg5d9IBX0FVX3lxTE5OMzMyQmd2OW41LXB4VjNXLW4xVDNDNjFSMUpiT0JzeDV4TzBVYmhlazBtZkdVSF9KanAwbzBBSGtsRnUxclJ3OXJUNzFidkt6Unh0QURBbEdKSm5mU1Iw?oc=5",
-              "source": "경향신문",
-              "publishedAt": "2026-11-25T13:26:00.000Z",
+              "title": "트럼프 “관세 없인 미국 웃음거리…예상보다 효과 좋아”",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBaUDlPa0tydjVpWmFuVmlNVnRQVk9GNkVUTmxVMk9OWFQtZ25sZl9yc2laUERYTnVzOGpxUEoxLVNYS2tIX0xrLUpBYWdfVVUyYlFNaFY0ZmM5dWs?oc=5",
+              "source": "KBS 뉴스",
+              "publishedAt": "2026-12-01T20:06:00.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "미국 301조 과잉생산 관세 대응 민관합동 TF 회의 개최",
+          "title": "미국 국채금리 일제히 상승…10년물 '5%' 다시 돌파",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "미국 국채금리 일제히 상승‥10년물 5% 다시 돌파",
+              "source": "MBC 뉴스"
+            },
+            {
+              "title": "美 국채금리 일제히 상승…10년물 5% 다시 돌파",
+              "source": "연합뉴스 한민족센터"
+            },
+            {
+              "title": "美 국채금리 일제히 상승…10년물 4.98%로 5% 눈앞",
+              "source": "마켓인"
+            }
+          ],
+          "span": "12.01~12.02",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 4,
+          "articleCount": 4,
+          "articles": [
+            {
+              "title": "미국 국채금리 일제히 상승‥10년물 5% 다시 돌파",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9uSHl2dGhxSU9sZnlMX3l1RWhyV21hNGZsOVhSelM3RlV6QzlBSnItTDJmelkzS29yQnMxc3JBVHAxMWlWQTBabnJCczNvcDZkYWFZLVd6MzhUVnFmZUF0ZV9RVXZ2eVRJZWhLRFdLSUZ6SEFz0gF0QVVfeXFMUEJDUUhSdzE2MnFHdEZnWXpobU5DTjVna2VOTkVCSDRBVHNsMFdyUk9JRkxxNEhBMVByczBjWFFMcXRtRjdjSnZoWVZhY3lHWlI1WlE2S1Fib1h3UlpnekdpOUU0R2djSGQzQjlULS1WYzNJRXk?oc=5",
+              "source": "MBC 뉴스",
+              "publishedAt": "2026-12-02T00:10:55.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "미국 국채금리 일제히 상승…10년물 '5%' 다시 돌파",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KRXhzc2Zqb0NxbXNUcUh5dmpBbFcyT2RXZE1Ob2dEVGtzRFV2TjlRMXZUUmpBWVdiZzVaaS1ndV9PWXhyUG9hNlBXY0VRZldQUzRPRi00TERpZw?oc=5",
+              "source": "한국경제",
+              "publishedAt": "2026-12-02T00:04:34.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "美 국채금리 일제히 상승…10년물 5% 다시 돌파",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAzelA3cTRDdkdGVFFQM1p6Q2cwa2VrMTBoYUlJdnJWNlh6YjdPR2tkZm5rOUl5aENVOHk4b29wWDNoVmtBems3TG0zT1ZlVHE5THJLaVc3OHVBUFp4bUxXQ2duQVJOOGc5dUJ3d2ZhUGZTYjJZ?oc=5",
+              "source": "연합뉴스 한민족센터",
+              "publishedAt": "2026-12-01T23:39:12.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "美 국채금리 일제히 상승…10년물 4.98%로 5% 눈앞",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBiaVoyUFkzWGJGenlUSVI4NXBZOTkzUWRzSUlneHQ2eXhCV2RkNUpzVHo2ZGU3Q1NOaDk0VVJWMTF6dFQyczB4MGdheHJVREVuZnBJTEhRSV9YWWxDaHRaLXNpTTljLTNKTXZTeW1nSmRSc1E?oc=5",
+              "source": "마켓인",
+              "publishedAt": "2026-12-01T07:53:56.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "정부, 미국 301조 과잉생산 관세 대응 민관합동 회의",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
@@ -130,25 +184,14 @@
             {
               "title": "美 과잉생산 301조 관세 대응 본격화…정부, 민관 TF 가동",
               "source": "전기신문"
-            },
-            {
-              "title": "미국 301조 관세 관련 민관합동 TF 회의…\"사실관계 확인\"",
-              "source": "연합뉴스TV"
             }
           ],
           "span": "12.01",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 4,
-          "articleCount": 4,
+          "sourceCount": 3,
+          "articleCount": 3,
           "articles": [
-            {
-              "title": "미국 301조 과잉생산 관세 대응 민관합동 TF 회의 개최",
-              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvRmpZMEZCaTBzNG1aWnVBNGRhUURmemZzd19zNTk5bGZpSnpyWTV2ZXlZWXhseF80RHRXZEF2OUZKTEZOYS1lNWJKX0RvUVRHVHZJQ0VNUXZCLS1RWVVnSTN3YnBTNWVLd2dxaA?oc=5",
-              "source": "산업통상부",
-              "publishedAt": "2026-12-01T02:58:24.000Z",
-              "kind": "news"
-            },
             {
               "title": "산업부, 美 301조 과잉생산 관세 대응 민관합동 TF 회의 개최",
               "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBBd2l4c3hlWC05VlFJNERVSUNkUHNyUnFaNmZCZzJLWGpNbnhaSXpXWGVNWVhMZzZ6UktLVnN4Q0d5SlJQbUtOS1Q1cGVnaFhiQUVNbTF0YU1iQXRKUVhZ?oc=5",
@@ -157,61 +200,93 @@
               "kind": "news"
             },
             {
-              "title": "美 과잉생산 301조 관세 대응 본격화…정부, 민관 TF 가동",
-              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9MblltZWtMaGVMdUxueXR4RlJmMGJ5YlFXX3JnUm1fRGhHNVRPVG5jMHg5a3Nvb0V3Z0lsb0g3c1NTR2dFX1FNWHlQWFZhU0ZNYUNhRFNTY1hYZ3JBc1pfbFZEMTNDZG8xSkVwNE9MLTDSAXBBVV95cUxPTG5ZbWVrTGhlTHVMbnl0eEZSZjBieWJRV19yZ1JtX0RoRzVUT1RuYzB4OWtzb29Fd2dJbG9IN3NTU0dnRV9RTVh5UFhWYVNGTWFDYURTU2NYWGdyQXNaX2xWRDEzQ2RvMUpFcDRPTC0w?oc=5",
-              "source": "전기신문",
-              "publishedAt": "2026-11-30T21:03:47.000Z",
+              "title": "정부, 미국 301조 과잉생산 관세 대응 민관합동 회의",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95VlRld09XZUd2VVZXR3lWVGpvTW9hMF9aY1Z3RV9NV1RNbU5UNjVmSHJIaDJKWHpJd0hlUUctNkRiT19JUk5tTjhaU1hSQ1MyYW1NTUFGWTU1NW_SAWBBVV95cUxOR2lwSTZZZ0hlLWl5eDZqNlc0U0E2UXZsVi10eGk2bDBfUkpJSkE2SWp0NUxOVW1MZHZPMmFYRlJrYnhKWnMxU2htcUVkZTdGVlVkNHEwRWU5eHBZTXNObHc?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-11-30T21:00:05.000Z",
               "kind": "news"
             },
             {
-              "title": "미국 301조 관세 관련 민관합동 TF 회의…\"사실관계 확인\"",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5QNklLOVVkYVNacG4zeXZMQUp1b0lodHNiVDN3bUU2UDRkNENteWxzS3ZYMWFmLU9iQjFGT2ZsOVZId1AxVlNiUVlUemdTUGtfbjQ5aU1HdUNzdmtQdGVQTXlGZFZnWk0?oc=5",
-              "source": "연합뉴스TV",
-              "publishedAt": "2026-11-30T21:00:50.000Z",
+              "title": "美 과잉생산 301조 관세 대응 본격화…정부, 민관 TF 가동",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBIVFZCbTdKUmJGTUFnbkJqV2prNjJXZmktbFVCRms5aFNZcEJoTEpLWW8xUy1ZYmF3ZExyTGFIQ1J4RGRDVzg5RWJKMnljYno0a2FYWk5RaW5wRlRLTGs1cTN3alpBYmROUnVvVdIBcEFVX3lxTE9MblltZWtMaGVMdUxueXR4RlJmMGJ5YlFXX3JnUm1fRGhHNVRPVG5jMHg5a3Nvb0V3Z0lsb0g3c1NTR2dFX1FNWHlQWFZhU0ZNYUNhRFNTY1hYZ3JBc1pfbFZEMTNDZG8xSkVwNE9MLTA?oc=5",
+              "source": "전기신문",
+              "publishedAt": "2026-11-30T21:00:00.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "이란 안보 수장 “전쟁 재개하면 중동 내 미국 데이터센터 공격할 것”",
+          "title": "'韓 과잉생산 지적' 美무역대표, 현대차 보스턴다이내믹스 찾는다",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "이란 안보수장 \"전쟁 재개시 美데이터센터 타격…최악 대공황 시작\"",
-              "source": "연합뉴스"
+              "title": "미 무역대표, 현대차 보스턴다이내믹스 방문...'피지컬 AI' 추진 속 위상 확대",
+              "source": "YTN"
             }
           ],
-          "span": "12.01",
+          "span": "12.02",
           "days": 1,
           "hasPress": false,
           "sourceCount": 2,
           "articleCount": 2,
           "articles": [
             {
-              "title": "이란 안보 수장 “전쟁 재개하면 중동 내 미국 데이터센터 공격할 것”",
-              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOY0REcWRfSUNaUDVjVkVaS3VKUS0tUXgwYk1XeFcwMFl5cmpEMjBlV3Z0NVUzUGZUSmE2b1ZuWGwtS1Z5R3FHVWpkTE1rSXhvWjBJQlVRZDdKVU9ZTDNCYXR4aXBOUGVabFhiXzV1eHZtcEZjTDBMWXFTRW9HNzJoanl3?oc=5",
-              "source": "한겨레",
-              "publishedAt": "2026-12-01T04:43:00.000Z",
+              "title": "'韓 과잉생산 지적' 美무역대표, 현대차 보스턴다이내믹스 찾는다",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA1N0oxeDIyczBLcWpFZXFIZEg3TlFJMVFCNjRQQzZ4Z1pmVHB5ZmNPMkotUzZVaDBtS21tZkRhTXYxMWZ6TGRLMHlzemtpck1vSDZ5REtmQXFUTHROTlZqWmZXVnl2cjRQb1dPUC1zdGMtOWc?oc=5",
+              "source": "마켓인",
+              "publishedAt": "2026-12-02T07:01:09.000Z",
               "kind": "news"
             },
             {
-              "title": "이란 안보수장 \"전쟁 재개시 美데이터센터 타격…최악 대공황 시작\"",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Wb1BqN2N0RkpVbEFCOURrc3RhbWZhTWZkRlg0ZFhPX2Q4MWd6MFZDWkNFRWE4QWF1dkZvWTdDTVNWZHdtSG11Q1ZRZlV3TDFzRmE1Rnh2XzBrM2lRMy1Ib9IBYEFVX3lxTE5Wb1BqN2N0RkpVbEFCOURrc3RhbWZhTWZkRlg0ZFhPX2Q4MWd6MFZDWkNFRWE4QWF1dkZvWTdDTVNWZHdtSG11Q1ZRZlV3TDFzRmE1Rnh2XzBrM2lRMy1Ibw?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-11-30T15:56:29.000Z",
+              "title": "미 무역대표, 현대차 보스턴다이내믹스 방문...'피지컬 AI' 추진 속 위상 확대",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBWelRCVENwWXA5NTdHZm9yeVlBZGwwZzZSeE1KU19OVko1ZFEyeUQ0Z3J4eGlKcm12VGRuZnltRk9lQ1hJQjNCdFNwN2FMU2NVU05KYlB0RlE5ei1Gdmc?oc=5",
+              "source": "YTN",
+              "publishedAt": "2026-12-02T00:59:00.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "‘과잉생산 관세’ 예고한 미국, 반도체·AI 육성책도 불공정 무역 근거로···최대 25% 인상 여지 으름장",
+          "title": "12월 2일(수) 오전 브리핑(미국 증시)",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "美, '韓과잉생산' 반도체·車 조준…'관세 25% 인상여지' 으름장",
-              "source": "연합뉴스"
+              "title": "12월 1일(화) 오전 브리핑(미국 증시)",
+              "source": "데일리바이트"
+            }
+          ],
+          "span": "12.01~12.02",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "12월 2일(수) 오전 브리핑(미국 증시)",
+              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRDF0NW1ZVEl5aVJORlFoZVJVbWZVNXR2b1UwaGxKZnFPUEgzam1EQW45bmJkcE9uNTZDRnNseFRfVWtydklWYWFNc2ZQbHg0bUNmNXhUaW5rMDZNZmRyR1ZVdG1FbUtOUGhfcjZfTE1MVTFvOXdkTTVIbFYwaEU2VERB?oc=5",
+              "source": "데일리바이트(DAILY BYTE)",
+              "publishedAt": "2026-12-02T00:23:53.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "12월 1일(화) 오전 브리핑(미국 증시)",
+              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMHJFN09LcHhEa0dwb0YwVWRLeEdSYTJ5YlpjTWFTdG1mT2RUbFpKd21nWmQ2WEJSWUoycUpzZTBpdkJnZzJVejVBWG1mMDBBc0w0cGdHbC14bmdUZ3ZMa3paLTNYcTdjeVdfWHhlZGhtc0RmWkc4czc1andpT09uLVpn?oc=5",
+              "source": "데일리바이트",
+              "publishedAt": "2026-12-01T00:21:20.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "목표 2배 가까운 미국 물가…12월 기준금리 인상 무게",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "미국 연준 ‘물가 압력’ 경고…12월 금리 인상 무게",
+              "source": "KBS 뉴스"
             }
           ],
           "span": "11.26",
@@ -221,57 +296,17 @@
           "articleCount": 2,
           "articles": [
             {
-              "title": "‘과잉생산 관세’ 예고한 미국, 반도체·AI 육성책도 불공정 무역 근거로···최대 25% 인상 여지 으름장",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1haWZlZGZPUUI4QXVCbHRwWXJJaENNZGg5NUg1Y1RoQWl3cEJFTnY1M2QwSWk5MjlCQUFUNTVyRjdqXzRhTS1DRWtEcDNCN0M2S1ZBMWNHVTJkQdIBX0FVX3lxTFBxaHlpZjY0NmtEcER2dDFOU0V4dGJUdm81QmI1VzBFVTNHZDZXSklVV3hKOGd2UVVFTWpWaGdRTFdaY09fdF9HWGhUMmc1MnJYVjlhQlpNUmZ0YVlqeTNJ?oc=5",
-              "source": "경향신문",
-              "publishedAt": "2026-11-25T21:51:00.000Z",
+              "title": "목표 2배 가까운 미국 물가…12월 기준금리 인상 무게",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8tMmMwRFhuVnY3TEd3b043RG9lN3lFUWpxWF83MWQ3eVgtOFRFNWlqM2tycXNJMW5BdXpNT1hGMUFFOHR0RXBnMTBMQkI4S3Q1MkplenVQSkM4UDh0eDU2S3hXRzZ6VEE?oc=5",
+              "source": "연합뉴스TV",
+              "publishedAt": "2026-11-26T03:59:00.000Z",
               "kind": "news"
             },
             {
-              "title": "美, '韓과잉생산' 반도체·車 조준…'관세 25% 인상여지' 으름장",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LaDBtd0VJSlVlemQ3VFprUXpkdkMxRkdrMy1CZU90ZUFJaWt6alVQU3BUY3kwWFJGa1JNLXFOb0dXTXMwSE5vQU5yN3JUa1p6VmZHenBPU045RE3SAWBBVV95cUxNRXJnendZbzNWMWZxSWpjTER2Rnlja2g3ZUowNUwwTWNHeElxdzNwYmdySVRvYjBmM2VReEM5RmxjdTBDanppQWlXanhCbndJU2w5UDhfSFpEVlJXZ0dGWHo?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-11-25T19:44:49.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "5% 국채 금리도 못 꺾은 AI 랠리…3대 지수 사흘째↑",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "12.02",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 1,
-          "articles": [
-            {
-              "title": "5% 국채 금리도 못 꺾은 AI 랠리…3대 지수 사흘째↑",
-              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0wbUJ0dElySENwVEs4MFZTSFBNdEpUai0wbWhoZlQ1REpzRWFWVV9lYXlVN2NNSDhUSDNvX1cwY0JEZWhuNjY5Yl9YSmc3TnNfRnh5MDBuN0d6bzRhMEZ5blVnU0s3RmVHOUsxT2k3TlA1dw?oc=5",
-              "source": "KB Think",
-              "publishedAt": "2026-12-01T21:14:24.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "미국 추수감사절 연휴, 소비지출과 쇼핑객 모두 사상 최대",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "12.02",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 1,
-          "articles": [
-            {
-              "title": "미국 추수감사절 연휴, 소비지출과 쇼핑객 모두 사상 최대",
-              "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE83SHQ4azlqbVVkUVRyOGJ2Vy1XVURJdHFhOW5JQmNNSzEwSE5hT3JnUTRESTdDN1hkNWtyRFA0eWc3ZmM5WUZDOUZJSF95MWtoUXpOVkRpTXpDV3lrUkU0?oc=5",
-              "source": "포커스온경제",
-              "publishedAt": "2026-12-01T21:00:30.000Z",
+              "title": "미국 연준 ‘물가 압력’ 경고…12월 금리 인상 무게",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1USjhrLUtnOC1Ob2xiY2dGdGd5VlpldGRjTVdzMEdrYlVaSktUVzVNc0hOYnlUcTJ3dWx5M1Vpa0RjX1F1aTFoZFJ2Y1RiSVpCeEtnVkcxcnRHNnc?oc=5",
+              "source": "KBS 뉴스",
+              "publishedAt": "2026-11-25T23:01:00.000Z",
               "kind": "news"
             }
           ]
@@ -284,74 +319,121 @@
       "keywords": [
         {
           "word": "이란",
-          "count": 20
+          "count": 17
         },
         {
           "word": "트럼프",
-          "count": 10
-        },
-        {
-          "word": "중국",
           "count": 8
         },
         {
           "word": "데이터센터",
+          "count": 7
+        },
+        {
+          "word": "중국",
           "count": 6
+        },
+        {
+          "word": "재개하면",
+          "count": 5
         },
         {
           "word": "이스라엘",
           "count": 5
         },
         {
-          "word": "관세",
+          "word": "대공황",
           "count": 5
         },
         {
-          "word": "재개하면",
-          "count": 4
-        },
-        {
-          "word": "중동",
+          "word": "전쟁부",
           "count": 4
         }
       ],
       "items": [
         {
-          "title": "이란 \"전쟁 재개하면 미 데이터센터 타격\"...트럼프, 이스라엘 자제 권고",
+          "title": "미 전쟁부 \"전작권 전환, 합의조건 충족돼야…결과 예단 안해\"",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "트럼프, 이스라엘에 이란 추가 공격 자제 권고…이란, “전쟁 확대” 경고",
-              "source": "SPN 서울평양뉴스"
+              "title": "李 “전작권 조기 환수”에 美 “합의조건 충족돼야”",
+              "source": "헤럴드경제"
+            },
+            {
+              "title": "美전쟁부 \"전작권 전환, 합의조건 충족돼야…결과 예단 안해\"",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "미 전쟁부, 전작권 전환에 “합의된 조건 충족이 우선”",
+              "source": "VOA 한국어 홈페이지"
+            }
+          ],
+          "span": "12.02~12.03",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 4,
+          "articleCount": 4,
+          "articles": [
+            {
+              "title": "미 전쟁부 \"전작권 전환, 합의조건 충족돼야…결과 예단 안해\"",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5DNFoyel9LaTlOWnNYalhvOUd5bjhlcnFmYVBIWjEwTTZYbzRwZGFNMlJ0bm1TRlJhemJnOEVCRV9TdzlORUZuTXJ2Z1oxZnpfdnlNcll3dkpreEdRMHItcXZkZjRSd3VrZkl6UVRRQ2xncy1y?oc=5",
+              "source": "연합뉴스 한민족센터",
+              "publishedAt": "2026-12-02T20:36:32.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "李 “전작권 조기 환수”에 美 “합의조건 충족돼야”",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5QQUc0Ull0UlgyUUVwS296ZTN5Vm45ZlpWODU2ZXg0OEwxRldPRXJiY2xRV2RxMVVFN2RGZWpNSGROdFhWV0VSR004VDRISlp0M084aTlB?oc=5",
+              "source": "헤럴드경제",
+              "publishedAt": "2026-12-02T01:53:13.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "美전쟁부 \"전작권 전환, 합의조건 충족돼야…결과 예단 안해\"",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjb21xNV9idGFLVDFTbGtmSW85bUphS0trem54SlRpWFgwYk1Fbm1EY2hDbVd0YlA2eGRMQTRuUnpTbW00aDNqTlN4R1NaNzNobnJOdjlmU0R4S2J3T3JDQdIBYEFVX3lxTFBjb21xNV9idGFLVDFTbGtmSW85bUphS0trem54SlRpWFgwYk1Fbm1EY2hDbVd0YlA2eGRMQTRuUnpTbW00aDNqTlN4R1NaNzNobnJOdjlmU0R4S2J3T3JDQQ?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-02T00:24:17.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "미 전쟁부, 전작권 전환에 “합의된 조건 충족이 우선”",
+              "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Yckk3SEprellRdkhXS0FDRDFGNGg3Z051cXFSMWwyTDRMM2xQNlNyaU96cWtRZ0VZMHVweGZGQnpXRDhEc2ZhX2NoQnA3S3ZCTmNsYV8yb3g0RDZZN3NCOHg0Rl9IYnJlLVFDR3ZsUU1nWkw0YldqRnJqcUTSAX9BVV95cUxNXzVMT3RvcVZQOERNWjROdm9mVHhGanZmUVpGdERyNzZHNWc0dTd4bDJOYmVJUUw4NDB0cHBZU0NfSlo5QlI5RHFIcUZ1dWwwYjU4ZXYwSmd0VHdyQWNpa0QzYXktYWRzdmhlYUdhRl9rTDlVWUluc0dnSEVwWE13?oc=5",
+              "source": "VOA 한국어 홈페이지",
+              "publishedAt": "2026-12-01T15:16:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "이란 안보수장 \"전쟁 재개시 美데이터센터 타격…최악 대공황 시작\"",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "이란 \"전쟁 재개하면 미 데이터센터 타격\"...트럼프, 이스라엘 자제 권고",
+              "source": "YTN"
             },
             {
               "title": "이란 \"전쟁 재개 시 미국 데이터센터 타격\"",
               "source": "MBC 뉴스"
             },
             {
-              "title": "이란 안보수장 \"전쟁 재개시 美데이터센터 타격…최악 대공황 시작\"",
-              "source": "연합뉴스"
+              "title": "이란 안보수장 \"美 전쟁 땐 AI 데이터센터 공격…대공황보다 큰 위기\"",
+              "source": "뉴시스"
             }
           ],
           "span": "11.30~12.01",
           "days": 2,
           "hasPress": false,
-          "sourceCount": 5,
-          "articleCount": 5,
+          "sourceCount": 4,
+          "articleCount": 4,
           "articles": [
             {
               "title": "이란 \"전쟁 재개하면 미 데이터센터 타격\"...트럼프, 이스라엘 자제 권고",
               "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1wRlozdFcyMjZUR1FodXU0T2x0Y08zNkxQUkxrRUFMdEk0RmpGWHI4MUJIZjJCbmRFdGlxbUNFVm5QS2V4NlVMdEt5dFF3bjB3dmdBcFd2MnFKRXdSemc?oc=5",
               "source": "YTN",
               "publishedAt": "2026-12-01T06:01:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "트럼프, 이스라엘에 이란 추가 공격 자제 권고…이란, “전쟁 확대” 경고",
-              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvYW55NGFNckUwdDM2ZWlxczFtWHdleG9fa1FkSGVkdEZxcnp0ekpwYmJXZUhZSzlpcUdqZ0MyZ2pudURPNk1va2sxWkJLbXloYm9FMXBQQlBSV2FPNEpHOHItZ2YxT2pQNURz?oc=5",
-              "source": "SPN 서울평양뉴스",
-              "publishedAt": "2026-11-30T22:21:46.000Z",
               "kind": "news"
             },
             {
@@ -373,38 +455,6 @@
               "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB3VG9Yem10U244YkZoUzViUlE4ZDcyZklPTGlCTzRqYTg1R3F0b0lHZXNKRGljRmh5MXRlZnpvbE53aU9zSnFtclU5bjR4Z0hnbmFsZ2oybXBQOHdhTnZGR9IBeEFVX3lxTFBQWHE3ZUxhSXpXdWV2Qi1MeDhlZERXVEJ3ejcwWkxTUUhwYkwza3pTbVVPYmFKZVFlUWR0SW01c2xXb0gzSjdEZnFOMUFqcjNXVFk1WmZTOVUzZjNseTNxQjczQ2pxclI3eUJMRzFua2JCQWNKRDd5cw?oc=5",
               "source": "뉴시스",
               "publishedAt": "2026-11-30T07:21:39.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "미국 제조업 경기 11개월 연속 확장…관세·전쟁 부담은 지속",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "미국 제조업 경기 11개월 연속 확장…관세·전쟁 부담은 지속 : 경제",
-              "source": "재경일보"
-            }
-          ],
-          "span": "12.02",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "미국 제조업 경기 11개월 연속 확장…관세·전쟁 부담은 지속",
-              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1EVVIyZWNBeFJ4eVhkNVJrUEx3S3ZtUk41RHBRQklMVWJSbUc0MjdTRUJFbFFoNUNhNmRVY2pTVnE1dG5PaWdLR0k1UGZ3UlN0aU53?oc=5",
-              "source": "شبكة تواصل الإخبارية",
-              "publishedAt": "2026-12-01T15:59:02.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "미국 제조업 경기 11개월 연속 확장…관세·전쟁 부담은 지속 : 경제",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBXWUJYbHNSeGpLcnl3ZGduNEthZDZYM0stY2prRWNlaUxjaGI0T3BKVFcwTElVbFhTY0FmeGprSm9oT0I4b3FaMmNvaw?oc=5",
-              "source": "재경일보",
-              "publishedAt": "2026-12-01T15:40:00.000Z",
               "kind": "news"
             }
           ]
@@ -442,61 +492,61 @@
           ]
         },
         {
-          "title": "유엔 총장 “미국의 이란 공습은 ‘명백한 오판’…일어나지 말았어야”",
+          "title": "미 전쟁부, VOA에 “중국, 미국 국가안보 위협하는 우주 기반 무기 개발 중”",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
-          "span": "12.02",
+          "span": "12.03",
           "days": 1,
           "hasPress": false,
           "sourceCount": 1,
           "articleCount": 1,
           "articles": [
             {
-              "title": "유엔 총장 “미국의 이란 공습은 ‘명백한 오판’…일어나지 말았어야”",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5jXzlOYmc2UnhpREFLbWFRM3JIN0R3Ml9wd0pUbHY2WjV5NzRrR18weFlPc1dUWFc2WnBIZWYzZ3I1NUViQUw0WVdUT1Nab3hiVmp3VmprY25BRVU?oc=5",
-              "source": "KBS 뉴스",
-              "publishedAt": "2026-12-01T20:48:00.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "\"이스라엘 이번주 이란 공습 추진…트럼프 만류로 무산\"",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "12.02",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 1,
-          "articles": [
-            {
-              "title": "\"이스라엘 이번주 이란 공습 추진…트럼프 만류로 무산\"",
-              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9jQVRmZnhlVFd5bk45T0lzNmZuZ0dMeEtXUnZzNFpuN29iQ0Z6d1pFMTFjbEg2OFVDam1jTDBuU1lhSlpGMC15b2UyNlVvRFJqVzYyTDBVbVN0cDNaQVVHVmpjOTRHOFA20gFuQVVfeXFMTk5NRmItc21FWjRJaFR3cDQ5d3dXMDFoRUY1MXJ3cGFVWHRwU2t4eUpLdDMtOGhfMFlRb243VlpnMWI4RlFZRUQwSmkwZTVHNVpYTGdBeTRleXhYRWhFNE9NYzlzaWdzRjlWQkVIRVE?oc=5",
-              "source": "머니투데이",
-              "publishedAt": "2026-12-01T15:28:00.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "미 전쟁부, 전작권 전환에 “합의된 조건 충족이 우선”",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "12.02",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 1,
-          "articles": [
-            {
-              "title": "미 전쟁부, 전작권 전환에 “합의된 조건 충족이 우선”",
-              "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Yckk3SEprellRdkhXS0FDRDFGNGg3Z051cXFSMWwyTDRMM2xQNlNyaU96cWtRZ0VZMHVweGZGQnpXRDhEc2ZhX2NoQnA3S3ZCTmNsYV8yb3g0RDZZN3NCOHg0Rl9IYnJlLVFDR3ZsUU1nWkw0YldqRnJqcUTSAX9BVV95cUxNXzVMT3RvcVZQOERNWjROdm9mVHhGanZmUVpGdERyNzZHNWc0dTd4bDJOYmVJUUw4NDB0cHBZU0NfSlo5QlI5RHFIcUZ1dWwwYjU4ZXYwSmd0VHdyQWNpa0QzYXktYWRzdmhlYUdhRl9rTDlVWUluc0dnSEVwWE13?oc=5",
+              "title": "미 전쟁부, VOA에 “중국, 미국 국가안보 위협하는 우주 기반 무기 개발 중”",
+              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1LSXF2VDBNZmVLN084UjlsZWVSbVZtdEY3RmFkMm9pX195eWMtT0QtcGRFLXBySUw4eWRsT1Q5SGluZzlzMmJSUnpmcTJ3eTct0gFTQVVfeXFMUGhqaXJ4MjJVWHJyOFdJU1d1WldXU1BxcDVJcm9OdzBYUGNJS3BKcVRqdzdvR3k5WTVBbmUwTUpUakNIQ0FlNXA0Ny1NZjQ1N29SNlE?oc=5",
               "source": "VOA 한국어 홈페이지",
-              "publishedAt": "2026-12-01T15:16:00.000Z",
+              "publishedAt": "2026-12-02T21:37:53.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "‘미군 생활관 더 좋게 만들자’ 배럭스 TF 알래스카 방문",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "12.03",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 1,
+          "articles": [
+            {
+              "title": "‘미군 생활관 더 좋게 만들자’ 배럭스 TF 알래스카 방문",
+              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0wNjk0Y1BpYWN5THZNYjhGcWZBZEotbjlyc0Y4QTEzRkFsYjh4U1NVVjROZmt4ZTRjLU9TNG8xUE5nYkZaVFBkMzR1NlhfbVFDLUtLbGN0RmRYMGhwNk11bjlR0gFkQVVfeXFMTjB1MDEzR2FiWTkyeXIxanVPZzQ2aTEwOWdQS1o4aG1iQ2N5R1dtNW1wRUc4NnlDRWstMjdKSkZmN0l5ZExNLWdRb2pyVE1EUEJGUXZVc1g1LU5SeTJ6MVJlZ3ZrUQ?oc=5",
+              "source": "VOA 한국어 홈페이지",
+              "publishedAt": "2026-12-02T18:41:05.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "미국, 쿠바 정권 교체 위한 세 가지 군사 개입 방안 타진",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "12.03",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 1,
+          "articles": [
+            {
+              "title": "미국, 쿠바 정권 교체 위한 세 가지 군사 개입 방안 타진",
+              "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcjRTa1BHMlZ5ZDExbldibU1QVUt0YzlQQWVLM21NemlGSUVyMEc3T3RyblBtZDlWVmJSRkJGZWhMa0haRk9QTjNRYVd0NFpjWVF0SXZ2SmkxdkxnZG9NUFhXMHhfWm5CTlgxenkwbnoyYmYta2FZNWZJOEU0Q0N3V0lMR25xSkE?oc=5",
+              "source": "글로벌이코노믹",
+              "publishedAt": "2026-12-02T18:24:10.000Z",
               "kind": "news"
             }
           ]
@@ -509,102 +559,238 @@
       "keywords": [
         {
           "word": "트럼프",
-          "count": 50
+          "count": 54
         },
         {
           "word": "젠슨",
-          "count": 23
-        },
-        {
-          "word": "이스라엘",
-          "count": 14
-        },
-        {
-          "word": "이란",
-          "count": 14
+          "count": 19
         },
         {
           "word": "엔비디아",
+          "count": 15
+        },
+        {
+          "word": "이란",
           "count": 12
         },
         {
-          "word": "중국",
+          "word": "이스라엘",
           "count": 11
         },
         {
           "word": "지분",
-          "count": 7
+          "count": 10
         },
         {
-          "word": "공격",
-          "count": 7
+          "word": "관세",
+          "count": 10
+        },
+        {
+          "word": "중국",
+          "count": 8
         }
       ],
       "items": [
         {
-          "title": "트럼프 “이스라엘, 새 정부 구성 전 이란 공격 안돼”",
+          "title": "美매체 \"트럼프, 미국 정부 차원서 엔비디아 지분 취득 검토\"",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "트럼프, “이스라엘 새 정부 구성 전까지 이란 공격 안돼”",
-              "source": "KBS 뉴스"
+              "title": "또 젠슨 황 두둔한 트럼프…\"엔비디아 지분 정부 취득 검토\"",
+              "source": "JTBC"
             },
             {
-              "title": "트럼프, 이스라엘에 새 정부 출범 전 이란 공격 자제 권고…이란 “추가 공격 시 전쟁 확대”",
-              "source": "VOA 한국어 홈페이지"
+              "title": "트럼프, 美 정부 엔비디아 지분 취득 검토…엔비디아와 협의는 아직",
+              "source": "글로벌이코노믹"
             },
             {
-              "title": "트럼프 \"이스라엘, 새 정부 구성 전까지 이란 공격 안돼\"",
-              "source": "MBC 뉴스"
+              "title": "트럼프 “젠슨 황 해명 매우 진실”…미 정부, 엔비디아 지분 취득도 검토",
+              "source": "한겨레"
             }
           ],
-          "span": "11.30~12.01",
-          "days": 2,
+          "span": "12.02",
+          "days": 1,
           "hasPress": false,
           "sourceCount": 6,
           "articleCount": 6,
           "articles": [
             {
-              "title": "트럼프 “이스라엘, 새 정부 구성 전 이란 공격 안돼”",
-              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQkNfRFFVVV9VTkdlTVlaMFY5SWNYQUU0MklBeWpIaE1tUGhuWWcwdi1FR2w3a0hfSVZRclJrdF9kXzdUdmZXMW9JbG03cjZYLTZhekxEbXZtMW5MOWtoUnloNm92WFNIcFh2cFkzM0lUSEN6eUE0N0QzQ3BFUXFFYy1R?oc=5",
+              "title": "또 젠슨 황 두둔한 트럼프…\"엔비디아 지분 정부 취득 검토\"",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE04ZkN3YndUelpIRDZfTE44RF9LWks1dldaU1A2SkUteW1nSnc0bU1OVDFpU0ZtbHFHYldFNUNoMHNfQWNEYXRiLWpTV3Q2VmxiZkNsVA?oc=5",
+              "source": "JTBC",
+              "publishedAt": "2026-12-01T23:58:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프, 美 정부 엔비디아 지분 취득 검토…엔비디아와 협의는 아직",
+              "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOUh1cXVmZm1HanQ5V2d4cm80NHBlbVZkekZhOUtSUmVya0ktX1dqU1F4Mktaa1V2SjIzTHBMYVk4QmI5WkNyV1JGS0JfaFA3Nlc5NW1aYzNNMFhtTWlpYVU1ZWVNOE0yd05NWmxXU1hCeXNsbmtXTzhxV19iUURCak9ub19VVDJ2?oc=5",
+              "source": "글로벌이코노믹",
+              "publishedAt": "2026-12-01T22:44:59.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프 “젠슨 황 해명 매우 진실”…미 정부, 엔비디아 지분 취득도 검토",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ZN1RNUjdUV0ZCY29jSW5QaE1UTHJuVFA4RVd0MS03dFFaUHhYck9vRHVMRWROUll1N0RrdmVmZlN6b1p1UjZaY29CbnhvTUJsVmVteWRUSnZ4UmVrUi05N2RxU19WaGdURzJHNWdOcw?oc=5",
               "source": "한겨레",
-              "publishedAt": "2026-12-01T00:54:00.000Z",
+              "publishedAt": "2026-12-01T21:48:00.000Z",
               "kind": "news"
             },
             {
-              "title": "트럼프, “이스라엘 새 정부 구성 전까지 이란 공격 안돼”",
-              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtWURuY0t0SWlvd2FWeXp6Z0Z2V3pVVENtTVMzSDRFYXB3aWtfS1hHQ3BtNjllYk5BNXBrR3ZieUstNzd0TGk4dG44WWpvMkRFVVVHdHczU0Q4NHI1TUFZZmNQbVQ0NzYxaENV?oc=5",
+              "title": "美매체 \"트럼프, 미국 정부 차원서 엔비디아 지분 취득 검토\"",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BQVVQY0FHLVZFWk1yUTVKU0lSYWRqUEdESllYZkh2cjJhRHk2NlZWWVdJRjlqQnBIQ2pXQTdTLWN1OW1uLUQzOXJrdnAtakFEZ2lJbW9LZ2p0a2pucUpqb0loNVhLOGc?oc=5",
+              "source": "연합뉴스TV",
+              "publishedAt": "2026-12-01T16:23:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "미국 온라인 매체 “트럼프, 미국 정부 차원 엔비디아 지분 취득 검토”",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBicHBxOFE1ZFlXa2U5U3h5NHZyTzJ1cklqUkU3M2pwZ1lyczV6eDl2SXBmQ2VQOVk1TXl1M18zdm1GS19icXotUU1PZjluWlJ2UzRaWlpJM0tELXM?oc=5",
               "source": "KBS 뉴스",
-              "publishedAt": "2026-11-30T21:21:00.000Z",
+              "publishedAt": "2026-12-01T15:58:00.000Z",
               "kind": "news"
             },
             {
-              "title": "트럼프, 이스라엘에 새 정부 출범 전 이란 공격 자제 권고…이란 “추가 공격 시 전쟁 확대”",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zd2Z4djVldEczRFpUbE9xbWRqZW5rTDNsd2Y4Vmg1UzNydjNWenlibG9UTmFsVzJsRXVWSUp3MThzMmdVZmFsejd4MFRPQm5NZUZVOUVjTDQ1alnSAV5BVV95cUxONW8xU21GMHdVUlNtc0ZSRldEYzhKM0I4dWozSVZkZG5RWlNsaVNOY2tVLUdSUGFmNHk4bmxoUW5SNzUydlA3Mlo4S0RwRERfbWpqLXVPMGhiT3Y0T3Z3?oc=5",
-              "source": "VOA 한국어 홈페이지",
-              "publishedAt": "2026-11-30T16:17:54.000Z",
+              "title": "美매체 \"트럼프, 美정부 차원서 엔비디아 지분 취득 검토\"",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uMFp5dDU0eUdxVlhXVUVadUdZM3hjMFByTFN3SXpOeFBUQ2xMcHdRczJ0bWlvTlduNXFYbkE3akx2aTY3akYwZ1FET2ZnRkNxbXVCZDM3V3VFbGFPOFVyOdIBYEFVX3lxTE1uMFp5dDU0eUdxVlhXVUVadUdZM3hjMFByTFN3SXpOeFBUQ2xMcHdRczJ0bWlvTlduNXFYbkE3akx2aTY3akYwZ1FET2ZnRkNxbXVCZDM3V3VFbGFPOFVyOQ?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-01T15:44:05.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "트럼프 \"이스라엘 새 총리 후보와 이란 문제에서 같은 견해\"(종합)",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "트럼프, 이스라엘 총리 후보와 첫 통화...\"이란 대응 같은 생각\"",
+              "source": "YTN"
+            },
+            {
+              "title": "트럼프 “이스라엘 새 총리 후보와 이란 문제 같은 견해”",
+              "source": "KBS 뉴스"
+            }
+          ],
+          "span": "12.02",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 4,
+          "articles": [
+            {
+              "title": "트럼프, 이스라엘 총리 후보와 첫 통화...\"이란 대응 같은 생각\"",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE12VEM1MHhSV3RGVTFlejdQeVdlNi1ubXZzR25sRTFmaEJGTXppZXRkdmQxdWNMV2ZURm5PWDMxNzYxNmVvN2t6d2VpbEExODl3MlhVNldVdHJvemNhclRPWElUaUpSRlJyLVNqdGVZMTBFS1ZlTGc?oc=5",
+              "source": "YTN",
+              "publishedAt": "2026-12-01T22:18:00.000Z",
               "kind": "news"
             },
             {
-              "title": "트럼프 \"이스라엘, 새 정부 구성 전까지 이란 공격 안돼\"",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE43Q3RJYXpkb3hDWElIdDQ2N3o5MDN1dk5TRGhVS2pPNm1xWmRwV1NWOWJPNHp3M0hnN0F2dXRncnVJOUpfWkN6aVhtNGttaUQzbDU5Qk9OOGpyUm1MMEJvOEFfLVdfdktQM2pBeDhmZHh0aGFk0gF0QVVfeXFMTldVNHNhMmJJQWUwMEszV1lUSnc0c2wxVzRlRkV2ZHlva00zSS1UbDVabE85czBnSVRKUEx2c1JQWjhELWl6VDBPQktDdDlfMDlfbzdPajNCNlBXbjJ4MEpFaENwV19tVGFUY0lRTU12UDg0S2c?oc=5",
-              "source": "MBC 뉴스",
-              "publishedAt": "2026-11-30T13:26:57.000Z",
+              "title": "트럼프 \"이스라엘 새 총리 후보와 이란 문제에서 같은 견해\"(종합)",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YN3Fpa0hNYnNjbzFTOXdoMFpzNHQwQWZtOGJZTUZXTy00S3hXY0lUbWxGbXNKNUZKQkowbElSRmhEVlZBOURHOGN6aXZZLVJCSExfQm05bENXSWlvUnJrMtIBYEFVX3lxTE9YN3Fpa0hNYnNjbzFTOXdoMFpzNHQwQWZtOGJZTUZXTy00S3hXY0lUbWxGbXNKNUZKQkowbElSRmhEVlZBOURHOGN6aXZZLVJCSExfQm05bENXSWlvUnJrMg?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-01T19:24:32.000Z",
               "kind": "news"
             },
             {
-              "title": "\"새 정부 출범 전 이란 공격 안 돼\"…미국·이스라엘 무슨 일?",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8teG96YWhBMVpCMXMwc1Y2WjRhTXc1cjRkbjM0QnVXVTNCVTBjU21EVHY5bVFSZFZTQzdNblYyby1IV3JxS1pYdDA2ck0zdnp2dk0zdlhlRlFSQQ?oc=5",
-              "source": "한국경제",
-              "publishedAt": "2026-11-30T13:19:05.000Z",
+              "title": "트럼프 “이스라엘 새 총리 후보와 이란 문제 같은 견해”",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9iazUzeXI0c3RJVnFHUXUxSW1fVzVMemxhUDl5Q0t1RmwzU0dSbFJuV0Z4NmxWeXNPT0tOaTZaYzFITGxBTll6U1dGV08tSFpHRVdYYllwaFR1UzA?oc=5",
+              "source": "KBS 뉴스",
+              "publishedAt": "2026-12-01T17:56:00.000Z",
               "kind": "news"
             },
             {
-              "title": "이스라엘에 제동 건 트럼프…\"새 정부 구성 전 이란 공격 안된다\"",
-              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1rYThHMnhaMXZWVFI0aVFFMm5IMnlOZ2VDWC1ybWpRQUVtUUVLbWxOWkc2bnRKdmRSZlNoUmJWbmtQR1owd3JmZnFNa3U2REtGWnFWOEtSTE10Mzd2NUJpUHpiRHltbmhSQUNQaDM5MjhYN2c?oc=5",
-              "source": "마켓인",
-              "publishedAt": "2026-11-30T13:13:10.000Z",
+              "title": "트럼프 \"이스라엘 새 총리 후보와 이란 문제에서 같은 견해\"",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBpUUswbjJybWxiY2JLVklhcXJQN1VXX3RicDZHWlBFd2JvbGhlMzNQWUhqMlJXcmlrMU9xcWZqWVNUbUl2YXNhUUVqeWxILTBORUoxQlI2d3lSLUhraDBOOdIBYEFVX3lxTFBpUUswbjJybWxiY2JLVklhcXJQN1VXX3RicDZHWlBFd2JvbGhlMzNQWUhqMlJXcmlrMU9xcWZqWVNUbUl2YXNhUUVqeWxILTBORUoxQlI2d3lSLUhraDBOOQ?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-01T17:18:35.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "트럼프 도서관 백악관 인근 땅에 눈독…국유지 매입 추진",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "트럼프 도서관 재단, 백악관 인근 땅 매입 추진",
+              "source": "연합뉴스TV"
+            },
+            {
+              "title": "트럼프 도서관, 백악관 옆 국유지 매입 추진...적십자사 본부 눈독",
+              "source": "YTN"
+            }
+          ],
+          "span": "12.02",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "트럼프 도서관 재단, 백악관 인근 땅 매입 추진",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE81T1pTd1g5MVVFOVF5eWxjSjY1bWZVeHBXazQyaEw0R3BpRE5PWUoyakE2ZmViZHVvcmd4b25sMlB0dmV1T0g5UnVSU2p3S2d2d3g5ei1hcmswWFo1bXNRa3hSR0ZCRDQ?oc=5",
+              "source": "연합뉴스TV",
+              "publishedAt": "2026-12-02T01:14:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프 도서관, 백악관 옆 국유지 매입 추진...적십자사 본부 눈독",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9TV2J6QjREMkZINFp1WHp5TzYwa2d1VFpuZnVEdExTVzVjMEdhZjBNMktua2p4VG1yc2VMMzF5NkdwcUZKVGVIaFpGdTdhS2FkQ0RGSy1YeHkxTWNmY1E?oc=5",
+              "source": "YTN",
+              "publishedAt": "2026-12-02T00:44:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프 도서관 백악관 인근 땅에 눈독…국유지 매입 추진",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE90cnFETUxTX1hpTnZzSGw3blZpS2l3ZUMyZi1YcTBTMEFmNjFZcHNhSUNSZUFDQ3h0STN4LWgwMHZKNEtiOHVhTnFtLWxkRHdPbF9uSlFJTTZ5VkNDRmc2UNIBYEFVX3lxTE90cnFETUxTX1hpTnZzSGw3blZpS2l3ZUMyZi1YcTBTMEFmNjFZcHNhSUNSZUFDQ3h0STN4LWgwMHZKNEtiOHVhTnFtLWxkRHdPbF9uSlFJTTZ5VkNDRmc2UA?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-02T00:28:01.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "트럼프, 이스라엘 총리 후보 아이젠코트와 \"매우 좋은 대화\" |",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "트럼프, 이스라엘 총리후보 아이젠코트와 통화…\"좋은 대화\"(종합)",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "트럼프, 이스라엘 총리 후보 아이젠코트와 \"매우 좋은 대화\"",
+              "source": "KB Think"
+            }
+          ],
+          "span": "12.01~12.02",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "트럼프, 이스라엘 총리 후보 아이젠코트와 \"매우 좋은 대화\" |",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5VRW42Q3lmdExfNHVFMTZWcU9WRUtCcHhqb1dHOVFVMnk3VUFyME5ReURRZXcxdzNNOXloTGZHRDhJdkVQR2JTZGxfV2tLeXF2ZGMxeFNJdHE2aXlmdUhhbU1hcUN6eUIyOXlqX2VqTnBSNllp?oc=5",
+              "source": "연합인포맥스",
+              "publishedAt": "2026-12-01T16:22:54.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프, 이스라엘 총리후보 아이젠코트와 통화…\"좋은 대화\"(종합)",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5oM0ZHcHNyd2liaDY2RmRGOHdJVTZ0VGlEb0VBMS1lMGJtTmc4MHd5cm8wLTBxQlpKaUcxSFRsX0s0OTNWT1pCLVNlaml1UU9kR0J2RUxJQ0tpRC1OQ0VJSNIBYEFVX3lxTE5oM0ZHcHNyd2liaDY2RmRGOHdJVTZ0VGlEb0VBMS1lMGJtTmc4MHd5cm8wLTBxQlpKaUcxSFRsX0s0OTNWT1pCLVNlaml1UU9kR0J2RUxJQ0tpRC1OQ0VJSA?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-01T14:41:05.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프, 이스라엘 총리 후보 아이젠코트와 \"매우 좋은 대화\"",
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ZVVY0QzdEY1dLZkkxdGg5X0RqU0M4elpWVU5CSm1DS3VvSlBwY0g3TWVNOEFrNDA1clMwXzFZSmFrcjF0bzBLNDZ3bEdHekZ6NnlIU1A3dnF4bkRncXY3dTRJbTQ2VmRPeHZPa2ZjbEc1QQ?oc=5",
+              "source": "KB Think",
+              "publishedAt": "2026-12-01T14:18:20.000Z",
               "kind": "news"
             }
           ]
@@ -617,21 +803,13 @@
             {
               "title": "젠슨 황, 美의회 청문회서 ’행정특권’ 활용해 묵비권 행사 가능성",
               "source": "연합뉴스TV"
-            },
-            {
-              "title": "젠슨 황, 美의회 청문회 앞두고 민주 인사 영입…묵비권 가능성도",
-              "source": "머니투데이"
-            },
-            {
-              "title": "젠슨황, 美의회 청문회서 '행정특권' 활용해 묵비권 행사하나",
-              "source": "연합뉴스 한민족센터"
             }
           ],
           "span": "12.02",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 4,
-          "articleCount": 4,
+          "sourceCount": 2,
+          "articleCount": 3,
           "articles": [
             {
               "title": "젠슨 황, 美의회 청문회서 ’행정특권’ 활용해 묵비권 행사 가능성",
@@ -648,178 +826,42 @@
               "kind": "news"
             },
             {
-              "title": "젠슨 황, 美의회 청문회 앞두고 민주 인사 영입…묵비권 가능성도",
-              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ZQmh5UVU4NUhxbld2RVAzVDVYYnJQQy12ZlVibEdCTXg2TDZpUE1LM3FhY1VUWmtGZzNCNDEwLXUyT2g0VWQ0dFVHdWIwNlZFck81NEdybjl4X1U3NkZFV25fdTFvMmR50gFuQVVfeXFMUE9IZ3BRVlowWTlVLUxqOVZESE1Vb1NteDNYcC1OQmYwdkZJZTlVcHlrYS1KT1NZU1c3eEJWbG5rNEZjbUQ0Ty1fWVZ1RzFieG9QUTZlRWY1RTkyR25Fd0tCVGxqVUVSS1BRRWpTMVE?oc=5",
-              "source": "머니투데이",
-              "publishedAt": "2026-12-01T18:08:05.000Z",
-              "kind": "news"
-            },
-            {
               "title": "젠슨황, 美의회 청문회서 '행정특권' 활용해 묵비권 행사하나",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9RbWM3cTBPMnI4bDVBMnNldVM3bnY3ZS1OVGhWemh3WmRhWndZaXM2NnBST3lTSUFZa3JIVGkySFFqUjdRZ2hCYXY5cUpQVUJCVHcyWEozWG5iR3ZmRlloTUlRY3d2aThpR3N5U3lBRFdXSTFC?oc=5",
-              "source": "연합뉴스 한민족센터",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LcFlSZ0stZE83dWRBMThFX0ZPX19zbzRhSllpbUpJdDM1MDV2aWxScnRZaklhNG5maHJTN2NFUXVOVDIxRjZ5ci1XSHVxSGF5RnR4dklDeS1nZVo0MHJPNNIBYEFVX3lxTE5LcFlSZ0stZE83dWRBMThFX0ZPX19zbzRhSllpbUpJdDM1MDV2aWxScnRZaklhNG5maHJTN2NFUXVOVDIxRjZ5ci1XSHVxSGF5RnR4dklDeS1nZVo0MHJPNA?oc=5",
+              "source": "연합뉴스",
               "publishedAt": "2026-12-01T15:50:00.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "美 매체 “트럼프, 정부 차원서 엔비디아 지분 취득 검토”",
+          "title": "젠슨 황, 첫 청문회 ‘모르쇠’…미국 의회 초당적 비난",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "미국 온라인 매체 “트럼프, 미국 정부 차원 엔비디아 지분 취득 검토”",
-              "source": "KBS 뉴스"
-            },
-            {
-              "title": "美매체 \"트럼프, 美정부 차원서 엔비디아 지분 취득 검토\"",
+              "title": "첫 청문회 '모르쇠' 젠슨황…美의회 초당적 비난에 갈수록 험로",
               "source": "연합뉴스"
             }
           ],
-          "span": "12.02",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
-          "articles": [
-            {
-              "title": "美 매체 “트럼프, 정부 차원서 엔비디아 지분 취득 검토”",
-              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBOUHBCcHpfODhLSFJrMEw3dHpTc3czc3pJMTZWZjVhamJUYjVvZWxTT1lVOFF1eUpobG1OMDNIdldWdW10NW9pUXpUOWMwbWhGdXBnOVdB?oc=5",
-              "source": "중앙일보",
-              "publishedAt": "2026-12-01T16:52:57.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "미국 온라인 매체 “트럼프, 미국 정부 차원 엔비디아 지분 취득 검토”",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBicHBxOFE1ZFlXa2U5U3h5NHZyTzJ1cklqUkU3M2pwZ1lyczV6eDl2SXBmQ2VQOVk1TXl1M18zdm1GS19icXotUU1PZjluWlJ2UzRaWlpJM0tELXM?oc=5",
-              "source": "KBS 뉴스",
-              "publishedAt": "2026-12-01T15:58:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "美매체 \"트럼프, 美정부 차원서 엔비디아 지분 취득 검토\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBRNHdhMmlkR0s5VmRQclVZU2hNNVIyd3FjN1E2Skh4RWIwM2l6dUd6YU0tZUVuNDBaMFh4bzJ0S1dOajAxRFFyRHdlYUpPaWxBLUU4RG0wTVFyOGPSAWBBVV95cUxNbjBaeXQ1NHlHcVZYV1VFWnVHWTN4YzBQckxTd0l6TnhQVENsTHB3UXMydG1pb05XbjVxWG5BN2pMdmk2N2pGMGdRRE9mZ0ZDcW11QmQzN1d1RWxhTzhVcjk?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-01T15:44:05.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "\"인텔에 이어…트럼프 행정부, 엔비디아 지분 인수 검토\"",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "美 정부, 엔비디아 주주 되나… 트럼프, 지분 인수 검토",
-              "source": "Chosunbiz"
-            },
-            {
-              "title": "인텔 다음은 엔비디아?…트럼프 \"정부 지분 인수 검토\"",
-              "source": "한국경제"
-            }
-          ],
-          "span": "12.01~12.02",
-          "days": 2,
-          "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
-          "articles": [
-            {
-              "title": "美 정부, 엔비디아 주주 되나… 트럼프, 지분 인수 검토",
-              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTm9FcUZIa0I0SWY5ZnVpNFJDejBvVXI0YjVkM1NpYnVzdU9yVl9kSDJuaUlDc1dDbmV4eGEyMmFCb2haMzcyTEQtMFd3VElaQm5WdTZkNFZLM3JGTU9xcjZ1WEgyNkxaR3dSNW9Rc29IakVGZm9ncUR1ZVB3VXA0c3lUUXM1Z1g4bVNwR3dOXzRiT25BWXJfN3FROExzQdIBsgFBVV95cUxPeDRoUWhKVDVZbjZsQUQxT0REUkRpOEJQVzMzTzFwV2ZJUDczY2VodGFXbjVqMm52cmpCMUN2SjhfSXFVdWExdzNGeHpVLXlEcUw4RmpkdXlSV21NMGFxTFNCN1ktVHhxTXYwMERoRVRVRzZ4NWdCaWtJRFlfaEVwQ2xGS28yM0N5bzNiLTROUXZGMGJoM1IzcG9wMERrYlRqb0dRUmtIYl9WdHlMNG0ybUZR?oc=5",
-              "source": "Chosunbiz",
-              "publishedAt": "2026-12-01T15:54:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "\"인텔에 이어…트럼프 행정부, 엔비디아 지분 인수 검토\"",
-              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE03T25GQnlXa2tjZTZxQVV4Z1BTRXN1VElxbVB3WmktUGFCRnh0TWJDY24tS3BKaHpiRE9WZnNpZ1BKNkNKV0JsQnhFR0V1X0lDRGxSMTBQR0VQMDZ4SEVDR2hrRl8ydmhtRDJORmUteXVOZw?oc=5",
-              "source": "KB Think",
-              "publishedAt": "2026-12-01T12:22:11.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "인텔 다음은 엔비디아?…트럼프 \"정부 지분 인수 검토\"",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBySGZscEVXdWJQbUNtbXF5a1didnphd0pVTlp0cTlET3o3aVVfclQ1V0lKNE1BWXFlUmpLQUVNaUdTZDhyd01PUGpfNUNlN0VjWV81U0w0VUstdw?oc=5",
-              "source": "한국경제",
-              "publishedAt": "2026-12-01T11:38:49.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "’美대사 추방하라’ 캐나다 국민청원, 의회에 제출…29만명 서명",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "'캐나다 모욕하는 미국 대사 추방하라' 캐나다 국민 청원, 의회에 제출...29만 명 서명",
-              "source": "YTN"
-            },
-            {
-              "title": "'美대사 추방하라' 캐나다 국민청원, 의회에 제출…29만명 서명",
-              "source": "연합뉴스"
-            }
-          ],
-          "span": "11.28",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
-          "articles": [
-            {
-              "title": "'캐나다 모욕하는 미국 대사 추방하라' 캐나다 국민 청원, 의회에 제출...29만 명 서명",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ZRnZ2aVNXMFMzZlNPd193REFPcjdMVVRVRTFiMENjSUpxVW5JRkZCb2daUzBydTEzOFZ6NVFpRkh4RXZsNmFRUmtPU0ZnRWl3R2FIY0xNY055NDZ3blE?oc=5",
-              "source": "YTN",
-              "publishedAt": "2026-11-27T21:25:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "’美대사 추방하라’ 캐나다 국민청원, 의회에 제출…29만명 서명",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5kdm5rMzZjVmFUbEFpdEhpQUdrOVlDZE5DMThneXREbFI2ZGQ4bXhZaGhZLUQzc3M0Ul9pcS1od3BWZ3JEbUQ3dFk5VW9yTWc1cDhiN2o1LVNrVWFpU2dka0dpV3hlWTQ?oc=5",
-              "source": "연합뉴스TV",
-              "publishedAt": "2026-11-27T20:47:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "'美대사 추방하라' 캐나다 국민청원, 의회에 제출…29만명 서명",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mZGpNSTVCMDRJaWdHbUNkV0RURnpQQ29FeUh4NVQ2T1UtRWRtSmFkaGFON01paWc3U2VWQ2R2cjdLWktjN21lY2RmUkFsLWdBOFhVSGEwd2VqdlHSAWBBVV95cUxOZTZNUTBGUE9FLVZZZ1JPcGI0ZC1SWXBvTjZfemVlYU81WlZZYkFfYXJ6YU5mZmZpQmJGNUtzMjY0WEEwbllyaWx6RnhIS0tGeXNua1p1MnBUbzlhMUVQOVE?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-11-27T20:16:16.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "트럼프 대통령 \"이스라엘 야샤르당 아이젠코트 대표와 '좋은' 첫 통화\"",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "이스라엘 아이젠코트, 트럼프 대통령과 통화...네타냐후 축출 '박차'[워싱턴나우+]",
-              "source": "한국경제"
-            }
-          ],
-          "span": "12.02",
+          "span": "12.03",
           "days": 1,
           "hasPress": false,
           "sourceCount": 2,
           "articleCount": 2,
           "articles": [
             {
-              "title": "트럼프 대통령 \"이스라엘 야샤르당 아이젠코트 대표와 '좋은' 첫 통화\"",
-              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1rYlhrSHRUZVFLc184cW1ZQ3c4WS1mMVBHb1BnUGxfZG1vQ0VYaUh1eWs3eVhEQlFFc2Jqd1dsVVpJZUhiSEJkenotYTlxUlRQ0gFTQVVfeXFMTS1WZkV1aENlVTRhZER2Nnlpa19iVGRITFYtS3RULTJNYW9WN3F5SV9fdnBXcUNsVkpidTFnZ0RGWWZOYXNzT2lzVFV4bW9OQXp4NVk?oc=5",
-              "source": "VOA 한국어 홈페이지",
-              "publishedAt": "2026-12-01T21:26:46.000Z",
+              "title": "젠슨 황, 첫 청문회 ‘모르쇠’…미국 의회 초당적 비난",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Xa1dTZUtndTNfdkplMlVxd0ZlbXlmaGJUakJvQVAwLUlnUlpBWWZUQTQzU184cjhKS0F3MHBuMUJlbnlGTGFGZHZvcllacHc4T3Q1YUs5RjBQZmc?oc=5",
+              "source": "KBS 뉴스",
+              "publishedAt": "2026-12-02T16:49:00.000Z",
               "kind": "news"
             },
             {
-              "title": "이스라엘 아이젠코트, 트럼프 대통령과 통화...네타냐후 축출 '박차'[워싱턴나우+]",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5RdFlZQkdNRncyR1BTbXdNTHMzYW16UWg0R0RqX0FRNnRiYmhwT1hOVWZYMFJ1T3lpV3Y3b1MyWlY3Q3VWdWpjYVBCdUpIWXd3aUU1OVlYSXNjQQ?oc=5",
-              "source": "한국경제",
-              "publishedAt": "2026-12-01T20:38:31.000Z",
+              "title": "첫 청문회 '모르쇠' 젠슨황…美의회 초당적 비난에 갈수록 험로",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RWmxlWEFiTkxKMGlWam5KSkx2Q3Y4WEM1bkRxR2RQeTdYV0xHb3U5eldkbHdVeGd2N0pUTjZJQXVKS1hmYlVlTkhLTVBHcXVHNDhNc2c1N2RjYU3SAWBBVV95cUxOZTBhNkVFTXlidGlkODVQQnJPeVZZdXkwZUN0cGFScFpnMXhjRHFtS0NsNW1NLXhzS2d5eTA5VWgxNHhlcjNUT2hBTXR1OGFJbnYtY1VyMFJJUGlCYlZzZmo?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-02T16:23:25.000Z",
               "kind": "news"
             }
           ]

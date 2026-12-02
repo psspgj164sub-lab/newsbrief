@@ -11,7 +11,7 @@
     "monthsAvailable": 6,
     "monthsTotal": 6
   },
-  "updatedAt": "2026-12-01T22:11:16.506Z",
+  "updatedAt": "2026-12-02T22:16:03.795Z",
   "trends": {
     "months": [
       "2026-07",
@@ -24,46 +24,35 @@
     "unit": "기사 100건당 언급",
     "series": [
       {
-        "word": "사망",
-        "values": [
-          2.7,
-          2.7,
-          2.4,
-          7.7,
-          1.3,
-          7
-        ]
-      },
-      {
-        "word": "의혹",
-        "values": [
-          0,
-          2,
-          3.5,
-          0,
-          2.2,
-          15
-        ]
-      },
-      {
-        "word": "흉기",
-        "values": [
-          0,
-          0,
-          0,
-          0,
-          2.2,
-          18
-        ]
-      },
-      {
         "word": "AI",
         "values": [
           1.6,
           7.3,
           0,
           4.2,
-          6.6,
+          1.8,
+          10.9
+        ]
+      },
+      {
+        "word": "사망",
+        "values": [
+          2.7,
+          2.7,
+          2.4,
+          7.7,
+          5.3,
+          0
+        ]
+      },
+      {
+        "word": "배상",
+        "values": [
+          2.7,
+          0,
+          10.6,
+          0,
+          0,
           0
         ]
       },
@@ -74,68 +63,79 @@
           2,
           2.4,
           2.4,
-          1.7,
-          7
+          0,
+          3.2
         ]
       },
       {
-        "word": "여성",
+        "word": "지원",
         "values": [
-          1.6,
+          0,
+          2.7,
+          2.9,
           0,
           1.8,
-          0,
-          0,
-          13
+          1.8
         ]
       },
       {
-        "word": "배상",
+        "word": "대응",
         "values": [
+          0,
           2.7,
           0,
-          10.6,
-          0,
+          1.8,
+          1.8,
+          2.7
+        ]
+      },
+      {
+        "word": "아파트",
+        "values": [
           2.2,
+          2,
+          1.8,
+          0,
+          3,
           0
         ]
       },
       {
-        "word": "대통령",
+        "word": "부상",
         "values": [
           2.7,
           0,
-          1.8,
-          2.4,
           0,
-          8
+          3,
+          3,
+          0
         ]
       }
     ],
     "rising": [
       {
-        "word": "흉기",
+        "word": "개최",
         "change": null
       },
       {
-        "word": "의혹",
-        "change": 759
-      },
-      {
-        "word": "대전",
+        "word": "겨울철",
         "change": null
       },
       {
-        "word": "여성",
-        "change": 689
-      },
-      {
-        "word": "피습",
+        "word": "리트",
         "change": null
       },
       {
-        "word": "피의자",
+        "word": "만점자",
         "change": null
+      },
+      {
+        "word": "서울",
+        "change": 147
+      },
+      {
+        "word": "대응",
+        "change": 68
       }
     ],
     "falling": [
@@ -148,21 +148,21 @@
         "change": -100
       },
       {
-        "word": "필수의료",
+        "word": "지급",
         "change": -100
       },
       {
-        "word": "지급",
+        "word": "의료기기",
         "change": -100
       }
     ]
   },
   "stats": {
-    "articles": 999
+    "articles": 1060
   },
   "ai": false,
   "headline": "최근 6개월 사회: 「법원 \"최태원, 노소영에 재산 분할 9440억 원 지급\"」",
-  "overview": "2026.07부터 2026.12까지 6개월치 사회 기사 999건을 월별로 묶어 이었습니다. 기간 후반으로 갈수록 흉기, 의혹, 대전, 여성 언급은 늘고, 최태원, 노소영, 필수의료 언급은 줄었습니다.",
+  "overview": "2026.07부터 2026.12까지 6개월치 사회 기사 1,060건을 월별로 묶어 이었습니다. 기간 후반으로 갈수록 개최, 겨울철, 리트, 만점자 언급은 늘고, 최태원, 노소영, 지급 언급은 줄었습니다.",
   "keyPoints": [],
   "issues": [
     {
@@ -200,40 +200,6 @@
       "whyItMatters": ""
     },
     {
-      "title": "대전 도심서 흉기 피습, 30대 여성 숨져",
-      "span": "2026.12",
-      "monthCount": 1,
-      "articleCount": 8,
-      "summary": "",
-      "headlines": [
-        {
-          "title": "대전 도심서 흉기 피습, 30대 여성 숨져",
-          "source": "2026.12"
-        },
-        {
-          "title": "대전서 30대 여성 흉기 피습…경찰, 30대 용의자 긴급체포",
-          "source": "2026.12"
-        }
-      ],
-      "articles": [
-        {
-          "title": "대전 도심서 흉기 피습, 30대 여성 숨져",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUExCRjlsRS1Xa1F1bUo4V0o4TnFMdGt2QWRWWTF5SmRQb1ZPYV9OVFgyU3ZzOFRiSUhzRk9ONlVLdVNzcll1NWVJLXhMeWxGYzhqeFNTa1FSVFVJZElnOWN2SFJDU25ZVXlTYng5cG9udThQUXlRM1d4Ny1DNWJaNmhjdGJzdldNeVdPVFU1b2k?oc=5",
-          "source": "조선일보",
-          "publishedAt": "2026-12-01T15:46:00.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "대전서 30대 여성 흉기 피습 사망…긴급체포 남성 \"금품 노렸다\"(종합3보)",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9OTk05U21FZklLZFdmT1NaV0lISXM2TGNOMXEwOXl1R01BNHhCdkJrWXdSUzNHYUxEYXEwSEVDWUlZMDZoMVBleWRvZEVSUDBQVm1MdnhjbUoxTnF1T3FJWNIBYEFVX3lxTE9OTk05U21FZklLZFdmT1NaV0lISXM2TGNOMXEwOXl1R01BNHhCdkJrWXdSUzNHYUxEYXEwSEVDWUlZMDZoMVBleWRvZEVSUDBQVm1MdnhjbUoxTnF1T3FJWA?oc=5",
-          "source": "연합뉴스",
-          "publishedAt": "2026-12-01T14:35:37.000Z",
-          "kind": "news"
-        }
-      ],
-      "whyItMatters": ""
-    },
-    {
       "title": "법원 “연락사무소 폭파한 북한, 한국에 446억 배상하라”",
       "span": "2026.09",
       "monthCount": 1,
@@ -257,80 +223,69 @@
       "whyItMatters": ""
     },
     {
-      "title": "경찰, ‘황제골프 의혹’ 주진우 고소한 李대통령 장남 조사",
+      "title": "삼성화재, 위탁업체 해킹사고로 고객 휴대전화번호 18건 유출",
       "span": "2026.12",
       "monthCount": 1,
-      "articleCount": 6,
+      "articleCount": 5,
       "summary": "",
       "headlines": [
         {
-          "title": "경찰, ‘황제골프 의혹’ 주진우 고소한 李대통령 장남 조사",
+          "title": "삼성화재, 위탁업체 해킹사고로 고객 휴대전화번호 18건 유출",
           "source": "2026.12"
         }
       ],
       "articles": [
         {
-          "title": "단독 경찰, 이 대통령 장남 고소인 조사...황제 골프 의혹 반박",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pbFFPU3EyVEhQSU5yMnQ2NG1sYWt6MGtSdHNHUHBPOEFvZXVGMWZ1dFRsdU41cDdIWG5vMC1UcE5xYnAxb3NoUl81UUhUWkRTTXNMVHU1QjlCVV94ckE?oc=5",
-          "source": "YTN",
-          "publishedAt": "2026-12-01T14:22:00.000Z",
+          "title": "삼성화재, 위탁업체 해킹 사고로 고객 18명 휴대전화번호 유출",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iNEFNcHdVQ2RaenhOUzFkZkpVaFByVks1RGYtY211b3hsREFfMDhObnM3azhUYnBFMDRod3Q1M2w1ZklIS3llRkY5aXZxaXJwUDlSeWNpM21KUXRi?oc=5",
+          "source": "뉴스핌",
+          "publishedAt": "2026-12-02T08:12:00.000Z",
           "kind": "news"
         }
       ],
       "whyItMatters": ""
     },
     {
-      "title": "與 \"한덕수 판결, 내용 아닌 절차가 조희대 탄핵 사유\"",
-      "span": "2026.11",
+      "title": "靑, ‘학교 안전사고 대응 TF’ 즉각 설치 지시",
+      "span": "2026.12",
       "monthCount": 1,
-      "articleCount": 6,
+      "articleCount": 5,
       "summary": "",
       "headlines": [
         {
-          "title": "與 \"한덕수 판결, 내용 아닌 절차가 조희대 탄핵 사유\"",
-          "source": "2026.11"
+          "title": "靑, ‘학교 안전사고 대응 TF’ 즉각 설치 지시",
+          "source": "2026.12"
         }
       ],
       "articles": [
         {
-          "title": "조희대 탄핵 나선 민주당 “한덕수 판결은 탄핵 사유 삼지 않기로”",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5USVJ2djlOYVRWcFFnTmFzRjNZOWloUWpJRjljV1Q0Q1BjZUt0M2xOd094dkFuMmlKdDBodUlaTk9aUUhXM1phTmlBTmFLTnRYdmF5eDlESkc4ajF2aGVZVUFRYjNTT25GdnhRbzBPZF9rR0Jp?oc=5",
-          "source": "한겨레",
-          "publishedAt": "2026-11-22T08:00:00.000Z",
+          "title": "靑, ‘학교 안전사고 대응 TF’ 즉각 설치 지시",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQb1prZFMwQlJpbDhfQW1BRnlNUXNNZGdvY3ZkbTJvUTRYMDRhc0RDaEFDUW92SXhZRmZ0Q2p4VllGcDZMTjlHTmZRV08yNlZmWEJwMU9FQVhxNDZiR2pkbnlXaWV4Zy1wQXA2eFVIWlE1XzEtbHdhb3hUS0xHSkNaZnZId1MxVTRadTBlRy1OanU?oc=5",
+          "source": "조선일보",
+          "publishedAt": "2026-12-02T08:01:24.000Z",
           "kind": "news"
         }
       ],
       "whyItMatters": ""
     },
     {
-      "title": "법원, 김수현 소속사에 쿠쿠 모델료 8억여원 반환 판결 : 연예",
+      "title": "휴일 아침 대치동 아파트서 화재…70대 노부부 숨져",
       "span": "2026.11",
       "monthCount": 1,
       "articleCount": 4,
       "summary": "",
       "headlines": [
         {
-          "title": "법원, 김수현 소속사에 쿠쿠 모델료 8억여원 반환 판결 : 연예",
-          "source": "2026.11"
-        },
-        {
-          "title": "“김수현 소속사, 쿠쿠에 8억7500만원 배상”…법원 판결 나왔다",
+          "title": "휴일 아침 대치동 아파트서 화재…70대 노부부 숨져",
           "source": "2026.11"
         }
       ],
       "articles": [
         {
-          "title": "법원, 김수현 소속사에 쿠쿠 모델료 8억여원 반환 판결 : 연예",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE02SHRvUTNGa0tBU1NiekNiNUVqd0dpNnV1Q1BQX3E3YklhaFFjcnR6ZlhHWGJxdm8xM2k2RXVxV1BPTEdLbVItaDVxdw?oc=5",
-          "source": "재경일보",
-          "publishedAt": "2026-11-22T01:41:09.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "“김수현 소속사, 쿠쿠에 8억7500만원 배상”…법원 판결 나왔다",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Xb0pNS3poQmhlUmMtbnNBV1ZLdGNZQkQzWFh4SW1xcnlUNElfQkVuUXdFMWZhVEk5YzZoQ3ctdkk5UGZhdmcyWDRGU3hRaWZib1hPYw?oc=5",
-          "source": "매일경제",
-          "publishedAt": "2026-11-20T08:00:00.000Z",
+          "title": "휴일 아침 대치동 아파트 화재… 70대 부모 사망, 40대 아들 둘 부상",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOU3U2WjlXbDkwM1g1SjhaeDg1MzFwcWN2OHhQVUpTekVlMEVTblNFeXFpc1lQYUdEVHpacG9OcVhQWld1YUhyRm1IZ2phSVVxMkVDQzlHUUtxeWVqU3JGeXE4aFR4NzV5ZVNmNGR1dUs0RkhkdTdEWXRNeTFodkd2Y0owVTMwVktQX0N5M2RhV0Q?oc=5",
+          "source": "조선일보",
+          "publishedAt": "2026-11-29T07:14:00.000Z",
           "kind": "news"
         }
       ],
@@ -358,6 +313,29 @@
         }
       ],
       "whyItMatters": ""
+    },
+    {
+      "title": "속보 경찰, 대전 '강도살인' 피의자 구속영장 신청 방침",
+      "span": "2026.12",
+      "monthCount": 1,
+      "articleCount": 3,
+      "summary": "",
+      "headlines": [
+        {
+          "title": "속보 경찰, 대전 '강도살인' 피의자 구속영장 신청 방침",
+          "source": "2026.12"
+        }
+      ],
+      "articles": [
+        {
+          "title": "경찰, 대전 강도살인 피의자 구속영장 신청···“금품 더 뺏으려” 납치·감금까지",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZZVRRdlZGaU5jd1Zad0wzUExyZkhncE5JblZMUnF1YUVkYjB4RWxzMTRvelRQZnh2QkpoYjJ2QjZsQ01qRVlKbUlhWVhPbW95MHBZcGozS2Y5d9IBX0FVX3lxTFBtWDRDdWs3VV92am84VzIwcjJoZEdidjNXVXh3YUNiZTlJeDRZek1WUGFscnZtdk1rVWlrUHNJbU9nVEszVWlJUk1wNXJZUDJ3M3V0NWs3a01Od2ZXYU9F?oc=5",
+          "source": "경향신문",
+          "publishedAt": "2026-12-02T09:58:00.000Z",
+          "kind": "news"
+        }
+      ],
+      "whyItMatters": ""
     }
   ],
   "timeline": [
@@ -379,11 +357,11 @@
     },
     {
       "date": "2026.11",
-      "event": "與 \"한덕수 판결, 내용 아닌 절차가 조희대 탄핵 사유\""
+      "event": "휴일 아침 대치동 아파트서 화재…70대 노부부 숨져"
     },
     {
       "date": "2026.12",
-      "event": "경찰, ‘황제골프 의혹’ 주진우 고소한 李대통령 장남 조사"
+      "event": "삼성화재, 위탁업체 해킹사고로 고객 휴대전화번호 18건 유출"
     }
   ],
   "outlook": ""

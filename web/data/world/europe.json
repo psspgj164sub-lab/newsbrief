@@ -2,12 +2,12 @@
   "region": "europe",
   "label": "유럽",
   "range": {
-    "from": "2026-11-26",
-    "to": "2026-12-02"
+    "from": "2026-11-27",
+    "to": "2026-12-03"
   },
-  "updatedAt": "2026-12-01T22:11:17.888Z",
+  "updatedAt": "2026-12-02T22:16:05.155Z",
   "ai": false,
-  "overview": "최근 1주 유럽 관련 국내 언론 기사 262건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 전쟁·안보 분야의 「수원서 프랑스군 참전 추념식…6·25전쟁 참전용사 희생 기려」(기사 6건)입니다.",
+  "overview": "최근 1주 유럽 관련 국내 언론 기사 262건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 정치 분야의 「마크롱, 2032년 3선 도전 가능성 시사…“트럼프 개입 말라”」(기사 6건)입니다.",
   "stats": {
     "articles": 262
   },
@@ -18,91 +18,109 @@
       "keywords": [
         {
           "word": "상승",
-          "count": 10
+          "count": 19
+        },
+        {
+          "word": "마감",
+          "count": 12
         },
         {
           "word": "유럽증시",
           "count": 10
         },
         {
-          "word": "하락",
-          "count": 10
+          "word": "반등",
+          "count": 7
+        },
+        {
+          "word": "중국",
+          "count": 7
+        },
+        {
+          "word": "증시서",
+          "count": 7
+        },
+        {
+          "word": "미국",
+          "count": 6
         },
         {
           "word": "둔화",
-          "count": 7
-        },
-        {
-          "word": "마감",
-          "count": 7
-        },
-        {
-          "word": "수출",
-          "count": 6
-        },
-        {
-          "word": "인상",
-          "count": 6
-        },
-        {
-          "word": "기술주",
           "count": 6
         }
       ],
       "items": [
         {
-          "title": "케링 프랑스 증시서 3.3% 하락 173유로 마감",
+          "title": "뉴욕 휴장 속 유럽증시 일제 상승…코스피 반등 기대감",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "케링 프랑스 증시서 3.3% 하락 173유로 마감 : 기업주식정보",
-              "source": "재경일보"
+              "title": "유럽증시 일제 상승… 27일 코스피 반등 기대",
+              "source": "기독일보"
+            },
+            {
+              "title": "미 휴장 속 유럽 증시 상승",
+              "source": "KB Think"
             }
           ],
-          "span": "12.01",
-          "days": 1,
+          "span": "11.27~11.28",
+          "days": 2,
           "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
+          "sourceCount": 3,
+          "articleCount": 3,
           "articles": [
             {
-              "title": "케링 프랑스 증시서 3.3% 하락 173유로 마감",
-              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9HZEp3eWc4bGFVMEpNWUIzSzJMSWVNUWswS0tGWXZ3dHBqQmRCb3o2dTVsdFZQNGZuczV4elpjbzI5bkJtNGM5dnlIbkFVNDlfakY4?oc=5",
-              "source": "شبكة تواصل الإخبارية",
-              "publishedAt": "2026-12-01T02:35:00.000Z",
+              "title": "유럽증시 일제 상승… 27일 코스피 반등 기대",
+              "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAxU1o3NklMekhELURWblVPRWlFVEhKejZWeUVYUnRQb2VzTC1wYmFSVUtkeC0xQ1JtSi1haFpZMk9pZmdvY3NYZy1nbmVaRENBa1BYS0xwRdIBXEFVX3lxTE9uc2lSVUczeVlqWEhVRDNleUZrNEJOWU91VzNpNXF2WkdENTNLMUFWMGFCbnZxTHZDbGlPeE0tUy1ZRzFIcG9lQ2J4bzNPOGFERTdjaDJwdGtqbUhI?oc=5",
+              "source": "기독일보",
+              "publishedAt": "2026-11-28T01:35:27.000Z",
               "kind": "news"
             },
             {
-              "title": "케링 프랑스 증시서 3.3% 하락 173유로 마감 : 기업주식정보",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE54dXRTV0ItcUlQNEY3aDRpYnVQeVhoYl9LR0VIak9FT1dZZEpXd3hIMjVSTmRVNURUYm93VFVkSkppb2xZYXE2Tms0Zw?oc=5",
-              "source": "재경일보",
-              "publishedAt": "2026-12-01T02:32:06.000Z",
+              "title": "뉴욕 휴장 속 유럽증시 일제 상승…코스피 반등 기대감",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0ydkMxV2pFV092UEswemxOa3BzREEtdUdpZWtpVF9yamR4TDktdzQ2X19WZTh4cjhKd1BnOUE4czF4MDNQRVBEMGxYajNxZHI1RzQ2TkVnd3VHalphWV9Jd9IBeEFVX3lxTE5OMHpaSWNMTkFIcFpERHdhRUM4ZTZ0dVIySmRTT3kxdDhqMXh1cjVrTzNIN184ckQ3YzJZOXhRbFVXN3psTmdiYUp4QWJHZmJZcjEwdWFnTzhrdmQwRXVRYnI1bVgwOHJzWDRQalhFNHpFMWhkUTRReg?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-11-26T22:49:28.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "미 휴장 속 유럽 증시 상승",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9iUkliWlhHd2dNQ1BqYWoyMVlvdWZfX3JZd2xKTnN0NjN3SmxpVHp3MVFYRUY1SXMtRUdvRF9TNUp6TEZENnFPMmpsejNQa2E2RlJTWHY5U2FlODVhZW1IVlN3YW81R2o4QWJHcA?oc=5",
+              "source": "KB Think",
+              "publishedAt": "2026-11-26T22:48:51.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "독일 증시 아디다스 1.98% 하락 마감",
+          "title": "바이엘, 독일 증시서 3.31% 상승 마감 : 기업주식정보",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "독일 증시 아디다스 1.98% 하락 마감 : 기업주식정보",
-              "source": "재경일보"
+              "title": "바이엘, 독일 증시서 3.31% 상승 마감",
+              "source": "شبكة تواصل الإخبارية"
             }
           ],
-          "span": "12.01",
-          "days": 1,
+          "span": "12.01~12.02",
+          "days": 2,
           "hasPress": false,
           "sourceCount": 2,
-          "articleCount": 2,
+          "articleCount": 3,
           "articles": [
             {
-              "title": "독일 증시 아디다스 1.98% 하락 마감",
-              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB5dkk4cVJFejcwc08xVzRtY3ZXNVB6OWZoNngtSDJGODMzTWE0STBqVUE3bk5QZnZFcEhLZ3p5ZjNFYnQxM3FybkZWdjZHM2xhb1c0?oc=5",
+              "title": "바이엘, 독일 증시서 3.31% 상승 마감",
+              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA0VEJVb0hKSXREN25Xekhzak5vdUhrUXRqYWdpYTI4Wm43Umh5ZC1rbXFGYjJ1bjVrajV6SUd3ZUNISzNnZGluTVQzTW91SWxtT3J3?oc=5",
               "source": "شبكة تواصل الإخبارية",
-              "publishedAt": "2026-12-01T02:29:59.000Z",
+              "publishedAt": "2026-12-02T02:24:01.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "바이엘, 독일 증시서 3.31% 상승 마감 : 기업주식정보",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAwQWpWdUtyclVZVkxheUNmSWtkcDNYM1hLVUh1dURlR2RQaDlWTi0yaXgtSGFyemFqRDJDWUpvT2M2UGIwTUxXTTZVVQ?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-12-02T02:22:06.000Z",
               "kind": "news"
             },
             {
@@ -110,6 +128,70 @@
               "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB2dXloWV8tcnBXbUVNLVlYXzBtTWZUX0RwQmtYb3R5ckpYTWpuQ004T3FtRmloZFhFTWpFMnZuZnFZZHFtVlJ0SldCcw?oc=5",
               "source": "재경일보",
               "publishedAt": "2026-12-01T02:28:11.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "사노피 프랑스 증시서 2%대 상승 마감하며 100유로선 회복",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "사노피 프랑스 증시서 2%대 상승 마감하며 100유로선 회복 : 기업주식정보",
+              "source": "재경일보"
+            }
+          ],
+          "span": "12.02",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "사노피 프랑스 증시서 2%대 상승 마감하며 100유로선 회복",
+              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Bb0xiM3h1UzE4X2lkZlR3TXhIU0dnOWh0a0NPOFE5TEFFeDdPNm5INWxxNlNvQ1F0STBnc0djcG12V0FoNFVHcGJVWXprRktoRXBN?oc=5",
+              "source": "شبكة تواصل الإخبارية",
+              "publishedAt": "2026-12-02T02:48:58.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "사노피 프랑스 증시서 2%대 상승 마감하며 100유로선 회복 : 기업주식정보",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1JMmxFTEthbm9pNFJaOUkzLXBEZm9GYWxxZFM3N1NBOG5NbW9Od1lXdXk3UXBSN3BzTmt1dG0zYTJGaVBfYzJfelJWQQ?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-12-02T02:39:06.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "유럽증시, 스페인 총선 우파 승리 속 보합 마감",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "유럽증시, 스페인 총선 우파 승리 소화하며 보합 마감… 에너지 1.2%↑, 기초자원 1.0%↑",
+              "source": "뉴스핌"
+            }
+          ],
+          "span": "12.01",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "유럽증시, 스페인 총선 우파 승리 속 보합 마감",
+              "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaDRPRy1hc1ZOV1g2M2dtYmFrOEY2YjhENHpGREFCbklPbm9iMjN0YWFfNmRtaDdaTy1rbEw5cU5KNjY2aXJYWFphdnRJelNoRWJ6UWVzSlFweWZ3YU9BdzM1bzdQOWRXLV9lbHRSQUpQek9RSzY4OEQxYkdXenA1UzhkQmJGbHp3M0pqVldiWnlVSk5vMWFMeQ?oc=5",
+              "source": "데일리바이트(DAILY BYTE)",
+              "publishedAt": "2026-11-30T18:42:54.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "유럽증시, 스페인 총선 우파 승리 소화하며 보합 마감… 에너지 1.2%↑, 기초자원 1.0%↑",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBwUTlLUnpNaEZ1Mk1ZV254ZXJWSmJxTUlZUTZIX3FrZXF0SUYzcEVqQV9HY2JjdE4zZEFJa0R3RXFUMEJjWXA1ZUd1NDNiVHB5eElyY3JfclZkbXE0?oc=5",
+              "source": "뉴스핌",
+              "publishedAt": "2026-11-30T18:42:00.000Z",
               "kind": "news"
             }
           ]
@@ -147,38 +229,6 @@
           ]
         },
         {
-          "title": "뉴욕 휴장 속 유럽증시 일제 상승…코스피 반등 기대감",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "미 휴장 속 유럽 증시 상승",
-              "source": "KB Think"
-            }
-          ],
-          "span": "11.27",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "뉴욕 휴장 속 유럽증시 일제 상승…코스피 반등 기대감",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0ydkMxV2pFV092UEswemxOa3BzREEtdUdpZWtpVF9yamR4TDktdzQ2X19WZTh4cjhKd1BnOUE4czF4MDNQRVBEMGxYajNxZHI1RzQ2TkVnd3VHalphWV9Jd9IBeEFVX3lxTE5OMHpaSWNMTkFIcFpERHdhRUM4ZTZ0dVIySmRTT3kxdDhqMXh1cjVrTzNIN184ckQ3YzJZOXhRbFVXN3psTmdiYUp4QWJHZmJZcjEwdWFnTzhrdmQwRXVRYnI1bVgwOHJzWDRQalhFNHpFMWhkUTRReg?oc=5",
-              "source": "뉴시스",
-              "publishedAt": "2026-11-26T22:49:28.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "미 휴장 속 유럽 증시 상승",
-              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9iUkliWlhHd2dNQ1BqYWoyMVlvdWZfX3JZd2xKTnN0NjN3SmxpVHp3MVFYRUY1SXMtRUdvRF9TNUp6TEZENnFPMmpsejNQa2E2RlJTWHY5U2FlODVhZW1IVlN3YW81R2o4QWJHcA?oc=5",
-              "source": "KB Think",
-              "publishedAt": "2026-11-26T22:48:51.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
           "title": "프랑스 경제, 2분기 연속 역성장…폭염에 에어버스 생산 차질",
           "summary": "",
           "whyItMatters": "",
@@ -204,33 +254,6 @@
               "kind": "news"
             }
           ]
-        },
-        {
-          "title": "독일 경제는 3분기에 0.1% 성장했습니다.",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "11.26~11.27",
-          "days": 2,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "독일 경제는 3분기에 0.1% 성장했습니다.",
-              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Zb1dIaXREakh1RWttR3BFR3Z1QWhwRUp4YnJjOThkTE40MlE3dEcxaEJuNXcycFhXWl9DWmhnUHh5NTQyYk1UYXZfamVKWktKTnZVMDcxTS02UXcwNzlCb2owRFFIaEdRa2hBQXFtZzRXVlpZNEE?oc=5",
-              "source": "Vietnam.vn",
-              "publishedAt": "2026-11-27T09:22:25.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "독일 경제는 2026년 3분기에 0.1% 성장하는 데 그칠 것으로 전망된다.",
-              "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYU5VY0VwcWptN1pSSHVma2Vpam9SQWhGOEE4NU4wYTRIOFBOUVRJdUdPcnZpYkdFQkNNd1JXZEs0cVpYSzh1YUpkVVJxZjRYMTFTXzhlQ25aUV9PT1dRYUc5YXY4NnJMSWEzMHc3bjBKM2t5T0JmR05za3MxS2NFQzllTVA?oc=5",
-              "source": "Vietnam.vn",
-              "publishedAt": "2026-11-26T12:13:42.000Z",
-              "kind": "news"
-            }
-          ]
         }
       ]
     },
@@ -239,77 +262,145 @@
       "summary": "",
       "keywords": [
         {
-          "word": "프랑스군",
-          "count": 8
+          "word": "트럼프",
+          "count": 7
+        },
+        {
+          "word": "푸틴",
+          "count": 7
         },
         {
           "word": "러시아",
           "count": 7
         },
         {
-          "word": "우크라이나",
-          "count": 7
-        },
-        {
-          "word": "트럼프",
-          "count": 6
-        },
-        {
-          "word": "푸틴",
-          "count": 6
-        },
-        {
-          "word": "참전",
-          "count": 6
-        },
-        {
-          "word": "경고",
-          "count": 6
-        },
-        {
           "word": "중단",
+          "count": 6
+        },
+        {
+          "word": "대사관저",
+          "count": 6
+        },
+        {
+          "word": "우크라이나",
+          "count": 6
+        },
+        {
+          "word": "우크라",
+          "count": 5
+        },
+        {
+          "word": "프랑스군",
           "count": 5
         }
       ],
       "items": [
+        {
+          "title": "러, 키이우 공습…영국 대사관저도 타격",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "대낮에 무차별 공습...영국 대사관저도 날벼락 [자막뉴스]",
+              "source": "YTN"
+            },
+            {
+              "title": "키이우 공습에 영국 대사관저 피해…영국 \"무모한 공격\" 반발",
+              "source": "SBS 뉴스"
+            }
+          ],
+          "span": "12.02",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "러, 키이우 공습…영국 대사관저도 타격",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE12WFlfdzNrb3lNZTdPUnJTNjdYNTFvaXhVdGc0OVlkS2RCdFQ3QU1tUThHdlN2NERKSVM4U0ROVVhXbUZQTzNYRWNBTGFVUVFqUzhTOXlkVlpGckRWYXRycmJCU0V3MzNzNXZYNlV3?oc=5",
+              "source": "디펜스투데이",
+              "publishedAt": "2026-12-02T05:04:43.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "대낮에 무차별 공습...영국 대사관저도 날벼락 [자막뉴스]",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LMzV6Tmc3Q0hORGgwN1BXSjlmaFMtYUxGMTJUWWlDaTVXeXdzcTdBMmRTeWJwbDZmUmc4SG8tejZMRWxkR2QxUk9CNk5vNFc4bzM4YmMxWUFFNmFFanc?oc=5",
+              "source": "YTN",
+              "publishedAt": "2026-12-01T23:40:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "키이우 공습에 영국 대사관저 피해…영국 \"무모한 공격\" 반발",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5WdWtfeGR6WExzaXdYd1g4LWF2Y1VfYmR0d3gtaEl3QXczZGllbGw2WU1IUVBlTFBCRmlZbWNIWkl6Z29tRllSMWRjTE9KRWdRcVY3Q2VMTndsQ0wwMzdaajZxTFMxU2pYbXc?oc=5",
+              "source": "SBS 뉴스",
+              "publishedAt": "2026-12-01T18:59:09.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "6·25전쟁 참전한 노동자 출신 영국 배우…마이클 케인 별세",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "한국전쟁 참전했던 ‘오스카 2관왕’ 영국 배우 마이클 케인 별세",
+              "source": "서울경제"
+            },
+            {
+              "title": "6·25전쟁 참전한 영국 배우 마이클 케인 별세…향년 93세",
+              "source": "강원도민일보"
+            }
+          ],
+          "span": "12.02",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "한국전쟁 참전했던 ‘오스카 2관왕’ 영국 배우 마이클 케인 별세",
+              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB4WTRjblNBVUxFSXdSVzVfMFN2S3paYXZGQ0ZnU29Fc09zRENqWGhMeGZNaWdBYTI4MERILUdiX2o0MDl0WERMdWUwb3JXNWFHNWfSAVNBVV95cUxQV1d0RnlLZ0dfVFljMlE4VXF6UldwZ3I2RFhNSkUtX2tURk5VLUVLTElqY251V0RNdW9xRTJidm9tbHctamxTM0cxMWxaYjVfSnhTMA?oc=5",
+              "source": "서울경제",
+              "publishedAt": "2026-12-02T01:02:55.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "6·25전쟁 참전한 노동자 출신 영국 배우…마이클 케인 별세",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkdjV5a2tsTnlrV3lybGtiYm9BeWdBYXpaY0RwZTNiVXpkYUJGWHktcDl2aDM0ZXROU3pfaUpmZjNaNVhldmRfWElQNEU5M3h3UUc4Q1d4d2w3UQ?oc=5",
+              "source": "농민신문",
+              "publishedAt": "2026-12-02T00:52:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "6·25전쟁 참전한 영국 배우 마이클 케인 별세…향년 93세",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1NOXZRckRNejMybGxSbU5iTEliWDV3SnhjVlZOVEdvUEVSaXExdlIxUTBwc3dfei1rcGJOMWxYaW1jaGYzc3hIMklkcUZfdUZmaVMxLUxfMVF0c184Mm0zOVBKS2lSNVk?oc=5",
+              "source": "강원도민일보",
+              "publishedAt": "2026-12-01T23:06:45.000Z",
+              "kind": "news"
+            }
+          ]
+        },
         {
           "title": "수원서 프랑스군 참전 추념식…6·25전쟁 참전용사 희생 기려",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "이재준 시장 \"6.25전쟁 프랑스군 참전용사 희생 기억할 것\"",
-              "source": "열린뉴스통신"
-            },
-            {
-              "title": "이재준 수원시장, 6.25전쟁 프랑스군 참전 추념식서 추도사",
-              "source": "현대일보"
-            },
-            {
               "title": "프랑스군 6.25전쟁 참전 76주년… 수원시, 참전용사 희생 기려",
               "source": "천지일보"
+            },
+            {
+              "title": "6·25전쟁 프랑스군 참전 76주년 추념식…29일 수원서 개최 - 머니투데이",
+              "source": "머니투데이"
             }
           ],
           "span": "11.27~11.30",
-          "days": 3,
+          "days": 2,
           "hasPress": false,
-          "sourceCount": 6,
-          "articleCount": 6,
+          "sourceCount": 3,
+          "articleCount": 3,
           "articles": [
-            {
-              "title": "이재준 시장 \"6.25전쟁 프랑스군 참전용사 희생 기억할 것\"",
-              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB1dlYzMWRENW5nY2Z2ODZudFl1ZlA4d1lFaW1neVV4NWh6cXdMcFlZYU5CN0FmWms4SGZPS3NtQVlpd1VlQWhieHhFcFEtakZNem82S19BeGFiaGZlMm9JZnppazd0Zw?oc=5",
-              "source": "열린뉴스통신",
-              "publishedAt": "2026-11-30T06:52:23.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "이재준 수원시장, 6.25전쟁 프랑스군 참전 추념식서 추도사",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1yNUVvYTJUX2tKRi1lLUJsTV80b2J6YmtEQUhfemR3N0kxMjVvSG1QWUdEd2xZQlFxNFRJRmU1VXo2d2s0d2VWTFVNRUgtYktoNGxESVlRYURMX1FLV05qUkdsanpPX19pbUJwcmV3?oc=5",
-              "source": "현대일보",
-              "publishedAt": "2026-11-30T06:42:38.000Z",
-              "kind": "news"
-            },
             {
               "title": "수원서 프랑스군 참전 추념식…6·25전쟁 참전용사 희생 기려",
               "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9YODdHclA5b25yYnhOQ1lBNHRIZExzQUlZMTJHNmo2c2w5enJOTmNsVEVMcXE3VHhPN21IeER3SWktZm1xamdTWnhfYTlOQnpRZllrS2xR?oc=5",
@@ -322,13 +413,6 @@
               "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFRWZRY3cwTU5YRmZhQ2NEVFBqekxtVG5zblBsOHQ1YXJrTXpwaGVicFZjS2pGRTdpdDBwVXdJRVZ3S1VmZ3N6R0JWTzQ1OVFZZWtKVTZEb09zcmFVdWdha1pBUndnVWhXb2c?oc=5",
               "source": "천지일보",
               "publishedAt": "2026-11-30T03:21:14.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "수원특례시의회, 프랑스군 참전 추념식 참석…6·25전쟁 참전 장병 희생 기려",
-              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA5U0xNYlYtRzFFMXdVck5WM0p2ZU1XVzRRTDFpRDhPeEFWNGRfNnRpR1VSWU5kcG5xV2U1ZDFYWkxuN0JiVGNrQ0xlRnhiSThGcWljdkVUU25adk5lRlQxRHB4cXNjZjFEcm5rcTlTbw?oc=5",
-              "source": "월드장애인사랑뉴스",
-              "publishedAt": "2026-11-29T11:20:36.000Z",
               "kind": "news"
             },
             {
@@ -346,23 +430,19 @@
           "whyItMatters": "",
           "headlines": [
             {
+              "title": "트럼프 \"푸틴에 유럽 군사 침략 중단 요구\"…우크라 종전 압박",
+              "source": "이슈밸리"
+            },
+            {
               "title": "트럼프, 친구라던 푸틴에…\"對 유럽 군사행위 중단 촉구했다\"",
               "source": "뉴시스"
-            },
-            {
-              "title": "트럼프 “푸틴에 유럽 전역 군사 공격 중단 요청…합의 가능성 크다”",
-              "source": "Chosunbiz"
-            },
-            {
-              "title": "트럼프 \"푸틴에 유럽 공격 중단 요구 전했다…우크라와 신속 합의 희망\"",
-              "source": "뉴스1"
             }
           ],
           "span": "11.27~11.28",
           "days": 2,
           "hasPress": false,
-          "sourceCount": 4,
-          "articleCount": 4,
+          "sourceCount": 3,
+          "articleCount": 3,
           "articles": [
             {
               "title": "트럼프, 푸틴에 ‘유럽 군사행동 중단’ 촉구",
@@ -372,24 +452,17 @@
               "kind": "news"
             },
             {
+              "title": "트럼프 \"푸틴에 유럽 군사 침략 중단 요구\"…우크라 종전 압박",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE00VEZ5X1pTdENKeUxWWnlRVmp1T2FYbktUVk1nLXg4SXh6NkdQM2VrdldvWmxReUlBWi1mUWV5Mlk3dk55b1I5SUNOa2NEdFZwQTlJWnN5anRsM2ZTMmVyRk9TaHpEaUg3RVAtMlN3?oc=5",
+              "source": "이슈밸리",
+              "publishedAt": "2026-11-27T01:20:13.000Z",
+              "kind": "news"
+            },
+            {
               "title": "트럼프, 친구라던 푸틴에…\"對 유럽 군사행위 중단 촉구했다\"",
               "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4bW5lNTZrSHVETlBfaFF1TEZheXhYR3lvQlF3c092VmVzZE9OTG1hYnowWEtTTExPWEZNU0NtQ0hJbmZmQ3FPYUZfeGx2a2J1NGlBWWh4bHRiLW9pOFU2b9IBeEFVX3lxTE40U29SRzV6NmlxNWZaUU1Wd1RpQjNkdnlwZjB6T2ZuaFR1RWRTOXpJUXViWHNtNkRjYnVseW9LU05kbkNvVmU4NS11dmc1N1U2WU1xTDZ3aDM0LVp3VXBVVW5DajFjR3JSa05XbDg5RkdzMnFMaUxwMw?oc=5",
               "source": "뉴시스",
               "publishedAt": "2026-11-26T21:36:08.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "트럼프 “푸틴에 유럽 전역 군사 공격 중단 요청…합의 가능성 크다”",
-              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZVlVelZ6RkExRzZVOTctRksxenl0bDBVWE5nU01CWTNjS21nRFVrLWd0cnFna3g5N3VTR0RJZlE4X0JjR19pSkN2Z09DNnAxNmJqUk9oMWNhMGlUYWJYVDRqY1l1bGY1NDluTHV3SUh5U3Npc0pscDNaWUV5VWcza0g5aGYzRHA1UTc0clpTVVFlZi1qeEtDUXVaN0V3Z9IBsgFBVV95cUxNdUFKZ0hZTWVRVExxeDcxSWt0VEtoRWg3TVc0a1ZZeVZlZldtd0NJS0ZESUxCV0x5UmZuNWtVc2lYLXZBVldFSDdDa00tcm12bi0wdHNTT2dodU4wZG12SGdTdjVYZmxMaldoV0Y5SG9hRDZjSlFDclZXSE14b1NUcUdmc0JibFNVUXlBSnBNSEU3Zjk0cnh6NGVjRmg0LWQtNkppdVJrNVpVNDdram93cHR3?oc=5",
-              "source": "Chosunbiz",
-              "publishedAt": "2026-11-26T16:43:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "트럼프 \"푸틴에 유럽 공격 중단 요구 전했다…우크라와 신속 합의 희망\"",
-              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBiUHlGTll6a0I0aHFTRTlpbC1URzJRdzVQWkEtSHd5Q2ZkN1ZseHZUUWc1bDdBQTZRWk1iZHhHUGZYNVdpTHczek5aRFJUWjkyVVIw?oc=5",
-              "source": "뉴스1",
-              "publishedAt": "2026-11-26T15:31:46.000Z",
               "kind": "news"
             }
           ]
@@ -457,65 +530,6 @@
               "kind": "news"
             }
           ]
-        },
-        {
-          "title": "“美 ’유럽 병력 재배치’ 검토결과 발표 내년으로 연기 전망“",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "\"美, 유럽 병력 재배치 검토결과 내년으로 발표 미룰 듯\"",
-              "source": "연합뉴스"
-            }
-          ],
-          "span": "11.27",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "“美 ’유럽 병력 재배치’ 검토결과 발표 내년으로 연기 전망“",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XdmVFX2s1SlFrNWNiODNjWWVpeGdSdVE3akZtcEk5c1Z4aWw3QXUtTnpkYkkwRGhzY3FrN2hVYWgxdXNnMGI3cVppSGE5aVJjSy1qZGw2UjByWUltd1FlWEFkbzN0VUU?oc=5",
-              "source": "연합뉴스TV",
-              "publishedAt": "2026-11-26T23:45:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "\"美, 유럽 병력 재배치 검토결과 내년으로 발표 미룰 듯\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoZkVNQlNVVFNKWmhmNGtXTGVQUEJXcDJkSExZLXZWWVNreklpaVkzYnNvMXB2dmpmM0tJZXBDYl95bko0MU56Z2RRUXlNTDFaUjVaVU5tbl82ZjDSAWBBVV95cUxQaE1LenBKbzk0MWF0akJsSG9rU01HbUROakJrd2lNMFZkLXVCSWMzUzA0VURTZ3RidzR4S3gxdWJoNV9iN2F3QVVBdl9RNUd2eEx3RU5GLWFuTGhPcmtRaWk?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-11-26T23:10:19.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "러시아는 연합군이 우크라이나에 주둔할 경우 나토와의 직접적인 충돌 위험이 있다고 경고했다.",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "11.30",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "러시아는 연합군이 우크라이나에 주둔할 경우 나토와의 직접적인 충돌 위험이 있다고 경고했다.",
-              "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORkxjM2VKQ21vLUVjX1dNWmc5RFJPaDVjd1J0SWpRRF9SeEhpbnF0VGdJQlo0bEdlT2ZYOEFGelVVY0gwRXhqWG9kZEI3M1ZRNnliQ0l3c1pUUGVfd1hWTWczbEVfNG1iWEp2Qlk3S0lJVEpMc0hWTGtYN05NZmR0WjBYendSTkQ0TUw3YnU5aW9KUzVZQ3NNWWtTM3N1eGlxZVFRYlI1dldxOFJJS1JkWHRwTHh1R1M3cDI4?oc=5",
-              "source": "Vietnam.vn",
-              "publishedAt": "2026-11-30T05:59:16.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "러시아는 유럽과의 협상 가능성을 열어두면서, 나토가 우크라이나에 주둔할 경우 군사적 위험이 따를 것이라고 경고했다.",
-              "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOc1NhVVBUSDhzZHhsV1dOUHBFR003U0s5eFAzVTZTVlg0bERTNVdxcTN0VFBKSzNDMjQ0Q1lFRVhwT1F4dC05UFZoRzRuNG1YRWRhMTlDVnhRREN1T0lHNWd0YXBBNlhHWFJqWHhmOFFYalowR1hCTHU3bUptZklUSTJEdktkOUNEVGhvVTdmZHBGRFEySDB2QWFuVzdXN2dkYndBU0d6dHlRWGtEcm4zR2JadXlLenVrYmVXeVVB?oc=5",
-              "source": "Vietnam.vn",
-              "publishedAt": "2026-11-30T04:16:58.000Z",
-              "kind": "news"
-            }
-          ]
         }
       ]
     },
@@ -525,88 +539,145 @@
       "keywords": [
         {
           "word": "스페인",
-          "count": 37
+          "count": 29
         },
         {
           "word": "극우",
-          "count": 23
+          "count": 20
         },
         {
-          "word": "우파",
-          "count": 12
-        },
-        {
-          "word": "AI",
-          "count": 10
+          "word": "마크롱",
+          "count": 14
         },
         {
           "word": "트럼프",
-          "count": 10
-        },
-        {
-          "word": "승리",
-          "count": 9
-        },
-        {
-          "word": "보수",
-          "count": 7
+          "count": 12
         },
         {
           "word": "르펜",
+          "count": 12
+        },
+        {
+          "word": "우파",
+          "count": 11
+        },
+        {
+          "word": "AI",
+          "count": 9
+        },
+        {
+          "word": "도전",
           "count": 7
         }
       ],
       "items": [
         {
-          "title": "스페인 우파승리에 트럼프 \"훌륭한 뉴스\"…르펜 \"애국주의 물결\"(종합)",
+          "title": "마크롱, 2032년 3선 도전 가능성 시사…“트럼프 개입 말라”",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "스페인 우파승리에 트럼프 \"훌륭한 뉴스\"…르펜 \"애국주의 물결\"(종합2보)",
-              "source": "연합뉴스"
+              "title": "佛 마크롱 2032년 3선 도전하나…\"공익 봉사가 내 사명\"",
+              "source": "뉴시스"
             },
             {
-              "title": "스페인 '우파 승리'에, 트럼프 \"훌륭한 뉴스\"‥르펜 \"애국주의 물결\" 환영",
-              "source": "MBC 뉴스"
+              "title": "마크롱, 2032년 대선 3선 도전 여지 남겨…“트럼프, 프랑스 대선에 간섭 말라”",
+              "source": "www.dt.co.kr"
             },
             {
-              "title": "스페인 정권 교체 가능성에 트럼프 “훌륭한 뉴스”···르펜도 “애국주의 유럽 휩쓸어”",
-              "source": "경향신문"
+              "title": "마크롱, 2032년 3선 도전 시사...\"트럼프, 프랑스 대선 개입 말라\"",
+              "source": "YTN"
             }
           ],
-          "span": "11.30",
+          "span": "12.02",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 4,
-          "articleCount": 4,
+          "sourceCount": 6,
+          "articleCount": 6,
           "articles": [
             {
-              "title": "스페인 우파승리에 트럼프 \"훌륭한 뉴스\"…르펜 \"애국주의 물결\"(종합2보)",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DLVVINlBVZVNBekM3a2JsZG9sY05LTFp0QW1iNV9jcnV5TzBseVB4aUVrck5GZTJuRkMwUklCdHVfXy1Hc2xHcTNfTXJXRDNxMnhjRHNqUU9PYzjSAWBBVV95cUxOQXBFdjNwV0ZIS2pLNENKQXhCSFlkeXh5dF9tS3VhSEN5dFAtbTNBOVRmVkstdEVMQjVwTkxWSkNmaTROY0hpODNvSWo4cHZZMXZhbVJHclFKQUhxdmJJNE8?oc=5",
+              "title": "佛 마크롱 2032년 3선 도전하나…\"공익 봉사가 내 사명\"",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YWHJWUU5Mbzg1TW5LRjZZNGRia0Z5NmVCT0h6TmQ5QnpXbVo4RUsxU2ItNlVLVVJHQVRXRGJYTHVQQ0FuYkhZS3NXcEMwVkFhdkpVZV9aSXV5VEhSZzA5SNIBeEFVX3lxTE9vb3NrMHV2RmVaaDBRWkYtbm9PeDgxOGNNVU4tM1JfRURxODBEQ0JvOE1wMlRMNlJmbGlBanNKZXVnbVRCNE1uQmRadUlhSHRxZnhjaDZKX3RYUVNvZnd2ZDNmZzFTU1RWSExRQjBBWXR1YzNrbGhMcg?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-12-02T07:06:58.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "마크롱, 2032년 3선 도전 가능성 시사…“트럼프 개입 말라”",
+              "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ZdVRNejBzSWRDV29tRXhhWV94UGQ1N3FRVmdMcFdTX2NyTjJoa196b2ZBTVZZeElzNS1OeFc4RHI0d19fZUlsYmtTc2hIRXl6Ty13SkxOSENqWnhBMzhmbllWQdIBY0FVX3lxTE9ZdVRNejBzSWRDV29tRXhhWV94UGQ1N3FRVmdMcFdTX2NyTjJoa196b2ZBTVZZeElzNS1OeFc4RHI0d19fZUlsYmtTc2hIRXl6Ty13SkxOSENqWnhBMzhmbllWQQ?oc=5",
+              "source": "채널A",
+              "publishedAt": "2026-12-02T04:56:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "마크롱, 2032년 대선 3선 도전 여지 남겨…“트럼프, 프랑스 대선에 간섭 말라”",
+              "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1fQmp1WG5BS0h1OG8yTnRhVzJkN25scHJzUlpGSlF6OTh4YXFUdXpZMU92eEJyWXhuY1NON0RfR1E3dFk1TUxuaU8xR01SQQ?oc=5",
+              "source": "www.dt.co.kr",
+              "publishedAt": "2026-12-02T04:47:43.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "마크롱, 2032년 3선 도전 시사...\"트럼프, 프랑스 대선 개입 말라\"",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1zRWdFdEpCSHNLZnZvQTd4SmNyX2NIODFVcDJFY1FMMV9vYVYwUDFCVTFyTjJUM0xQTzB2TFk0Ty03dGo0TW1rN0VUWWF2ZzJDUWQ4MGhuOWdRRy00VFE?oc=5",
+              "source": "YTN",
+              "publishedAt": "2026-12-02T01:54:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "마크롱, 3선 도전 가능성 시사…2032년 출마하나",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1CT2RHUWpYWEZndkJQUUtqdU9ib2QwUXNncjk4ZTc2RC13Y3JqLVM1Y3VPY2E5b1lNLWh4RGxPdS0xcjJVSmRkc0duNE1zM1hDeUF6NnpUbElCWEg3WnpGUzlEWXIxY00?oc=5",
+              "source": "연합뉴스TV",
+              "publishedAt": "2026-12-02T01:47:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "마크롱 2032년 3선 도전 가능성 시사…\"트럼프 佛대선 개입말라\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBDN0doSk1sRVV4NGQ4cFg1WXhLYXhPNVpQOUlYOHlRei1mNk5wQ2Zib2t4dll6ejIwWlhYOS04YXoybVUxcnRHOE16bUtmVzY2VjFrZXg0eXBkTjjSAWBBVV95cUxQWEZqMXptUlgwdlRCeUc5QjVyMklkcVJPNzltRnVHczloLWpyMXhGQ1hNQ1NpVUZiMGYyVFJLd2dmcXJDOWxfY0x5aF9TSmRZS1FEc3p4d0hjTDVJTldlUEY?oc=5",
               "source": "연합뉴스",
-              "publishedAt": "2026-11-30T06:37:38.000Z",
+              "publishedAt": "2026-12-02T01:22:36.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "마크롱, 트럼프에 경고 \"프랑스 선거에 개입하지 말라\"",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "마크롱 “트럼프, 프랑스 대선에 개입하지 말아야”…유럽 우향 전환 속 경고",
+              "source": "파이낸스투데이"
+            },
+            {
+              "title": "마크롱, 르펜 지지한 트럼프에 \"프랑스 대선에 개입 말라\"",
+              "source": "뉴스웍스"
+            }
+          ],
+          "span": "12.01~12.02",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "마크롱 “트럼프, 프랑스 대선에 개입하지 말아야”…유럽 우향 전환 속 경고",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NSXBkbERwWjBRSXJORWE0Vk1zQWFYT3ZRZmU1aXZEZ01EaHhsdTdieFhEQi1Tb2doWjNDbnlBNzFIamdIVTI2b1NYTE03TWU5bXZycFdEbm0xMW9oYTJHYml1bWVOT3dNMTdrQQ?oc=5",
+              "source": "파이낸스투데이",
+              "publishedAt": "2026-12-01T21:55:24.000Z",
               "kind": "news"
             },
             {
-              "title": "스페인 '우파 승리'에, 트럼프 \"훌륭한 뉴스\"‥르펜 \"애국주의 물결\" 환영",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBYUHlDcHItSDhUVEdGV3NEUmJ1TG9rS2YzNnJkZm81YjRmd3NvSkc0Y2xOOHlrYzh4a2Zudlp2WU1lZUdtaEZpVlZMVlJmaHZrclhPRjdmMjQ1eGZnLU1YbllSdEp6QzZIeHdTRWxrcGxZeG5z0gF0QVVfeXFMUFhQeUNwci1IOFRUR0ZXc0RSYnVMb2tLZjM2cmRmbzViNGZ3c29KRzRjbE44eWtjOHhrZm52WnZZTWVlR21oRmlWVkxWUmZodmtyWE9GN2YyNDV4ZmctTVhuWVJ0SnpDNkh4d1NFbGtwbFl4bnM?oc=5",
-              "source": "MBC 뉴스",
-              "publishedAt": "2026-11-30T05:35:31.000Z",
+              "title": "마크롱, 트럼프에 경고 \"프랑스 선거에 개입하지 말라\"",
+              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5SeDRBYzN2dEV0bkFzZDFBS0dQVVBJVTZGMlEtaHRRbEtzUk9sU293TDhWa1V1OXp2SHU5N244NTlmQ09BQzJnUFp6RWtOeDU3T1lWY3pNcFFZVTNJNFR2VWU2N1o4NjJGc0Y4OVpvMkM1S3djWmlkQtIBeEFVX3lxTE5SeDRBYzN2dEV0bkFzZDFBS0dQVVBJVTZGMlEtaHRRbEtzUk9sU293TDhWa1V1OXp2SHU5N244NTlmQ09BQzJnUFp6RWtOeDU3T1lWY3pNcFFZVTNJNFR2VWU2N1o4NjJGc0Y4OVpvMkM1S3djWmlkQg?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-12-01T06:55:59.000Z",
               "kind": "news"
             },
             {
-              "title": "스페인 정권 교체 가능성에 트럼프 “훌륭한 뉴스”···르펜도 “애국주의 유럽 휩쓸어”",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBHSDFuTHB6RlJzQ1hiWUFOaXlKT3Noa3RPb2JEVXVYam16cHIyaGFmQkp5WUl6NEpDLVRzUE80Vk9YVnRlWFBPUldCekFDSWdCa0lSdW5tQ0s0UdIBX0FVX3lxTFBRYjl1V1ZSZWdaY0l2R2c3TER4N2hOMl9GMWlEQjl5LU1obkpUYTdiOFE3aV95RkZibEhfTi05UHNkMDFsVjNjaFJjdXZUY19tQU9BTk96dWFFWjl5aU9v?oc=5",
-              "source": "경향신문",
-              "publishedAt": "2026-11-30T05:21:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "스페인 우파승리에 트럼프 \"훌륭한 뉴스\"…르펜 \"애국주의 물결\"(종합)",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1QaE9qVnBXdmRPRGc4ZWxsOFgwR25fTGc3TE5jVzFrTEVlNWNOcFVPMVZQeldCNlB4ZEpObk9ocHMzM19RQWtpLTRZekdabHh1OC01bEhDNFRJUElWNDdYQWQzM2hEbVJGT3NVZVRNUlp2bkFB?oc=5",
-              "source": "연합뉴스 한민족센터",
-              "publishedAt": "2026-11-30T04:13:30.000Z",
+              "title": "마크롱, 르펜 지지한 트럼프에 \"프랑스 대선에 개입 말라\"",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9WZjh4VTdpRlk4Z3RPUzdvTXR0T2c1OFlLaWdNUS1PTWRwS2F4TjZNQWUyTjJkTmpHUnVxbVVWMnNxb2dpcjdvbmtVSE9oaGJUblBJS2RDUXlsWG5rYXBBRGJidkhBZ3VPdTVIcHRPd9IBc0FVX3lxTFBOZkZQZTlHQlBKOFdpR1JDa2NVYmlrSURHOGFkSTFIR05DUW9jbV9iU0M4QUYwNTQ2MmtBVVZ1cU1EZUF1VEt3YVRZYTBYd1g4WXJzUUdsdFI1dzhJYjdUSUtPNUtJbGI2VW0wUjFBRzhMemM?oc=5",
+              "source": "뉴스웍스",
+              "publishedAt": "2026-12-01T06:20:20.000Z",
               "kind": "news"
             }
           ]
@@ -655,126 +726,44 @@
           ]
         },
         {
-          "title": "마크롱, 트럼프에 경고 \"프랑스 선거에 개입하지 말라\"",
+          "title": "스페인 우파승리에 트럼프 \"훌륭한 뉴스\"…르펜 \"애국주의 물결\"(종합2보)",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "마크롱 대통령은 트럼프 대통령에게 프랑스 선거에 개입하지 말 것을 촉구했다.",
-              "source": "Vietnam.vn"
+              "title": "스페인 '우파 승리'에, 트럼프 \"훌륭한 뉴스\"‥르펜 \"애국주의 물결\" 환영",
+              "source": "MBC 뉴스"
             },
             {
-              "title": "마크롱, 르펜 지지한 트럼프에 \"프랑스 대선에 개입 말라\"",
-              "source": "뉴스웍스"
-            }
-          ],
-          "span": "12.01",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
-          "articles": [
-            {
-              "title": "마크롱 대통령은 트럼프 대통령에게 프랑스 선거에 개입하지 말 것을 촉구했다.",
-              "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTmludXNOUzUySTFzZm0yYmNmRVFsZzhIQ2lxdGRLRVZXWkJiOGQteThDbEZ1aGRRUkQ3OWg2QUp4T3A4T1A4QjR0MlRBOUotUktmd1VZUDFkOWloS0ZmeXhwV2VVaGFZRmNRVTZST3hiWm42YW5qNXk3UzAzSEc1cGtRbTY3RnFtRE1CdW13bmQxdw?oc=5",
-              "source": "Vietnam.vn",
-              "publishedAt": "2026-12-01T06:59:25.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "마크롱, 트럼프에 경고 \"프랑스 선거에 개입하지 말라\"",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1EUTV1SkRibWNrVjF0OVZLSER2THU3Vlh5d0d4N2dUV1B2VDQ5MXNfeDNMSXNPMEl2dndkYXl5em9GUjVFOTFYUzlkeFY5aGtNNzBPelRwN3ktREduT25hdQ?oc=5",
-              "source": "뉴시스",
-              "publishedAt": "2026-12-01T06:55:59.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "마크롱, 르펜 지지한 트럼프에 \"프랑스 대선에 개입 말라\"",
-              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9WZjh4VTdpRlk4Z3RPUzdvTXR0T2c1OFlLaWdNUS1PTWRwS2F4TjZNQWUyTjJkTmpHUnVxbVVWMnNxb2dpcjdvbmtVSE9oaGJUblBJS2RDUXlsWG5rYXBBRGJidkhBZ3VPdTVIcHRPd9IBc0FVX3lxTFBOZkZQZTlHQlBKOFdpR1JDa2NVYmlrSURHOGFkSTFIR05DUW9jbV9iU0M4QUYwNTQ2MmtBVVZ1cU1EZUF1VEt3YVRZYTBYd1g4WXJzUUdsdFI1dzhJYjdUSUtPNUtJbGI2VW0wUjFBRzhMemM?oc=5",
-              "source": "뉴스웍스",
-              "publishedAt": "2026-12-01T06:20:20.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "스페인 총선 보수·극우 연합 승리…유럽 ‘우(右)턴’ 가속화",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "스페인 총선, 보수·극우 연합 정권 교체…유럽 '우익 바람'",
-              "source": "뉴시스"
-            },
-            {
-              "title": "\"스페인 총선, 보수·극우 연합 과반 가능성\"",
-              "source": "연합뉴스 한민족센터"
-            }
-          ],
-          "span": "11.29~11.30",
-          "days": 2,
-          "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
-          "articles": [
-            {
-              "title": "스페인 총선, 보수·극우 연합 정권 교체…유럽 '우익 바람'",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE91ZXRtcWpSMDRWUDI5RVhZTnJycW12VElTYkVxeWlnaEJhOWVQMDVGTUlBVllQcFJJSHMyeVc1eEFnUm5aMTZ5ZHQwTF9Xb19mYkZ1N2pQSFliUWRQZVB2cNIBeEFVX3lxTE8xUUM0amR5V2h2ejVrTWp6allBYl9kcjM4Q1EzNHN4VWdHelc2Smg3S2dwV0NGRmRnMW5FS0hrVHlXNU5XN1pOdTZad3hyTEtCTDAxT1ZHRlNLbUE1OXFXYVJ5VV8xa1ptekNFRjZSMHNLbWtUQzVMQw?oc=5",
-              "source": "뉴시스",
-              "publishedAt": "2026-11-30T02:49:42.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "\"스페인 총선, 보수·극우 연합 과반 가능성\"",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1sTkhzT2JacWoyNHV4emdxd2xnRjJpUzVNUmdoV0dSSU1kbFNVd2F4RnJjOWpCb29KRl9Od19kWGRHdjRBMDk1Yy0xdnlZRGZwdmk3YWxrSUdvQUI4Uk1ROXFQYkY1ZE11Z0s0NDJhYkprQURX?oc=5",
-              "source": "연합뉴스 한민족센터",
-              "publishedAt": "2026-11-29T19:44:50.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "스페인 총선 보수·극우 연합 승리…유럽 ‘우(右)턴’ 가속화",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RRWktR05tRmVJUHFubDlwQW1sQlBiN01ma3k5VkU2Vkg0QzJ0LTMwZXJycTZPZm1fTE5GTlRnT0lEOTBSb2wxLVlwbkFBUWVmX2RlVGlaUW9iaEw4QldqLQ?oc=5",
-              "source": "헤럴드경제 미주판",
-              "publishedAt": "2026-11-29T09:30:00.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "사르코지 '카다피 뒷돈 혐의' 징역 5년 유지…재수감은 모면(종합)",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "‘카다피 뒷돈 혐의’ 사르코지, 항소심서도 징역 5년 유지",
+              "title": "스페인 정권 교체 가능성에 트럼프 “훌륭한 뉴스”···르펜도 “애국주의 유럽 휩쓸어”",
               "source": "경향신문"
             }
           ],
-          "span": "12.01",
+          "span": "11.30",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 2,
+          "sourceCount": 3,
           "articleCount": 3,
           "articles": [
             {
-              "title": "‘카다피 뒷돈 혐의’ 사르코지, 항소심서도 징역 5년 유지",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9uVE1XdFFwT0phQV9zRmt5VW93S3ZtT0REMUpwMGlmZmt4cm5EX01rWlFNU283WFloai1WZ2JzLXNvLUFGUXBaSUNmdkRiWkhFajNNcGZOODFCUdIBX0FVX3lxTE5ZNWE4Z3dNbnNNYjZBSk5DcVdiUVRBZW9WbkVGUDVSVUh1b2xNV2FhTWJTS044RGMwOUVqQVkya1RPZGRYZnVqNktMNTItN3JaUHVFMm9NMFp4cWxwZlhB?oc=5",
+              "title": "스페인 우파승리에 트럼프 \"훌륭한 뉴스\"…르펜 \"애국주의 물결\"(종합2보)",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DLVVINlBVZVNBekM3a2JsZG9sY05LTFp0QW1iNV9jcnV5TzBseVB4aUVrck5GZTJuRkMwUklCdHVfXy1Hc2xHcTNfTXJXRDNxMnhjRHNqUU9PYzjSAWBBVV95cUxOQXBFdjNwV0ZIS2pLNENKQXhCSFlkeXh5dF9tS3VhSEN5dFAtbTNBOVRmVkstdEVMQjVwTkxWSkNmaTROY0hpODNvSWo4cHZZMXZhbVJHclFKQUhxdmJJNE8?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-11-30T06:37:38.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "스페인 '우파 승리'에, 트럼프 \"훌륭한 뉴스\"‥르펜 \"애국주의 물결\" 환영",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBtaGhNZEhSb18tTmFzMkw4WUI1cnZ6ZF9JaFFmTFFNUVVjVDFaRVpBamszczRrdFdFLWl3Y2pZeWcyREItdXRXMmZLRVJSQkpRY090VURGbkdWekh5a1ROVkxxckdZU081bGZ6cmxZU1NSZTFV0gF0QVVfeXFMUFhQeUNwci1IOFRUR0ZXc0RSYnVMb2tLZjM2cmRmbzViNGZ3c29KRzRjbE44eWtjOHhrZm52WnZZTWVlR21oRmlWVkxWUmZodmtyWE9GN2YyNDV4ZmctTVhuWVJ0SnpDNkh4d1NFbGtwbFl4bnM?oc=5",
+              "source": "MBC 뉴스",
+              "publishedAt": "2026-11-30T05:35:31.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "스페인 정권 교체 가능성에 트럼프 “훌륭한 뉴스”···르펜도 “애국주의 유럽 휩쓸어”",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBHSDFuTHB6RlJzQ1hiWUFOaXlKT3Noa3RPb2JEVXVYam16cHIyaGFmQkp5WUl6NEpDLVRzUE80Vk9YVnRlWFBPUldCekFDSWdCa0lSdW5tQ0s0UdIBX0FVX3lxTFBRYjl1V1ZSZWdaY0l2R2c3TER4N2hOMl9GMWlEQjl5LU1obkpUYTdiOFE3aV95RkZibEhfTi05UHNkMDFsVjNjaFJjdXZUY19tQU9BTk96dWFFWjl5aU9v?oc=5",
               "source": "경향신문",
-              "publishedAt": "2026-11-30T22:25:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "사르코지 '카다피 뒷돈 혐의' 징역 5년 유지…재수감은 모면(종합)",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYa2dwX1R0cEFUM2VSU0VCNVhqeXJUUV9hOWlSY1kyRkVDVk52WVFZTEhuSFZDSm5mNXVuYWsxLUVKN2hseFJDWkNkTGVtWVp1Z0pDTjJfQzJQU0XSAWBBVV95cUxNVC1Md0NGOTB2VVVwUGhnT09rQ083N1JmVE55TFNtYkVMNjFwUlUzZkx5aXdZbGtFQnZySGxhYUMwZEk1ZVQyWXIyaG5IY2xNdnpvUFZEZExyTXAzVmtGc3I?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-11-30T17:06:32.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "사르코지 '카다피 뒷돈 혐의' 2심도 징역 5년…재수감은 모면",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LanRFa0FGZEMtS01iTklFaEZFcTlXSFdkdGh5Qzh3S2ltc29vOWl4WWNGb1cwSUFGRnNsYjVlUFdrZC1wTnBsV1V1Z2F2QkVqbWFOMHJobFVuYU3SAWBBVV95cUxPZ1NWRzZad1p6OTR4a1o1b1BGb0dPWXVTbzhtODc3andiTkhUcGxOZmNZVVZZYWhzMnlnamd1b1VqeVRkcG80cXFDdlRrOW9jZ05xM1U5cG82RHAtY1hYSDQ?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-11-30T15:04:10.000Z",
+              "publishedAt": "2026-11-30T05:21:00.000Z",
               "kind": "news"
             }
           ]
@@ -804,9 +793,41 @@
             },
             {
               "title": "러 공습 파편에 주우크라 영국 대사관저도 피해",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CVURTazlDUVNwamdJd21reGpjNUhrb0Itc0EtZkhQdDRNVzlERlJHUExzZDYzemdDbXVpZXBUTTRGTXQ3enJES2I3THBFVEdKeGdISVZzSFd2QnPSAWBBVV95cUxQNjJJVUtqU1hXNG5kRGxaTGs4dTBlN1l5Y2tXNVFlZFpDblhKVzZCYmprWk50a2FfT1ducm93ckRNQS00UUpySk1YTGZ1dmJyNVRBU1FKS1pMeTd6NFQtYk0?oc=5",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA2MklVS2pTWFc0bmREbFpMazh1MGU3WXlja1c1UWVkWkNuWEpXNkJiamtaTnRrYV9PV25yb3dyRE1BLTRRSnJKTVhMZnV2YnI1VEFTUUpLWkx5N3o0VC1iTdIBYEFVX3lxTFA2MklVS2pTWFc0bmREbFpMazh1MGU3WXlja1c1UWVkWkNuWEpXNkJiamtaTnRrYV9PV25yb3dyRE1BLTRRSnJKTVhMZnV2YnI1VEFTUUpLWkx5N3o0VC1iTQ?oc=5",
               "source": "연합뉴스",
               "publishedAt": "2026-12-01T15:27:07.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "영국 정부도 'AI 해킹' 피해...버넘 \"AI 안전장치 필요\"",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "영국 정부도 'AI 해킹' 피해…버넘 \"AI 안전장치 필요\"",
+              "source": "연합뉴스"
+            }
+          ],
+          "span": "12.01",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "영국 정부도 'AI 해킹' 피해...버넘 \"AI 안전장치 필요\"",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmZnRRdk9ESnJVdWRjQnRpQmthdmY3bXJ3WGhabHhSTUNkUzVoVndEdlBFb0xZMXYwamw5RTFyRktURXlRdUktZFZTVVRraWlvMEk1bElJb3F6UHZ2akE?oc=5",
+              "source": "YTN",
+              "publishedAt": "2026-12-01T11:37:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "영국 정부도 'AI 해킹' 피해…버넘 \"AI 안전장치 필요\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42VU1ITUtyaU1Eb29kNzNzZVVKRWhPWmF0Tk9OWGxaYm5mWGhuU0cta3BLQTdBMW9zSC15TGQ0UkotQS1zY0lQSDVOckdEV25IeU1pLUcxdkpzQTDSAWBBVV95cUxPTnQ5VlJlQ3JGMlU3aDJDVGlDU3FqUFlKMVFqcXhGbFhPeDhxeWdvdDIwY3JReEF2X0xsNExRTENMN05rbXRpMkh0bTBEX1VQci01QjE1MmhxRWVpQU0yTF8?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-01T10:46:11.000Z",
               "kind": "news"
             }
           ]

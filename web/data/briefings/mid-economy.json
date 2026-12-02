@@ -11,7 +11,7 @@
     "monthsAvailable": 6,
     "monthsTotal": 6
   },
-  "updatedAt": "2026-12-01T22:11:16.511Z",
+  "updatedAt": "2026-12-02T22:16:03.798Z",
   "trends": {
     "months": [
       "2026-07",
@@ -30,8 +30,8 @@
           5.2,
           12.9,
           6.6,
-          9.4,
-          2.5
+          9.5,
+          3.7
         ]
       },
       {
@@ -41,8 +41,8 @@
           10.4,
           10.9,
           8.6,
-          4.9,
-          3.3
+          4,
+          2.5
         ]
       },
       {
@@ -53,7 +53,18 @@
           6.4,
           7.1,
           4.5,
-          10.8
+          13.5
+        ]
+      },
+      {
+        "word": "인상",
+        "values": [
+          5.9,
+          11.2,
+          0,
+          3.6,
+          6,
+          3.1
         ]
       },
       {
@@ -63,41 +74,8 @@
           6,
           5.9,
           7.1,
-          5.8,
+          4,
           0
-        ]
-      },
-      {
-        "word": "AI",
-        "values": [
-          3.7,
-          3.4,
-          4.5,
-          8.6,
-          5.4,
-          4.1
-        ]
-      },
-      {
-        "word": "급락",
-        "values": [
-          8.1,
-          3.7,
-          0,
-          11.2,
-          5.8,
-          0
-        ]
-      },
-      {
-        "word": "인상",
-        "values": [
-          5.9,
-          11.2,
-          0,
-          3.6,
-          5.8,
-          2.1
         ]
       },
       {
@@ -107,77 +85,95 @@
           3.4,
           9.9,
           3.6,
-          6.3,
-          2.1
+          8,
+          2.5
+        ]
+      },
+      {
+        "word": "급락",
+        "values": [
+          8.1,
+          3.7,
+          0,
+          11.2,
+          6,
+          0
+        ]
+      },
+      {
+        "word": "역대",
+        "values": [
+          0,
+          6,
+          10.9,
+          0,
+          7,
+          0
         ]
       }
     ],
     "rising": [
       {
         "word": "상승",
-        "change": 241
+        "change": 301
+      },
+      {
+        "word": "소비자물가",
+        "change": null
+      },
+      {
+        "word": "근원물가",
+        "change": null
       },
       {
         "word": "증안펀드",
         "change": null
       },
       {
-        "word": "돌파",
-        "change": 257
-      },
-      {
-        "word": "판매",
+        "word": "가공식품",
         "change": null
       },
       {
-        "word": "외국인",
-        "change": 354
-      },
-      {
-        "word": "급등",
-        "change": 101
+        "word": "증가",
+        "change": null
       }
     ],
     "falling": [
       {
         "word": "기준금리",
-        "change": -100
-      },
-      {
-        "word": "한은",
-        "change": -87
-      },
-      {
-        "word": "인상",
-        "change": -54
+        "change": -80
       },
       {
         "word": "연속",
-        "change": -67
+        "change": -71
+      },
+      {
+        "word": "코스닥",
+        "change": -68
+      },
+      {
+        "word": "인상",
+        "change": -47
       }
     ]
   },
   "stats": {
-    "articles": 1267
+    "articles": 1167
   },
   "ai": false,
-  "headline": "최근 6개월 경제: 「코스피, 4%대 급등세…한때 매수 사이드카 발동」",
-  "overview": "2026.07부터 2026.12까지 6개월치 경제 기사 1,267건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「코스피, 4%대 급등세…한때 매수 사이드카 발동」(4개월), 「8월 수출 983억달러로 역대 3위…반도체 사상 최대」(3개월), 「한은, 기준금리 연 3%로 인상...2회 연속 인상」(2개월)입니다. 기간 후반으로 갈수록 상승, 증안펀드, 돌파, 판매 언급은 늘고, 기준금리, 한은, 인상 언급은 줄었습니다.",
+  "headline": "최근 6개월 경제: 「코스피, 4%대 급등…매수 사이드카 발동」",
+  "overview": "2026.07부터 2026.12까지 6개월치 경제 기사 1,167건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「코스피, 4%대 급등…매수 사이드카 발동」(4개월), 「한은, 기준금리 연 3%로 인상...2회 연속 인상」(2개월), 「8월 수출 983억달러로 역대 3위…반도체 사상 최대」(2개월)입니다. 기간 후반으로 갈수록 상승, 소비자물가, 근원물가, 증안펀드 언급은 늘고, 기준금리, 연속, 코스닥 언급은 줄었습니다.",
   "keyPoints": [],
   "issues": [
     {
-      "title": "코스피, 4%대 급등세…한때 매수 사이드카 발동",
+      "title": "코스피, 4%대 급등…매수 사이드카 발동",
       "span": "2026.07~2026.11",
       "monthCount": 4,
-      "articleCount": 13,
+      "articleCount": 14,
       "summary": "",
       "headlines": [
         {
-          "title": "코스피, 4%대 급등세…한때 매수 사이드카 발동",
-          "source": "2026.11"
-        },
-        {
-          "title": "코스피 강보합…코스닥 4%대 급등",
+          "title": "코스피, 4%대 급등…매수 사이드카 발동",
           "source": "2026.11"
         },
         {
@@ -187,21 +183,18 @@
         {
           "title": "코스피, 6,300선 회복…코스닥 매수 사이드카",
           "source": "2026.08"
+        },
+        {
+          "title": "코스피 급등에 매수 사이드카 발동",
+          "source": "2026.07"
         }
       ],
       "articles": [
         {
           "title": "코스피, 4%대 급등세…한때 매수 사이드카 발동",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1FRHFCS08zME5ZTW03NUx3akJGeUFHMnlMT3B4WkxjQmMyei1MSXVSMHhsMnNMUjhXMm9aM3ZpOGt1WlFwV0JsTkxycTRKSldVcklSTVg5cWxjZjQ?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBoQ1VsYmJoOXpGZDRPclczdkZHNEw2S1N2UE1Xc3Fhd0w2T2hvLWFJdG4tdnFPem8tS19yc3YtUXdKUy16SGxFWnlqb095Sk13Q0F6V0M1cDVpR2FMTXFsT1ZMOGREQQ?oc=5",
           "source": "KBS 뉴스",
           "publishedAt": "2026-11-30T04:02:00.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "코스피 강보합…코스닥 4%대 급등",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4tQmxCYTN1MkxVWlcxeG84bko4enViRUNHcmVWNkpPZndGTU9oN1JKVG1vbnkzUVJtM1pKSTQ1OWRhMWpSdURYRVBvMG1rR1psZi1uUk9ZdV9pZW0zTXhET3J2YUYzMUE?oc=5",
-          "source": "연합뉴스TV",
-          "publishedAt": "2026-11-27T01:24:00.000Z",
           "kind": "news"
         },
         {
@@ -223,51 +216,6 @@
           "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9kVVhycHZNeDE5eVYyT0l4eWZNZnJaVldiUS1iS296Vl9CVDE5TXU2OGZqaEE5Y1pqdlJnSldZaDgxZnBsTThTTTkyNUtqeHFMSV9xNUlpcU93TktTRmJyS0ZLcmhhRHVjRFdDcldPYU4?oc=5",
           "source": "연합인포맥스",
           "publishedAt": "2026-07-22T07:00:00.000Z",
-          "kind": "news"
-        }
-      ],
-      "whyItMatters": ""
-    },
-    {
-      "title": "8월 수출 983억달러로 역대 3위…반도체 사상 최대",
-      "span": "2026.08~2026.12",
-      "monthCount": 3,
-      "articleCount": 18,
-      "summary": "",
-      "headlines": [
-        {
-          "title": "11월 수출 1216억달러 ‘사상 최대’…반도체 비중 절반 넘어",
-          "source": "2026.12"
-        },
-        {
-          "title": "8월 수출 983억달러로 역대 3위…반도체 사상 최대",
-          "source": "2026.09"
-        },
-        {
-          "title": "7월 수출 989억달러로 62.8％↑…역대 2위",
-          "source": "2026.08"
-        }
-      ],
-      "articles": [
-        {
-          "title": "한국 11월 수출 1,216억 달러 사상 최대…반도체 호황에 무역흑자 486억 달러",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzQ09VMDJxamw0RkVLbWQ5SWVtZUJtWlRfU1M3WngxMTdld3VIc2VXMGpWT3lHSmhUbGN4SUF0MGRUTGQ0Nm12V25SalNCRk5hazU0bi1DZEhpOFNMLU93X01BLTZSU29qR1F3UDRKRQ?oc=5",
-          "source": "굿모닝베트남미디어",
-          "publishedAt": "2026-12-01T15:53:08.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "8월 수출 983억달러로 역대 3위…반도체 사상 최대",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNMmpNb25Nam1ZWFcybTBsTDBGTmg4RzZaOFhiS1dxaU9UUnpUWWxZWmtKbU04d0t2MnJsUmZLdmhzVGZ5Zk5vTWdkWVZkc05FOGNkYlk1M05malnSAWBBVV95cUxNcktsRXo3VHU2emdSM3pjQTV5ODR4VWFRSzZVRzNrYjlmWHJiVkFNTVFMT0Ffb0txSWtvazd2di1obnNzcVpRS2xiamtaTTVDRmROLXo5TnlXNHEyeUgwc2E?oc=5",
-          "source": "연합뉴스",
-          "publishedAt": "2026-09-01T07:00:00.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "7월 수출 988.9억 달러 '역대 2위'…반도체·AI 데이터센터 투자 효과에 대미 수출 급증",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBFLUVjcGVSTnQ2dEs4QTd6dm9IVV9FUG5fS0NZYkZoQUEyNHIxS1ROMG44MlBJYTNINlE4RGFjUndnYXI3MVZnQ1ZrbHB2MEFvTGdCdjY4d2Jjdmp6dnpTVkdiOE02b09pbXZFR0hB0gFyQVVfeXFMTU84UFhqbWdCcDlyZ2FWZXZKdTZ3ZU1nYWNrcVBxRjNqbGtFeWIxbWNtNnpWVWNYdDA5RWNKOWFEN1F5WFVIOUpobmdxTmk1Qlhhd2IybU15aE5RaS0tcGtnaGJVR3dEOVpnWDZKQi0xa2J3?oc=5",
-          "source": "테크데일리",
-          "publishedAt": "2026-08-04T07:00:00.000Z",
           "kind": "news"
         }
       ],
@@ -330,6 +278,40 @@
       "whyItMatters": ""
     },
     {
+      "title": "8월 수출 983억달러로 역대 3위…반도체 사상 최대",
+      "span": "2026.08~2026.09",
+      "monthCount": 2,
+      "articleCount": 15,
+      "summary": "",
+      "headlines": [
+        {
+          "title": "8월 수출 983억달러로 역대 3위…반도체 사상 최대",
+          "source": "2026.09"
+        },
+        {
+          "title": "7월 수출 989억달러로 62.8％↑…역대 2위",
+          "source": "2026.08"
+        }
+      ],
+      "articles": [
+        {
+          "title": "8월 수출 983억달러로 역대 3위…반도체 사상 최대",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNMmpNb25Nam1ZWFcybTBsTDBGTmg4RzZaOFhiS1dxaU9UUnpUWWxZWmtKbU04d0t2MnJsUmZLdmhzVGZ5Zk5vTWdkWVZkc05FOGNkYlk1M05malnSAWBBVV95cUxNcktsRXo3VHU2emdSM3pjQTV5ODR4VWFRSzZVRzNrYjlmWHJiVkFNTVFMT0Ffb0txSWtvazd2di1obnNzcVpRS2xiamtaTTVDRmROLXo5TnlXNHEyeUgwc2E?oc=5",
+          "source": "연합뉴스",
+          "publishedAt": "2026-09-01T07:00:00.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "7월 수출 988.9억 달러 '역대 2위'…반도체·AI 데이터센터 투자 효과에 대미 수출 급증",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBFLUVjcGVSTnQ2dEs4QTd6dm9IVV9FUG5fS0NZYkZoQUEyNHIxS1ROMG44MlBJYTNINlE4RGFjUndnYXI3MVZnQ1ZrbHB2MEFvTGdCdjY4d2Jjdmp6dnpTVkdiOE02b09pbXZFR0hB0gFyQVVfeXFMTU84UFhqbWdCcDlyZ2FWZXZKdTZ3ZU1nYWNrcVBxRjNqbGtFeWIxbWNtNnpWVWNYdDA5RWNKOWFEN1F5WFVIOUpobmdxTmk1Qlhhd2IybU15aE5RaS0tcGtnaGJVR3dEOVpnWDZKQi0xa2J3?oc=5",
+          "source": "테크데일리",
+          "publishedAt": "2026-08-04T07:00:00.000Z",
+          "kind": "news"
+        }
+      ],
+      "whyItMatters": ""
+    },
+    {
       "title": "8월 수출도 900억달러 돌파…1조 고지 보인다",
       "span": "2026.07~2026.09",
       "monthCount": 2,
@@ -364,6 +346,63 @@
       "whyItMatters": ""
     },
     {
+      "title": "11월 소비자물가 2.7%↑…‘근원물가’ 높아",
+      "span": "2026.12",
+      "monthCount": 1,
+      "articleCount": 14,
+      "summary": "",
+      "headlines": [
+        {
+          "title": "11월 소비자물가 2.7%↑…‘근원물가’ 높아",
+          "source": "2026.12"
+        }
+      ],
+      "articles": [
+        {
+          "title": "11월 소비자물가 2.7%↑…‘근원물가’ 높아",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9wdHd5b2lMQXN5V1kwbDhfTFU3c2w5TUhubHBDdkNoUTRhOUVVNVRRWHBGSkpWMGw4ZFFQSFZzTTQ2Z0lWNzhYeEprTEt4NFdyS3RUc00yaV9DSjloYXRDcVI3NU5fUQ?oc=5",
+          "source": "KBS 뉴스",
+          "publishedAt": "2026-12-02T09:16:00.000Z",
+          "kind": "news"
+        }
+      ],
+      "whyItMatters": ""
+    },
+    {
+      "title": "코스피, 증안펀드 기대감에 6.2% 급등…'5천피' 탈환(종합)",
+      "span": "2026.11",
+      "monthCount": 1,
+      "articleCount": 9,
+      "summary": "",
+      "headlines": [
+        {
+          "title": "코스피, 증안펀드 기대감에 6.2% 급등…'5천피' 탈환(종합)",
+          "source": "2026.11"
+        },
+        {
+          "title": "코스피, 2%대 상승‥'5천피' 탈환",
+          "source": "2026.11"
+        }
+      ],
+      "articles": [
+        {
+          "title": "코스피 6% 급등 5천 탈환‥증안펀드 기대감",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBVWkJScVBaSjFhVUpjUVN5VVl6TktYcVprbmZ1dDNMNTBRRTM0ZC1CTHhhblNuU254dDVJZnQ0ZHBJMk5fUlNaQjI2UkxhZWhRaThnMGtubE1nV1hDUzdaNk9ucWtOVVRCejNKWllFdDFPMURiSFFvNNIBeEFVX3lxTFA2WmZzczRNaEZMMzV6ZHFaVjFkb3RkazhoaWpvLW1qOFV3aURYbjc4cXJpNFN3YXhvWWs3Z0hGLU8zLVdaZ1h6TWtjVVBLZDlPR1QzQkZFRnBmNjhldElBNWtEOW44ZXVyM3NjOW52UkJXeGVqOC1pWA?oc=5",
+          "source": "MBC 뉴스",
+          "publishedAt": "2026-11-30T15:18:05.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "코스피, 장중 '5천피' 탈환",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CYXUxVGl1MThFaGFIdEx3N1ZPWnlJMy11RzNSMnJPWlM2R0d6TTJOSERGRjExMTVja2ZETjY5MHVDekJ4cnAyaHppcDdfM05HNU9rcHdzd0d2N2VYaWkyd9IBYEFVX3lxTE1CYXUxVGl1MThFaGFIdEx3N1ZPWnlJMy11RzNSMnJPWlM2R0d6TTJOSERGRjExMTVja2ZETjY5MHVDekJ4cnAyaHppcDdfM05HNU9rcHdzd0d2N2VYaWkydw?oc=5",
+          "source": "연합뉴스",
+          "publishedAt": "2026-11-30T00:21:31.000Z",
+          "kind": "news"
+        }
+      ],
+      "whyItMatters": ""
+    },
+    {
       "title": "원/달러 환율 1,310원대 근접…명목실효환율 2년만에 최고",
       "span": "2026.10",
       "monthCount": 1,
@@ -381,52 +420,6 @@
           "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE93M1h6SUhDYnRsN0dpNFRkQU5hOEI1Zzc2MXVwbnlWQkdpS0dPTTJiQTlBU3pJQXRXWGlqQjFVMk1tM2RJR0NWc2U1S1VtZVJhalBKMUlZSEJoR2pkOUg4eDdkS2JMdHM?oc=5",
           "source": "연합뉴스TV",
           "publishedAt": "2026-10-26T07:00:00.000Z",
-          "kind": "news"
-        }
-      ],
-      "whyItMatters": ""
-    },
-    {
-      "title": "한국부동산원, '부동산테크' 전면 개편…시세·공시가격 한곳에서 확인",
-      "span": "2026.12",
-      "monthCount": 1,
-      "articleCount": 5,
-      "summary": "",
-      "headlines": [
-        {
-          "title": "한국부동산원, '부동산테크' 전면 개편…시세·공시가격 한곳에서 확인",
-          "source": "2026.12"
-        }
-      ],
-      "articles": [
-        {
-          "title": "한국부동산원, 부동산 플랫폼 ‘부동산테크’ 전면 개편",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBlcVlqTlVoSjRPdURSN3JGa2RCeDJzNnJYNWlMZG1Odm9FZzRxLUs2TTBsOUtPMF9ESU9XSjlyNzI1dlgydXFxVm5pdmpaLThMVjhlcGJmS29tRjZCQmpWT1pyZi0?oc=5",
-          "source": "매일일보",
-          "publishedAt": "2026-12-01T10:58:38.000Z",
-          "kind": "news"
-        }
-      ],
-      "whyItMatters": ""
-    },
-    {
-      "title": "코스피 6.2% 급등…증안펀드 규모 확대한다",
-      "span": "2026.11",
-      "monthCount": 1,
-      "articleCount": 5,
-      "summary": "",
-      "headlines": [
-        {
-          "title": "코스피 6.2% 급등…증안펀드 규모 확대한다",
-          "source": "2026.11"
-        }
-      ],
-      "articles": [
-        {
-          "title": "코스피 6% 넘게 급등…증안펀드 규모 키운다",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0cWFYMWoyTldMQkMtbUxDUGF6by1tY3VjZ1N0YjBSeTJIOVBMUzBEeWl1eTlhbXZTY3RqbG9UQU56dzQyd2d1TW51UE55aFhXVUJJS0dXUkV1OW8?oc=5",
-          "source": "KBS 뉴스",
-          "publishedAt": "2026-11-30T22:52:00.000Z",
           "kind": "news"
         }
       ],
@@ -452,11 +445,11 @@
     },
     {
       "date": "2026.11",
-      "event": "코스피 6.2% 급등…증안펀드 규모 확대한다"
+      "event": "코스피, 증안펀드 기대감에 6.2% 급등…'5천피' 탈환(종합)"
     },
     {
       "date": "2026.12",
-      "event": "한국부동산원, '부동산테크' 전면 개편…시세·공시가격 한곳에서 확인"
+      "event": "11월 소비자물가 2.7%↑…‘근원물가’ 높아"
     }
   ],
   "outlook": ""

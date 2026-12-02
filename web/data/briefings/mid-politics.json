@@ -11,7 +11,7 @@
     "monthsAvailable": 6,
     "monthsTotal": 6
   },
-  "updatedAt": "2026-12-01T22:11:16.500Z",
+  "updatedAt": "2026-12-02T22:16:03.790Z",
   "trends": {
     "months": [
       "2026-07",
@@ -30,8 +30,19 @@
           9.6,
           5.9,
           7,
-          6.4,
-          3.2
+          8.3,
+          2.6
+        ]
+      },
+      {
+        "word": "통과",
+        "values": [
+          6.8,
+          4.8,
+          0,
+          0,
+          4.2,
+          26.3
         ]
       },
       {
@@ -41,8 +52,8 @@
           0,
           0,
           8.1,
-          14.2,
-          14
+          16.7,
+          0
         ]
       },
       {
@@ -52,19 +63,30 @@
           0,
           2.2,
           2.6,
-          8.7,
-          12.9
+          7.3,
+          10
         ]
       },
       {
-        "word": "국힘",
+        "word": "본회의",
         "values": [
-          6.1,
-          3.5,
-          3,
-          2.2,
-          3.7,
-          2.2
+          0,
+          2.6,
+          0,
+          0,
+          0,
+          17.4
+        ]
+      },
+      {
+        "word": "예산안",
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          18.9
         ]
       },
       {
@@ -79,62 +101,40 @@
         ]
       },
       {
-        "word": "민주당",
+        "word": "국힘",
         "values": [
-          2.3,
+          6.1,
           3.5,
-          0,
-          5.2,
-          4.1,
-          2.5
-        ]
-      },
-      {
-        "word": "반대",
-        "values": [
-          0,
-          0,
-          0,
-          0,
-          11.9,
-          5.4
-        ]
-      },
-      {
-        "word": "통과",
-        "values": [
-          6.8,
-          4.8,
-          0,
-          0,
-          2.8,
-          2.9
+          3,
+          2.2,
+          2.6,
+          0
         ]
       }
     ],
     "rising": [
       {
-        "word": "조희대",
+        "word": "예산안",
         "change": null
+      },
+      {
+        "word": "통과",
+        "change": 163
       },
       {
         "word": "김정",
         "change": null
       },
       {
+        "word": "조희대",
+        "change": null
+      },
+      {
+        "word": "본회의",
+        "change": 566
+      },
+      {
         "word": "반대",
-        "change": null
-      },
-      {
-        "word": "조작기소",
-        "change": null
-      },
-      {
-        "word": "방중",
-        "change": null
-      },
-      {
-        "word": "북중",
         "change": null
       }
     ],
@@ -145,7 +145,7 @@
       },
       {
         "word": "대통령",
-        "change": -60
+        "change": -54
       },
       {
         "word": "의혹",
@@ -158,37 +158,139 @@
     ]
   },
   "stats": {
-    "articles": 1265
+    "articles": 1150
   },
   "ai": false,
-  "headline": "최근 6개월 정치: 「이임성 조작기소 특검 “대통령 친분 없어…진상규명까지가 역할”」",
-  "overview": "2026.07부터 2026.12까지 6개월치 정치 기사 1,265건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「이임성 조작기소 특검 “대통령 친분 없어…진상규명까지가 역할”」(2개월)입니다. 기간 후반으로 갈수록 조희대, 김정, 반대, 조작기소 언급은 늘고, 종합특검, 대통령, 의혹 언급은 줄었습니다.",
+  "headline": "최근 6개월 정치: 「러 “‘북한의 대러 군사지원 중단’ 우크라 주장은 거짓”」",
+  "overview": "2026.07부터 2026.12까지 6개월치 정치 기사 1,150건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「러 “‘북한의 대러 군사지원 중단’ 우크라 주장은 거짓”」(2개월)입니다. 기간 후반으로 갈수록 예산안, 통과, 김정, 조희대 언급은 늘고, 종합특검, 대통령, 의혹 언급은 줄었습니다.",
   "keyPoints": [],
   "issues": [
     {
-      "title": "이임성 조작기소 특검 “대통령 친분 없어…진상규명까지가 역할”",
+      "title": "러 “‘북한의 대러 군사지원 중단’ 우크라 주장은 거짓”",
       "span": "2026.11~2026.12",
       "monthCount": 2,
-      "articleCount": 12,
+      "articleCount": 5,
       "summary": "",
       "headlines": [
         {
-          "title": "이임성 조작기소 특검 “대통령 친분 없어…진상규명까지가 역할”",
+          "title": "러 “‘북한의 대러 군사지원 중단’ 우크라 주장은 거짓”",
           "source": "2026.12"
         },
         {
-          "title": "이 대통령, '조작기소' 특검에 이임성 변호사 임명",
+          "title": "러시아 ‘북한, 대러 군사지원 중단설’ 부인···“양국 관계 중시”",
           "source": "2026.11"
         }
       ],
       "articles": [
         {
-          "title": "이임성 특검 \"중립 수사…진상규명까지가 역할\"",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ybDg3S2w5OURTeV94M3dRd2ZnRTFaQzBmUkd5N21YdzNabllOTmhFMi1EZlVvZkFnM0hOYVRNYlVVakw5UHZLaVUtZDhUVXpmU0NIU3dwN09XNUMteWpjd2doTTJwYVU?oc=5",
-          "source": "연합뉴스TV",
-          "publishedAt": "2026-12-01T12:12:00.000Z",
+          "title": "러 “‘북한의 대러 군사지원 중단’ 우크라 주장은 거짓”",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2ZkQyRDBFSVEwclJoQWJrbVdIX0JhTDdrNXhDWDVmalRwTlFadUlJdVRnaTlJbS04d0kwQkVSUXZGQ2lyRlhrVWg0ZXlTSmhnTDY3WXNB?oc=5",
+          "source": "중앙일보",
+          "publishedAt": "2026-12-02T15:17:06.000Z",
           "kind": "news"
         },
+        {
+          "title": "러시아 ‘북한, 대러 군사지원 중단설’ 부인···“양국 관계 중시”",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5dmhSTkxCVHkyLWtKVElvRDlWSm1pc1dGU2tORS02Q1ZYb2l4a2tPc2Z4RnFWbUFzM283Ul82ZnppVmlUYXlHUVdHX2JpOGpuc2N2Q3ZDMmYyd9IBX0FVX3lxTFBkMl9yeC1UdmFUYTk1SXBzT1EwRkRGZmRUa05Jdk5ZX2YtVEx5bmdNaG9KQXc5ZWJ1azk2aXVzVU9wRTE1SHZfa00yZEo1dFlqR0J1Tk1ZSVFWZklhTWNN?oc=5",
+          "source": "경향신문",
+          "publishedAt": "2026-11-30T10:48:00.000Z",
+          "kind": "news"
+        }
+      ],
+      "whyItMatters": ""
+    },
+    {
+      "title": "825조원 규모 내년도 예산안, 국회 본회의 통과",
+      "span": "2026.12",
+      "monthCount": 1,
+      "articleCount": 36,
+      "summary": "",
+      "headlines": [
+        {
+          "title": "825조원 규모 내년도 예산안, 국회 본회의 통과",
+          "source": "2026.12"
+        },
+        {
+          "title": "825조 내년도 예산안 국회 통과…정부안보다 4.1조 순증",
+          "source": "2026.12"
+        },
+        {
+          "title": "새해 예산안 국회 통과‥역대 최대 규모 '825조'",
+          "source": "2026.12"
+        }
+      ],
+      "articles": [
+        {
+          "title": "825조원 규모 2027년도 예산안, 여야 합의로 국회 본회의 통과",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qeTdzOXVQaFEyWWVnbzdhN3VUVi1xeU92b3RObUY4THB3VmpOLS01UWNsM3kycWFHR1kyazVBY3NYM3dNeVdYd3doZG00S0RoVHlPVUV3?oc=5",
+          "source": "뉴스21 통신",
+          "publishedAt": "2026-12-02T15:34:36.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "825조원 내년도 예산안 국회 통과…정부안보다 4.1조원 늘어",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8yZnVVclJzT0ZrMTlzQmJ1Ykl4UE9pUHU2MEdzdmprRUY0SzUzdFNkcDRncDE0N0lMYVdLVGZLTmQ0QkpLRUJ2RDNhS1phZmRfZVFyWnkxNm95ZkpiTFdsNERWdGFRWTFwUmhYMTJzOFVzeDlBdmt30gF3QVVfeXFMTzJmdVVyUnNPRmsxOXNCYnViSXhQT2lQdTYwR3N2amtFRjRLNTN0U2RwNGdwMTQ3SUxhV0tUZktOZDRCSktFQnZEM2FLWmFmZF9lUXJaeTE2b3lmSmJMV2w0RFZ0YVFZMXBSaFgxMnM4VXN4OUF2a3c?oc=5",
+          "source": "스트레이트뉴스",
+          "publishedAt": "2026-12-02T17:09:18.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "'825조' 예산안 국회 통과...미래대응기금 일부 손질",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tSWxWNFgxQThXUjFUZlpwOFNrbk4yc1pZTkx2U0o5MzRVR1dUdVMtbm9jdlNaMGE2XzcyS19ITy1YdllHS3d3aVdMM0duS2l2UWVSX1piME1EbTFNRWc?oc=5",
+          "source": "YTN",
+          "publishedAt": "2026-12-02T15:50:00.000Z",
+          "kind": "news"
+        }
+      ],
+      "whyItMatters": ""
+    },
+    {
+      "title": "법관대표회의 “재판 독립 흔드는 부당한 탄핵 시도 반대”",
+      "span": "2026.11",
+      "monthCount": 1,
+      "articleCount": 13,
+      "summary": "",
+      "headlines": [
+        {
+          "title": "법관대표회의 “재판 독립 흔드는 부당한 탄핵 시도 반대”",
+          "source": "2026.11"
+        },
+        {
+          "title": "전국법관대표 “사법권 흔드는 부당한 탄핵 반대”",
+          "source": "2026.11"
+        }
+      ],
+      "articles": [
+        {
+          "title": "법관회의 \"재판 독립 흔드는 탄핵 시도 반대\"",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1jektJWnlBUDM5MjlZMEJmRVh1Zk5lNTFWUUtlbmxyaEZ0SEF2cFhzUmd4QzkwQTFmTzN1aTdDV1BBemNhWWMzaVpFSzdQMUFEQ0NBN09LOTVZVFZEZUk1ZEdQVm5VOEwxcVBtbmdkQUlUXzJuZlAxLVZ30gF6QVVfeXFMTXRib3F1MndYRHBmdHVTa3R6TVh3YjF0VnU1eVZ4SlJhX1ktZXI4b1pEUTJuWmxYX3g4LW1HVy0xcjZxX2p2UjZMRXo0V255S3EyOGRkRmY1WEJfVjJyUU5YSWZWRkloOGtmVFIxRzFseVFQcGlGVWNxLWc?oc=5",
+          "source": "MBC 뉴스",
+          "publishedAt": "2026-11-30T21:12:18.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "전국법관대표 “사법권 흔드는 부당한 탄핵 반대”",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9veUEySUdFeWtiUXRmamQ1czU1eTBuRnVnLTZOZlpISUdNVHNqN0xZQ2xNYm1LdmUyRWVQT3FhMjZwNFZOOEtRWVhwVDVCdXk4NGVmVUZiSGhqalk?oc=5",
+          "source": "KBS 뉴스",
+          "publishedAt": "2026-11-30T21:17:00.000Z",
+          "kind": "news"
+        }
+      ],
+      "whyItMatters": ""
+    },
+    {
+      "title": "이 대통령, ‘조작기소 특검’에 민주당 추천 이임성 변호사 임명",
+      "span": "2026.11",
+      "monthCount": 1,
+      "articleCount": 7,
+      "summary": "",
+      "headlines": [
+        {
+          "title": "이 대통령, ‘조작기소 특검’에 민주당 추천 이임성 변호사 임명",
+          "source": "2026.11"
+        }
+      ],
+      "articles": [
         {
           "title": "이 대통령, '조작기소' 특검에 이임성 변호사 임명",
           "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1wTFE1dWxyb0ZSSEgzU1hjckViYTZ0dTFsSFozWlkyM3Y2cl93YmdhNm13R2dpQmc0cXhOZUliX1ROZnZnMjRhZWdaanNfZk91MEV0VjJPY3ZJY0o4Znc?oc=5",
@@ -200,44 +302,10 @@
       "whyItMatters": ""
     },
     {
-      "title": "전국법관대표 “사법권 흔드는 부당한 탄핵 반대”",
-      "span": "2026.11",
-      "monthCount": 1,
-      "articleCount": 18,
-      "summary": "",
-      "headlines": [
-        {
-          "title": "전국법관대표 “사법권 흔드는 부당한 탄핵 반대”",
-          "source": "2026.11"
-        },
-        {
-          "title": "전국법관회의 \"재판 독립 흔드는 부당한 탄핵 반대\"",
-          "source": "2026.11"
-        }
-      ],
-      "articles": [
-        {
-          "title": "법관대표들 \"부당한 탄핵 반대\" 성명…민주 \"반성 없어\" 비난",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8xZ2hhR3VXcWNxWWhwLWliczZqRUJyclBveHdzU0FuS3hlazZ3ekZoZkd2TUtlRGhCaTRpRk1JUW9KTElJM09HaTdFUWJjY0IydVZXLQ?oc=5",
-          "source": "JTBC",
-          "publishedAt": "2026-11-30T23:10:00.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "법관회의 \"재판 독립 흔드는 탄핵 시도 반대\"",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1jektJWnlBUDM5MjlZMEJmRVh1Zk5lNTFWUUtlbmxyaEZ0SEF2cFhzUmd4QzkwQTFmTzN1aTdDV1BBemNhWWMzaVpFSzdQMUFEQ0NBN09LOTVZVFZEZUk1ZEdQVm5VOEwxcVBtbmdkQUlUXzJuZlAxLVZ30gF6QVVfeXFMTXRib3F1MndYRHBmdHVTa3R6TVh3YjF0VnU1eVZ4SlJhX1ktZXI4b1pEUTJuWmxYX3g4LW1HVy0xcjZxX2p2UjZMRXo0V255S3EyOGRkRmY1WEJfVjJyUU5YSWZWRkloOGtmVFIxRzFseVFQcGlGVWNxLWc?oc=5",
-          "source": "MBC 뉴스",
-          "publishedAt": "2026-11-30T21:12:18.000Z",
-          "kind": "news"
-        }
-      ],
-      "whyItMatters": ""
-    },
-    {
       "title": "국정원 \"김정은 오늘 중국행…단둥 경유해 정상외교후 내달3일 복귀\"",
       "span": "2026.11",
       "monthCount": 1,
-      "articleCount": 8,
+      "articleCount": 6,
       "summary": "",
       "headlines": [
         {
@@ -257,46 +325,23 @@
       "whyItMatters": ""
     },
     {
-      "title": "김정은 국빈방중에 북한 고위급 총집결…김여정, 정상회담 배석",
-      "span": "2026.12",
+      "title": "오늘 법관대표회의‥'조희대 탄핵' 입장 나오나?",
+      "span": "2026.11",
       "monthCount": 1,
       "articleCount": 6,
       "summary": "",
       "headlines": [
         {
-          "title": "김정은 국빈방중에 북한 고위급 총집결…김여정, 정상회담 배석",
-          "source": "2026.12"
+          "title": "오늘 법관대표회의‥'조희대 탄핵' 입장 나오나?",
+          "source": "2026.11"
         }
       ],
       "articles": [
         {
-          "title": "김정은 국빈 방중...중국 외교·안보·경제 핵심 인사 총출동",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5OdU44UUxfTUxQT0h2VEJMWmlGRVJCU25MT2dXNW1YWVlPN3RTQ2k3SWtsWXJtd1I1TTEzenJXWTNYZThiaklBTWJ0bEMwckpHZ29lcGtQcjFIT005Zk15azhYZVg?oc=5",
-          "source": "라디오코리아",
-          "publishedAt": "2026-12-01T13:21:58.000Z",
-          "kind": "news"
-        }
-      ],
-      "whyItMatters": ""
-    },
-    {
-      "title": "외교차관보, 中대사 면담…\"북중 교류, 한반도 평화 기여하길\"(종합)",
-      "span": "2026.12",
-      "monthCount": 1,
-      "articleCount": 6,
-      "summary": "",
-      "headlines": [
-        {
-          "title": "외교차관보, 中대사 면담…\"북중 교류, 한반도 평화 기여하길\"(종합)",
-          "source": "2026.12"
-        }
-      ],
-      "articles": [
-        {
-          "title": "외교차관보, 中대사 면담…\"북중 교류, 韓평화 기여하길\"",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zYmR4WWtiM2x6bUdiZ3R1T2RCejlnMFMxYjN4TFBRT2NQTlZkWWllVjdXTTFSai1vQTB6V2xnRnBwM1dodFgycHYyckxuOGFXSVhsSGtPc05qVDlIWjlrTlozYWlfY2M?oc=5",
-          "source": "연합뉴스TV",
-          "publishedAt": "2026-12-01T13:11:00.000Z",
+          "title": "전국법관대표회의 개의‥'조희대 탄핵' 입장 의결 주목",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9IeU5pZFFhOWxtODczSHhEU2JwMHhoSG5WaTRlS1dEVUJqdXctX2xHQWRERHZGa0R6QnFGX19SWTM0azRmaHpxS0NIem8ycGNGdUIwNHo5U1ZNNHRnUk9yY21McUZmQjJnLU04LVJZRTI1NlpLV0Vz0gF3QVVfeXFMT0pSYXBZNGNRT09KMWhXa3BPb09GT1diSnRDd3JKWmViNUw0eHhSVnpaUUdOdF8tX3EtYUVCSlA0X0EycXE1dnNfSHhRb1hYM1kyLUJoX3FVQ1pfQ0ZESm1RSkpVZlR6ZjhWblFRU0dsek1MV1FMNzA?oc=5",
+          "source": "MBC 뉴스",
+          "publishedAt": "2026-11-30T02:00:49.000Z",
           "kind": "news"
         }
       ],
@@ -324,29 +369,6 @@
         }
       ],
       "whyItMatters": ""
-    },
-    {
-      "title": "러, ‘북한 대러 군사지원 중단설’ 일축…“북한과 관계 매우 중시”",
-      "span": "2026.11",
-      "monthCount": 1,
-      "articleCount": 5,
-      "summary": "",
-      "headlines": [
-        {
-          "title": "러, ‘북한 대러 군사지원 중단설’ 일축…“북한과 관계 매우 중시”",
-          "source": "2026.11"
-        }
-      ],
-      "articles": [
-        {
-          "title": "러, 북한 군사지원 중단설 일축…“양국 모두 상호 관계 중시”",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5TYUxnZ3hadkpwNmFCVjV4NmIyR0lsQUprdGp5UEcxdlVKaEhkQXB4bUpIR01MaGloVWNBRFFER1dscVpDelJZenNhMWZuenpJcG9sRWNn?oc=5",
-          "source": "중앙일보",
-          "publishedAt": "2026-11-30T15:01:43.000Z",
-          "kind": "news"
-        }
-      ],
-      "whyItMatters": ""
     }
   ],
   "timeline": [
@@ -368,11 +390,11 @@
     },
     {
       "date": "2026.11",
-      "event": "전국법관대표 “사법권 흔드는 부당한 탄핵 반대”"
+      "event": "이 대통령, ‘조작기소 특검’에 민주당 추천 이임성 변호사 임명"
     },
     {
       "date": "2026.12",
-      "event": "이임성 조작기소 특검 “대통령 친분 없어…진상규명까지가 역할”"
+      "event": "825조원 규모 내년도 예산안, 국회 본회의 통과"
     }
   ],
   "outlook": ""

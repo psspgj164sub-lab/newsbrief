@@ -11,7 +11,7 @@
     "monthsAvailable": 6,
     "monthsTotal": 6
   },
-  "updatedAt": "2026-12-01T22:11:16.494Z",
+  "updatedAt": "2026-12-02T22:16:03.783Z",
   "trends": {
     "months": [
       "2026-07",
@@ -30,8 +30,19 @@
           4.6,
           7.4,
           9.2,
-          7.2,
-          4
+          6,
+          4.8
+        ]
+      },
+      {
+        "word": "철도노조",
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          22.6,
+          3.4
         ]
       },
       {
@@ -41,63 +52,8 @@
           3.5,
           6.6,
           4.3,
-          3.3,
-          0
-        ]
-      },
-      {
-        "word": "총파업",
-        "values": [
-          0,
-          0,
-          2.5,
-          2.5,
-          14.4,
-          0
-        ]
-      },
-      {
-        "word": "학교",
-        "values": [
-          0,
-          0,
-          0,
-          0,
-          18.3,
-          0
-        ]
-      },
-      {
-        "word": "대통령",
-        "values": [
-          2.4,
-          0,
-          0,
-          12.9,
           2.8,
           0
-        ]
-      },
-      {
-        "word": "하청노동자",
-        "values": [
-          3.5,
-          4.6,
-          4.1,
-          0,
-          4.4,
-          0
-        ]
-      },
-      {
-        "word": "청년",
-        "values": [
-          3.1,
-          3.2,
-          0,
-          0,
-          5.6,
-          3.1
         ]
       },
       {
@@ -107,14 +63,62 @@
           3.2,
           4.9,
           3.7,
+          3.2,
+          4.5
+        ]
+      },
+      {
+        "word": "총파업",
+        "values": [
           0,
+          0,
+          2.5,
+          2.5,
+          17.1,
+          0
+        ]
+      },
+      {
+        "word": "포스코",
+        "values": [
+          3.8,
+          4.2,
+          2.5,
+          0,
+          0,
+          8.6
+        ]
+      },
+      {
+        "word": "준법투쟁",
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          16.1,
+          2.7
+        ]
+      },
+      {
+        "word": "학교",
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          16.6,
           0
         ]
       }
     ],
     "rising": [
       {
-        "word": "학교",
+        "word": "철도노조",
+        "change": null
+      },
+      {
+        "word": "준법투쟁",
         "change": null
       },
       {
@@ -122,19 +126,15 @@
         "change": null
       },
       {
+        "word": "학교",
+        "change": null
+      },
+      {
+        "word": "지연",
+        "change": null
+      },
+      {
         "word": "급식",
-        "change": null
-      },
-      {
-        "word": "모집",
-        "change": null
-      },
-      {
-        "word": "차질",
-        "change": null
-      },
-      {
-        "word": "노인일자리",
         "change": null
       }
     ],
@@ -144,25 +144,25 @@
         "change": -100
       },
       {
-        "word": "포스코",
-        "change": -100
-      },
-      {
         "word": "사망",
-        "change": -67
+        "change": -73
       },
       {
         "word": "기업",
+        "change": -100
+      },
+      {
+        "word": "hl만",
         "change": -100
       }
     ]
   },
   "stats": {
-    "articles": 1258
+    "articles": 1364
   },
   "ai": false,
   "headline": "최근 6개월 노동: 「2027년 최저임금 1만700원 확정」",
-  "overview": "2026.07부터 2026.12까지 6개월치 노동 기사 1,258건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「2027년 최저임금 1만700원 확정」(2개월), 「광진구, ‘2027년 노인일자리 및 사회활동 지원사업’ 참여자 모집」(2개월), 「1년간 3명 이상 산재 사망 기업에 영업이익 5% 과징금」(2개월)입니다. 기간 후반으로 갈수록 학교, 총파업, 급식, 모집 언급은 늘고, 현대차, 포스코, 사망 언급은 줄었습니다.",
+  "overview": "2026.07부터 2026.12까지 6개월치 노동 기사 1,364건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「2027년 최저임금 1만700원 확정」(2개월), 「철도노조 준법투쟁…KTX 일부 열차 지연」(2개월), 「1년간 3명 이상 산재 사망 기업에 영업이익 5% 과징금」(2개월)입니다. 기간 후반으로 갈수록 철도노조, 준법투쟁, 총파업, 학교 언급은 늘고, 현대차, 사망, 기업 언급은 줄었습니다.",
   "keyPoints": [],
   "issues": [
     {
@@ -222,34 +222,56 @@
       "whyItMatters": ""
     },
     {
-      "title": "광진구, ‘2027년 노인일자리 및 사회활동 지원사업’ 참여자 모집",
+      "title": "철도노조 준법투쟁…KTX 일부 열차 지연",
       "span": "2026.11~2026.12",
       "monthCount": 2,
-      "articleCount": 10,
+      "articleCount": 32,
       "summary": "",
       "headlines": [
         {
-          "title": "광진구, ‘2027년 노인일자리 및 사회활동 지원사업’ 참여자 모집",
+          "title": "철도노조 준법투쟁 엿새째…광역전철 272대 20분 이상 지연",
           "source": "2026.12"
         },
         {
-          "title": "제주시, 내년 노인일자리 지원사업 참여자 모집",
+          "title": "철도노조 준법투쟁…KTX 일부 열차 지연",
+          "source": "2026.11"
+        },
+        {
+          "title": "철도노조 안전운행 투쟁 돌입…열차 지연·운행 중지",
+          "source": "2026.11"
+        },
+        {
+          "title": "철도노조 준법 투쟁으로 열차 4대 운행 중지·2백여 대 지연",
           "source": "2026.11"
         }
       ],
       "articles": [
         {
-          "title": "건강하고 활기찬 노후 광진구, ‘2027년 노인일자리’ 참여자 모집",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9IMzAzZ21NYnA0dGZRYVN6dUlHNHBobTVSSmVPWmY5NE11V1RtZ2RzcEYyRkVVS0JkN2tyZzFua1QtU3NSWXhMNU9pNWlvS051TDdNWg?oc=5",
-          "source": "성광일보",
-          "publishedAt": "2026-12-01T21:35:00.000Z",
+          "title": "철도노조 준법투쟁에 열차 지연 지속…광역전철 246대 차질",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCei1GNDV4VU1qd09xTlh3bmI2ZHN0QVRqdDVLMEhxQ1ZrYVhwUnI3SHlUSFpWaWtMUzZidk9kdW5NblFkSlpBTUhjMW5keTBzc1NMZFFOckxPNHc?oc=5",
+          "source": "뉴스1",
+          "publishedAt": "2026-12-02T10:38:55.000Z",
           "kind": "news"
         },
         {
-          "title": "부평구, 2027년 노인 일자리 및 사회활동 참여자 모집",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5uQ2xGVUo0RWR4OV9kR3NtcUlpR1ZsR19QU0hJdXdkWXBrai1HTWI5LS11dVUyN213dUZNLXFxbTRZOXE3d3pHN1BpbzhHRXBZcWFTXzNlVkZqM09hRW84OTFHQ2U5TGhULURDWmE4WQ?oc=5",
-          "source": "미디어생활",
-          "publishedAt": "2026-11-30T21:31:32.000Z",
+          "title": "철도노조 준법투쟁 첫날 퇴근길 지연 속출…\"30분 기다린 열차 이미 만원\"",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82ekFqb1VMRlk0Y3Ewc0ZsdFJ2QWE2YzdwWkJJSXg2RlVxUWkxRE9raWFOS3V6bFV3NEpKV1IzbmtsRnpEVDliTkNiaVA0SnB0Qkx3bkRNeU1FZEXSAWBBVV95cUxQd09iNFI0ckxWQXR5NUh2OU5hZWFjUUhpVFpLbHRQVWwxRmxDa1ZoamszU0xvYTNrT2wyUUdWUVdkMWNHR2d1N0c0NnEyaHpod0doTWFsdGpuWWZ1elpWeDU?oc=5",
+          "source": "연합뉴스",
+          "publishedAt": "2026-11-26T10:02:06.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "철도노조 안전운행 투쟁 돌입…열차 지연·운행 중지",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wRy1WLWExNjFFX2o2b3oxWWxPemlBdTlmelFSYzFORWUyUXZIai04TUpnbjVCVXVPVGVsVHEySUxZRm1PTjNYMXQxRWljS3FtVmFXU0luMGZYVWNFR1laa2xXbWtKX00?oc=5",
+          "source": "연합뉴스TV",
+          "publishedAt": "2026-11-26T12:14:00.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "철도노조 준법투쟁 이틀째…전철 400여대 지연",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0tWWpybXZTQkJPdWpuVkc2V043b1g1RzliSXAwUmo4WlYwNnJuNGlNN19ranFHT21qaUVGRlVFMWUwc1F0aWg2UEJmTEpVOGMxc2dfMER2dFZ5TDZmQk5kUnY5M0dOeU0?oc=5",
+          "source": "연합뉴스TV",
+          "publishedAt": "2026-11-27T12:09:00.000Z",
           "kind": "news"
         }
       ],
@@ -327,7 +349,7 @@
       "title": "학교 비정규직 총파업…급식·돌봄 차질",
       "span": "2026.11",
       "monthCount": 1,
-      "articleCount": 22,
+      "articleCount": 26,
       "summary": "",
       "headlines": [
         {
@@ -358,68 +380,57 @@
       "whyItMatters": ""
     },
     {
-      "title": "경기 버스노사 오늘 최종 조정회의…결렬 시 내일 첫차부터 파업",
-      "span": "2026.10",
+      "title": "서울 지하철 노사 협상 타결…출근길 대란 피해",
+      "span": "2026.11",
       "monthCount": 1,
-      "articleCount": 8,
+      "articleCount": 14,
       "summary": "",
       "headlines": [
         {
-          "title": "경기 버스노사 오늘 최종 조정회의…결렬 시 내일 첫차부터 파업",
-          "source": "2026.10"
+          "title": "서울 지하철 노사 협상 타결…출근길 대란 피해",
+          "source": "2026.11"
         },
         {
-          "title": "부산교통공사 노사 단체교섭 결렬…내일 첫차부터 파업",
-          "source": "2026.10"
-        },
-        {
-          "title": "경기 버스 노사 임단협 극적 타결…첫차부터 정상 운행",
-          "source": "2026.10"
+          "title": "서울 지하철 노사협상 타결… 총파업 철회",
+          "source": "2026.11"
         }
       ],
       "articles": [
         {
-          "title": "경기 버스노사 오늘 최종 조정회의…결렬 시 내일 첫차부터 파업",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tVmQ1dmVCNTVVVGVSOWtJLVJCN1psYkN2LTlRSU9kRnp1bzZqNzdadjhjcl9JR0dxaEh1MWsxNXl2RzV5S0xIVDlwdUlGVlh5Z3JCeWU4OHRnZjjSAWBBVV95cUxPNFZTaDlkXzVNNmtkdGl3OXNCOGkyeDdtTVN4WDFrcWpJazJSVG9adUpad3Excmh6bkZhRURIOVVQc0VuSmk2bWhmUkVmUU5MSlVOUk12X0RmaFBqYkdjb2k?oc=5",
-          "source": "연합뉴스",
-          "publishedAt": "2026-10-29T07:00:00.000Z",
+          "title": "서울 지하철 1~8호선 파업 새벽에 극적 타결, 출근길 정상 운행된 이유는? 🚇",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9VZUE4cWFPNW81anZuUEtzaHNuRXEwSzU2aVZScGczekNOY1B1eTE5d2VVc1FkbkprMnVhUVZIek9iRWlyODNJdXViUWtIYWM5VUNz?oc=5",
+          "source": "뉴닉",
+          "publishedAt": "2026-11-25T03:21:08.000Z",
           "kind": "news"
         },
         {
-          "title": "부산교통공사 노사 단체교섭 결렬…노조 파업 선언",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBFbVlid200dEp0akR4UFlEVHFwRjR3ZVZMUnJGZmEtS0N2TVRpUU83cFJhOVNTdWVTdzYtSUlNREoyMXMtd2Y1eWdZcVZPTzNtZ19rWGFBa1dxR3BFLWlpMWxhVFdyZE0?oc=5",
-          "source": "연합뉴스TV",
-          "publishedAt": "2026-10-22T07:00:00.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "경기 버스 노사 임단협 극적 타결…첫차부터 정상 운행",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1pQ05OQ1cxc3hiMEM5YkJCNjU2YUcxLW50TDdURmd1YWE0ZHBwLUVRT19BT3ZqRllaRlhmcVpqY0xzUG85MTN5NE5oelRrUWRDaFJvVEZSYmo3ZWNvVzg0SmlLdjZSZw?oc=5",
-          "source": "KBS 뉴스",
-          "publishedAt": "2026-10-30T07:00:00.000Z",
+          "title": "서울지하철 노조 오늘 예고 파업 철회...임단협 극적 타결",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9mTDZfMVBVZXRscHhyTkhjOXlUdnhyR2g3MXVmMndyaEtoamdJZFZyS3o4OGVaTFl2ZHFmV3FEc0pJWjhfcDZFRXhPMGlHdkQ5bXpBRkhzTU1tLVpK?oc=5",
+          "source": "티제이비",
+          "publishedAt": "2026-11-24T23:08:40.000Z",
           "kind": "news"
         }
       ],
       "whyItMatters": ""
     },
     {
-      "title": "현대차 노조, 10년 만에 ‘전면 파업’ 예고",
-      "span": "2026.08",
+      "title": "포스코 노사 5개월 만에 단체교섭 마무리, 기본임금 2.6% 인상",
+      "span": "2026.12",
       "monthCount": 1,
-      "articleCount": 7,
+      "articleCount": 13,
       "summary": "",
       "headlines": [
         {
-          "title": "현대차 노조, 10년 만에 ‘전면 파업’ 예고",
-          "source": "2026.08"
+          "title": "포스코 노사 5개월 만에 단체교섭 마무리, 기본임금 2.6% 인상",
+          "source": "2026.12"
         }
       ],
       "articles": [
         {
-          "title": "현대차 노조, 10년 만에 전면파업…전 공장 '올스톱'",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DQkFxdUVmeUFSdWNvZnhuNjdiQ2VFMXhQOVZxV3ZoOHZ0MmNvVTYzQzZIWkdWWDdzdXFGRnBSaFF5NmdFNWRoRnM4WlJYWUhXby01S0VGYjBDUUnSAWBBVV95cUxQa1RZdy1XS3JIZFlCR1pXTFpqWjIzVWZGWlhaejZ6Y2Q0ZGRqSlVJR0k0VzBxbUdRd3pPRmxqWWxybXFZa2hlSXNnMWpPOGREd0hKTDQtLS1ob1lXNnRHaDE?oc=5",
-          "source": "연합뉴스",
-          "publishedAt": "2026-08-21T07:00:00.000Z",
+          "title": "포스코 노사, 5개월 교섭 마무리…기본임금 2.6% 인상 합의",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcURMVTFsYnpZV28tcE9yNWNFUXFvRWJZcHFVQlkya3BuZmxLeGlVanBzeFh1NUpPVHBrRGZxVTdhT3lPeC1WeG9wU3VtcUFSblBkcDJMVGFOOVdPQTk2cHlIb2pidjhwRU8wRE53enZRMjBBdjkxQTYzVmpEVDFkSE8wdFA?oc=5",
+          "source": "글로벌이코노믹",
+          "publishedAt": "2026-12-02T21:26:37.000Z",
           "kind": "news"
         }
       ],
@@ -449,7 +460,7 @@
     },
     {
       "date": "2026.12",
-      "event": "광진구, ‘2027년 노인일자리 및 사회활동 지원사업’ 참여자 모집"
+      "event": "포스코 노사 5개월 만에 단체교섭 마무리, 기본임금 2.6% 인상"
     }
   ],
   "outlook": ""

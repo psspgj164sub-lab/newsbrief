@@ -11,7 +11,7 @@
     "monthsAvailable": 36,
     "monthsTotal": 36
   },
-  "updatedAt": "2026-12-01T22:11:16.522Z",
+  "updatedAt": "2026-12-02T22:16:03.810Z",
   "trends": {
     "months": [
       "2024-01",
@@ -90,8 +90,8 @@
           4.6,
           7.4,
           9.2,
-          7.2,
-          4
+          6,
+          4.8
         ]
       },
       {
@@ -132,7 +132,7 @@
           4.1,
           0,
           0,
-          1.8
+          0
         ]
       },
       {
@@ -172,7 +172,7 @@
           3.5,
           6.6,
           4.3,
-          3.3,
+          2.8,
           0
         ]
       },
@@ -213,7 +213,7 @@
           0,
           2.5,
           2.5,
-          14.4,
+          17.1,
           0
         ]
       },
@@ -254,8 +254,8 @@
           3.2,
           4.9,
           3.7,
-          0,
-          0
+          3.2,
+          4.5
         ]
       },
       {
@@ -300,6 +300,47 @@
         ]
       },
       {
+        "word": "철도노조",
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3.4,
+          14.8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          17.9,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          22.6,
+          3.4
+        ]
+      },
+      {
         "word": "중대재해처벌법",
         "values": [
           3.1,
@@ -339,69 +380,28 @@
           0,
           0
         ]
-      },
-      {
-        "word": "외국인",
-        "values": [
-          0,
-          0,
-          4.1,
-          2.6,
-          0,
-          2.5,
-          2.6,
-          5.8,
-          3.3,
-          0,
-          5.4,
-          0,
-          1.8,
-          0,
-          3.3,
-          0,
-          2.2,
-          0,
-          2.2,
-          3.7,
-          2,
-          1.8,
-          2.2,
-          0,
-          0,
-          0,
-          0,
-          2.2,
-          0,
-          2.8,
-          2.1,
-          0,
-          0,
-          4.9,
-          0,
-          1.8
-        ]
       }
     ],
     "rising": [
       {
         "word": "삼성전자",
-        "change": 280
-      },
-      {
-        "word": "사망",
-        "change": 296
+        "change": 272
       },
       {
         "word": "교섭",
-        "change": 339
+        "change": 420
+      },
+      {
+        "word": "사망",
+        "change": 291
+      },
+      {
+        "word": "총파업",
+        "change": 221
       },
       {
         "word": "대통령",
         "change": null
-      },
-      {
-        "word": "총파업",
-        "change": 202
       },
       {
         "word": "성과급",
@@ -411,11 +411,11 @@
     "falling": [
       {
         "word": "외국인",
-        "change": -47
+        "change": -54
       },
       {
         "word": "근로자",
-        "change": -48
+        "change": -58
       },
       {
         "word": "법원",
@@ -424,11 +424,11 @@
     ]
   },
   "stats": {
-    "articles": 6490
+    "articles": 6596
   },
   "ai": false,
   "headline": "최근 3년 노동: 「2027년 최저임금 1만700원 확정」",
-  "overview": "2024.01부터 2026.12까지 36개월치 노동 기사 6,490건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「2027년 최저임금 1만700원 확정」(7개월), 「대법 양형위, 중대재해처벌법 위반 양형기준 만든다」(4개월), 「'중대재해처벌법 1호' 삼표산업 사건에서 무죄판결 선고」(4개월)입니다. 기간 후반으로 갈수록 삼성전자, 사망, 교섭, 대통령 언급은 늘고, 외국인, 근로자, 법원 언급은 줄었습니다.",
+  "overview": "2024.01부터 2026.12까지 36개월치 노동 기사 6,596건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「2027년 최저임금 1만700원 확정」(7개월), 「대법 양형위, 중대재해처벌법 위반 양형기준 만든다」(4개월), 「'중대재해처벌법 1호' 삼표산업 사건에서 무죄판결 선고」(4개월)입니다. 기간 후반으로 갈수록 삼성전자, 교섭, 사망, 총파업 언급은 늘고, 외국인, 근로자, 법원 언급은 줄었습니다.",
   "keyPoints": [],
   "issues": [
     {
@@ -617,7 +617,7 @@
       "title": "학교 비정규직 총파업…급식·돌봄 차질",
       "span": "2025.10~2026.11",
       "monthCount": 3,
-      "articleCount": 27,
+      "articleCount": 31,
       "summary": "",
       "headlines": [
         {
@@ -664,6 +664,76 @@
           "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mTWl6ck1sNFd6aHhtdzJoMVVudEZJbGtXM2s3OHF5bVhJV1JBdFItQllmOFpaSUxnXzE3ODNUbVctb1U1WGV0SFVZYmdDVnBnZDd4eGNuM0RubWPSAWBBVV95cUxOdzdTRnFkdThxdjlNU2E5cDFzSmcybG5yUkpmUXY3QmE0eVJtdkxBSW5Ya0xJdTA1MjFNNERvLTg5c29XSmp5bWUtSjc5aHNxanFzS2V6Mmc5OEZfbmQ4d18?oc=5",
           "source": "연합뉴스",
           "publishedAt": "2025-10-28T07:00:00.000Z",
+          "kind": "news"
+        }
+      ],
+      "whyItMatters": ""
+    },
+    {
+      "title": "서울 지하철 노사 협상 타결…출근길 대란 피해",
+      "span": "2024.12~2026.11",
+      "monthCount": 3,
+      "articleCount": 30,
+      "summary": "",
+      "headlines": [
+        {
+          "title": "서울 지하철 노사 협상 타결…출근길 대란 피해",
+          "source": "2026.11"
+        },
+        {
+          "title": "서울 지하철 노사협상 타결… 총파업 철회",
+          "source": "2026.11"
+        },
+        {
+          "title": "삼성전자 노사협상 파업 직전 극적 타결…“총파업 유보”",
+          "source": "2026.05"
+        },
+        {
+          "title": "삼성전자 노사 협상 재개‥노동장관 직접 중재",
+          "source": "2026.05"
+        }
+      ],
+      "articles": [
+        {
+          "title": "서울 지하철 1~8호선 파업 새벽에 극적 타결, 출근길 정상 운행된 이유는? 🚇",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9VZUE4cWFPNW81anZuUEtzaHNuRXEwSzU2aVZScGczekNOY1B1eTE5d2VVc1FkbkprMnVhUVZIek9iRWlyODNJdXViUWtIYWM5VUNz?oc=5",
+          "source": "뉴닉",
+          "publishedAt": "2026-11-25T03:21:08.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "서울지하철 노조 오늘 예고 파업 철회...임단협 극적 타결",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9mTDZfMVBVZXRscHhyTkhjOXlUdnhyR2g3MXVmMndyaEtoamdJZFZyS3o4OGVaTFl2ZHFmV3FEc0pJWjhfcDZFRXhPMGlHdkQ5bXpBRkhzTU1tLVpK?oc=5",
+          "source": "티제이비",
+          "publishedAt": "2026-11-24T23:08:40.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "삼성전자 파업 직전 노사 협상 극적 타결…노조 “총파업 유보”",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Gd3hENUJTTFQtSWNfdWpCZFR5NVkzY0tKbjdERlh6UGtzbmMtOUJXeWdKY1pYaVB0SE0ySE8zejRXSEdKVHNjT2RmZGZhaHhrTVdPRzQ0U01rM28?oc=5",
+          "source": "강원일보",
+          "publishedAt": "2026-05-21T07:00:00.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "삼성전자 노사 협상 결과 발표...노동부 장관 브리핑",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1GSVFXUG11c1Zudy1XYzJQTzFmVWMwNGE2dnZWZ0FabEVwc0w1a1RjamVKUkNUQmQ0SDcteVp5OGRiTFRTYVVXSWYxcFFDb3NGaFQ5ZkJqR2F5cUtOM2c?oc=5",
+          "source": "YTN",
+          "publishedAt": "2026-05-20T07:00:00.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "삼성전자 노사협상 최종 결렬…21일 총파업 돌입",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeWhUMUdHblZhSVVNb1R4YktOYU1jY1ZaWnZPT3lBaEFmd1k5Nm11alI4cG9oZ0pOYWZvZU9iMXNRc2pZSVBDWGszVlc5dDJMMEplSUpCdDVfOV9zMWJFSTRodm81bjNTT0YxeTdzeFdaM0lwY3ZRZnhVcGlESGc3TGtxVQ?oc=5",
+          "source": "인베스트조선",
+          "publishedAt": "2026-05-20T07:00:00.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "삼성전자 노사 잠정합의, 노조 21일 파업 유보",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SMDE5RlVSSjBoOXZsa1pjNTJIS3hBdFdtNlRKRjZzQVRCUTU2TWFJdTlzTlVtM0Y0MEFPLUZqMlRPNWMxa0JLT1BuV1YtMUU5djVNQk5oQVZkZmtDMS1GY1hTZ0R4TXg2ZEtzN241eUk?oc=5",
+          "source": "매일노동뉴스",
+          "publishedAt": "2026-05-21T07:00:00.000Z",
           "kind": "news"
         }
       ],
@@ -734,51 +804,6 @@
           "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lNmFWb3VsZTIyQjhBbGRaUEo4czN5cUtWbE1QZmNTblNlZlBGLXlZVkVLQ05JNVhSTWhZVndtcEMweUY0VElybUp5VUN0d0M0NDB4ZUxNNjJNU2PSAWBBVV95cUxQQnhRSHAycTdWT1gwR2F5X1h5ak1VQmJtLVVPMGRVeEJ2N3NZY0U4bk1zQ3V4SGYwSEdSWWFjQ0VMU0NYMXQ3QkdHQndpQnM3RWVrc1Iwb1dDR0dCZGdMakg?oc=5",
           "source": "연합뉴스",
           "publishedAt": "2025-05-28T07:00:00.000Z",
-          "kind": "news"
-        }
-      ],
-      "whyItMatters": ""
-    },
-    {
-      "title": "광진구, ‘2027년 노인일자리 및 사회활동 지원사업’ 참여자 모집",
-      "span": "2024.11~2026.12",
-      "monthCount": 3,
-      "articleCount": 14,
-      "summary": "",
-      "headlines": [
-        {
-          "title": "광진구, ‘2027년 노인일자리 및 사회활동 지원사업’ 참여자 모집",
-          "source": "2026.12"
-        },
-        {
-          "title": "제주시, 내년 노인일자리 지원사업 참여자 모집",
-          "source": "2026.11"
-        },
-        {
-          "title": "상주시, 2025년 노인일자리사업 참여자 모집",
-          "source": "2024.11"
-        }
-      ],
-      "articles": [
-        {
-          "title": "건강하고 활기찬 노후 광진구, ‘2027년 노인일자리’ 참여자 모집",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9IMzAzZ21NYnA0dGZRYVN6dUlHNHBobTVSSmVPWmY5NE11V1RtZ2RzcEYyRkVVS0JkN2tyZzFua1QtU3NSWXhMNU9pNWlvS051TDdNWg?oc=5",
-          "source": "성광일보",
-          "publishedAt": "2026-12-01T21:35:00.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "부평구, 2027년 노인 일자리 및 사회활동 참여자 모집",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5uQ2xGVUo0RWR4OV9kR3NtcUlpR1ZsR19QU0hJdXdkWXBrai1HTWI5LS11dVUyN213dUZNLXFxbTRZOXE3d3pHN1BpbzhHRXBZcWFTXzNlVkZqM09hRW84OTFHQ2U5TGhULURDWmE4WQ?oc=5",
-          "source": "미디어생활",
-          "publishedAt": "2026-11-30T21:31:32.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "여수시, 2025년 노인일자리 사업 참여자 9,300명 모집한다",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE43UnZxX1gxT0VTWkJNR0tfX2Q5cWZKUjk1UE56R3d4b2hJdDF2OHFoRmp3VVhXWGtmemU4Mk1Fc3lQYlVPcWJfOEtXdEN4dF9XTmNZNDN1LVNpbkUtSUxoQWdKWDR0dzNIdGc?oc=5",
-          "source": "여수넷통뉴스",
-          "publishedAt": "2024-11-29T08:00:00.000Z",
           "kind": "news"
         }
       ],

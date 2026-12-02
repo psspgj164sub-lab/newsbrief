@@ -2,14 +2,14 @@
   "region": "africa",
   "label": "아프리카",
   "range": {
-    "from": "2026-11-26",
-    "to": "2026-12-02"
+    "from": "2026-11-27",
+    "to": "2026-12-03"
   },
-  "updatedAt": "2026-12-01T22:11:21.673Z",
+  "updatedAt": "2026-12-02T22:16:08.062Z",
   "ai": false,
-  "overview": "최근 1주 아프리카 관련 국내 언론 기사 155건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 경제 분야의 「앵글로아메리칸 남아공 증시서 1.86% 상승 마감」(기사 2건)입니다.",
+  "overview": "최근 1주 아프리카 관련 국내 언론 기사 83건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 전쟁·안보 분야의 「UAE, 수단 내전 중재 '쿼드' 전격 탈퇴…\"평화 해법 이견\"(종합)」(기사 5건)입니다.",
   "stats": {
-    "articles": 155
+    "articles": 83
   },
   "themes": {
     "economy": {
@@ -17,186 +17,174 @@
       "summary": "",
       "keywords": [
         {
-          "word": "수출",
-          "count": 12
-        },
-        {
-          "word": "생계",
-          "count": 7
-        },
-        {
           "word": "마감",
           "count": 4
         },
         {
-          "word": "통계",
-          "count": 4
-        },
-        {
-          "word": "성장",
+          "word": "부담",
           "count": 3
         },
         {
-          "word": "급증",
-          "count": 3
-        },
-        {
-          "word": "석유",
+          "word": "증시서",
           "count": 3
         },
         {
           "word": "상승",
           "count": 3
+        },
+        {
+          "word": "성장",
+          "count": 2
+        },
+        {
+          "word": "경쟁력",
+          "count": 2
+        },
+        {
+          "word": "GDP",
+          "count": 2
+        },
+        {
+          "word": "국립부산과학관",
+          "count": 2
         }
       ],
       "items": [
         {
-          "title": "앵글로아메리칸 남아공 증시서 1.86% 상승 마감",
+          "title": "스탠다드은행그룹 남아공 증시서 1.84% 상승 마감",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "앵글로아메리칸 남아공 증시서 1.86% 상승 마감 : 기업주식정보",
+              "title": "스탠다드은행그룹 남아공 증시서 1.84% 상승 마감 : 기업주식정보",
               "source": "재경일보"
             }
           ],
-          "span": "12.01",
-          "days": 1,
+          "span": "12.01~12.02",
+          "days": 2,
           "hasPress": false,
           "sourceCount": 2,
-          "articleCount": 2,
+          "articleCount": 3,
           "articles": [
+            {
+              "title": "스탠다드은행그룹 남아공 증시서 1.84% 상승 마감",
+              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE90Zk81OHRpWVRlN3k0T3gzSUE4Y3FNRFpfRGtraTdTeF9EbzlsNUQwUkN1eEo1ajhFbV9GdTZiQmc3bEtsamhEZ2otX0Q1T0NEaFkw?oc=5",
+              "source": "شبكة تواصل الإخبارية",
+              "publishedAt": "2026-12-02T04:15:58.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "스탠다드은행그룹 남아공 증시서 1.84% 상승 마감 : 기업주식정보",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5XRnRTY01DM0RlM0F2TmJzTkMydV9ST0JSWlJTUE5sWDlhYkY0cnFwbXpKU1RERXdEb3M4ZHU4NlZyMUE1bDJiMXF6OA?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-12-02T04:09:05.000Z",
+              "kind": "news"
+            },
             {
               "title": "앵글로아메리칸 남아공 증시서 1.86% 상승 마감",
               "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE43amszY3pZMVRZSVkwSmlNczI3ZUF1aGMwMExPbzRYbWtRbkllWXl4QjNkRXRwdE1wb2RfaEdIckthNTY5WC1va1RyckFEb0haVkVR?oc=5",
               "source": "شبكة تواصل الإخبارية",
               "publishedAt": "2026-12-01T04:06:00.000Z",
               "kind": "news"
-            },
-            {
-              "title": "앵글로아메리칸 남아공 증시서 1.86% 상승 마감 : 기업주식정보",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9QcnlfMnBmeHBWdm1LaWpUTm1PcUlFOXBuX2VQVnJWcWNZZTZhekc3WXBDZTBFSC1rV3l5ZzlXeTNSa1drcTFZZmwySQ?oc=5",
-              "source": "재경일보",
-              "publishedAt": "2026-12-01T03:59:06.000Z",
-              "kind": "news"
             }
           ]
         },
         {
-          "title": "남아공 포스치니그룹 주가 4%대 하락하며 장 마감",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "남아공 포스치니그룹 주가 4%대 하락하며 장 마감 : 기업주식정보",
-              "source": "재경일보"
-            }
-          ],
-          "span": "12.01",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "남아공 포스치니그룹 주가 4%대 하락하며 장 마감",
-              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE03dDJ5eUNwblJtUVRKcXBscWxGTFRVSGJDMWdyQXV3STlkNHJtcGRac2RSX2NHMUFKVlBsRXZfUUNUY1Q3amRLRWN1bEJocUJOUUtZ?oc=5",
-              "source": "شبكة تواصل الإخبارية",
-              "publishedAt": "2026-12-01T03:52:59.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "남아공 포스치니그룹 주가 4%대 하락하며 장 마감 : 기업주식정보",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBhSUxhWWZhYmRQTlp4ckMyMS1BbXY4M1RDdUJQZzE5WF9ZdHJsY3RJZjZLdzZKZVZ4OTE1a2RHUUlKcTVia1Qyby1FNA?oc=5",
-              "source": "재경일보",
-              "publishedAt": "2026-12-01T03:52:10.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "생계 수단을 제공하고, 빈곤 가정이 빈곤에서 벗어날 수 있도록 지원합니다.",
+          "title": "아프리카, K-건설의 새 무대…우리만의 3가지 해법",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
-          "span": "11.30~12.01",
-          "days": 2,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "생계 수단을 제공하고, 빈곤 가정이 빈곤에서 벗어날 수 있도록 지원합니다.",
-              "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxON1B5QW9Yb0hfblp2WkFFanpPQ3ZYRjZTWXZOQlhmX2J0VzNkMTdCV1JRTXp5N3VGTVVZVkU1OFMxRU5SRUtvY1BGZ1gxWkZ1eHBqNkkzUW9ramJrOE1iVGE5SW5OVWdkdUg2Q0U5UVJGTjBUUC1yYmZfSmVkWXRkQ3A4OA?oc=5",
-              "source": "Vietnam.vn",
-              "publishedAt": "2026-12-01T01:08:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "여성들에게 생계 수단을 제공하고 빈곤에서 벗어날 수 있는 길을 열어줍니다.",
-              "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1zcW1oVmp4ajItUnlTVVhkcnpOTEtwUTVHSkNxVld1VVF3T0FJNUktVmllOFZPVHZ1ajJoWFRub01XQXJJNFFGelJDS0dfYzM5Q0tCblAyY2g4Qm9zeEV4bW01MmgzN0pIX2gwNUJfbkVUbEZOOS1r?oc=5",
-              "source": "Vietnam.vn",
-              "publishedAt": "2026-11-30T03:16:40.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "남아공 경제 역성장 탈출…금융산업 주도로 3분기 0.4% 성장",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "12.02",
+          "span": "12.03",
           "days": 1,
           "hasPress": false,
           "sourceCount": 1,
           "articleCount": 1,
           "articles": [
             {
-              "title": "남아공 경제 역성장 탈출…금융산업 주도로 3분기 0.4% 성장",
-              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYS29nb0dEZFNDckhEN3FoMUUxUldzaGhtOEZLbzNkajExTUhhel9JNUh3MmZpczJ0WEhmdWlVLV90b0s4MXFWYnoyTTh4QVh0UFJDcGEwNkNnOEZRV3Y3MjFVWlozQQ?oc=5",
-              "source": "제민일보",
-              "publishedAt": "2026-12-01T20:00:46.000Z",
+              "title": "아프리카, K-건설의 새 무대…우리만의 3가지 해법",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pQVp2OFY4Rm05bWJEell0dGVDN2w4Q1oyVVRLTzNyRzE2alVUWGZIMWpMdnVxTWJjRlhPdkVIM2UyNW96LVFOM1lPTW9GMXlhWGRBdEc4djROSGvSAWBBVV95cUxPOTVfdVRVOExUekY3cGNQVUs4aFN3LXUtMXBPdDJWQlZ2VldiT1ZScVVBaUlvejdVZFB0NzJjREdfbTYtbHVvcjVzQ2ZtZHpzNzFkX3dzWExhZFlld3pnbUg?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-02T22:00:05.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "[기획-ASEAN 트레이드 ] 인도·SACU, 특혜무역협정 협상 추진…교역 다변화 속도",
+          "title": "美, 대이란 경제압박 강화 방침…\"현시점서 군사행동 필요없어\"",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
-          "span": "12.02",
+          "span": "12.03",
           "days": 1,
           "hasPress": false,
           "sourceCount": 1,
           "articleCount": 1,
           "articles": [
             {
-              "title": "[기획-ASEAN 트레이드 ] 인도·SACU, 특혜무역협정 협상 추진…교역 다변화 속도",
-              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5MMjE1b2xiSllNS3Z0eU04b09qSWd6UE1IT3pOSHI1WkZrSU9RZjVrOVF2aG1qQUp1SFk0TEFYdkMybzNYVGYtZ0VSbHpRU09oM05kbkVYajc2cUZiVEU1Zi11SDJHcDQz?oc=5",
-              "source": "국제통상신문",
-              "publishedAt": "2026-12-01T16:40:00.000Z",
+              "title": "美, 대이란 경제압박 강화 방침…\"현시점서 군사행동 필요없어\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yU2hzZm9hdXg0MXJJNW1QZGVoLUxuVUxhejJBSEVaUGpDRnlGVkhQX1ItNENrSlZFTTBYcHlWbHBoWklHUTRWYTJEdlNiVjZNV2M4b2lpbGZDaFXSAWBBVV95cUxOZHl5MjFLZGVUTXBzVllNTHppYkxyVGx3NUpCblA5ZGZTbTZ6LWNQTmRsVmptN0JVNW83SzRDck9ySERhbjUzTm10TF8wTmhNcXd6N0lBdk9WRkVqY0ZXM0E?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-02T21:43:00.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "에티오피아, 美 무역특혜 상실에도 대미 의류 수출 지속…산업 경쟁력 강화 총력",
+          "title": "외환위기 직면한 에티오피아가 전기차를 선택한 이유",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
-          "span": "12.02",
+          "span": "12.03",
           "days": 1,
           "hasPress": false,
           "sourceCount": 1,
           "articleCount": 1,
           "articles": [
             {
-              "title": "에티오피아, 美 무역특혜 상실에도 대미 의류 수출 지속…산업 경쟁력 강화 총력",
-              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OVlRHV0dUdU1MbnpUNzllVlJNTXdCUW1faXNIWWVZMXJkaTk2WUs2QlBhWm9KQXRxS2w0ak9xZDlfMDFYRmNFWGZQTEhjME9MRG5DbnQ3cHI5WkJGLUJndmlISU0zajBM?oc=5",
-              "source": "국제통상신문",
-              "publishedAt": "2026-12-01T16:31:00.000Z",
+              "title": "외환위기 직면한 에티오피아가 전기차를 선택한 이유",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96cWxrcVg2NTRrUnJ4YWtXem1lQnBLVFp6aVR2SENZTnZJRTgyMDFRRHBLYWpnbE5nMVhPZ19NMnJPZzFHajVyLWZudFFSWGxzSUlXUnhjeVJUZw?oc=5",
+              "source": "한국경제",
+              "publishedAt": "2026-12-02T21:01:32.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "근원물가 3% 근접…민생 부담 커졌지만 정책 수단 제약",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "12.03",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 1,
+          "articles": [
+            {
+              "title": "근원물가 3% 근접…민생 부담 커졌지만 정책 수단 제약",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxSjExaTBuQW1VbDhEZXdndFpWS3hNMEFNN09KTmhGYzJqWktsZ25JNDdxb0J1SDdjaXdYeVFJWWZIdE9tQVlGVjhHVEJlMDNVcDhRbmtUT3VUZWYxckd4T9IBeEFVX3lxTE84RGVwMm9ycnpOOE05RFlhdU5qVUFPWGxPN01OaW1rMUl2SnZZcXJJWkpwclR0T09yR0xSVlNFcEg1VFNXc2N6c2t4QjdMR3lzRDJxd0gweHZzZzl6RUtmaThmRWFPbXZuY2VOZmRrSXptWkZFOG1fQQ?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-12-02T21:00:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "\"K-관세 배우러\"…아·태·아프리카 10개국 공무원 방한 |",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "12.03",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 1,
+          "articles": [
+            {
+              "title": "\"K-관세 배우러\"…아·태·아프리카 10개국 공무원 방한 |",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE40SXVTRm8tZEJfSmZJZl9qay1jR211ZTZPYnJoSXd6UnpuQVVEVF9xdzlLTXhPMW1oWEEtTTFlNndOTGxCNW9yMnFPTTNzejdNdVJRNzhFM3BsMDlPTHlheUJLeFpvR2s?oc=5",
+              "source": "국민기자뉴스",
+              "publishedAt": "2026-12-02T20:38:18.000Z",
               "kind": "news"
             }
           ]
@@ -208,39 +196,132 @@
       "summary": "",
       "keywords": [
         {
-          "word": "러시아",
-          "count": 5
+          "word": "UAE",
+          "count": 8
         },
         {
-          "word": "우크라",
-          "count": 5
+          "word": "탈퇴",
+          "count": 8
+        },
+        {
+          "word": "이견",
+          "count": 7
+        },
+        {
+          "word": "쿼드",
+          "count": 6
+        },
+        {
+          "word": "내전",
+          "count": 4
+        },
+        {
+          "word": "전격",
+          "count": 4
         },
         {
           "word": "유엔",
           "count": 4
         },
         {
-          "word": "사우디",
+          "word": "중재",
           "count": 3
-        },
-        {
-          "word": "예멘",
-          "count": 3
-        },
-        {
-          "word": "드론",
-          "count": 3
-        },
-        {
-          "word": "기아",
-          "count": 2
-        },
-        {
-          "word": "번졌다",
-          "count": 2
         }
       ],
       "items": [
+        {
+          "title": "UAE, 수단 내전 중재 '쿼드' 전격 탈퇴…\"평화 해법 이견\"(종합)",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "UAE, 수단 내전 중재 쿼드 탈퇴 발표…협의체 내 이견",
+              "source": "뉴시스"
+            },
+            {
+              "title": "UAE, 수단 휴전·민정 이행 이견에 쿼드 전격 탈퇴",
+              "source": "شبكة تواصل الإخبارية"
+            },
+            {
+              "title": "UAE, 수단 휴전·민정 이행 이견에 쿼드 전격 탈퇴 : 국제",
+              "source": "재경일보"
+            }
+          ],
+          "span": "12.02~12.03",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 4,
+          "articleCount": 5,
+          "articles": [
+            {
+              "title": "UAE, 수단 내전 중재 쿼드 탈퇴 발표…협의체 내 이견",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TelRTbjFrc1FzVnozWU52UFpSbzJkajh0UV9lUnd6THlTNVJINzJCeXE0b2JTSi14Y19RYV84Vm5lR3djTFF1WDByZTMzVkNRX3VxendGVEp0TzkzWDhGWtIBeEFVX3lxTE5fLTVSa3VBWjdRYzdROGgzV0xQM3ZHR1E1eUtuTENUYzJ0Z3Y1cWJrOUZKeGZYQV9RNUs4VFdWSEpGTHNHcnhvR1NFckhWSlFfenRTZnlWWTZ0YXdpQThzXzk3N19xVWk0YjVCWndQTU9JbHB1YXBMZA?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-12-02T21:43:26.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "UAE, 수단 내전 중재 '쿼드' 전격 탈퇴…\"평화 해법 이견\"(종합)",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95UDNRTUlSQUJTWVNsODA2VndRU1UzS1dZOUo0aWM0Q0xwWlFRcFlfR00yODdOZUF0eF94X1VfMzAtLWhNY19kWllQM0xOVFJkbzJKbmR1Rmc1UnZmMkdHeNIBYEFVX3lxTE95UDNRTUlSQUJTWVNsODA2VndRU1UzS1dZOUo0aWM0Q0xwWlFRcFlfR00yODdOZUF0eF94X1VfMzAtLWhNY19kWllQM0xOVFJkbzJKbmR1Rmc1UnZmMkdHeA?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-02T19:10:44.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "UAE, 수단 휴전·민정 이행 이견에 쿼드 전격 탈퇴",
+              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ycEd2V25YR3czcjBxcy1MZ1BsUURDMlR2LWc4R1JmMlVORnB6LUZJcmdLMUNZdTJGdXFDODU1R2ZJM2o1YU93ekhQdzZiQUFtbHE4?oc=5",
+              "source": "شبكة تواصل الإخبارية",
+              "publishedAt": "2026-12-02T10:09:58.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "UAE, 수단 휴전·민정 이행 이견에 쿼드 전격 탈퇴 : 국제",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9CNnE5RERvamR1MTQ1dUdHUmZiMjRWcWhpX0hacGhLSlc4YWtkVHdXTHJNaVFWeUNsandOOEpCTWtoWDBGY2lGNGFSYw?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-12-02T09:51:16.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "UAE, 수단 내전 중재 '쿼드' 전격 탈퇴…\"평화 해법 이견\"",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE54ZE1tTVZaUW1wWVoza0hoMElJVVVPVU5mMjR4U3VWaVNvVnB3Z3RtM1ZkZEs3bEREQTRNYVRWcHBVWE9pVUFMZGI0MFBHcW13cGV2TDY4OW81OVJPVlFjWNIBYEFVX3lxTE54ZE1tTVZaUW1wWVoza0hoMElJVVVPVU5mMjR4U3VWaVNvVnB3Z3RtM1ZkZEs3bEREQTRNYVRWcHBVWE9pVUFMZGI0MFBHcW13cGV2TDY4OW81OVJPVlFjWA?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-02T09:29:23.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "UAE “휴전·민간정부 이견”…수단 쿼드서 즉각 탈퇴",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "UAE “휴전·민간정부 이견”…수단 쿼드서 즉각 탈퇴 : 국제",
+              "source": "재경일보"
+            }
+          ],
+          "span": "12.03",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "UAE “휴전·민간정부 이견”…수단 쿼드서 즉각 탈퇴",
+              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1FaTIwRnQ1Ym9mUno5UWkyNmNsdTk3SlRoNzFwN3piMURWUlB5ZTFUTlBmWk9acE5fbGN0OWhaeTFxM2hWdE0zWkVMOXRfM0thbFJR?oc=5",
+              "source": "شبكة تواصل الإخبارية",
+              "publishedAt": "2026-12-02T19:48:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "UAE “휴전·민간정부 이견”…수단 쿼드서 즉각 탈퇴 : 국제",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA4YTVVUnN6YjhmZ25TYWFCclQtaEVWLVNaQm1MRVRQRGpSRzdaaHBFV0d3eDhmRWllekJReXZDc2JGMGtwRTJZNE5VYw?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-12-02T19:30:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
         {
           "title": "6·25전쟁 에티오피아 참전용사 기념비 제막",
           "summary": "",
@@ -274,6 +355,46 @@
           ]
         },
         {
+          "title": "UAE, 수단 평화중재 '쿼드' 탈퇴…외교적 해법 안갯속",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "12.03",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 1,
+          "articles": [
+            {
+              "title": "UAE, 수단 평화중재 '쿼드' 탈퇴…외교적 해법 안갯속",
+              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xZVBKQTdSNjhTQWpFZ21kNGtSeXpWLWhhWGp3aFpFX01qR1IwWGhqWGdkT0tWLS1CdGhZTHk4aHVYcnMwUGllZlNXblQ3T25qeHNvdkJNdks2YXlGbGItU2VB?oc=5",
+              "source": "뉴스1",
+              "publishedAt": "2026-12-02T21:09:02.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "미국, 쿠바 정권 교체 위한 세 가지 군사 개입 방안 타진",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "12.03",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 1,
+          "articles": [
+            {
+              "title": "미국, 쿠바 정권 교체 위한 세 가지 군사 개입 방안 타진",
+              "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcjRTa1BHMlZ5ZDExbldibU1QVUt0YzlQQWVLM21NemlGSUVyMEc3T3RyblBtZDlWVmJSRkJGZWhMa0haRk9QTjNRYVd0NFpjWVF0SXZ2SmkxdkxnZG9NUFhXMHhfWm5CTlgxenkwbnoyYmYta2FZNWZJOEU0Q0N3V0lMR25xSkE?oc=5",
+              "source": "글로벌이코노믹",
+              "publishedAt": "2026-12-02T18:24:10.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
           "title": "유엔 \"이스라엘, 레바논서 전쟁범죄 저질렀을 가능성\"",
           "summary": "",
           "whyItMatters": "",
@@ -292,86 +413,6 @@
               "kind": "news"
             }
           ]
-        },
-        {
-          "title": "우크라, 패트리엇 미사일 고갈 직전…\"美 종전 압박 위해 공급 미뤄\"",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "12.01",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 1,
-          "articles": [
-            {
-              "title": "우크라, 패트리엇 미사일 고갈 직전…\"美 종전 압박 위해 공급 미뤄\"",
-              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1LMHIyLVNfdS04czNQMGFLVHl2SHdVRUV3RU4tZlBWQ3I2dTJacHBMaVhNQWMwOE5wM0t3V2xxQmtDMWItY19PMHZGZ1llSGxzcmww?oc=5",
-              "source": "뉴스1",
-              "publishedAt": "2026-12-01T09:21:22.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "이란·우크라·대만까지 터지나…NYT \"3차대전 생각보다 가깝다\"",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "12.01",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 1,
-          "articles": [
-            {
-              "title": "이란·우크라·대만까지 터지나…NYT \"3차대전 생각보다 가깝다\"",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1sMWhBZExhZU52VVlJQXREbV9lRDhFY2xCLTVza3RnaFREWGFtTUVVRXBsblZLQnkxbEpicmlWcGo5c2poM3dZVEVCTDZWb1M5enZxSDJjM190UFhkU0oweHZUQ0tncmdzQVpRb1ln0gFuQVVfeXFMTWwxaEFkTGFlTnZVWUlBdERtX2VEOEVjbEItNXNrdGdoVERYYW1NRVVFcGxuVktCeTFsSmJyaVZwajlzamgzd1lURUJMNlZvUzl6dnFIMmMzX3RQWGRTSjB4dlRDS2dyZ3NBWlFvWWc?oc=5",
-              "source": "머니투데이",
-              "publishedAt": "2026-12-01T06:30:13.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "뤼터: 나토, 우크라이나 상공에서 러시아 미사일·드론 격추할지 합의 못 해",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "12.01",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 1,
-          "articles": [
-            {
-              "title": "뤼터: 나토, 우크라이나 상공에서 러시아 미사일·드론 격추할지 합의 못 해",
-              "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPM0dxS2sxMVdfbW9oUGdyYXlxQnc1eFcwZlZLMW84Z0tQS1diY25JYWk4SG9kcVRDbl9PVkNLeVBINHFfMkg4ME80S3lCM2J1Z0RfVElLX3B1UkNkLXdqUTVYTGExVTU3UjhYNzVjaWFRSE83VDd5YVBCaWVDRV9lREZ5cXhlY3BDZTZDWDRhX2RqQnhYa2gxY0ZCRDAwQXdkbUhjRlFwWGlUQQ?oc=5",
-              "source": "Mezha.net",
-              "publishedAt": "2026-12-01T05:12:00.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "예멘 내전에 뿌리뽑힌 민간인들, 기아와 생명 위협 최악--유엔",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "12.01",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 1,
-          "articles": [
-            {
-              "title": "예멘 내전에 뿌리뽑힌 민간인들, 기아와 생명 위협 최악--유엔",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBaaFpoakxDQzk4bFRvMjBKR1IzdEt5c3JGVWNlVXc2VkZ2ZWk1TjBLMmtzS0c1cmh5SXpFODkwOVl3RklfeWh5OE82MlNrZVQza3QyWmd5bkVKYU5PeVNFTNIBeEFVX3lxTE80eFM0eHEzSlBtcjFYZ3VCdWY5T2ZvVVNlZlh3R3EwM0t3aHV3YkRCdXljWlFDZFJESmtPSmVTQ054OHdnamU4QVdsTTQxVk9IcGpfNXRLZUFYV051cXZkYm1LUWFBZjRzaGNQN3BvUGFoUFd3WENrYg?oc=5",
-              "source": "뉴시스",
-              "publishedAt": "2026-11-30T23:29:15.000Z",
-              "kind": "news"
-            }
-          ]
         }
       ]
     },
@@ -380,222 +421,220 @@
       "summary": "",
       "keywords": [
         {
-          "word": "트럼프",
+          "word": "소녀상",
+          "count": 9
+        },
+        {
+          "word": "평화",
+          "count": 9
+        },
+        {
+          "word": "무산",
           "count": 6
         },
         {
-          "word": "이란",
+          "word": "일본",
           "count": 5
         },
         {
-          "word": "탄핵",
+          "word": "제막",
           "count": 4
         },
         {
-          "word": "아이젠코트",
-          "count": 4
-        },
-        {
-          "word": "네타냐후",
-          "count": 4
-        },
-        {
-          "word": "희림",
-          "count": 4
-        },
-        {
-          "word": "돈다발",
+          "word": "압박",
           "count": 3
         },
         {
-          "word": "게이트",
+          "word": "정의연",
+          "count": 3
+        },
+        {
+          "word": "제막식",
           "count": 3
         }
       ],
       "items": [
         {
-          "title": "부산교통공사 '정부혁신 왕중왕전' 국무총리상",
+          "title": "아프리카 첫 평화의 소녀상 제막 무산‥정의연 \"일본 정부 압박\"",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "부산교통공사, ‘정부혁신 왕중왕전’ 국무총리상 수상",
-              "source": "LG헬로비전"
-            }
-          ],
-          "span": "12.01",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "부산교통공사 '정부혁신 왕중왕전' 국무총리상",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0ZEhjVlk0UUl2UEdteHgyQVBtS1p2aWVRNDJUcmFzV1RRZEVONXZmOUhudk9Wc2E4MExzZnZGUjdhYTF1bFRTdi1PNEVXOVdobEl4b2dSQ0g3d2g1UW1KcdIBYEFVX3lxTFA0ZEhjVlk0UUl2UEdteHgyQVBtS1p2aWVRNDJUcmFzV1RRZEVONXZmOUhudk9Wc2E4MExzZnZGUjdhYTF1bFRTdi1PNEVXOVdobEl4b2dSQ0g3d2g1UW1KcQ?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-01T06:21:51.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "부산교통공사, ‘정부혁신 왕중왕전’ 국무총리상 수상",
-              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5tMUVYR0oyX3lBVklRTlhvbXJtNWVubzN6bXNHX1U1bU5wU2FkM2YydU9QdXQxQ1UtWUdTanV3ODJ0RWx5QmNMYkFhSHZYSmxxUmdXd0Y2ZTZfS28zaUJEeUlobHhOcU5vUWI1REI4cWxSNDNsdHfSAXZBVV95cUxObTFFWEdKMl95QVZJUU5Yb21ybTVlbm8zem1zR19VNW1OcFNhZDNmMnVPUHV0MUNVLVlHU2p1dzgydEVseUJjTGJBYUh2WEpscVJnV3dGNmU2X0tvM2lCRHlJaGx4TnFOb1FiNURCOHFsUjQzbHR3?oc=5",
-              "source": "LG헬로비전",
-              "publishedAt": "2026-11-30T23:58:15.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "희림, 탄자니아 500병상 종합병원 사업 수주…아프리카 시장 확대",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "희림, 탄자니아 500병상 종합병원 건립 컨설팅 수주…아프리카 사업 확대",
-              "source": "이투데이"
-            }
-          ],
-          "span": "11.30",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "희림, 탄자니아 500병상 종합병원 사업 수주…아프리카 시장 확대",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE55bThrb3pkNGJLOFhjemw0eFFwY0VTTkVDMDMxSWRuWWtYMnlXWklCdVE0NG91bDVPeENVNlBqejhScVBpeFNMVVlxektBUnFuM2U1ckVEUnczZ9IBWEFVX3lxTE1QX011Q2dKQnMza0draFpFWlZTRk04X0F2Qjcwd1JHYUZNRXpEc2xTTXlDTmFieTVJWVJzWXVmZ2t6d0tDcW9jR2lZZnpPUkRnZjBSWllxSEU?oc=5",
-              "source": "아주경제",
-              "publishedAt": "2026-11-30T09:16:36.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "희림, 탄자니아 500병상 종합병원 건립 컨설팅 수주…아프리카 사업 확대",
-              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBzdk9ZMGlIdVhxM0NPWlNCdUxUSUpnWktCaUtmMmozblo0MEhycjZmNXBpYndsXzJqRXJWWmkxMk1xMkRTVTJSZUFHZWU4OE9iRHFjcw?oc=5",
-              "source": "이투데이",
-              "publishedAt": "2026-11-30T00:13:00.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "충남도의회, 디지털 취약계층 공공서비스 접근성 강화 추진",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "충남도의회, 디지털 취약계층 공공서비스 접근성 강화",
-              "source": "이론경제"
-            }
-          ],
-          "span": "11.27",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "충남도의회, 디지털 취약계층 공공서비스 접근성 강화 추진",
-              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5oTmNrVEtKNk4za2JLaDRaNHk5RFB6Q0JCU3Vaa0FCOUVSaUtWTGQ1MEd1Q0NYcWNlUlgyVFJKTDJ5SVp3VWlTeWU1dmtzbERRbG93?oc=5",
-              "source": "아산데일리",
-              "publishedAt": "2026-11-27T05:48:19.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "충남도의회, 디지털 취약계층 공공서비스 접근성 강화",
-              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9JQ2tTQTFRVnhFVlFjM1k1SlJfQmZVekRtLWctTUQ3c3BDdlA5dGk3Vkc0MU1wTmozei1WZFVBc1BuWW9lc3BiUnk3UDkzQ18wS1RZYkhIRDJoVzFZam5UU2NvRzNjQmQ1VUNmdQ?oc=5",
-              "source": "이론경제",
-              "publishedAt": "2026-11-27T03:18:10.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "남아공 첫 여성 부통령 음람보-응쿠카 별세…한국과도 인연",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "남아공 첫 여성 부통령 음람보-응쿠카 별세…향년 71",
+              "title": "‘일본이 또?’…아프리카 첫 ‘평화의 소녀상’ 제막 무산",
               "source": "한겨레"
+            },
+            {
+              "title": "아프리카 첫 평화의 소녀상 제막식 돌연 취소... 정의연 \"일본 정부 압박\"",
+              "source": "인사이트"
+            },
+            {
+              "title": "일본, 또 방해…아프리카 첫 ’평화의 소녀상’ 제막 무산",
+              "source": "연합뉴스TV"
             }
           ],
-          "span": "11.25~11.27",
-          "days": 2,
+          "span": "12.02",
+          "days": 1,
           "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
+          "sourceCount": 5,
+          "articleCount": 5,
           "articles": [
             {
-              "title": "남아공 첫 여성 부통령 음람보-응쿠카 별세…한국과도 인연",
-              "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1fel9FUW9EVnROa3RTU1V4N1pIaEFRSFJBZE9YODZxTGZlNDJNRDdtQmUwN1RSMVFmTUlnV0VnTE9QRGNnVlVhZ201VkFuOVc3NF9JcTRwNmk1SnVGSDl5MFdlONIBZ0FVX3lxTE5PbGlnWnh0VEhMOXBINkpIQTNHT1JtVU54LTJGX21yWmp0NEtDdmpXZUFkaFpZTG01VmVpcmZuVEgtRjZLZUNqVGcwckd4Q0l5N0czVTR0VzhNRjY3R0d1QUNmRk9sUTg?oc=5",
-              "source": "국민기자뉴스",
-              "publishedAt": "2026-11-27T01:00:00.000Z",
+              "title": "‘일본이 또?’…아프리카 첫 ‘평화의 소녀상’ 제막 무산",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Qc2JHQWVScXZfbUlwbTl1LWxMOVBGdjNBWkVmWWQwYnFxV2tFY1JqTmdWTU1YcGN3ZUlQVVZMb1hwLTh1dG5MSzV2M0JnM2pySUZOMXpsRG9uSWRwSmQ1YzFiWG4?oc=5",
+              "source": "한겨레",
+              "publishedAt": "2026-12-02T09:15:00.000Z",
               "kind": "news"
             },
             {
-              "title": "남아공 첫 여성 부통령 음람보-응쿠카 별세…향년 71",
-              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5UcXdZRTlUNERFZHdlM05maDRlZEg0NjJ0VlFTaXlpYy1PX1dDWnhyZG0wUzJLZmNyR3I4QVU3WnQzMWJRWUFWRHpyWDBzSlp1S0otV0x0OEdnOTdsSFpqbmxXcGx2bVhDZDdMMXl2VUNlV1U?oc=5",
-              "source": "한겨레",
-              "publishedAt": "2026-11-25T08:55:00.000Z",
+              "title": "아프리카 첫 평화의 소녀상 제막식 돌연 취소... 정의연 \"일본 정부 압박\"",
+              "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5KcWh1d2RsSnUxU3dJaHJUYzZfQUVUMmlmemc5d20tUGRETUxRM1RDM2lhUmVmeHJmSUdLSFB2dmg5UTF4a1J1THJnaWJRZw?oc=5",
+              "source": "인사이트",
+              "publishedAt": "2026-12-02T07:41:38.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "일본, 또 방해…아프리카 첫 ’평화의 소녀상’ 제막 무산",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE11d2g5ZFNaalBDSXRpTWJTV3RERzNBVFlzRXNOZzVqRUl1SUVTNDExYlg0Tzk2RVUzdlRDb3ZLNmR6NFU2cEJSVzQwdFZXeFBFQTZhVU1JRTJkMVJSeHE1SXVrTDRXYkE?oc=5",
+              "source": "연합뉴스TV",
+              "publishedAt": "2026-12-02T06:44:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "아프리카 첫 평화의 소녀상 제막 무산‥정의연 \"일본 정부 압박\"",
+              "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAtRC1LNjlaY0stYzc2QlU2QVA1cmFiQXU3Rm1YU3NldmZPUVY4M1RSVUtCYU5YbGE0ZmEybzV5RFoxV2VjUURhbG9tQXFNNURib01aY2JTLVdURGNTOHBLcHZmYUZOOFdtamtYdVJwRjdCLTk5MnNr0gF3QVVfeXFMTWVQLW9DOHBYbWJ0OVdhRmxtN2pjUGgtNGxseDhWUGxyMDVvZFlUT1BrcnZfZndhaVZIalYzdlVhVHpQeGZRdzJwbmhGSllPbGozU1NKRUk3ZlNzcXE1dExDYks5OFF1RnI1ZlNmdDEzcm55aG9OQWs?oc=5",
+              "source": "MBC 뉴스",
+              "publishedAt": "2026-12-02T05:09:09.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "아프리카 첫 '평화의 소녀상' 제막 무산…정의연 \"日 압력\"",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA5ckFEQWdhSTJQZTlMMVBRRWszNHY0VW9pNlpXT1NRLUVkbXRhQ2ZoWlNfR08xWF81dEMzQ1lpYVF1cVM3aDJQUXEzTWdzRHlvWEE0S1ZrcnJNd1VxYnhQSUcySG1pVzVhWG51SC15NnRiUzh6?oc=5",
+              "source": "연합뉴스 한민족센터",
+              "publishedAt": "2026-12-02T02:13:30.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "‘농장 돈다발 게이트’ 남아공 대통령, 탄핵 직전 몇시간 만에 혐의 벗어",
+          "title": "UAE “휴전·민간정부 이견”…수단 쿼드서 즉각 탈퇴",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "'농장 돈다발 게이트' 남아공 대통령, 탄핵 위기 일단 벗어나",
-              "source": "연합뉴스"
+              "title": "UAE “휴전·민간정부 이견”…수단 쿼드서 즉각 탈퇴 : 국제",
+              "source": "재경일보"
             }
           ],
-          "span": "11.26",
+          "span": "12.03",
           "days": 1,
           "hasPress": false,
           "sourceCount": 2,
           "articleCount": 2,
           "articles": [
             {
-              "title": "‘농장 돈다발 게이트’ 남아공 대통령, 탄핵 직전 몇시간 만에 혐의 벗어",
-              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9wWkxWdWtRS1NCS3Vrc05GdWxNSmRoakJ1SmF0ZThyRlEzOU5nLVM1ZWRkMVRWVnp0ZjI0T3NKMlR6dFZqblRfMWtvZ1FlOXI0YVE?oc=5",
-              "source": "매일경제",
-              "publishedAt": "2026-11-26T01:49:31.000Z",
+              "title": "UAE “휴전·민간정부 이견”…수단 쿼드서 즉각 탈퇴",
+              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1FaTIwRnQ1Ym9mUno5UWkyNmNsdTk3SlRoNzFwN3piMURWUlB5ZTFUTlBmWk9acE5fbGN0OWhaeTFxM2hWdE0zWkVMOXRfM0thbFJR?oc=5",
+              "source": "شبكة تواصل الإخبارية",
+              "publishedAt": "2026-12-02T19:48:00.000Z",
               "kind": "news"
             },
             {
-              "title": "'농장 돈다발 게이트' 남아공 대통령, 탄핵 위기 일단 벗어나",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Mdk9IT0ZYRkgxMUFFZThHcjFxM25vS2FzQTI0QkxZMk5MREs0UHNwb2FoQm94SThZYl95VHFSSUtFZzlqSWhLX0JpYXR1S21wN0lqbzg5UDlVRjDSAWBBVV95cUxOZFlEUXJid3dVQnlyOWoyTThLZHRKWUF4MVBvcERydnpSNnR6cl9STmRfRHVtaW84Qk9zT2hjXzRJMmt1bktvZU1JcC02OUx3UUwycGFuLTU1X3cxTk11SlA?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-11-25T16:09:06.000Z",
+              "title": "UAE “휴전·민간정부 이견”…수단 쿼드서 즉각 탈퇴 : 국제",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA4YTVVUnN6YjhmZ25TYWFCclQtaEVWLVNaQm1MRVRQRGpSRzdaaHBFV0d3eDhmRWllekJReXZDc2JGMGtwRTJZNE5VYw?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-12-02T19:30:00.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "트럼프 \"이스라엘, 새 정부 구성전까지 이란 공격안돼\"(종합)",
+          "title": "남아공 케이프타운 ‘평화의 소녀상’ 제막식 취소돼",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "남아공 첫 평화의 소녀상, 제막식 직전 설치 무산 : 국제",
+              "source": "재경일보"
+            }
+          ],
+          "span": "12.02",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "남아공 케이프타운 ‘평화의 소녀상’ 제막식 취소돼",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1BWlFiajhLTS1CTzhxaFRSODBybDBZTUZOVG1Id3g5ZjUyQW1UQlFXMWlGMmx1cGF4THJCeXhBQmE4dENueHlaV29KV0ZWTmladVZ6azBnalJNaUtVc01maW55TGoxQUVwVjVHLWtB?oc=5",
+              "source": "월드코리안뉴스",
+              "publishedAt": "2026-12-02T07:43:38.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "남아공 첫 평화의 소녀상, 제막식 직전 설치 무산 : 국제",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9iZDFVbFR4bU9MMVZCQkt6RElxUjlpdTNqY1VUdUVlQndLNmZ2VEdKcG1wdF9KZFJvS2VZZjBic3dXZEw3SUJaNXppYw?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-12-02T02:41:44.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "\"아랍계 지원 소수정부 안돼\"…아이젠코트 연정 출범 '암초'",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
-          "span": "11.30",
+          "span": "12.03",
           "days": 1,
           "hasPress": false,
           "sourceCount": 1,
-          "articleCount": 2,
+          "articleCount": 1,
           "articles": [
             {
-              "title": "트럼프 \"이스라엘, 새 정부 구성전까지 이란 공격안돼\"(종합)",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBmY1hJQ3c1UThSUlFOWjFLYWtGUnFta1IwU1FCWkFpWTdhemVheDE3Ymx6WmpHd0x0YUZjZndvOVVIMHdfRkR4aEJOZUtRN3dWMEpHSXhxNUU1dTJ6a2xtclRncmV0WXZqS3htRjdLeEpLby05?oc=5",
+              "title": "\"아랍계 지원 소수정부 안돼\"…아이젠코트 연정 출범 '암초'",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBUeF8wbkVxLURyNXo4enNKSEhab2R4R3pPZzVtVldJalAzTGRGRFJsVUxMZk9ucVRLLXh4SzRMdC1DV29jTWFKcWIzeTVqSzVYZDEzUkl4VlB4bEdjT2hBSnNNSXp3dzdCU3A3clZ3aDBJUEJo?oc=5",
               "source": "연합뉴스 한민족센터",
-              "publishedAt": "2026-11-30T12:48:01.000Z",
+              "publishedAt": "2026-12-02T20:38:28.000Z",
               "kind": "news"
-            },
+            }
+          ]
+        },
+        {
+          "title": "고로 지키는 정부…英 국유화, 남아공도 38년 만에 추진",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "12.03",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 1,
+          "articles": [
             {
-              "title": "트럼프 \"이스라엘, 새 정부 구성전까지 이란 공격안돼\"",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9RNVlHWU5tZXhEbngyQkhNQjhIcGFnSkduTVBnY2pnbUJpM2dENzlDZjJtYU5lbjFYXzRKbVlCeVZyOHp1bUh4cUhOQnNRVU8zUTF4enN3UWZKSXhRczBQdWN6ZjlsR2tMWEVjcUptWE92NUdh?oc=5",
-              "source": "연합뉴스 한민족센터",
-              "publishedAt": "2026-11-30T12:15:24.000Z",
+              "title": "고로 지키는 정부…英 국유화, 남아공도 38년 만에 추진",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBMZUNJMW5jUVd1TDBneF9BQWNNTnUtZEFpc29XTGtKQy1HZkk3OHA5NkUtVVdKUXpxYVBBbVAzWnBuQ1kwTGt2a0JnUG9icFJEWDNIQXdlV2c1eHRzbWZxdHBMXzdIY3RFd05naVBRQ205c0M10gF0QVVfeXFMUExlQ0kxbmNRV3VMMGd4X0FBY01OdS1kQWlzb1dMa0pDLUdmSTc4cDk2RS1VV0pRenFhUEFtUDNacG5DWTBMa3ZrQmdQb2JwUkRYM0hBd2VXZzV4dHNtZnF0cExfN0hjdEV3TmdpUFFDbTlzQzU?oc=5",
+              "source": "스틸데일리",
+              "publishedAt": "2026-12-02T20:06:23.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "UAE, 수단 내전 중재 '쿼드' 전격 탈퇴…\"평화 해법 이견\"(종합)",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "12.03",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 1,
+          "articles": [
+            {
+              "title": "UAE, 수단 내전 중재 '쿼드' 전격 탈퇴…\"평화 해법 이견\"(종합)",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81LXIzR0lRdmkwNkhfLXAtZGJBa0ZSYTJ0UTNEVEdabnA0Zng5MlpLZEpaZkM2c3FkaW9udlV6Q0ZzV2RxalI4c3pYSjgzVGZoQnlEN2RwVG1rRmPSAWBBVV95cUxPeVAzUU1JUkFCU1lTbDgwNlZ3UVNVM0tXWTlKNGljNENMcFpRUXBZX0dNMjg3TmVBdHhfeF9VXzMwLS1oTWNfZFpZUDNMTlRSZG8ySm5kdUZnNVJ2ZjJHR3g?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-02T19:10:44.000Z",
               "kind": "news"
             }
           ]
