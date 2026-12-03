@@ -11,7 +11,7 @@
     "monthsAvailable": 6,
     "monthsTotal": 6
   },
-  "updatedAt": "2026-12-02T22:16:03.798Z",
+  "updatedAt": "2026-12-03T22:10:35.481Z",
   "trends": {
     "months": [
       "2026-07",
@@ -31,18 +31,7 @@
           12.9,
           6.6,
           9.5,
-          3.7
-        ]
-      },
-      {
-        "word": "하락",
-        "values": [
-          3.7,
-          10.4,
-          10.9,
-          8.6,
-          4,
-          2.5
+          6.3
         ]
       },
       {
@@ -53,18 +42,18 @@
           6.4,
           7.1,
           4.5,
-          13.5
+          21
         ]
       },
       {
-        "word": "인상",
+        "word": "하락",
         "values": [
-          5.9,
-          11.2,
-          0,
-          3.6,
-          6,
-          3.1
+          3.7,
+          10.4,
+          10.9,
+          8.6,
+          4,
+          4.6
         ]
       },
       {
@@ -75,7 +64,18 @@
           5.9,
           7.1,
           4,
-          0
+          2.5
+        ]
+      },
+      {
+        "word": "연속",
+        "values": [
+          2.2,
+          10.4,
+          3,
+          2,
+          0,
+          11.8
         ]
       },
       {
@@ -86,7 +86,7 @@
           9.9,
           3.6,
           8,
-          2.5
+          2.1
         ]
       },
       {
@@ -101,13 +101,13 @@
         ]
       },
       {
-        "word": "역대",
+        "word": "인상",
         "values": [
+          5.9,
+          11.2,
           0,
+          3.6,
           6,
-          10.9,
-          0,
-          7,
           0
         ]
       }
@@ -115,14 +115,10 @@
     "rising": [
       {
         "word": "상승",
-        "change": 301
+        "change": 469
       },
       {
-        "word": "소비자물가",
-        "change": null
-      },
-      {
-        "word": "근원물가",
+        "word": "탈환",
         "change": null
       },
       {
@@ -130,12 +126,16 @@
         "change": null
       },
       {
-        "word": "가공식품",
+        "word": "돌파",
+        "change": 217
+      },
+      {
+        "word": "최저",
         "change": null
       },
       {
-        "word": "증가",
-        "change": null
+        "word": "급등",
+        "change": 99
       }
     ],
     "falling": [
@@ -144,25 +144,25 @@
         "change": -80
       },
       {
-        "word": "연속",
-        "change": -71
+        "word": "인상",
+        "change": -65
+      },
+      {
+        "word": "한은",
+        "change": -84
       },
       {
         "word": "코스닥",
-        "change": -68
-      },
-      {
-        "word": "인상",
-        "change": -47
+        "change": -48
       }
     ]
   },
   "stats": {
-    "articles": 1167
+    "articles": 1242
   },
   "ai": false,
   "headline": "최근 6개월 경제: 「코스피, 4%대 급등…매수 사이드카 발동」",
-  "overview": "2026.07부터 2026.12까지 6개월치 경제 기사 1,167건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「코스피, 4%대 급등…매수 사이드카 발동」(4개월), 「한은, 기준금리 연 3%로 인상...2회 연속 인상」(2개월), 「8월 수출 983억달러로 역대 3위…반도체 사상 최대」(2개월)입니다. 기간 후반으로 갈수록 상승, 소비자물가, 근원물가, 증안펀드 언급은 늘고, 기준금리, 연속, 코스닥 언급은 줄었습니다.",
+  "overview": "2026.07부터 2026.12까지 6개월치 경제 기사 1,242건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「코스피, 4%대 급등…매수 사이드카 발동」(4개월), 「한은, 기준금리 연 3%로 인상...2회 연속 인상」(2개월), 「8월 수출 983억달러로 역대 3위…반도체 사상 최대」(2개월)입니다. 기간 후반으로 갈수록 상승, 탈환, 증안펀드, 돌파 언급은 늘고, 기준금리, 인상, 한은 언급은 줄었습니다.",
   "keyPoints": [],
   "issues": [
     {
@@ -312,6 +312,51 @@
       "whyItMatters": ""
     },
     {
+      "title": "원·달러 환율, 2년 2개월 만에 최저…1321.3원 마감",
+      "span": "2026.10~2026.12",
+      "monthCount": 2,
+      "articleCount": 14,
+      "summary": "",
+      "headlines": [
+        {
+          "title": "원·달러 환율, 2년 2개월 만에 최저…1321.3원 마감",
+          "source": "2026.12"
+        },
+        {
+          "title": "원/달러 환율 1,310원대 근접…명목실효환율 2년만에 최고",
+          "source": "2026.10"
+        },
+        {
+          "title": "원·달러 환율, 1.3원 내린 1329원",
+          "source": "2026.10"
+        }
+      ],
+      "articles": [
+        {
+          "title": "원·달러 환율, 2년 2개월 만에 최저…1321.3원 마감",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5CenIzcTZ6R2gzQW1uck91NjZwem1UM0hFXzBBV1BOUXdXbjB5YmNidTB1SW9nRGI3My14d3A0MjRGVGVpd3pwdUI2a3lZV19ISXRFdy1CdHY3dEtidW5ZU2MxV1RjMjk4eHA2Z0NOMG8xZw?oc=5",
+          "source": "인더스트리뉴스",
+          "publishedAt": "2026-12-03T07:52:46.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "’1,310원대 근접’ 원·달러 환율…명목실효환율 2년 만에 최고",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE93M1h6SUhDYnRsN0dpNFRkQU5hOEI1Zzc2MXVwbnlWQkdpS0dPTTJiQTlBU3pJQXRXWGlqQjFVMk1tM2RJR0NWc2U1S1VtZVJhalBKMUlZSEJoR2pkOUg4eDdkS2JMdHM?oc=5",
+          "source": "연합뉴스TV",
+          "publishedAt": "2026-10-26T07:00:00.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "원·달러 환율, 1.3원 내린 1329원",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONW5OWjhmVnhubTJyZ2VYY0Z2MjNyM2dZSlFCSmRqZUV0dTVXSHp1cnFCTXNaUktPck9aNW45ZFlRaklzNndqR3hJb2lpdU5PTlZpZ3ZLbEFJYndwZXlaQU93bmxCLWdFNGdUaVZneTRyWWd3eVp0S2tINlM4UnpkWHZpV3ljQdIBmgFBVV95cUxOLUdzM0cwYmpYbExqN29xY093UF83NEt2V3k4T0E3dk9xSnB3WHMwREpId0dIQzJKd1dycVNKX2I5NTBDS1lwS0h2V0ZnRFFEdmFCSDVjWGVqV0pKT090OTZaQ3U4d19JMGdydFBISEcxTUswUTlLRmNZSm5DSHpKajRiUVlnWWV5NVZEWVRlRkVlUlgtUmtwbU5B?oc=5",
+          "source": "Chosunbiz",
+          "publishedAt": "2026-10-20T07:00:00.000Z",
+          "kind": "news"
+        }
+      ],
+      "whyItMatters": ""
+    },
+    {
       "title": "8월 수출도 900억달러 돌파…1조 고지 보인다",
       "span": "2026.07~2026.09",
       "monthCount": 2,
@@ -346,23 +391,56 @@
       "whyItMatters": ""
     },
     {
-      "title": "11월 소비자물가 2.7%↑…‘근원물가’ 높아",
+      "title": "코스피, 6거래일 연속 상승…5,500선 탈환",
       "span": "2026.12",
       "monthCount": 1,
-      "articleCount": 14,
+      "articleCount": 33,
       "summary": "",
       "headlines": [
         {
-          "title": "11월 소비자물가 2.7%↑…‘근원물가’ 높아",
+          "title": "코스피, 6거래일 연속 상승…5,500선 탈환",
+          "source": "2026.12"
+        },
+        {
+          "title": "코스피, 5거래일 연속 상승…2%대 강세로 5,400선 회복(종합)",
+          "source": "2026.12"
+        },
+        {
+          "title": "외인·기관 쌍끌이에 코스피 3% 급등…5500선 탈환",
+          "source": "2026.12"
+        },
+        {
+          "title": "코스피, 3% 급등해 5500선 돌파…'20만 전자·130만 닉스'",
           "source": "2026.12"
         }
       ],
       "articles": [
         {
-          "title": "11월 소비자물가 2.7%↑…‘근원물가’ 높아",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9wdHd5b2lMQXN5V1kwbDhfTFU3c2w5TUhubHBDdkNoUTRhOUVVNVRRWHBGSkpWMGw4ZFFQSFZzTTQ2Z0lWNzhYeEprTEt4NFdyS3RUc00yaV9DSjloYXRDcVI3NU5fUQ?oc=5",
-          "source": "KBS 뉴스",
-          "publishedAt": "2026-12-02T09:16:00.000Z",
+          "title": "코스피, 6거래일 연속 올라 5,500선 탈환",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBsREpIalU3MnJBWTAweXVmSkQ5aElCSm0tVDY1ZzVia3daQjVWR1hKczlDTmU5djk5blpVOHQ1SXlKa01ycTFsbURDcWJ0bTNLMkxCVUhQczJVXzFuUU9ycW5Sdnlqa3M?oc=5",
+          "source": "연합뉴스TV",
+          "publishedAt": "2026-12-03T14:07:00.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "코스피, 외인·기관 동반 매수에 6거래일 연속↑…5510선 마감",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43OUxmd2dBR1dMZzVJRlE1d2tfX3IxbVZ0U1BjUEJlRjFRaTNIVU0wMi1BUmlaSS1zVnZpU3BjWTVMUjNzV2R0WWwyaUM0Ql9KVEd3ZXFFXy0zVTR0cjJXN9IBeEFVX3lxTE9FQ1F5bVIyZGtHMkMxT0I5T3FBV0lGajVITVJqZm9MaUUtTGVnMlZpdHhETU85aGMzMi1pQzJ3TGVBbkY1X0d2alh4U1hrb1ZuQ1pPYUdBRVRGNWFGSlIwUFdONGdGU0JUamltNlV2RGUyY3lNODQ2MA?oc=5",
+          "source": "뉴시스",
+          "publishedAt": "2026-12-03T06:53:51.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "코스피 5500선 탈환···외국인·기관 쌍끌이 6연승",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0zYWF1eXRBdHd3U0xvaHNsYXF3aHROZ0NUX19JZXlMUWduRllhSDgwakQxenBGaEc4OFY5Y2RUY3BBcmNxUlN0M0llU0l3WHZHM0xYMWtOSC1zeUlwTkM5a1MxS0YzNUtMRGJUbGlfNUNBdw?oc=5",
+          "source": "시사저널e",
+          "publishedAt": "2026-12-03T07:53:01.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "코스피, 한달만에 5500…20만전자·130만닉스 복귀",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBpYWdHWERwZndsb3JFT0pJVFdoYnlWRk1ROVZvb04wOGQ4d3NwczYxTmRoeUNISXpQZ0tKWV9JZU9VdUFtV0Z6cXZ1RkxuMWJ4YzVNbFN4amZIZw?oc=5",
+          "source": "한국경제",
+          "publishedAt": "2026-12-03T07:02:00.000Z",
           "kind": "news"
         }
       ],
@@ -401,29 +479,6 @@
         }
       ],
       "whyItMatters": ""
-    },
-    {
-      "title": "원/달러 환율 1,310원대 근접…명목실효환율 2년만에 최고",
-      "span": "2026.10",
-      "monthCount": 1,
-      "articleCount": 6,
-      "summary": "",
-      "headlines": [
-        {
-          "title": "원/달러 환율 1,310원대 근접…명목실효환율 2년만에 최고",
-          "source": "2026.10"
-        }
-      ],
-      "articles": [
-        {
-          "title": "’1,310원대 근접’ 원·달러 환율…명목실효환율 2년 만에 최고",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE93M1h6SUhDYnRsN0dpNFRkQU5hOEI1Zzc2MXVwbnlWQkdpS0dPTTJiQTlBU3pJQXRXWGlqQjFVMk1tM2RJR0NWc2U1S1VtZVJhalBKMUlZSEJoR2pkOUg4eDdkS2JMdHM?oc=5",
-          "source": "연합뉴스TV",
-          "publishedAt": "2026-10-26T07:00:00.000Z",
-          "kind": "news"
-        }
-      ],
-      "whyItMatters": ""
     }
   ],
   "timeline": [
@@ -449,7 +504,7 @@
     },
     {
       "date": "2026.12",
-      "event": "11월 소비자물가 2.7%↑…‘근원물가’ 높아"
+      "event": "코스피, 6거래일 연속 상승…5,500선 탈환"
     }
   ],
   "outlook": ""

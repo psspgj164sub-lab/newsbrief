@@ -11,7 +11,7 @@
     "monthsAvailable": 6,
     "monthsTotal": 6
   },
-  "updatedAt": "2026-12-02T22:16:03.783Z",
+  "updatedAt": "2026-12-03T22:10:35.468Z",
   "trends": {
     "months": [
       "2026-07",
@@ -31,7 +31,7 @@
           7.4,
           9.2,
           6,
-          4.8
+          5.3
         ]
       },
       {
@@ -42,7 +42,7 @@
           0,
           0,
           22.6,
-          3.4
+          3.5
         ]
       },
       {
@@ -57,17 +57,6 @@
         ]
       },
       {
-        "word": "교섭",
-        "values": [
-          2.8,
-          3.2,
-          4.9,
-          3.7,
-          3.2,
-          4.5
-        ]
-      },
-      {
         "word": "총파업",
         "values": [
           0,
@@ -79,14 +68,14 @@
         ]
       },
       {
-        "word": "포스코",
+        "word": "교섭",
         "values": [
-          3.8,
-          4.2,
-          2.5,
-          0,
-          0,
-          8.6
+          2.8,
+          3.2,
+          4.9,
+          3.7,
+          3.2,
+          3.2
         ]
       },
       {
@@ -97,7 +86,7 @@
           0,
           0,
           16.1,
-          2.7
+          2.5
         ]
       },
       {
@@ -108,6 +97,17 @@
           0,
           0,
           16.6,
+          0
+        ]
+      },
+      {
+        "word": "대통령",
+        "values": [
+          2.4,
+          0,
+          0,
+          12.9,
+          0,
           0
         ]
       }
@@ -158,11 +158,11 @@
     ]
   },
   "stats": {
-    "articles": 1364
+    "articles": 1355
   },
   "ai": false,
   "headline": "최근 6개월 노동: 「2027년 최저임금 1만700원 확정」",
-  "overview": "2026.07부터 2026.12까지 6개월치 노동 기사 1,364건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「2027년 최저임금 1만700원 확정」(2개월), 「철도노조 준법투쟁…KTX 일부 열차 지연」(2개월), 「1년간 3명 이상 산재 사망 기업에 영업이익 5% 과징금」(2개월)입니다. 기간 후반으로 갈수록 철도노조, 준법투쟁, 총파업, 학교 언급은 늘고, 현대차, 사망, 기업 언급은 줄었습니다.",
+  "overview": "2026.07부터 2026.12까지 6개월치 노동 기사 1,355건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「2027년 최저임금 1만700원 확정」(2개월), 「철도노조 준법투쟁…KTX 일부 열차 지연」(2개월), 「1년간 3명 이상 산재 사망 기업에 영업이익 5% 과징금」(2개월)입니다. 기간 후반으로 갈수록 철도노조, 준법투쟁, 총파업, 학교 언급은 늘고, 현대차, 사망, 기업 언급은 줄었습니다.",
   "keyPoints": [],
   "issues": [
     {
@@ -225,11 +225,11 @@
       "title": "철도노조 준법투쟁…KTX 일부 열차 지연",
       "span": "2026.11~2026.12",
       "monthCount": 2,
-      "articleCount": 32,
+      "articleCount": 30,
       "summary": "",
       "headlines": [
         {
-          "title": "철도노조 준법투쟁 엿새째…광역전철 272대 20분 이상 지연",
+          "title": "철도노조 '준법투쟁' 8일 차…광역전철 238대 20분 이상 지연",
           "source": "2026.12"
         },
         {
@@ -247,10 +247,10 @@
       ],
       "articles": [
         {
-          "title": "철도노조 준법투쟁에 열차 지연 지속…광역전철 246대 차질",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCei1GNDV4VU1qd09xTlh3bmI2ZHN0QVRqdDVLMEhxQ1ZrYVhwUnI3SHlUSFpWaWtMUzZidk9kdW5NblFkSlpBTUhjMW5keTBzc1NMZFFOckxPNHc?oc=5",
-          "source": "뉴스1",
-          "publishedAt": "2026-12-02T10:38:55.000Z",
+          "title": "철도노조 준법투쟁 여드레째…수도권 광역전철 238대 지연",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5na1VwRDBLU002NlcxcGg1b2pCWnFmZ18yei1VX19nZFAyeGk0ZzVoRW8zWE5PTlpjNV9FS1FRc0t5Vmhxby12bXAwTVhlRm1BcDZNWFNKMDJzSzg?oc=5",
+          "source": "경기일보",
+          "publishedAt": "2026-12-03T11:03:52.000Z",
           "kind": "news"
         },
         {
@@ -414,23 +414,45 @@
       "whyItMatters": ""
     },
     {
-      "title": "포스코 노사 5개월 만에 단체교섭 마무리, 기본임금 2.6% 인상",
-      "span": "2026.12",
+      "title": "경기 버스노사 오늘 최종 조정회의…결렬 시 내일 첫차부터 파업",
+      "span": "2026.10",
       "monthCount": 1,
-      "articleCount": 13,
+      "articleCount": 8,
       "summary": "",
       "headlines": [
         {
-          "title": "포스코 노사 5개월 만에 단체교섭 마무리, 기본임금 2.6% 인상",
-          "source": "2026.12"
+          "title": "경기 버스노사 오늘 최종 조정회의…결렬 시 내일 첫차부터 파업",
+          "source": "2026.10"
+        },
+        {
+          "title": "부산교통공사 노사 단체교섭 결렬…내일 첫차부터 파업",
+          "source": "2026.10"
+        },
+        {
+          "title": "경기 버스 노사 임단협 극적 타결…첫차부터 정상 운행",
+          "source": "2026.10"
         }
       ],
       "articles": [
         {
-          "title": "포스코 노사, 5개월 교섭 마무리…기본임금 2.6% 인상 합의",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcURMVTFsYnpZV28tcE9yNWNFUXFvRWJZcHFVQlkya3BuZmxLeGlVanBzeFh1NUpPVHBrRGZxVTdhT3lPeC1WeG9wU3VtcUFSblBkcDJMVGFOOVdPQTk2cHlIb2pidjhwRU8wRE53enZRMjBBdjkxQTYzVmpEVDFkSE8wdFA?oc=5",
-          "source": "글로벌이코노믹",
-          "publishedAt": "2026-12-02T21:26:37.000Z",
+          "title": "경기 버스노사 오늘 최종 조정회의…결렬 시 내일 첫차부터 파업",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tVmQ1dmVCNTVVVGVSOWtJLVJCN1psYkN2LTlRSU9kRnp1bzZqNzdadjhjcl9JR0dxaEh1MWsxNXl2RzV5S0xIVDlwdUlGVlh5Z3JCeWU4OHRnZjjSAWBBVV95cUxPNFZTaDlkXzVNNmtkdGl3OXNCOGkyeDdtTVN4WDFrcWpJazJSVG9adUpad3Excmh6bkZhRURIOVVQc0VuSmk2bWhmUkVmUU5MSlVOUk12X0RmaFBqYkdjb2k?oc=5",
+          "source": "연합뉴스",
+          "publishedAt": "2026-10-29T07:00:00.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "부산교통공사 노사 단체교섭 결렬…노조 파업 선언",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBFbVlid200dEp0akR4UFlEVHFwRjR3ZVZMUnJGZmEtS0N2TVRpUU83cFJhOVNTdWVTdzYtSUlNREoyMXMtd2Y1eWdZcVZPTzNtZ19rWGFBa1dxR3BFLWlpMWxhVFdyZE0?oc=5",
+          "source": "연합뉴스TV",
+          "publishedAt": "2026-10-22T07:00:00.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "경기 버스 노사 임단협 극적 타결…첫차부터 정상 운행",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1pQ05OQ1cxc3hiMEM5YkJCNjU2YUcxLW50TDdURmd1YWE0ZHBwLUVRT19BT3ZqRllaRlhmcVpqY0xzUG85MTN5NE5oelRrUWRDaFJvVEZSYmo3ZWNvVzg0SmlLdjZSZw?oc=5",
+          "source": "KBS 뉴스",
+          "publishedAt": "2026-10-30T07:00:00.000Z",
           "kind": "news"
         }
       ],
@@ -460,7 +482,7 @@
     },
     {
       "date": "2026.12",
-      "event": "포스코 노사 5개월 만에 단체교섭 마무리, 기본임금 2.6% 인상"
+      "event": "조민훈 안성시의원 대표발의 '안성시 중대재해 예방 및 관리에 관한 조례안' 가결"
     }
   ],
   "outlook": ""
