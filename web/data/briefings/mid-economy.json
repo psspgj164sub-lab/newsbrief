@@ -11,7 +11,7 @@
     "monthsAvailable": 6,
     "monthsTotal": 6
   },
-  "updatedAt": "2026-12-03T22:10:35.481Z",
+  "updatedAt": "2026-12-04T21:14:09.855Z",
   "trends": {
     "months": [
       "2026-07",
@@ -31,18 +31,7 @@
           12.9,
           6.6,
           9.5,
-          6.3
-        ]
-      },
-      {
-        "word": "상승",
-        "values": [
-          0,
-          4.5,
-          6.4,
-          7.1,
-          4.5,
-          21
+          11.3
         ]
       },
       {
@@ -53,40 +42,7 @@
           10.9,
           8.6,
           4,
-          4.6
-        ]
-      },
-      {
-        "word": "코스닥",
-        "values": [
-          6.6,
-          6,
-          5.9,
-          7.1,
-          4,
-          2.5
-        ]
-      },
-      {
-        "word": "연속",
-        "values": [
-          2.2,
-          10.4,
-          3,
-          2,
-          0,
-          11.8
-        ]
-      },
-      {
-        "word": "최대",
-        "values": [
-          2.2,
-          3.4,
-          9.9,
-          3.6,
-          8,
-          2.1
+          5.5
         ]
       },
       {
@@ -97,45 +53,89 @@
           0,
           11.2,
           6,
-          0
+          8.9
         ]
       },
       {
-        "word": "인상",
+        "word": "코스닥",
         "values": [
-          5.9,
-          11.2,
-          0,
-          3.6,
+          6.6,
           6,
-          0
+          5.9,
+          7.1,
+          4,
+          6.5
+        ]
+      },
+      {
+        "word": "상승",
+        "values": [
+          0,
+          4.5,
+          6.4,
+          7.1,
+          4.5,
+          6.8
+        ]
+      },
+      {
+        "word": "최대",
+        "values": [
+          2.2,
+          3.4,
+          9.9,
+          3.6,
+          8,
+          1.7
+        ]
+      },
+      {
+        "word": "AI",
+        "values": [
+          3.7,
+          3.4,
+          4.5,
+          8.6,
+          3.5,
+          3.8
+        ]
+      },
+      {
+        "word": "마감",
+        "values": [
+          4.4,
+          4.9,
+          4,
+          5.1,
+          3,
+          5.5
         ]
       }
     ],
     "rising": [
       {
-        "word": "상승",
-        "change": 469
+        "word": "수상",
+        "change": null
       },
       {
-        "word": "탈환",
-        "change": null
+        "word": "달러",
+        "change": 75
+      },
+      {
+        "word": "상승",
+        "change": 152
       },
       {
         "word": "증안펀드",
         "change": null
       },
       {
-        "word": "돌파",
-        "change": 217
-      },
-      {
-        "word": "최저",
+        "word": "최고",
         "change": null
       },
       {
-        "word": "급등",
-        "change": 99
+        "word": "돌파",
+        "change": 207
       }
     ],
     "falling": [
@@ -152,26 +152,30 @@
         "change": -84
       },
       {
-        "word": "코스닥",
-        "change": -48
+        "word": "연속",
+        "change": -73
       }
     ]
   },
   "stats": {
-    "articles": 1242
+    "articles": 1297
   },
   "ai": false,
   "headline": "최근 6개월 경제: 「코스피, 4%대 급등…매수 사이드카 발동」",
-  "overview": "2026.07부터 2026.12까지 6개월치 경제 기사 1,242건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「코스피, 4%대 급등…매수 사이드카 발동」(4개월), 「한은, 기준금리 연 3%로 인상...2회 연속 인상」(2개월), 「8월 수출 983억달러로 역대 3위…반도체 사상 최대」(2개월)입니다. 기간 후반으로 갈수록 상승, 탈환, 증안펀드, 돌파 언급은 늘고, 기준금리, 인상, 한은 언급은 줄었습니다.",
+  "overview": "2026.07부터 2026.12까지 6개월치 경제 기사 1,297건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「코스피, 4%대 급등…매수 사이드카 발동」(5개월), 「한은, 기준금리 연 3%로 인상...2회 연속 인상」(2개월), 「8월 수출 983억달러로 역대 3위…반도체 사상 최대」(2개월)입니다. 기간 후반으로 갈수록 수상, 달러, 상승, 증안펀드 언급은 늘고, 기준금리, 인상, 한은 언급은 줄었습니다.",
   "keyPoints": [],
   "issues": [
     {
       "title": "코스피, 4%대 급등…매수 사이드카 발동",
-      "span": "2026.07~2026.11",
-      "monthCount": 4,
-      "articleCount": 14,
+      "span": "2026.07~2026.12",
+      "monthCount": 5,
+      "articleCount": 18,
       "summary": "",
       "headlines": [
+        {
+          "title": "코스피·코스닥 급락…매도 사이드카 잇따라 발동",
+          "source": "2026.12"
+        },
         {
           "title": "코스피, 4%대 급등…매수 사이드카 발동",
           "source": "2026.11"
@@ -183,13 +187,16 @@
         {
           "title": "코스피, 6,300선 회복…코스닥 매수 사이드카",
           "source": "2026.08"
-        },
-        {
-          "title": "코스피 급등에 매수 사이드카 발동",
-          "source": "2026.07"
         }
       ],
       "articles": [
+        {
+          "title": "코스피·코스닥 급락…매도 사이드카 잇따라 발동",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9KeDA5SDFIN3ZyQzBlU2dBaXBqbl9tUkRHZXZsekJob2U1UlpIejRlTGRXRDI5N3Bib05JRjlTMTF4V2xvWmhEdF80TXcwVm93Z2tBelA2NFFleVh4aE4zVEg5c3RuQXlEa19J?oc=5",
+          "source": "BBS 불교방송",
+          "publishedAt": "2026-12-04T06:37:03.000Z",
+          "kind": "news"
+        },
         {
           "title": "코스피, 4%대 급등세…한때 매수 사이드카 발동",
           "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBoQ1VsYmJoOXpGZDRPclczdkZHNEw2S1N2UE1Xc3Fhd0w2T2hvLWFJdG4tdnFPem8tS19yc3YtUXdKUy16SGxFWnlqb095Sk13Q0F6V0M1cDVpR2FMTXFsT1ZMOGREQQ?oc=5",
@@ -312,31 +319,27 @@
       "whyItMatters": ""
     },
     {
-      "title": "원·달러 환율, 2년 2개월 만에 최저…1321.3원 마감",
+      "title": "원/달러 환율 1,310원대 근접…명목실효환율 2년만에 최고",
       "span": "2026.10~2026.12",
       "monthCount": 2,
-      "articleCount": 14,
+      "articleCount": 10,
       "summary": "",
       "headlines": [
         {
-          "title": "원·달러 환율, 2년 2개월 만에 최저…1321.3원 마감",
+          "title": "원/달러 환율 장중 1,318원대‥2년 2개월 만에 최저",
           "source": "2026.12"
         },
         {
           "title": "원/달러 환율 1,310원대 근접…명목실효환율 2년만에 최고",
           "source": "2026.10"
-        },
-        {
-          "title": "원·달러 환율, 1.3원 내린 1329원",
-          "source": "2026.10"
         }
       ],
       "articles": [
         {
-          "title": "원·달러 환율, 2년 2개월 만에 최저…1321.3원 마감",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5CenIzcTZ6R2gzQW1uck91NjZwem1UM0hFXzBBV1BOUXdXbjB5YmNidTB1SW9nRGI3My14d3A0MjRGVGVpd3pwdUI2a3lZV19ISXRFdy1CdHY3dEtidW5ZU2MxV1RjMjk4eHA2Z0NOMG8xZw?oc=5",
-          "source": "인더스트리뉴스",
-          "publishedAt": "2026-12-03T07:52:46.000Z",
+          "title": "원/달러 환율, 장중 한때 1,314원까지 떨어져…2년2개월만 최저",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE02V1FfeUplRGFFOGtyZExaVkN2S3oyb043NUxMZVJDdlRQcGtkUE5xNW1wYl9KZGNRNldyMlZlLUVyb1dQUWZ4ZjZvN18xQjRDMVE?oc=5",
+          "source": "매일경제 마켓",
+          "publishedAt": "2026-12-04T07:08:35.000Z",
           "kind": "news"
         },
         {
@@ -344,13 +347,6 @@
           "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE93M1h6SUhDYnRsN0dpNFRkQU5hOEI1Zzc2MXVwbnlWQkdpS0dPTTJiQTlBU3pJQXRXWGlqQjFVMk1tM2RJR0NWc2U1S1VtZVJhalBKMUlZSEJoR2pkOUg4eDdkS2JMdHM?oc=5",
           "source": "연합뉴스TV",
           "publishedAt": "2026-10-26T07:00:00.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "원·달러 환율, 1.3원 내린 1329원",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONW5OWjhmVnhubTJyZ2VYY0Z2MjNyM2dZSlFCSmRqZUV0dTVXSHp1cnFCTXNaUktPck9aNW45ZFlRaklzNndqR3hJb2lpdU5PTlZpZ3ZLbEFJYndwZXlaQU93bmxCLWdFNGdUaVZneTRyWWd3eVp0S2tINlM4UnpkWHZpV3ljQdIBmgFBVV95cUxOLUdzM0cwYmpYbExqN29xY093UF83NEt2V3k4T0E3dk9xSnB3WHMwREpId0dIQzJKd1dycVNKX2I5NTBDS1lwS0h2V0ZnRFFEdmFCSDVjWGVqV0pKT090OTZaQ3U4d19JMGdydFBISEcxTUswUTlLRmNZSm5DSHpKajRiUVlnWWV5NVZEWVRlRkVlUlgtUmtwbU5B?oc=5",
-          "source": "Chosunbiz",
-          "publishedAt": "2026-10-20T07:00:00.000Z",
           "kind": "news"
         }
       ],
@@ -391,90 +387,46 @@
       "whyItMatters": ""
     },
     {
-      "title": "코스피, 6거래일 연속 상승…5,500선 탈환",
+      "title": "현대무벡스, '7000만불 수출의 탑' 수상...美·유럽 수출 다변화",
       "span": "2026.12",
       "monthCount": 1,
-      "articleCount": 33,
+      "articleCount": 20,
       "summary": "",
       "headlines": [
         {
-          "title": "코스피, 6거래일 연속 상승…5,500선 탈환",
-          "source": "2026.12"
-        },
-        {
-          "title": "코스피, 5거래일 연속 상승…2%대 강세로 5,400선 회복(종합)",
-          "source": "2026.12"
-        },
-        {
-          "title": "외인·기관 쌍끌이에 코스피 3% 급등…5500선 탈환",
-          "source": "2026.12"
-        },
-        {
-          "title": "코스피, 3% 급등해 5500선 돌파…'20만 전자·130만 닉스'",
+          "title": "현대무벡스, '7000만불 수출의 탑' 수상...美·유럽 수출 다변화",
           "source": "2026.12"
         }
       ],
       "articles": [
         {
-          "title": "코스피, 6거래일 연속 올라 5,500선 탈환",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBsREpIalU3MnJBWTAweXVmSkQ5aElCSm0tVDY1ZzVia3daQjVWR1hKczlDTmU5djk5blpVOHQ1SXlKa01ycTFsbURDcWJ0bTNLMkxCVUhQczJVXzFuUU9ycW5Sdnlqa3M?oc=5",
-          "source": "연합뉴스TV",
-          "publishedAt": "2026-12-03T14:07:00.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "코스피, 외인·기관 동반 매수에 6거래일 연속↑…5510선 마감",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43OUxmd2dBR1dMZzVJRlE1d2tfX3IxbVZ0U1BjUEJlRjFRaTNIVU0wMi1BUmlaSS1zVnZpU3BjWTVMUjNzV2R0WWwyaUM0Ql9KVEd3ZXFFXy0zVTR0cjJXN9IBeEFVX3lxTE9FQ1F5bVIyZGtHMkMxT0I5T3FBV0lGajVITVJqZm9MaUUtTGVnMlZpdHhETU85aGMzMi1pQzJ3TGVBbkY1X0d2alh4U1hrb1ZuQ1pPYUdBRVRGNWFGSlIwUFdONGdGU0JUamltNlV2RGUyY3lNODQ2MA?oc=5",
-          "source": "뉴시스",
-          "publishedAt": "2026-12-03T06:53:51.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "코스피 5500선 탈환···외국인·기관 쌍끌이 6연승",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0zYWF1eXRBdHd3U0xvaHNsYXF3aHROZ0NUX19JZXlMUWduRllhSDgwakQxenBGaEc4OFY5Y2RUY3BBcmNxUlN0M0llU0l3WHZHM0xYMWtOSC1zeUlwTkM5a1MxS0YzNUtMRGJUbGlfNUNBdw?oc=5",
-          "source": "시사저널e",
-          "publishedAt": "2026-12-03T07:53:01.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "코스피, 한달만에 5500…20만전자·130만닉스 복귀",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBpYWdHWERwZndsb3JFT0pJVFdoYnlWRk1ROVZvb04wOGQ4d3NwczYxTmRoeUNISXpQZ0tKWV9JZU9VdUFtV0Z6cXZ1RkxuMWJ4YzVNbFN4amZIZw?oc=5",
-          "source": "한국경제",
-          "publishedAt": "2026-12-03T07:02:00.000Z",
+          "title": "북미·유럽 개척 현대무벡스 ‘7000만불 수출의 탑’ 수상",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE95QlgtTFdCTGE1ZkxCYWRwQnpQVnctb1ZPUGxCc011YVpZWGhDU1pQUFlPN2tNWThqa2F1NEFfR3N4dW04LTNDdjlsUFc0alhsNFFqVnFnMmFLNVJhTGQwNmluSDNBZUt5Si1abEV1TXF4eTQ50gF0QVVfeXFMT3lCWC1MV0JMYTVmTEJhZHBCelBWdy1vVk9QbEJzTXVhWllYaENTWlBQWU83a01ZOGprYXU0QV9Hc3h1bTgtM0N2OWxQVzRqWGw0UWpWcWcyYUs1UmFMZDA2aW5IM0FlS3lKLVpsRXVNcXh5NDk?oc=5",
+          "source": "이뉴스투데이",
+          "publishedAt": "2026-12-04T09:39:59.000Z",
           "kind": "news"
         }
       ],
       "whyItMatters": ""
     },
     {
-      "title": "코스피, 증안펀드 기대감에 6.2% 급등…'5천피' 탈환(종합)",
-      "span": "2026.11",
+      "title": "삼양식품, 식품업계 첫 '10억불 수출의 탑' 수상",
+      "span": "2026.12",
       "monthCount": 1,
-      "articleCount": 9,
+      "articleCount": 19,
       "summary": "",
       "headlines": [
         {
-          "title": "코스피, 증안펀드 기대감에 6.2% 급등…'5천피' 탈환(종합)",
-          "source": "2026.11"
-        },
-        {
-          "title": "코스피, 2%대 상승‥'5천피' 탈환",
-          "source": "2026.11"
+          "title": "삼양식품, 식품업계 첫 '10억불 수출의 탑' 수상",
+          "source": "2026.12"
         }
       ],
       "articles": [
         {
-          "title": "코스피 6% 급등 5천 탈환‥증안펀드 기대감",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBVWkJScVBaSjFhVUpjUVN5VVl6TktYcVprbmZ1dDNMNTBRRTM0ZC1CTHhhblNuU254dDVJZnQ0ZHBJMk5fUlNaQjI2UkxhZWhRaThnMGtubE1nV1hDUzdaNk9ucWtOVVRCejNKWllFdDFPMURiSFFvNNIBeEFVX3lxTFA2WmZzczRNaEZMMzV6ZHFaVjFkb3RkazhoaWpvLW1qOFV3aURYbjc4cXJpNFN3YXhvWWs3Z0hGLU8zLVdaZ1h6TWtjVVBLZDlPR1QzQkZFRnBmNjhldElBNWtEOW44ZXVyM3NjOW52UkJXeGVqOC1pWA?oc=5",
-          "source": "MBC 뉴스",
-          "publishedAt": "2026-11-30T15:18:05.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "코스피, 장중 '5천피' 탈환",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CYXUxVGl1MThFaGFIdEx3N1ZPWnlJMy11RzNSMnJPWlM2R0d6TTJOSERGRjExMTVja2ZETjY5MHVDekJ4cnAyaHppcDdfM05HNU9rcHdzd0d2N2VYaWkyd9IBYEFVX3lxTE1CYXUxVGl1MThFaGFIdEx3N1ZPWnlJMy11RzNSMnJPWlM2R0d6TTJOSERGRjExMTVja2ZETjY5MHVDekJ4cnAyaHppcDdfM05HNU9rcHdzd0d2N2VYaWkydw?oc=5",
-          "source": "연합뉴스",
-          "publishedAt": "2026-11-30T00:21:31.000Z",
+          "title": "삼양식품, 식품업계 첫 '10억불 수출의 탑' 수상",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1tbFZjUWpfODVqTzQtN0RNd2E4a3RaVjlHRFpuR0ViUnVvRHhyZ21ESkZUQXQ2QUFueUFRRS1DNXBLNlBQNFdCZzF0UDZUTkRxckpGU20zV1hFRGRJNzRmbzdfWUxqSkRRVFJnNVVjRdIBc0FVX3lxTE02NGhRRGllN3o5c01HU3ZHN25YNXJIYzZiZDQzZTd4QjF1VmNVazR6SmVqTjFaWGJIaDJ0VldzRkVQZm0zNVNxX3hPTFp4MU9rSUhvZGUwVjA5VUFoM29LcWFvUzVocFREUG9TaURBQU92U0U?oc=5",
+          "source": "뉴스웍스",
+          "publishedAt": "2026-12-04T14:35:29.000Z",
           "kind": "news"
         }
       ],
@@ -504,7 +456,7 @@
     },
     {
       "date": "2026.12",
-      "event": "코스피, 6거래일 연속 상승…5,500선 탈환"
+      "event": "현대무벡스, '7000만불 수출의 탑' 수상...美·유럽 수출 다변화"
     }
   ],
   "outlook": ""

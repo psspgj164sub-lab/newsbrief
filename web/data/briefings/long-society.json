@@ -11,7 +11,7 @@
     "monthsAvailable": 36,
     "monthsTotal": 36
   },
-  "updatedAt": "2026-12-03T22:10:35.585Z",
+  "updatedAt": "2026-12-04T21:14:09.914Z",
   "trends": {
     "months": [
       "2024-01",
@@ -91,7 +91,7 @@
           0,
           4.2,
           1.8,
-          5.4
+          3.5
         ]
       },
       {
@@ -132,7 +132,7 @@
           2.4,
           7.7,
           5.3,
-          1.2
+          2.8
         ]
       },
       {
@@ -173,7 +173,7 @@
           10.6,
           0,
           0,
-          1.7
+          2.1
         ]
       },
       {
@@ -255,7 +255,7 @@
           1.8,
           0,
           3,
-          2.5
+          1.4
         ]
       },
       {
@@ -300,47 +300,6 @@
         ]
       },
       {
-        "word": "원인",
-        "values": [
-          0,
-          0,
-          5.6,
-          0,
-          4.6,
-          1.6,
-          1.6,
-          0,
-          0,
-          0,
-          2.4,
-          5.6,
-          1.7,
-          0,
-          0,
-          1.5,
-          2.3,
-          2.6,
-          3.8,
-          0,
-          3.3,
-          1.5,
-          0,
-          0,
-          0,
-          0,
-          3,
-          0,
-          0,
-          1.9,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
         "word": "대응",
         "values": [
           0,
@@ -378,26 +337,67 @@
           0,
           1.8,
           1.8,
-          0
+          2.8
+        ]
+      },
+      {
+        "word": "인정",
+        "values": [
+          0,
+          2.3,
+          0,
+          0,
+          0,
+          5.4,
+          0,
+          0,
+          2,
+          1.7,
+          0,
+          0,
+          1.7,
+          0,
+          0,
+          2.1,
+          0,
+          0,
+          0,
+          3.1,
+          0,
+          2,
+          0,
+          4.2,
+          2.2,
+          0,
+          3.5,
+          0,
+          2.4,
+          0,
+          2.7,
+          0,
+          5.3,
+          0,
+          0,
+          2.5
         ]
       }
     ],
     "rising": [
       {
         "word": "배상",
-        "change": 275
+        "change": 280
       },
       {
         "word": "취소",
-        "change": 519
+        "change": 525
       },
       {
         "word": "판결문",
         "change": 323
       },
       {
-        "word": "AI",
-        "change": 51
+        "word": "인정",
+        "change": 61
       }
     ],
     "falling": [
@@ -411,22 +411,74 @@
       },
       {
         "word": "아파트",
-        "change": -47
-      },
-      {
-        "word": "대응",
-        "change": -35
+        "change": -52
       }
     ]
   },
   "stats": {
-    "articles": 5851
+    "articles": 5895
   },
   "ai": false,
-  "headline": "최근 3년 사회: 「트럼프 '10% 글로벌 관세'도 위법 판결」",
-  "overview": "2024.01부터 2026.12까지 36개월치 사회 기사 5,851건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「트럼프 '10% 글로벌 관세'도 위법 판결」(3개월), 「영등포소방서, 겨울철 난방기구 화재 예방수칙 홍보」(3개월), 「법원, 정유미 검사장 ’강등’ 인사처분 취소 판결」(2개월)입니다. 기간 후반으로 갈수록 배상, 취소, 판결문, AI 언급은 늘고, 원인, 저출산, 아파트 언급은 줄었습니다.",
+  "headline": "최근 3년 사회: 「함안소방서, 겨울철 화목보일러 화재 예방 안전수칙 준수 당부」",
+  "overview": "2024.01부터 2026.12까지 36개월치 사회 기사 5,895건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「함안소방서, 겨울철 화목보일러 화재 예방 안전수칙 준수 당부」(4개월), 「트럼프 '10% 글로벌 관세'도 위법 판결」(3개월), 「법원, 정유미 검사장 ’강등’ 인사처분 취소 판결」(2개월)입니다. 기간 후반으로 갈수록 배상, 취소, 판결문, 인정 언급은 늘고, 원인, 저출산, 아파트 언급은 줄었습니다.",
   "keyPoints": [],
   "issues": [
+    {
+      "title": "함안소방서, 겨울철 화목보일러 화재 예방 안전수칙 준수 당부",
+      "span": "2024.05~2026.12",
+      "monthCount": 4,
+      "articleCount": 13,
+      "summary": "",
+      "headlines": [
+        {
+          "title": "함안소방서, 겨울철 화목보일러 화재 예방 안전수칙 준수 당부",
+          "source": "2026.12"
+        },
+        {
+          "title": "영등포소방서, 겨울철 난방기구 화재 예방수칙 홍보",
+          "source": "2024.12"
+        },
+        {
+          "title": "부평소방서, 생활 속 리튬이온 배터리 화재 예방수칙 홍보",
+          "source": "2024.07"
+        },
+        {
+          "title": "김해동부소방서, 봄철 공사장 화재예방 안전수칙 홍보",
+          "source": "2024.05"
+        }
+      ],
+      "articles": [
+        {
+          "title": "남동소방서, 겨울철 화목보일러 화재 예방 당부",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1aSDdrei1UUm1tYXJ6WTJseFhvd2kzUFRYWGdPSGZxa1RWdVNnZUpUVnQ3NURuYmZJSm5aOHRYMno0MzdLRWc?oc=5",
+          "source": "FPN-소방방재신문",
+          "publishedAt": "2026-12-04T07:30:00.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "영등포소방서, 겨울철 난방기구 화재 예방수칙 홍보",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE02ZDJBLU5MV3BBdXdYU3RkRjlYZ3JYbTJORG5GRDZLQkZXbXk4QzlKSG1wSHM5QlVyamIwYVNmenhqQ1NxTWc?oc=5",
+          "source": "FPN-소방방재신문",
+          "publishedAt": "2024-12-26T08:00:00.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "부평소방서, 생활 속 리튬이온 배터리 화재 예방수칙 홍보",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBkNGtoQ0UwVHdnSVNRWjl6NlMwQVF3dUZvZVZQY3J5bi1ZNlZxUTlpdDRCY3l5ZVgyQVpMTkQ5cmRQYjVvT1E?oc=5",
+          "source": "FPN-소방방재신문",
+          "publishedAt": "2024-07-26T07:00:00.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "김해동부소방서, 봄철 공사장 화재예방 안전수칙 홍보",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1qdWctb2h0ME5PU2w1UGMyT2c0UUhPQ25lQTJGZ0JkQWVRQ2VFNXJkeXNHVHU2ZVd2NlFCb3JkVHlZVUd2emc?oc=5",
+          "source": "소방방재신문",
+          "publishedAt": "2024-05-14T07:00:00.000Z",
+          "kind": "news"
+        }
+      ],
+      "whyItMatters": ""
+    },
     {
       "title": "트럼프 '10% 글로벌 관세'도 위법 판결",
       "span": "2026.02~2026.06",
@@ -478,51 +530,6 @@
           "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZV2UwNnlfeW5oN0xXMy14bU1VMEVIVXI3aVVLTFBxNEF3S3Q3LTEzZGlQVnI2bDBQNkJiREt1Sko5MmFISGhCUUFGbHJVOVN6ZnVJVXg0VXpIbzh3RWtqd2hwa0pZOHhCV19IZzJB0gFyQVVfeXFMT0RBdHRsb1labUZyTlppSF9fZGFWWjJLRnZQbjZoWW00ME1talJFWXd0NnJJc2M3cHlKcHp3bWRodlk1Q1JJZzJ0RE9td2pTeHV0X3lWZU80bHNtaWVmcDNyck5VaUZUOF9oU3QyeFJPbldn?oc=5",
           "source": "법률신문",
           "publishedAt": "2026-02-21T08:00:00.000Z",
-          "kind": "news"
-        }
-      ],
-      "whyItMatters": ""
-    },
-    {
-      "title": "영등포소방서, 겨울철 난방기구 화재 예방수칙 홍보",
-      "span": "2024.05~2024.12",
-      "monthCount": 3,
-      "articleCount": 8,
-      "summary": "",
-      "headlines": [
-        {
-          "title": "영등포소방서, 겨울철 난방기구 화재 예방수칙 홍보",
-          "source": "2024.12"
-        },
-        {
-          "title": "부평소방서, 생활 속 리튬이온 배터리 화재 예방수칙 홍보",
-          "source": "2024.07"
-        },
-        {
-          "title": "김해동부소방서, 봄철 공사장 화재예방 안전수칙 홍보",
-          "source": "2024.05"
-        }
-      ],
-      "articles": [
-        {
-          "title": "영등포소방서, 겨울철 난방기구 화재 예방수칙 홍보",
-          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE02ZDJBLU5MV3BBdXdYU3RkRjlYZ3JYbTJORG5GRDZLQkZXbXk4QzlKSG1wSHM5QlVyamIwYVNmenhqQ1NxTWc?oc=5",
-          "source": "FPN-소방방재신문",
-          "publishedAt": "2024-12-26T08:00:00.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "부평소방서, 생활 속 리튬이온 배터리 화재 예방수칙 홍보",
-          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBkNGtoQ0UwVHdnSVNRWjl6NlMwQVF3dUZvZVZQY3J5bi1ZNlZxUTlpdDRCY3l5ZVgyQVpMTkQ5cmRQYjVvT1E?oc=5",
-          "source": "FPN-소방방재신문",
-          "publishedAt": "2024-07-26T07:00:00.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "김해동부소방서, 봄철 공사장 화재예방 안전수칙 홍보",
-          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1qdWctb2h0ME5PU2w1UGMyT2c0UUhPQ25lQTJGZ0JkQWVRQ2VFNXJkeXNHVHU2ZVd2NlFCb3JkVHlZVUd2emc?oc=5",
-          "source": "소방방재신문",
-          "publishedAt": "2024-05-14T07:00:00.000Z",
           "kind": "news"
         }
       ],
@@ -791,7 +798,7 @@
     },
     {
       "date": "2026.12",
-      "event": "모자 숨진 가양동 아파트 화재…경찰 \"아들 방화 가능성\" 결론"
+      "event": "서울버스 통상임금 첫 판결…'월 209시간' 인정·1인당 2776만원 추가 지급(종합2보)"
     }
   ],
   "outlook": ""

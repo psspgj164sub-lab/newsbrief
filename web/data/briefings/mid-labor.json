@@ -11,7 +11,7 @@
     "monthsAvailable": 6,
     "monthsTotal": 6
   },
-  "updatedAt": "2026-12-03T22:10:35.468Z",
+  "updatedAt": "2026-12-04T21:14:09.845Z",
   "trends": {
     "months": [
       "2026-07",
@@ -31,7 +31,7 @@
           7.4,
           9.2,
           6,
-          5.3
+          4.2
         ]
       },
       {
@@ -42,7 +42,7 @@
           0,
           0,
           22.6,
-          3.5
+          6.6
         ]
       },
       {
@@ -53,7 +53,7 @@
           6.6,
           4.3,
           2.8,
-          0
+          2.1
         ]
       },
       {
@@ -64,18 +64,7 @@
           2.5,
           2.5,
           17.1,
-          0
-        ]
-      },
-      {
-        "word": "교섭",
-        "values": [
-          2.8,
-          3.2,
-          4.9,
-          3.7,
-          3.2,
-          3.2
+          3.1
         ]
       },
       {
@@ -86,7 +75,18 @@
           0,
           0,
           16.1,
-          2.5
+          5.2
+        ]
+      },
+      {
+        "word": "교섭",
+        "values": [
+          2.8,
+          3.2,
+          4.9,
+          3.7,
+          3.2,
+          1.7
         ]
       },
       {
@@ -101,14 +101,14 @@
         ]
       },
       {
-        "word": "대통령",
+        "word": "지연",
         "values": [
-          2.4,
           0,
           0,
-          12.9,
           0,
-          0
+          0,
+          12.4,
+          3.8
         ]
       }
     ],
@@ -144,12 +144,12 @@
         "change": -100
       },
       {
-        "word": "사망",
-        "change": -73
-      },
-      {
         "word": "기업",
         "change": -100
+      },
+      {
+        "word": "포스코",
+        "change": -74
       },
       {
         "word": "hl만",
@@ -158,11 +158,11 @@
     ]
   },
   "stats": {
-    "articles": 1355
+    "articles": 1358
   },
   "ai": false,
   "headline": "최근 6개월 노동: 「2027년 최저임금 1만700원 확정」",
-  "overview": "2026.07부터 2026.12까지 6개월치 노동 기사 1,355건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「2027년 최저임금 1만700원 확정」(2개월), 「철도노조 준법투쟁…KTX 일부 열차 지연」(2개월), 「1년간 3명 이상 산재 사망 기업에 영업이익 5% 과징금」(2개월)입니다. 기간 후반으로 갈수록 철도노조, 준법투쟁, 총파업, 학교 언급은 늘고, 현대차, 사망, 기업 언급은 줄었습니다.",
+  "overview": "2026.07부터 2026.12까지 6개월치 노동 기사 1,358건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「2027년 최저임금 1만700원 확정」(2개월), 「철도노조 준법투쟁…KTX 일부 열차 지연」(2개월), 「1년간 3명 이상 산재 사망 기업에 영업이익 5% 과징금」(2개월)입니다. 기간 후반으로 갈수록 철도노조, 준법투쟁, 총파업, 학교 언급은 늘고, 현대차, 기업, 포스코 언급은 줄었습니다.",
   "keyPoints": [],
   "issues": [
     {
@@ -225,7 +225,7 @@
       "title": "철도노조 준법투쟁…KTX 일부 열차 지연",
       "span": "2026.11~2026.12",
       "monthCount": 2,
-      "articleCount": 30,
+      "articleCount": 33,
       "summary": "",
       "headlines": [
         {
@@ -247,10 +247,10 @@
       ],
       "articles": [
         {
-          "title": "철도노조 준법투쟁 여드레째…수도권 광역전철 238대 지연",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5na1VwRDBLU002NlcxcGg1b2pCWnFmZ18yei1VX19nZFAyeGk0ZzVoRW8zWE5PTlpjNV9FS1FRc0t5Vmhxby12bXAwTVhlRm1BcDZNWFNKMDJzSzg?oc=5",
-          "source": "경기일보",
-          "publishedAt": "2026-12-03T11:03:52.000Z",
+          "title": "철도노조 투쟁 마지막 날, 광역전철 206대 20분 이상 지연",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ELW9uNG1EWFJ5eDhKRUJRam85XzMzdXRsSzVZRHZRWDJCWHl3c2NyRmNwWFdEbWZFc2p5TXhGYlZXUG1LYlJiaVN2TnRKX3M0RmZtVHd2dTVnY3k3MjMwRWozUWdoOGNjdl93eWN6Z3B5V2NhUWxZbNIBeEFVX3lxTE9ELW9uNG1EWFJ5eDhKRUJRam85XzMzdXRsSzVZRHZRWDJCWHl3c2NyRmNwWFdEbWZFc2p5TXhGYlZXUG1LYlJiaVN2TnRKX3M0RmZtVHd2dTVnY3k3MjMwRWozUWdoOGNjdl93eWN6Z3B5V2NhUWxZbA?oc=5",
+          "source": "뉴시스",
+          "publishedAt": "2026-12-04T08:53:19.000Z",
           "kind": "news"
         },
         {
@@ -380,6 +380,51 @@
       "whyItMatters": ""
     },
     {
+      "title": "서울버스 통상임금 기준 209시간…1인당 2천776만원 추가지급(종합2보)",
+      "span": "2026.12",
+      "monthCount": 1,
+      "articleCount": 22,
+      "summary": "",
+      "headlines": [
+        {
+          "title": "서울버스 통상임금 기준 209시간…1인당 2천776만원 추가지급(종합2보)",
+          "source": "2026.12"
+        },
+        {
+          "title": "서울버스 통상임금 '209시간' 인정",
+          "source": "2026.12"
+        },
+        {
+          "title": "서울버스 통상임금 첫 판결…기사들 일부 승소",
+          "source": "2026.12"
+        }
+      ],
+      "articles": [
+        {
+          "title": "서울버스 통상임금 기준 209시간…\"1인당 2,776만원 추가\"",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5CVFNaYXMyc3A4eGlVRHM4Y0hWaDBWREN4NG1QN1AwdjFHenh4OElueVdNQjFrekw4MW5lTWcxYXI1MU9sYUg3ekIzdkxqY1NsZ3ZSYXo3bE9NRjVXQkoxZ3VqOVZEdDA?oc=5",
+          "source": "연합뉴스TV",
+          "publishedAt": "2026-12-04T08:54:00.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "서울버스 통상임금 '209시간' 판결…기사 438명에 121억 지급",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4a3hqX1ZDWm13TVFCVFJ2WTZFRzV5cU5vQjg4cy1DQkdfZW1jZlNwYnZER2IwNlUwM3h6Z1ZEVkU5WHJWZWExVTFKa0VkNTZiWG5ncnh2UURvUFlwSGpGWg?oc=5",
+          "source": "뉴스토마토",
+          "publishedAt": "2026-12-04T06:14:49.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "서울 시내버스 통상임금 1심 원고 일부 승소",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9lVkZLQmJtSmE5OTRLNnBja1BCRkE3bHNPQ0RXbl8wb1BQZUxqRU5kUG5zQjV1eDBGNE5VSl8za2l3MkNRdzBVenBOUlNZdnc3SVdDWnNhNVFhcEdpakwwd29nV0tHWm5qOEdWMFc2U2M5QWNX?oc=5",
+          "source": "대한경제",
+          "publishedAt": "2026-12-04T05:54:28.000Z",
+          "kind": "news"
+        }
+      ],
+      "whyItMatters": ""
+    },
+    {
       "title": "서울 지하철 노사 협상 타결…출근길 대란 피해",
       "span": "2026.11",
       "monthCount": 1,
@@ -412,51 +457,6 @@
         }
       ],
       "whyItMatters": ""
-    },
-    {
-      "title": "경기 버스노사 오늘 최종 조정회의…결렬 시 내일 첫차부터 파업",
-      "span": "2026.10",
-      "monthCount": 1,
-      "articleCount": 8,
-      "summary": "",
-      "headlines": [
-        {
-          "title": "경기 버스노사 오늘 최종 조정회의…결렬 시 내일 첫차부터 파업",
-          "source": "2026.10"
-        },
-        {
-          "title": "부산교통공사 노사 단체교섭 결렬…내일 첫차부터 파업",
-          "source": "2026.10"
-        },
-        {
-          "title": "경기 버스 노사 임단협 극적 타결…첫차부터 정상 운행",
-          "source": "2026.10"
-        }
-      ],
-      "articles": [
-        {
-          "title": "경기 버스노사 오늘 최종 조정회의…결렬 시 내일 첫차부터 파업",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tVmQ1dmVCNTVVVGVSOWtJLVJCN1psYkN2LTlRSU9kRnp1bzZqNzdadjhjcl9JR0dxaEh1MWsxNXl2RzV5S0xIVDlwdUlGVlh5Z3JCeWU4OHRnZjjSAWBBVV95cUxPNFZTaDlkXzVNNmtkdGl3OXNCOGkyeDdtTVN4WDFrcWpJazJSVG9adUpad3Excmh6bkZhRURIOVVQc0VuSmk2bWhmUkVmUU5MSlVOUk12X0RmaFBqYkdjb2k?oc=5",
-          "source": "연합뉴스",
-          "publishedAt": "2026-10-29T07:00:00.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "부산교통공사 노사 단체교섭 결렬…노조 파업 선언",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBFbVlid200dEp0akR4UFlEVHFwRjR3ZVZMUnJGZmEtS0N2TVRpUU83cFJhOVNTdWVTdzYtSUlNREoyMXMtd2Y1eWdZcVZPTzNtZ19rWGFBa1dxR3BFLWlpMWxhVFdyZE0?oc=5",
-          "source": "연합뉴스TV",
-          "publishedAt": "2026-10-22T07:00:00.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "경기 버스 노사 임단협 극적 타결…첫차부터 정상 운행",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1pQ05OQ1cxc3hiMEM5YkJCNjU2YUcxLW50TDdURmd1YWE0ZHBwLUVRT19BT3ZqRllaRlhmcVpqY0xzUG85MTN5NE5oelRrUWRDaFJvVEZSYmo3ZWNvVzg0SmlLdjZSZw?oc=5",
-          "source": "KBS 뉴스",
-          "publishedAt": "2026-10-30T07:00:00.000Z",
-          "kind": "news"
-        }
-      ],
-      "whyItMatters": ""
     }
   ],
   "timeline": [
@@ -482,7 +482,7 @@
     },
     {
       "date": "2026.12",
-      "event": "조민훈 안성시의원 대표발의 '안성시 중대재해 예방 및 관리에 관한 조례안' 가결"
+      "event": "철도노조 '준법투쟁' 8일 차…광역전철 238대 20분 이상 지연"
     }
   ],
   "outlook": ""
