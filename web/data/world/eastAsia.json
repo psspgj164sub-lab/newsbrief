@@ -2,14 +2,14 @@
   "region": "eastAsia",
   "label": "동아시아",
   "range": {
-    "from": "2026-11-29",
-    "to": "2026-12-05"
+    "from": "2026-11-30",
+    "to": "2026-12-06"
   },
-  "updatedAt": "2026-12-04T21:14:13.921Z",
+  "updatedAt": "2026-12-05T21:11:38.775Z",
   "ai": false,
-  "overview": "최근 1주 동아시아 관련 국내 언론 기사 266건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 경제 분야의 「한-대만 경제협력위원회 개회사하는 장신링 위원장」(기사 5건)입니다.",
+  "overview": "최근 1주 동아시아 관련 국내 언론 기사 280건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 정치 분야의 「일 언론 \"한일, 1월초 후쿠이 온천마을서 정상회담 조율 중\"」(기사 6건)입니다.",
   "stats": {
-    "articles": 266
+    "articles": 280
   },
   "themes": {
     "economy": {
@@ -17,41 +17,95 @@
       "summary": "",
       "keywords": [
         {
-          "word": "김정",
-          "count": 12
+          "word": "한국",
+          "count": 16
         },
         {
-          "word": "한국",
+          "word": "김정",
+          "count": 14
+        },
+        {
+          "word": "트럼프",
           "count": 8
         },
         {
-          "word": "상승",
-          "count": 7
-        },
-        {
-          "word": "정책",
-          "count": 6
+          "word": "공장",
+          "count": 8
         },
         {
           "word": "닛케",
-          "count": 6
-        },
-        {
-          "word": "기술주",
           "count": 5
         },
         {
-          "word": "강세",
+          "word": "경제협력위원회",
           "count": 5
         },
         {
-          "word": "AI",
-          "count": 5
+          "word": "정책",
+          "count": 4
+        },
+        {
+          "word": "톈진",
+          "count": 4
         }
       ],
       "items": [
         {
-          "title": "한-대만 경제협력위원회 개회사하는 장신링 위원장",
+          "title": "트럼프 또 한국 콕 집었다…“美에 공장 안 지으면 관세 300%”",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "트럼프 \"美에 공장 안 지으면 300% 관세\"... 한국도 콕 집어 거론",
+              "source": "조선일보"
+            },
+            {
+              "title": "또 한국 콕 짚어 경고한 트럼프…“미국에 공장 안 지으면 관세 300%”",
+              "source": "매일경제"
+            },
+            {
+              "title": "트럼프 \"각국 관세에 美 타격…美에 공장 안지으면 300% 관세\"",
+              "source": "연합뉴스"
+            }
+          ],
+          "span": "12.05",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 4,
+          "articleCount": 4,
+          "articles": [
+            {
+              "title": "트럼프 \"美에 공장 안 지으면 300% 관세\"... 한국도 콕 집어 거론",
+              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMEZkUWNVbDJWbFE5WHUxa1RBZm04QXoyMElXYXR5cGtyVmZDN0wxakNGT3ZmZHVoSjAyclVXbU0zM18yeTZWOGxGQURPZzVYWVJFRzhqcjFlMUwwVHdqVGlNMk1RNXRsNE1pd2FORWN5elhsa1hvcjFWRzg5X1Z2Yk1QOU9JZVR4NXI0UmR6RTRJY1N5M2NZODgxVExvUQ?oc=5",
+              "source": "조선일보",
+              "publishedAt": "2026-12-05T09:48:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프 또 한국 콕 집었다…“美에 공장 안 지으면 관세 300%”",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03cUs0cGp2V0l0M2ZmUUpUNk9rdGdkaC1aMlJDTWxvcVhpLVVmTHI2Y2ZQdVFZYW5EbXRLdFhNanF3RWxtOHdtbDllNEpNN01wNTdBbkd1TU92TEJLc21zUkhWMnpSX2VxRWhv?oc=5",
+              "source": "주간조선",
+              "publishedAt": "2026-12-05T06:27:49.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "또 한국 콕 짚어 경고한 트럼프…“미국에 공장 안 지으면 관세 300%”",
+              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9fTmlkWkcwVE5KNXVmUXFfZXBaQmVUNVN1RzE1QlRCaEpWMEFpSWQyVVN6TDZneDZVQWxiWFJLZ3luMzd5dnEtQkZ1LXVPeW85Qnc?oc=5",
+              "source": "매일경제",
+              "publishedAt": "2026-12-05T05:08:40.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프 \"각국 관세에 美 타격…美에 공장 안지으면 300% 관세\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5jOGxtYWJBYnNDaE9XZDBBV0hOblZVa1dmdHdIZW5nLVRsUWhSLWphRkQ0YkROQU5kd296bk9LU3pWUXZIaHRiekVicWZJRTBfWHNESU5CUGd5RW_SAWBBVV95cUxNNzBCYlVTU0NrdVpFbW54UGx3alh5SzFKNVVEMEtXWnhpVDVIdzMyWTJ5WEk5NE1QNGh0VXAwaWtVeUtmWXRySTlzaW1KWXRmdjUtUTNyS21nZ2tTZ2JQNWE?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-05T02:58:09.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "제50차 한-대만 경제협력위원회 개회사하는 장신링 위원장",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
@@ -59,18 +113,18 @@
           "days": 1,
           "hasPress": false,
           "sourceCount": 1,
-          "articleCount": 5,
+          "articleCount": 4,
           "articles": [
             {
-              "title": "이철규 한-대만 의원친선협회 회장, 한-대만 경제협력위원회 축사",
-              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE03NmdNMDN1RUw5RERfQmtScUJraHJHZV9NWW9rZjZteC1rUlF5T2VSNDdjV0pBUkN1Ukd0SFFvWjZJNG9PZk5wU01LRFpFMTlmVW12ZmVTZC1rbEdl?oc=5",
+              "title": "장신링 위원장, 제50차 한-대만 경제협력위원회 개회사",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5YalFDRHRmdVR3aHg1RnBfQWlOd2NLakdlcDhjT29qLUVETFVkR0RiY1lPMWV5eHlwb3A0R3VLZnB5OTVvUU1ncWVzekg5cGh2Nzh0WThnVUlrY1ls?oc=5",
               "source": "뉴스핌",
               "publishedAt": "2026-12-02T01:22:00.000Z",
               "kind": "news"
             },
             {
-              "title": "한-대만 경제협력위원회 개회사하는 김준 위원장",
-              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE95M3RxTk8xdGFSWGlVbjdfUktZLUFZeE83YnM4RjhmZHI4UG12ZDJHTXAwNWQ3UW9PZUlKTjY0Q0N5T2xIaHlicVpWbVo0OXVsaXJiTlYwZlZFYlNY?oc=5",
+              "title": "제50차 한-대만 경제협력위원회 개회사하는 장신링 위원장",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE43Rkxkd1FheXktYnpVYWVDRFlwNVptOFlNbUhwTk0zVURtYnVBUWN2WTdhclNKLXV5cHk0R19KMkFuZGhTMUpLUzJ4ZC1vTVBZWGJGRzVQSWMwQVB6?oc=5",
               "source": "뉴스핌",
               "publishedAt": "2026-12-02T01:22:00.000Z",
               "kind": "news"
@@ -88,71 +142,69 @@
               "source": "뉴스핌",
               "publishedAt": "2026-12-02T01:22:00.000Z",
               "kind": "news"
-            },
-            {
-              "title": "개회사하는 장신링 대만-한 경제협력위원장",
-              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1KZXZERnVPVGZMWjRXSlNwZjMza2lKUnB4dlRocWoxdWJTS0VFNnl2MTJTREwta0ZLV3JHQllVLW1QVmlnZ1lQMWFROFE5bk5NYjlGRGdGZ2hjWE5a?oc=5",
-              "source": "뉴스핌",
-              "publishedAt": "2026-12-02T01:22:00.000Z",
-              "kind": "news"
             }
           ]
         },
         {
-          "title": "대만, 증시안정기금 최대 4배 확대 검토…80조원 규모",
+          "title": "트럼프, 한국·중국·일본에 초고율 관세 압박…미국 공장 없으면 최대 300% 경고",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "대만 국회, 증시안정기금 최대 80조원 규모로 확대 검토",
-              "source": "연합뉴스"
+              "title": "트럼프 \"한국·중국 등 전 세계가 관세로 美 괴롭혀… 공장 안 지으면 최대 300% 관세\"",
+              "source": "https://www.sisaworld.kr/"
             }
           ],
-          "span": "12.02",
+          "span": "12.05",
           "days": 1,
           "hasPress": false,
           "sourceCount": 2,
           "articleCount": 2,
           "articles": [
             {
-              "title": "대만, 증시안정기금 최대 4배 확대 검토…80조원 규모",
-              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xZVJlcXBQcllFR2ZqQjNXMV9JZHlsUVctMTBrV29adGMzZ0xkTXZfV0Fha0ZDQnJJNjZjcVlnd1dHbEgtWWhLV3dTZ056V3U2X0ZhMkQ1bFpOLUNuRDdublhNVmE0dXVpOU5kaEZUT2w?oc=5",
-              "source": "연합인포맥스",
-              "publishedAt": "2026-12-02T07:50:17.000Z",
+              "title": "트럼프, 한국·중국·일본에 초고율 관세 압박…미국 공장 없으면 최대 300% 경고",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ZZmlrWnJhSDRPMEs4MXJzSGRCNC16YmpkSDZoQ0d6QktQOVpMeFM3a2ZLLVBmVXFGZ1dRNnpNd2FQclJVdlMtNFllWnlDekhEN3lHN0xrUTVWOUlRbjZjUXFhSW4zZw?oc=5",
+              "source": "제민일보",
+              "publishedAt": "2026-12-05T06:13:03.000Z",
               "kind": "news"
             },
             {
-              "title": "대만 국회, 증시안정기금 최대 80조원 규모로 확대 검토",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YNjVzYUgza3VfVjZ3Wl9DS1J2TFo4TVFzRDhMM1VOUTdKNC1nYktPUEFfSk85MXFnRzM1NjVwZTlFY3VIUEFGR1drNGpFdWgwai1PRVljdFpvZ1HSAWBBVV95cUxNSGNjZ3Y5VlFYZUJlRmQzUjFVYXdBVm5lNHhQVTFWUDRGS0tUSktoQ3hUcWlsZ0xGNlZtN0IxZlppRG9FV2xNZ0FZOFUwLVR0bnVMcEtYM1lzWG1pTnBHZEU?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-02T05:24:06.000Z",
+              "title": "트럼프 \"한국·중국 등 전 세계가 관세로 美 괴롭혀… 공장 안 지으면 최대 300% 관세\"",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9RRG8wQnVRQzJvMGFHRVdlUVN5TmFWc0Zudk9KVUkybGdjcUstcFczUlI0dXdkYlNsbmVwRTNiM05pbkZLcm9lcVVYWnFYaGltdzY1bmszbmgwcW1saXd2T2Q4UnNWUVVVZGc?oc=5",
+              "source": "https://www.sisaworld.kr/",
+              "publishedAt": "2026-12-05T03:20:40.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "AI·반도체주 강세에 상승 |",
+          "title": "김정은, 중국방문 마치고 귀국...경제팀은 러시아로",
           "summary": "",
           "whyItMatters": "",
-          "headlines": [],
-          "span": "12.02~12.03",
+          "headlines": [
+            {
+              "title": "김정은, 중국 국빈 방문 마치고 귀국...북중 밀착·경제협력 강화",
+              "source": "M이코노미뉴스"
+            }
+          ],
+          "span": "12.04~12.05",
           "days": 2,
           "hasPress": false,
-          "sourceCount": 1,
+          "sourceCount": 2,
           "articleCount": 2,
           "articles": [
             {
-              "title": "AI·반도체주 강세에 상승 |",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB4NFBzWklyMFYzR3FycC1Ud1p4RlJvNDA1S09BTmhibm93VmhmLUlUcVZiVnNrLVhtTmVRWDdJZ1hMdWRwUFJ0UUtmX3NMbnRNREwwVEZzXzBWOXQwazg4UmozRnlhTkxoM1EydHlPMEdxUURF?oc=5",
-              "source": "연합인포맥스",
-              "publishedAt": "2026-12-03T08:47:21.000Z",
+              "title": "김정은, 중국방문 마치고 귀국...경제팀은 러시아로",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBSV1laczZxU2kxSHkyNG54MGNaOHVjSExiUElFVV9FZjdKVnMwT0JCMWhoRXNlN1pCRS16RVJ2TVdraTRMXzVDSGRTZ21BQkhOUG1UdmViMWR5Ymd2Rnc?oc=5",
+              "source": "YTN",
+              "publishedAt": "2026-12-05T01:42:00.000Z",
               "kind": "news"
             },
             {
-              "title": "기술주 강세에 상승",
-              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1UWY4QU5SZkNGUzFZMmhkRXlWUWVoalZJM1VIQnVpTi1tbkhFdFJlTl9TZjl0RHBLQUhmQndPUmEzWmlsTTlLUUZ0dGZyNGtQeUtoNEpSbnctemNOVFVZTUZVWWI4ZGQyajVQU2hlSWw?oc=5",
-              "source": "연합인포맥스",
-              "publishedAt": "2026-12-02T09:18:39.000Z",
+              "title": "김정은, 중국 국빈 방문 마치고 귀국...북중 밀착·경제협력 강화",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ONFlkZFJoaEhmdW5qSkc3Zzh0cFNwWHBMSnY3VTA1NDVBYVgwSTZLQ1VXUFpYNFBfbE5SRW9ZQXl6U3NiTkl2RGFOcHpob1hCN1JzODU5WWdDZl9ycmZkemlmRjA1Y0U?oc=5",
+              "source": "M이코노미뉴스",
+              "publishedAt": "2026-12-03T22:57:30.000Z",
               "kind": "news"
             }
           ]
@@ -185,41 +237,28 @@
           ]
         },
         {
-          "title": "중국 막으려다 철강 한일전 벌어졌다...한·일 분쟁의 딜레마",
+          "title": "중국 증시 하락 마감…상하이지수 0.1%↓",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
-          "span": "12.05",
+          "span": "12.03",
           "days": 1,
           "hasPress": false,
           "sourceCount": 1,
-          "articleCount": 1,
+          "articleCount": 2,
           "articles": [
             {
-              "title": "중국 막으려다 철강 한일전 벌어졌다...한·일 분쟁의 딜레마",
-              "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOY1dhd3F0XzFkRUlyNHJmZFdZUjY0cS1aaDhvTnlkTVFyc25nWGMwWWxyTFJza1czb09JRDdsa1hocUhvVmJKdzc2NXdua1haTEUxWVdvazdFSExsZ1BVV2xYMjE0ZmVhM1lRazRiZEtIMldMX0FkWkNoNmk0NUx2SkRQa2FvbzI0ZGRYRWFpaw?oc=5",
-              "source": "조선일보",
-              "publishedAt": "2026-12-04T21:09:13.000Z",
+              "title": "중국 증시 하락 마감…상하이지수 0.1%↓",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBVUWQxanp3NnZINTJ3eHFKUEgxVlc2aXBuZjhQU01BVl9leVNrX1Bpd2VrdTkxWTJyMV9tRmJWZnN5bndKMGxuZG1QbUhBRVVYdUsyMExidmZ3cXhqajNPbNIBeEFVX3lxTE1kd3VDYWVOWWdkVDczck5mdkxoUURzVmN2bFhJYUJ5RUxHcHJGMkM4cnBhNFlOWE44YkdsQkhTUkpDUTR6UF9ZbnUyLWdjdGxmNGJ3ZGN0SXJYeVkwX0pVeEllRjlCSk90a2hNb2NZYlNDZ1JCSDVFcg?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-12-03T08:00:51.000Z",
               "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "중국 기업, 왜 홍콩 증시로 몰리나[china story/정유신]",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "12.05",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 1,
-          "articles": [
+            },
             {
-              "title": "중국 기업, 왜 홍콩 증시로 몰리나[china story/정유신]",
-              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE55Vl9sMkdWdzZsQ2RiUVJwMkY2X3IwOWQxUXVXT2p6U2RjaDdjZDlEbi1LN2o5bjRMNzgyS2gxeUFfM0hTTF8wcUJVNk9WMzhVS1hpT241TngyaFcyaFJYdUp3Mm4zQ21UTDZr0gFwQVVfeXFMT3hqMWlnaXVuNjRXX004QWZQOXM3LVBIc3Jaa29mMnVhMURGTlI3Vmp4bWVqYUlkSFY1bEtjQWRpYm56TTUydzZocXNwcUJ4eFJLcGQxZDR2Nm1WZnQtRWQ2Qy02akZWYlNmX2g0TExCYw?oc=5",
-              "source": "머니투데이",
-              "publishedAt": "2026-12-04T16:02:01.000Z",
+              "title": "중국 증시 하락 출발…상하이지수 0.27%↓",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBQMDQ5RUhiOW5weHJJLWZ3UW5OVUs4V1pPVHctMzBMdVJnQ0JBbkdUd2hFTHRZdThPZ1dwaUtKN2NtY0pwOHY3Y1pkMFNIMlhiS215c2JHS2lXdlliVFFMYtIBeEFVX3lxTE52U0JmaWlLa01wM0ZEem1wMEM0TDR6RXQtX2QxaFBsdnhZT2gzSWFaS1MwXzBDSEg4SVZHdFhrSHozMkJFbTI3WklRZ1lLUzd5X0I3cnptdmVmRGR5UUJMUC0tWkVWaXZ4ZWR6UjRCbnRkOG1CTDhtTg?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-12-03T02:06:51.000Z",
               "kind": "news"
             }
           ]
@@ -232,77 +271,77 @@
       "keywords": [
         {
           "word": "로봇",
-          "count": 9
+          "count": 8
         },
         {
           "word": "미국",
           "count": 8
         },
         {
+          "word": "시험",
+          "count": 7
+        },
+        {
+          "word": "AI",
+          "count": 6
+        },
+        {
           "word": "김정",
           "count": 6
         },
         {
-          "word": "수출",
+          "word": "도입",
           "count": 5
         },
         {
-          "word": "AI",
+          "word": "공개",
           "count": 5
         },
         {
-          "word": "통제",
-          "count": 4
-        },
-        {
-          "word": "무기",
-          "count": 4
-        },
-        {
-          "word": "홋카이도",
-          "count": 4
+          "word": "미중",
+          "count": 5
         }
       ],
       "items": [
         {
-          "title": "일본, 홋카이도에 장사정 미사일 추가 배치…‘반격 능력’ 강화 가속",
+          "title": "중국, 궤도 위성으로 지상 발사 미사일 요격 시험(종합)",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "일본은 홋카이도에 장거리 미사일을 배치하여 반격 능력을 강화하고 있다.",
+              "title": "중국이 실험용 33호 위성을 이용해 지상 발사 미사일 요격 시험을 실시했습니까?",
               "source": "Vietnam.vn"
             },
             {
-              "title": "日 언론 \"홋카이도에 장사정 미사일 배치 임박\"",
-              "source": "서울뉴스통신"
+              "title": "총알로 총알 맞히기… 중국, 궤도 위성서 미사일 요격 첫 시험",
+              "source": "글로벌이코노믹"
             }
           ],
-          "span": "12.03~12.04",
-          "days": 2,
+          "span": "12.05",
+          "days": 1,
           "hasPress": false,
           "sourceCount": 3,
           "articleCount": 3,
           "articles": [
             {
-              "title": "일본, 홋카이도에 장사정 미사일 추가 배치…‘반격 능력’ 강화 가속",
-              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9GdFJwcDZPNEJ2M3VRNV9jREUwQXAzZmRsZEtzR1cxNVM0VUhyOEdEbWxRekFEWk50XzZsMHV2NTFQXy1xd2VFNkNKdjdXU09EbHRTYnN6MVhDZXFLRTdEUUFqMGdVYWtISFFSMlN2d1k1d9IBckFVX3lxTE9GdFJwcDZPNEJ2M3VRNV9jREUwQXAzZmRsZEtzR1cxNVM0VUhyOEdEbWxRekFEWk50XzZsMHV2NTFQXy1xd2VFNkNKdjdXU09EbHRTYnN6MVhDZXFLRTdEUUFqMGdVYWtISFFSMlN2d1k1dw?oc=5",
-              "source": "뉴스아이이에스",
-              "publishedAt": "2026-12-04T08:07:05.000Z",
+              "title": "중국, 궤도 위성으로 지상 발사 미사일 요격 시험(종합)",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJY3lRTUZQTldhNGNDRV96REpvem13cnlicUdDaG1ZRjVPZU8weGx4N045dDNtSXRCcHA0V2YyS1k3emFKVkI1UEg5bV9FenJ3ZnBZV3FQUFZvd2p3N0c5TNIBeEFVX3lxTE1RZ3haQWRTbVRYVnlpQ1VVVEMwdGVEcU5LcVUtMGg2dFQyckQ2WGZHY0lOaTR1c0J2blQ1VWd2SS1jOGp0akxBeHFBUklpYUU3NHluTVZRWkl0RmxCN3hZdDhXQU5ackYyYVhKSlhFdFdkdFJjNzZLQg?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-12-05T14:26:51.000Z",
               "kind": "news"
             },
             {
-              "title": "일본은 홋카이도에 장거리 미사일을 배치하여 반격 능력을 강화하고 있다.",
-              "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWFJOZjF2bWVXU1RWV0U0QXdFaUc1NFBMeUxraS01TEFMY0gzczk5Q1NqVGQwRS1rSl8ybnpqVHF6bDNNVXVkTU9TOW5iRDdJMFFxSWhsTW9RTVpoOGs3VFdjQW1tdFVhSVpOeUg3U2lZMW9GOC00UDVtSTN2TEtCbElHT2JBRVA3dDJMSGNxXzU2aWFsVU9BQ295XzhfX1lvRWVUbEdB?oc=5",
+              "title": "중국이 실험용 33호 위성을 이용해 지상 발사 미사일 요격 시험을 실시했습니까?",
+              "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMXd5c21rRFM1T29NTGpLWjY3NlVmbzlJbVlSMmhOUDhxWlh4SW5iQUZfVXQzdWYyM0xBTlVIVHQySWI3b1d3NGNlNzZicHhLcHhrcEozZWd5UV9kVUFsMjF3WU00TGprcGlEQjRSS0J1LUxiVnpfbDZtdVZlcHJWbXNtZER1YVRONVhHeU0yZ2VoT1lBbm5oOF9ISnVvRm94U1FaRlhocEdjYS1tRmc?oc=5",
               "source": "Vietnam.vn",
-              "publishedAt": "2026-12-03T11:11:46.000Z",
+              "publishedAt": "2026-12-05T06:11:30.000Z",
               "kind": "news"
             },
             {
-              "title": "日 언론 \"홋카이도에 장사정 미사일 배치 임박\"",
-              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9HeC1OUWdtc2VubHM2cWhvVlJfSWZiYTJaYWtBM05tQm84bjdSVDBCRDg5c1k4UUZxNTIwYWk4MTFJRXhhcnZva3VFckdBbFQwVFBkN09xYmZ2ZXFISzZrTUFrNmNwd0tTRmQxaA?oc=5",
-              "source": "서울뉴스통신",
-              "publishedAt": "2026-12-03T09:49:10.000Z",
+              "title": "총알로 총알 맞히기… 중국, 궤도 위성서 미사일 요격 첫 시험",
+              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOGRsWnlXc1R3QzVOUkowNkE4Y0JGWE1rb2Q0RFZ3OEdubW1mX01nNmdzQ1hMUU5pQXJCZUZuNFRNMzEyWjM2bnNwS0ROREVQaFQ0SUNsOGZaMURZWGJ6UlNBU0pJd2gyemtRVllRd20zTGU4QU55dEFVeVpobkRIc2xR?oc=5",
+              "source": "글로벌이코노믹",
+              "publishedAt": "2026-12-05T00:01:32.000Z",
               "kind": "news"
             }
           ]
@@ -346,6 +385,81 @@
               "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5pVmwwT0V6eXNiczQwbll1RGJqTldHdnhYRHR4SDFDeVRwbXR5SzJaYmpnUE8zLTZiSFJKUjdzaXlGc0twYWlOel9oUQ?oc=5",
               "source": "재경일보",
               "publishedAt": "2026-12-01T00:39:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "일본, 공중 투하 미사일 도입 검토",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "\"日방위성, 수송기 '공중 투하' 장사정 미사일 도입 검토\"",
+              "source": "뉴시스"
+            },
+            {
+              "title": "'반격능력' 키우는 日, 공중 투하 미사일 도입 검토",
+              "source": "연합뉴스"
+            }
+          ],
+          "span": "11.30",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "\"日방위성, 수송기 '공중 투하' 장사정 미사일 도입 검토\"",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ibFpvN0h1cXlvMHNmUFNrNEV5dU0waWRCRElORk1xbEVaM3VWc0RRcXJqT25jRGk5a2s0a1VrTUVXTEZaRG41OWxyQkJDbzZRZTQtbXFXUnhfUHhjQjRTcdIBeEFVX3lxTE9nR2Vrb2tkRmFsQloxRTFzbkFvV1F1OG9mRmlpN0FFakNyemZuWTZ0R3NnYk5OcVYtc2JITVhRX2VFcnFYb2FfcDFPS1NMdW13THc5NnJ3ZDREV2tHcWJBMjE5bnVjWXZmUTVMLVVjT2NIREZ6cWZ5Tw?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-11-30T02:56:22.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "일본, 공중 투하 미사일 도입 검토",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1jWnBMbjhHVlhQdVJuWk9ST0trWXBWTWo2SUdWekxCSWhmR0pLdGluQTZNOXNheFdKU0thb21IREFIc0toRVJpTGdQWkoxOHBySFVESHVEbHNFU25rOU9JNURpTFJTYVJTbGQ4ZlV4djJ6aGc30gF0QVVfeXFMT0k3bm9aVzl1YnR1U1hDRnMxRGpVTzhmTEI2YmpCa3VxNUZNNDNNdV9GZGllNUVKblNTTksxelFEZXJ5bXhFdGFESnBOMWtiWGVxMk80b0FHdm9EaFBuTWZZWXZ4Nmljc3Q3VTh2NVg4WVhsNnU?oc=5",
+              "source": "MBC 뉴스",
+              "publishedAt": "2026-11-30T00:30:51.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "'반격능력' 키우는 日, 공중 투하 미사일 도입 검토",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKM2ZleHlLdmJFdWFndmRQN1hMUm5fbk4zWWREV0NTVFpQQURtX2ZIOVNjTXNFLVNrRkJFbl9VZ3RWWGdZb2ZheFdxM1phUE44ODRuVU1NYkMtczjSAWBBVV95cUxOaFJuLUtfaUFYdzk3NXJ4RUNybVBtZm4tbXdTS2toX0poLV96ODhmN0ZTTC1WNGFsOHFzYTNXWlQ2dmc3Y05HSU9mbnZWRHkxQjZVaGIxNEtzNE9MVEFMRkg?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-11-30T00:05:33.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "일본, 홋카이도에 장사정 미사일 추가 배치…‘반격 능력’ 강화 가속",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "일본은 홋카이도에 장거리 미사일을 배치하여 반격 능력을 강화하고 있다.",
+              "source": "Vietnam.vn"
+            }
+          ],
+          "span": "12.03~12.04",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "일본, 홋카이도에 장사정 미사일 추가 배치…‘반격 능력’ 강화 가속",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE54eEJiZkE5NzNTSmhtclF6czRjbWFvTFRqZzNQMllIZEJlLUsxVnloVGpGNmZEN29RX2xrOVpHeGZXelVaTjhLbllEMGdzOERVT0t2aWZEejZmWWpBQVRUcW9SM2dxbzVHM1o2cDdR0gFyQVVfeXFMT0Z0UnBwNk80QnYzdVE1X2NERTBBcDNmZGxkS3NHVzE1UzRVSHI4R0RtbFF6QURaTnRfNmwwdXY1MVBfLXF3ZUU2Q0p2N1dTT0RsdFNic3oxWENlcUtFN0RRQWowZ1Vha0hIUVIyU3Z3WTV3?oc=5",
+              "source": "뉴스아이이에스",
+              "publishedAt": "2026-12-04T08:05:19.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "일본은 홋카이도에 장거리 미사일을 배치하여 반격 능력을 강화하고 있다.",
+              "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWFJOZjF2bWVXU1RWV0U0QXdFaUc1NFBMeUxraS01TEFMY0gzczk5Q1NqVGQwRS1rSl8ybnpqVHF6bDNNVXVkTU9TOW5iRDdJMFFxSWhsTW9RTVpoOGs3VFdjQW1tdFVhSVpOeUg3U2lZMW9GOC00UDVtSTN2TEtCbElHT2JBRVA3dDJMSGNxXzU2aWFsVU9BQ295XzhfX1lvRWVUbEdB?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-03T11:11:46.000Z",
               "kind": "news"
             }
           ]
@@ -413,46 +527,6 @@
               "kind": "news"
             }
           ]
-        },
-        {
-          "title": "중국 군사장비 조달 지출, 미국 추월…2024년 1580억달러 추산",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "12.05",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 1,
-          "articles": [
-            {
-              "title": "중국 군사장비 조달 지출, 미국 추월…2024년 1580억달러 추산",
-              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8yeUItLW8tTldoSXRTbmpwUDkxVFl3LXhWMjRCUDB3cndZa3Vidm1pU2UyVXN3MkNiNkI5R2p0ZUprZ2ZZaEdjTzg4R3JodFdD?oc=5",
-              "source": "블루밍비트",
-              "publishedAt": "2026-12-04T16:43:40.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "사랑은 금지, 전쟁은 허용?…중국이 그리는 로봇의 미래",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "12.04",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 1,
-          "articles": [
-            {
-              "title": "사랑은 금지, 전쟁은 허용?…중국이 그리는 로봇의 미래",
-              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1qZjRHb3FGOU04YS1pR2JmeGhndzZuVDBfRGsxaDdqLVdKeTdrWDY4SVU3ZVJTY0R1bFRKWVZBdl9TZm50eFREenA5ME14SmFuRkpWdw?oc=5",
-              "source": "JTBC",
-              "publishedAt": "2026-12-04T12:45:00.000Z",
-              "kind": "news"
-            }
-          ]
         }
       ]
     },
@@ -462,38 +536,106 @@
       "keywords": [
         {
           "word": "다카이치",
-          "count": 10
+          "count": 11
         },
         {
           "word": "정상회담",
           "count": 9
         },
         {
-          "word": "북중",
-          "count": 7
-        },
-        {
-          "word": "미국",
-          "count": 6
+          "word": "생산",
+          "count": 8
         },
         {
           "word": "한일",
+          "count": 7
+        },
+        {
+          "word": "차단",
           "count": 6
         },
         {
-          "word": "젠슨",
-          "count": 5
+          "word": "언론",
+          "count": 6
         },
         {
-          "word": "수입",
-          "count": 5
+          "word": "후쿠",
+          "count": 6
         },
         {
-          "word": "생산",
-          "count": 5
+          "word": "회담",
+          "count": 6
         }
       ],
       "items": [
+        {
+          "title": "일 언론 \"한일, 1월초 후쿠이 온천마을서 정상회담 조율 중\"",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "한일 정상회담, 1월 초 후쿠이현 온천에서 열린다",
+              "source": "조선일보"
+            },
+            {
+              "title": "\"한일, 1월 초 日 후쿠이 온천마을서 정상회담 조율 중\"-日 언론",
+              "source": "MBC 뉴스"
+            },
+            {
+              "title": "일본 언론 “한·일 정상, 1월초 후쿠이 온천마을서 회담 전망···현재 조율 중”",
+              "source": "경향신문"
+            }
+          ],
+          "span": "12.04",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 6,
+          "articleCount": 6,
+          "articles": [
+            {
+              "title": "일 언론 \"한일, 1월초 후쿠이 온천마을서 정상회담 조율 중\"",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9rcFpjcG5Mb2dXLXZFeUh5RWM2UXVDb2N0X05iYWh6azJfUDFJMjVDMUF6MlhwZDVKQjlUS0htcXpRS1RrcXR3dUZVNHhoRnp1NXpCUDZncjllYWw0Qnc?oc=5",
+              "source": "YTN",
+              "publishedAt": "2026-12-04T14:05:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "한일 정상회담, 1월 초 후쿠이현 온천에서 열린다",
+              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZVdsMjhqLUZHel9neVF1bFpURExfY2RfQTZBclUzY21QRzhJeVp5c3RUckttQXM3UFJlR294VTV4OWk5MElUdFd6c09BRGlYQWJPYkJ2bk9ZZW8zY1I2cW5NemlqaVAwbkhBVkZsdVNrajJERFROVmVMUlpWMlQ3T3R5UXUxbWUzT09zd3RFM3ZScWRwNXJpbnNueTk4dw?oc=5",
+              "source": "조선일보",
+              "publishedAt": "2026-12-04T01:52:43.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "\"한일, 1월 초 日 후쿠이 온천마을서 정상회담 조율 중\"-日 언론",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9lV1c1VmpMTXBpaTRyY3F6UVhRN24xUk1ud3NTTzd5NTlmRnJTdmJkVHgzZWx2SG9UdjZJMF9MbWF4cDdEWk4tNnNLWjRuT1lnUDlUM1RJcW9tYWNQN3ZSMmFmdmx0WVlBTmNUUHlQemtMWmRn0gF0QVVfeXFMTkxEa0h6TnZnZTRtaXVuZ0FMakhveDBsOWhZQWdaekZRYzFQZkdyZGd4S1JsdlBhUGF3eEFNX0QwdGI0bzZKdTlVdzVZRm91djdqczR4OHZqR2kwYXFlbkZ6ZDBxaXVHVkVOLWNrLTItdnNoWUM?oc=5",
+              "source": "MBC 뉴스",
+              "publishedAt": "2026-12-04T01:29:10.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "일본 언론 “한·일 정상, 1월초 후쿠이 온천마을서 회담 전망···현재 조율 중”",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xb1hsX0hlWXlYS3ZkZlFhRzBWeENNSkdmV05TeWUtVjJGOUhZcEw3bm8wZDA3d2ZJNU8ta1FmdVp6VlpqTEVFczNBUVNmQ0QwamRoUlRZS2NzUdIBX0FVX3lxTFBNVlRobWp1MDZrWmxiQ2FrckhtUUJsUHQtcV9uNFAtLTRlQUc2RHZtaklKSDl1U2lLTTZvcm85Ym1YOG9nYTdCOVRSMS1lNERYRXlDTS10TDFLVDJSUS1J?oc=5",
+              "source": "경향신문",
+              "publishedAt": "2026-12-04T01:20:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "일본 언론 \"한일, 1월초 후쿠이현 온천마을서 정상회담 조율중\"",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yVFhuVElmTFlsZEVDYU5Oc05ZZWRfVEJ6WGU3dm9UaWM3UW96UFd3RElfQVl3MXBQc0RLSVpUdE04SWlxSm1ReUhuRFNGZTA5ams0ai1Ob2M5QW53OVAxM2dCdnV3NEU?oc=5",
+              "source": "연합뉴스TV",
+              "publishedAt": "2026-12-04T00:42:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "日언론 \"한일, 1월초 日후쿠이 온천마을서 정상회담 조율중\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mRDRHaVFsVDJyT3lUaDcxb3RvX1Q0N0dvakQ1N1dWelM2STFEdm03SXlIRTVPQlAzN0l4azhUa3NCb3B2WVBkU2swMHRUeWpZRkY2UzhMZ2NqVTTSAWBBVV95cUxOLVNfWl93UFl0SnNwNXRxQUZQQ2xnQWd4cnZYQTVMcktvNkNIX3FwVE4wbzZWZWFPb0tsMzBxLTBoSDd1dTRJNjVUaEVFNUQ2QXVNNzZUVnB3b0JzdWdrdU0?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-04T00:31:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
         {
           "title": "美의회, 중국車 수입·판매·현지 생산 2042년까지 금지 추진",
           "summary": "",
@@ -504,25 +646,32 @@
               "source": "조선일보"
             },
             {
-              "title": "미국 의회, 중국차 수입·판매·현지 생산 2042년까지 금지 추진",
-              "source": "MBC 뉴스"
+              "title": "美의회, 최소 2042년까지 중국車 진입 차단 추진…현지 생산도 금지",
+              "source": "아시아경제"
             },
             {
-              "title": "美의회, 중국車 2042년까지 수입·현지 생산 원천 봉쇄 추진…초당적 법안 합의",
-              "source": "타임뉴스"
+              "title": "미국 의회, 중국차 수입·판매·현지 생산 2042년까지 금지 추진",
+              "source": "MBC 뉴스"
             }
           ],
           "span": "12.04",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 4,
-          "articleCount": 4,
+          "sourceCount": 6,
+          "articleCount": 6,
           "articles": [
             {
               "title": "美 의회 \"중국車 수입·판매, 최소 2042년까지 금지\" 초당적 추진",
               "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcjRJZ1d2dmRuSVI3cEQzQUNZQlM5WGkzR2I2NHU3VGZXam9jZF9waVRzNkg4U3ROVVVSdThkbWdnUUIxX1JDNnRnYW1PT2NZSWluMlEyZzlfSnlqazl2ZEI4MDJocDhPT1V6bTNENHNURUY5Uzk5dHRZdkIwQVd5Yld4SXdUWmgzR1l3LWJwcTFHNXhmblQ3N014TGIxZw?oc=5",
               "source": "조선일보",
               "publishedAt": "2026-12-04T06:33:45.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "美의회, 최소 2042년까지 중국車 진입 차단 추진…현지 생산도 금지",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1iTUphOHN3bXRwZWhiVTZwQUlwdEczUjBQbnBMd25LeENrQlk0N2hUYVBScm1WYTR1bndkSl81YU1maWlQcFpUYklQaG1MU0NVR01fbFVYVF96a2xQVkktMQ?oc=5",
+              "source": "아시아경제",
+              "publishedAt": "2026-12-04T03:51:07.000Z",
               "kind": "news"
             },
             {
@@ -541,113 +690,16 @@
             },
             {
               "title": "美의회, 중국車 수입·판매·현지 생산 2042년까지 금지 추진",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kcEJUMHhzUjRkenphblotbWt5bTV6V1JuZUpWMDRZVi1lME1sYmlGa2pWWVRCbFkyS1hoaDF6NWNYZXJEdHdMS3Yyc3A3SlhpdlRGeFRDd3c3U3d6dWlMMtIBYEFVX3lxTE1kcEJUMHhzUjRkenphblotbWt5bTV6V1JuZUpWMDRZVi1lME1sYmlGa2pWWVRCbFkyS1hoaDF6NWNYZXJEdHdMS3Yyc3A3SlhpdlRGeFRDd3c3U3d6dWlMMg?oc=5",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXSGduRGpBbUcxb2U1MjVOcEV4VmJsMUVzaExTX3JmTjZneHc3cEp5V3BMV0x5enJCOWN2UHRNOW5JMERfZTlYQ1pGNjZlYmIwSXlxQ19JMVlTWE3SAWBBVV95cUxNZHBCVDB4c1I0ZHp6YW5aLW1reW01eldSbmVKVjA0WVYtZTBNbGJpRmtqVllUQmxZMktYaGgxejVjWGVyRHR3TEt2MnNwN0pYaXZURnhUQ3d3N1N3enVpTDI?oc=5",
               "source": "연합뉴스",
               "publishedAt": "2026-12-03T23:43:44.000Z",
               "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "일본 언론 \"한일, 1월초 후쿠이현 온천마을서 정상회담 조율중\"",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "\"한일, 1월 초 日 후쿠이 온천마을서 정상회담 조율 중\"-日 언론",
-              "source": "MBC 뉴스"
             },
             {
-              "title": "“한일 정상, 1월 초 일본 후쿠이현 온천마을서 정상회담 조율 중”",
-              "source": "경향신문"
-            },
-            {
-              "title": "일본 언론 “한일, 1월초 일본 온천마을서 정상회담 조율 중”",
-              "source": "KBS 뉴스"
-            }
-          ],
-          "span": "12.04",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 4,
-          "articleCount": 4,
-          "articles": [
-            {
-              "title": "\"한일, 1월 초 日 후쿠이 온천마을서 정상회담 조율 중\"-日 언론",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9lV1c1VmpMTXBpaTRyY3F6UVhRN24xUk1ud3NTTzd5NTlmRnJTdmJkVHgzZWx2SG9UdjZJMF9MbWF4cDdEWk4tNnNLWjRuT1lnUDlUM1RJcW9tYWNQN3ZSMmFmdmx0WVlBTmNUUHlQemtMWmRn0gF0QVVfeXFMTkxEa0h6TnZnZTRtaXVuZ0FMakhveDBsOWhZQWdaekZRYzFQZkdyZGd4S1JsdlBhUGF3eEFNX0QwdGI0bzZKdTlVdzVZRm91djdqczR4OHZqR2kwYXFlbkZ6ZDBxaXVHVkVOLWNrLTItdnNoWUM?oc=5",
-              "source": "MBC 뉴스",
-              "publishedAt": "2026-12-04T01:29:10.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "“한일 정상, 1월 초 일본 후쿠이현 온천마을서 정상회담 조율 중”",
-              "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNVlRobWp1MDZrWmxiQ2FrckhtUUJsUHQtcV9uNFAtLTRlQUc2RHZtaklKSDl1U2lLTTZvcm85Ym1YOG9nYTdCOVRSMS1lNERYRXlDTS10TDFLVDJSUS1J0gFfQVVfeXFMUE1WVGhtanUwNmtabGJDYWtySG1RQmxQdC1xX240UC0tNGVBRzZEdm1qSUpIOXVTaUtNNm9ybzlibVg4b2dhN0I5VFIxLWU0RFhFeUNNLXRMMUtUMlJRLUk?oc=5",
-              "source": "경향신문",
-              "publishedAt": "2026-12-04T01:20:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "일본 언론 “한일, 1월초 일본 온천마을서 정상회담 조율 중”",
-              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBEMjhNQ1FPZTlsTEk3el9aUXlSa3dicjJFV2lsZEtOM0ExVTAxcGxPenpxMFZxR0FUTU1zb1AzZWVwYmN2MXFvanhyb0NJbzlLdm1kWTR3X3dldlNhaXo2TEtVUjZSQQ?oc=5",
-              "source": "KBS 뉴스",
-              "publishedAt": "2026-12-04T00:44:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "일본 언론 \"한일, 1월초 후쿠이현 온천마을서 정상회담 조율중\"",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yVFhuVElmTFlsZEVDYU5Oc05ZZWRfVEJ6WGU3dm9UaWM3UW96UFd3RElfQVl3MXBQc0RLSVpUdE04SWlxSm1ReUhuRFNGZTA5ams0ai1Ob2M5QW53OVAxM2dCdnV3NEU?oc=5",
-              "source": "연합뉴스TV",
-              "publishedAt": "2026-12-04T00:42:00.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "중국군 \"'日 도발행위' 대응 군용기 전투대비순찰\"…일본 반발(종합)",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "중국군 \"'일 도발행위' 대응 군용기 전투대비순찰\"...일본 반발",
-              "source": "YTN"
-            },
-            {
-              "title": "중국군 “일본 도발에 전투대비순찰”…일본 정부 반박",
-              "source": "KBS 뉴스"
-            }
-          ],
-          "span": "12.03",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 4,
-          "articles": [
-            {
-              "title": "중국군 \"'일 도발행위' 대응 군용기 전투대비순찰\"...일본 반발",
-              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMWEMyeFhWbURiMkN6VXVCS3U0SWhKbnJFblYyZDdMbjcyQ0dfc1N0X3VmUFVlYU5UVlBRY0NySVpzbE1vdUxJVmV5OW10dVEzYVFZWjhLWXZsMVpDNDJwSUFRR21xUTFTVmZUQ2ZtZEdWNVUtUWc?oc=5",
-              "source": "YTN",
-              "publishedAt": "2026-12-03T09:07:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "중국군 \"'日 도발행위' 대응 군용기 전투대비순찰\"…일본 반발(종합)",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAxZk5pM2ZtLU1jYnRZTmdfdXlzMVl5ZE5Dc3NNNW13TmpXTFd5Z0FzQW5YbXJ3NG9LWnMzblVkcFU0NHRJX3U3NmFJWkktZFNvV05hZlpMR1U2c0Y4eUQtZtIBYEFVX3lxTFAxZk5pM2ZtLU1jYnRZTmdfdXlzMVl5ZE5Dc3NNNW13TmpXTFd5Z0FzQW5YbXJ3NG9LWnMzblVkcFU0NHRJX3U3NmFJWkktZFNvV05hZlpMR1U2c0Y4eUQtZg?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-03T08:29:57.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "중국군 “일본 도발에 전투대비순찰”…일본 정부 반박",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lM2pNVGtlbV9CLTJycTNlZTRyRjFEWE9iMEVnSjgxc3B1ZXJCdG1fZWlCZ2JqX3lybVpEbEx2dEMta1YtN2JFYTBpTGRTY0NYV2VsamxPQlpjOFE?oc=5",
-              "source": "KBS 뉴스",
-              "publishedAt": "2026-12-03T05:36:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "중국군 \"日도발에 전투대비순찰\" 이례적 발표…日정부 반박",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVMi1CY195dUtqZVVPNGJZSmw0MEpMcHRzQ0FsdjdCbzlWakRDMVdoalk0blV1NjJGRVhJOHc3NUJMbHdHQy13bHUzeVFacktmeFM3OHk5TllSaVU?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-03T05:17:16.000Z",
+              "title": "美 의회, 中 자동차 생산까지 차단…2042년까지 금지 추진",
+              "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWFllN1AyUmY0T3hhckV2STRYaC1CSmZPQ2lHQVJEZExJcTBZeXpGc05hUk43azdYbjZrQVdLWm1Xd1JYX2twRjhXRDRacEpoNzhTemMyNzZiVl9URTJ4WGh4VEFhdVVHSHRSTFI4UlozdWI1UlhJXzU0VUN5VjRFUjdCdENScDg?oc=5",
+              "source": "글로벌이코노믹",
+              "publishedAt": "2026-12-03T23:36:54.000Z",
               "kind": "news"
             }
           ]
@@ -717,7 +769,7 @@
           "articles": [
             {
               "title": "다카이치 일본 총리, 문부상 ‘정치자금 편법모금’ 연루 의혹",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pTV84eml5THhLNDM0VkpkeFpCNWo0aVd3enRRVUNRQXl1TzlzMXNNcmdLdV9qWTNBRjlpS0twQ2R4VlFYa3dnTVBFRUVkNWQzMUpXTVZyNEF4Q1U?oc=5",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE91eUo0WElkVUxFOThnZFltdVhtaThpUFV2RGZjczd5WE1DMVZCNy1RNnE1MnlmSUIxNVhJWERvVTdneXpUY3JKY0E1aEtxRG5QSkZoLXhZaVpJaFlhZHgtNlZ1dDZGZw?oc=5",
               "source": "KBS 뉴스",
               "publishedAt": "2026-12-03T01:31:00.000Z",
               "kind": "news"
@@ -739,44 +791,65 @@
           ]
         },
         {
-          "title": "日여권 '셋째 이상 1천만엔' 저출산 대책 논란…총리도 신중론",
+          "title": "전북자치도, 중국 지방정부와 크루즈·산업단지 협력 모색",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "일 여권 '셋째 이상 천만 엔' 저출산 대책 논란...총리도 신중론",
-              "source": "YTN"
-            },
-            {
-              "title": "일본 여권 '셋째 이상 1천만 엔' 저출산 대책 논란…총리도 신중론",
-              "source": "SBS 뉴스"
+              "title": "전북자치도, 중국 지방정부와 '통(通)의 세 길' 정책공유회의 개최",
+              "source": "누리일보"
             }
           ],
-          "span": "12.02",
-          "days": 1,
+          "span": "12.04~12.05",
+          "days": 2,
           "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
+          "sourceCount": 2,
+          "articleCount": 2,
           "articles": [
             {
-              "title": "일 여권 '셋째 이상 천만 엔' 저출산 대책 논란...총리도 신중론",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1FOHBZZTNEVkN2RnlXQ3NxNnB0MEM5WFVYUm1RWWZFMUxVeEdXNkhWZmRqTVF1U05uUlVOekktZnBLbDFMMGNqR1pBOWgweDlXcENnT2EySy11cV9tOEE?oc=5",
-              "source": "YTN",
-              "publishedAt": "2026-12-02T08:12:00.000Z",
+              "title": "전북자치도, 중국 지방정부와 크루즈·산업단지 협력 모색",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1leWlBV2EtYVBSYjNBdTVTRklUS0xSbmNwMVg2dHdpMkFvVnpKS21NSUZFeWJ4UW9rUmloa1ZURnpJaWhxQW5YSWExTDZxUXI4Q3E2blQxRWRTVTBaZ2tFNzdfU29tQzd0V3c?oc=5",
+              "source": "투데이안",
+              "publishedAt": "2026-12-05T10:25:05.000Z",
               "kind": "news"
             },
             {
-              "title": "일본 여권 '셋째 이상 1천만 엔' 저출산 대책 논란…총리도 신중론",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1RZUdtVHRaeTVNUTBaN05PbjhEY3pjZGZuOWM3Si1odUxURmxYTVV1UDNGY1Q5RElvZ2FaMVROXzliWGw3U0J0REFGdExadzdiWW5IX3VobFRhbGNiRlRoYVAwU0xwT3ktbUE?oc=5",
-              "source": "SBS 뉴스",
-              "publishedAt": "2026-12-02T02:17:36.000Z",
+              "title": "전북자치도, 중국 지방정부와 '통(通)의 세 길' 정책공유회의 개최",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBXMlR6a2RrRzdyckpwM0p1TGx2aDBsM1dCUjNydHBrbFhfTmU3Vmlfd1N3UEZITjl2RTB3cDgzdDVIMmZpNGxQSEd5N2ZMWGNsS0JqY01CN0ZFa3hk?oc=5",
+              "source": "누리일보",
+              "publishedAt": "2026-12-04T09:10:27.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "美 의회, 중국車 시장 진입 차단 추진",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "美 의회, '중국차 시장 진입 차단' 추진…현대차·기아 경쟁 부담 덜까",
+              "source": "조세일보"
+            }
+          ],
+          "span": "12.04",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "美 의회, 중국車 시장 진입 차단 추진",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1oN3hqQ2poT3ZkYk5JY2otSlNrSjMxdjhtR1Z5elp2TFNNcjVWbmVtSXlVRjRaOGFNeEF5NjE0amFBaXlXZGtwVXNsdlE3bFhuR2M2U1Rucl9udTl5dzFSMFJkaGI?oc=5",
+              "source": "매일일보",
+              "publishedAt": "2026-12-04T14:18:24.000Z",
               "kind": "news"
             },
             {
-              "title": "日여권 '셋째 이상 1천만엔' 저출산 대책 논란…총리도 신중론",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uY0RnZzZnUEUxNDJweXJ3WEF6SmlSOUFCaG9BdFZsaFdGQm9BWU95QjctRUFMU2pDbDR4RHNjVFRUdTU4YlBPV2JlX3pFb1plYWNLQ19XVUUyMmPSAWBBVV95cUxQeHJkTkN6ZE5Mb3BzSE5NTW1zSnlxYTFjelpmc2dTdXNiNHk3YS10TmtPbGNpTXI2T0pENHZpWHFnUHpsWmVmS0lUWVJWNGdpd0lsMkdGbWtCSFBkN19Eb24?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-02T02:07:39.000Z",
+              "title": "美 의회, '중국차 시장 진입 차단' 추진…현대차·기아 경쟁 부담 덜까",
+              "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1aRllyWU1zdFBkbkROV1F5QkoxN0puSGNGUVREUXUtUFZPX2hBZ25STzVYTkwzSzA1MlJvNkdHSEd6YTJQR2I1NU9HdEpiNTRVb1BZNGl0R2VURnRuTlZn?oc=5",
+              "source": "조세일보",
+              "publishedAt": "2026-12-04T05:50:00.000Z",
               "kind": "news"
             }
           ]

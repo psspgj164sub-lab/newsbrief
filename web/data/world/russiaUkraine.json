@@ -2,14 +2,14 @@
   "region": "russiaUkraine",
   "label": "러시아·우크라이나",
   "range": {
-    "from": "2026-11-29",
-    "to": "2026-12-05"
+    "from": "2026-11-30",
+    "to": "2026-12-06"
   },
-  "updatedAt": "2026-12-04T21:14:12.559Z",
+  "updatedAt": "2026-12-05T21:11:37.214Z",
   "ai": false,
-  "overview": "최근 1주 러시아·우크라이나 관련 국내 언론 기사 287건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 전쟁·안보 분야의 「\"우크라 영공서 러 미사일 격추 안돼\"…러, 폴란드에 경고(종합)」(기사 8건)입니다.",
+  "overview": "최근 1주 러시아·우크라이나 관련 국내 언론 기사 290건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 전쟁·안보 분야의 「\"우크라 영공서 러 미사일 격추 안돼\"…러, 폴란드에 경고(종합)」(기사 7건)입니다.",
   "stats": {
-    "articles": 287
+    "articles": 290
   },
   "themes": {
     "economy": {
@@ -18,18 +18,10 @@
       "keywords": [
         {
           "word": "김정",
-          "count": 19
+          "count": 18
         },
         {
           "word": "김덕훈",
-          "count": 10
-        },
-        {
-          "word": "협력",
-          "count": 10
-        },
-        {
-          "word": "북한",
           "count": 9
         },
         {
@@ -37,40 +29,105 @@
           "count": 9
         },
         {
-          "word": "외교",
+          "word": "협력",
           "count": 8
         },
         {
-          "word": "푸틴",
+          "word": "마감",
           "count": 8
+        },
+        {
+          "word": "북한",
+          "count": 7
+        },
+        {
+          "word": "외교",
+          "count": 7
         },
         {
           "word": "북러",
-          "count": 8
+          "count": 6
         }
       ],
       "items": [
         {
-          "title": "러시아 증시 알로사, 2%대 상승 마감하며 66루블 기록 : 기업주식정보",
+          "title": "통일부 차관 “북한, 러시아 파병 대가 기대만큼 못 얻어”",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "러시아 증시 알로사, 2%대 상승 마감하며 66루블 기록",
-              "source": "شبكة تواصل الإخبارية"
+              "title": "통일부 차관 北, 러시아 파병 대가 얻었지만 기대만큼 지원 못 받아",
+              "source": "아주경제"
+            },
+            {
+              "title": "통일부 차관 “북한, 러시아 파병 대가 기대만큼 못 얻어” : 국제",
+              "source": "재경일보"
             }
           ],
-          "span": "12.02~12.03",
-          "days": 2,
+          "span": "12.03",
+          "days": 1,
           "hasPress": false,
-          "sourceCount": 2,
+          "sourceCount": 3,
           "articleCount": 3,
           "articles": [
             {
-              "title": "러시아 알로사 2%대 상승 마감하며 66루블선 기록 : 기업주식정보",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5aT3cyTzJaSTVtb1ZKNkxfSnp4VlRJZlRJZ3VNZTZCRFE4WFFMck9Oa29rT0YxTlhia09pQ2lzZ25vU0ZtdjNVNTc1TQ?oc=5",
+              "title": "통일부 차관 北, 러시아 파병 대가 얻었지만 기대만큼 지원 못 받아",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE01RkMwNXdfWS04M1FJNjZ2OFBtdDd3Y0lNYXd6dl93dk1pdlAwenJnUHZtVXlJZFJCazRfRnBIcEZFeURUTXhpbjBnV1RKTmdMbjUtVTlfZlFWZ9IBWEFVX3lxTFBrUWhQSmppRXUyd3hCcENvMExQNFhPWTBacml6TGczNGNkaEZRcDNSMDFTcm90cTdkSHFTYUo0UldhMjltUHJQaVpsRi1Fay1PTmJ5SGkzeW0?oc=5",
+              "source": "아주경제",
+              "publishedAt": "2026-12-03T05:22:54.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "통일부 차관 “북한, 러시아 파병 대가 기대만큼 못 얻어”",
+              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9NWDJCUl9DY01GeVJUZmFTUkE0bUtNSzNnRk5UZllPMzV6MnJVX3J2MjMyR2xGZllEa1piclFsZmNkQ3lTMDdxbW5iRjhNbzFmcS1z?oc=5",
+              "source": "شبكة تواصل الإخبارية",
+              "publishedAt": "2026-12-03T05:17:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "통일부 차관 “북한, 러시아 파병 대가 기대만큼 못 얻어” : 국제",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9XcnNkU3hhVWFVbk5vVVJJbnhUclZhd3F5TlY3U0RRR3lKRzM5NUp6cTNHbzA4ajczc2tDS3NReGdNTURhX2l1RkRxWQ?oc=5",
               "source": "재경일보",
-              "publishedAt": "2026-12-03T03:56:05.000Z",
+              "publishedAt": "2026-12-03T04:42:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "러시아 증시 알로사, 2%대 상승 마감하며 66루블 기록",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "러시아 증시 알로사, 2%대 상승 마감하며 66루블 기록 : 기업주식정보",
+              "source": "재경일보"
+            }
+          ],
+          "span": "12.02~12.05",
+          "days": 3,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 4,
+          "articles": [
+            {
+              "title": "알로사, 러시아 증시 강세 속 2%대 상승 마감",
+              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9jS1dzaTM4a2dGa1ZlQ2lWZkZSNHJEaHJsNkkzRkszQ1RzRFY5TnZ1MThXenAtWWk1V3FXT0xKa25pbmFCTFJFQ2pqXzZLd24yNFJB?oc=5",
+              "source": "شبكة تواصل الإخبارية",
+              "publishedAt": "2026-12-05T04:08:59.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "러시아 증시 알로사, 2%대 상승 마감하며 66루블 기록 : 기업주식정보",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBsQUJCSXdQdkVkc3YwQ3k0cDg5MXVvQ09oUmhhdzd3ZGpmMXlPWEdfN0pXN29xaVpJZGQyWlhKeUlZczFhajVIbnpLNA?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-12-02T03:46:05.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "모스크바 증시 상승세 속 주가 2%대 상승 마감",
+              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9DVjNNTnBMTXNBZFlNODlpMUo4ajFGT1cya1FnV3UxaWl6SG1SYTVyallCWkx4RlF3RFNiYnVBdERUNElGYWtwVEVUSDhvVmxoMTdv?oc=5",
+              "source": "شبكة تواصل الإخبارية",
+              "publishedAt": "2026-12-04T04:07:03.000Z",
               "kind": "news"
             },
             {
@@ -79,12 +136,51 @@
               "source": "شبكة تواصل الإخبارية",
               "publishedAt": "2026-12-02T03:55:58.000Z",
               "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "로스네프트, 러시아 증시서 3.77% 하락 마감 : 기업주식정보",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "러시아 증시 로스네프트 3.77% 하락 마감",
+              "source": "شبكة تواصل الإخبارية"
+            }
+          ],
+          "span": "12.02~12.05",
+          "days": 3,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 4,
+          "articles": [
+            {
+              "title": "러시아 증시 로스네프트 3.77% 하락 마감",
+              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBJOWRObjc3QXBDendTRHlUTXFEYVRnamhZcWROSG42VW9PaEdidFNMVkZBUXozTERLRGVubUtlODNZUURFeTFidFZ1UGlYNC1BbThV?oc=5",
+              "source": "شبكة تواصل الإخبارية",
+              "publishedAt": "2026-12-05T04:02:59.000Z",
+              "kind": "news"
             },
             {
-              "title": "러시아 증시 알로사, 2%대 상승 마감하며 66루블 기록 : 기업주식정보",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBsQUJCSXdQdkVkc3YwQ3k0cDg5MXVvQ09oUmhhdzd3ZGpmMXlPWEdfN0pXN29xaVpJZGQyWlhKeUlZczFhajVIbnpLNA?oc=5",
+              "title": "러시아 증시 로스네프트 3.77% 하락 마감 : 기업주식정보",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE55V3NmVF9QMzF2Y1M1bzR5SXcwRks0OTl5d1ZtTVJreEctaDhxLTF6Q1NuR0JFTlZ0SXRjb0Zma1V1VnBkdkk5QU9naw?oc=5",
               "source": "재경일보",
-              "publishedAt": "2026-12-02T03:46:05.000Z",
+              "publishedAt": "2026-12-05T03:55:06.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "로스네프트, 러시아 증시서 3.77% 하락 마감 : 기업주식정보",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5rbzlnVURNTEl5aEVoNDFYUFV4ZFJJUkFzendqZWtnZUFMSXhpZENtMUJXRkdkVTBGZUxmSXVKelIxaDh6d0xKdXNOMA?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-12-03T03:50:06.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "로스네프트, 러시아 증시서 3.77% 하락 마감",
+              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1EeXhmMlBnMDJzNFRlLW5OZEFvTndlNlFnbnk4aFc3QWNhWEN1YVlMb2ZwVGJwaUd5ZU9UM0l6ZGgwMGtmX1V0TUpWQ25SbzllNjJn?oc=5",
+              "source": "شبكة تواصل الإخبارية",
+              "publishedAt": "2026-12-02T03:43:02.000Z",
               "kind": "news"
             }
           ]
@@ -161,70 +257,6 @@
           ]
         },
         {
-          "title": "통일부 차관 “북한, 러시아 파병 대가 기대만큼 못 얻어”",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "통일부 차관 “북한, 러시아 파병 대가 기대만큼 못 얻어” : 국제",
-              "source": "재경일보"
-            }
-          ],
-          "span": "12.03",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "통일부 차관 “북한, 러시아 파병 대가 기대만큼 못 얻어”",
-              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9NWDJCUl9DY01GeVJUZmFTUkE0bUtNSzNnRk5UZllPMzV6MnJVX3J2MjMyR2xGZllEa1piclFsZmNkQ3lTMDdxbW5iRjhNbzFmcS1z?oc=5",
-              "source": "شبكة تواصل الإخبارية",
-              "publishedAt": "2026-12-03T05:17:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "통일부 차관 “북한, 러시아 파병 대가 기대만큼 못 얻어” : 국제",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9XcnNkU3hhVWFVbk5vVVJJbnhUclZhd3F5TlY3U0RRR3lKRzM5NUp6cTNHbzA4ajczc2tDS3NReGdNTURhX2l1RkRxWQ?oc=5",
-              "source": "재경일보",
-              "publishedAt": "2026-12-03T04:42:00.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "로스네프트, 러시아 증시서 3.77% 하락 마감 : 기업주식정보",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "로스네프트, 러시아 증시서 3.77% 하락 마감",
-              "source": "شبكة تواصل الإخبارية"
-            }
-          ],
-          "span": "12.02~12.03",
-          "days": 2,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "로스네프트, 러시아 증시서 3.77% 하락 마감 : 기업주식정보",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5rbzlnVURNTEl5aEVoNDFYUFV4ZFJJUkFzendqZWtnZUFMSXhpZENtMUJXRkdkVTBGZUxmSXVKelIxaDh6d0xKdXNOMA?oc=5",
-              "source": "재경일보",
-              "publishedAt": "2026-12-03T03:50:06.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "로스네프트, 러시아 증시서 3.77% 하락 마감",
-              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1EeXhmMlBnMDJzNFRlLW5OZEFvTndlNlFnbnk4aFc3QWNhWEN1YVlMb2ZwVGJwaUd5ZU9UM0l6ZGgwMGtmX1V0TUpWQ25SbzllNjJn?oc=5",
-              "source": "شبكة تواصل الإخبارية",
-              "publishedAt": "2026-12-02T03:43:02.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
           "title": "북러, 제품 시험·인증 체계까지 협력 확대…美 “대북제재 이행 의무”",
           "summary": "",
           "whyItMatters": "",
@@ -264,35 +296,35 @@
       "keywords": [
         {
           "word": "우크라",
-          "count": 39
+          "count": 37
         },
         {
           "word": "피해",
-          "count": 17
-        },
-        {
-          "word": "사망",
-          "count": 13
-        },
-        {
-          "word": "드론",
-          "count": 13
+          "count": 16
         },
         {
           "word": "나토",
-          "count": 13
+          "count": 15
         },
         {
-          "word": "확전",
+          "word": "사망",
+          "count": 12
+        },
+        {
+          "word": "드론",
+          "count": 12
+        },
+        {
+          "word": "경고",
           "count": 11
         },
         {
           "word": "대사관",
-          "count": 11
+          "count": 10
         },
         {
-          "word": "경고",
-          "count": 10
+          "word": "폴란드",
+          "count": 9
         }
       ],
       "items": [
@@ -310,15 +342,15 @@
               "source": "중앙일보"
             },
             {
-              "title": "러 \"폴란드, 우크라 영공서 미사일 격추 지원시 상응 대응\"",
-              "source": "뉴시스"
+              "title": "러 “우크라이나 영공서 러 미사일 격추 안돼” 폴란드에 경고",
+              "source": "KBS 뉴스"
             }
           ],
           "span": "12.03~12.04",
           "days": 2,
           "hasPress": false,
-          "sourceCount": 6,
-          "articleCount": 8,
+          "sourceCount": 5,
+          "articleCount": 7,
           "articles": [
             {
               "title": "러, 폴란드에 경고…\"미사일 격추 땐 보복\"",
@@ -332,13 +364,6 @@
               "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hZklOS0FtZUttQXpkNE81cnVlRWdqamc0ZmtJNmxFcFI2dFJ3aDdPdnpCOW1iUzVWVHkycGQzOExaU3gyLThoV0YxWmh4RXlFX0FXSjhB?oc=5",
               "source": "중앙일보",
               "publishedAt": "2026-12-03T16:54:37.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "러 \"폴란드, 우크라 영공서 미사일 격추 지원시 상응 대응\"",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5SZ1dFRW1PcUdhNV9mY19MYzBKQUtDWkVzTjFnYXhBcXN5MHk4WE55YkkwS2xWUGhiRHUtbFM4dzNQNXFYZzl3a3pOaUVjMER4RWpqN3VRbE5IeHhQUFpWcdIBeEFVX3lxTFB4LWJXd0JPRW5Fc1VfQ0xWSkMzTkhJY0FXclRiS2x4NEtadXRJdXVSWlJCRFdUTUFuYVo5T0FjaV9QYmlPSFhLOXV0N2lxVUU4ei1ZVlRxb1dkZWtZU0lLa01zQlQxc1FvTGlETGhpT2hleE5MQ3ExVA?oc=5",
-              "source": "뉴시스",
-              "publishedAt": "2026-12-03T16:40:53.000Z",
               "kind": "news"
             },
             {
@@ -360,6 +385,121 @@
               "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBKZ1VqbWRFOXJfZWRpU1FyZUZXREdjbTZmcmZyR2liVkgzS2dlQWFYWHZLZnJmeWN6WlNhZTdrc1prVXhYQ1RYMndCYjF3TUV3ZzRV?oc=5",
               "source": "뉴스1",
               "publishedAt": "2026-12-03T15:23:53.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "러, 폴란드에 경고장…\"우크라 영공서 러 미사일 격추하면 보복\"",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE55MXBPX1J3UlhPWUxlV2ZqNl9EamVaOE8xZWNsaXhsdlQ5TzJOUmx0RFBUYTZZR0t1bjJGVGhRNnQzbUc4a2VaTVRrUElKSURtMWlrWFZlb2dBVlBSQWVmdjBxcDRoTWM?oc=5",
+              "source": "연합뉴스TV",
+              "publishedAt": "2026-12-03T23:14:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "러시아, 우크라이나 대규모 공습…24명 사망·유럽 외교공관도 피해",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "러시아, 우크라이나에 야간 대규모 공습…최소 4명 사망 17명 부상",
+              "source": "뉴시스"
+            },
+            {
+              "title": "러시아, 우크라 대규모 공습…서방 외교시설까지 피해",
+              "source": "팩트인뉴스"
+            },
+            {
+              "title": "러시아, 우크라 전역 공습에 24명 사망…서방 외교공관도 잇단 피해",
+              "source": "경향신문"
+            }
+          ],
+          "span": "12.03~12.05",
+          "days": 3,
+          "hasPress": false,
+          "sourceCount": 4,
+          "articleCount": 4,
+          "articles": [
+            {
+              "title": "러시아, 우크라이나에 야간 대규모 공습…최소 4명 사망 17명 부상",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCX204V3R6STdGNUg3U2VreG9XNGJPVWk5SXU3UGhpc0FxY1FGZjBBQ0dmcV9WOXNxZVJjUlEzMEZMODVuYjhwS1FkaG52UVAyZ1VTbXRaZWtXOVdycGVxTtIBeEFVX3lxTE1EbkhoN1FhQkQwUlQxeS1UVVVERkhaOHhyX3lfcFZ1bzRXbWlXMFU5LTh1VlNvVjhFY01TQnVEVTBWdFBBa2d1bDBmeXV2MWU5UlBvb21tczFQSWVxYlh4MTdGaEZrU1Bxa2J4LXpFQ2xCV3FfTlBqNg?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-12-05T14:44:06.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "러시아, 우크라이나 대규모 공습…24명 사망·유럽 외교공관도 피해",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5XcllvNVlNWC1MYU9xLVVhN09fMnRmOHB2NjhOZ29DeXBIUnJtU01CU2FCakZ1dnF3YXpRV3dBOVRtTFA2VmR1TEh0MHNFQzNoeGxLaFp3?oc=5",
+              "source": "뉴스21 통신",
+              "publishedAt": "2026-12-04T02:16:37.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "러시아, 우크라 대규모 공습…서방 외교시설까지 피해",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1fY0R6YVZnRkJoNmlSaTZqTVJRZWNkbjl2enlOak1ZMDFFT2RtelFnUVpmVE5lSU00ZlhhWWpfQVVudGN0QkFkYU9PUDV0MjltbndqbnUyZDRNRmg5ajBWMngwd0lkeVBPMjZ2RGpXaXbSAXRBVV95cUxNbGxScG9Rbzk0bkZxM2wwYTlWR2xvUXl1dy1Ib3h3UU1ieDBnbmg1NURPYW12ZGpYNTltcHFRWnBRMnFFMXdPOGYwWjFoekdPdTk4R2pqcXJMMVFMNnYyOHBkdmhiSGZ5R2trWDVWc1VHYmo2MA?oc=5",
+              "source": "팩트인뉴스",
+              "publishedAt": "2026-12-03T04:32:05.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "러시아, 우크라 전역 공습에 24명 사망…서방 외교공관도 잇단 피해",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBQXB3X3ZHbUlhZW1SZUVGYjFmb3ZxRURReDlYSDJnSURsOEVDVkFyZUJFQ3dMYXVkREFUdHM4UDh5VHBIbWxWYWpYWWxOLWFscjlXM1Vxcl9Vd9IBX0FVX3lxTFB6NkhVbDhLOGYydHNaMHcxeS1yR1ZSRFhqeXR0UjdsTy1PWUpWdWtnRDY0MWRjLXpRQ1pSdUpqMDNySzgxZW53dTl0VDUzSm9hR0RNanhGYmlpTHpUanAw?oc=5",
+              "source": "경향신문",
+              "publishedAt": "2026-12-02T23:33:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "루비오 장관 “우크라이나 전쟁, 나토 영토 확산 위험”",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "루비오, NATO 외교장관 회의서 우크라이나 전쟁 확전 경고",
+              "source": "프리진경제"
+            },
+            {
+              "title": "루비오, 우크라이나 전쟁 장기화 속 확전 위험 경고",
+              "source": "VOA 한국어 홈페이지"
+            },
+            {
+              "title": "루비오 美국무, 우크라 전쟁 나토 영토로 확산 가능성 경고",
+              "source": "한국경제"
+            }
+          ],
+          "span": "12.02~12.04",
+          "days": 3,
+          "hasPress": false,
+          "sourceCount": 4,
+          "articleCount": 4,
+          "articles": [
+            {
+              "title": "루비오, NATO 외교장관 회의서 우크라이나 전쟁 확전 경고",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1SblQxZXhqZEtvelVIaW9NanhMS2RzNW1kTVBvLUtmQ2t5QmVob3llQkd3NHpkT2xTN0JOeTdmaXJoaGhIcHFaemF4R04tRTRINktfMUs0VG85RTJtQzlqYlFYMHJIbnRVa0dnVA?oc=5",
+              "source": "프리진경제",
+              "publishedAt": "2026-12-04T03:02:10.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "루비오, 우크라이나 전쟁 장기화 속 확전 위험 경고",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBpdVkzU3BPdTR5dFRTb25IeFRwNWtlZDZ5aEU3T2pyaXlJcHd6TDc0MnpmdW1wTXRlX00zX01wTGdOVDFpY0pTaUhKSVJSVVhNRC10X2QtQVJSQXRBNTJJQ0VVaU3SAWdBVV95cUxQQ2FUTlJYMmdTSFZVMHA3NTZwN0lXRzBPWDB0dlB5Y2FwYmhtZ1N3YU1Kanl1UWxHeTB3WXBpV1Q4dXp6MXczR0psUWJiZUlsc0ZLOTlINTkxdnRic0gxLXFBUTRyc3ZR?oc=5",
+              "source": "VOA 한국어 홈페이지",
+              "publishedAt": "2026-12-02T16:42:41.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "루비오 장관 “우크라이나 전쟁, 나토 영토 확산 위험”",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96eTc4Y2VKczZCZHItMXZ2dU45NXJGdW1WLXdzTHZ6OEd5MEhpenhTNU55VV9zdm5OTG82dUFXRTVRdUZzd2dPUU1QcldTNm5sZGpvODRuUHhMamRzbUpKWtIBeEFVX3lxTE5pajlXT3VpMkZGT096amd0a2JHOUpCczFoemhmdjZ6ZG1WTUNNMHFjRDZ5QU0yTGpaZ2Q1d1RUdFlaQVhTVF9HWDdSOWdva1JsQTZHTmVpeTA4eDdWdWt1LVdMM3dqZGtZbUx2V0NrVGd3ZGpFNW5rSQ?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-12-02T11:37:22.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "루비오 美국무, 우크라 전쟁 나토 영토로 확산 가능성 경고",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BcVFjMzlpSzJHWTdtS2RJa1BZblI5SmhITnZvOVJaRFNRbHp3aWpvMjNFLURPMFlKVVlHZ25rcDVoVEp5V3k0aXRVLUlGcWdfMjF1Y0VpTUFOUQ?oc=5",
+              "source": "한국경제",
+              "publishedAt": "2026-12-02T11:21:13.000Z",
               "kind": "news"
             }
           ]
@@ -419,147 +559,7 @@
           ]
         },
         {
-          "title": "러 \"'북한의 대러 군사지원 중단' 우크라 주장은 거짓\"",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "러시아 “북한의 '대러 군사 지원 중단설'은 허위…우크라이나의 도발”",
-              "source": "SPN 서울평양뉴스"
-            },
-            {
-              "title": "러시아 \"北, 군사 지원 중단 안 해…우크라 주장은 허위\"",
-              "source": "뉴시스"
-            },
-            {
-              "title": "\"꾸며낸 이야기\" 러시아, '北 대러 군사지원 중단' 우크라 주장 부인",
-              "source": "한국경제"
-            }
-          ],
-          "span": "12.02~12.03",
-          "days": 2,
-          "hasPress": false,
-          "sourceCount": 4,
-          "articleCount": 4,
-          "articles": [
-            {
-              "title": "러시아 “북한의 '대러 군사 지원 중단설'은 허위…우크라이나의 도발”",
-              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5paHFadGVGT0pLbWlCX3hrV0p0NURUQWsxenFUUTR3MjM2R2lkWFBnMW4yam1hRWVpM3NFcW1NVnJydEpvRzRtWFNlX180U3l4T2QzSFRSUlcyNXZ3bGU4bFhvRGFYU1BEejVR?oc=5",
-              "source": "SPN 서울평양뉴스",
-              "publishedAt": "2026-12-02T22:10:53.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "러시아 \"北, 군사 지원 중단 안 해…우크라 주장은 허위\"",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1MWS1KSEl3N0l3enV2TXF2Z1hzLXF4MXktX0hQNjBzcDFZSm5XaTVXZHphd1ZPLW1DQXBOc2ZwUVpQN0ZIbV9DRm5tTW91ZUJ6YkNrZ0JLRE5DOXFBd2tqZdIBeEFVX3lxTE1MaDNrczR0ZzBkbFdsTFVjaHJHY09tTnZXU1o0eW5oalBSNUdZdmpjcEhpT19HM2xNSm9Tczc3RW5ObmZZOGZrSXgxR2NCVzRiX0cxVzhvUTdlakZncTJyY0VKTXE5M0d2eVptRFBOZXlCNWFJaUpyOA?oc=5",
-              "source": "뉴시스",
-              "publishedAt": "2026-12-02T14:57:48.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "\"꾸며낸 이야기\" 러시아, '北 대러 군사지원 중단' 우크라 주장 부인",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UUWtsekZyeXpWa3FmZkdrMDFjY3djb2RTcUpOZGhPTEk5UElHRHRWbGZHSGxDQjRQUnNKM045MXZITWFfR1MzT2V0UnFzaE11YVJ2WFNkSF9Udw?oc=5",
-              "source": "한국경제",
-              "publishedAt": "2026-12-02T13:05:35.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "러 \"'북한의 대러 군사지원 중단' 우크라 주장은 거짓\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xU3RQOTE2TXVxNjV5Z01nX2xua29EbFBTaGtnOWdKU01KRTNBTDVVblVTM19vb0lXN0pYVWpiS3NGWmJ6ZUpxOHBkV29aQkRPa3NxOGRaN0NhVDjSAWBBVV95cUxQN3MwSDVtdnRqRzFYeUVJZ25ndmpHUGE3M3ZnWFFWM0g5dEVhcjB3T3JKejdWYXNXWERDd3Jza1UyYy1Dd0dYZzRJMW9LWF9NQWVBTWtCdFg4QVRHXzJacG8?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-02T12:54:16.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "루비오, 우크라이나 전쟁 장기화 속 확전 위험 경고",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "루비오, NATO 외교장관 회의서 우크라이나 전쟁 확전 경고",
-              "source": "프리진경제"
-            },
-            {
-              "title": "루비오 장관 “우크라이나 전쟁, 나토 영토 확산 위험”",
-              "source": "뉴시스"
-            }
-          ],
-          "span": "12.02~12.04",
-          "days": 3,
-          "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
-          "articles": [
-            {
-              "title": "루비오, NATO 외교장관 회의서 우크라이나 전쟁 확전 경고",
-              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1SblQxZXhqZEtvelVIaW9NanhMS2RzNW1kTVBvLUtmQ2t5QmVob3llQkd3NHpkT2xTN0JOeTdmaXJoaGhIcHFaemF4R04tRTRINktfMUs0VG85RTJtQzlqYlFYMHJIbnRVa0dnVA?oc=5",
-              "source": "프리진경제",
-              "publishedAt": "2026-12-04T03:02:10.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "루비오, 우크라이나 전쟁 장기화 속 확전 위험 경고",
-              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBpdVkzU3BPdTR5dFRTb25IeFRwNWtlZDZ5aEU3T2pyaXlJcHd6TDc0MnpmdW1wTXRlX00zX01wTGdOVDFpY0pTaUhKSVJSVVhNRC10X2QtQVJSQXRBNTJJQ0VVaU3SAWdBVV95cUxQQ2FUTlJYMmdTSFZVMHA3NTZwN0lXRzBPWDB0dlB5Y2FwYmhtZ1N3YU1Kanl1UWxHeTB3WXBpV1Q4dXp6MXczR0psUWJiZUlsc0ZLOTlINTkxdnRic0gxLXFBUTRyc3ZR?oc=5",
-              "source": "VOA 한국어 홈페이지",
-              "publishedAt": "2026-12-02T16:42:41.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "루비오 장관 “우크라이나 전쟁, 나토 영토 확산 위험”",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96eTc4Y2VKczZCZHItMXZ2dU45NXJGdW1WLXdzTHZ6OEd5MEhpenhTNU55VV9zdm5OTG82dUFXRTVRdUZzd2dPUU1QcldTNm5sZGpvODRuUHhMamRzbUpKWtIBeEFVX3lxTE5pajlXT3VpMkZGT096amd0a2JHOUpCczFoemhmdjZ6ZG1WTUNNMHFjRDZ5QU0yTGpaZ2Q1d1RUdFlaQVhTVF9HWDdSOWdva1JsQTZHTmVpeTA4eDdWdWt1LVdMM3dqZGtZbUx2V0NrVGd3ZGpFNW5rSQ?oc=5",
-              "source": "뉴시스",
-              "publishedAt": "2026-12-02T11:37:22.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "러시아, 우크라이나 대규모 공습…24명 사망·유럽 외교공관도 피해",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "러시아, 우크라 대규모 공습…서방 외교시설까지 피해",
-              "source": "팩트인뉴스"
-            },
-            {
-              "title": "러시아, 우크라 전역 공습에 24명 사망…서방 외교공관도 잇단 피해",
-              "source": "경향신문"
-            }
-          ],
-          "span": "12.03~12.04",
-          "days": 2,
-          "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
-          "articles": [
-            {
-              "title": "러시아, 우크라이나 대규모 공습…24명 사망·유럽 외교공관도 피해",
-              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5XcllvNVlNWC1MYU9xLVVhN09fMnRmOHB2NjhOZ29DeXBIUnJtU01CU2FCakZ1dnF3YXpRV3dBOVRtTFA2VmR1TEh0MHNFQzNoeGxLaFp3?oc=5",
-              "source": "뉴스21 통신",
-              "publishedAt": "2026-12-04T02:16:37.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "러시아, 우크라 대규모 공습…서방 외교시설까지 피해",
-              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1fY0R6YVZnRkJoNmlSaTZqTVJRZWNkbjl2enlOak1ZMDFFT2RtelFnUVpmVE5lSU00ZlhhWWpfQVVudGN0QkFkYU9PUDV0MjltbndqbnUyZDRNRmg5ajBWMngwd0lkeVBPMjZ2RGpXaXbSAXRBVV95cUxNbGxScG9Rbzk0bkZxM2wwYTlWR2xvUXl1dy1Ib3h3UU1ieDBnbmg1NURPYW12ZGpYNTltcHFRWnBRMnFFMXdPOGYwWjFoekdPdTk4R2pqcXJMMVFMNnYyOHBkdmhiSGZ5R2trWDVWc1VHYmo2MA?oc=5",
-              "source": "팩트인뉴스",
-              "publishedAt": "2026-12-03T04:32:05.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "러시아, 우크라 전역 공습에 24명 사망…서방 외교공관도 잇단 피해",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBQXB3X3ZHbUlhZW1SZUVGYjFmb3ZxRURReDlYSDJnSURsOEVDVkFyZUJFQ3dMYXVkREFUdHM4UDh5VHBIbWxWYWpYWWxOLWFscjlXM1Vxcl9Vd9IBX0FVX3lxTFB6NkhVbDhLOGYydHNaMHcxeS1yR1ZSRFhqeXR0UjdsTy1PWUpWdWtnRDY0MWRjLXpRQ1pSdUpqMDNySzgxZW53dTl0VDUzSm9hR0RNanhGYmlpTHpUanAw?oc=5",
-              "source": "경향신문",
-              "publishedAt": "2026-12-02T23:33:00.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "러 드론 공습에 키이우 독일대사관 피해…우크라 최소 8명 사망",
+          "title": "러시아 공습에 키이우 최소 8명 사망·27명 부상…독일대사관도 피해",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
@@ -568,15 +568,19 @@
               "source": "이데일리"
             },
             {
-              "title": "러시아 공습에 키이우 최소 8명 사망·27명 부상…독일대사관도 피해",
-              "source": "뉴스1"
+              "title": "러 드론 공습에 키이우 독일대사관 피해…우크라 최소 8명 사망",
+              "source": "뉴시스"
+            },
+            {
+              "title": "러시아 공습에 키이우 英 대사관저도 피해",
+              "source": "Chosunbiz"
             }
           ],
-          "span": "12.03",
-          "days": 1,
+          "span": "12.02~12.03",
+          "days": 2,
           "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
+          "sourceCount": 4,
+          "articleCount": 4,
           "articles": [
             {
               "title": "러, 키이우 독일대사관까지 때렸다…우크라 전역 공습에 25명 사망",
@@ -598,6 +602,67 @@
               "source": "뉴스1",
               "publishedAt": "2026-12-02T16:30:43.000Z",
               "kind": "news"
+            },
+            {
+              "title": "러시아 공습에 키이우 英 대사관저도 피해",
+              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNT25ZdVp6TS1OR1k3ZTZfVVBPTFlDSEJSUFRfN2ZCZ0tTNFRHNHB1YWEwQkJaMnZoRTlaSGI4NGk0RThiMWoyRG1QYTh6SUxlbVVPc3FXdkVvN2tGVjJNYWNmcXNKdGNyell4RVVwVkhDNndnRUkyMElrRjUxV1JtMUVIY0RYX081X0RScTF1VnBfWVQ0SUpYamtYdXlRd9IBsgFBVV95cUxQY184UjBFYTVDVE11cUR4dXFYeDFWNnczbmF3aFczMG5OSzdhMWVRa1VUZUw3UEotZGlLQ1otcEdyQ2NaTEM3a2s4djRxOHdVQjhjUnRPQU1IOVR3WVdqYmg3YWl2WkVBRGtuWVpnNGFuWWZfMjVqZzRGLUtzbjhHajI4YUVzM25JcjVSUm54clVVT2N5ckRqQ1E4Y0VrTTVFQnNBRmZ0ZzMxV0c2clpza293?oc=5",
+              "source": "Chosunbiz",
+              "publishedAt": "2026-12-01T15:38:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "러 \"'북한의 대러 군사지원 중단' 우크라 주장은 거짓\"",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "러시아 “북한의 '대러 군사 지원 중단설'은 허위…우크라이나의 도발”",
+              "source": "SPN 서울평양뉴스"
+            },
+            {
+              "title": "러시아 “‘북한, 대러 군사지원 중단’ 우크라이나 주장은 거짓”",
+              "source": "KBS 뉴스"
+            },
+            {
+              "title": "러 “’北 대러 군사지원 중단’ 우크라 주장은 거짓“",
+              "source": "연합뉴스TV"
+            }
+          ],
+          "span": "12.02~12.03",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 4,
+          "articleCount": 4,
+          "articles": [
+            {
+              "title": "러시아 “북한의 '대러 군사 지원 중단설'은 허위…우크라이나의 도발”",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5paHFadGVGT0pLbWlCX3hrV0p0NURUQWsxenFUUTR3MjM2R2lkWFBnMW4yam1hRWVpM3NFcW1NVnJydEpvRzRtWFNlX180U3l4T2QzSFRSUlcyNXZ3bGU4bFhvRGFYU1BEejVR?oc=5",
+              "source": "SPN 서울평양뉴스",
+              "publishedAt": "2026-12-02T22:10:53.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "러시아 “‘북한, 대러 군사지원 중단’ 우크라이나 주장은 거짓”",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15TUJCbjdReFFlM1otWWk1NTMwTzFzTTBjR0VXdThUX29jOXd2VmpjNmJuMElzNXRSRGo3bnVGb3Q3Ymc1R2hsckJSelhCNlhfWTl4QWJmVnJTem8?oc=5",
+              "source": "KBS 뉴스",
+              "publishedAt": "2026-12-02T12:57:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "러 “’北 대러 군사지원 중단’ 우크라 주장은 거짓“",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rT1Vjbm44d256VW5FZmlGSjRhd0U5dnJiR2VGLXR3b2s1NVFTQTYyZmpGOWQzSHE1Ny01TWlybVp2OU1md19rNnhKUGd5STZkUnB6dFJRQjRnWWNNOHAwMW85dm9fNnc?oc=5",
+              "source": "연합뉴스TV",
+              "publishedAt": "2026-12-02T12:56:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "러 \"'북한의 대러 군사지원 중단' 우크라 주장은 거짓\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xU3RQOTE2TXVxNjV5Z01nX2xua29EbFBTaGtnOWdKU01KRTNBTDVVblVTM19vb0lXN0pYVWpiS3NGWmJ6ZUpxOHBkV29aQkRPa3NxOGRaN0NhVDjSAWBBVV95cUxQN3MwSDVtdnRqRzFYeUVJZ25ndmpHUGE3M3ZnWFFWM0g5dEVhcjB3T3JKejdWYXNXWERDd3Jza1UyYy1Dd0dYZzRJMW9LWF9NQWVBTWtCdFg4QVRHXzJacG8?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-02T12:54:16.000Z",
+              "kind": "news"
             }
           ]
         }
@@ -609,95 +674,77 @@
       "keywords": [
         {
           "word": "푸틴",
-          "count": 23
-        },
-        {
-          "word": "우크라",
-          "count": 21
+          "count": 25
         },
         {
           "word": "트럼프",
-          "count": 15
+          "count": 20
+        },
+        {
+          "word": "우크라",
+          "count": 19
         },
         {
           "word": "사망",
-          "count": 13
+          "count": 12
         },
         {
           "word": "젤렌스키",
-          "count": 10
-        },
-        {
-          "word": "드론",
-          "count": 7
+          "count": 8
         },
         {
           "word": "방중",
           "count": 7
         },
         {
-          "word": "협상",
+          "word": "공습",
           "count": 7
+        },
+        {
+          "word": "미중러",
+          "count": 6
         }
       ],
       "items": [
         {
-          "title": "‘스페인 차기 총리’ 페이호, 첫 통화는 젤렌스키···“우크라이나 수호”",
+          "title": "트럼프 \"푸틴 G20 안 올 듯\"…2차 미·중·러 정상회담 불발",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "‘우파 부활’ 스페인 차기 총리 후보, 첫 통화 젤렌스키와…\"우크라이나 수호\"",
-              "source": "JTBC"
+              "title": "트럼프 \"푸틴 G20 안 올 듯\"...미중러 2차 정상회담 불발",
+              "source": "YTN"
             },
             {
-              "title": "스페인 차기 총리 페이호 첫 통화 상대는 젤렌스키…\"우크라 수호\"",
-              "source": "뉴시스"
-            },
-            {
-              "title": "'우파 부활' 스페인 차기총리 첫 통화는 젤렌스키…지지 약속",
+              "title": "트럼프 \"푸틴 G20 안 올 듯\"…미중러 정상회담 재개최 불발",
               "source": "연합뉴스"
             }
           ],
-          "span": "12.02",
+          "span": "12.05",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 5,
-          "articleCount": 5,
+          "sourceCount": 3,
+          "articleCount": 3,
           "articles": [
             {
-              "title": "‘우파 부활’ 스페인 차기 총리 후보, 첫 통화 젤렌스키와…\"우크라이나 수호\"",
-              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1VeUlHZ25QYXhRTE5SV2llQXMtbmdaUUFBc0dPMmZIYXhGQTFLVmE0OW1GYUtjcS1OMG5pVWgyZFhaaldKLVVQeTdZUHY0TlItSk5SUg?oc=5",
-              "source": "JTBC",
-              "publishedAt": "2026-12-02T06:59:00.000Z",
+              "title": "트럼프 \"푸틴 G20 안 올 듯\"…2차 미·중·러 정상회담 불발",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBWYlRNUUIwaFRMeDZ5YUU5WGJQclhyTnFPU3AxNzlaVHdfV25JZmJRRnpodUpjQnlWSUFrUHNhS1pRQ2ZyY1lWT01zbVN6c2Q3M3pQbmdKcnJIUjZoYTZiMXF6eTRTUDFwNFE?oc=5",
+              "source": "SBS 뉴스",
+              "publishedAt": "2026-12-04T16:36:33.000Z",
               "kind": "news"
             },
             {
-              "title": "스페인 차기 총리 페이호 첫 통화 상대는 젤렌스키…\"우크라 수호\"",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5MM1VCcUlQT2FUQmNfLXlIX05yOW9WTEFiNE5xOWJBUjhWVUQ5d2pZRHJIeEpUeng3dzlsVktMV3hxSl9lc1gtdE9wdDE1UlBQekJrRTZhb3J3VExnSjctY9IBeEFVX3lxTE5sOGdoTlJFMGxoMWZfX1NXdVpCTGlEUEMxYzJwVFJqaDRBT3VaVGNPWnZlMGo3SWNiN2RSLVE4bGRMZ0N6Y01uenFaYndJd2dsMHlpQnNBSjFuZFFGVVdIOTVKcHVpdHZDMTdnbXV1azhXdmJ2MlpqNg?oc=5",
-              "source": "뉴시스",
-              "publishedAt": "2026-12-02T02:16:53.000Z",
+              "title": "트럼프 \"푸틴 G20 안 올 듯\"...미중러 2차 정상회담 불발",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1OdE1CMklLSFhyLWVPRklqel9FeUloaHl2c05qc3QxWHlDOTNjX1lRODRYRUFtakViY0FKa1Q5VmFaV2ZNYmpFbzZTNHIwZEtYaE1yNkhIcWphbjRra0E?oc=5",
+              "source": "YTN",
+              "publishedAt": "2026-12-04T16:36:00.000Z",
               "kind": "news"
             },
             {
-              "title": "‘스페인 차기 총리’ 페이호, 첫 통화는 젤렌스키···“우크라이나 수호”",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zdHFmdVdPVWJpRlZtX2Vsd3ltcTluSmUyYmxvVWNBdjAxZzFXMk1XaXJqWXJzYVRqRlY4VnpFanVSNkZpWjRzbGdHc0NCZEFuMWhVWHcwejREUdIBX0FVX3lxTE1xUTZUcUk3UXNWZTcyR2FHUDlxWmkxZGx3VlpnX2E0RHl4WnZ2UFY2OWlSNDdMSjBhNmxKcFF6aHMzZkhCSWs2VU1vS0FRLW15eVlmTExzWkVMS0FNTThz?oc=5",
-              "source": "경향신문",
-              "publishedAt": "2026-12-02T00:21:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "'우파 부활' 스페인 차기총리 첫 통화는 젤렌스키…지지 약속",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TWWl6UzBOaDVxbnBmZ0w3b2VEV0p2Njlia3FXWEJMUjI5SXE2U0VqNldlUmhSdmFvRHRRQ2tMd2k1ZjU5bEkzRC1NN1Fod09BcG5hU3VfLXI1VFU?oc=5",
+              "title": "트럼프 \"푸틴 G20 안 올 듯\"…미중러 정상회담 재개최 불발",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GZ3dSdzJZUFNrUDFWWFcyUlVGaFVZd0hod2cyb0hhYzV0b2tuWVY3S2JNUWlFOFpNRDJnZktBU3FqRGY5cXc4aHF6Z3R6bklCQWpucnZ4WXNBeHPSAWBBVV95cUxNSVZVSWNHaUIzcmlWYnRDNE5pNThVbGhvWHEybjdObHVhNDg2WGYyLTIxZmFGNmg3U1NNb3J0cF9aREVuNzZscXZrd1VPanViaUF3R29wV0dQcXlIc0E2WEQ?oc=5",
               "source": "연합뉴스",
-              "publishedAt": "2026-12-01T23:24:44.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "스페인 차기총리 첫 통화는 '젤렌스키'…우크라, '연정' 변수되나",
-              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Vb1JZRVBnS01Hc1lhaklJZG9tOEdBcDlMSUFNbnFObThjYjlKeE1KMWh3bGhDeXExQTJNd214emg2blJRSjQtZVZYNW1UcEY2Y1RFMElKRWhNNHh5OXFpSDlLRmNGdWxVVHVGaGRkRnhzTUE?oc=5",
-              "source": "마켓인",
-              "publishedAt": "2026-12-01T22:53:07.000Z",
+              "publishedAt": "2026-12-04T16:02:28.000Z",
               "kind": "news"
             }
           ]
@@ -724,7 +771,7 @@
           "articles": [
             {
               "title": "취업 사기로 러시아군 입대…구출 요청",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9PSC10TkJnaGhZcVVaM2xxdXNlRG1XWEc5TEFkR3V3OVRZeTNyazdNeWZFM1dYOXdaTjNNT2s0RmJzYjZ4dGl0SHgzbE1NR0RRbmdDbUpMVTdKT0gwVlHSAWNBVV95cUxQbWQzaFg2U3N5V3Z4cW9lSmxVUXNqUFY3d3lvMmswb1dicW5OaGlIOUtaeVF6d3U2RXNIWEt3RkxNU2VtQnQyMUg2ZVRiY1EtY0U1eUIzTnppTmJOTE9jX1pYUjg?oc=5",
+              "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBtZDNoWDZTc3lXdnhxb2VKbFVRc2pQVjd3eW8yazBvV2Jxbk5oaUg5S1p5UXp3dTZFc0hYS3dGTE1TZW1CdDIxSDZlVGJjUS1jRTV5QjNOemlOYk5MT2NfWlhSONIBY0FVX3lxTFBtZDNoWDZTc3lXdnhxb2VKbFVRc2pQVjd3eW8yazBvV2Jxbk5oaUg5S1p5UXp3dTZFc0hYS3dGTE1TZW1CdDIxSDZlVGJjUS1jRTV5QjNOemlOYk5MT2NfWlhSOA?oc=5",
               "source": "채널A",
               "publishedAt": "2026-12-03T10:25:00.000Z",
               "kind": "news"
@@ -746,45 +793,88 @@
           ]
         },
         {
-          "title": "트럼프 \"푸틴 G20 안 올 듯\"...미중러 2차 정상회담 불발",
+          "title": "‘스페인 차기 총리’ 페이호, 첫 통화는 젤렌스키···“우크라이나 수호”",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "트럼프 \"푸틴 G20 안 올 듯\"…미중러 정상회담 재개최 불발",
-              "source": "연합뉴스"
+              "title": "‘우파 부활’ 스페인 차기 총리 후보, 첫 통화 젤렌스키와…\"우크라이나 수호\"",
+              "source": "JTBC"
+            },
+            {
+              "title": "스페인 차기총리 첫 통화는 '젤렌스키'…우크라, '연정' 변수되나",
+              "source": "마켓인"
             }
           ],
-          "span": "12.05",
+          "span": "12.02",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
+          "sourceCount": 3,
+          "articleCount": 3,
           "articles": [
             {
-              "title": "트럼프 \"푸틴 G20 안 올 듯\"...미중러 2차 정상회담 불발",
-              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE80RGRmbFlBLTJwLWxwZzFZLURMWkM3WjEyelJtaVd1UUpGQXpheHJ2RmZBZnJDd0VwV0k0YlM5NmJPSGttN2dqUE9rT2xlRkw0LXlUN1VzXzdiOTUwU3haT1lGSzBnWDVNenNDVW41VFVvYjdydkE?oc=5",
-              "source": "YTN",
-              "publishedAt": "2026-12-04T16:36:00.000Z",
+              "title": "‘우파 부활’ 스페인 차기 총리 후보, 첫 통화 젤렌스키와…\"우크라이나 수호\"",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1VeUlHZ25QYXhRTE5SV2llQXMtbmdaUUFBc0dPMmZIYXhGQTFLVmE0OW1GYUtjcS1OMG5pVWgyZFhaaldKLVVQeTdZUHY0TlItSk5SUg?oc=5",
+              "source": "JTBC",
+              "publishedAt": "2026-12-02T06:59:00.000Z",
               "kind": "news"
             },
             {
-              "title": "트럼프 \"푸틴 G20 안 올 듯\"…미중러 정상회담 재개최 불발",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GZ3dSdzJZUFNrUDFWWFcyUlVGaFVZd0hod2cyb0hhYzV0b2tuWVY3S2JNUWlFOFpNRDJnZktBU3FqRGY5cXc4aHF6Z3R6bklCQWpucnZ4WXNBeHPSAWBBVV95cUxNSVZVSWNHaUIzcmlWYnRDNE5pNThVbGhvWHEybjdObHVhNDg2WGYyLTIxZmFGNmg3U1NNb3J0cF9aREVuNzZscXZrd1VPanViaUF3R29wV0dQcXlIc0E2WEQ?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-04T16:02:28.000Z",
+              "title": "‘스페인 차기 총리’ 페이호, 첫 통화는 젤렌스키···“우크라이나 수호”",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zdHFmdVdPVWJpRlZtX2Vsd3ltcTluSmUyYmxvVWNBdjAxZzFXMk1XaXJqWXJzYVRqRlY4VnpFanVSNkZpWjRzbGdHc0NCZEFuMWhVWHcwejREUdIBX0FVX3lxTE1xUTZUcUk3UXNWZTcyR2FHUDlxWmkxZGx3VlpnX2E0RHl4WnZ2UFY2OWlSNDdMSjBhNmxKcFF6aHMzZkhCSWs2VU1vS0FRLW15eVlmTExzWkVMS0FNTThz?oc=5",
+              "source": "경향신문",
+              "publishedAt": "2026-12-02T00:21:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "스페인 차기총리 첫 통화는 '젤렌스키'…우크라, '연정' 변수되나",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Vb1JZRVBnS01Hc1lhaklJZG9tOEdBcDlMSUFNbnFObThjYjlKeE1KMWh3bGhDeXExQTJNd214emg2blJRSjQtZVZYNW1UcEY2Y1RFMElKRWhNNHh5OXFpSDlLRmNGdWxVVHVGaGRkRnhzTUE?oc=5",
+              "source": "마켓인",
+              "publishedAt": "2026-12-01T22:53:07.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "러시아 핵무기 개발 심장부서 화재…직원 5명 사망",
+          "title": "러 ‘핵무기 심장부’ 사로프 핵센터서 화재…직원 5명 사망",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
+              "title": "러시아 핵무기 개발 심장부서 화재…직원 5명 사망",
+              "source": "한국일보"
+            }
+          ],
+          "span": "12.04~12.05",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
               "title": "러 ‘핵무기 심장부’ 사로프 핵센터서 화재…직원 5명 사망",
-              "source": "한겨레"
+              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQY1M1bzBaX0prOGRMZlFzMUFwX3otRkNhMjRpN0ZpUmtSbUhuU0ctUHFCTGFTQktOSGRwb0lFMXZyZnVIa1VrUUxHWXhwZU9NUzFmbnRqbFhYb0tFUGpCLUI1b21fMjNpOG54TmxjY3l0Tm40dGR2OGNuOU56bHJCVUZn?oc=5",
+              "source": "한겨레",
+              "publishedAt": "2026-12-05T07:06:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "러시아 핵무기 개발 심장부서 화재…직원 5명 사망",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE96bTEySWZsMG5GZ1NQbEF0bWVaMzc5cHByM0tFY1dYMFpQbTJreXZ5NWhtM0w0Zk5QZm9oWGNqUWRLZVUyTGFfUWpTa2l2NEJ5bkljRkE2M1RDdGc4YkxHaVJiWnNlVUFrNEFKb0FNX0N3X3fSAXNBVV95cUxPem0xMklmbDBuRmdTUGxBdG1lWjM3OXBwcjNLRWNXWDBaUG0ya3l2eTVobTNMNGZOUGZvaFhjalFkS2VVMkxhX1FqU2tpdjRCeW5JY0ZBNjNUQ3RnOGJMR2lSYlpzZVVBazRBSm9BTV9Dd193?oc=5",
+              "source": "한국일보",
+              "publishedAt": "2026-12-04T12:02:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "투스크 폴란드 총리, 7~9일 방중해 시진핑 면담…우크라 종전·미중러 회담 논의 주목",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "투스크 폴란드 총리, 내주 시진핑 만난다…우크라 종전 논의 전망",
+              "source": "뉴스1"
             }
           ],
           "span": "12.04",
@@ -794,17 +884,17 @@
           "articleCount": 2,
           "articles": [
             {
-              "title": "러시아 핵무기 개발 심장부서 화재…직원 5명 사망",
-              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE96bTEySWZsMG5GZ1NQbEF0bWVaMzc5cHByM0tFY1dYMFpQbTJreXZ5NWhtM0w0Zk5QZm9oWGNqUWRLZVUyTGFfUWpTa2l2NEJ5bkljRkE2M1RDdGc4YkxHaVJiWnNlVUFrNEFKb0FNX0N3X3fSAXNBVV95cUxPem0xMklmbDBuRmdTUGxBdG1lWjM3OXBwcjNLRWNXWDBaUG0ya3l2eTVobTNMNGZOUGZvaFhjalFkS2VVMkxhX1FqU2tpdjRCeW5JY0ZBNjNUQ3RnOGJMR2lSYlpzZVVBazRBSm9BTV9Dd193?oc=5",
-              "source": "한국일보",
-              "publishedAt": "2026-12-04T12:02:00.000Z",
+              "title": "투스크 폴란드 총리, 7~9일 방중해 시진핑 면담…우크라 종전·미중러 회담 논의 주목",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rOTV6VjgwcmpLNWVxNlk5RWFwYWlndzM2TFlfX0M5WlZtR3d0SkZ1dVlncjl3R2M2QXhvRXJnZzd1Ql9kWXNyd1BVTTAxOHNpOHF1WVF5Tl9fQQ?oc=5",
+              "source": "파이낸셜뉴스",
+              "publishedAt": "2026-12-04T12:46:12.000Z",
               "kind": "news"
             },
             {
-              "title": "러 ‘핵무기 심장부’ 사로프 핵센터서 화재…직원 5명 사망",
-              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQY1M1bzBaX0prOGRMZlFzMUFwX3otRkNhMjRpN0ZpUmtSbUhuU0ctUHFCTGFTQktOSGRwb0lFMXZyZnVIa1VrUUxHWXhwZU9NUzFmbnRqbFhYb0tFUGpCLUI1b21fMjNpOG54TmxjY3l0Tm40dGR2OGNuOU56bHJCVUZn?oc=5",
-              "source": "한겨레",
-              "publishedAt": "2026-12-04T10:04:00.000Z",
+              "title": "투스크 폴란드 총리, 내주 시진핑 만난다…우크라 종전 논의 전망",
+              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9aWWlFa2xMb28yT2o0NFJoaHBoOFBrdWJvZUVtd0JqTDU1ZGJjZ2R4Ujd6Mk02X1JITVV4M2szODAtMGZIcHlRRGFsMXVNcDQzeFVz?oc=5",
+              "source": "뉴스1",
+              "publishedAt": "2026-12-04T12:34:32.000Z",
               "kind": "news"
             }
           ]
@@ -837,38 +927,6 @@
               "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PUWxGQnNMd19ySVlxY1NhNElqX0Z3RW1OTjFESENXV2VJRk5HMk9hUVFsS1kxWGMyaVNtSHV3TmdZTk90TzJJTnYxQmpnQndKTTRoa3V4dzd1TmxleDJURtIBYEFVX3lxTE9PUWxGQnNMd19ySVlxY1NhNElqX0Z3RW1OTjFESENXV2VJRk5HMk9hUVFsS1kxWGMyaVNtSHV3TmdZTk90TzJJTnYxQmpnQndKTTRoa3V4dzd1TmxleDJURg?oc=5",
               "source": "연합뉴스",
               "publishedAt": "2026-12-04T08:58:01.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "'두마리 토끼' 다 잡겠다?…김정은, 방중 기간 러시아에도 손짓",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "'두마리 토끼' 다 잡기?…방중 기간 러시아도 챙긴 김정은",
-              "source": "연합뉴스 한민족센터"
-            }
-          ],
-          "span": "12.04",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "'두마리 토끼' 다 잡겠다?…김정은, 방중 기간 러시아에도 손짓",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5wS3hrendtZEItUnlfR1FMQjFPM1FRX0R0Y1JVRUtWT2E5QWRvR1l0T01JbnZyQl94TXRnRENYcVFuMEFSWFltaHA5SVM1OEhiZ19pMXNnaFVaVVJIZFBUNdIBYEFVX3lxTE5wS3hrendtZEItUnlfR1FMQjFPM1FRX0R0Y1JVRUtWT2E5QWRvR1l0T01JbnZyQl94TXRnRENYcVFuMEFSWFltaHA5SVM1OEhiZ19pMXNnaFVaVVJIZFBUNQ?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-04T02:37:10.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "'두마리 토끼' 다 잡기?…방중 기간 러시아도 챙긴 김정은",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE00SnBpclZieEJZLWFNcENnN3ZzVVFfaGljYnIyMVdqVUVGaDN6VjFmR0pkaXRKUVpTUUhOdXZweDV3MjNHcWFlT3pkV081ZXpjMGhGR0hLeDZ2TkVGa0RmVVpsRHZyTXEtYTZGWUc2dFFDTXBy?oc=5",
-              "source": "연합뉴스 한민족센터",
-              "publishedAt": "2026-12-04T02:37:10.000Z",
               "kind": "news"
             }
           ]

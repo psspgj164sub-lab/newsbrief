@@ -2,14 +2,14 @@
   "region": "africa",
   "label": "아프리카",
   "range": {
-    "from": "2026-11-29",
-    "to": "2026-12-05"
+    "from": "2026-11-30",
+    "to": "2026-12-06"
   },
-  "updatedAt": "2026-12-04T21:14:15.171Z",
+  "updatedAt": "2026-12-05T21:11:39.884Z",
   "ai": false,
-  "overview": "최근 1주 아프리카 관련 국내 언론 기사 157건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 정치 분야의 「아프리카 첫 ‘평화의 소녀상’ 제막 무산…정의연 “일본 압력”」(기사 11건)입니다.",
+  "overview": "최근 1주 아프리카 관련 국내 언론 기사 158건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 정치 분야의 「아프리카 첫 ‘평화의 소녀상’ 제막 무산…정의연 “일본 압력”」(기사 10건)입니다.",
   "stats": {
-    "articles": 157
+    "articles": 158
   },
   "themes": {
     "economy": {
@@ -18,19 +18,19 @@
       "keywords": [
         {
           "word": "상승",
-          "count": 6
+          "count": 8
         },
         {
           "word": "마감",
-          "count": 6
-        },
-        {
-          "word": "수출",
-          "count": 5
+          "count": 8
         },
         {
           "word": "증시서",
-          "count": 5
+          "count": 7
+        },
+        {
+          "word": "기업주식정보",
+          "count": 4
         },
         {
           "word": "투자",
@@ -41,11 +41,11 @@
           "count": 3
         },
         {
-          "word": "협상",
+          "word": "수출",
           "count": 3
         },
         {
-          "word": "심화",
+          "word": "베트남",
           "count": 3
         }
       ],
@@ -64,7 +64,7 @@
           "days": 3,
           "hasPress": false,
           "sourceCount": 2,
-          "articleCount": 5,
+          "articleCount": 4,
           "articles": [
             {
               "title": "앵글로골드아샨티 남아공 증시서 3.68% 상승 마감",
@@ -88,13 +88,6 @@
               "kind": "news"
             },
             {
-              "title": "앵글로아메리칸 남아공 증시서 1.86% 상승 마감",
-              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE43amszY3pZMVRZSVkwSmlNczI3ZUF1aGMwMExPbzRYbWtRbkllWXl4QjNkRXRwdE1wb2RfaEdIckthNTY5WC1va1RyckFEb0haVkVR?oc=5",
-              "source": "شبكة تواصل الإخبارية",
-              "publishedAt": "2026-12-01T04:06:00.000Z",
-              "kind": "news"
-            },
-            {
               "title": "앵글로아메리칸 남아공 증시서 1.86% 상승 마감 : 기업주식정보",
               "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9QcnlfMnBmeHBWdm1LaWpUTm1PcUlFOXBuX2VQVnJWcWNZZTZhekc3WXBDZTBFSC1rV3l5ZzlXeTNSa1drcTFZZmwySQ?oc=5",
               "source": "재경일보",
@@ -104,101 +97,120 @@
           ]
         },
         {
-          "title": "[기획-ASEAN 트레이드] 말레이·싱가포르 교역 31.5% 증가…전자산업이 잇는 두 나라",
+          "title": "쇼프라이트홀딩스, 남아공 증시서 1.90% 상승 마감",
           "summary": "",
           "whyItMatters": "",
-          "headlines": [],
-          "span": "12.04",
-          "days": 1,
+          "headlines": [
+            {
+              "title": "쇼프라이트홀딩스, 남아공 증시서 1.90% 상승 마감 : 기업주식정보",
+              "source": "재경일보"
+            }
+          ],
+          "span": "12.02~12.05",
+          "days": 2,
           "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 1,
+          "sourceCount": 2,
+          "articleCount": 3,
           "articles": [
             {
-              "title": "[기획-ASEAN 트레이드] 말레이·싱가포르 교역 31.5% 증가…전자산업이 잇는 두 나라",
-              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBrUjFFeUVtcVB5ak15ZUFuSVZhZHRUTHp4ek9qZjNoWmxDc3hHVjRBU1VpTEV0Zm1NenJKWlF3VUxXMVJVRW4yM3dKVXkxRWhja19aanREWFd3MThiNzlGOExySUx5OHE4?oc=5",
-              "source": "국제통상신문",
-              "publishedAt": "2026-12-04T08:58:32.000Z",
+              "title": "쇼프라이트홀딩스, 남아공 증시서 1.90% 상승 마감",
+              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5EdkNaTDJPVEU4eGhmelo4aFc3LU14d2c3c3p6QXVQbl9BUFlMc3N6N1JUWXFkR21UUU1EN2dQcFlJWlVYVXVvMk9hNFdHbVl1QlY4?oc=5",
+              "source": "شبكة تواصل الإخبارية",
+              "publishedAt": "2026-12-05T04:16:59.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "쇼프라이트홀딩스, 남아공 증시서 1.90% 상승 마감 : 기업주식정보",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE95UmxIREdmSlEyQm5wOUdvTW5GY0xvUzZINXpXNHpzbVFTTl92dThVMGFzYVVkdjJ1aV95ZmtFWE9FNkhMVjNCNzY5RQ?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-12-05T04:15:06.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "스탠다드은행그룹 남아공 증시서 1.84% 상승 마감",
+              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE90Zk81OHRpWVRlN3k0T3gzSUE4Y3FNRFpfRGtraTdTeF9EbzlsNUQwUkN1eEo1ajhFbV9GdTZiQmc3bEtsamhEZ2otX0Q1T0NEaFkw?oc=5",
+              "source": "شبكة تواصل الإخبارية",
+              "publishedAt": "2026-12-02T04:15:58.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "[기획-ASEAN 트레이드] 수출 31% 늘고도 78억 달러 적자…베트남 수출 호황의 이면",
+          "title": "남아프리카공화국 2026년 10월 생산자물가 상승률 8.1%로 확대 - 뉴스 및 통계",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
-          "span": "12.04",
+          "span": "12.06",
           "days": 1,
           "hasPress": false,
           "sourceCount": 1,
           "articleCount": 1,
           "articles": [
             {
-              "title": "[기획-ASEAN 트레이드] 수출 31% 늘고도 78억 달러 적자…베트남 수출 호황의 이면",
-              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1JSlJQakViMWtsLTE0THlCYnU5ZGVqc2Q2c3dNekZ3WGppRzN0UU04eHpqOHVGTEsxLWZsLVpfdXZudXZQVmpRRmhOZ1lGUENKZ0U3Mm1fVzlQVndQQkg5RTJxQ19VNVhD?oc=5",
-              "source": "국제통상신문",
-              "publishedAt": "2026-12-04T08:43:39.000Z",
+              "title": "남아프리카공화국 2026년 10월 생산자물가 상승률 8.1%로 확대 - 뉴스 및 통계",
+              "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeWtWZl84dUpoZTQydjd3NldFaW1YQUktSVlTUDJVMDBtTjZuWTJCVy1yYnRVeVdpdlo0cGp2bndjNTFkOVdaZEoxYnNWcWpOUnhQbmV6em5BdnB5N0stbGt5QXdiTnBZY09ZRVFYLWpEbVFGYWVtc0wwd2ltbFJMMk5ZRGRVYWw4WDVDeHFtT3c1Wk9OUWpOMHlmU1lBampRTVJ3SG41U20?oc=5",
+              "source": "IndexBox",
+              "publishedAt": "2026-12-05T17:10:26.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "지속 가능한 빈곤 감소를 위한 경제 모델 개발 및 생계 수단 창출.",
+          "title": "도하 포럼 2026: 중앙아시아·걸프·아프리카, 새 무역 회랑 모색 - 뉴스 및 통계",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
-          "span": "12.04",
+          "span": "12.06",
           "days": 1,
           "hasPress": false,
           "sourceCount": 1,
           "articleCount": 1,
           "articles": [
             {
-              "title": "지속 가능한 빈곤 감소를 위한 경제 모델 개발 및 생계 수단 창출.",
-              "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTFRJeTVPcTBFZVFKaTdNY2ptRFBnM1pWMTB5S2o0NjBreENLZVJJb3FSZlA3bzJzcTZlWDY3S0FGdmlYaW0zWVBnTmR6SXAzYzRyaWd3R1BkdkRLbktuM0N6R3doNS12bTV2d2NsRzJPZkhITktvLVpvVjVDOVFXRTQ4T2cwcGtmV1BPVw?oc=5",
-              "source": "Vietnam.vn",
-              "publishedAt": "2026-12-04T06:42:25.000Z",
+              "title": "도하 포럼 2026: 중앙아시아·걸프·아프리카, 새 무역 회랑 모색 - 뉴스 및 통계",
+              "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeGtZcXh1Rl9IUzUxRTJpNkdMbV9IdFlVVVdqZkpHU0QzYWs3YVFXTmpnOVlJRkxQdnUxMVpsamN5SlRYWlUzTVJnbTJQVGY5WHpaN2hkOW1uZUJCTHZxZkIzUGljbTE4a3hKb05pcC1hWWVGODVBNkpFbzJUQVR5NlN2U1kyX25HS2hNcjdWNFZickFldTZ4VzZPdUVwRGp1WFJ5ZHNveEpodw?oc=5",
+              "source": "IndexBox",
+              "publishedAt": "2026-12-05T16:30:24.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "\"중국 투자가 아프리카 산업화를 저해한다\"는 터무니 없는 주장",
+          "title": "AfDB-KIEP 2026 아프리카 경제전망 세미나 개최 | 연구원동정 | 연구원소식",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
-          "span": "12.04",
+          "span": "12.05",
           "days": 1,
           "hasPress": false,
           "sourceCount": 1,
           "articleCount": 1,
           "articles": [
             {
-              "title": "\"중국 투자가 아프리카 산업화를 저해한다\"는 터무니 없는 주장",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYalNUMGttQXF0SHpMMkRHSkgyNUFlWTd5a2xJLTdObmZxYkZoMDNpX0ZDT2w4ZnJ3VjdtYldEMmNFV2t2UjM1NXhsYnJaZUJ0V3BTQUkxWjNqcV9KaUM3THoyVGJ2WkE5dEE?oc=5",
-              "source": "www.cn-insight.kr",
-              "publishedAt": "2026-12-04T03:22:27.000Z",
+              "title": "AfDB-KIEP 2026 아프리카 경제전망 세미나 개최 | 연구원동정 | 연구원소식",
+              "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMW9BdkpoaDVCQlVNajdEY3M2Ym85Y3lVTjdaRk9WeUJHdFNOQk5xQUprTURjMGI5cDdUYVhZaHUtNHNZTHlZeUlYdnYyemoydGRtbHNNS19nLWJvd3REUU9DejVpanBaNHBMb1Qwb2FZcHhjWUpPODRGeTBRYWphX29mWU1BTHNQZFRRWjJjbmtSZ21xcGpRUVMwZWdHSHZpS1dacGlGbW1NS19GTHhUN2lWQ0FqVGY3Z0lkajEwTFRHOW9fWjdtd2sxYURmZw?oc=5",
+              "source": "대외경제정책연구원",
+              "publishedAt": "2026-12-05T13:34:12.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "나이지리아 사이버스토킹법으로 체포된 언론인들, 권력·기술·언론자유의 구조적 충돌",
+          "title": "트럼프 입에서 또 나온 한국…이번엔 \"300% 관세\" 압박",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
-          "span": "12.04",
+          "span": "12.05",
           "days": 1,
           "hasPress": false,
           "sourceCount": 1,
           "articleCount": 1,
           "articles": [
             {
-              "title": "나이지리아 사이버스토킹법으로 체포된 언론인들, 권력·기술·언론자유의 구조적 충돌",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91cy12Z0YxUUZDZ3MxbE1zYzFLN1dxWWYtTW5TbmFDV2ptYzNIeDNJVDJBYUYzczVzWFhTTHd0UWdzdE9ZTkxnZTc5YjRSX3YxTHRiZVBUdlhpMG8?oc=5",
-              "source": "데일리연합",
-              "publishedAt": "2026-12-04T02:40:03.000Z",
+              "title": "트럼프 입에서 또 나온 한국…이번엔 \"300% 관세\" 압박",
+              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5aNG5xcUZOQ3pEdmlOeWQ2VWNJbU5UM212X2lWT1VLV29VVTFPWWxRamx5RXp0cTAwNlI0LVpKMDZtLXFUMDRsZ3lvRUd0SnZwZWc?oc=5",
+              "source": "JTBC",
+              "publishedAt": "2026-12-05T09:40:42.000Z",
               "kind": "news"
             }
           ]
@@ -211,23 +223,11 @@
       "keywords": [
         {
           "word": "UAE",
-          "count": 13
+          "count": 10
         },
         {
           "word": "탈퇴",
-          "count": 11
-        },
-        {
-          "word": "쿼드",
           "count": 8
-        },
-        {
-          "word": "이견",
-          "count": 7
-        },
-        {
-          "word": "우크라",
-          "count": 7
         },
         {
           "word": "이란",
@@ -238,8 +238,20 @@
           "count": 6
         },
         {
-          "word": "유엔",
+          "word": "쿼드",
           "count": 6
+        },
+        {
+          "word": "우크라",
+          "count": 6
+        },
+        {
+          "word": "유엔",
+          "count": 5
+        },
+        {
+          "word": "러시아",
+          "count": 5
         }
       ],
       "items": [
@@ -255,17 +267,13 @@
             {
               "title": "UAE, 수단 휴전·민정 이행 이견에 쿼드 전격 탈퇴",
               "source": "شبكة تواصل الإخبارية"
-            },
-            {
-              "title": "UAE, 수단 휴전·민정 이행 이견에 쿼드 전격 탈퇴 : 국제",
-              "source": "재경일보"
             }
           ],
           "span": "12.02~12.03",
           "days": 2,
           "hasPress": false,
-          "sourceCount": 4,
-          "articleCount": 5,
+          "sourceCount": 3,
+          "articleCount": 3,
           "articles": [
             {
               "title": "UAE, 수단 내전 중재 쿼드 탈퇴 발표…협의체 내 이견",
@@ -287,19 +295,37 @@
               "source": "شبكة تواصل الإخبارية",
               "publishedAt": "2026-12-02T10:09:58.000Z",
               "kind": "news"
-            },
+            }
+          ]
+        },
+        {
+          "title": "미국 \"이란 경제압박 지속할 것…현시점 군사행동 필요없어\"",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
             {
-              "title": "UAE, 수단 휴전·민정 이행 이견에 쿼드 전격 탈퇴 : 국제",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9CNnE5RERvamR1MTQ1dUdHUmZiMjRWcWhpX0hacGhLSlc4YWtkVHdXTHJNaVFWeUNsandOOEpCTWtoWDBGY2lGNGFSYw?oc=5",
-              "source": "재경일보",
-              "publishedAt": "2026-12-02T09:51:16.000Z",
+              "title": "美, 대이란 경제압박 강화 방침…\"현시점서 군사행동 필요없어\"",
+              "source": "연합뉴스"
+            }
+          ],
+          "span": "12.03",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "미국 \"이란 경제압박 지속할 것…현시점 군사행동 필요없어\"",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OakRDamFoa0ZsM1pYRmdqN0syTFZfcHlVMExPeW5rYVc0X196YlRQa3hFa3JKb3lNM3FWRkNEQ0ZwZ3dPUi15cXFiSjZJdnZKNnpXVkV4OGtjN245bFdfcDlVLUg3QjQ?oc=5",
+              "source": "연합뉴스TV",
+              "publishedAt": "2026-12-02T22:47:00.000Z",
               "kind": "news"
             },
             {
-              "title": "UAE, 수단 내전 중재 '쿼드' 전격 탈퇴…\"평화 해법 이견\"",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE54ZE1tTVZaUW1wWVoza0hoMElJVVVPVU5mMjR4U3VWaVNvVnB3Z3RtM1ZkZEs3bEREQTRNYVRWcHBVWE9pVUFMZGI0MFBHcW13cGV2TDY4OW81OVJPVlFjWNIBYEFVX3lxTE54ZE1tTVZaUW1wWVoza0hoMElJVVVPVU5mMjR4U3VWaVNvVnB3Z3RtM1ZkZEs3bEREQTRNYVRWcHBVWE9pVUFMZGI0MFBHcW13cGV2TDY4OW81OVJPVlFjWA?oc=5",
+              "title": "美, 대이란 경제압박 강화 방침…\"현시점서 군사행동 필요없어\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yU2hzZm9hdXg0MXJJNW1QZGVoLUxuVUxhejJBSEVaUGpDRnlGVkhQX1ItNENrSlZFTTBYcHlWbHBoWklHUTRWYTJEdlNiVjZNV2M4b2lpbGZDaFXSAWBBVV95cUxOZHl5MjFLZGVUTXBzVllNTHppYkxyVGx3NUpCblA5ZGZTbTZ6LWNQTmRsVmptN0JVNW83SzRDck9ySERhbjUzTm10TF8wTmhNcXd6N0lBdk9WRkVqY0ZXM0E?oc=5",
               "source": "연합뉴스",
-              "publishedAt": "2026-12-02T09:29:23.000Z",
+              "publishedAt": "2026-12-02T21:43:00.000Z",
               "kind": "news"
             }
           ]
@@ -337,93 +363,61 @@
           ]
         },
         {
-          "title": "UAE “휴전·민간정부 이견”…수단 쿼드서 즉각 탈퇴",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "UAE “휴전·민간정부 이견”…수단 쿼드서 즉각 탈퇴 : 국제",
-              "source": "재경일보"
-            }
-          ],
-          "span": "12.03",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "UAE “휴전·민간정부 이견”…수단 쿼드서 즉각 탈퇴",
-              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1FaTIwRnQ1Ym9mUno5UWkyNmNsdTk3SlRoNzFwN3piMURWUlB5ZTFUTlBmWk9acE5fbGN0OWhaeTFxM2hWdE0zWkVMOXRfM0thbFJR?oc=5",
-              "source": "شبكة تواصل الإخبارية",
-              "publishedAt": "2026-12-02T19:48:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "UAE “휴전·민간정부 이견”…수단 쿼드서 즉각 탈퇴 : 국제",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA4YTVVUnN6YjhmZ25TYWFCclQtaEVWLVNaQm1MRVRQRGpSRzdaaHBFV0d3eDhmRWllekJReXZDc2JGMGtwRTJZNE5VYw?oc=5",
-              "source": "재경일보",
-              "publishedAt": "2026-12-02T19:30:00.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "UAE, '수단 내전'에서 손 떼나… 유엔 사무총장 후보 지원·민주당 주도 미 의회 비판 대비",
+          "title": "후티, 홍해 사우디 항구에 탄도미사일 공격…충돌 격화",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
-          "span": "12.04",
+          "span": "12.05",
           "days": 1,
           "hasPress": false,
           "sourceCount": 1,
           "articleCount": 1,
           "articles": [
             {
-              "title": "UAE, '수단 내전'에서 손 떼나… 유엔 사무총장 후보 지원·민주당 주도 미 의회 비판 대비",
-              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBMRlB6elFNVGt0bm5pVUdWUjBDUVJTQ2JPTHdtOWswaTBWOXJkWVl5dnpDRnJCRnpZR296NkFJcThMTUdEcnVJcFRJSm9kWUR6VHlpbFJ2dnlCWmx0?oc=5",
-              "source": "뉴스핌",
-              "publishedAt": "2026-12-04T12:54:00.000Z",
+              "title": "후티, 홍해 사우디 항구에 탄도미사일 공격…충돌 격화",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5NTy1zSVFWRzdrTExYSmRPVlBiLWJ0Vk82a3FRM0xyRzNxNjlKR0M5VWJ3NzVNLTdlSjZra2U0SGdDdXNjRjVOYlNvaGNZSFhoMTFpdUdRMlNqMWRDZFRfMnJQZjdhaTBNV0w4SEh4c0pabjBz?oc=5",
+              "source": "연합뉴스 한민족센터",
+              "publishedAt": "2026-12-05T14:48:54.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "코스포·한국대드론산업협회, AI 기반 K-대드론 통합 방어체계 로드맵 제시",
+          "title": "\"우크라전쟁서 러시아군 사망자 60만명 넘어\"…매달 5만명 사상",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
-          "span": "12.04",
+          "span": "12.05",
           "days": 1,
           "hasPress": false,
           "sourceCount": 1,
           "articleCount": 1,
           "articles": [
             {
-              "title": "코스포·한국대드론산업협회, AI 기반 K-대드론 통합 방어체계 로드맵 제시",
-              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9waGVEVGw3OE9MV3ZhTWdjWVRoQ1g3ZUZDczBNdy1qTjRYVnY3bWFYaGgxNE9FRGhkXzZEekVCTmFuVElBSFFKZi1NV3RjcDB6TWVOZjJjNloyNFRHd2NnT2E2SG5zWTlnQzhVcQ?oc=5",
-              "source": "데이터넷",
-              "publishedAt": "2026-12-04T09:02:58.000Z",
+              "title": "\"우크라전쟁서 러시아군 사망자 60만명 넘어\"…매달 5만명 사상",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1yXzl6WHc5NzRYUU1BQ3dKRG9IajNVZF9Xb09OaV9NRFJMVHl3QU5Fb0dRVkZESDFMMW9xZmFkU0tCbWNUcTRqamJBbFlUcjZDSjdleDJJalhHVG5fRFNnSNIBeEFVX3lxTFBTX2FhRTFjbTRBYTI1VWdmclV0SXZBOGJtR2ZYMFkzWTZxRDZMOW9MTU42aXJPckNfTzJzVVpBUGgxNTk5LW93dUxlY29DOFNJUHFsOVczcHp3dG1OT3RHRTlTdGJzUDFGRkRwLU05WHFUdVd1bDBQcA?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-12-05T14:08:05.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "수단에서 자유주의 세계질서가 무너진 미래를 보다",
+          "title": "수단 내전 책임론, 유엔 차기 수장 인선의 판을 흔들다",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
-          "span": "12.04",
+          "span": "12.05",
           "days": 1,
           "hasPress": false,
           "sourceCount": 1,
           "articleCount": 1,
           "articles": [
             {
-              "title": "수단에서 자유주의 세계질서가 무너진 미래를 보다",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83Vm9xcGNvQXVlQUNLdjhHSWE0NXZmSXQ4bjA4T3B5V25vb0FVVTZXTmlHMGpoTnpNaC1iVXZ0VmxQeGZsdUtpVHRVbzAyLUo5a0h3M3RpajFTQlU?oc=5",
-              "source": "https://www.pado.kr/",
-              "publishedAt": "2026-12-04T07:06:17.000Z",
+              "title": "수단 내전 책임론, 유엔 차기 수장 인선의 판을 흔들다",
+              "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE40dGF6cEY1d2ZsS0lwNk92WGNrY1U4UmlnNjZmZG5oZ0Jvd2ZZaUpnaHVBYm9QTnRUX0k4M2h0VGd4OUk?oc=5",
+              "source": "한국공공정책신문",
+              "publishedAt": "2026-12-05T09:22:54.000Z",
               "kind": "news"
             }
           ]
@@ -436,15 +430,15 @@
       "keywords": [
         {
           "word": "평화",
-          "count": 17
+          "count": 15
         },
         {
           "word": "소녀상",
-          "count": 16
+          "count": 15
         },
         {
           "word": "무산",
-          "count": 12
+          "count": 11
         },
         {
           "word": "일본",
@@ -452,7 +446,7 @@
         },
         {
           "word": "정의연",
-          "count": 9
+          "count": 8
         },
         {
           "word": "제막",
@@ -460,11 +454,11 @@
         },
         {
           "word": "압박",
-          "count": 6
+          "count": 5
         },
         {
-          "word": "UAE",
-          "count": 5
+          "word": "압력",
+          "count": 4
         }
       ],
       "items": [
@@ -489,8 +483,8 @@
           "span": "12.02~12.03",
           "days": 2,
           "hasPress": false,
-          "sourceCount": 11,
-          "articleCount": 11,
+          "sourceCount": 10,
+          "articleCount": 10,
           "articles": [
             {
               "title": "아프리카 첫 평화의 소녀상 제막 무산…정의연 일본 정부 외교적 압박 주장",
@@ -532,102 +526,6 @@
               "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9MNDUwSWotdlU0ZHRXRTNqTGZOeGx5Wk16YzFVVjFBODBtMmw2ZVAwWldjMUxqdnFqLVF4V29wRnlMLXplV2trdk5LUzBjZnBM0gFQQVVfeXFMT0w0NTBJai12VTRkdFdFM2pMZk54bHlaTXpjMVVWMUE4MG0ybDZlUDBaV2MxTGp2cWotUXhXb3BGeUwtemVXa2t2TktTMGNmcEw?oc=5",
               "source": "더팩트",
               "publishedAt": "2026-12-02T06:32:00.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "나이지리아 주재 北대사, 대통령에 신임장…공식업무 개시",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "나이지리아 주재 북한 대사, 티누부 대통령에게 신임장 제정",
-              "source": "SPN 서울평양뉴스"
-            }
-          ],
-          "span": "12.04",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "나이지리아 주재 北대사, 대통령에 신임장…공식업무 개시",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xaThpdldPbXVNdXBWMmVSZVNPTTlJaURtVnllM0E3WlRfOTRBWHFjdkFhcWNzTEtzRURydnltdHdENndRNVhPQnNZdnpZMGZDanUwM002YnNzWnfSAWBBVV95cUxPc3Bpcm92TGl2ekVVR05TcGFpZkFFMGluVVh5aUt2QlRQUlFXQkRaa05xbjhWNHZvMGR6ZnlKOGFQX2NsMmVjRjJvVHNkdzJ1VjBtaGdTNTZheWZrUTIySjA?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-04T07:47:34.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "나이지리아 주재 북한 대사, 티누부 대통령에게 신임장 제정",
-              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBrTTNwS1pEZl9Ba01vWFRYVFpTd0J1cUNrZS1XRFNFblZ1R1NiUmlWOVpGZnRYTWVrY2NoZ2pBNzE2Z2NfWm1SclhiRkplRThOejhZclZ0Z0NiRlF4SWJFQlhFdlplUHh2RUsw?oc=5",
-              "source": "SPN 서울평양뉴스",
-              "publishedAt": "2026-12-03T22:20:32.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "UAE “휴전·민간정부 이견”…수단 쿼드서 즉각 탈퇴",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "UAE “휴전·민간정부 이견”…수단 쿼드서 즉각 탈퇴 : 국제",
-              "source": "재경일보"
-            }
-          ],
-          "span": "12.03",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "UAE “휴전·민간정부 이견”…수단 쿼드서 즉각 탈퇴",
-              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1FaTIwRnQ1Ym9mUno5UWkyNmNsdTk3SlRoNzFwN3piMURWUlB5ZTFUTlBmWk9acE5fbGN0OWhaeTFxM2hWdE0zWkVMOXRfM0thbFJR?oc=5",
-              "source": "شبكة تواصل الإخبارية",
-              "publishedAt": "2026-12-02T19:48:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "UAE “휴전·민간정부 이견”…수단 쿼드서 즉각 탈퇴 : 국제",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA4YTVVUnN6YjhmZ25TYWFCclQtaEVWLVNaQm1MRVRQRGpSRzdaaHBFV0d3eDhmRWllekJReXZDc2JGMGtwRTJZNE5VYw?oc=5",
-              "source": "재경일보",
-              "publishedAt": "2026-12-02T19:30:00.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "UAE, 수단 내전 중재 '쿼드' 전격 탈퇴…평화 협상 난항 우려",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "UAE, 수단 내전 중재 '쿼드' 전격 탈퇴…\"평화 해법 이견\"(종합)",
-              "source": "연합뉴스"
-            }
-          ],
-          "span": "12.03",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "UAE, 수단 내전 중재 '쿼드' 전격 탈퇴…평화 협상 난항 우려",
-              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBERzM1WWFKQzNRUmhLU2NTMnlOZU1EbjhqU3ZiZFdLenpyQUI4SnJ4VzZ5ZXUzcHRnbERxTmVTUC1nUFNFbThObjFrWHAyenJqYm80cmRuQWlMdzRGMlBFdWprSlc?oc=5",
-              "source": "Dosya Haber",
-              "publishedAt": "2026-12-02T19:38:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "UAE, 수단 내전 중재 '쿼드' 전격 탈퇴…\"평화 해법 이견\"(종합)",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81LXIzR0lRdmkwNkhfLXAtZGJBa0ZSYTJ0UTNEVEdabnA0Zng5MlpLZEpaZkM2c3FkaW9udlV6Q0ZzV2RxalI4c3pYSjgzVGZoQnlEN2RwVG1rRmPSAWBBVV95cUxPeVAzUU1JUkFCU1lTbDgwNlZ3UVNVM0tXWTlKNGljNENMcFpRUXBZX0dNMjg3TmVBdHhfeF9VXzMwLS1oTWNfZFpZUDNMTlRSZG8ySm5kdUZnNVJ2ZjJHR3g?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-02T19:10:44.000Z",
               "kind": "news"
             }
           ]
@@ -692,6 +590,66 @@
               "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ZOFZmeWU4bU9VQ21jeWxJdkpYOTJrT29IaG1tUG9vUnRLSDMySzROUnliVWl1V1NURldXNHdKdnUzeG92cXJBd2VrZkhKbFN2NmpNMk1NSHB2XzgyeUJXdmtFSzJjMXZVaTgwVjZpTXJOWWVC?oc=5",
               "source": "연합뉴스 한민족센터",
               "publishedAt": "2026-12-01T08:19:01.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "지방정부 비리 의혹 제기한 에티오피아 목사, 사흘 만에 석방",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "12.05",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 1,
+          "articles": [
+            {
+              "title": "지방정부 비리 의혹 제기한 에티오피아 목사, 사흘 만에 석방",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBxQnJkRUttY2g5NHdiS2R4MFJyOWhwZEpvNVBUYjc0amZDM3paYS1Edzl3bkR1eGhiUGNjZUpkbWE3SG5OckxLSi12MlFNZjF4bGtCU0Y1bmJnNDVQ0gFcQVVfeXFMUHFCcmRFS21jaDk0d2JLZHgwUnI5aHBkSm81UFRiNzRqZkMzelphLUR3OXduRHV4aGJQY2NlSmRtYTdIbk5yTEtKLXYyUU1mMXhsa0JTRjVuYmc0NVA?oc=5",
+              "source": "기독일보",
+              "publishedAt": "2026-12-05T13:42:09.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "\"조명 꺼\" 남아공 정상회담서 ‘백인 학살 의혹’ 영상 튼 트럼프",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "12.05",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 1,
+          "articles": [
+            {
+              "title": "\"조명 꺼\" 남아공 정상회담서 ‘백인 학살 의혹’ 영상 튼 트럼프",
+              "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ZZjB1REZLUzJ3c01wd1R6dHM5NlJoZ3J0V1FUOE9BQzFWbFltUVRhNFJHSEh6bmpHY01sUmpReWphWnBScGVsaUdBM3FlWUIxSERENXhrQlZodWJrRmMzRXpWb05vcE4wdGtWYmJHSUFvTXhtamtDUHdnTQ?oc=5",
+              "source": "JTBC",
+              "publishedAt": "2026-12-05T09:29:26.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "IWPG, 아프리카연합 초청 카메룬 방문…여성평화교육 협력",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "12.05",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 1,
+          "articles": [
+            {
+              "title": "IWPG, 아프리카연합 초청 카메룬 방문…여성평화교육 협력",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1TU1BhR3RKQ3ItZHBMNXZfSF9mcHRjMEFZT3FaTXYxaGNXNkMzQlBqZFpOYld6R0dKRjY0dnFVM0Q1eUNNRmZCN1h3ekE2Ty1mQnpzcFpobmRqZU1SeFY2clM5WTAzc0U?oc=5",
+              "source": "GIB 거제인터넷방송",
+              "publishedAt": "2026-12-05T01:40:25.000Z",
               "kind": "news"
             }
           ]

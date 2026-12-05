@@ -11,7 +11,7 @@
     "monthsAvailable": 6,
     "monthsTotal": 6
   },
-  "updatedAt": "2026-12-04T21:14:09.852Z",
+  "updatedAt": "2026-12-05T21:11:34.351Z",
   "trends": {
     "months": [
       "2026-07",
@@ -42,7 +42,7 @@
           0,
           4.2,
           1.8,
-          3.5
+          4.5
         ]
       },
       {
@@ -64,7 +64,7 @@
           2.4,
           2.4,
           0,
-          3.2
+          2.4
         ]
       },
       {
@@ -75,29 +75,7 @@
           5.3,
           0,
           0,
-          2.5
-        ]
-      },
-      {
-        "word": "아파트",
-        "values": [
-          2.2,
-          2,
-          1.8,
-          0,
-          3,
-          1.4
-        ]
-      },
-      {
-        "word": "대응",
-        "values": [
-          0,
-          2.7,
-          0,
-          1.8,
-          1.8,
-          2.8
+          3.1
         ]
       },
       {
@@ -108,7 +86,29 @@
           0,
           0,
           0,
-          3.9
+          4.5
+        ]
+      },
+      {
+        "word": "서울",
+        "values": [
+          0,
+          2,
+          0,
+          0,
+          1.8,
+          5.2
+        ]
+      },
+      {
+        "word": "아파트",
+        "values": [
+          2.2,
+          2,
+          1.8,
+          0,
+          3,
+          0
         ]
       }
     ],
@@ -122,12 +122,12 @@
         "change": null
       },
       {
-        "word": "개최",
-        "change": null
+        "word": "서울",
+        "change": 249
       },
       {
-        "word": "서울",
-        "change": 217
+        "word": "개최",
+        "change": null
       },
       {
         "word": "리트",
@@ -158,22 +158,26 @@
     ]
   },
   "stats": {
-    "articles": 1124
+    "articles": 1127
   },
   "ai": false,
   "headline": "최근 6개월 사회: 「서울버스 통상임금 첫 판결…'월 209시간' 인정·1인당 2776만원 추가 지급(종합2보)」",
-  "overview": "2026.07부터 2026.12까지 6개월치 사회 기사 1,124건을 월별로 묶어 이었습니다. 기간 후반으로 갈수록 통상임금, 겨울철, 개최, 서울 언급은 늘고, 최태원, 노소영, 필수의료 언급은 줄었습니다.",
+  "overview": "2026.07부터 2026.12까지 6개월치 사회 기사 1,127건을 월별로 묶어 이었습니다. 기간 후반으로 갈수록 통상임금, 겨울철, 서울, 개최 언급은 늘고, 최태원, 노소영, 필수의료 언급은 줄었습니다.",
   "keyPoints": [],
   "issues": [
     {
       "title": "서울버스 통상임금 첫 판결…'월 209시간' 인정·1인당 2776만원 추가 지급(종합2보)",
       "span": "2026.12",
       "monthCount": 1,
-      "articleCount": 17,
+      "articleCount": 18,
       "summary": "",
       "headlines": [
         {
           "title": "서울버스 통상임금 첫 판결…'월 209시간' 인정·1인당 2776만원 추가 지급(종합2보)",
+          "source": "2026.12"
+        },
+        {
+          "title": "서울 시내버스 통상임금 소송 첫 판결…법원, 월 209시간 기준 인정",
           "source": "2026.12"
         }
       ],
@@ -183,6 +187,13 @@
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95QUNkZmxRNXR4MXF0RUhfSG1tOEVpTklneWRVbWY3Mk92dVhhZ0xGUWkxdVZrWWwyamNrNmlOeEd6dGdKUGhRZjRndmRBcGVnVDZpMlNHRDJBUdIBWEFVX3lxTFBFbGk1VDBrQl9nN1Iycmc3OXdaVy1haGdBVGJjMm5fM0FoTU9zLThJaGRJN3lWVUowcWUwVTZkbUJ1d2JfN3BtaUczZUhubzNsWWotNzlMRTI?oc=5",
           "source": "아주경제",
           "publishedAt": "2026-12-04T07:21:28.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "서울버스 임금소송 첫 판결…법원, 기준시간 209시간 적용",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5zTEF6eEsyRUw1R2FNakFWVWlib0dqd0I2SG9OZFJYa1hyRnJmSDRnSlEtbHNQWGFSQzFleHFEYzIxaG9hSlRoQWZWdzZnNlhaQW93?oc=5",
+          "source": "شبكة تواصل الإخبارية",
+          "publishedAt": "2026-12-05T06:42:01.000Z",
           "kind": "news"
         }
       ],
@@ -249,7 +260,7 @@
       "title": "“다비드상 작은 그것” 넷플릭스, 6억 원 배상 판결 [현장영상]",
       "span": "2026.12",
       "monthCount": 1,
-      "articleCount": 6,
+      "articleCount": 5,
       "summary": "",
       "headlines": [
         {
@@ -269,23 +280,23 @@
       "whyItMatters": ""
     },
     {
-      "title": "러시아 핵무기 연구센터 화재 폭발 사고···5명 사망",
+      "title": "새만금 국제공항 운명 대법원으로…국토부, 취소 판결에 상고",
       "span": "2026.12",
       "monthCount": 1,
       "articleCount": 5,
       "summary": "",
       "headlines": [
         {
-          "title": "러시아 핵무기 연구센터 화재 폭발 사고···5명 사망",
+          "title": "새만금 국제공항 운명 대법원으로…국토부, 취소 판결에 상고",
           "source": "2026.12"
         }
       ],
       "articles": [
         {
-          "title": "러시아 핵무기 연구센터 화재 폭발 사고···5명 사망",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5HMjNFT3lVNkViZzk5T0NYbnJZcktYVkZraUU1N0FIMG5WLThPOUhBNEFsQmJtX3BWamhKdFZVOXE4NEhVSC16WF9abDlIckhQMXgzNw?oc=5",
-          "source": "JTBC",
-          "publishedAt": "2026-12-04T14:25:00.000Z",
+          "title": "국토부, 새만금신공항 기본계획 취소 판결 상고",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE43a2Q3cXZPcWliYXN5T3l6ZURoWE1JYjNfVDNQaElYcnh2N1hmSXJDa0FnUUdDSVc4MFkzcUxUdXJPMFV2TUNrbThqelR1YmM0LVJNX0xHRUhlRWR2ZUE?oc=5",
+          "source": "환경과조경",
+          "publishedAt": "2026-12-05T08:49:00.000Z",
           "kind": "news"
         }
       ],
@@ -315,23 +326,23 @@
       "whyItMatters": ""
     },
     {
-      "title": "정유미 검사장 강등 인사, 항소심도 취소 판결",
-      "span": "2026.12",
+      "title": "휴일 아침 대치동 아파트서 화재…70대 노부부 숨져",
+      "span": "2026.11",
       "monthCount": 1,
       "articleCount": 4,
       "summary": "",
       "headlines": [
         {
-          "title": "정유미 검사장 강등 인사, 항소심도 취소 판결",
-          "source": "2026.12"
+          "title": "휴일 아침 대치동 아파트서 화재…70대 노부부 숨져",
+          "source": "2026.11"
         }
       ],
       "articles": [
         {
-          "title": "정유미 검사, 인사명령 취소 항소심 판결 후 법원 나서",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfelFpanI3VGhZb2R6dEE0SXNycnA4N1Jhd3VUbjlyeGlJV0JTRHZ3XzczQ2V5eTcwaGlIcDdWYXJmaWR6b20wUU1HNG5RUzRTenBtVkRsMlRDc012S3kzeUVMWjRydzdGaEVkSw?oc=5",
-          "source": "파이낸스투데이",
-          "publishedAt": "2026-12-03T09:51:06.000Z",
+          "title": "휴일 아침 대치동 아파트 화재… 70대 부모 사망, 40대 아들 둘 부상",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOU3U2WjlXbDkwM1g1SjhaeDg1MzFwcWN2OHhQVUpTekVlMEVTblNFeXFpc1lQYUdEVHpacG9OcVhQWld1YUhyRm1IZ2phSVVxMkVDQzlHUUtxeWVqU3JGeXE4aFR4NzV5ZVNmNGR1dUs0RkhkdTdEWXRNeTFodkd2Y0owVTMwVktQX0N5M2RhV0Q?oc=5",
+          "source": "조선일보",
+          "publishedAt": "2026-11-29T07:14:00.000Z",
           "kind": "news"
         }
       ],
