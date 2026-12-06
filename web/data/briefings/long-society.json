@@ -11,7 +11,7 @@
     "monthsAvailable": 36,
     "monthsTotal": 36
   },
-  "updatedAt": "2026-12-05T21:11:34.452Z",
+  "updatedAt": "2026-12-06T21:13:32.025Z",
   "trends": {
     "months": [
       "2024-01",
@@ -91,7 +91,7 @@
           0,
           4.2,
           1.8,
-          4.5
+          3.9
         ]
       },
       {
@@ -132,7 +132,7 @@
           2.4,
           7.7,
           5.3,
-          2.8
+          4.2
         ]
       },
       {
@@ -337,48 +337,48 @@
           5.3,
           0,
           0,
-          3.1
+          2.5
         ]
       },
       {
-        "word": "대응",
+        "word": "원인",
         "values": [
           0,
           0,
+          5.6,
           0,
+          4.6,
+          1.6,
+          1.6,
           0,
-          0,
-          0,
-          2.8,
-          2.2,
-          2,
-          5.1,
-          0,
-          3.2,
-          2.2,
-          0,
-          0,
-          1.5,
-          2.9,
-          0,
-          5.8,
-          0,
-          0,
-          3.9,
-          0,
-          0,
-          0,
-          1.4,
           0,
           0,
           2.4,
+          5.6,
+          1.7,
           0,
           0,
-          2.7,
+          1.5,
+          2.3,
+          2.6,
+          3.8,
           0,
-          1.8,
-          1.8,
-          1.7
+          3.3,
+          1.5,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          1.9,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
         ]
       }
     ],
@@ -389,7 +389,7 @@
       },
       {
         "word": "취소",
-        "change": 516
+        "change": 500
       },
       {
         "word": "판결문",
@@ -397,7 +397,7 @@
       },
       {
         "word": "인정",
-        "change": 67
+        "change": 61
       }
     ],
     "falling": [
@@ -412,73 +412,21 @@
       {
         "word": "아파트",
         "change": -57
+      },
+      {
+        "word": "대응",
+        "change": -35
       }
     ]
   },
   "stats": {
-    "articles": 5898
+    "articles": 5893
   },
   "ai": false,
-  "headline": "최근 3년 사회: 「함안소방서, 겨울철 화목보일러 화재 예방 안전수칙 준수 당부」",
-  "overview": "2024.01부터 2026.12까지 36개월치 사회 기사 5,898건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「함안소방서, 겨울철 화목보일러 화재 예방 안전수칙 준수 당부」(4개월), 「트럼프 '10% 글로벌 관세'도 위법 판결」(3개월), 「법원, 정유미 검사장 ’강등’ 인사처분 취소 판결」(2개월)입니다. 기간 후반으로 갈수록 배상, 취소, 판결문, 인정 언급은 늘고, 원인, 저출산, 아파트 언급은 줄었습니다.",
+  "headline": "최근 3년 사회: 「트럼프 '10% 글로벌 관세'도 위법 판결」",
+  "overview": "2024.01부터 2026.12까지 36개월치 사회 기사 5,893건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「트럼프 '10% 글로벌 관세'도 위법 판결」(3개월), 「영등포소방서, 겨울철 난방기구 화재 예방수칙 홍보」(3개월), 「뉴진스, 어도어에 완패…법원, 전속계약 ’유효’ 판결」(2개월)입니다. 기간 후반으로 갈수록 배상, 취소, 판결문, 인정 언급은 늘고, 원인, 저출산, 아파트 언급은 줄었습니다.",
   "keyPoints": [],
   "issues": [
-    {
-      "title": "함안소방서, 겨울철 화목보일러 화재 예방 안전수칙 준수 당부",
-      "span": "2024.05~2026.12",
-      "monthCount": 4,
-      "articleCount": 13,
-      "summary": "",
-      "headlines": [
-        {
-          "title": "함안소방서, 겨울철 화목보일러 화재 예방 안전수칙 준수 당부",
-          "source": "2026.12"
-        },
-        {
-          "title": "영등포소방서, 겨울철 난방기구 화재 예방수칙 홍보",
-          "source": "2024.12"
-        },
-        {
-          "title": "부평소방서, 생활 속 리튬이온 배터리 화재 예방수칙 홍보",
-          "source": "2024.07"
-        },
-        {
-          "title": "김해동부소방서, 봄철 공사장 화재예방 안전수칙 홍보",
-          "source": "2024.05"
-        }
-      ],
-      "articles": [
-        {
-          "title": "남동소방서, 겨울철 화목보일러 화재 예방 당부",
-          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1aSDdrei1UUm1tYXJ6WTJseFhvd2kzUFRYWGdPSGZxa1RWdVNnZUpUVnQ3NURuYmZJSm5aOHRYMno0MzdLRWc?oc=5",
-          "source": "FPN-소방방재신문",
-          "publishedAt": "2026-12-04T07:30:00.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "영등포소방서, 겨울철 난방기구 화재 예방수칙 홍보",
-          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE02ZDJBLU5MV3BBdXdYU3RkRjlYZ3JYbTJORG5GRDZLQkZXbXk4QzlKSG1wSHM5QlVyamIwYVNmenhqQ1NxTWc?oc=5",
-          "source": "FPN-소방방재신문",
-          "publishedAt": "2024-12-26T08:00:00.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "부평소방서, 생활 속 리튬이온 배터리 화재 예방수칙 홍보",
-          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBkNGtoQ0UwVHdnSVNRWjl6NlMwQVF3dUZvZVZQY3J5bi1ZNlZxUTlpdDRCY3l5ZVgyQVpMTkQ5cmRQYjVvT1E?oc=5",
-          "source": "FPN-소방방재신문",
-          "publishedAt": "2024-07-26T07:00:00.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "김해동부소방서, 봄철 공사장 화재예방 안전수칙 홍보",
-          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1qdWctb2h0ME5PU2w1UGMyT2c0UUhPQ25lQTJGZ0JkQWVRQ2VFNXJkeXNHVHU2ZVd2NlFCb3JkVHlZVUd2emc?oc=5",
-          "source": "소방방재신문",
-          "publishedAt": "2024-05-14T07:00:00.000Z",
-          "kind": "news"
-        }
-      ],
-      "whyItMatters": ""
-    },
     {
       "title": "트럼프 '10% 글로벌 관세'도 위법 판결",
       "span": "2026.02~2026.06",
@@ -536,45 +484,45 @@
       "whyItMatters": ""
     },
     {
-      "title": "법원, 정유미 검사장 ’강등’ 인사처분 취소 판결",
-      "span": "2026.06~2026.12",
-      "monthCount": 2,
-      "articleCount": 12,
+      "title": "영등포소방서, 겨울철 난방기구 화재 예방수칙 홍보",
+      "span": "2024.05~2024.12",
+      "monthCount": 3,
+      "articleCount": 8,
       "summary": "",
       "headlines": [
         {
-          "title": "법원, 정유미 검사장 '강등 인사' 2심도 취소 판결",
-          "source": "2026.12"
+          "title": "영등포소방서, 겨울철 난방기구 화재 예방수칙 홍보",
+          "source": "2024.12"
         },
         {
-          "title": "법원, 정유미 검사장 ’강등’ 인사처분 취소 판결",
-          "source": "2026.06"
+          "title": "부평소방서, 생활 속 리튬이온 배터리 화재 예방수칙 홍보",
+          "source": "2024.07"
         },
         {
-          "title": "법무부, ‘대장동 항소 포기 비판’ 정유미 검사 인사 취소 판결에 항소",
-          "source": "2026.06"
+          "title": "김해동부소방서, 봄철 공사장 화재예방 안전수칙 홍보",
+          "source": "2024.05"
         }
       ],
       "articles": [
         {
-          "title": "정유미 검사장 강등 인사, 항소심도 취소 판결",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1zTXBnbXNpX0lmOXhuNFdZaVJnY01hNUxjMWJmZGt3SWZHTFZvTjdYclVfcEVvTUJPMXpEUXg1NVZHM0JucGdxVWdaUlA3dFcxYW9z?oc=5",
-          "source": "شبكة تواصل الإخبارية",
-          "publishedAt": "2026-12-03T08:38:05.000Z",
+          "title": "영등포소방서, 겨울철 난방기구 화재 예방수칙 홍보",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE02ZDJBLU5MV3BBdXdYU3RkRjlYZ3JYbTJORG5GRDZLQkZXbXk4QzlKSG1wSHM5QlVyamIwYVNmenhqQ1NxTWc?oc=5",
+          "source": "FPN-소방방재신문",
+          "publishedAt": "2024-12-26T08:00:00.000Z",
           "kind": "news"
         },
         {
-          "title": "법원, 정유미 검사 ‘강등’ 인사처분 취소 판결…“자발적 사직 유도로 보여”",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQY19vRjFnOG83UUs1cUxoa08yZ2c3WjJ5NjBJZWlNM3pLQnhOUEFsR09Ndk5RYmxtQTVHWHFZS1VGU3p6R2plOEpGOXpJUDd5V0Z5NzlyT253QdIBX0FVX3lxTE9nd0tTa0VJeEFVZDZwOGl4NUJ0TU13MktYNWkzUThKRmlIOElmVWRoM0NHem9hdTZ2b2RVdks2aG1qUUdkaUJyb2xzNjJON1pBeWtOYVltN3ljT1VtNzJ3?oc=5",
-          "source": "경향신문",
-          "publishedAt": "2026-06-11T07:00:00.000Z",
+          "title": "부평소방서, 생활 속 리튬이온 배터리 화재 예방수칙 홍보",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBkNGtoQ0UwVHdnSVNRWjl6NlMwQVF3dUZvZVZQY3J5bi1ZNlZxUTlpdDRCY3l5ZVgyQVpMTkQ5cmRQYjVvT1E?oc=5",
+          "source": "FPN-소방방재신문",
+          "publishedAt": "2024-07-26T07:00:00.000Z",
           "kind": "news"
         },
         {
-          "title": "법무부, 정유미 검사장 강등 취소 1심 판결에 항소",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Ya18wd2pQemhvMF9HR1VWWVVUTjF2bUtrbmhOd0UxQl9hZmtXcW1NNlR5SVdjXzU1ME12QnFUOXZJUW03TEFvanBFY24zR3JLaGtzZEFJczNYWXJOdkZHV25CbTd4MGVlSzR4WEVR0gFyQVVfeXFMTkVMSFVCY1RoRGl2STlqUFZEZEVWR2MwT3VQRWo0LTJKSFRwaXU2aWQ2cmMzTmlLZnlkN3pfVXVVMjI0eGkxejJQbm1POVJtX0ZlOHJuYk5wUzNXUk56SDJyZW41VlJwZ2R3VDBmZ25rM1dR?oc=5",
-          "source": "법률신문",
-          "publishedAt": "2026-06-16T07:00:00.000Z",
+          "title": "김해동부소방서, 봄철 공사장 화재예방 안전수칙 홍보",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1qdWctb2h0ME5PU2w1UGMyT2c0UUhPQ25lQTJGZ0JkQWVRQ2VFNXJkeXNHVHU2ZVd2NlFCb3JkVHlZVUd2emc?oc=5",
+          "source": "소방방재신문",
+          "publishedAt": "2024-05-14T07:00:00.000Z",
           "kind": "news"
         }
       ],
@@ -745,6 +693,40 @@
           "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCTUZlY09FUURFMkR5bG16SGlFWm1CeVRzT2ZrT01WbHV1aUlYdC1FMFlOQnVaemFOY1gxM0tCRVV4RF9hSEJHRkowVGhjUjNCNVJLS1FmMXhHdjQ?oc=5",
           "source": "경기일보",
           "publishedAt": "2024-06-29T07:00:00.000Z",
+          "kind": "news"
+        }
+      ],
+      "whyItMatters": ""
+    },
+    {
+      "title": "회복 탄력성, 현대 교육의 새로운 패러다임",
+      "span": "2024.10~2024.11",
+      "monthCount": 2,
+      "articleCount": 2,
+      "summary": "",
+      "headlines": [
+        {
+          "title": "회복 탄력성, 현대 교육의 새로운 패러다임",
+          "source": "2024.11"
+        },
+        {
+          "title": "핀란드 교육의 새로운 패러다임, 교사의 역할 변화",
+          "source": "2024.10"
+        }
+      ],
+      "articles": [
+        {
+          "title": "회복 탄력성, 현대 교육의 새로운 패러다임",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5aRUpVUVpaaUZpRE1qclpXZzRmRjg2ODdmVTFiaDhTQWQxd1RxOElyNUlWZS12T0NRbWVvQk9TZ05nSWQ4VG9tMDV5cmVuM0dWQUFiaUZ4V3ZSUGlDU3FWZGVfVW9hVjQ?oc=5",
+          "source": "교육플러스",
+          "publishedAt": "2024-11-29T08:00:00.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "핀란드 교육의 새로운 패러다임, 교사의 역할 변화",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1QaVU3QnZmUnNXU1ppcmNJeGpQTzJYbmhNYVRZaTR6OU9pQmtWNHNGc0piZVoxeUxRX1FSNmUzSE1BeG9ncldWNVRCZFh2dC0xQWZFZDF4N2hLYW8zUWNIUFRrV3MtWFU?oc=5",
+          "source": "교육플러스",
+          "publishedAt": "2024-10-31T07:00:00.000Z",
           "kind": "news"
         }
       ],

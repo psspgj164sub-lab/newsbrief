@@ -2,14 +2,14 @@
   "region": "europe",
   "label": "유럽",
   "range": {
-    "from": "2026-11-30",
-    "to": "2026-12-06"
+    "from": "2026-12-01",
+    "to": "2026-12-07"
   },
-  "updatedAt": "2026-12-05T21:11:35.784Z",
+  "updatedAt": "2026-12-06T21:13:33.474Z",
   "ai": false,
-  "overview": "최근 1주 유럽 관련 국내 언론 기사 257건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 정치 분야의 「영국 의회도 ’AI 안경’ 반입 전면 금지…몰카 악용 차단」(기사 7건)입니다.",
+  "overview": "최근 1주 유럽 관련 국내 언론 기사 260건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 정치 분야의 「영국 의회도 ’AI 안경’ 반입 전면 금지…몰카 악용 차단」(기사 7건)입니다.",
   "stats": {
-    "articles": 257
+    "articles": 260
   },
   "themes": {
     "economy": {
@@ -17,15 +17,11 @@
       "summary": "",
       "keywords": [
         {
-          "word": "AI",
+          "word": "마감",
           "count": 10
         },
         {
-          "word": "마감",
-          "count": 9
-        },
-        {
-          "word": "뉴욕증시",
+          "word": "AI",
           "count": 7
         },
         {
@@ -37,19 +33,55 @@
           "count": 6
         },
         {
-          "word": "미국",
-          "count": 6
-        },
-        {
-          "word": "한국",
+          "word": "하락",
           "count": 6
         },
         {
           "word": "폭염",
           "count": 5
+        },
+        {
+          "word": "뉴욕증시",
+          "count": 5
+        },
+        {
+          "word": "유로존",
+          "count": 4
         }
       ],
       "items": [
+        {
+          "title": "유럽증시, 미 고용·오픈AI 이슈에 혼조 마감",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "유럽증시, 미 고용지표와 오픈AI의 '매출 정체' 소화하며 혼조 마감… 주간 기준 2% 상승",
+              "source": "뉴스핌"
+            }
+          ],
+          "span": "12.05",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "유럽증시, 미 고용·오픈AI 이슈에 혼조 마감",
+              "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRW9xbnNJOXVHZ214Q0YyWHlBaEtoRmlDV2Mzem1TbkpNMUJNdTRfdlgtdkpCRGVrZldIR05aNnpsSTZ5ODhaUHlpV25MR2pVUnhEY185TXNkeWhRRjNSQThvNHM4ZWo5VkxCZ3lBMG54ajMxbjA1aTgxTXpjQTRVN3JpbTh5WEtlNEo0SmllOUYxczloYzVVNQ?oc=5",
+              "source": "데일리바이트(DAILY BYTE)",
+              "publishedAt": "2026-12-04T18:40:30.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "유럽증시, 미 고용지표와 오픈AI의 '매출 정체' 소화하며 혼조 마감… 주간 기준 2% 상승",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9VaTZOWUZCX0d4cDZkSnVHdGRpNUxxeElzUmRBN3hoMXdraVZPdUhhS2I2UkI1a25iN0FLdTlmbTdPclBPcmRRSlJIVmlMY0FOZnF2a1FNVkozWm1l?oc=5",
+              "source": "뉴스핌",
+              "publishedAt": "2026-12-04T18:40:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
         {
           "title": "佛 대선, 친시장 우파 성향 칸 시장 급부상…국채금리도 하락",
           "summary": "",
@@ -147,92 +179,55 @@
           ]
         },
         {
-          "title": "\"EU 산업가속화법, 입법 단계부터 전방위 대응 필요\"",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "EU 산업가속화법 대응하려면…\"입법 단계부터 전방위 설득해야\"",
-              "source": "연합뉴스"
-            }
-          ],
-          "span": "12.03",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "\"EU 산업가속화법, 입법 단계부터 전방위 대응 필요\"",
-              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wck80a0VtMFZtUU9yNzNZMnBlNE1QTXdSOEpZY08wWHRWdkFKZ21vcHBwcTVOck9Wa1d5V21WQmZhTjhZVjN2WGJaSXpNRjN1djFjbHZXZFI2NTVaYndaMEJQVXBFRkpDaXd3dUdUeE0?oc=5",
-              "source": "신아일보",
-              "publishedAt": "2026-12-03T07:30:52.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "EU 산업가속화법 대응하려면…\"입법 단계부터 전방위 설득해야\"",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zaHBZVWhWeW92aEVEdTVtQTRjRnpzQjFWQ3hiTkhReFFuM3BJZHdZanJNTm4ydzZ6THBNdEdscEplelJyQ1ZiQXdMODUyUk90S1NSZmtfRGU2ZzZJajdPedIBYEFVX3lxTE9zaHBZVWhWeW92aEVEdTVtQTRjRnpzQjFWQ3hiTkhReFFuM3BJZHdZanJNTm4ydzZ6THBNdEdscEplelJyQ1ZiQXdMODUyUk90S1NSZmtfRGU2ZzZJajdPeQ?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-03T01:10:39.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "EU ‘메이드 인 유럽’ 규정안…프랑스 ‘한·일 포함’에 정면 제동",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "프랑스, EU '메이드 인 유럽' 우대에 한국·일본 포함 반대",
-              "source": "연합뉴스"
-            }
-          ],
-          "span": "12.02",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "EU ‘메이드 인 유럽’ 규정안…프랑스 ‘한·일 포함’에 정면 제동",
-              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVURTN215SzhvREhMcEFGeDdlc2NzOUNNTHdncGpRTkVsR3FFZldXNVJkQlp3TjBoQW13VUZkUkZLYUpyRmppdllwYzlCdEtKZWpldmhqU0FaVXZaVHNiNVZ1dW1tcUU1OEFtSmJSQmtONlpXYy10d2VCS2xKRTFCZmVB?oc=5",
-              "source": "한겨레",
-              "publishedAt": "2026-12-02T00:11:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "프랑스, EU '메이드 인 유럽' 우대에 한국·일본 포함 반대",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NUnlfaFNFNmlwZjFhRG5jOC1Wc2hHSmoyeHNYSmRiNldsbVpnVm5CU3A1VGVyc05zaGpaN2V3dXpiSUJhWDY3Umt0M1lmS3FoeU85dU1UWWU4VmfSAWBBVV95cUxQSkZTMm1IOUxBa3VOU2FQZVdmdWxjMGE1cUpQYkJEcWtQaGdKcERnaDl1SE5NUms4UTJWQVY1dVY0TlVZaVlNOWxwY3d2VURtVU1pM0IwN3kxa1V4M01IWm4?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-01T17:54:25.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "뉴욕증시, 엔비디아·오픈AI 악재 속 3대지수 일제히 하락",
+          "title": "유럽중앙은행 스투르나라스 “12월 금리 인상 가능성 매우 높아…2027년 금리 경로는 불확실”",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
-          "span": "12.02~12.05",
-          "days": 2,
+          "span": "12.03",
+          "days": 1,
           "hasPress": false,
           "sourceCount": 1,
           "articleCount": 2,
           "articles": [
             {
-              "title": "뉴욕증시, 엔비디아·오픈AI 악재 속 3대지수 일제히 하락",
-              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5QTExVQkZaZHZORG42M3hRc3AwQWJmOHdNS0g2OE15d3ByaGZqQ29aS2taRFEwNFZ3anYyUklDaGRRUlJUaGlXSTVOTnY4UzktNjZlVnBJNFVueGk2Y0lfWDVXVmdtNXplLTVXaTNENUdqQQ?oc=5",
-              "source": "오피니언뉴스",
-              "publishedAt": "2026-12-04T22:17:37.000Z",
+              "title": "유럽중앙은행 스투르나라스 “12월 금리 인상 가능성 매우 높아…2027년 금리 경로는 불확실”",
+              "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbTRYLU5aMjI3Y1gtOHBNRUJkRGN4bXFHb0xOLXJIeGVSc25NVWpha3VHX2JYM3pQUHNleUNzZVRXQ29ZSm1LOE5Qdk9IQnhReGlWV2RhS1VLUFZDSW42VC11ZlBDUUljTWx5N3Y3c2VvM0IwR3JFVk9RNjZLdGVkT2hNclhCOC1SM0RBT3dxZ1BVQ3JtQXNzc2RCMEZvMUhPd3NzTHJ6MGVrMFZtS0J1RHlrV3dxYVg2YUJ0S19Semh4cnhOTW1pTVZUT3pNT0VGZHJJWjVn?oc=5",
+              "source": "www.tmgm.com",
+              "publishedAt": "2026-12-03T10:31:11.000Z",
               "kind": "news"
             },
             {
-              "title": "뉴욕증시, AI주 상승세 지속...3대지수 일제히 강세",
-              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBYNHBYa0g5YjhVWU16eFNYajBwa0drOFkzeDJwSU1EWFJ3Tng5enBqRWJqcUdUWE9RWEVYOXE0aU1namdscFFDNGhETjB4V2xvNVJ4VGF0M1ZtZzJXcmhnM0xWSFF1S0ZBTTVGRkU2SDl6UQ?oc=5",
-              "source": "오피니언뉴스",
-              "publishedAt": "2026-12-01T22:34:18.000Z",
+              "title": "유럽중앙은행: 12월 금리 인상 가능성 여전히 매우 높아 - 라보뱅크",
+              "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORFRJd2IzTmdjdFJfNnhKR1pneFBvbmh2Vl9XQ3F3TEVGSFZHWmtlV2RudUJPM2txVVo5Njh0Ui1qWmE1VnphMHllNjFqN0RlT0k5VEZIczYteHJ2c1FzS1lEWXhXVXl0a1I1dURvZ0RjM1lPZzRsc1IxdzUwaUZoZTE2cGh0TDdSaExPZU5waVRCSWpZeFhhaUxFTU1Xd0FrUXFIMzFtWjlGd0x5eDRJLWE2Y1R1Z3UzN19YSkwtOERINDd3aHFDOW9tc01FS0JLeEtr?oc=5",
+              "source": "www.tmgm.com",
+              "publishedAt": "2026-12-02T15:37:51.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "베트남과 프랑스는 문화와 연계된 경제 협력을 증진하고 있습니다.",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "12.03",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "베트남과 프랑스는 문화와 연계된 경제 협력을 증진하고 있습니다.",
+              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZlBxRG5pcTd3UmJhc3kyVlhWdXdjRjhycHFGNHMyMXlURGlIUVFxSFU1dkJvM1VSV1EtZWRlM0tkOGd6NDdha0l3Yjk2dXhXTGx0cFVrU0FXM1l0Ny0tdDRhSDE1dzlUM2pSQzdTanBYNF9laU1Kd3R3OFAzQmxRMDNR?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-03T02:09:12.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "베트남과 프랑스는 경제 및 문화 협력을 증진하고 있습니다.",
+              "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBwd1VFNU1UcTZTWjJaQjllM3UyTzlsWWRFd3JqQ0JDeHQzWXlteTBCUkdVYUpZTjNad3Zmc2pleU4yUEs3VzV6eURUMTBNU1N6TVA5WWd4V2xXeWY1Tk1vYWFvYy1wbmpYNWZGZC10YjQtMDF2SktVTTA0WQ?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-03T02:03:11.000Z",
               "kind": "news"
             }
           ]
@@ -245,77 +240,77 @@
       "keywords": [
         {
           "word": "러시아",
-          "count": 15
+          "count": 16
         },
         {
           "word": "피해",
-          "count": 12
+          "count": 11
         },
         {
           "word": "우크라",
-          "count": 10
+          "count": 9
         },
         {
-          "word": "독일대사관",
+          "word": "우크라이나",
           "count": 8
         },
         {
-          "word": "키이우",
-          "count": 7
+          "word": "사망",
+          "count": 6
+        },
+        {
+          "word": "독일대사관",
+          "count": 6
         },
         {
           "word": "폴란드",
           "count": 6
         },
         {
-          "word": "우크라이나",
-          "count": 6
-        },
-        {
-          "word": "사망",
+          "word": "키이우",
           "count": 5
         }
       ],
       "items": [
         {
-          "title": "우크라이나, 러시아 대규모 공습에 24명 사망…독일대사관도 피해",
+          "title": "러시아 공습 파편에 주우크라이나 영국 대사관저도 피해",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "러시아, 우크라이나 대규모 공습…24명 사망·유럽 외교공관도 피해",
-              "source": "뉴스21 통신"
+              "title": "러시아 공습으로 우크라이나서 5명 사망…독일, 자국 대사관 피해에 러 대사 초치",
+              "source": "VOA 한국어 홈페이지"
             },
             {
-              "title": "러시아 공습에 키이우 최소 8명 사망·27명 부상…독일대사관도 피해",
-              "source": "뉴스1"
+              "title": "러 공습 파편에 주우크라 영국 대사관저도 피해",
+              "source": "연합뉴스"
             }
           ],
-          "span": "12.03~12.04",
+          "span": "12.02~12.04",
           "days": 2,
           "hasPress": false,
           "sourceCount": 3,
           "articleCount": 3,
           "articles": [
             {
-              "title": "러시아, 우크라이나 대규모 공습…24명 사망·유럽 외교공관도 피해",
-              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5XcllvNVlNWC1MYU9xLVVhN09fMnRmOHB2NjhOZ29DeXBIUnJtU01CU2FCakZ1dnF3YXpRV3dBOVRtTFA2VmR1TEh0MHNFQzNoeGxLaFp3?oc=5",
-              "source": "뉴스21 통신",
-              "publishedAt": "2026-12-04T02:16:37.000Z",
+              "title": "러시아 공습으로 우크라이나서 5명 사망…독일, 자국 대사관 피해에 러 대사 초치",
+              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBCWGJ4RXZYVlNnaGxqLWdfOGJfS2lfYWp1VHN3dkJnTDFQMGo4dmc1aXN6eWNib0Z1OXJRYTQ5ZnhrMEJGNTk4amJvanhvclRF0gFTQVVfeXFMT2ZrYXdYUG02N1ZCOGI3M3BqVi1PX2tCUHVPZFNvQVpEU3BDYWdCWmVXQnlOb0h5V1U3Qi0zMTYwcmsyQjhpSGd2UzJ6VDBmNlhmM1k?oc=5",
+              "source": "VOA 한국어 홈페이지",
+              "publishedAt": "2026-12-03T20:44:40.000Z",
               "kind": "news"
             },
             {
-              "title": "우크라이나, 러시아 대규모 공습에 24명 사망…독일대사관도 피해",
-              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBPbTNCVlc3U0ZrUFNYM2RwV0RIWEhIVWdQQ0h4ZW9TeDMzSnZCbnRsNTZnU0VxNzM1VHU1Z3hsc3NKdUtKSGdYaURxU1EtOXpHQnBuTzQ5Ym5UVmZxSVRXYVRvT2ZvbXZQV2pqeQ?oc=5",
-              "source": "미래경제",
-              "publishedAt": "2026-12-03T01:29:05.000Z",
+              "title": "러시아 공습 파편에 주우크라이나 영국 대사관저도 피해",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE10aHBPeWQ3VGZsOXFDOTdabG8tdGZxU0lKR0Q0dGExMEJXRFd6WEd2REstTE5zaUJZTW95aldSUURaWFhMTWpOR3Q2LUtmREtkU1ctOFJvZWZwc2s?oc=5",
+              "source": "KBS 뉴스",
+              "publishedAt": "2026-12-01T15:51:00.000Z",
               "kind": "news"
             },
             {
-              "title": "러시아 공습에 키이우 최소 8명 사망·27명 부상…독일대사관도 피해",
-              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ybHJCRFhIQjhRY1ZKaW9LMmN4X195SFFvMFBvd2JGVVpDenpUWGZhdHdsWFEtMHdhZlBfdWpVVWMwVEQ0RjJJWXZvNXFmSnRmNUhz?oc=5",
-              "source": "뉴스1",
-              "publishedAt": "2026-12-02T16:30:43.000Z",
+              "title": "러 공습 파편에 주우크라 영국 대사관저도 피해",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CVURTazlDUVNwamdJd21reGpjNUhrb0Itc0EtZkhQdDRNVzlERlJHUExzZDYzemdDbXVpZXBUTTRGTXQ3enJES2I3THBFVEdKeGdISVZzSFd2QnPSAWBBVV95cUxQNjJJVUtqU1hXNG5kRGxaTGs4dTBlN1l5Y2tXNVFlZFpDblhKVzZCYmprWk50a2FfT1ducm93ckRNQS00UUpySk1YTGZ1dmJyNVRBU1FKS1pMeTd6NFQtYk0?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-01T15:27:07.000Z",
               "kind": "news"
             }
           ]
@@ -356,8 +351,8 @@
             },
             {
               "title": "폴란드 \"유럽 최대 50만 병력 목표\"…징병제 논의 시동",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE92MlFuMERUOGFxWm8wOEE3Wk1QQjk2OWJ2V2FIUFRmWTlhZFRRTFMwUVdLSVozdEtmV0pWeDdLOC16eUZZNDZWVGlJM1pZZU1PX3BwcE5FTXZERFBBYXRtQ0FubGRuaW9GaEttQl96MjdGbHFC?oc=5",
-              "source": "연합뉴스 한민족센터",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qZTU0RHRmRGtRbU5aWTRtVnRsZENtcHJMZ0ZTUUNPZDNIekE1WTI3Z0RicU90MFd2eHlNbUctNGlGZmZiemlydnhLTC1IYnBZUHJ2YXZlUjFBUDTSAWBBVV95cUxOcUgxV25jRXdWME0wQXliM0xpcU5NWEd2X0Vzb09GQ2NpWUJXYm11M3JteTJTOFExX1VQMzQzcThfeXZyX2tXX3VfM0JBYVVvQTAzRXM1d200NkdOUGpaamQ?oc=5",
+              "source": "연합뉴스",
               "publishedAt": "2026-12-03T12:21:40.000Z",
               "kind": "news"
             }
@@ -407,6 +402,49 @@
           ]
         },
         {
+          "title": "러 드론 공습에 키이우 독일대사관 피해…우크라 최소 8명 사망",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "러, 키이우 독일대사관까지 때렸다…우크라 전역 공습에 25명 사망",
+              "source": "이데일리"
+            },
+            {
+              "title": "러시아 공습에 키이우 최소 8명 사망·27명 부상…독일대사관도 피해",
+              "source": "뉴스1"
+            }
+          ],
+          "span": "12.03",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "러, 키이우 독일대사관까지 때렸다…우크라 전역 공습에 25명 사망",
+              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQWN4WWRucVRzaHNNUzVFZUhQU3VNRDlKMUZ0M3BEYW1lckVZSU50ZzVpSFpPZ2pWZ2VTWGNmdnBaRkxDZmVfWExfUHlVX1VZS0d6blBhSEpKeG1nc0tNdEJoaEJwNzEydmp0ZllxNGdpUGxRaGQtbmNZaDlGeEpidQ?oc=5",
+              "source": "이데일리",
+              "publishedAt": "2026-12-02T22:42:23.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "러 드론 공습에 키이우 독일대사관 피해…우크라 최소 8명 사망",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfWXVhNVpTX0lVdmRjMVdUTGkwNnppcHM3dmpMc2JQakVQZGVoSUxRdVA3dFlXOXAwWFlfdUkwS0d0YUpiTnlNV0ZJYnBsQ3hIWjZnd1FVOHdZald6ZHFIVtIBeEFVX3lxTE5tekhNQ0FXS2I3QjFFYlFOWEU2M1Vpc0VfcGFNN2lMR21lb1dIeGVEZUkwUDJLRl82eHlLcFl5UFVHb1dxZnkwZGNyRFlJU05MWE1nallmYXA2SVlHcFpIRnRQM0RLZFlhTU9qWkRNRGN2RG4wRUNKbg?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-12-02T20:10:40.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "러시아 공습에 키이우 최소 8명 사망·27명 부상…독일대사관도 피해",
+              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ybHJCRFhIQjhRY1ZKaW9LMmN4X195SFFvMFBvd2JGVVpDenpUWGZhdHdsWFEtMHdhZlBfdWpVVWMwVEQ0RjJJWXZvNXFmSnRmNUhz?oc=5",
+              "source": "뉴스1",
+              "publishedAt": "2026-12-02T16:30:43.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
           "title": "독일, 러시아 대사 초치…방공미사일 추가 지원",
           "summary": "",
           "whyItMatters": "",
@@ -439,65 +477,21 @@
           ]
         },
         {
-          "title": "러시아 공습으로 우크라이나서 5명 사망…독일, 자국 대사관 피해에 러 대사 초치",
+          "title": "전쟁이 만든 ‘정유 골드러시’⋯美ㆍ인도 웃고 유럽 울고 [글로벌 경유 공급망의 균열]",
           "summary": "",
           "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "러시아 공습 파편에 주우크라이나 영국 대사관저도 피해",
-              "source": "KBS 뉴스"
-            }
-          ],
-          "span": "12.02~12.04",
-          "days": 2,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "러시아 공습으로 우크라이나서 5명 사망…독일, 자국 대사관 피해에 러 대사 초치",
-              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBCWGJ4RXZYVlNnaGxqLWdfOGJfS2lfYWp1VHN3dkJnTDFQMGo4dmc1aXN6eWNib0Z1OXJRYTQ5ZnhrMEJGNTk4amJvanhvclRF0gFTQVVfeXFMT2ZrYXdYUG02N1ZCOGI3M3BqVi1PX2tCUHVPZFNvQVpEU3BDYWdCWmVXQnlOb0h5V1U3Qi0zMTYwcmsyQjhpSGd2UzJ6VDBmNlhmM1k?oc=5",
-              "source": "VOA 한국어 홈페이지",
-              "publishedAt": "2026-12-03T20:44:40.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "러시아 공습 파편에 주우크라이나 영국 대사관저도 피해",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE10aHBPeWQ3VGZsOXFDOTdabG8tdGZxU0lKR0Q0dGExMEJXRFd6WEd2REstTE5zaUJZTW95aldSUURaWFhMTWpOR3Q2LUtmREtkU1ctOFJvZWZwc2s?oc=5",
-              "source": "KBS 뉴스",
-              "publishedAt": "2026-12-01T15:51:00.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "한국전쟁 참전했던 ‘오스카 2관왕’ 영국 배우 마이클 케인 별세",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "6·25전쟁 참전한 노동자 출신 영국 배우…마이클 케인 별세",
-              "source": "농민신문"
-            }
-          ],
-          "span": "12.02",
+          "headlines": [],
+          "span": "12.07",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
+          "sourceCount": 1,
+          "articleCount": 1,
           "articles": [
             {
-              "title": "한국전쟁 참전했던 ‘오스카 2관왕’ 영국 배우 마이클 케인 별세",
-              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hTnZMUjM0YWxEYmh4V3g5WWJHdE5NMmNtN2ZEa0hKZE4wYUZtTEpUeGVQcTJJQVZWMlE2NXFfZG1MY0czcUl2dFR0b1dodkpqaVJ6QmJ3?oc=5",
-              "source": "미주한국일보",
-              "publishedAt": "2026-12-02T07:03:08.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "6·25전쟁 참전한 노동자 출신 영국 배우…마이클 케인 별세",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkdjV5a2tsTnlrV3lybGtiYm9BeWdBYXpaY0RwZTNiVXpkYUJGWHktcDl2aDM0ZXROU3pfaUpmZjNaNVhldmRfWElQNEU5M3h3UUc4Q1d4d2w3UQ?oc=5",
-              "source": "농민신문",
-              "publishedAt": "2026-12-02T00:52:00.000Z",
+              "title": "전쟁이 만든 ‘정유 골드러시’⋯美ㆍ인도 웃고 유럽 울고 [글로벌 경유 공급망의 균열]",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Wc1VibnV6N1ZIV25NTjBRRmJfOWJTc0VWUHN5ZDdXLXZHWVd1MUd0cUVqaXQ0VDg1djYyV0RTTlVxUXRQNWNGb1pWNjc2cVpOYXMwVw?oc=5",
+              "source": "이투데이",
+              "publishedAt": "2026-12-06T20:00:00.000Z",
               "kind": "news"
             }
           ]
@@ -510,10 +504,10 @@
       "keywords": [
         {
           "word": "AI",
-          "count": 16
+          "count": 17
         },
         {
-          "word": "르펜",
+          "word": "극우",
           "count": 11
         },
         {
@@ -521,24 +515,24 @@
           "count": 10
         },
         {
+          "word": "녹취록",
+          "count": 10
+        },
+        {
           "word": "안경",
           "count": 9
         },
         {
-          "word": "녹취록",
+          "word": "르펜",
           "count": 9
-        },
-        {
-          "word": "극우",
-          "count": 8
         },
         {
           "word": "반입",
           "count": 7
         },
         {
-          "word": "마크롱",
-          "count": 7
+          "word": "전면",
+          "count": 6
         }
       ],
       "items": [
@@ -575,9 +569,9 @@
             },
             {
               "title": "영국 의회, AI 안경 반입 금지… “여성·아동 안전 위협”",
-              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1kX0lxUUNhUGt0WnhBZU9SOTlnRmlXSGNoSWNkYjdBeFk4Y29lLW9FWFRXRVkyelVwOTR6S3ZVT2o1Z1hGaW42ZnVDaWRTeklVNml3QnlfVktmQm05Y2VNM2J1MnpIWm02emlIUzhMTUlvTEXSAXNBVV95cUxNZF9JcVFDYVBrdFp4QWVPUjk5Z0ZpV0hjaEljZGI3QXhZOGNvZS1vRVhUV0VZMnpVcDk0ekt2VU9qNWdYRmluNmZ1Q2lkU3pJVTZpd0J5X1ZLZkJtOWNlTTNidTJ6SFptNnppSFM4TE1Jb0xF?oc=5",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAxSVE0bV80V29hck56S0trczFSNk1rYWdGZzhyMlJFZ2lsMXd2a0ZZV0otb2VFV0g4SzBEVGF5YjFjN3dXdjg0M3hkN3NhLVkyemFZSnh2cUxmUHJLUUZZSmZlTDhVRTJxTE9zbjZRRdIBc0FVX3lxTE1kX0lxUUNhUGt0WnhBZU9SOTlnRmlXSGNoSWNkYjdBeFk4Y29lLW9FWFRXRVkyelVwOTR6S3ZVT2o1Z1hGaW42ZnVDaWRTeklVNml3QnlfVktmQm05Y2VNM2J1MnpIWm02emlIUzhMTUlvTEU?oc=5",
               "source": "여성신문",
-              "publishedAt": "2026-12-03T06:09:27.000Z",
+              "publishedAt": "2026-12-03T05:53:46.000Z",
               "kind": "news"
             },
             {
@@ -708,97 +702,61 @@
           ]
         },
         {
-          "title": "버넘 英총리 “佛르펜과 손잡지 않을 것”…유럽 극우와 거리두기",
+          "title": "손잡는 유럽 극우, 멜로니-르펜 10년만에 회동",
           "summary": "",
           "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "버넘 英총리 \"佛르펜과 손잡지 않을 것\"…유럽 극우 정당에 선 긋기",
-              "source": "뉴스1"
-            }
-          ],
-          "span": "12.03",
+          "headlines": [],
+          "span": "12.07",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
+          "sourceCount": 1,
+          "articleCount": 1,
           "articles": [
             {
-              "title": "버넘 英총리 “佛르펜과 손잡지 않을 것”…유럽 극우와 거리두기",
-              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE90LWsyZEE0TkhYWk5TcXJvMGdNZGF3NkU3VVhMQkZUWkh4SEd6RFg2d0x4NF81MWZaRG90VTgzZVRUbWpvLXZFclRWXzN4RmVhMnZYSmo2ZHY1Y0Z5WVlBV1JJVGJCTl9FejJMaE1tLTY3V0XSAWZBVV95cUxNWVl6VFFXeFVtR0RMd1NNN0ZxcExGS0NmV3ZIX3lsOUlscnFlSUVQVXFaUDREQ29HOU1CTDFrOFpYOUFwMjZWYmlNb1hxZDRYS2RUU19sUXdISW5tSFoyczZWSDNEVXc?oc=5",
+              "title": "손잡는 유럽 극우, 멜로니-르펜 10년만에 회동",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB3dEY3MGRRSTBrWlRPRWV4SWhyOFVMRnVsOHJwSi1mMTluV040Y0I5cTJkZWhHcERjOUtXVUFPazBuU2hTWFZRTlpwRXpWdXFfbEJWUFRSYzUwd0p1dWNZWjE3YUo5Y1hZM2YxLW5OZGxxSGvSAWZBVV95cUxNSW1IUzdiVFcxc2J2VDFzOEtaUmNrcTh4c1lMX3lRY1U1V3B0LUFoaFJzakxYcTZWYWpFVllzYmdoMWNUYVZLVzgwaG9xMlNtcGVhMkNreGYtTTU2X1hCeHo3Tk5TS0E?oc=5",
               "source": "동아일보",
-              "publishedAt": "2026-12-03T04:06:01.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "버넘 英총리 \"佛르펜과 손잡지 않을 것\"…유럽 극우 정당에 선 긋기",
-              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9LbFNFeTR5dGhYZ29LT0Fob3RJdnRRRzczS0ZRSjZKYjZMNnhNRlllTGJkYUhDNG1NNkMzTGxfZjVtdUhUOWRYOHRTQ0xNOXpHbWFj?oc=5",
-              "source": "뉴스1",
-              "publishedAt": "2026-12-02T15:48:52.000Z",
+              "publishedAt": "2026-12-06T19:30:00.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "러시아 공습 파편에 주우크라이나 영국 대사관저도 피해",
+          "title": "르펜, 멜로니와 강경 우파·극우 연대 타진…\"EU 함께 개혁하자\"",
           "summary": "",
           "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "러 공습 파편에 주우크라 영국 대사관저도 피해",
-              "source": "연합뉴스 한민족센터"
-            }
-          ],
-          "span": "12.02",
+          "headlines": [],
+          "span": "12.07",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
+          "sourceCount": 1,
+          "articleCount": 1,
           "articles": [
             {
-              "title": "러시아 공습 파편에 주우크라이나 영국 대사관저도 피해",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE10aHBPeWQ3VGZsOXFDOTdabG8tdGZxU0lKR0Q0dGExMEJXRFd6WEd2REstTE5zaUJZTW95aldSUURaWFhMTWpOR3Q2LUtmREtkU1ctOFJvZWZwc2s?oc=5",
-              "source": "KBS 뉴스",
-              "publishedAt": "2026-12-01T15:51:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "러 공습 파편에 주우크라 영국 대사관저도 피해",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5IOEhBZXZIdHA2NUtsWWUxNDZuN2g0UC02dWQ5Zk81VGxKM0thY2pBXzdHeEN4SEVsSXZiaUdRX2xJa0VRRTBXVGxPNXRueE5sVGxqSkdNOHFVbzF1RmJRYUtxWTM5cGFlSWwyZThMOEdUeFlB?oc=5",
-              "source": "연합뉴스 한민족센터",
-              "publishedAt": "2026-12-01T15:27:07.000Z",
+              "title": "르펜, 멜로니와 강경 우파·극우 연대 타진…\"EU 함께 개혁하자\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42bmpka3FJQjRBZUljUVpPMjBSdmhfRHNERlBOWWE5emdxd2VlaGx1SDA4SHVJX0ViY0Nhd2p2U3dxcFFfMDJKY0M0ZnpKRVR0eGR1SXhFNWZmWVnSAWBBVV95cUxOWVNaTDhvM1luX0lhWjRtQmtaMkdLczlXaGlmNDN6SzBnX2huS2FkYmNIN3JSdjBSV0JNeE5fWi1fZDNnVDczZzUzU1JsMGxCeE5zMnRTWXZYTndWclFQVFo?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-06T18:56:53.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "독일 총리, 우크라에 경고 \"지중해·발트해로 대러 확전 자제하라\"",
+          "title": "\"유럽, 러 칼리닌그라드 봉쇄 의도 없어\"…푸틴에 반박",
           "summary": "",
           "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "독일 총리, 우크라에 공개 경고...\"지중해·발트해 확전 안 돼\"",
-              "source": "YTN"
-            }
-          ],
-          "span": "12.01",
+          "headlines": [],
+          "span": "12.07",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
+          "sourceCount": 1,
+          "articleCount": 1,
           "articles": [
             {
-              "title": "독일 총리, 우크라에 경고 \"지중해·발트해로 대러 확전 자제하라\"",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9JTkFYWXk4d3VzX1BFRmFXUkZ4bHVzT3hlcjJPQnQ1bzZUelVTVmRoeTdRb3NPMm9WNklEWWtTQVZJMWl6T29jTkxhZHZBNU1VUUlMTzZuNXFpWnRKRDFKOdIBeEFVX3lxTE0xWVZIMF9kLWtPRUZVRG1oMmo1NENrZ3lvLXJNS2RRS0pYZnNUNHJYUXg3MGQtSVFLZ1BQdUY1RC1FU0tiYmY5anhFeGMxbzkxSXhfSjdvZHJxUVNmVERQRDg3UVZXVm82X2tZMXZKZFB2NmlXWElpWQ?oc=5",
-              "source": "뉴시스",
-              "publishedAt": "2026-12-01T07:15:31.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "독일 총리, 우크라에 공개 경고...\"지중해·발트해 확전 안 돼\"",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1PeVRpaUd5NGZCclRfa3hRY0VXY1pJRUtMdWxSbHdDWHJSOXdrOENOR25FZWtjeER1Sk5nZmhSazQ5U213T0RUNGszTW8tVXlyLXhqblloTnZXcFJhRGc?oc=5",
-              "source": "YTN",
-              "publishedAt": "2026-12-01T02:01:00.000Z",
+              "title": "\"유럽, 러 칼리닌그라드 봉쇄 의도 없어\"…푸틴에 반박",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE45OGdwUDQ1VTZGWXhlODNjQ2p6N2FiVUpDNWlNV2QyQy1iWnR2X29tb193OFhtWFZRRFhxd2JKQ1pqY1FZdDVPRUNKWnJuQm1uSWRnNlhsMDRBODRhdmxxaNIBYEFVX3lxTE45OGdwUDQ1VTZGWXhlODNjQ2p6N2FiVUpDNWlNV2QyQy1iWnR2X29tb193OFhtWFZRRFhxd2JKQ1pqY1FZdDVPRUNKWnJuQm1uSWRnNlhsMDRBODRhdmxxaA?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-06T15:22:50.000Z",
               "kind": "news"
             }
           ]

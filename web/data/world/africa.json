@@ -2,14 +2,14 @@
   "region": "africa",
   "label": "아프리카",
   "range": {
-    "from": "2026-11-30",
-    "to": "2026-12-06"
+    "from": "2026-12-01",
+    "to": "2026-12-07"
   },
-  "updatedAt": "2026-12-05T21:11:39.884Z",
+  "updatedAt": "2026-12-06T21:13:37.526Z",
   "ai": false,
-  "overview": "최근 1주 아프리카 관련 국내 언론 기사 158건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 정치 분야의 「아프리카 첫 ‘평화의 소녀상’ 제막 무산…정의연 “일본 압력”」(기사 10건)입니다.",
+  "overview": "최근 1주 아프리카 관련 국내 언론 기사 167건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 정치 분야의 「아프리카 첫 ‘평화의 소녀상’ 제막 무산…정의연 “일본 압력”」(기사 7건)입니다.",
   "stats": {
-    "articles": 158
+    "articles": 167
   },
   "themes": {
     "economy": {
@@ -17,81 +17,89 @@
       "summary": "",
       "keywords": [
         {
-          "word": "상승",
-          "count": 8
-        },
-        {
-          "word": "마감",
-          "count": 8
-        },
-        {
-          "word": "증시서",
+          "word": "트럼프",
           "count": 7
         },
         {
-          "word": "기업주식정보",
+          "word": "상승",
+          "count": 7
+        },
+        {
+          "word": "마감",
+          "count": 7
+        },
+        {
+          "word": "증시서",
+          "count": 6
+        },
+        {
+          "word": "공장",
+          "count": 5
+        },
+        {
+          "word": "지으면",
           "count": 4
         },
         {
-          "word": "투자",
-          "count": 3
+          "word": "수출",
+          "count": 4
         },
         {
           "word": "교역",
-          "count": 3
-        },
-        {
-          "word": "수출",
-          "count": 3
-        },
-        {
-          "word": "베트남",
           "count": 3
         }
       ],
       "items": [
         {
-          "title": "앵글로골드아샨티 남아공 증시서 3.68% 상승 마감 : 기업주식정보",
+          "title": "트럼프 “미국에 공장 안 지으면 업종 따라 관세 300%”",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "앵글로골드아샨티 남아공 증시서 3.68% 상승 마감",
-              "source": "شبكة تواصل الإخبارية"
+              "title": "트럼프 또 한국 콕 집었다…“美에 공장 안 지으면 관세 300%”",
+              "source": "주간조선"
+            },
+            {
+              "title": "트럼프 \"美에 공장 안 지으면 최대 300% 관세\"…관세를 외교·안보 협상 무기로",
+              "source": "프리진경제"
+            },
+            {
+              "title": "트럼프 “미국에 공장 안 지으면 업종 따라 관세 300%” : 국제",
+              "source": "재경일보"
             }
           ],
-          "span": "12.01~12.04",
-          "days": 3,
+          "span": "12.05",
+          "days": 1,
           "hasPress": false,
-          "sourceCount": 2,
+          "sourceCount": 4,
           "articleCount": 4,
           "articles": [
             {
-              "title": "앵글로골드아샨티 남아공 증시서 3.68% 상승 마감",
-              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ON0xRcjlUSVpwMW92MmZSb0c4OUFTbk9iWnB3NXNEZ3RjVFR1NUoyRFhQanRTVzI1b05XdVhuZDZRQ2V5Y2w1MkJieGZRNjhVdG1V?oc=5",
+              "title": "트럼프 또 한국 콕 집었다…“美에 공장 안 지으면 관세 300%”",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03cUs0cGp2V0l0M2ZmUUpUNk9rdGdkaC1aMlJDTWxvcVhpLVVmTHI2Y2ZQdVFZYW5EbXRLdFhNanF3RWxtOHdtbDllNEpNN01wNTdBbkd1TU92TEJLc21zUkhWMnpSX2VxRWhv?oc=5",
+              "source": "주간조선",
+              "publishedAt": "2026-12-05T06:27:49.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프 \"美에 공장 안 지으면 최대 300% 관세\"…관세를 외교·안보 협상 무기로",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWZzgxLVlNdV9YVlFVUmYtS2F4QmdvMm5Ialo4bm1VQVFmUV93Z1Q3Y3NFWHpLbzROZVA2eE5abjJXbUZJeW12a1J0WE1rS051cmtPc0dmblRKYURYOWtDOS1aNEtsMHd4ZDFNTg?oc=5",
+              "source": "프리진경제",
+              "publishedAt": "2026-12-05T04:35:27.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프 “미국에 공장 안 지으면 업종 따라 관세 300%”",
+              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBvM3lOdm1NMnZDWTF2N242SkdSbU45Z2RGRzl2UTlGOS0tbHc3RElubktoWVk5UFJCZm83NUstbEF1cWtyTExsOUVSX2hyZmhHVTE0?oc=5",
               "source": "شبكة تواصل الإخبارية",
-              "publishedAt": "2026-12-04T04:18:01.000Z",
+              "publishedAt": "2026-12-05T03:40:59.000Z",
               "kind": "news"
             },
             {
-              "title": "앵글로골드아샨티 남아공 증시서 3.68% 상승 마감 : 기업주식정보",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE94OHVvc0xtUDBSeFVkUHJiQ3dsVWRyRE9fblR5UzZSWW5NbkRNa3hXSDUwX1FMZHRMV3J3eFNvNjE2NkNiZWlXWmRQVQ?oc=5",
+              "title": "트럼프 “미국에 공장 안 지으면 업종 따라 관세 300%” : 국제",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE12b21hN0dhSXMwQkNLU0hBc2REN3pBUkxqaHI1cklYOW9FaEZRRGhpZy1OVlhrcTdrOGFManZYT1pmUzB1QVktRUhPSQ?oc=5",
               "source": "재경일보",
-              "publishedAt": "2026-12-04T04:15:06.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "MTN그룹, 남아공 증시 상승 흐름 속 2.36% 올라 마감 : 기업주식정보",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5jLUpod0lQSS03bDRYR3RmRlFseExoMlp0MXRnM3ozV2dsSHBfcHNpT1JRa2R5Q3NqeGhUY2FKMG9yLXlKdTVsQlN4NA?oc=5",
-              "source": "재경일보",
-              "publishedAt": "2026-12-03T04:19:05.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "앵글로아메리칸 남아공 증시서 1.86% 상승 마감 : 기업주식정보",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9QcnlfMnBmeHBWdm1LaWpUTm1PcUlFOXBuX2VQVnJWcWNZZTZhekc3WXBDZTBFSC1rV3l5ZzlXeTNSa1drcTFZZmwySQ?oc=5",
-              "source": "재경일보",
-              "publishedAt": "2026-12-01T03:59:06.000Z",
+              "publishedAt": "2026-12-05T03:23:28.000Z",
               "kind": "news"
             }
           ]
@@ -136,7 +144,46 @@
           ]
         },
         {
-          "title": "남아프리카공화국 2026년 10월 생산자물가 상승률 8.1%로 확대 - 뉴스 및 통계",
+          "title": "앵글로골드아샨티 남아공 증시서 3.68% 상승 마감 : 기업주식정보",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "앵글로골드아샨티 남아공 증시서 3.68% 상승 마감",
+              "source": "شبكة تواصل الإخبارية"
+            }
+          ],
+          "span": "12.03~12.04",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "앵글로골드아샨티 남아공 증시서 3.68% 상승 마감",
+              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ON0xRcjlUSVpwMW92MmZSb0c4OUFTbk9iWnB3NXNEZ3RjVFR1NUoyRFhQanRTVzI1b05XdVhuZDZRQ2V5Y2w1MkJieGZRNjhVdG1V?oc=5",
+              "source": "شبكة تواصل الإخبارية",
+              "publishedAt": "2026-12-04T04:18:01.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "앵글로골드아샨티 남아공 증시서 3.68% 상승 마감 : 기업주식정보",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE94OHVvc0xtUDBSeFVkUHJiQ3dsVWRyRE9fblR5UzZSWW5NbkRNa3hXSDUwX1FMZHRMV3J3eFNvNjE2NkNiZWlXWmRQVQ?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-12-04T04:15:06.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "MTN그룹, 남아공 증시 상승 흐름 속 2.36% 올라 마감 : 기업주식정보",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5jLUpod0lQSS03bDRYR3RmRlFseExoMlp0MXRnM3ozV2dsSHBfcHNpT1JRa2R5Q3NqeGhUY2FKMG9yLXlKdTVsQlN4NA?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-12-03T04:19:05.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "나이지리아서 쉴 틈 없이 '총소리'…최소 72명 사망 [영상]",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
@@ -147,16 +194,16 @@
           "articleCount": 1,
           "articles": [
             {
-              "title": "남아프리카공화국 2026년 10월 생산자물가 상승률 8.1%로 확대 - 뉴스 및 통계",
-              "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeWtWZl84dUpoZTQydjd3NldFaW1YQUktSVlTUDJVMDBtTjZuWTJCVy1yYnRVeVdpdlo0cGp2bndjNTFkOVdaZEoxYnNWcWpOUnhQbmV6em5BdnB5N0stbGt5QXdiTnBZY09ZRVFYLWpEbVFGYWVtc0wwd2ltbFJMMk5ZRGRVYWw4WDVDeHFtT3c1Wk9OUWpOMHlmU1lBampRTVJ3SG41U20?oc=5",
-              "source": "IndexBox",
-              "publishedAt": "2026-12-05T17:10:26.000Z",
+              "title": "나이지리아서 쉴 틈 없이 '총소리'…최소 72명 사망 [영상]",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90Q3AydzBETk54cDN1X29yTnpzVUVJcVVySjZyZTJqTWRZRmNCRU1ZSHZ2SWY1Mmp0ZzZibUtfdklUS2VSbmlNWTFGV1oxSHg5UkZjSTJuM2UtQQ?oc=5",
+              "source": "한국경제",
+              "publishedAt": "2026-12-06T12:59:18.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "도하 포럼 2026: 중앙아시아·걸프·아프리카, 새 무역 회랑 모색 - 뉴스 및 통계",
+          "title": "미국의 관세 부과가 새로운 긴장 고조의 '촉발'이 될까요?",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
@@ -167,50 +214,30 @@
           "articleCount": 1,
           "articles": [
             {
-              "title": "도하 포럼 2026: 중앙아시아·걸프·아프리카, 새 무역 회랑 모색 - 뉴스 및 통계",
-              "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeGtZcXh1Rl9IUzUxRTJpNkdMbV9IdFlVVVdqZkpHU0QzYWs3YVFXTmpnOVlJRkxQdnUxMVpsamN5SlRYWlUzTVJnbTJQVGY5WHpaN2hkOW1uZUJCTHZxZkIzUGljbTE4a3hKb05pcC1hWWVGODVBNkpFbzJUQVR5NlN2U1kyX25HS2hNcjdWNFZickFldTZ4VzZPdUVwRGp1WFJ5ZHNveEpodw?oc=5",
-              "source": "IndexBox",
-              "publishedAt": "2026-12-05T16:30:24.000Z",
+              "title": "미국의 관세 부과가 새로운 긴장 고조의 '촉발'이 될까요?",
+              "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB3eV9aS0F1NGl6YS1zVkdRM2xzaURGa2Y3Tk8zNjhNbnpwbXlFU2h4QmVTNWtwcWhxMV9jYXQwMjhSZFExUlZrWWxMWV9XWWVuQldpdmtEaFhrWGdGSXBpUlB0amtmWk1Ga2gwSkJBcGpDbkVqNld0bE5pWFNmdw?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-06T12:40:11.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "AfDB-KIEP 2026 아프리카 경제전망 세미나 개최 | 연구원동정 | 연구원소식",
+          "title": "02화 에스와티니",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
-          "span": "12.05",
+          "span": "12.06",
           "days": 1,
           "hasPress": false,
           "sourceCount": 1,
           "articleCount": 1,
           "articles": [
             {
-              "title": "AfDB-KIEP 2026 아프리카 경제전망 세미나 개최 | 연구원동정 | 연구원소식",
-              "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMW9BdkpoaDVCQlVNajdEY3M2Ym85Y3lVTjdaRk9WeUJHdFNOQk5xQUprTURjMGI5cDdUYVhZaHUtNHNZTHlZeUlYdnYyemoydGRtbHNNS19nLWJvd3REUU9DejVpanBaNHBMb1Qwb2FZcHhjWUpPODRGeTBRYWphX29mWU1BTHNQZFRRWjJjbmtSZ21xcGpRUVMwZWdHSHZpS1dacGlGbW1NS19GTHhUN2lWQ0FqVGY3Z0lkajEwTFRHOW9fWjdtd2sxYURmZw?oc=5",
-              "source": "대외경제정책연구원",
-              "publishedAt": "2026-12-05T13:34:12.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "트럼프 입에서 또 나온 한국…이번엔 \"300% 관세\" 압박",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "12.05",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 1,
-          "articles": [
-            {
-              "title": "트럼프 입에서 또 나온 한국…이번엔 \"300% 관세\" 압박",
-              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5aNG5xcUZOQ3pEdmlOeWQ2VWNJbU5UM212X2lWT1VLV29VVTFPWWxRamx5RXp0cTAwNlI0LVpKMDZtLXFUMDRsZ3lvRUd0SnZwZWc?oc=5",
-              "source": "JTBC",
-              "publishedAt": "2026-12-05T09:40:42.000Z",
+              "title": "02화 에스와티니",
+              "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE4tQlVIOEhzQ1VvdTV0Y2l3dFZHMVJVa215UFVqbEJqVXJhUDF1SldxUldqdUFJM2ltZEsyUDFOdWlPMzM3SlJn?oc=5",
+              "source": "브런치",
+              "publishedAt": "2026-12-06T12:06:57.000Z",
               "kind": "news"
             }
           ]
@@ -223,15 +250,11 @@
       "keywords": [
         {
           "word": "UAE",
-          "count": 10
+          "count": 9
         },
         {
           "word": "탈퇴",
           "count": 8
-        },
-        {
-          "word": "이란",
-          "count": 7
         },
         {
           "word": "내전",
@@ -242,16 +265,20 @@
           "count": 6
         },
         {
-          "word": "우크라",
+          "word": "유엔",
           "count": 6
         },
         {
-          "word": "유엔",
+          "word": "우크라",
           "count": 5
         },
         {
-          "word": "러시아",
+          "word": "이란",
           "count": 5
+        },
+        {
+          "word": "평화",
+          "count": 4
         }
       ],
       "items": [
@@ -284,7 +311,7 @@
             },
             {
               "title": "UAE, 수단 내전 중재 '쿼드' 전격 탈퇴…\"평화 해법 이견\"(종합)",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95UDNRTUlSQUJTWVNsODA2VndRU1UzS1dZOUo0aWM0Q0xwWlFRcFlfR00yODdOZUF0eF94X1VfMzAtLWhNY19kWllQM0xOVFJkbzJKbmR1Rmc1UnZmMkdHeNIBYEFVX3lxTE95UDNRTUlSQUJTWVNsODA2VndRU1UzS1dZOUo0aWM0Q0xwWlFRcFlfR00yODdOZUF0eF94X1VfMzAtLWhNY19kWllQM0xOVFJkbzJKbmR1Rmc1UnZmMkdHeA?oc=5",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81LXIzR0lRdmkwNkhfLXAtZGJBa0ZSYTJ0UTNEVEdabnA0Zng5MlpLZEpaZkM2c3FkaW9udlV6Q0ZzV2RxalI4c3pYSjgzVGZoQnlEN2RwVG1rRmPSAWBBVV95cUxPeVAzUU1JUkFCU1lTbDgwNlZ3UVNVM0tXWTlKNGljNENMcFpRUXBZX0dNMjg3TmVBdHhfeF9VXzMwLS1oTWNfZFpZUDNMTlRSZG8ySm5kdUZnNVJ2ZjJHR3g?oc=5",
               "source": "연합뉴스",
               "publishedAt": "2026-12-02T19:10:44.000Z",
               "kind": "news"
@@ -294,6 +321,38 @@
               "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ycEd2V25YR3czcjBxcy1MZ1BsUURDMlR2LWc4R1JmMlVORnB6LUZJcmdLMUNZdTJGdXFDODU1R2ZJM2o1YU93ekhQdzZiQUFtbHE4?oc=5",
               "source": "شبكة تواصل الإخبارية",
               "publishedAt": "2026-12-02T10:09:58.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "영국 정보기관 수장 “우크라이나 전쟁서 러시아군 60만 명 이상 사망”",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "\"우크라전쟁서 러시아군 사망자 60만명 넘어\"…매달 5만명 사상",
+              "source": "뉴시스"
+            }
+          ],
+          "span": "12.05~12.06",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "영국 정보기관 수장 “우크라이나 전쟁서 러시아군 60만 명 이상 사망”",
+              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1MMlZBcjNxa2ZIRzExVmlZQnotaWlmd0lkWnhBdVBmWm1VQkQwQlZvTzVTbGgxcXc0SzMzbWdtSngtUmZ4WTRFSTYzbHoybWJ30gFTQVVfeXFMTW9YRkg3TFVGWk5Oc3lWZHlqSXBxUDMyemZSVXJ1ZldmUmxkSTkzR0w4YUVjY24tZnlOOTFOQWRUVlRDdGxxdkFxbFFreVYyXzBqR28?oc=5",
+              "source": "VOA 한국어 홈페이지",
+              "publishedAt": "2026-12-05T21:24:12.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "\"우크라전쟁서 러시아군 사망자 60만명 넘어\"…매달 5만명 사상",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1yXzl6WHc5NzRYUU1BQ3dKRG9IajNVZF9Xb09OaV9NRFJMVHl3QU5Fb0dRVkZESDFMMW9xZmFkU0tCbWNUcTRqamJBbFlUcjZDSjdleDJJalhHVG5fRFNnSNIBeEFVX3lxTFBTX2FhRTFjbTRBYTI1VWdmclV0SXZBOGJtR2ZYMFkzWTZxRDZMOW9MTU42aXJPckNfTzJzVVpBUGgxNTk5LW93dUxlY29DOFNJUHFsOVczcHp3dG1OT3RHRTlTdGJzUDFGRkRwLU05WHFUdVd1bDBQcA?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-12-05T14:08:05.000Z",
               "kind": "news"
             }
           ]
@@ -363,61 +422,41 @@
           ]
         },
         {
-          "title": "후티, 홍해 사우디 항구에 탄도미사일 공격…충돌 격화",
+          "title": "런닝맨 멤버들, 수단과 방법 가리지 않고 돈 불리기 위한 전쟁♨",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
-          "span": "12.05",
+          "span": "12.06",
           "days": 1,
           "hasPress": false,
           "sourceCount": 1,
           "articleCount": 1,
           "articles": [
             {
-              "title": "후티, 홍해 사우디 항구에 탄도미사일 공격…충돌 격화",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5NTy1zSVFWRzdrTExYSmRPVlBiLWJ0Vk82a3FRM0xyRzNxNjlKR0M5VWJ3NzVNLTdlSjZra2U0SGdDdXNjRjVOYlNvaGNZSFhoMTFpdUdRMlNqMWRDZFRfMnJQZjdhaTBNV0w4SEh4c0pabjBz?oc=5",
-              "source": "연합뉴스 한민족센터",
-              "publishedAt": "2026-12-05T14:48:54.000Z",
+              "title": "런닝맨 멤버들, 수단과 방법 가리지 않고 돈 불리기 위한 전쟁♨",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1SZlE1RzYtSU5iUzRPZUZGekk3NGhNTXNGN0VLX2ZDN0N1S21NZTVMWmpzQW9wa21FYmFOZkN5M0JpaFZ5MzBXZGlHa2JwY3RYeUxoaWZNZWNVVXpWdFJyLXdJenNDS2RhTjFOZ2lJaU5ma0tB?oc=5",
+              "source": "programs.sbs.co.kr",
+              "publishedAt": "2026-12-06T13:31:52.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "\"우크라전쟁서 러시아군 사망자 60만명 넘어\"…매달 5만명 사상",
+          "title": "문성근 유엔5사무국 부산유치위원회 사무총장 “부산 유엔5사무국 유치, 세계 중심 도시 도약 기회”",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
-          "span": "12.05",
+          "span": "12.06",
           "days": 1,
           "hasPress": false,
           "sourceCount": 1,
           "articleCount": 1,
           "articles": [
             {
-              "title": "\"우크라전쟁서 러시아군 사망자 60만명 넘어\"…매달 5만명 사상",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1yXzl6WHc5NzRYUU1BQ3dKRG9IajNVZF9Xb09OaV9NRFJMVHl3QU5Fb0dRVkZESDFMMW9xZmFkU0tCbWNUcTRqamJBbFlUcjZDSjdleDJJalhHVG5fRFNnSNIBeEFVX3lxTFBTX2FhRTFjbTRBYTI1VWdmclV0SXZBOGJtR2ZYMFkzWTZxRDZMOW9MTU42aXJPckNfTzJzVVpBUGgxNTk5LW93dUxlY29DOFNJUHFsOVczcHp3dG1OT3RHRTlTdGJzUDFGRkRwLU05WHFUdVd1bDBQcA?oc=5",
-              "source": "뉴시스",
-              "publishedAt": "2026-12-05T14:08:05.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "수단 내전 책임론, 유엔 차기 수장 인선의 판을 흔들다",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "12.05",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 1,
-          "articles": [
-            {
-              "title": "수단 내전 책임론, 유엔 차기 수장 인선의 판을 흔들다",
-              "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE40dGF6cEY1d2ZsS0lwNk92WGNrY1U4UmlnNjZmZG5oZ0Jvd2ZZaUpnaHVBYm9QTnRUX0k4M2h0VGd4OUk?oc=5",
-              "source": "한국공공정책신문",
-              "publishedAt": "2026-12-05T09:22:54.000Z",
+              "title": "문성근 유엔5사무국 부산유치위원회 사무총장 “부산 유엔5사무국 유치, 세계 중심 도시 도약 기회”",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13Q1FYaG1UOTBVNzlJeGFKdWlDMlF4T0dYbXZLODFHT1RSN21ZUHUwbHh4T29kS2FHdzQyUWhleE1XWDZZMVp2R2RZVGxrN0NZRWtObkl5Ny13d0g0N2trVE9vdlp4YzJ3YlZLOXE4ZG5Mb1pw?oc=5",
+              "source": "부산일보",
+              "publishedAt": "2026-12-06T08:23:10.000Z",
               "kind": "news"
             }
           ]
@@ -430,31 +469,31 @@
       "keywords": [
         {
           "word": "평화",
-          "count": 15
+          "count": 12
         },
         {
           "word": "소녀상",
-          "count": 15
+          "count": 12
         },
         {
           "word": "무산",
-          "count": 11
+          "count": 8
         },
         {
           "word": "일본",
-          "count": 10
-        },
-        {
-          "word": "정의연",
-          "count": 8
+          "count": 7
         },
         {
           "word": "제막",
           "count": 6
         },
         {
-          "word": "압박",
+          "word": "아이젠코트",
           "count": 5
+        },
+        {
+          "word": "정의연",
+          "count": 4
         },
         {
           "word": "압력",
@@ -468,29 +507,29 @@
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "아프리카 첫 평화의 소녀상 제막 무산…정의연 일본 정부 외교적 압박 주장",
-              "source": "아주경제"
+              "title": "\"아프리카 첫 '평화의 소녀상', 일본의 외교적 압력으로 설치·제막 무산돼\"",
+              "source": "펜앤마이크"
             },
             {
               "title": "‘일본이 또?’…아프리카 첫 ‘평화의 소녀상’ 제막 무산",
               "source": "한겨레"
             },
             {
-              "title": "아프리카 첫 평화의 소녀상 무산…정의연 “일본 압력 행사”",
-              "source": "여성신문"
+              "title": "일본, 또 방해…아프리카 첫 ’평화의 소녀상’ 제막 무산",
+              "source": "연합뉴스TV"
             }
           ],
-          "span": "12.02~12.03",
+          "span": "12.02~12.06",
           "days": 2,
           "hasPress": false,
-          "sourceCount": 10,
-          "articleCount": 10,
+          "sourceCount": 7,
+          "articleCount": 7,
           "articles": [
             {
-              "title": "아프리카 첫 평화의 소녀상 제막 무산…정의연 일본 정부 외교적 압박 주장",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNM2UxOV9nTjBTbXFEeTgyWklrSkRMZ2h3LWZTeXNjbWxDb1BmdVZuZ0NyUDN1X3VWeUZCNnlSS0Eyd1oyT2M2RlBiSmRtU2dXdVJVMFVJVnBOZ9IBWEFVX3lxTFBSdGxLQjlGTXlvb2dEZWFvTHhqOURmemcyS29PUTJUekRoc3NrSl81X2JBUmx4Q2lhV3FWQlZiQUpkRkp5cm01NnBXbEkyQWlBTlNoQnhNSmk?oc=5",
-              "source": "아주경제",
-              "publishedAt": "2026-12-02T23:10:05.000Z",
+              "title": "\"아프리카 첫 '평화의 소녀상', 일본의 외교적 압력으로 설치·제막 무산돼\"",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE96QWpGcnRlR01rWG56Q3NGdlpHZ01rXzgySGs4clpFeHlEQkZENVl6VVYxOUJKUkEtU1g5YUNNUmZNR0FoaldNeEpVRmpoYkpaalphTmlxekpOdWE2ZE4yNWc0R2dKaWFCS0RZ0gFvQVVfeXFMUG5WUmF4Z2tIcVhtUnJoVnNVZHVNTTlDazR3M3FWeXM2Y3R6NnZNSUdYVU51cG9fX3Vrc18tTzhFQmtzejV0TVRsQUQycjhIcTNQdHNoRDRWX1EtTGhTUDBPVVlkWm43SmYyNUVOR2xB?oc=5",
+              "source": "펜앤마이크",
+              "publishedAt": "2026-12-06T14:59:52.000Z",
               "kind": "news"
             },
             {
@@ -498,20 +537,6 @@
               "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Qc2JHQWVScXZfbUlwbTl1LWxMOVBGdjNBWkVmWWQwYnFxV2tFY1JqTmdWTU1YcGN3ZUlQVVZMb1hwLTh1dG5MSzV2M0JnM2pySUZOMXpsRG9uSWRwSmQ1YzFiWG4?oc=5",
               "source": "한겨레",
               "publishedAt": "2026-12-02T09:36:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "아프리카 첫 평화의 소녀상 무산…정의연 “일본 압력 행사”",
-              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBuV192aG01RTFjYjdXUnVzSUY3bjN1WF9TTmQ5Z1FMWDVZYUtZRmt6QnhFQTNSRFJLaHh2ZlVYOF90YWVsY3RvTHNIV3lGSDIwWkc0aWV6SERjUm1qcWRRcUxXMW1VZGZiNkRoTVNrWWFoNWfSAXNBVV95cUxQbldfdmhtNUUxY2I3V1J1c0lGN24zdVhfU05kOWdRTFg1WWFLWUZrekJ4RUEzUkRSS2h4dmZVWDhfdGFlbGN0b0xzSFd5RkgyMFpHNGllekhEY1JtanFkUXFMVzFtVWRmYjZEaE1Ta1lhaDVn?oc=5",
-              "source": "여성신문",
-              "publishedAt": "2026-12-02T08:54:18.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "아프리카 첫 평화의 소녀상 제막식 돌연 취소... 정의연 \"일본 정부 압박\"",
-              "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5KcWh1d2RsSnUxU3dJaHJUYzZfQUVUMmlmemc5d20tUGRETUxRM1RDM2lhUmVmeHJmSUdLSFB2dmg5UTF4a1J1THJnaWJRZw?oc=5",
-              "source": "인사이트",
-              "publishedAt": "2026-12-02T07:41:38.000Z",
               "kind": "news"
             },
             {
@@ -523,9 +548,66 @@
             },
             {
               "title": "아프리카 첫 평화의 소녀상 무산…정의연 \"일본 외교적 압력\"",
-              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9MNDUwSWotdlU0ZHRXRTNqTGZOeGx5Wk16YzFVVjFBODBtMmw2ZVAwWldjMUxqdnFqLVF4V29wRnlMLXplV2trdk5LUzBjZnBM0gFQQVVfeXFMT0w0NTBJai12VTRkdFdFM2pMZk54bHlaTXpjMVVWMUE4MG0ybDZlUDBaV2MxTGp2cWotUXhXb3BGeUwtemVXa2t2TktTMGNmcEw?oc=5",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xcV9LRjBwQW80Y0VtR3RBYnJyaG5IMEtZS1ZXa1VNVERkVzNLcDVVdHhjTHBwZjg5eDBfS1I2emMwZlluX281bk9nTk1Qakt5ZjVYUjBR0gFQQVVfeXFMT0w0NTBJai12VTRkdFdFM2pMZk54bHlaTXpjMVVWMUE4MG0ybDZlUDBaV2MxTGp2cWotUXhXb3BGeUwtemVXa2t2TktTMGNmcEw?oc=5",
               "source": "더팩트",
-              "publishedAt": "2026-12-02T06:32:00.000Z",
+              "publishedAt": "2026-12-02T06:32:51.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "아프리카 첫 평화의 소녀상 제막 무산‥정의연 \"일본 정부 압박\"",
+              "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAtRC1LNjlaY0stYzc2QlU2QVA1cmFiQXU3Rm1YU3NldmZPUVY4M1RSVUtCYU5YbGE0ZmEybzV5RFoxV2VjUURhbG9tQXFNNURib01aY2JTLVdURGNTOHBLcHZmYUZOOFdtamtYdVJwRjdCLTk5MnNr0gF3QVVfeXFMTWVQLW9DOHBYbWJ0OVdhRmxtN2pjUGgtNGxseDhWUGxyMDVvZFlUT1BrcnZfZndhaVZIalYzdlVhVHpQeGZRdzJwbmhGSllPbGozU1NKRUk3ZlNzcXE1dExDYks5OFF1RnI1ZlNmdDEzcm55aG9OQWs?oc=5",
+              "source": "MBC 뉴스",
+              "publishedAt": "2026-12-02T05:09:09.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "아프리카 첫 ‘평화의 소녀상’ 제막 무산…정의연 “일본 압력”",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SX005UWROaXJfT3hqck1WXzN1RTlCRk95UG02ekdLQXVoaWE5OTRVNG8yRV9RQWJCWW0tWHN2NHl3MlhUcnpyWnJqWC02WmJKMmVfWnd1MjhtRUU?oc=5",
+              "source": "KBS 뉴스",
+              "publishedAt": "2026-12-02T02:45:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "파키스탄 광산 인질극 24시간 만에 진압...인질 8명·군인 1명 사망",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "파키스탄 광산 인질극 24시간 만에 종료…외국인 등 9명 사망",
+              "source": "전남일보|진일보"
+            },
+            {
+              "title": "파키스탄, 무장단체 광산 인질극 진압…인질 8명·군인 1명 숨져",
+              "source": "연합뉴스"
+            }
+          ],
+          "span": "12.06",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "파키스탄 광산 인질극 24시간 만에 종료…외국인 등 9명 사망",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8wb205X293ci1OWDI1c3ZidEJWLWYwVF9temQzR1JnTkd1NXE3SUNDRXRkMjRZcnktcHE1dGJERE5qMUVXbU9ybHZqaERDRmhDZDVjaVpaRGtSZnZtODNuWXUyZ2NmeElQYVpHUEphQQ?oc=5",
+              "source": "전남일보|진일보",
+              "publishedAt": "2026-12-06T05:44:37.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "파키스탄 광산 인질극 24시간 만에 진압...인질 8명·군인 1명 사망",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5WX19RcHllQ0lUeFFlZXNpc2I4VTdxT3VGZ1RaU0U3VmpFanBFNGltaWc2czhXbTdtOTlrVmRPRnBIdnEzNmlNbmdfb0Nmd0NxRFk4SGhCdWd2TXotdHc?oc=5",
+              "source": "YTN",
+              "publishedAt": "2026-12-06T05:33:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "파키스탄, 무장단체 광산 인질극 진압…인질 8명·군인 1명 숨져",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8wSEMzM0FscWNiVnBlYnpFRUVGaDZhY0JZQXNua2o4cl9ZdXNtUnBPWTZzTFFoS2g1UHJRMV90c1dOWmw0QndZd3EzY1IyS0VfbUoxTkNJV0dtUmhQMUdoadIBYEFVX3lxTE8wSEMzM0FscWNiVnBlYnpFRUVGaDZhY0JZQXNua2o4cl9ZdXNtUnBPWTZzTFFoS2g1UHJRMV90c1dOWmw0QndZd3EzY1IyS0VfbUoxTkNJV0dtUmhQMUdoaQ?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-06T04:47:06.000Z",
               "kind": "news"
             }
           ]
@@ -563,93 +645,68 @@
           ]
         },
         {
-          "title": "이스라엘 총리 후보 아이젠코트, 차기 정부 구성 가시권",
+          "title": "이스라엘 아이젠코트, '소수 정부' 선언…네타냐후 실각 가시화(종합)",
           "summary": "",
           "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "이스라엘 총리 후보 아이젠코트, 트럼프와 첫 통화",
-              "source": "연합뉴스 한민족센터"
-            }
-          ],
-          "span": "12.01~12.02",
-          "days": 2,
+          "headlines": [],
+          "span": "12.07",
+          "days": 1,
           "hasPress": false,
-          "sourceCount": 2,
+          "sourceCount": 1,
           "articleCount": 2,
           "articles": [
             {
-              "title": "이스라엘 총리 후보 아이젠코트, 차기 정부 구성 가시권",
-              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9jajA1STYzX2VOemFhWlhUb3VxcUpiNnpGaXY1bXMzcVdPR1VfbXE0UEZ3OXd1OEMwdFNjQjZOTjd6VU4xcEdTd0xjU0R5WVlZVW1GS1dRQUVBNGgwUEFzb1FjQ1ZkOF91UlNJ0gFvQVVfeXFMTnpRdFFRUkpkMXgzMVFnWEVkTzhTWGlwRVFvekNRQno5d05jLTRxNXNWemdIbG5Hc2s0N094eFFZZkh2LWNhcmZPbXBINEVXTG1kbDR5WEJ3UzRMX3YyUjV4REo0VXRTX0N1dWtUdUhv?oc=5",
-              "source": "자유일보",
-              "publishedAt": "2026-12-02T06:09:00.000Z",
+              "title": "이스라엘 아이젠코트, '소수 정부' 선언…네타냐후 실각 가시화(종합)",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1pemJZdTZuT0xlcDJ6TDJRenljOUJIR0I0cnh1cDNJUW4tSzRRM2lkaTMwMGZROGVVMUFWRXdSVmViczBldTBxdWwycVF3N1ZTS05uVng3dW9Hdjg1ei1QNmdabzJKUEEwUzhwS3hodlVLNWls?oc=5",
+              "source": "연합뉴스 한민족센터",
+              "publishedAt": "2026-12-06T19:42:32.000Z",
               "kind": "news"
             },
             {
-              "title": "이스라엘 총리 후보 아이젠코트, 트럼프와 첫 통화",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ZOFZmeWU4bU9VQ21jeWxJdkpYOTJrT29IaG1tUG9vUnRLSDMySzROUnliVWl1V1NURldXNHdKdnUzeG92cXJBd2VrZkhKbFN2NmpNMk1NSHB2XzgyeUJXdmtFSzJjMXZVaTgwVjZpTXJOWWVC?oc=5",
+              "title": "이스라엘 아이젠코트, 새 정부 구성 선언…네타냐후 실각 가시화",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9VOWRvNHNReWx4eU1BLTZ6SHI3d2ZEdlE5MXBTVlQ0MzV0dXVvb0ZTVU5EdzN3VjlKTElVMmdWc0ptQTZsc3RfTEhUTXJfdHhoU1plZmE0U3k4YVZDX2QxUzliYS1sd1ZNS2V6WXM3b0ZBemlJ?oc=5",
               "source": "연합뉴스 한민족센터",
-              "publishedAt": "2026-12-01T08:19:01.000Z",
+              "publishedAt": "2026-12-06T19:36:16.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "지방정부 비리 의혹 제기한 에티오피아 목사, 사흘 만에 석방",
+          "title": "나이지리아 무장공격…“희생자 대부분 기독교인”",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
-          "span": "12.05",
+          "span": "12.07",
           "days": 1,
           "hasPress": false,
           "sourceCount": 1,
           "articleCount": 1,
           "articles": [
             {
-              "title": "지방정부 비리 의혹 제기한 에티오피아 목사, 사흘 만에 석방",
-              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBxQnJkRUttY2g5NHdiS2R4MFJyOWhwZEpvNVBUYjc0amZDM3paYS1Edzl3bkR1eGhiUGNjZUpkbWE3SG5OckxLSi12MlFNZjF4bGtCU0Y1bmJnNDVQ0gFcQVVfeXFMUHFCcmRFS21jaDk0d2JLZHgwUnI5aHBkSm81UFRiNzRqZkMzelphLUR3OXduRHV4aGJQY2NlSmRtYTdIbk5yTEtKLXYyUU1mMXhsa0JTRjVuYmc0NVA?oc=5",
-              "source": "기독일보",
-              "publishedAt": "2026-12-05T13:42:09.000Z",
+              "title": "나이지리아 무장공격…“희생자 대부분 기독교인”",
+              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Qalg0ajljOWZoSGhITmpibF9MWXFLbW1oNUhyTGhJalRtdk1pU3VTTmpQSldTR01QVk5GWV9mMzl6cHFIaFp3VnYyMEd5M1Fh0gFTQVVfeXFMTWgxVzZsWUxiUHdpbHBURmpGOGs3amJ1LVFWcHJvT2ZpY04wc0lHNW9oaWJqcEtrSng3T09pc2ZjMTNMSUU5NFJBV01LNTFuLW5YSU0?oc=5",
+              "source": "VOA 한국어 홈페이지",
+              "publishedAt": "2026-12-06T19:23:54.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "\"조명 꺼\" 남아공 정상회담서 ‘백인 학살 의혹’ 영상 튼 트럼프",
+          "title": "나이지리아 무장 괴한 습격 최소 72명 사망...종교·자원 갈등 속 민간인 희생 : 국제",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
-          "span": "12.05",
+          "span": "12.06",
           "days": 1,
           "hasPress": false,
           "sourceCount": 1,
           "articleCount": 1,
           "articles": [
             {
-              "title": "\"조명 꺼\" 남아공 정상회담서 ‘백인 학살 의혹’ 영상 튼 트럼프",
-              "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ZZjB1REZLUzJ3c01wd1R6dHM5NlJoZ3J0V1FUOE9BQzFWbFltUVRhNFJHSEh6bmpHY01sUmpReWphWnBScGVsaUdBM3FlWUIxSERENXhrQlZodWJrRmMzRXpWb05vcE4wdGtWYmJHSUFvTXhtamtDUHdnTQ?oc=5",
-              "source": "JTBC",
-              "publishedAt": "2026-12-05T09:29:26.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "IWPG, 아프리카연합 초청 카메룬 방문…여성평화교육 협력",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "12.05",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 1,
-          "articles": [
-            {
-              "title": "IWPG, 아프리카연합 초청 카메룬 방문…여성평화교육 협력",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1TU1BhR3RKQ3ItZHBMNXZfSF9mcHRjMEFZT3FaTXYxaGNXNkMzQlBqZFpOYld6R0dKRjY0dnFVM0Q1eUNNRmZCN1h3ekE2Ty1mQnpzcFpobmRqZU1SeFY2clM5WTAzc0U?oc=5",
-              "source": "GIB 거제인터넷방송",
-              "publishedAt": "2026-12-05T01:40:25.000Z",
+              "title": "나이지리아 무장 괴한 습격 최소 72명 사망...종교·자원 갈등 속 민간인 희생 : 국제",
+              "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9lX2NBM19lZk9vSC11ZUM4RHFRSGZfWnBFaEVWM2Jqb2NRSW5mazdZNFA4YVY5UW9yZ0NfZWV2d1NyRjg?oc=5",
+              "source": "veritas.kr",
+              "publishedAt": "2026-12-06T14:54:57.000Z",
               "kind": "news"
             }
           ]

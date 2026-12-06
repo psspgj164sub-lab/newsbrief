@@ -2,12 +2,12 @@
   "region": "northAmerica",
   "label": "북미",
   "range": {
-    "from": "2026-11-30",
-    "to": "2026-12-06"
+    "from": "2026-12-01",
+    "to": "2026-12-07"
   },
-  "updatedAt": "2026-12-05T21:11:35.817Z",
+  "updatedAt": "2026-12-06T21:13:33.456Z",
   "ai": false,
-  "overview": "최근 1주 북미 관련 국내 언론 기사 282건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 경제 분야의 「트럼프, 또 \"미국에 공장 안 지으면 300% 관세\"」(기사 25건)입니다.",
+  "overview": "최근 1주 북미 관련 국내 언론 기사 282건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 경제 분야의 「트럼프 \"미국에 공장 안 지으면 300% 관세 부과\"」(기사 21건)입니다.",
   "stats": {
     "articles": 282
   },
@@ -18,40 +18,40 @@
       "keywords": [
         {
           "word": "트럼프",
-          "count": 38
+          "count": 37
         },
         {
           "word": "공장",
-          "count": 26
-        },
-        {
-          "word": "지으면",
-          "count": 21
+          "count": 22
         },
         {
           "word": "한국",
-          "count": 17
+          "count": 18
         },
         {
-          "word": "AI",
-          "count": 11
+          "word": "지으면",
+          "count": 16
         },
         {
-          "word": "최대",
+          "word": "거래",
           "count": 10
         },
         {
-          "word": "압박",
+          "word": "AI",
+          "count": 10
+        },
+        {
+          "word": "최대",
           "count": 9
         },
         {
-          "word": "경고",
+          "word": "연준",
           "count": 8
         }
       ],
       "items": [
         {
-          "title": "트럼프, 또 \"미국에 공장 안 지으면 300% 관세\"",
+          "title": "트럼프 \"미국에 공장 안 지으면 300% 관세 부과\"",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
@@ -71,8 +71,8 @@
           "span": "12.05",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 24,
-          "articleCount": 25,
+          "sourceCount": 20,
+          "articleCount": 21,
           "articles": [
             {
               "title": "“미국에 공장 지어라” 트럼프, 300% 관세 또 경고…한국 콕 짚기도",
@@ -110,50 +110,50 @@
               "kind": "news"
             },
             {
-              "title": "트럼프, 韓 등 거론하며 관세 압박…“美에 공장 안 지으면 최대 300%”",
-              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4yajQ1X1RTUFlKVnIzNFQ3Vk8tbjYtLTJOMVFUNmJXb2xTanp5OEJocUM3VHY3ME9yeWUzQUNkd29hZ1R5WkhvTXh1YVpmblBiX3hPcTRfLTRJOVZQYWJ1eTQ2R0NmX3dLSUtyVUs5SUM3bDA?oc=5",
-              "source": "대한경제",
-              "publishedAt": "2026-12-05T07:15:30.000Z",
+              "title": "트럼프 또 한국 콕 집었다…“美에 공장 안 지으면 관세 300%”",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03cUs0cGp2V0l0M2ZmUUpUNk9rdGdkaC1aMlJDTWxvcVhpLVVmTHI2Y2ZQdVFZYW5EbXRLdFhNanF3RWxtOHdtbDllNEpNN01wNTdBbkd1TU92TEJLc21zUkhWMnpSX2VxRWhv?oc=5",
+              "source": "주간조선",
+              "publishedAt": "2026-12-05T06:27:49.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "美증시, 6일부터 야간거래 도입…하루 23시간 거래",
+          "title": "미국 증시, 6일부터 야간거래 도입…하루 23시간 거래",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "美 증시, 하루 23시간 거래…7일부터 한국 낮에도 나스닥 거래",
-              "source": "조선일보"
+              "title": "오늘부터 미국 증시 하루 23시간 거래…서학개미 뭐가 달라지나",
+              "source": "더스쿠프"
             },
             {
-              "title": "美 증시, 6일부터 하루 23시간 야간 거래 도입… 서학개미 낮에도 거래",
-              "source": "Chosunbiz"
+              "title": "美 증시 오늘부터 23시간 거래…서학개미 '머니무브' 가속화할까",
+              "source": "주간조선"
             },
             {
-              "title": "미국 증시, 6일부터 야간거래 도입…하루 23시간 거래",
-              "source": "연합뉴스TV"
+              "title": "美증시, 6일부터 야간거래 도입…하루 23시간 거래",
+              "source": "연합뉴스"
             }
           ],
-          "span": "12.05",
-          "days": 1,
+          "span": "12.05~12.07",
+          "days": 2,
           "hasPress": false,
           "sourceCount": 4,
           "articleCount": 4,
           "articles": [
             {
-              "title": "美 증시, 하루 23시간 거래…7일부터 한국 낮에도 나스닥 거래",
-              "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZmJVUnVDVldwMi1za3hjUXRxVkJiVnF4bWdJTDdjM0lHeHhkNDliVm5VRTRXQ1UxUjdoM0V4NjNuNEloWkNCVUlRTXFkRjIyMEN1cURQa1ZsakdRbVpmWlVQV2d5QTgzMmdKUDNqMjhpLUdkeHhHZXdxTHV2Q3UyLVRhVjBWd2RkcmlMYnhB?oc=5",
-              "source": "조선일보",
-              "publishedAt": "2026-12-05T05:54:00.000Z",
+              "title": "오늘부터 미국 증시 하루 23시간 거래…서학개미 뭐가 달라지나",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9rRmY2SmNIcjhRaVdGY3dqd0MzZFB6WmsxZ0J6SDd1VWpoeGJYa00ya2FNMkN5ZWlaNjVTVnFQU3BVbFBDN3Z2R0J4cUFGb21TaU9lOERiR3E0LTBUSTl2YXRJeG9aNk5Eb1FISVF3?oc=5",
+              "source": "더스쿠프",
+              "publishedAt": "2026-12-06T19:45:22.000Z",
               "kind": "news"
             },
             {
-              "title": "美 증시, 6일부터 하루 23시간 야간 거래 도입… 서학개미 낮에도 거래",
-              "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbUVuclA4SUwwa3dla3VHQ2x0NlllU0FxeFpUendXelZGb0s3eVlVWWJmQk5tVWNWSUhiYnlPMlJWdzZhZFcta1FaTTlOdGxGVXh2ZHNkc0JoVkpGeDF3R3JGTW9xcGsxZWRlZm9ZMlRCdWY4Z1VMSFk5d2Fob3BhMl9yM0lmUVXSAZsBQVVfeXFMTjRHME9QVHpWSTI1eVZPQS00eXdpM2plSXpJeUNzQm1kc2hNWEFxVHZtbUNBVjlHQWlZX0xvUElKM0J3MDBZSFpKa09IUzc0cHRXNElGUnRkcVNJcGhWdFEzWFF0WWFzdGVZVmNWa2F5S0VDeDA3Z3FoeW1kajVERFNqWEtrVDBTemZSREw3VkY2Qllia1ZjMkRuM0E?oc=5",
-              "source": "Chosunbiz",
-              "publishedAt": "2026-12-05T02:27:00.000Z",
+              "title": "美 증시 오늘부터 23시간 거래…서학개미 '머니무브' 가속화할까",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8tRFVaZUVNaWZsRERYV2pEMGlEWDVBOWdnb3VXT192Sk8tSktFN0lrWUxXc2ZmdFVpQ2lYOFY0QVQ0ZVFHcWg2ZnRLUTh4S3pfQ1JzcDNHZWhTVEFrVGxQbHhoQklrSk53Y09r?oc=5",
+              "source": "주간조선",
+              "publishedAt": "2026-12-06T15:10:25.000Z",
               "kind": "news"
             },
             {
@@ -165,9 +165,41 @@
             },
             {
               "title": "美증시, 6일부터 야간거래 도입…하루 23시간 거래",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE12OW1sQmZCT0plRzFfUFU1NWRqanlVWnVHTFk4RDFfU2w0RVZ2bU5ISktKY29Oano5dGNlbWx2c2hsc29SSG10c3kxR1J5Qm9ERGpqQjFtSzYzRFo5TXBXadIBYEFVX3lxTE12OW1sQmZCT0plRzFfUFU1NWRqanlVWnVHTFk4RDFfU2w0RVZ2bU5ISktKY29Oano5dGNlbWx2c2hsc29SSG10c3kxR1J5Qm9ERGpqQjFtSzYzRFo5TXBXaQ?oc=5",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBGYlRxRVQ3ckdvN19fYjVyWlNmWFBKdFhxT2pJRWp6ZW0wYjdYOWdiWkNFQ0hDR21hQzdNQXp5MWppYnZWRy1HbkxHREExZllvNXZCT0RBWUdaejTSAWBBVV95cUxNdjltbEJmQk9KZUcxX1BVNTVkamp5VVp1R0xZOEQxX1NsNEVWdm1OSEpLSmNvTmp6OXRjZW1sdnNobHNvUkhtdHN5MUdSeUJvRERqakIxbUs2M0RaOU1wV2k?oc=5",
               "source": "연합뉴스",
               "publishedAt": "2026-12-05T01:43:43.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "트럼프 \"미국 금리 높은 건 연준 잘못…대폭 인하해야\"",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "트럼프 \"美금리 너무 높은 건 연준 잘못…대폭 인하 필요\"",
+              "source": "연합뉴스"
+            }
+          ],
+          "span": "12.07",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "트럼프 \"미국 금리 높은 건 연준 잘못…대폭 인하해야\"",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1UFU1WF80NFkyb3JvU1hZcnlQd2RXV3F5Um03MjM0akhLc2ZJZ1Rwd0lCTWszLWsyWGZSX3hDOE1Ba25VT0tjd2pfbXRqNHRwa3pDTWd1M0pwNk5wNy1RcnpKUi1aVjA?oc=5",
+              "source": "연합뉴스TV",
+              "publishedAt": "2026-12-06T16:44:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프 \"美금리 너무 높은 건 연준 잘못…대폭 인하 필요\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XMnotQTFGM1k1QldwMVlsQXRRQWNNUDNOU3FGT1RUWE9rY1BzRlVVTlJNRmV6WlFZUU1BRUFsdHNGWG9HS3UzTDVXOGNsdWR5RHAtRldhQVlLNGfSAWBBVV95cUxNWG1DclF0ZlRUZ0hmSmdRb3dRN1lONFItdWhKNTktMXp1VkxLaDIxYWJVRWZiSU93aW5IMnZPcTNFNUhDR3RzcFctdHF0bUdBYWZ3ak9scHJqLUF2eUZtU3A?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-06T16:38:43.000Z",
               "kind": "news"
             }
           ]
@@ -182,8 +214,8 @@
               "source": "뉴시스"
             }
           ],
-          "span": "12.05",
-          "days": 1,
+          "span": "12.05~12.06",
+          "days": 2,
           "hasPress": false,
           "sourceCount": 2,
           "articleCount": 2,
@@ -192,7 +224,7 @@
               "title": "트럼프 \"美서 생산 안 하면 300% 관세\"…韓 포함 교역국 압박",
               "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1PcHJibzA0eWlkckhxdmJwZkZWWUNHNzdoWGdOdmQ5NnVKMnFaWHRpZEhQTVo4dmU0SzlPZWZ6OFNnV1ZwYlo0UDFjZkhBSTBjTFBTYXBGSGRsVTl0UFFaVFVwWnFkZGpr0gFuQVVfeXFMTzlJUWhtZkI3bmtOdDllZXlpQVpKZHIydWR5Nmw2Z2x1T0pYbFpraGVBT2VSWFk2MVloOTE5ck5pMVRsRDdWdkJzaXBGYnEzcjdIWlpXR0tnWGpPbzhQejRDWjRjUlFaYzRLRFliY3c?oc=5",
               "source": "머니투데이",
-              "publishedAt": "2026-12-05T04:51:19.000Z",
+              "publishedAt": "2026-12-06T09:58:37.000Z",
               "kind": "news"
             },
             {
@@ -205,97 +237,65 @@
           ]
         },
         {
-          "title": "日 국채 금리 전 구간 상승…美 금리 오름세에 10년물 6bp↑ |",
+          "title": "美 증시에 '한국 재벌 ETF' 등장…삼성·범현대·SK 그룹에 투자 |",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "日 국채 금리 전 구간 상승…美 금리 오름세에 10년물 6bp↑",
+              "title": "美 증시에 '한국 재벌 ETF' 등장…삼성·범현대·SK 그룹에 투자",
               "source": "KB Think"
             }
           ],
-          "span": "12.04",
+          "span": "12.06",
           "days": 1,
           "hasPress": false,
           "sourceCount": 2,
           "articleCount": 2,
           "articles": [
             {
-              "title": "日 국채 금리 전 구간 상승…美 금리 오름세에 10년물 6bp↑ |",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ZSWVVaUY2VWlha3lJOFZMbzMzSkgtcTg0c0J1LTVDV2R2RjlNNkE2Q3d6ZlZqZ1lZYkpmeWRXTmdMU2FtbWZvRFlXUGZvcEhzcUF2NU5qb2x3WnIteDZJYmczWlBzQW9FNGViaTAyRWVOS3Bh?oc=5",
+              "title": "美 증시에 '한국 재벌 ETF' 등장…삼성·범현대·SK 그룹에 투자 |",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9IcFhEalBPRnRnWWR4Y1I4dEJoZTRIbGZ3ZXAzUXl2WjRRTk5XLTZha25QM1h0ZmNGZks3V2ItUFRkOXI1akVWSk1sWWRDX3pfRklKRC1qeDJUc3E3alBZUU9JR1ZHSlNTOGIwUk03aVlDdjQ2?oc=5",
               "source": "연합인포맥스",
-              "publishedAt": "2026-12-04T03:09:09.000Z",
+              "publishedAt": "2026-12-06T01:38:06.000Z",
               "kind": "news"
             },
             {
-              "title": "日 국채 금리 전 구간 상승…美 금리 오름세에 10년물 6bp↑",
-              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Uc2FvRm0wNWNzazFFWVdyTmZyanZiZldHVFN3WmxGcG5obWFxZ1hlMVYyRHRjVjdLOTRiZ0llTUN2ZVRlSk5Od0ZmWTBReG5NNHdxdThyWnJMa2x2cTFvLWU0akFHQ0lOMURoeE43YldiQQ?oc=5",
+              "title": "美 증시에 '한국 재벌 ETF' 등장…삼성·범현대·SK 그룹에 투자",
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBzb2NNbXJqR2FhRDlfam0tUXcyeDY5YVozS0psSjg2SDREa0VfajhXNnNpbGpFZEQ5VGpKbjVjNkRqeWJHMjA1YVZHYjBKRlhINndJTC1zREtleFJVcXRZVFk1U2RSVVJhWTU3eUFSVDZWUQ?oc=5",
               "source": "KB Think",
-              "publishedAt": "2026-12-04T01:00:25.000Z",
+              "publishedAt": "2026-12-06T01:34:32.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "트럼프 \"케빈 워시 연준 의장과 통화...금리 내려야\"",
+          "title": "소문난 올해 마지막 FOMC와 미래 가늠자 CPI |",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "트럼프 \"연준의장과 통화…'인플레 입스' 말고 금리 내려야\"",
+              "title": "소문난 올해 마지막 FOMC와 미래 가늠자 CPI",
               "source": "연합뉴스"
             }
           ],
-          "span": "12.04",
+          "span": "12.06",
           "days": 1,
           "hasPress": false,
           "sourceCount": 2,
           "articleCount": 2,
           "articles": [
             {
-              "title": "트럼프 \"케빈 워시 연준 의장과 통화...금리 내려야\"",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9fbjV1U2lMNmVEd1NCSVNXZE5USlFSczZ5MzdBcmdTcnNrei1mX3RXNlpWaVBCUzBRbXc2ZVNpQnY5c0xlOWYzRkpyNUcwbGd6cUhkZTE2NnpwM00tSXc?oc=5",
-              "source": "YTN",
-              "publishedAt": "2026-12-03T22:45:00.000Z",
+              "title": "소문난 올해 마지막 FOMC와 미래 가늠자 CPI |",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE44NU5zUGEyYWNZdHNrZTJ6T3Rra3lpNmR3NnlHWnNTcG5iZ0YzeElMbnNhVVctbDNycjMtUkFtNzNFSjBNWF9pQWI3N25aM3BIOXhLckpaYjZLZS1nWW9oOHd4LWcyZXRVSVhCSWJfbWFid053?oc=5",
+              "source": "연합인포맥스",
+              "publishedAt": "2026-12-06T00:03:39.000Z",
               "kind": "news"
             },
             {
-              "title": "트럼프 \"연준의장과 통화…'인플레 입스' 말고 금리 내려야\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Pa21XMUJOTmpNdUZhV2cweS1kUjNQZWlJLXg1dFpLZDBLVGkzVl9pd21CYVhfRmR5TFNWNEZKd1I5UzNyUjlZMkRZUFZ2Sl9lN0lkbF9PdHdMcTTSAWBBVV95cUxPUzZZa2RHRVhfTkFlbFNxY2VIZk5zNk9JR3RJbTNCZXIyNTRRTkR4RThGbmhtNDE3X3QxSlBJTE1NazNpNHo5LTNUR1AydkctdjNkdkRVN1NHaTIwYTMyYnQ?oc=5",
+              "title": "소문난 올해 마지막 FOMC와 미래 가늠자 CPI",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBPN3NSMkRSRXpfRld1UE9zNlcwVWlTQjQ3ZjFUMXpTdm52NEVuRlI4VGtMRVJ6U0paSTdZeVhYbHplYmJrd1V4VkhWSlN1STRyWXFMTG1lVXJmejZZTXNkZdIBYEFVX3lxTFBPN3NSMkRSRXpfRld1UE9zNlcwVWlTQjQ3ZjFUMXpTdm52NEVuRlI4VGtMRVJ6U0paSTdZeVhYbHplYmJrd1V4VkhWSlN1STRyWXFMTG1lVXJmejZZTXNkZQ?oc=5",
               "source": "연합뉴스",
-              "publishedAt": "2026-12-03T22:05:19.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "미국 \"이란 경제압박 지속할 것…현시점 군사행동 필요없어\"",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "미국, ‘대이란 경제압박’ 강화 방침…“군사행동 필요없어”",
-              "source": "KBS 뉴스"
-            }
-          ],
-          "span": "12.03",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "미국 \"이란 경제압박 지속할 것…현시점 군사행동 필요없어\"",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OakRDamFoa0ZsM1pYRmdqN0syTFZfcHlVMExPeW5rYVc0X196YlRQa3hFa3JKb3lNM3FWRkNEQ0ZwZ3dPUi15cXFiSjZJdnZKNnpXVkV4OGtjN245bFdfcDlVLUg3QjQ?oc=5",
-              "source": "연합뉴스TV",
-              "publishedAt": "2026-12-02T22:47:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "미국, ‘대이란 경제압박’ 강화 방침…“군사행동 필요없어”",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqdnpsWWg1azZuYzRud0dYenl3bTI0a2JrbUFYY1cwV0tBanltUlhQU3QwNlpmeEtyRnkwLWZ0azVZNDVaaEpweGR6TXBnUHBEWWhnX193aGpxeVE?oc=5",
-              "source": "KBS 뉴스",
-              "publishedAt": "2026-12-02T22:19:00.000Z",
+              "publishedAt": "2026-12-05T22:00:00.000Z",
               "kind": "news"
             }
           ]
@@ -308,18 +308,18 @@
       "keywords": [
         {
           "word": "이란",
-          "count": 20
-        },
-        {
-          "word": "트럼프",
-          "count": 11
+          "count": 24
         },
         {
           "word": "지원",
-          "count": 10
+          "count": 8
         },
         {
-          "word": "시리아",
+          "word": "트럼프",
+          "count": 7
+        },
+        {
+          "word": "언제든",
           "count": 7
         },
         {
@@ -327,31 +327,95 @@
           "count": 7
         },
         {
-          "word": "전쟁부",
+          "word": "미군",
           "count": 6
         },
         {
-          "word": "한미",
+          "word": "요격",
           "count": 6
         },
         {
-          "word": "핵협의그룹",
+          "word": "시험",
           "count": 6
         }
       ],
       "items": [
         {
-          "title": "한미, 내주초 워싱턴서 핵협의그룹(NCG) 회의",
+          "title": "이란 외무 \"미국과의 상황 언제든 통제불능 될 수 있어\"(종합)",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "한미 다음 주 워싱턴서 핵협의그룹 7차 회의 개최",
-              "source": "스페셜타임스"
+              "title": "아라그치 이란 외무장관, “미국과 상황 언제든 통제 불능”…로켓 이탈 가능성도 경고",
+              "source": "위키트리"
             },
             {
-              "title": "한미, 워싱턴서 제7차 핵협의그룹 개최…대북 핵억제 강화 논의",
-              "source": "머니투데이"
+              "title": "이란 외무 \"미국과 상황 언제든 통제불능…요구 수용하면 외교 재개\" |",
+              "source": "연합인포맥스"
+            },
+            {
+              "title": "이란 외무장관 \"미국과 언제든 통제불능 상황 빠질 수도\"",
+              "source": "연합뉴스TV"
+            }
+          ],
+          "span": "12.06",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 5,
+          "articleCount": 6,
+          "articles": [
+            {
+              "title": "아라그치 이란 외무장관, “미국과 상황 언제든 통제 불능”…로켓 이탈 가능성도 경고",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE56ZWJlaUVPWDVOT3BYU09Ca1JjOVhnU2hKX1gwUU05RW8yc0RuUDU2WTBSc3VFb0ZwWlQ4ZTBwam05MHFGUm9fWGtiQ3U4ZnZYcnctYW9R?oc=5",
+              "source": "위키트리",
+              "publishedAt": "2026-12-06T12:30:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "이란 외무 \"미국과 상황 언제든 통제불능…요구 수용하면 외교 재개\" |",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9mY3NCb0xpUEVqVGRjQjJjTm9SYnpnWDhheDE5bXB6ZHVtWUhjQnU2eEE1WUNOZGZISU1RRGx5Y2JLSzRNbjFsMXZsTnpncVFyZ3FOWU1GbXA0elVNbW5KRmZHSGVrTThTTnFGSlVSRXNWR28z?oc=5",
+              "source": "연합인포맥스",
+              "publishedAt": "2026-12-06T05:58:42.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "이란 외무장관 \"미국과 언제든 통제불능 상황 빠질 수도\"",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE90akxaNVZ1ckV3cm5PQTRvTjdoT2p2OXZGaWZJSG1hSFhMN3k5cEFUNDA3STc2b3FQSG1QbktkMFFwV3JCT09YejVhc0h3U3JTUFJYQjFxX1VhaFdmYjNFMUxNU3M0MUE?oc=5",
+              "source": "연합뉴스TV",
+              "publishedAt": "2026-12-06T01:22:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "이란 외무장관 “美와 관계 언제든 통제불능 가능성… 전쟁 대비도 강화”",
+              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNVIzSnNKTlZWdHRPRzdyZ0pmMWtNQWhCYUFJWlNDR1puZ2Ita2VlX1p4bWVoVHRzOFhqRDFhZllzVnQyWkhYbFkxaDZXWGl6emEyaWJRTlJlUjdmQVBuQVF4bnM4NUZQQ2FCSG5oWWE3dzdLZE1uSlF2NHBLUlJYUm9OaFplOVVkOEV1SnZ4LWNZV2lHTmZfVkpWY1Vyd9IBsgFBVV95cUxQQ3pwMlg5Wl82V2VYYkF6UXhlOC10VGV4NjBDYWlTNnJqdnVrOUJyZDZIbVRzbzk5MDVMaTR5aU1QR2hXaUdzVkFGWXVkbWZJSGt4RkZwWTVUSjFhSXZpNzdud1lsY3I3RHdSZV9sdDVtRHJ4NTNzZUJsLWFqaUZRUTBvdE1kWGNFaU9iaWJWbnFDTkpNWk9naHVHX09zUnZQaFQ5Skd6MWlHZElhN3QyRUtB?oc=5",
+              "source": "Chosunbiz",
+              "publishedAt": "2026-12-05T22:47:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "이란 외무 \"미국과의 상황 언제든 통제불능 될 수 있어\"(종합)",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1XMVBzcEhaLU45Q0dzaU9Cb0xmMVZGQ3JsenRTSXB0V1kyZ3JYeU5nRU9vUmlSTGd5OUFsRTVoNThWQU9DQmJSamFGcXcxbUpYdXlpY3E2cFMySzdjOFRwOdIBYEFVX3lxTE1XMVBzcEhaLU45Q0dzaU9Cb0xmMVZGQ3JsenRTSXB0V1kyZ3JYeU5nRU9vUmlSTGd5OUFsRTVoNThWQU9DQmJSamFGcXcxbUpYdXlpY3E2cFMySzdjOFRwOQ?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-05T22:01:19.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "이란 외무 \"미국과의 상황 언제든 통제불능 될 수 있어\"",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43QmRNZHJSZlNsZVE3QVdNN2xVUU9qN0hRX0oySWV0RmJMMmVwYV9vNjk2dFU2UjBBUEVaa3llWUFoVGVxVTN6Nl9KRm51aHJUMHMzaG9LZXhzakkxaFF1SdIBYEFVX3lxTE43QmRNZHJSZlNsZVE3QVdNN2xVUU9qN0hRX0oySWV0RmJMMmVwYV9vNjk2dFU2UjBBUEVaa3llWUFoVGVxVTN6Nl9KRm51aHJUMHMzaG9LZXhzakkxaFF1SQ?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-05T20:40:08.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "한미, 내주초 핵협의그룹 회의…북중회담 직후 비핵화 메시지 주목",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "한미, 내주초 워싱턴서 핵협의그룹(NCG) 회의",
+              "source": "서울경제"
             },
             {
               "title": "한미, 7~8일 워싱턴서 핵협의그룹 회의…'北 비핵화' 다시 명시할까",
@@ -361,21 +425,14 @@
           "span": "12.04",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 4,
+          "sourceCount": 3,
           "articleCount": 4,
           "articles": [
             {
-              "title": "한미 다음 주 워싱턴서 핵협의그룹 7차 회의 개최",
-              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBtSkYzYzhVR056NXNFUUU0U1BlV3MtZ0dmWk1KTkJ1eW1JOEttd0FQaUR2SWlmZ185MnlEQ3pwZlc1Y2pJNDZBWWVobjlvdENwY1RVUzRhVFlaX1JwQ016bV9IMGtPWk1oZkwtcUM1aGRZeVk?oc=5",
-              "source": "스페셜타임스",
-              "publishedAt": "2026-12-04T07:04:37.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "한미, 워싱턴서 제7차 핵협의그룹 개최…대북 핵억제 강화 논의",
-              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB2MmxhV09WTlMySXNUNGJaWmhoVU1lMFZLdTZkQlFibFJLc0NMYWVuNmtmY2s0c3pPUTVBTnozTXpGeW1FZThiM2NVRTZiM09yeEZWamQwTS1iOWE1X0l0ZDEyUXc4aGUwVTBZSdIBckFVX3lxTE9ISzdEM0VNVjdrYk5pRlo2Z1hkX0hOZ1hrWkxfYVhUdFFiNkE0a0ZRT05LbV90X3VOM3JHSVJUZjJWZTNsZjkyeVZ3UWp1NXRxa0xaVVFEdHJIZkFzZXdBNFRjNlZmYTBsdXdEbzRKWjBJZw?oc=5",
-              "source": "머니투데이",
-              "publishedAt": "2026-12-04T01:13:37.000Z",
+              "title": "한미, 내주 핵협의그룹 회의…북중회담 직후 비핵화 메시지 주목(종합)",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlcjV4VThvRnphdVM5a2lPSm5zUnpQYVdQNWl6aWNrSWMyWElQYUZfMDROSi1GMlM1SGNRQy1GakZFY3hBRnBQc1pET1Ezdkc0VlNPUDVEOUxuOVVvdmw0atIBYEFVX3lxTFBlcjV4VThvRnphdVM5a2lPSm5zUnpQYVdQNWl6aWNrSWMyWElQYUZfMDROSi1GMlM1SGNRQy1GakZFY3hBRnBQc1pET1Ezdkc0VlNPUDVEOUxuOVVvdmw0ag?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-04T06:56:32.000Z",
               "kind": "news"
             },
             {
@@ -391,59 +448,12 @@
               "source": "이데일리",
               "publishedAt": "2026-12-04T00:56:42.000Z",
               "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "미국, ‘대이란 경제압박’ 강화 방침…“군사행동 필요없어”",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "미국 \"이란 경제압박 지속할 것…현시점 군사행동 필요없어\"",
-              "source": "연합뉴스TV"
             },
             {
-              "title": "미국 “현시점에 대이란 군사행동 필요 없어”...경제압박 강화하기로",
-              "source": "이투데이"
-            },
-            {
-              "title": "루비오 “대이란 경제 압박 효과…현시점 군사 행동 불필요”",
-              "source": "VOA 한국어 홈페이지"
-            }
-          ],
-          "span": "12.03",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 4,
-          "articleCount": 4,
-          "articles": [
-            {
-              "title": "미국 \"이란 경제압박 지속할 것…현시점 군사행동 필요없어\"",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OakRDamFoa0ZsM1pYRmdqN0syTFZfcHlVMExPeW5rYVc0X196YlRQa3hFa3JKb3lNM3FWRkNEQ0ZwZ3dPUi15cXFiSjZJdnZKNnpXVkV4OGtjN245bFdfcDlVLUg3QjQ?oc=5",
-              "source": "연합뉴스TV",
-              "publishedAt": "2026-12-02T22:47:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "미국, ‘대이란 경제압박’ 강화 방침…“군사행동 필요없어”",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqdnpsWWg1azZuYzRud0dYenl3bTI0a2JrbUFYY1cwV0tBanltUlhQU3QwNlpmeEtyRnkwLWZ0azVZNDVaaEpweGR6TXBnUHBEWWhnX193aGpxeVE?oc=5",
-              "source": "KBS 뉴스",
-              "publishedAt": "2026-12-02T22:19:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "미국 “현시점에 대이란 군사행동 필요 없어”...경제압박 강화하기로",
-              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCSXBwLVAwc2tmSlpIVTNRUGkxTnJvY2pxVm5SUTFsUUI4bmRrTi1zNVJjbTlxSk5RMmxCMUY2eGhBZkVid1VrUC1XMDhQWEZOeTZjWQ?oc=5",
-              "source": "이투데이",
-              "publishedAt": "2026-12-02T22:15:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "루비오 “대이란 경제 압박 효과…현시점 군사 행동 불필요”",
-              "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sbjBrVjRUdG1UZmVPTDk5SDJjOHlWcnRRcXlkbkJyOFNmN096V0xRZkpwMU1DeXNUSjRtQ3RsT1pMeXhhMW0wcVhoU2RPS3dYb3NBeXpTSDNkdUhPcmg00gFiQVVfeXFMTm9BYlpMT1lBczZUemVUWmJnaTB4NXl4SUxUY081X0pHTUtiRkJfWGJBT0lVdXN5SW1sQXpPZERDOXFVTTVFdldLN3NxTV9uSnNTVGpOMnZrS2diUnh2VUx4WlE?oc=5",
-              "source": "VOA 한국어 홈페이지",
-              "publishedAt": "2026-12-02T16:01:24.000Z",
+              "title": "한미, 내주초 핵협의그룹 회의…북중회담 직후 비핵화 메시지 주목",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5TRXNjSDlQOUpLcmRjSGc3dkpaaTFsNHZkdEpCc1Z1UV96U01peVZSYV8xMlBRUjgtbndXeURsNWpnX2FzaENrSmhqcHZKOEVRT2lqQkNPeG91YlVncURXNtIBYEFVX3lxTE5TRXNjSDlQOUpLcmRjSGc3dkpaaTFsNHZkdEpCc1Z1UV96U01peVZSYV8xMlBRUjgtbndXeURsNWpnX2FzaENrSmhqcHZKOEVRT2lqQkNPeG91YlVncURXNg?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-04T00:01:13.000Z",
               "kind": "news"
             }
           ]
@@ -466,7 +476,7 @@
           "days": 2,
           "hasPress": false,
           "sourceCount": 3,
-          "articleCount": 4,
+          "articleCount": 3,
           "articles": [
             {
               "title": "미 전쟁부 \"전작권 전환, 합의조건 충족돼야…결과 예단 안해\"",
@@ -488,103 +498,101 @@
               "source": "VOA 한국어 홈페이지",
               "publishedAt": "2026-12-01T15:16:00.000Z",
               "kind": "news"
-            },
-            {
-              "title": "美전쟁부 \"전작권 전환, 합의조건 충족돼야…결과 예단 안해\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fdlhxeVFDRVlPbXpYajJzaHI2U09mY0lOYjJvYTRjMjkwdWlUQzdRSk1lTEFKbUNkSnQtX3V0c09RdFJRdkhWdXNWN2oycTVXWVBHUUE5clppejjSAWBBVV95cUxQY29tcTVfYnRhS1QxU2xrZklvOW1KYUtLa3pueEpUaVhYMGJNRW5tRGNoQ21XdGJQNnhkTEE0blJ6U21tNGgzak5TeEdTWjczaG5yTnY5ZlNEeEtid09yQ0E?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-02T00:24:17.000Z",
-              "kind": "news"
             }
           ]
         },
         {
-          "title": "美 진주만 공습 알린 ‘긴급’ 전보…85년 만에 일반 공개",
+          "title": "美 \"中, 우주 기반 무기로 지상발사 미사일 요격 시험\"",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "진주만 공습 알린 9단어 ‘긴급’ 전보…85년 만에 공개",
-              "source": "JTBC"
+              "title": "미군 \"中, 위성으로 지상발사 미사일 요격 시험\" 공식 확인",
+              "source": "연합뉴스"
             }
           ],
-          "span": "12.03",
+          "span": "12.06",
           "days": 1,
           "hasPress": false,
           "sourceCount": 2,
           "articleCount": 2,
           "articles": [
+            {
+              "title": "美 \"中, 우주 기반 무기로 지상발사 미사일 요격 시험\"",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB2eldyVm5rZkhPM09HUzl0c3BtYlNWaElzVWVsM0ZGRHYwcHFxMmpTbDRZMmpBbkZRTUlmd0U2UExaYmVUbVd0N1hGY3M5Ml9vZmRRR1RxcGEyLWdsdVRNNNIBeEFVX3lxTE5NeUZxMktHZXpnZ0l4SHBGV3M0V0ZhSE5VNzNNSV9WcF9HUl8yQWg1VlJReGl5ZHllVHFQZUZoTzNrWU9RWGpSSlpvb2xWMHp5SmlncnRzc1l0Q2lGNUxsYWZibmp6RDJpbGN0THJTdnV4ZWVtLVAxZA?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-12-06T07:04:22.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "미군 \"中, 위성으로 지상발사 미사일 요격 시험\" 공식 확인",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBQWUc0OXdNVzhPdVhtOHk1eXNHbUFYX1JnTXhtRjdZdm1HVjV2akMyNnhiOC1hdUg0d09KRWVSQzAySHJqQXlRVG51Sy03UTZ0UHpNSkJPdDQ1UU9IbmtoWNIBYEFVX3lxTFBQWUc0OXdNVzhPdVhtOHk1eXNHbUFYX1JnTXhtRjdZdm1HVjV2akMyNnhiOC1hdUg0d09KRWVSQzAySHJqQXlRVG51Sy03UTZ0UHpNSkJPdDQ1UU9IbmtoWA?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-06T05:28:15.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "엔비디아 사태에 美의회 ‘대중 강경론’ 부상…미중 휴전 시험대",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "엔비디아 사태에 美의회 '대중 강경론' 부상…미중 휴전 시험대",
+              "source": "연합뉴스 한민족센터"
+            }
+          ],
+          "span": "12.06",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "엔비디아 사태에 美의회 ‘대중 강경론’ 부상…미중 휴전 시험대",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9oU3QtNlpkWFV1bm9tdkRDSXRLdFNxTDZyTmFZQnVtMzdqR2piWXBPT1BpMU5mQ1RiMVBNOUxJbE1famR6WDNLOXhfYzRhT0pDRE5sbWhKZk5VYm14NThQTXB3ZklEd3RyemhJ0gFvQVVfeXFMTk9MRUVqdHhKeUxFVnI2VUIzQzNENEQ0YWhaeVk0LUpNNlZCeDhPOGxZazNEYzdfSG90cTIxSWJaV1NRWEt2eVJGVlZEb0JMZ1JaLUZEa1IwVzdWUkJZb2c3WWdCSmt5WE9tWDlNSmZv?oc=5",
+              "source": "자유일보",
+              "publishedAt": "2026-12-06T06:07:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "엔비디아 사태에 美의회 '대중 강경론' 부상…미중 휴전 시험대",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5MYk1CQldpaWlZUjFPcVJzQXA2OEFZeE9JZGxXUGZTY1lLY1BKWlpUSnRyRF9fRi1FckxabnNsZ3ZOeTlubGpwMnhEekRWNk9VNHNUdUwyOXByS3ljTkdRZElQM1Nielg2N2JLQlQzZTRtUTNC?oc=5",
+              "source": "연합뉴스 한민족센터",
+              "publishedAt": "2026-12-05T15:27:10.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "진주만 공습 알린 9단어 ‘긴급’ 전보…85년 만에 공개",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "美 진주만 공습 알린 ‘긴급’ 전보…85년 만에 일반 공개",
+              "source": "서울경제"
+            }
+          ],
+          "span": "12.03~12.06",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "진주만 공습 알린 9단어 ‘긴급’ 전보…85년 만에 공개",
+              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE94dXNIMzFmTldfUVljRlpmbDBWYWdfVmNzcHBxallGaW92VFNZODFEcFNzLUd3V3haUzFXVW14SGZud3I4YTlRZE9RZmd4RmVFZlE?oc=5",
+              "source": "JTBC",
+              "publishedAt": "2026-12-05T19:33:22.000Z",
+              "kind": "news"
+            },
             {
               "title": "美 진주만 공습 알린 ‘긴급’ 전보…85년 만에 일반 공개",
               "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE90cTc0cTZvUVNvYnFTMUdDRmcwN2JuTjVqaDUxNXJ6V05ySW54Y1pjRzhTRUlOSzNWekJ0cUdzcUl5cE5mckI1UG1IdjNOekpTWkHSAVNBVV95cUxQWHVTOFZlS1dsX3F6SVNZTnpUdk43NENDWmFabzI1SzBtQVJxekMzdkVULThVOWJtbzlINmhDaUVzZWwyQjNUNVRqNHRjQzY5TUtFVQ?oc=5",
               "source": "서울경제",
               "publishedAt": "2026-12-03T08:21:46.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "진주만 공습 알린 9단어 ‘긴급’ 전보…85년 만에 공개",
-              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE94dXNIMzFmTldfUVljRlpmbDBWYWdfVmNzcHBxallGaW92VFNZODFEcFNzLUd3V3haUzFXVW14SGZud3I4YTlRZE9RZmd4RmVFZlE?oc=5",
-              "source": "JTBC",
-              "publishedAt": "2026-12-03T07:55:34.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "미국, 시리아 군사 지원 자격 부여…무기 제공은 건별 심사",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "미국, 시리아 군사 지원 자격 부여…무기 제공은 건별 심사 : 국제",
-              "source": "재경일보"
-            }
-          ],
-          "span": "12.03",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "미국, 시리아 군사 지원 자격 부여…무기 제공은 건별 심사",
-              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9UWTgzS0U0YnJWYlRsbEpvYkRyd1JFR2VZLU56Nk5IRGdEa2dIWVJUX3NPTC03UVNHYkt3MVhUTmViMEZMTlpJRl9jek1tclNwSk0w?oc=5",
-              "source": "شبكة تواصل الإخبارية",
-              "publishedAt": "2026-12-03T04:49:58.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "미국, 시리아 군사 지원 자격 부여…무기 제공은 건별 심사 : 국제",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1PcXZHZkZlVnd2eU5FWmZ4LThtTFZKdzFFRExsaWRsSlR6cHh0VWhTQm80VTN2S0ZQSXpTYTVKT2s1cVNhTEZXTXRPNA?oc=5",
-              "source": "재경일보",
-              "publishedAt": "2026-12-03T03:25:24.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "한미, 내주 핵협의그룹 회의…북중회담 직후 비핵화 메시지 주목(종합)",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "12.04",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "한미, 내주 핵협의그룹 회의…북중회담 직후 비핵화 메시지 주목(종합)",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlcjV4VThvRnphdVM5a2lPSm5zUnpQYVdQNWl6aWNrSWMyWElQYUZfMDROSi1GMlM1SGNRQy1GakZFY3hBRnBQc1pET1Ezdkc0VlNPUDVEOUxuOVVvdmw0atIBYEFVX3lxTFBlcjV4VThvRnphdVM5a2lPSm5zUnpQYVdQNWl6aWNrSWMyWElQYUZfMDROSi1GMlM1SGNRQy1GakZFY3hBRnBQc1pET1Ezdkc0VlNPUDVEOUxuOVVvdmw0ag?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-04T06:56:32.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "한미, 내주초 핵협의그룹 회의…북중회담 직후 비핵화 메시지 주목",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5TRXNjSDlQOUpLcmRjSGc3dkpaaTFsNHZkdEpCc1Z1UV96U01peVZSYV8xMlBRUjgtbndXeURsNWpnX2FzaENrSmhqcHZKOEVRT2lqQkNPeG91YlVncURXNtIBYEFVX3lxTE5TRXNjSDlQOUpLcmRjSGc3dkpaaTFsNHZkdEpCc1Z1UV96U01peVZSYV8xMlBRUjgtbndXeURsNWpnX2FzaENrSmhqcHZKOEVRT2lqQkNPeG91YlVncURXNg?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-04T00:01:13.000Z",
               "kind": "news"
             }
           ]
@@ -597,34 +605,34 @@
       "keywords": [
         {
           "word": "트럼프",
-          "count": 64
-        },
-        {
-          "word": "관세",
-          "count": 17
+          "count": 60
         },
         {
           "word": "젠슨",
-          "count": 15
+          "count": 21
+        },
+        {
+          "word": "관세",
+          "count": 16
         },
         {
           "word": "공장",
           "count": 15
         },
         {
-          "word": "엔비디아",
-          "count": 13
-        },
-        {
           "word": "지으면",
           "count": 12
         },
         {
-          "word": "한국",
+          "word": "엔비디아",
+          "count": 11
+        },
+        {
+          "word": "대중",
           "count": 9
         },
         {
-          "word": "젠슨황",
+          "word": "한국",
           "count": 9
         }
       ],
@@ -698,150 +706,50 @@
           ]
         },
         {
-          "title": "트럼프 \"김정은과 조만간 만날 것.. 아주 좋은 관계\"",
+          "title": "백악관, 젠슨황 CEO 의회 출석 전 ‘지침’ 제공…“발언 신중히”",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "트럼프 “김정은과 조만간 만날 것…우리는 좋은 관계”",
-              "source": "경향신문"
+              "title": "백악관, 젠슨 황 의회 출석 전 '발언 지침' 이메일 파장",
+              "source": "전자신문"
             },
             {
-              "title": "트럼프 \"김정은과 아주 좋은 관계…조만간 만날 것\"",
-              "source": "연합뉴스"
-            }
-          ],
-          "span": "12.05",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
-          "articles": [
-            {
-              "title": "트럼프 \"김정은과 조만간 만날 것.. 아주 좋은 관계\"",
-              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWGNtOTZ2c1ZhV2VNUC1qQUtjTDVfMXo3ZEVfMnloX25VcEdybXZGbjZSRjcwUVBwOTc5QkpHRGtOMTZYUnlWOHZhUHpfNk9qMmRUclZzZHM0MlFmbUlkWXRlMklNWFlpLUM3bFpoc3Q3QjZUUGVna01tVGN0ZTJCdnFvOXhDNkdjWUJUTlNSNXBPUVJSODUyOWVPWUV6Zw?oc=5",
-              "source": "조선일보",
-              "publishedAt": "2026-12-05T06:52:00.000Z",
-              "kind": "news"
+              "title": "\"백악관, 젠슨 황 CEO 의회 출석 전 '지침' 내려\"",
+              "source": "YTN"
             },
             {
-              "title": "트럼프 “김정은과 조만간 만날 것…우리는 좋은 관계”",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UZlF5Q3d0OFNfOUJBRlkyT3BRZW9ZSW1pWjNrM09XUWhWN0ZjZDhrX29nUnBxN3Y4aXF2YmxxeUJrc1h6d0VSc3RDNUI4azFrUUNDcEZYc0p2Z9IBX0FVX3lxTE5GS29HRzlHOHowMGswWXRuU3JKcVc0elR2MVAtOFA0Nzcyalhhd3lKNDcweVBoWEdsQnVNcmtIangwSHpNUXUyZ2N6OEVGWDJNREdoanhqODBwMnQyMHh3?oc=5",
-              "source": "경향신문",
-              "publishedAt": "2026-12-05T06:14:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "트럼프 \"김정은과 아주 좋은 관계…조만간 만날 것\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qam9tajJMcG9zby1XWV9OT2VQSGVjay03NzBfM2Q2RjRFTy1WT0d0M3NtTDFWakRfS1MtU3YtM1ZPSG1jd3pTWDR2aXNTMElrRnBsbWpsVzVjTmfSAWBBVV95cUxOdktEQVBMUnpZejNuTC04emtVRGJMN0d0NldBcUNKRWdIRzFCdHRzNV9FUk1vbkMzQ05kWmNJY0dpaUwwQURvbEFJQ2RPc1RySjFITkRMc0gxd0xpNFM3aWE?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-05T05:41:53.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "트럼프 “이스라엘, 새 정부 구성 전 이란 공격 안돼”",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "트럼프, 이스라엘의 '대이란 공격 재개' 지지 시사",
-              "source": "VOA 한국어 홈페이지"
-            },
-            {
-              "title": "트럼프 \"이스라엘, 새 정부 구성전까지 이란 공격안돼\"(종합)",
-              "source": "연합뉴스"
-            }
-          ],
-          "span": "11.30~12.05",
-          "days": 3,
-          "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
-          "articles": [
-            {
-              "title": "트럼프, 이스라엘의 '대이란 공격 재개' 지지 시사",
-              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5QSmU2RVlsMnRsOWc2Y3RlVnpMUDZaNVFaXzZ6c0tNOGxVUy10UjRpVGtnTFNWMGs5UHBaeXJtMmZoaWtiNkNwOXBCZThxYnBBamp30gFTQVVfeXFMTlBKZTZFWWwydGw5ZzZjdGVWekxQNlo1UVpfNnpzS004bFVTLXRSNGlUa2dMU1YwazlQcFp5cm0yZmhpa2I2Q3A5cEJlOHFicEFqanc?oc=5",
-              "source": "VOA 한국어 홈페이지",
-              "publishedAt": "2026-12-04T18:51:14.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "트럼프 “이스라엘, 새 정부 구성 전 이란 공격 안돼”",
-              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQkNfRFFVVV9VTkdlTVlaMFY5SWNYQUU0MklBeWpIaE1tUGhuWWcwdi1FR2w3a0hfSVZRclJrdF9kXzdUdmZXMW9JbG03cjZYLTZhekxEbXZtMW5MOWtoUnloNm92WFNIcFh2cFkzM0lUSEN6eUE0N0QzQ3BFUXFFYy1R?oc=5",
-              "source": "한겨레",
-              "publishedAt": "2026-12-01T00:54:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "트럼프 \"이스라엘, 새 정부 구성전까지 이란 공격안돼\"(종합)",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82STJRT1hpcXZfMXN3YzU1ZHRWVklrY1ZiUjNzRkZWVXlIdlRrLW9YRVRNSjZET1YtaTJNWEg5dzhnclBMaTRzbHZ1UXZDMzVpUmdiRGlqNnRqNlHSAWBBVV95cUxPSnNROXlrTG9NeHdmcl8zOG5FNm5oeElHNnhQMnNoSVY5ZGVoUjZScDM0TkQ0Y010ajZQOWw3bnJvT0VTQzB4cjdHcHVLOW56RWpIY0dNRkhDTlo3U1pra1I?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-11-30T12:48:01.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "美의회, 중국車 수입·판매·현지 생산 2042년까지 금지 추진",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "美 의회 \"중국車 수입·판매, 최소 2042년까지 금지\" 초당적 추진",
-              "source": "조선일보"
-            },
-            {
-              "title": "미국 의회, 중국차 수입·판매·현지 생산 2042년까지 금지 추진",
-              "source": "MBC 뉴스"
-            }
-          ],
-          "span": "12.04",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
-          "articles": [
-            {
-              "title": "美 의회 \"중국車 수입·판매, 최소 2042년까지 금지\" 초당적 추진",
-              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcjRJZ1d2dmRuSVI3cEQzQUNZQlM5WGkzR2I2NHU3VGZXam9jZF9waVRzNkg4U3ROVVVSdThkbWdnUUIxX1JDNnRnYW1PT2NZSWluMlEyZzlfSnlqazl2ZEI4MDJocDhPT1V6bTNENHNURUY5Uzk5dHRZdkIwQVd5Yld4SXdUWmgzR1l3LWJwcTFHNXhmblQ3N014TGIxZw?oc=5",
-              "source": "조선일보",
-              "publishedAt": "2026-12-04T06:33:45.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "미국 의회, 중국차 수입·판매·현지 생산 2042년까지 금지 추진",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9jX3Y5dUVxM29KQ2ptUjlLWHo2SUFiNFdaMVhfNEhadW1HeG55eDNKclR6QzgtanRzWDVOQzNodUtuczl6NXNtbHBQWHpkTThBRkhjLXp4N2h0NG9EWENWYzhabnFXSUUxakNyUnhjM2ItaHpE0gF0QVVfeXFMT2ZSNk5Cd3ZDR3pqUm9xSlJTS1VKVG9OUlBQalZxZHdmVU9TX0tSMnZMdk5Dd1h1aTFLczItWURqaXVYSE5qcDd6UHlXeWNQd3ItQkZicXlRVWZyUzROSDhWOUp1WEl1QnFmS1ZPWndnWGgtMWc?oc=5",
-              "source": "MBC 뉴스",
-              "publishedAt": "2026-12-04T00:08:59.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "美의회, 중국車 수입·판매·현지 생산 2042년까지 금지 추진",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXSGduRGpBbUcxb2U1MjVOcEV4VmJsMUVzaExTX3JmTjZneHc3cEp5V3BMV0x5enJCOWN2UHRNOW5JMERfZTlYQ1pGNjZlYmIwSXlxQ19JMVlTWE3SAWBBVV95cUxNZHBCVDB4c1I0ZHp6YW5aLW1reW01eldSbmVKVjA0WVYtZTBNbGJpRmtqVllUQmxZMktYaGgxejVjWGVyRHR3TEt2MnNwN0pYaXZURnhUQ3d3N1N3enVpTDI?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-03T23:43:44.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "백악관, 젠슨황 의회 출석 전 \"발언 신중히\" 사전 조율",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "백악관, 젠슨황 의회 출석 전 '지침' 제공…\"발언 신중히\"",
-              "source": "연합뉴스"
+              "title": "백악관, 젠슨황 의회 출석 전 \"발언 신중히\" 사전 조율",
+              "source": "머니투데이"
             }
           ],
           "span": "12.06",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
+          "sourceCount": 5,
+          "articleCount": 5,
           "articles": [
+            {
+              "title": "백악관, 젠슨 황 의회 출석 전 '발언 지침' 이메일 파장",
+              "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ZY2pwRm9wVGZlS2NHaUJ1V0c0YkM3Z0IyS0V1SDV1MDRLeGpQRUZvbXp2SHJENGtGbUhZUEF3azNzaFpadlMwTXBfQ09iQQ?oc=5",
+              "source": "전자신문",
+              "publishedAt": "2026-12-06T02:20:02.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "\"백악관, 젠슨 황 CEO 의회 출석 전 '지침' 내려\"",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1EUE5wQ2pCbUJod0RrNGpQUk9uSzJqSzhDQXZJUVBVcFo0djlva2ZUTVlfcXZCMUdfMmlSbWJITHZ2bVhHdG1neW5QWUFQTXNjVmNtbTRBN0xKWVJjNGJFQ3ZHY2NHSkhJTkdRM1pLbDRrVDhkRVE?oc=5",
+              "source": "YTN",
+              "publishedAt": "2026-12-06T01:47:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "백악관, 젠슨황 CEO 의회 출석 전 ‘지침’ 제공…“발언 신중히”",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9tVTd4RmVOX09xZHRwZU1RNUczVTBneERTVE8yLU5DeVBIaDdRcndfZklUa0p6Nk9EbXZHZjZkY1JCT2Z6dTZ6N1BIOFFfbG8yZkNIdWNIWm5FNHZCVHp4d3RGS0NIdw?oc=5",
+              "source": "KBS 뉴스",
+              "publishedAt": "2026-12-05T21:14:00.000Z",
+              "kind": "news"
+            },
             {
               "title": "백악관, 젠슨황 의회 출석 전 \"발언 신중히\" 사전 조율",
               "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56WklJeGk3N2d4dnhkZWQ1cmd4OUl5amZZNmRicHJ6OTFMaE1mb3FiVE9uOHgtTDNSVHdIRkZFTVBJYlJ6ZlQxdlc2MzFjOGRzem9XbVdsLXJzSVROcFB5Z2Y3b3prOHRn0gFuQVVfeXFMTUdKcl81Rm9PM2w5QmRqTWpkMHo2Ql9FY3JMNWZzSlY2TVF5UWw5X3FHd2JDZGRLQklscmkyeGMyTW5Ud3J1ZmdvcnVzaE0yOXVXaUNFN3VDSnVsZEFfRUtGTXZTU3EzeU93ZzFsaXc?oc=5",
@@ -850,29 +758,33 @@
               "kind": "news"
             },
             {
-              "title": "백악관, 젠슨황 의회 출석 전 '지침' 제공…\"발언 신중히\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CTUhaWHRkSHYtQWEzWHRUeTRwNzVuaU5JYVQ0TE5jaW0zTXVxNHFONnBNWlJnTnk4ZzE4bkQyME8xbUhKZVNVVjJFaEVxUm9iUG9WMTBFQmI0TmPSAWBBVV95cUxNWHJfMGt6N2NDNUplSVVXYVNmNlZDRjBRMDNzTGxKVjNtMXc2R2IxQkgzNUlFXzdIbm9DeUwxS0JyeXN6VFM2R0pxSmZlWlJxaGxEVC1FeGd1Y0pCb2RjYk8?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-05T19:57:33.000Z",
+              "title": "백악관, 젠슨 황 의회 출석 전 '지침' 제공‥\"발언 신중히\"",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBmUU45Ty1mUU9uQ05hQmFVZUZGVENCRHFLNDB2OGZ2N2wzTllDTkZLaDIyckdrbFlKZFdkNjBkVDgyaHQyTnBRTkl4M2NEbjVjT0JEZ2NfZlB2Z0RNSFRwdWpCSVRMRWROaW0zWXhBaV9CbktX0gF0QVVfeXFMTmc4Q01ianVLQkx0Njd2TGxyd1V0SmxzX0NXZDhaWkdPVU5IV1RSbnhGU2lKMDBVZDN3TUVmTXFoTF9qN196OXRQTTctY1lsLWg3dmtXakU5TXRIRW9Nb1FnQ2ZMVFJ5d1ZwQVlRS2F2Vm5LZHE?oc=5",
+              "source": "MBC 뉴스",
+              "publishedAt": "2026-12-05T20:40:02.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "트럼프, 백악관 대변인에 마이클 왈츠 주유엔대사 지명",
+          "title": "트럼프, 백악관 대변인에 왈츠 주유엔 대사 지명(종합)",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "트럼프, 백악관 대변인에 왈츠 주유엔 대사 지명(종합)",
-              "source": "연합뉴스"
+              "title": "트럼프, 백악관 대변인에 마이클 왈츠 주유엔대사 지명",
+              "source": "VOA 한국어 홈페이지"
+            },
+            {
+              "title": "트럼프, 백악관 대변인에 ‘그린베레 특수부대’ 출신 왈츠 대사 지명",
+              "source": "동아일보"
             }
           ],
           "span": "12.05~12.06",
           "days": 2,
           "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
+          "sourceCount": 3,
+          "articleCount": 5,
           "articles": [
             {
               "title": "트럼프, 백악관 대변인에 마이클 왈츠 주유엔대사 지명",
@@ -882,10 +794,147 @@
               "kind": "news"
             },
             {
+              "title": "트럼프, 백악관 대변인에 ‘그린베레 특수부대’ 출신 왈츠 대사 지명",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5VcklUVV9TUWhUbi1sdlhUZXpoWk5MekpueGc3Tzg3dEhDRHpZOVZZZmZiYTBGRmVvY1RLQm1pa2Nwa0IwVWVBODBoVS11Wjh4VjhtbjBUVU9hSVpVNWw4QVg5OVlxTktiYXBBeFJ1U3doa2_SAWZBVV95cUxNdjFpdkdvZ3ZrcU9VUTVQbVJFNU45eldzY1phNjlOZHpxUWtXYXdPazlJUXlWcWJxaU1nYTlrTVFsREhseUNDYl9tQjgxUVdBb1Z5TzVZN2oxWmk2QzkxeGxBRkZiRnc?oc=5",
+              "source": "동아일보",
+              "publishedAt": "2026-12-05T06:25:00.000Z",
+              "kind": "news"
+            },
+            {
               "title": "트럼프, 백악관 대변인에 왈츠 주유엔 대사 지명(종합)",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jekZlZnBFWDV2SmhseUxiajNoeUxJUmM2RTB2RkVKSGpzMVdXeTVzb0p3cjZnYmZnS1NWMV9hdWNURExTTU9CSnhJR1h0NmRNOURLalpBT0liVDDSAWBBVV95cUxPeTRHV0dhWEZIY2hQamJXWGFlanZsT0ltYjloUHVOSG5uSVBTXzZrX0w2UVVsTmZfLUF3cDRxTnotWXZwTi1JV2U2OEs0YnA1M3l1Zk9vaHFRbGhWYURMWG4?oc=5",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95NEdXR2FYRkhjaFBqYldYYWVqdmxPSW1iOWhQdU5Ibm5JUFNfNmtfTDZRVWxOZl8tQXdwNHFOei1ZdnBOLUlXZTY4SzRicDUzeXVmT29ocVFsaFZhRExYbtIBYEFVX3lxTE95NEdXR2FYRkhjaFBqYldYYWVqdmxPSW1iOWhQdU5Ibm5JUFNfNmtfTDZRVWxOZl8tQXdwNHFOei1ZdnBOLUlXZTY4SzRicDUzeXVmT29ocVFsaFZhRExYbg?oc=5",
               "source": "연합뉴스",
               "publishedAt": "2026-12-05T05:43:53.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프, 신임 백악관 대변인에 마이크 왈츠 유엔대사 지명",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5GcHF6aVc0WUQ3QXNrcTBINTJ2Um9ERlZ5RHZjeWt2alNVQTN6elkxYWdZZU1tVERlS3g4emxjRGliVndEc1EtcWZMbDhOOXBLS3hieE0zWkNtVnA3bmpKcXRNYXBBcWZuSW5QSjVHRDZGbjTSAWZBVV95cUxNMVhJMnVsb1ZQZ2Ria0lRSmNrdnVvakU5aER2RlFGWXdGTjNLUmxNeGdWbkJpUjVGU0x4cnBQbVZac1NlbVVnOEtDNTlTMVd1blktaHJ1R21YLWFXTUc4Z29LLWZ4Nmc?oc=5",
+              "source": "동아일보",
+              "publishedAt": "2026-12-05T05:50:48.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프, 백악관 대변인에 왈츠 주유엔 대사 지명",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9uTHBVQlVJaWJfWS1GRy1QVlc4RDYwRTZaSHd1cFZfSEJOVkpCM3Z3NTEyX0JBZDhtbnIyLXh4NUxMS3ZrbHh4Vk1VRGUtaG1Cd19Ea1lMVkR5UHJlU2pwV9IBYEFVX3lxTE9uTHBVQlVJaWJfWS1GRy1QVlc4RDYwRTZaSHd1cFZfSEJOVkpCM3Z3NTEyX0JBZDhtbnIyLXh4NUxMS3ZrbHh4Vk1VRGUtaG1Cd19Ea1lMVkR5UHJlU2pwVw?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-05T05:02:55.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "엔비디아 사태에 美의회 ‘대중 강경론’ 부상…미중 휴전 시험대",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "엔비디아 사태에 미 의회 ‘대중 강경론’ 부상…미중 무역 휴전 시험대",
+              "source": "KBS 뉴스"
+            },
+            {
+              "title": "엔비디아 사태에 美의회 '대중 강경론' 부상…미중 휴전 시험대",
+              "source": "연합뉴스"
+            }
+          ],
+          "span": "12.06",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "엔비디아 사태에 美의회 ‘대중 강경론’ 부상…미중 휴전 시험대",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9oU3QtNlpkWFV1bm9tdkRDSXRLdFNxTDZyTmFZQnVtMzdqR2piWXBPT1BpMU5mQ1RiMVBNOUxJbE1famR6WDNLOXhfYzRhT0pDRE5sbWhKZk5VYm14NThQTXB3ZklEd3RyemhJ0gFvQVVfeXFMTk9MRUVqdHhKeUxFVnI2VUIzQzNENEQ0YWhaeVk0LUpNNlZCeDhPOGxZazNEYzdfSG90cTIxSWJaV1NRWEt2eVJGVlZEb0JMZ1JaLUZEa1IwVzdWUkJZb2c3WWdCSmt5WE9tWDlNSmZv?oc=5",
+              "source": "자유일보",
+              "publishedAt": "2026-12-06T06:07:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "엔비디아 사태에 미 의회 ‘대중 강경론’ 부상…미중 무역 휴전 시험대",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5scHRldUdJOExwdzhqa0wtTm90Wnhna1BtelVaaHNWeEZDR1hNaTBwRGNOYjl3b0oySHVJX2I0alBKT1dReHdpamJqVjFxOHk3bUxTQ002NnFOLW8?oc=5",
+              "source": "KBS 뉴스",
+              "publishedAt": "2026-12-05T15:43:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "엔비디아 사태에 美의회 '대중 강경론' 부상…미중 휴전 시험대",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWSXMtVHpreTlzNHhPN0JWenhTdjBlZVZfZzJVeUFkVExHdlNGbjhucGNoNjlWaUtoaEVNUVFHOS1lNC1VWklvRFdXeHoyRXpVWHpocnd0OTlOelXSAWBBVV95cUxQMlNPeEw4alNzU1RncVJpa1Z6MVlESVJrZk56Vm0xUkZUTlo5Njl5QWN0TUVBNGpOemE5UHRUV1FwcE9tSGV2amZ4MFR5c2NZQXpUOVQ1TjNZRlFySXBITU8?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-05T15:27:10.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "미 의회 대중 강경론 확산...백악관, 젠슨 황에 발언 지침",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "12.06",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 4,
+          "articles": [
+            {
+              "title": "백악관, 젠슨 황에 '신중 발언' 주문...미 의회 '대중 강경론' 확산",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mb0k0Vy10U0JueXZqUXR5TGFSTE5mZXV3ZXFHTmVNcjdJY2VlZlVicTgxcDBvTk0wR253TXdQVkJ0Nl9ZU0V1SGNEb1BFNVdLQnh5MThFMFRiZkZhUGc?oc=5",
+              "source": "YTN",
+              "publishedAt": "2026-12-06T03:06:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "힘 얻는 '대중 강경론'...백악관, 젠슨 황에 '신중하게 발언하라' 지침 전달",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5LZnNkLU5EODQ5dGVCOE8yWk1IZXFHTDN6aUoyMUIzWXpSLTUwSUQydHhNd3ltdHdqaFZ1bktmUWM3NmlLUVFJUDJBYnQtbldaWkV2Wk5KeThmV0R4LVpiekxyY0JMRElwN1NscnFWaw?oc=5",
+              "source": "YTN",
+              "publishedAt": "2026-12-06T02:12:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "미 의회 대중 강경론 확산...백악관, 젠슨 황에 발언 지침",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5jaFBMTHlWSVlqRHFTSlZ6RTdBcjNMOWFMSmItLS00MkIzOGx6Y1ZYb2tqTm1HRy0tSVZfR001TkJiak5jSGtBTHBtblo0aGcySFpLeEs1LWQtVjE1WF9MOWR4TVNRaGFQV3lLUzlTWjFLUGYtbkE?oc=5",
+              "source": "YTN",
+              "publishedAt": "2026-12-06T01:01:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "미 의회, 트럼프에 '대중 강경책' 압박...백악관, 젠슨 황에 발언 지침",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE83QnlILUVsUWhSbVhWbi1BMmpoSUx1X1dLTGhFbHNEVjFCeXZ3R3Y2UnZGbF9fR05pNS0tM3pKVXlqM3dQb3dtbnZpZHQyal96UHlybE1zbHFTOVM1Q1E?oc=5",
+              "source": "YTN",
+              "publishedAt": "2026-12-05T22:45:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "트럼프 \"미국 금리 높은 건 연준 잘못…대폭 인하해야\"",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "트럼프 \"美금리 너무 높은 건 연준 잘못…대폭 인하 필요\"",
+              "source": "연합뉴스"
+            }
+          ],
+          "span": "12.07",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "트럼프 \"미국 금리 높은 건 연준 잘못…대폭 인하해야\"",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1UFU1WF80NFkyb3JvU1hZcnlQd2RXV3F5Um03MjM0akhLc2ZJZ1Rwd0lCTWszLWsyWGZSX3hDOE1Ba25VT0tjd2pfbXRqNHRwa3pDTWd1M0pwNk5wNy1RcnpKUi1aVjA?oc=5",
+              "source": "연합뉴스TV",
+              "publishedAt": "2026-12-06T16:44:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프 \"美금리 너무 높은 건 연준 잘못…대폭 인하 필요\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XMnotQTFGM1k1QldwMVlsQXRRQWNNUDNOU3FGT1RUWE9rY1BzRlVVTlJNRmV6WlFZUU1BRUFsdHNGWG9HS3UzTDVXOGNsdWR5RHAtRldhQVlLNGfSAWBBVV95cUxNWG1DclF0ZlRUZ0hmSmdRb3dRN1lONFItdWhKNTktMXp1VkxLaDIxYWJVRWZiSU93aW5IMnZPcTNFNUhDR3RzcFctdHF0bUdBYWZ3ak9scHJqLUF2eUZtU3A?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-06T16:38:43.000Z",
               "kind": "news"
             }
           ]
