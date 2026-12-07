@@ -2,14 +2,14 @@
   "region": "latinAmerica",
   "label": "중남미",
   "range": {
-    "from": "2026-12-01",
-    "to": "2026-12-07"
+    "from": "2026-12-02",
+    "to": "2026-12-08"
   },
-  "updatedAt": "2026-12-06T21:13:37.244Z",
+  "updatedAt": "2026-12-07T21:25:12.834Z",
   "ai": false,
-  "overview": "최근 1주 중남미 관련 국내 언론 기사 258건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 경제 분야의 「한-메르코수르 무역협정 협상, 5년 만에 재개…'남미 시장 문 다시 두드린다'」(기사 8건)입니다.",
+  "overview": "최근 1주 중남미 관련 국내 언론 기사 255건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 경제 분야의 「한-메르코수르 무역협정 협상 5년만에 재개 결정」(기사 11건)입니다.",
   "stats": {
-    "articles": 258
+    "articles": 255
   },
   "themes": {
     "economy": {
@@ -17,44 +17,48 @@
       "summary": "",
       "keywords": [
         {
-          "word": "시장",
-          "count": 15
+          "word": "메르코수르",
+          "count": 17
         },
         {
           "word": "AI",
+          "count": 16
+        },
+        {
+          "word": "시장",
           "count": 14
         },
         {
-          "word": "메르코수르",
+          "word": "재개",
           "count": 13
+        },
+        {
+          "word": "최대",
+          "count": 12
         },
         {
           "word": "남미",
           "count": 12
         },
         {
-          "word": "공략",
+          "word": "핵심광물",
           "count": 12
         },
         {
-          "word": "최대",
-          "count": 11
-        },
-        {
-          "word": "마감",
-          "count": 11
-        },
-        {
           "word": "하락",
-          "count": 10
+          "count": 11
         }
       ],
       "items": [
         {
-          "title": "한-메르코수르 무역협정 협상, 5년 만에 재개…'남미 시장 문 다시 두드린다'",
+          "title": "한-메르코수르 무역협정 협상 5년만에 재개 결정",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
+            {
+              "title": "한국, 남미 관세 동맹 메르코수르와 무역협정 협상 재개···5년 만",
+              "source": "한국공공정책신문"
+            },
             {
               "title": "한국·메르코수르 무역협상 5년 만에 재개…브라질 등 남미 시장 논의",
               "source": "제민일보"
@@ -62,18 +66,21 @@
             {
               "title": "‘남미 거대 시장’의 문 다시 두드린다…한-메르코수르 무역협정 협상 5년만에 재개",
               "source": "부산일보"
-            },
-            {
-              "title": "2억7000만명 남미 시장 열린다...한-메르코수르 무역협정 협상 5년 만에 재개",
-              "source": "도농라이프타임즈"
             }
           ],
-          "span": "12.05",
-          "days": 1,
+          "span": "12.05~12.06",
+          "days": 2,
           "hasPress": false,
-          "sourceCount": 8,
-          "articleCount": 8,
+          "sourceCount": 11,
+          "articleCount": 11,
           "articles": [
+            {
+              "title": "한국, 남미 관세 동맹 메르코수르와 무역협정 협상 재개···5년 만",
+              "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE44aHUxdldlRkduNktYQXNYM1dZTVFxVEl1cGJGV3lPN2U2b3pPdlFPbml0Q2xJcUxEWDFCNkgweVZnMm8?oc=5",
+              "source": "한국공공정책신문",
+              "publishedAt": "2026-12-06T05:44:10.000Z",
+              "kind": "news"
+            },
             {
               "title": "한국·메르코수르 무역협상 5년 만에 재개…브라질 등 남미 시장 논의",
               "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE95ZnllSTI3eVlDRi1kMEJxbHRXbFdkeWs4dU90YkJvT0FBOUdOQkdSd0dqQ3hZNkZ6NDhBVWtiU3BhTWoxUG5keGNoNzlBVmtwYkFJV19JLXgzUVJPVEdMdHpkX1pqdw?oc=5",
@@ -83,9 +90,23 @@
             },
             {
               "title": "‘남미 거대 시장’의 문 다시 두드린다…한-메르코수르 무역협정 협상 5년만에 재개",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9YWjZNT01nSVJrcWZDQjN4NFhpaGJaRU0xNGZxY2wtSFdtTkJKcXVHSmpXcXFFWnZHbElwU3A2cXV1Y1Nja0xJWGh6ZnlnWE5SMFFQTWpLQUZQenROT0RlNndrYnN2V0dHbGlHc0hWUktra2w3?oc=5",
+              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE80NDZoTWRUemhENTJDTE9oenF3d0lGcnJKTFd1bFVxM3BleWxyazRrUFd6aDN5dWVFXzNXUTBlR1FLakQxb3g3a1Fmd1ZRZi1rZzJhZE0xWDM3YkxodHRlQlMzTzR5YWdjM01jbTdzX3lLOF9JQTczVw?oc=5",
               "source": "부산일보",
               "publishedAt": "2026-12-05T08:45:55.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "한·메르코수르 무역협상 5년 만에 재개",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10Tzd3QVBXbnpPRnc3blluaUNkNmJJZlhEQl9vQzJyN3ktVHpCRkNNMUZ5RTlocjlncTNVdGxFUHB2VE1lSkNWWksxQ1p5b2VWdl91dno4SndQUUVIT2EzNlc0XzY1Q1luNkHSAW5BVV95cUxOWkZDaDZEdFVYN2taMHFsVDVzMWtvdldTMUhOMnVJSVMzRUxtaFkwaldrczZXbkFvdmE5dnN2Z3V0TGlQWkdCWU1pZXZyNU82dnFTU2g4NE5FXzY5VWZYN0hiOGxoQXVmT19tbjJ3Zw?oc=5",
+              "source": "산업저널",
+              "publishedAt": "2026-12-05T07:59:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "한-메르코수르 무역협정 협상 5년 만에 재개… 자동차·기계 수출 시장 다변화 및 핵심광물 공급망 협력 강화",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBwaTRaajdxRzRHV1RjSnl4LU1LTnRDZnFrQVFPd1FwZzUxVUVSUmdjTzhoVVFpUm5BVGozX1VFbnhseWdiYV9ZUDE3Yy1tOWRTTHRTZGY4RU4tR003R2ZZS2ZYdDB1akU?oc=5",
+              "source": "기계신문",
+              "publishedAt": "2026-12-05T06:22:29.000Z",
               "kind": "news"
             },
             {
@@ -93,27 +114,6 @@
               "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE91cldUcEhEeExGMGNVLTFVaVhsY3FHS295dnRpajF6c3piR1ZyVDJwUlhXUi1pT0ZmZ0tNbG11VW52NjBNYTVLdjBkUFp4VG9wekxxNHZoRU52ekhZODB4RUZfMGRMWEJ6TngxSQ?oc=5",
               "source": "도농라이프타임즈",
               "publishedAt": "2026-12-05T05:52:45.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "韓, ‘남미 최대 경제블록’ 메르코수르와 무역협정 협상 5년 만 재개",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE41bzUwb0J5TDhQYThOcUxLUG1ET3FKeUZMSm90Y1RPOERkYnNidUw2cXBfWTduTUNtajdHZm1PblFtOGhvSF95b1VZZmFvclo5SDVudUM2LU5qQQ?oc=5",
-              "source": "브릿지경제",
-              "publishedAt": "2026-12-05T02:34:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "한-메르코수르 무역협정 협상, 5년 만에 재개…'남미 시장 문 다시 두드린다'",
-              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9OaHdiX185WGMtWkZCelFoUm8yY3RBbEowZlQ2aHBSbU9LVG5FaXh6TGZJSDBLOVhGMEU2NExtY2tROVltOGFXOXhOaXdWeUpNQk1VV256amhLOWdqRzRjOFZ5UHRXNmRGUHY4?oc=5",
-              "source": "BBS 불교방송",
-              "publishedAt": "2026-12-04T23:20:35.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "한-메르코수르 무역협정 협상 5년만에 재개 결정",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HbHRsV3RXUWR5ZnZhVzFtUXE3QnlJd1RKWF9GMGluVE1RdWhRSzNlUzg5RzBKS21qVzVJb00tTThTdHdhZjk2bDh2M3BlUjN4dWlUSW9mcUczMXFXQ3VCd9IBYEFVX3lxTE5HbHRsV3RXUWR5ZnZhVzFtUXE3QnlJd1RKWF9GMGluVE1RdWhRSzNlUzg5RzBKS21qVzVJb00tTThTdHdhZjk2bDh2M3BlUjN4dWlUSW9mcUczMXFXQ3VCdw?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-04T23:16:44.000Z",
               "kind": "news"
             }
           ]
@@ -124,24 +124,31 @@
           "whyItMatters": "",
           "headlines": [
             {
+              "title": "수은, 중남미 핵심광물 공급망 구축에 5억달러 금융지원",
+              "source": "인더스트리뉴스"
+            },
+            {
               "title": "정부, 중남미 핵심광물 공급망에 최대 5억 달러 금융지원 및 AI 협력 확대",
               "source": "https://www.2news.co.kr/"
             },
             {
               "title": "정부, 중남미 핵심광물 5억달러 금융지원…AI 협력 확대",
               "source": "더팩트"
-            },
-            {
-              "title": "정부, 중남미 핵심광물에 최대 5억弗 금융지원…韓기업 참여 추진",
-              "source": "뉴시스"
             }
           ],
-          "span": "12.06",
-          "days": 1,
+          "span": "12.06~12.07",
+          "days": 2,
           "hasPress": false,
-          "sourceCount": 6,
-          "articleCount": 7,
+          "sourceCount": 7,
+          "articleCount": 8,
           "articles": [
+            {
+              "title": "수은, 중남미 핵심광물 공급망 구축에 5억달러 금융지원",
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9xSFN3WUprekQ1RjY0aVdXX2tKRXVuYUhPZDd3ZkFxRXBTbVBheTFkOWc3S1BSZ1V4QkNyTEFZUWp0cUZkUjRlZUZLZUJtMDFzeGsyT2JZay1CLWR6b0ZQX2ZZb0NPTFJwb08zMW9VNWxYdw?oc=5",
+              "source": "인더스트리뉴스",
+              "publishedAt": "2026-12-07T02:00:23.000Z",
+              "kind": "news"
+            },
             {
               "title": "정부, 중남미 핵심광물 공급망에 최대 5억 달러 금융지원 및 AI 협력 확대",
               "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTRkY1VXJ0c1ZHMktRNEZrU25EVGNRdVpPbWMwSWlhMkJRaF9NNFBudHJ6WEptVVpuRFZaVFkwc190YmtDaGVCZVg5LVVIYTYtanNPUHd2dnlrU09TYUxXM1lpNEpTLVB2?oc=5",
@@ -176,183 +183,162 @@
               "source": "뉴스1",
               "publishedAt": "2026-12-06T07:00:00.000Z",
               "kind": "news"
-            },
-            {
-              "title": "한·중남미 핵심광물 협력 확대…최대 5억 달러 공동 융자 추진",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKOWR6R1R4ckNwUGNwcm5PM24zRWRlVkVVOC0xUVMyOEFqN1NKNlQzdDFQMkFaWjdUSUJ4YWhLcFFhbHpfNlh2R3RhLWFjTUZxSXN4d3hhS24xd9IBWEFVX3lxTE80R2VUYzU5VUdzT3h0LUE1TzFEemJuaDFzRlF6TXpUNEJLNWNlbU5qU21vNjdVbmxUaExZcnR0akZfMWcweFdTWjhrSHl1OGNVZnRhS3phM1c?oc=5",
-              "source": "아주경제",
-              "publishedAt": "2026-12-06T07:00:00.000Z",
-              "kind": "news"
             }
           ]
         },
         {
-          "title": "삼양식품, 멕시코·브라질 앞세워 중남미 공략",
+          "title": "수은, 미주투자공사와 5억달러 금융협력…중남미 핵심광물 확보 지원",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "삼양식품, 중남미 공략 확대…멕시코 성장·브라질 거점 확보",
-              "source": "뉴스락"
+              "title": "수은, 미주투자공사와 5억 달러 금융협력",
+              "source": "서울경제"
             },
             {
-              "title": "삼양식품, 중남미 사업 확대…멕시코 유통망 넓히고 브라질 진출",
-              "source": "뉴스포스트"
-            },
-            {
-              "title": "삼양식품, 멕시코·브라질 앞세워 중남미 공략 속도",
-              "source": "스페셜타임스"
+              "title": "수은, 중남미 핵심광물 확보에 5억달러 금융협력",
+              "source": "아주경제"
             }
           ],
-          "span": "12.03",
+          "span": "12.07",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 6,
-          "articleCount": 6,
+          "sourceCount": 3,
+          "articleCount": 3,
           "articles": [
             {
-              "title": "삼양식품, 중남미 공략 확대…멕시코 성장·브라질 거점 확보",
-              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBQMGozOEVGaGtCdGJtc2VWSnZlNzJkalF1ZlVCeFhFOHktcG1VTkoyWkM5NndsQU9UX25ZdlBoSFFzUUhsVThORVJBZThyWE5VMEluejQ1MlNwRXRHWHBDRnc0dFdsekFOeGV4ZQ?oc=5",
-              "source": "뉴스락",
-              "publishedAt": "2026-12-03T05:23:57.000Z",
+              "title": "수은, 미주투자공사와 5억 달러 금융협력",
+              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1xTUlPWHB1dkxObk1VN1RiOUI5UU1FaGJNVFgzRUpVNEphQ3RqVXhjYUszSTBGSnRpanRmLTYtenBUV1Z5OGlPZzl4Rjd1cE9iUkNn0gFTQVVfeXFMTXFNSU9YcHV2TE5uTVU3VGI5QjlRTUVoYk1UWDNFSlU0SmFDdGpVeGNhSzNJMEZKdGlqdGYtNi16cFRXVnk4aU9nOXhGN3VwT2JSQ2c?oc=5",
+              "source": "서울경제",
+              "publishedAt": "2026-12-07T05:43:10.000Z",
               "kind": "news"
             },
             {
-              "title": "삼양식품, 중남미 사업 확대…멕시코 유통망 넓히고 브라질 진출",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE53bTIwMGtQMDRyUEFHbHBCM0xiV3haYVhUZEctX1VlZnZtVHZpbjg3OWpPaS05QzYyaWlGOEZwemI5VU5QQ3RFMHR6UVlIWGY0aXB2UDhXZlo3U19jdk1ORUt1bU9wRFZVTXc?oc=5",
-              "source": "뉴스포스트",
-              "publishedAt": "2026-12-03T04:03:59.000Z",
+              "title": "수은, 미주투자공사와 5억달러 금융협력…중남미 핵심광물 확보 지원",
+              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGUVBnTU0xamhoWC02bDkzVXExcG9lamdfMkFmT2xHSkFrQzduWHNkcHVaaVlxazRWMG1HbF82V0tzUTE3TEYzLWVvME5KVUdpaTJtT1hoZ1dpRlMwR0ZwUlRXV2NoZzNNLXR6c0UzaHdTRWl4Mng2YdIBeEFVX3lxTFBGUVBnTU0xamhoWC02bDkzVXExcG9lamdfMkFmT2xHSkFrQzduWHNkcHVaaVlxazRWMG1HbF82V0tzUTE3TEYzLWVvME5KVUdpaTJtT1hoZ1dpRlMwR0ZwUlRXV2NoZzNNLXR6c0UzaHdTRWl4Mng2YQ?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-12-07T01:23:06.000Z",
               "kind": "news"
             },
             {
-              "title": "삼양식품, 멕시코·브라질 앞세워 중남미 공략 속도",
-              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1SbDdhRHdXVERmYWhMcU9HNXJBUGZfSlRyWUhvQXlFNFhPYm9zd3BEOGhUa0FsVnBLU1IwU2hrVFZGaEUtOG1aeV9qT0l5MEVqRl9YN1puQjlHbks0ZVV5TEJWeTBrYW82azR4WE5WaWdPUQ?oc=5",
-              "source": "스페셜타임스",
-              "publishedAt": "2026-12-03T03:33:04.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "삼양식품, 멕시코·브라질 앞세워 중남미 공략",
-              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE91V3E4UVRuWEpOXzlTbldjRFRSVnhHc09NVF9IMDc0T05rYmlXOVBTem1PU0xkeWpDMTI0bnlUMkQ5UVhqUE81ejM1alltWjNSZHhTNU9rTGFJQ0NhbFpKdkxBMnIyV19lNVpnc0JWZnJhX3PSAXdBVV95cUxQVC1jZU1QRW9VM0NTSVNLRkdQbDRKejRscllUWGx1MFNSR2lOR0RhVjBqcGJ3WklMeGpLclRTT3hNdXEtc3ZYUTg3cVY1cThLM1U3OGpUX2RxRjVzYUMzRHV5NFlWZkJNcnBYZ3ZHWFJsMU9NS2p1QQ?oc=5",
-              "source": "스트레이트뉴스",
-              "publishedAt": "2026-12-03T02:35:19.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "삼양식품, 중남미 시장 공략 가속···멕시코·브라질 양대 거점 확보",
-              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5vLW5uU1RvY2RDX2ZlTmM4VG15M3c1ejBWSGYyMENjOHdWUUdsNXJYRlhWVjdsbW9pOFg3dHRtbVNSOEZMTFFmek1GWFBEbE12UVMzbmZKSXlHaEY3MnViWlBBY1VKb05wZjNJ?oc=5",
-              "source": "CNB뉴스",
-              "publishedAt": "2026-12-03T01:40:40.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "삼양식품, 멕시코·브라질 거점으로 중남미 시장 공략 강화",
-              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5vTnNiNi1kcFlKTnZBZXNvb1VrU1BybE5CRjYyYXM4WnFQNU1MUHJjbGp5bUFyYjBtWExYbzFJb0JHZzB5TjNCMF9XXy02WUZMS0xnVXBDMnd0UEp4RTFkZVJZTjU4dw?oc=5",
-              "source": "이로운넷",
-              "publishedAt": "2026-12-03T01:29:13.000Z",
+              "title": "수은, 중남미 핵심광물 확보에 5억달러 금융협력",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAxT1VwLXFyMXVSMzRIcHFWUGppdnNaaF9XQUJ4THdOMzhuVGhqY0J3YXZLUUg4MHNxZl9uMEg5UlVGUnpuMDM5MzhXNTlTMWhXaGl2OWlGcVdnQdIBWEFVX3lxTE5hNTViajk0Qlp2QXlZbXR6a1lzYjFxamNKaDE4aEp6THlDWF9QUk43eWVhMGZ4cTRLcC1qMjhnQWVvZkU1eUZkME1CX0ozUHJmcVQ4ZGhiY0k?oc=5",
+              "source": "아주경제",
+              "publishedAt": "2026-12-06T23:33:24.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "아르카콘티넨탈, 멕시코 증시 상승세 속 2.45% 상승 마감",
+          "title": "K-스마트팜, 중남미 시장 진출 본격화…아르헨티나서 첫 로드쇼 개최",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "아르카콘티넨탈, 멕시코 증시 상승세 속 2.45% 상승 마감 : 기업주식정보",
+              "title": "농식품부·코트라, 아르헨티나서 첫 ‘중남미 스마트팜 로드쇼’ 개최",
+              "source": "농어업경제귀농신문"
+            },
+            {
+              "title": "K-스마트팜, 아시아·유럽 넘어 중남미로…아르헨티나서 첫 로드쇼",
+              "source": "헤럴드경제"
+            }
+          ],
+          "span": "12.02",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "농식품부·코트라, 아르헨티나서 첫 ‘중남미 스마트팜 로드쇼’ 개최",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE02Zi1aNDhYeDFuUW0xa3MzNXFQa2VJMDFjUk1hbDZGRUZLX0VvblVDLXEzTnVRUmFxMzI2ZnBoSGJwRGlnUThMRkVwV3BrRm9FUWFwQktlR01IUFdaMXBtWXdPQkUxMDJTMmJv?oc=5",
+              "source": "농어업경제귀농신문",
+              "publishedAt": "2026-12-02T14:16:27.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "K-스마트팜, 중남미 시장 진출 본격화…아르헨티나서 첫 로드쇼 개최",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1LNUZuVVBycWVobHdMZFZhakZNVGt0bDBqQjl3R3dxVngxTFNGSlZ0Tzdua2cwT1NSUEZBSVdtdUg2Q0w1LWpPVElIZ2lRUldtQWpIbC1JNkFoVG9jdmZPZGpobkphd9IBa0FVX3lxTE1Fdl9ydUg0WGQtaG9oYXVlNF9lTURjTTdURnp1Qi1GVkJWZUExUXRQVTR3RjgxRmFWS0M1UHB3RF9WZ2x0QmJ5NXViUTBYV1J6R3MwcVBYbk9Id3M4Z2FuRXc4WUFfTlIwM2tn?oc=5",
+              "source": "한국관세신문",
+              "publishedAt": "2026-12-02T08:09:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "K-스마트팜, 아시아·유럽 넘어 중남미로…아르헨티나서 첫 로드쇼",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5OSzl6ZE5yUVA4bG51V0NYNFFUWXp3RTlBeGxCd1JLb1VfT05TMHljTlpvcEJBVFd1aDVkVXNGTF8teENnMmZWUzNjNmJjYWhoTWQybm9n?oc=5",
+              "source": "헤럴드경제",
+              "publishedAt": "2026-12-02T02:00:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "방코브라데스코 브라질 증시서 1.44% 하락 마감",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "방코브라데스코 브라질 증시서 1.44% 하락 마감 : 기업주식정보",
               "source": "재경일보"
             }
           ],
-          "span": "12.03",
-          "days": 1,
+          "span": "12.02~12.05",
+          "days": 2,
           "hasPress": false,
           "sourceCount": 2,
           "articleCount": 3,
           "articles": [
             {
-              "title": "그루포빔보, 멕시코 증시 상승세 속 2.23% 강세 마감",
-              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9WcHNOWUJNX1pjOHlmdXRnXzREaDV0c0hUNXJPc3ViSXhEM1RKQjZHWjJlODhaUE55VUYwXzFxR0lCU0w0ZWgzNFN1UDZsTHpiR1NB?oc=5",
+              "title": "방코브라데스코 브라질 증시서 1.44% 하락 마감",
+              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Ya2VfWVUyUHdEcDJ2SE45WWNHRGd6RXRpbVZScHN3MURNbVg4dW5DYmQ2YXF5NzVGRjZrMkRKQjVjNVlzRnAxYlkwbG4zcm9tWGdr?oc=5",
               "source": "شبكة تواصل الإخبارية",
-              "publishedAt": "2026-12-03T04:33:02.000Z",
+              "publishedAt": "2026-12-05T03:55:59.000Z",
               "kind": "news"
             },
             {
-              "title": "아르카콘티넨탈, 멕시코 증시 상승세 속 2.45% 상승 마감 : 기업주식정보",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBVdVM5c3BGRmJIa3ljbnVnUDF6VlBMVU1NV2FVWHB2TktGNzFqbl9ITHEtbm9tVU1tZk0yUllPd0p3MWpQWUtKM1p4NA?oc=5",
+              "title": "방코브라데스코 브라질 증시서 1.44% 하락 마감 : 기업주식정보",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5rd0MwMkNTUVQtaS04RHZ3NmdkTzBWUkpIZ0lzamJIQjFOZklnN3VhSmZaWlk5c1ZxRnhlbElGZ25XbnRIdzBYTVpYMA?oc=5",
               "source": "재경일보",
-              "publishedAt": "2026-12-03T04:25:05.000Z",
+              "publishedAt": "2026-12-05T03:51:05.000Z",
               "kind": "news"
             },
             {
-              "title": "아르카콘티넨탈, 멕시코 증시 상승세 속 2.45% 상승 마감",
-              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE04NVYxOUhYZDJvQUNRWkZ1bUlacWJZRDhwQUhPMm1IUDNLTFJua2xKOVF3LXdUYy1PNW51dm5yRHdrZFVFQWowMTdZUXV4UGFjeFln?oc=5",
+              "title": "이타우우니방코, 브라질 증시서 3%대 하락 마감",
+              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5YMGZTTFVJU2xOckhpTFZKeGNucjNfZ2E4YV82d2pWQi1WcWw4US14MXZ6eFNmZTlXQWt4WmNQaDV6RzZGeWE3QXQ1YzBKNllPQ0dz?oc=5",
               "source": "شبكة تواصل الإخبارية",
-              "publishedAt": "2026-12-03T04:27:02.000Z",
+              "publishedAt": "2026-12-02T03:36:58.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "유가 뛰자 브라질 원유 수출 127% 급등…11월 무역 흑자 10조 원 규모 넘어",
+          "title": "중남미 AI 전환 수요 개척… 韓 기술기업 30곳, 아르헨티나 집결",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "브라질 11월 무역흑자 33% 증가…원유 수출 127% 급증 - 뉴스 및 통계",
-              "source": "IndexBox"
-            }
-          ],
-          "span": "12.05",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "유가 뛰자 브라질 원유 수출 127% 급등…11월 무역 흑자 10조 원 규모 넘어",
-              "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQ0h5RDlHckNGZVBSMEhzNTNDU3RPWVJEZlFDWVQ0UTBFU3RDdGd5UkMtNktSRktQeXZUR1l1d2ZGX1RKREkyV2dVRElGSnhyTWdhTmo0REc0UXd5Rk9CYUFkN2o4M21QdjJSWEVOaUY2RnljSjdncEI4VDZ4SFpBOWNoUQ?oc=5",
-              "source": "글로벌이코노믹",
-              "publishedAt": "2026-12-05T00:42:27.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "브라질 11월 무역흑자 33% 증가…원유 수출 127% 급증 - 뉴스 및 통계",
-              "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcjdnZlV4QjdwVnJYT05MZEpEcVpKb29peDFZaHZMQ2l0Z014TnpLZmxtbWdZaldXbURxbTdpbEpZWFo2WnE3cklyRWpCQnJERmxtT0REOFlBUnJfeVlWR1dwV1BYR0ptNWRUeUZhYXY4MGxWbkVYS1hXaXUtLWJsYXoxZVNucndsOGZxZWNJRWVvYnNJbExDVjdR?oc=5",
-              "source": "IndexBox",
-              "publishedAt": "2026-12-04T20:20:45.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "남미 '메르코수르' 35년 만에 존립 위기…브라질 vs 아르헨·우루과이 충돌",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "남미 '메르코수르' 35년 만에 존립 기로…회원국 '동상이몽'",
+              "title": "중남미 AI 전환 수요 공략…아르헨티나서 무역·혁신 포럼",
               "source": "연합뉴스"
             }
           ],
-          "span": "12.05",
-          "days": 1,
+          "span": "12.06~12.07",
+          "days": 2,
           "hasPress": false,
           "sourceCount": 2,
           "articleCount": 2,
           "articles": [
             {
-              "title": "남미 '메르코수르' 35년 만에 존립 위기…브라질 vs 아르헨·우루과이 충돌",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wemlNXzV2dlQwSzgwWnBJX29BSTNvQzZrVF9XNHdxMVZBVVE3T0lyV0taZFdQVnRic25TelRjdjlrZGJhcFBUWVk4enFoaVJVVDVFS214d1JzUEdQcXY0SDRrRTlnTEllQUE?oc=5",
-              "source": "SBS 뉴스",
-              "publishedAt": "2026-12-04T20:50:10.000Z",
+              "title": "중남미 AI 전환 수요 개척… 韓 기술기업 30곳, 아르헨티나 집결",
+              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40eTAtdWZsVFVLbHZsOFRmeERsX0dOUnB1ZjlfaDhNX0ZWZGFYQmdMSGVNWkcxdXE5UkstRU4xLUVrUDlhRURMaVRIYkdLbndnYWfSAVNBVV95cUxOYXdIdUNLbXg3SzF4NUFKNElnb0k1WVJ6cW13cFJnV2pYS25ONkt6RU9jYnhmaWI0WjlSQ3V4QmozRndnc1Z4TTZMLTYxT2xJeV92bw?oc=5",
+              "source": "서울경제",
+              "publishedAt": "2026-12-06T22:01:00.000Z",
               "kind": "news"
             },
             {
-              "title": "남미 '메르코수르' 35년 만에 존립 기로…회원국 '동상이몽'",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE56dnZTUnEwdTgtR2xfZU5Ud3lvZGJhUlVkTE9nY0ZXLTdzRElXYTVLREJuZk9pMFRMTVM0cHVSR3lkVEJYWXFCZlhTLU16MWRTM0lRWHVoTWJsZ2fSAWBBVV95cUxNbUxEd2JGM1piVjBXNlpKX2tidGZHWk5SakU4bkVrZzFFUi1FZDhrd2tHSkFwMUJFRXo4cnZSWDFVamRnaWpReXZybjhNQUdiNVdwUFBhaGg3bmEyTGhCZDc?oc=5",
+              "title": "중남미 AI 전환 수요 공략…아르헨티나서 무역·혁신 포럼",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lUlpfNXZRUWhCbXNZVlpCWkltbjk2TWlLZXZiNUJIbWt3amltY013VWdmVVUzY2MwVmZ3RHAySDg3Mmk1OF9qeTdHTnlNbTVHTThUWmI4RFN6TU3SAWBBVV95cUxNXzhCYUs4SHhDRzVMUHNIX2hsOVZMNHpiMGx3QmJwWkEyRDlGX2hMVHZlX2FDajZXTGxoczI4bVZtNzhhTnhPaEFwemFUQzcyT3VGeTctUndwQVZtaFBySVU?oc=5",
               "source": "연합뉴스",
-              "publishedAt": "2026-12-04T19:37:13.000Z",
+              "publishedAt": "2026-12-06T07:00:01.000Z",
               "kind": "news"
             }
           ]
@@ -365,14 +351,18 @@
       "keywords": [
         {
           "word": "트럼프",
-          "count": 16
+          "count": 11
         },
         {
-          "word": "헤그세스",
+          "word": "마약",
           "count": 7
         },
         {
-          "word": "국방예산",
+          "word": "마약왕",
+          "count": 6
+        },
+        {
+          "word": "헤그세스",
           "count": 6
         },
         {
@@ -380,23 +370,73 @@
           "count": 5
         },
         {
-          "word": "의회",
-          "count": 5
-        },
-        {
-          "word": "마약",
-          "count": 4
-        },
-        {
-          "word": "마약왕",
+          "word": "사망",
           "count": 4
         },
         {
           "word": "미국",
           "count": 4
+        },
+        {
+          "word": "업무",
+          "count": 4
         }
       ],
       "items": [
+        {
+          "title": "멕시코 ’마약과의 전쟁’ 20년간 53만 명 피살…전략 수정론 고개",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "멕시코, ‘마약 전쟁’ 20년… 그동안 53만명 살해됐다",
+              "source": "문화일보"
+            },
+            {
+              "title": "‘마약과의 전쟁’ 멕시코, 지난 20년간 53만명 넘게 살해됐다",
+              "source": "경향신문"
+            },
+            {
+              "title": "멕시코 '마약 전쟁' 20년…한국군 총병력 맞먹는 53만명 피살",
+              "source": "연합뉴스"
+            }
+          ],
+          "span": "12.02",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 4,
+          "articleCount": 4,
+          "articles": [
+            {
+              "title": "멕시코, ‘마약 전쟁’ 20년… 그동안 53만명 살해됐다",
+              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5xUjZNRjJ6OXhva2U4MGt6V2lXVzE4cXA3akY4WllZS1hGbGxZcWdlbzFWX2JIWGJXR3drX2E1dUM4RkJIbDhGTk1IVXJKSXRB?oc=5",
+              "source": "문화일보",
+              "publishedAt": "2026-12-02T02:54:25.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "멕시코 ’마약과의 전쟁’ 20년간 53만 명 피살…전략 수정론 고개",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IcmJxeU5nUlBCR1FWT2pYc0dPVXZ4OFFuWThQc2hwemt6QldGRTAtZnliZjNwdlJxZWNhZmxsQTN1WTlBMXRkR01GQUJxWE41Y1d2Tml5Q0lYZEk1Sml1cVdBZ1hWLW8?oc=5",
+              "source": "연합뉴스TV",
+              "publishedAt": "2026-12-02T00:02:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "‘마약과의 전쟁’ 멕시코, 지난 20년간 53만명 넘게 살해됐다",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJQkd3SEVxNlA2TWp4X2pVNl9oOFhEOGkxZmQ3cmx4dlFCSUtROWowREVqTFotVHJ2djlfMTJ5TGVWZkI0aV9fMS1zQnEwaGRHY0ZRalFDaVBlQdIBX0FVX3lxTE90cVZlUnlwRVYxM1diNWQ4NnNvck9fMjNnSTRvbTRTTFZOcG9vaDZ5RHQwV3dKTnJqQVRxWk5fb3VDaC1KSVQ3UmFxNDEyeUphb2F5b3Q5Q2QzalJYcHE0?oc=5",
+              "source": "경향신문",
+              "publishedAt": "2026-12-01T22:45:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "멕시코 '마약 전쟁' 20년…한국군 총병력 맞먹는 53만명 피살",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9iSzc0dVBWdTNJWm1aZEpQc095cEVReEJPRTFkc3BkUC15cWtTS1A0cnI1UHV4ZkFkOVVwX1haV0tjb0d4bUJCUmIwelE4OGJxS0Z3ckN3Y20zaU3SAWBBVV95cUxPLU41UlYzWlNPaUxwQjduVHJSQVA4MGxJX2lLTnJkYVRBRlFoZkx3N0xLMkVZa01sYkM3NTJvM0o2WmEwZW5RR1ZOakFzNUJrRnRHN3g4UTlhSXVSR3hocDU?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-01T17:15:50.000Z",
+              "kind": "news"
+            }
+          ]
+        },
         {
           "title": "트럼프, 헤그세스 교체설 일축…“업무에 매우 만족”",
           "summary": "",
@@ -448,108 +488,33 @@
           ]
         },
         {
-          "title": "멕시코 ’마약과의 전쟁’ 20년간 53만 명 피살…전략 수정론 고개",
+          "title": "美, 카리브해 마약 의심 선박 또 폭격…2명 사망·누적 248명",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "‘마약과의 전쟁’ 멕시코, 지난 20년간 53만명 넘게 살해됐다",
-              "source": "경향신문"
-            },
-            {
-              "title": "멕시코 '마약 전쟁' 20년…한국군 총병력 맞먹는 53만명 피살",
-              "source": "연합뉴스"
+              "title": "미군 또 카리브해 \"마약선 혐의\" 선박공격 2명 살해, 누적 248명",
+              "source": "뉴시스"
             }
           ],
-          "span": "12.02",
+          "span": "12.07",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
-          "articles": [
-            {
-              "title": "멕시코 ’마약과의 전쟁’ 20년간 53만 명 피살…전략 수정론 고개",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IcmJxeU5nUlBCR1FWT2pYc0dPVXZ4OFFuWThQc2hwemt6QldGRTAtZnliZjNwdlJxZWNhZmxsQTN1WTlBMXRkR01GQUJxWE41Y1d2Tml5Q0lYZEk1Sml1cVdBZ1hWLW8?oc=5",
-              "source": "연합뉴스TV",
-              "publishedAt": "2026-12-02T00:02:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "‘마약과의 전쟁’ 멕시코, 지난 20년간 53만명 넘게 살해됐다",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJQkd3SEVxNlA2TWp4X2pVNl9oOFhEOGkxZmQ3cmx4dlFCSUtROWowREVqTFotVHJ2djlfMTJ5TGVWZkI0aV9fMS1zQnEwaGRHY0ZRalFDaVBlQdIBX0FVX3lxTE90cVZlUnlwRVYxM1diNWQ4NnNvck9fMjNnSTRvbTRTTFZOcG9vaDZ5RHQwV3dKTnJqQVRxWk5fb3VDaC1KSVQ3UmFxNDEyeUphb2F5b3Q5Q2QzalJYcHE0?oc=5",
-              "source": "경향신문",
-              "publishedAt": "2026-12-01T22:45:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "멕시코 '마약 전쟁' 20년…한국군 총병력 맞먹는 53만명 피살",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9iSzc0dVBWdTNJWm1aZEpQc095cEVReEJPRTFkc3BkUC15cWtTS1A0cnI1UHV4ZkFkOVVwX1haV0tjb0d4bUJCUmIwelE4OGJxS0Z3ckN3Y20zaU3SAWBBVV95cUxPLU41UlYzWlNPaUxwQjduVHJSQVA4MGxJX2lLTnJkYVRBRlFoZkx3N0xLMkVZa01sYkM3NTJvM0o2WmEwZW5RR1ZOakFzNUJrRnRHN3g4UTlhSXVSR3hocDU?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-01T17:15:50.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "마두로 축출 1년… 쉽게 오지 않는 ‘베네수엘라의 봄’",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "마두로 축출 1년…트럼프에 등 돌리는 베네수엘라 민심",
-              "source": "연합뉴스"
-            }
-          ],
-          "span": "11.30~12.07",
-          "days": 2,
-          "hasPress": false,
           "sourceCount": 2,
           "articleCount": 2,
           "articles": [
             {
-              "title": "마두로 축출 1년… 쉽게 오지 않는 ‘베네수엘라의 봄’",
-              "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNG9FSDhxTzcycGRld05sV2JLZ2JPT0FjblpNeTlrT0hJTGgyeDJxZ3h1elVHSHZveUF3a2szV25POUpDVGptT0ZabnlIUU5RUGMweEx3eERvSjVHdTY3eHN1RGVZSXBGbFhpd2E2UFQ5RXVPdWFuSVlSOTR2WUwyNVpqWDBGNnczMmM2V1I4VTU4TldXYUo1NjBOMEM?oc=5",
-              "source": "조선일보",
-              "publishedAt": "2026-12-06T15:44:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "마두로 축출 1년…트럼프에 등 돌리는 베네수엘라 민심",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9QNzNoZ2FmVWFLNzNLQXpEMUxicjBocUp4VkRzQUE1cHRBT2pRbzBrbEtzaGlaNTdEMXgxOEhGWmZlNkEzYmpCQU5uUmZwakUxOUt2S3ZNMzNlNGfSAWBBVV95cUxPdGFEeVktMks1eGYtNFRSenF0aTZwQnBoeE83UHJ4eGkwTmhENEVBeWtMUGlmQXFTOXhnc3J5bnRBbzRsV2tpdGZrT0ZkTTBjblVpVTYtQURZWE1lN2dyek4?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-11-29T23:39:50.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "달라진 헤그세스…1.5조달러 국방예산에 읍소",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "\"1.5조달러 국방예산, 헤그세스로는 어렵다\"…팔짱 낀 민주당 의회",
-              "source": "뉴스1"
-            }
-          ],
-          "span": "12.04~12.06",
-          "days": 2,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "달라진 헤그세스…1.5조달러 국방예산에 읍소",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE13UXFzdWVtSFNiWER0YUxLajVrOGVPVktwdTRzaE1MSnRJQl8tSlpHX1U3dkxlTlo3NndpbzhyZVRER2hfQ0FOUjU2NkVha3NmVFl2TldGRUxmbV9rYWozTzV1d0xyTHBYQ1E?oc=5",
+              "title": "美, 카리브해 마약 의심 선박 또 폭격…2명 사망·누적 248명",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1lbkp3anhLb2R5dW5qTWw2N1AyZlFxZGVmbTlXal9ud3Z2SldXMFZGTjVZVVdZbE9hLXhFM3U0UWhQYXZqdlNKUXNtYmVRSUxMY0QzamhTbEd1bFp3MHc3SEwwV2gwVTVfVHc?oc=5",
               "source": "OBC 뉴스",
-              "publishedAt": "2026-12-06T06:19:10.000Z",
+              "publishedAt": "2026-12-07T01:59:37.000Z",
               "kind": "news"
             },
             {
-              "title": "\"1.5조달러 국방예산, 헤그세스로는 어렵다\"…팔짱 낀 민주당 의회",
-              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFByMm1HdDlGLUxRbEsyNWI3bEVaU3VVdGtyRVc1eHBxSkhrNTVtOTZHSUZlN280RHhIQUM4RXl1U3ZpWUxzNThJT2FvTWtXUzZlZkl1NGtFRzc?oc=5",
-              "source": "뉴스1",
-              "publishedAt": "2026-12-04T07:08:32.000Z",
+              "title": "미군 또 카리브해 \"마약선 혐의\" 선박공격 2명 살해, 누적 248명",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YanJDN1ItckZqWmFwODk5UXlfVnVMTkFWeDEzYW5MQlBCREg1LXVaRGdqdXNzU213OU91RzJ5WVY2aDdTY0h2WlpHWXRsU2hpQVJ6OTREMGRBNzhTd2NyN9IBeEFVX3lxTFBfTTVmOFlOM21CcjhTc3l5TjB0MFk5TGE1UURyM3dpYWw1OVlJV0owNk1QS0c2U2hNODljNFJyMTlXQ1NVa1dNVE9EQUxHSVJfekZEVTYxbXVBY21aVFBnUzEzZWExNnFzQzdweHZKM2IwdTFVUVZ6Yw?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-12-07T00:11:28.000Z",
               "kind": "news"
             }
           ]
@@ -587,13 +552,13 @@
           ]
         },
         {
-          "title": "트럼프, 미국에 공장 안 짓는 기업에 “최대 300% 관세” 경고",
+          "title": "트럼프 \"美서 생산 안하는 외국 기업에 300% 관세 부과\" 경고",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "트럼프 “美에 공장 안 지으면 최대 300% 관세”…한국 등 겨냥 압박",
-              "source": "채널A"
+              "title": "트럼프 \"美서 생산 안 하면 100~300% 관세\"…韓 등 교역국 압박",
+              "source": "뉴시스"
             }
           ],
           "span": "12.05",
@@ -603,17 +568,49 @@
           "articleCount": 2,
           "articles": [
             {
-              "title": "트럼프, 미국에 공장 안 짓는 기업에 “최대 300% 관세” 경고",
-              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5GWFlNS1JxLXlMcjF6NGJQRGdPdHl3amUzTjliQUhzaGVWLVZOT2hOcHJDU2Z2UDRhTXY2SkpCUHloRDBIMzFwb2NPNTRwVTBlTFpUSEp4d0h0SEtkMlh2elh5eHdlR3B3cC03dDVEWElldw?oc=5",
-              "source": "스페셜타임스",
-              "publishedAt": "2026-12-05T06:02:00.000Z",
+              "title": "트럼프 \"美서 생산 안하는 외국 기업에 300% 관세 부과\" 경고",
+              "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5KVk1MU2lRbVktNGplN1FuZXhQenJ6ajdZc1pQR0RGNkJuVHMyT0tqU2V3SGpnOTB0cjI2SFg1aENLQTZMQ05ibUlyMnNHS0NrSWh3ZkFjWdIBUkFVX3lxTE9Pb2wwQS1ObEZKd1NZWDZUUnRRaGpVVnREX1VhSnJ0LWI2NWZjdmFpQjNOdnFTbjB4S1NYS211YVpqVnU5TjNqRHd6TExZU2xpaEE?oc=5",
+              "source": "더팩트",
+              "publishedAt": "2026-12-05T05:13:01.000Z",
               "kind": "news"
             },
             {
-              "title": "트럼프 “美에 공장 안 지으면 최대 300% 관세”…한국 등 겨냥 압박",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBNNV9SSnRCcGc2WUJVYTRIVmFfSWZhSUxBcnNEc0hiN3FUSW1aOTJOazlEdFUtTkt6azdNU2VJQWhxTVhwVU9DRTRYdklQaWxacjNsQTdyaS1kSTJUS0HSAWNBVV95cUxOZ1hYRW9rSG1BQ3VwT1R2TGc5ZlBEbFdvX01JektBZHdEck9DQlFKVVNkdUNqeHZxdWFUNUJyRklnZmNyVThYQW92VjlWTzJCek9hdHE5MnllUUJBUzdYNmg3NEk?oc=5",
+              "title": "트럼프 \"美서 생산 안 하면 100~300% 관세\"…韓 등 교역국 압박",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5KYWYxYnpUSVM5SmFHQ3E4OUdQSEl0S2dVYlQ1NUZGNm5wNzNhNm03TnY4V01hLVA3bDlLS3BKVU1ZS0hjaU5WUDk1dDJJMFo2bkxsdEw0QXFUX0w0YUpScNIBeEFVX3lxTE02aHZhYlFGSFlqZUtwR3ZLUmlZbTU3Z2V3eVJnOFBMOExZNXRHbjhQQ3RXdlVZekMzSEFuOGpxRzhGa1VRbE8tVkVlMVdmS2prLTdWMy0ydHYtcWh5UDBKX0NuVmFkUkRuelhRblNmemVqdmRKWTRVTg?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-12-05T04:26:04.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "마약왕 벌벌 떠는 ‘박쥐부대’…멕시코판 델타포스",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "멕시코의 '델타포스'…마약왕 제거하는 '박쥐부대'",
+              "source": "연합뉴스"
+            }
+          ],
+          "span": "12.04",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "마약왕 벌벌 떠는 ‘박쥐부대’…멕시코판 델타포스",
+              "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1CajNmZ0dzT0pFYWtmRFZZYzgtS2JRU1hWUHAzMjFhQmJteERPOHB0R0lvQmhBTDg2QjhoNUJ1MWNYN1g5RWFXQ2VJYXlrNXpmOEtMS0NEaktaMnpVS08wR1h0d9IBY0FVX3lxTE1CajNmZ0dzT0pFYWtmRFZZYzgtS2JRU1hWUHAzMjFhQmJteERPOHB0R0lvQmhBTDg2QjhoNUJ1MWNYN1g5RWFXQ2VJYXlrNXpmOEtMS0NEaktaMnpVS08wR1h0dw?oc=5",
               "source": "채널A",
-              "publishedAt": "2026-12-05T05:20:00.000Z",
+              "publishedAt": "2026-12-04T10:35:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "멕시코의 '델타포스'…마약왕 제거하는 '박쥐부대'",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xLVlvcFZyMVFmUE1DVkFLMHFOOXhzdVZhTS15d1RhdXdWdTR0TWlMb01ra2Y3RDFTckU0by1DeUoxZlRnS29rT1J6RHB3NmpxZm1qTTVVczlxR1XSAWBBVV95cUxQMG9JTWdsdmFmcGF4aHlDaDFpY2pQU1otOW03SjdrakRuZi0yRTRnWU02RXY4UUw4V2s1Q0ExYTMwdWNxTVFoUWx5Y3F3MUtQeUNLTG5jOUVzaVBwZlc3MEM?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-03T20:29:29.000Z",
               "kind": "news"
             }
           ]
@@ -626,14 +623,22 @@
       "keywords": [
         {
           "word": "최대",
-          "count": 10
-        },
-        {
-          "word": "메르코수르",
           "count": 9
         },
         {
+          "word": "협력",
+          "count": 9
+        },
+        {
+          "word": "룰라",
+          "count": 8
+        },
+        {
           "word": "핵심광물",
+          "count": 8
+        },
+        {
+          "word": "메르코수르",
           "count": 8
         },
         {
@@ -641,19 +646,11 @@
           "count": 7
         },
         {
-          "word": "지진",
-          "count": 7
-        },
-        {
-          "word": "협상",
-          "count": 7
-        },
-        {
           "word": "금융지원",
           "count": 6
         },
         {
-          "word": "협력",
+          "word": "베네수",
           "count": 6
         }
       ],
@@ -788,60 +785,6 @@
           ]
         },
         {
-          "title": "멕시코 남부서 규모 6.8 지진…수도에서도 진동 감지",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "멕시코 남부 규모 6.8 지진…피해 보고 아직 없어",
-              "source": "한국일보"
-            },
-            {
-              "title": "멕시코 남부서 규모 6.8 지진…수도에서도 진동 감지(종합)",
-              "source": "연합뉴스"
-            },
-            {
-              "title": "멕시코 남부서 규모 6.8 지진…\"지진 피해 보고 없어\"",
-              "source": "뉴시스"
-            }
-          ],
-          "span": "11.30",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 4,
-          "articleCount": 4,
-          "articles": [
-            {
-              "title": "멕시코 남부 규모 6.8 지진…피해 보고 아직 없어",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ST0FzME1ZM3poVjRUS0tJeWpUcUw5WGhQdndUYThtRTYzMnpxdFNTYlR4aDlhcl9mNm1yemlqVzVhRkdseEdzcGRxblMweXN4VDR3dnVvOXZxcmhkWkpkbUxCME1EaEdkRjNFcE9n0gFzQVVfeXFMUC1vNG9vYlh6Q2tPWEFOSDdPaWt5cFFNbWpLMmN1UFg5MVNnS0hCTVEycTVPRHlhYWZkNVZFSlByWjNEZFZGNXlGU2xEYW1hQTBiNV9ZaHNMRmdyRlVWOVNpaEJrY3IzeW5Mb1pPMDZrOUdMWQ?oc=5",
-              "source": "한국일보",
-              "publishedAt": "2026-11-30T14:53:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "멕시코 남부서 규모 6.8 지진…수도에서도 진동 감지",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1NMzVoOWZNTGhBOHlJT2tJUUdZZ3h4VnZ4QnhWRHA0cU9TVjRBT210V0dNS2pEUjNQSUhwSlVZYjZ0blR2ZmhyRUlJQnQwaXNUTGxKdnE3U2ZBMUUyVTlqS3FMc1M1Z0E?oc=5",
-              "source": "연합뉴스TV",
-              "publishedAt": "2026-11-30T14:45:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "멕시코 남부서 규모 6.8 지진…수도에서도 진동 감지(종합)",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WcU91MFYxMDNRdEt4aDhZbDRyV2Q1bDRGaHdlYjM3Umx1OW92QWxubjFXR3o0U2g2c3JZYmlvVnYtUVBrWU1kdDMxWTZzXzVtZU9FOUJUWi13ZlnSAWBBVV95cUxOMU9QNlNFY0hsVExmMnc4MkVvdk1jbW9zRE4xYmxNRHI0WXJNTGlhTnRzd0x5ZVhkWGMtM3ljZ2NDZkttQmVoc2hfVUE1Tm95S2hORVpJVzhvWnp2aVZ4dW0?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-11-30T14:33:04.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "멕시코 남부서 규모 6.8 지진…\"지진 피해 보고 없어\"",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5SZDBSTmo1YkJJUmxBS05zby05alJvc3BJS2YybHQ2dkRmMGVwV3Z6RVM4WEJUcVY3TURvaDhIX0kyNHR1MlhwcWgwaTJHbHhSVGpPdHVqeWJId25BbTdUONIBeEFVX3lxTFBGUVNLaUZqQ0lvMXRJeGxKVk0zZGp5WjlCR1BDbFhVTk9wNTctME1DNWh5Rk0tWGFmblJqUVY4b3BfSmMtWFpUT29uOVhXT3BHVFI2bFF2c0x4a3N6Q3hXcmxsOV9RTjJtRXlUSC1hbV8yV2VWZkJYbQ?oc=5",
-              "source": "뉴시스",
-              "publishedAt": "2026-11-30T14:20:30.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
           "title": "베네수 마차도 차량 행렬 습격… 부상자 없어",
           "summary": "",
           "whyItMatters": "",
@@ -880,6 +823,49 @@
               "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9JMnhaR0t2M0JaRDh2dUtSSEZ5VThZNnB6MXRMQVN6eU81MnFnZDREMDFwRGxBMnVlV2dHX2N3N3dZeVExcWNDa2NUSnl3cDhqd0JYT3MtUW9USXdTRTlVV9IBYEFVX3lxTE9JMnhaR0t2M0JaRDh2dUtSSEZ5VThZNnB6MXRMQVN6eU81MnFnZDREMDFwRGxBMnVlV2dHX2N3N3dZeVExcWNDa2NUSnl3cDhqd0JYT3MtUW9USXdTRTlVVw?oc=5",
               "source": "연합뉴스",
               "publishedAt": "2026-12-05T17:33:25.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "멕시코, ‘마약 전쟁’ 20년… 그동안 53만명 살해됐다",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "‘마약과의 전쟁’ 멕시코, 지난 20년간 53만명 넘게 살해됐다",
+              "source": "경향신문"
+            },
+            {
+              "title": "멕시코 '마약 전쟁' 20년…한국군 총병력 맞먹는 53만명 피살",
+              "source": "연합뉴스"
+            }
+          ],
+          "span": "12.02",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "멕시코, ‘마약 전쟁’ 20년… 그동안 53만명 살해됐다",
+              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5xUjZNRjJ6OXhva2U4MGt6V2lXVzE4cXA3akY4WllZS1hGbGxZcWdlbzFWX2JIWGJXR3drX2E1dUM4RkJIbDhGTk1IVXJKSXRB?oc=5",
+              "source": "문화일보",
+              "publishedAt": "2026-12-02T02:54:25.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "‘마약과의 전쟁’ 멕시코, 지난 20년간 53만명 넘게 살해됐다",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJQkd3SEVxNlA2TWp4X2pVNl9oOFhEOGkxZmQ3cmx4dlFCSUtROWowREVqTFotVHJ2djlfMTJ5TGVWZkI0aV9fMS1zQnEwaGRHY0ZRalFDaVBlQdIBX0FVX3lxTE90cVZlUnlwRVYxM1diNWQ4NnNvck9fMjNnSTRvbTRTTFZOcG9vaDZ5RHQwV3dKTnJqQVRxWk5fb3VDaC1KSVQ3UmFxNDEyeUphb2F5b3Q5Q2QzalJYcHE0?oc=5",
+              "source": "경향신문",
+              "publishedAt": "2026-12-01T22:45:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "멕시코 '마약 전쟁' 20년…한국군 총병력 맞먹는 53만명 피살",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9iSzc0dVBWdTNJWm1aZEpQc095cEVReEJPRTFkc3BkUC15cWtTS1A0cnI1UHV4ZkFkOVVwX1haV0tjb0d4bUJCUmIwelE4OGJxS0Z3ckN3Y20zaU3SAWBBVV95cUxPLU41UlYzWlNPaUxwQjduVHJSQVA4MGxJX2lLTnJkYVRBRlFoZkx3N0xLMkVZa01sYkM3NTJvM0o2WmEwZW5RR1ZOakFzNUJrRnRHN3g4UTlhSXVSR3hocDU?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-01T17:15:50.000Z",
               "kind": "news"
             }
           ]
@@ -937,17 +923,17 @@
               "source": "연합뉴스"
             }
           ],
-          "span": "12.06",
-          "days": 1,
+          "span": "12.06~12.07",
+          "days": 2,
           "hasPress": false,
           "sourceCount": 2,
-          "articleCount": 2,
+          "articleCount": 3,
           "articles": [
             {
-              "title": "룰라 브라질 대통령 피부암 수술…합병증 없이 종료 : 국제",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBSOTJhOUg5WkpNVkx5ZG8tQ09tVTN6d05xX0xOS2k3ZHNmS25Xak5IWHhNNTZSQl9RajdIbTRUM20zZXI5aGRUQVpKYw?oc=5",
+              "title": "룰라 브라질 대통령 피부암 수술…7일 정상 업무 복귀 : 국제",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE91MUE3enFBVk14NzVyT0t4ZlhaZlNhQldNeEJDRWUxeHpkVFpvRk04WG1tdnB5UG1qYXY0a245N3NqbnRqSDdhLUd6MA?oc=5",
               "source": "재경일보",
-              "publishedAt": "2026-12-06T02:18:51.000Z",
+              "publishedAt": "2026-12-06T23:50:00.000Z",
               "kind": "news"
             },
             {
@@ -955,6 +941,13 @@
               "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9DNXNwQ3RveUwtandhZzJ6SW5mRnVBazZ2dExPNWdzN2dKTWZnN01UR0Z5c0hEWWJ2RkV2WVh4NjQ5dGZfTllkaXFoVjBid05WSHk3MmVwYjYzUG_SAWBBVV95cUxQSmZKRDg5LXN6QWpVbHNhSHpiSy1saVVtNlB5NUt5N0loSlZxUGM5OVdfbm1TbWpsQTZUT3kyZ09WMWZWRE1EempjLW9UelJ6UmtiSEpEN1ppMnYzZm5veEE?oc=5",
               "source": "연합뉴스",
               "publishedAt": "2026-12-06T01:57:32.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "룰라 브라질 대통령 피부암 수술…합병증 없이 종료 : 국제",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBSOTJhOUg5WkpNVkx5ZG8tQ09tVTN6d05xX0xOS2k3ZHNmS25Xak5IWHhNNTZSQl9RajdIbTRUM20zZXI5aGRUQVpKYw?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-12-06T02:18:51.000Z",
               "kind": "news"
             }
           ]

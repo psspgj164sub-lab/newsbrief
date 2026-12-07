@@ -2,14 +2,14 @@
   "region": "africa",
   "label": "아프리카",
   "range": {
-    "from": "2026-12-01",
-    "to": "2026-12-07"
+    "from": "2026-12-02",
+    "to": "2026-12-08"
   },
-  "updatedAt": "2026-12-06T21:13:37.526Z",
+  "updatedAt": "2026-12-07T21:25:12.599Z",
   "ai": false,
-  "overview": "최근 1주 아프리카 관련 국내 언론 기사 167건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 정치 분야의 「아프리카 첫 ‘평화의 소녀상’ 제막 무산…정의연 “일본 압력”」(기사 7건)입니다.",
+  "overview": "최근 1주 아프리카 관련 국내 언론 기사 174건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 경제 분야의 「BBQ, 동아프리카 4개국 진출…아프리카 시장 확대 가속」(기사 10건)입니다.",
   "stats": {
-    "articles": 167
+    "articles": 174
   },
   "themes": {
     "economy": {
@@ -17,128 +17,103 @@
       "summary": "",
       "keywords": [
         {
-          "word": "트럼프",
+          "word": "동아프리카",
+          "count": 11
+        },
+        {
+          "word": "BBQ",
+          "count": 11
+        },
+        {
+          "word": "진출",
+          "count": 7
+        },
+        {
+          "word": "수출",
           "count": 7
         },
         {
           "word": "상승",
-          "count": 7
-        },
-        {
-          "word": "마감",
-          "count": 7
-        },
-        {
-          "word": "증시서",
           "count": 6
         },
         {
-          "word": "공장",
+          "word": "마감",
+          "count": 6
+        },
+        {
+          "word": "증시서",
           "count": 5
         },
         {
-          "word": "지으면",
-          "count": 4
-        },
-        {
-          "word": "수출",
-          "count": 4
-        },
-        {
           "word": "교역",
-          "count": 3
+          "count": 4
         }
       ],
       "items": [
         {
-          "title": "트럼프 “미국에 공장 안 지으면 업종 따라 관세 300%”",
+          "title": "BBQ, 동아프리카 4개국 진출…아프리카 시장 확대 가속",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "트럼프 또 한국 콕 집었다…“美에 공장 안 지으면 관세 300%”",
-              "source": "주간조선"
+              "title": "BBQ, 현지 외식기업과 아프리카 사업 확대…동아프리카 4개국 진출 계약",
+              "source": "한국면세뉴스"
             },
             {
-              "title": "트럼프 \"美에 공장 안 지으면 최대 300% 관세\"…관세를 외교·안보 협상 무기로",
-              "source": "프리진경제"
+              "title": "BBQ, 동아프리카 4개국 진출 추진…MF 계약 체결",
+              "source": "헤럴드경제"
             },
             {
-              "title": "트럼프 “미국에 공장 안 지으면 업종 따라 관세 300%” : 국제",
-              "source": "재경일보"
+              "title": "BBQ, 남아공 이어 동아프리카 4개국 MF 계약…아프리카 영토 확장",
+              "source": "서울경제TV"
             }
           ],
-          "span": "12.05",
+          "span": "12.07",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 4,
-          "articleCount": 4,
+          "sourceCount": 10,
+          "articleCount": 10,
           "articles": [
             {
-              "title": "트럼프 또 한국 콕 집었다…“美에 공장 안 지으면 관세 300%”",
-              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03cUs0cGp2V0l0M2ZmUUpUNk9rdGdkaC1aMlJDTWxvcVhpLVVmTHI2Y2ZQdVFZYW5EbXRLdFhNanF3RWxtOHdtbDllNEpNN01wNTdBbkd1TU92TEJLc21zUkhWMnpSX2VxRWhv?oc=5",
-              "source": "주간조선",
-              "publishedAt": "2026-12-05T06:27:49.000Z",
+              "title": "BBQ, 현지 외식기업과 아프리카 사업 확대…동아프리카 4개국 진출 계약",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oX2hDSHRraGNUeFZuV0FCMnZXel90SGoyQmQ1d3VoaWNmUlJrbkgxb1pmTEtuaGxsbGlwMFBrbEZqajBjWXJGNVNHT0JVdjY5Ul9NMlVuc3JmQ3cwQ1hEQnRDWUhfb0xodGc?oc=5",
+              "source": "한국면세뉴스",
+              "publishedAt": "2026-12-07T06:38:26.000Z",
               "kind": "news"
             },
             {
-              "title": "트럼프 \"美에 공장 안 지으면 최대 300% 관세\"…관세를 외교·안보 협상 무기로",
-              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWZzgxLVlNdV9YVlFVUmYtS2F4QmdvMm5Ialo4bm1VQVFmUV93Z1Q3Y3NFWHpLbzROZVA2eE5abjJXbUZJeW12a1J0WE1rS051cmtPc0dmblRKYURYOWtDOS1aNEtsMHd4ZDFNTg?oc=5",
-              "source": "프리진경제",
-              "publishedAt": "2026-12-05T04:35:27.000Z",
+              "title": "BBQ, 동아프리카 4개국 진출 추진…MF 계약 체결",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxZXRiem1EaXNuSEhGM0VsbDg5b1A5MHV5ZW9hb2RLWGg5S2t6bW16WGR5eWl5bDVVUVpEaE9VcXZtQ3JuUVFuZVdUdWdFQzRMbHFRbUt3?oc=5",
+              "source": "헤럴드경제",
+              "publishedAt": "2026-12-07T06:32:10.000Z",
               "kind": "news"
             },
             {
-              "title": "트럼프 “미국에 공장 안 지으면 업종 따라 관세 300%”",
-              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBvM3lOdm1NMnZDWTF2N242SkdSbU45Z2RGRzl2UTlGOS0tbHc3RElubktoWVk5UFJCZm83NUstbEF1cWtyTExsOUVSX2hyZmhHVTE0?oc=5",
-              "source": "شبكة تواصل الإخبارية",
-              "publishedAt": "2026-12-05T03:40:59.000Z",
+              "title": "BBQ, 남아공 이어 동아프리카 4개국 MF 계약…아프리카 영토 확장",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKSjJMSG5jalhMUlAxZWROVWpQWkgtSFZoaWdTeEZRX0cwSkFHN01GSHZVX0xQZ1oyT2pNU3VEUW5pdGRsYUE4d3BnaFVwQ0tEV1lOSXNOY1F1OUZ0OTlSU0NLMHA?oc=5",
+              "source": "서울경제TV",
+              "publishedAt": "2026-12-07T04:37:19.000Z",
               "kind": "news"
             },
             {
-              "title": "트럼프 “미국에 공장 안 지으면 업종 따라 관세 300%” : 국제",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE12b21hN0dhSXMwQkNLU0hBc2REN3pBUkxqaHI1cklYOW9FaEZRRGhpZy1OVlhrcTdrOGFManZYT1pmUzB1QVktRUhPSQ?oc=5",
-              "source": "재경일보",
-              "publishedAt": "2026-12-05T03:23:28.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "쇼프라이트홀딩스, 남아공 증시서 1.90% 상승 마감",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "쇼프라이트홀딩스, 남아공 증시서 1.90% 상승 마감 : 기업주식정보",
-              "source": "재경일보"
-            }
-          ],
-          "span": "12.02~12.05",
-          "days": 2,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 3,
-          "articles": [
-            {
-              "title": "쇼프라이트홀딩스, 남아공 증시서 1.90% 상승 마감",
-              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5EdkNaTDJPVEU4eGhmelo4aFc3LU14d2c3c3p6QXVQbl9BUFlMc3N6N1JUWXFkR21UUU1EN2dQcFlJWlVYVXVvMk9hNFdHbVl1QlY4?oc=5",
-              "source": "شبكة تواصل الإخبارية",
-              "publishedAt": "2026-12-05T04:16:59.000Z",
+              "title": "BBQ 치킨, 남아공 이어 동아프리카로…첫 매장 에티오피아",
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8zbTk0QXdiVWlvc2hwWlNpSVVvV1UwaFBJZ2w4LWN2YlhCSktFT3ZLYldKT3RuT1Y0SjZBUmREOFprNDdKX18zWERPTmo3QXd1VWhKSEpWQlVqVVJrbURMMXhtY0g2ZFltWTNWNVhjcWtvZw?oc=5",
+              "source": "프라임경제",
+              "publishedAt": "2026-12-07T02:26:47.000Z",
               "kind": "news"
             },
             {
-              "title": "쇼프라이트홀딩스, 남아공 증시서 1.90% 상승 마감 : 기업주식정보",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE95UmxIREdmSlEyQm5wOUdvTW5GY0xvUzZINXpXNHpzbVFTTl92dThVMGFzYVVkdjJ1aV95ZmtFWE9FNkhMVjNCNzY5RQ?oc=5",
-              "source": "재경일보",
-              "publishedAt": "2026-12-05T04:15:06.000Z",
+              "title": "BBQ, 동아프리카 4개국 MF 계약 체결…아프리카 시장 확장",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE44cUJUUjJOYnE3am1mb0ZyOFFPZXhVQnBkNXRUV2c2YS1uMW8tR0llSE1ULTBnYXRFZ00xMTVTV0hPN3NlS0xqNlBMbzZjUVdVbGhneUEta1VqQ2FBNWxWMjR3N01QR1FhWHNpcVhiTm1GdWfSAXdBVV95cUxONmU5dGRMdUxLbGVxOG5SS2pEUnhkUGlYX1c1U2NtV3FRd3EtSUlpVlB0cXZ5RDBYc09WekpNSmhLN1p5eTNNYzVRMXV0ajh0RlJXdU9PUE9UMUJodlZQU25yczJlREQ2eEhaWVZNYy1iSnJqUzF3bw?oc=5",
+              "source": "핀포인트뉴스",
+              "publishedAt": "2026-12-07T02:22:50.000Z",
               "kind": "news"
             },
             {
-              "title": "스탠다드은행그룹 남아공 증시서 1.84% 상승 마감",
-              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE90Zk81OHRpWVRlN3k0T3gzSUE4Y3FNRFpfRGtraTdTeF9EbzlsNUQwUkN1eEo1ajhFbV9GdTZiQmc3bEtsamhEZ2otX0Q1T0NEaFkw?oc=5",
-              "source": "شبكة تواصل الإخبارية",
-              "publishedAt": "2026-12-02T04:15:58.000Z",
+              "title": "BBQ, 동아프리카 4개국 진출…내년 에티오피아 첫 매장",
+              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5RS1N3SlhNYU9nb19DdE5XS0lMZTlzSTFUZDlUcHFoTVpUWUpZazVFTzV2X1pRMVdITkotWlU2dWNVc19IQUFWc0JEYmxjLVcxRVHSAVNBVV95cUxPNkdJeUFFUWdZSHpSSTJKdV85VHgwZ0M3QWtTUWJyQ3U4bjA2N0xLQjV6b1Z1cGoyOWVBOE1aUlZteDlwOXNUcUFINkNtSDBnRm1tNA?oc=5",
+              "source": "서울경제",
+              "publishedAt": "2026-12-07T00:48:54.000Z",
               "kind": "news"
             }
           ]
@@ -183,61 +158,93 @@
           ]
         },
         {
-          "title": "나이지리아서 쉴 틈 없이 '총소리'…최소 72명 사망 [영상]",
+          "title": "쇼프라이트홀딩스, 남아공 증시서 1.90% 상승 마감",
           "summary": "",
           "whyItMatters": "",
-          "headlines": [],
-          "span": "12.06",
+          "headlines": [
+            {
+              "title": "쇼프라이트홀딩스, 남아공 증시서 1.90% 상승 마감 : 기업주식정보",
+              "source": "재경일보"
+            }
+          ],
+          "span": "12.05",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 1,
+          "sourceCount": 2,
+          "articleCount": 2,
           "articles": [
             {
-              "title": "나이지리아서 쉴 틈 없이 '총소리'…최소 72명 사망 [영상]",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90Q3AydzBETk54cDN1X29yTnpzVUVJcVVySjZyZTJqTWRZRmNCRU1ZSHZ2SWY1Mmp0ZzZibUtfdklUS2VSbmlNWTFGV1oxSHg5UkZjSTJuM2UtQQ?oc=5",
-              "source": "한국경제",
-              "publishedAt": "2026-12-06T12:59:18.000Z",
+              "title": "쇼프라이트홀딩스, 남아공 증시서 1.90% 상승 마감",
+              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5EdkNaTDJPVEU4eGhmelo4aFc3LU14d2c3c3p6QXVQbl9BUFlMc3N6N1JUWXFkR21UUU1EN2dQcFlJWlVYVXVvMk9hNFdHbVl1QlY4?oc=5",
+              "source": "شبكة تواصل الإخبارية",
+              "publishedAt": "2026-12-05T04:16:59.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "쇼프라이트홀딩스, 남아공 증시서 1.90% 상승 마감 : 기업주식정보",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE95UmxIREdmSlEyQm5wOUdvTW5GY0xvUzZINXpXNHpzbVFTTl92dThVMGFzYVVkdjJ1aV95ZmtFWE9FNkhMVjNCNzY5RQ?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-12-05T04:15:06.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "미국의 관세 부과가 새로운 긴장 고조의 '촉발'이 될까요?",
+          "title": "삼성전자, 중동·아프리카 스마트폰 3대 중 1대...점유율 34%",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
-          "span": "12.06",
+          "span": "12.07",
           "days": 1,
           "hasPress": false,
           "sourceCount": 1,
           "articleCount": 1,
           "articles": [
             {
-              "title": "미국의 관세 부과가 새로운 긴장 고조의 '촉발'이 될까요?",
-              "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB3eV9aS0F1NGl6YS1zVkdRM2xzaURGa2Y3Tk8zNjhNbnpwbXlFU2h4QmVTNWtwcWhxMV9jYXQwMjhSZFExUlZrWWxMWV9XWWVuQldpdmtEaFhrWGdGSXBpUlB0amtmWk1Ga2gwSkJBcGpDbkVqNld0bE5pWFNmdw?oc=5",
-              "source": "Vietnam.vn",
-              "publishedAt": "2026-12-06T12:40:11.000Z",
+              "title": "삼성전자, 중동·아프리카 스마트폰 3대 중 1대...점유율 34%",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBRWHRvR0ZPa0hwdFhJTWh2SU1IN21WcHh5aXZoOW1nNjNRM3BSSnlJUkN2YV9RT0xWcDB1bEpzVTZTMDB4M1FDV2MtU080WUpoQl9rcUY0WWxiTHlFNVJvcFJrT3Y?oc=5",
+              "source": "https://www.ppss.kr/",
+              "publishedAt": "2026-12-07T11:35:00.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "02화 에스와티니",
+          "title": "세계 컨테이너 교역, 남남 항로서 12.1% 증가…주요 동서 항로는 0.9%",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
-          "span": "12.06",
+          "span": "12.07",
           "days": 1,
           "hasPress": false,
           "sourceCount": 1,
           "articleCount": 1,
           "articles": [
             {
-              "title": "02화 에스와티니",
-              "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE4tQlVIOEhzQ1VvdTV0Y2l3dFZHMVJVa215UFVqbEJqVXJhUDF1SldxUldqdUFJM2ltZEsyUDFOdWlPMzM3SlJn?oc=5",
-              "source": "브런치",
-              "publishedAt": "2026-12-06T12:06:57.000Z",
+              "title": "세계 컨테이너 교역, 남남 항로서 12.1% 증가…주요 동서 항로는 0.9%",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfTnFBY240dzhLcWMzSXQ4ZkRuZ2xrUHZZSnZoSzhwR2I2ejZKUkxLNHJpOFFuVWplcjhvM1FKd282RUJpSm8yYlBvNFNwaTBUOXpYYzJxNFdRRXd3R010NmNQd0s5alRL?oc=5",
+              "source": "국제통상신문",
+              "publishedAt": "2026-12-07T08:12:16.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "“한국형 주소 체계 수출”…아프리카 보츠와나에 기술 공유",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "12.07",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 1,
+          "articles": [
+            {
+              "title": "“한국형 주소 체계 수출”…아프리카 보츠와나에 기술 공유",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhaWtDSUhSQVVKYlA3djhxbFZ5dTVmMkJLeDZhNnA0WGtoYWRXczNUWXBfMXk5TVlWQWF4bmhSYUZHdXB1cm5SOXZUZmR3VWQ5cFQ3Wmxn?oc=5",
+              "source": "매일경제",
+              "publishedAt": "2026-12-07T08:07:10.000Z",
               "kind": "news"
             }
           ]
@@ -249,51 +256,51 @@
       "summary": "",
       "keywords": [
         {
-          "word": "UAE",
-          "count": 9
-        },
-        {
-          "word": "탈퇴",
+          "word": "이란",
           "count": 8
         },
         {
-          "word": "내전",
+          "word": "UAE",
           "count": 6
         },
         {
-          "word": "쿼드",
+          "word": "러시아",
           "count": 6
+        },
+        {
+          "word": "내전",
+          "count": 5
+        },
+        {
+          "word": "탈퇴",
+          "count": 5
         },
         {
           "word": "유엔",
-          "count": 6
-        },
-        {
-          "word": "우크라",
           "count": 5
         },
         {
-          "word": "이란",
+          "word": "미국",
           "count": 5
         },
         {
-          "word": "평화",
+          "word": "이스라엘",
           "count": 4
         }
       ],
       "items": [
         {
-          "title": "UAE, 수단 내전 중재 '쿼드' 전격 탈퇴…\"평화 해법 이견\"(종합)",
+          "title": "UAE, 수단 평화중재 '쿼드' 탈퇴…외교적 해법 안갯속",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "UAE, 수단 내전 중재 쿼드 탈퇴 발표…협의체 내 이견",
-              "source": "뉴시스"
+              "title": "UAE, 수단 내전 중재 '쿼드' 전격 탈퇴…\"평화 해법 이견\"(종합)",
+              "source": "연합뉴스"
             },
             {
-              "title": "UAE, 수단 휴전·민정 이행 이견에 쿼드 전격 탈퇴",
-              "source": "شبكة تواصل الإخبارية"
+              "title": "UAE, 수단 평화 중재 쿼드 탈퇴…수단 미래 논의에도 불참",
+              "source": "패트론타임스"
             }
           ],
           "span": "12.02~12.03",
@@ -303,10 +310,10 @@
           "articleCount": 3,
           "articles": [
             {
-              "title": "UAE, 수단 내전 중재 쿼드 탈퇴 발표…협의체 내 이견",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TelRTbjFrc1FzVnozWU52UFpSbzJkajh0UV9lUnd6THlTNVJINzJCeXE0b2JTSi14Y19RYV84Vm5lR3djTFF1WDByZTMzVkNRX3VxendGVEp0TzkzWDhGWtIBeEFVX3lxTE5fLTVSa3VBWjdRYzdROGgzV0xQM3ZHR1E1eUtuTENUYzJ0Z3Y1cWJrOUZKeGZYQV9RNUs4VFdWSEpGTHNHcnhvR1NFckhWSlFfenRTZnlWWTZ0YXdpQThzXzk3N19xVWk0YjVCWndQTU9JbHB1YXBMZA?oc=5",
-              "source": "뉴시스",
-              "publishedAt": "2026-12-02T21:43:26.000Z",
+              "title": "UAE, 수단 평화중재 '쿼드' 탈퇴…외교적 해법 안갯속",
+              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xZVBKQTdSNjhTQWpFZ21kNGtSeXpWLWhhWGp3aFpFX01qR1IwWGhqWGdkT0tWLS1CdGhZTHk4aHVYcnMwUGllZlNXblQ3T25qeHNvdkJNdks2YXlGbGItU2VB?oc=5",
+              "source": "뉴스1",
+              "publishedAt": "2026-12-02T21:09:02.000Z",
               "kind": "news"
             },
             {
@@ -317,10 +324,10 @@
               "kind": "news"
             },
             {
-              "title": "UAE, 수단 휴전·민정 이행 이견에 쿼드 전격 탈퇴",
-              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ycEd2V25YR3czcjBxcy1MZ1BsUURDMlR2LWc4R1JmMlVORnB6LUZJcmdLMUNZdTJGdXFDODU1R2ZJM2o1YU93ekhQdzZiQUFtbHE4?oc=5",
-              "source": "شبكة تواصل الإخبارية",
-              "publishedAt": "2026-12-02T10:09:58.000Z",
+              "title": "UAE, 수단 평화 중재 쿼드 탈퇴…수단 미래 논의에도 불참",
+              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBuV0Q4bm1yM1dUMHdOMXY0WnJxQ3N3UWp1NWpXUkRWVUhVdXI1U2VfbU1PbDdCbURMNkd6QlRtZER3NWVwcUphblRkeEJuLU5iX0xr?oc=5",
+              "source": "패트론타임스",
+              "publishedAt": "2026-12-02T08:00:00.000Z",
               "kind": "news"
             }
           ]
@@ -390,73 +397,61 @@
           ]
         },
         {
-          "title": "UAE, 수단 평화중재 '쿼드' 탈퇴…외교적 해법 안갯속",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "UAE, 수단 평화 중재 쿼드 탈퇴…수단 미래 논의에도 불참",
-              "source": "패트론타임스"
-            }
-          ],
-          "span": "12.02~12.03",
-          "days": 2,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "UAE, 수단 평화중재 '쿼드' 탈퇴…외교적 해법 안갯속",
-              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xZVBKQTdSNjhTQWpFZ21kNGtSeXpWLWhhWGp3aFpFX01qR1IwWGhqWGdkT0tWLS1CdGhZTHk4aHVYcnMwUGllZlNXblQ3T25qeHNvdkJNdks2YXlGbGItU2VB?oc=5",
-              "source": "뉴스1",
-              "publishedAt": "2026-12-02T21:09:02.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "UAE, 수단 평화 중재 쿼드 탈퇴…수단 미래 논의에도 불참",
-              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBuV0Q4bm1yM1dUMHdOMXY0WnJxQ3N3UWp1NWpXUkRWVUhVdXI1U2VfbU1PbDdCbURMNkd6QlRtZER3NWVwcUphblRkeEJuLU5iX0xr?oc=5",
-              "source": "패트론타임스",
-              "publishedAt": "2026-12-02T08:00:00.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "런닝맨 멤버들, 수단과 방법 가리지 않고 돈 불리기 위한 전쟁♨",
+          "title": "아랍연맹(AL)과 이집트, 사우디 수도와 파라산섬 공습 맹비난..중단 촉구",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
-          "span": "12.06",
+          "span": "12.08",
           "days": 1,
           "hasPress": false,
           "sourceCount": 1,
           "articleCount": 1,
           "articles": [
             {
-              "title": "런닝맨 멤버들, 수단과 방법 가리지 않고 돈 불리기 위한 전쟁♨",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1SZlE1RzYtSU5iUzRPZUZGekk3NGhNTXNGN0VLX2ZDN0N1S21NZTVMWmpzQW9wa21FYmFOZkN5M0JpaFZ5MzBXZGlHa2JwY3RYeUxoaWZNZWNVVXpWdFJyLXdJenNDS2RhTjFOZ2lJaU5ma0tB?oc=5",
-              "source": "programs.sbs.co.kr",
-              "publishedAt": "2026-12-06T13:31:52.000Z",
+              "title": "아랍연맹(AL)과 이집트, 사우디 수도와 파라산섬 공습 맹비난..중단 촉구",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9FaEVHc1U3Rm1VLVAya2cyR1NXZldsc3ZxWEw2cWdXMEZrM2hIWG1hejQ4YzM0UEJGZGxSUXdfVEc5cWJJQ2llMnVQZVZudTluamp4eVJqR0VOUGt5U1FaMdIBeEFVX3lxTFBid24yYmRHaTVrbC1TakRNODIzSzNXZF80aWV5ank0dHFqUlJiaEp3RW9rZHNsNEZXbGdhV2RtbHQ3LXVjeTJiTm55NFU5Y1Q2S2F0YndzcmJNMGZsXzlCSDN5eXJ3eldMZFAxTTFPeFNCU3ZlWDhBeA?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-12-07T21:19:35.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "문성근 유엔5사무국 부산유치위원회 사무총장 “부산 유엔5사무국 유치, 세계 중심 도시 도약 기회”",
+          "title": "\"트럼프, 지난주 네타냐후 통화 요청 손사래 치며 거부\"",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
-          "span": "12.06",
+          "span": "12.08",
           "days": 1,
           "hasPress": false,
           "sourceCount": 1,
           "articleCount": 1,
           "articles": [
             {
-              "title": "문성근 유엔5사무국 부산유치위원회 사무총장 “부산 유엔5사무국 유치, 세계 중심 도시 도약 기회”",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13Q1FYaG1UOTBVNzlJeGFKdWlDMlF4T0dYbXZLODFHT1RSN21ZUHUwbHh4T29kS2FHdzQyUWhleE1XWDZZMVp2R2RZVGxrN0NZRWtObkl5Ny13d0g0N2trVE9vdlp4YzJ3YlZLOXE4ZG5Mb1pw?oc=5",
-              "source": "부산일보",
-              "publishedAt": "2026-12-06T08:23:10.000Z",
+              "title": "\"트럼프, 지난주 네타냐후 통화 요청 손사래 치며 거부\"",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9WNGtMOGh1eXZTZFFsQTVrRmx1ZVFMV2U2UC1HZTJnZnc5YXRZbHVaRGZvQ1VrdnBEN3ZBYVRCbUlaTVNxS1F0MjlCZkRMeE1XZVI0MEYxUWlCSTB5aTZUV3phR1hYWUJBTFdlUTROU0MtcVhQ?oc=5",
+              "source": "연합뉴스 한민족센터",
+              "publishedAt": "2026-12-07T20:37:25.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "우크라이나 전 최고사령관이 러시아와의 전쟁 종식을 위한 시나리오를 제시했다.",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "12.07",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 1,
+          "articles": [
+            {
+              "title": "우크라이나 전 최고사령관이 러시아와의 전쟁 종식을 위한 시나리오를 제시했다.",
+              "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVk82T3luV0VkRG5hbjhMNUtPNmRWRmdWRUZ5a0FheGJRRkNfLVNJUEY4Y0pqVWpZY2xXUmpEdWtqaVZpS3dkNW1JZmoxUVVhTF9POTFsaXF3MG9TTUlmVG8zcnVzNkhRZFpxTHVKeTlzNmxJVnN1aDBVVDh1ekxLZGxBQVV3b0pxU3VtdHRfVG85aEgwYlE?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-07T14:34:20.000Z",
               "kind": "news"
             }
           ]
@@ -469,7 +464,7 @@
       "keywords": [
         {
           "word": "평화",
-          "count": 12
+          "count": 13
         },
         {
           "word": "소녀상",
@@ -477,27 +472,27 @@
         },
         {
           "word": "무산",
-          "count": 8
+          "count": 9
         },
         {
           "word": "일본",
-          "count": 7
+          "count": 8
         },
         {
           "word": "제막",
           "count": 6
         },
         {
-          "word": "아이젠코트",
-          "count": 5
+          "word": "선언",
+          "count": 6
         },
         {
           "word": "정의연",
-          "count": 4
+          "count": 5
         },
         {
-          "word": "압력",
-          "count": 4
+          "word": "이스라엘",
+          "count": 5
         }
       ],
       "items": [
@@ -522,8 +517,8 @@
           "span": "12.02~12.06",
           "days": 2,
           "hasPress": false,
-          "sourceCount": 7,
-          "articleCount": 7,
+          "sourceCount": 8,
+          "articleCount": 8,
           "articles": [
             {
               "title": "\"아프리카 첫 '평화의 소녀상', 일본의 외교적 압력으로 설치·제막 무산돼\"",
@@ -590,6 +585,13 @@
           "articleCount": 3,
           "articles": [
             {
+              "title": "파키스탄 광산 인질극 24시간 만에 진압...인질 8명·군인 1명 사망",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1qNVhHMnVLUzA5d2JjcUdQWktHZS1pR05ka1RobDRFOTl3SjBBb3VhWlJsOTBhTUxpYnFoc3cyNDdMUndxQkQ1bFBma3kyaURHTFNqSHdiR052SXlWMXc?oc=5",
+              "source": "YTN",
+              "publishedAt": "2026-12-06T13:17:00.000Z",
+              "kind": "news"
+            },
+            {
               "title": "파키스탄 광산 인질극 24시간 만에 종료…외국인 등 9명 사망",
               "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8wb205X293ci1OWDI1c3ZidEJWLWYwVF9temQzR1JnTkd1NXE3SUNDRXRkMjRZcnktcHE1dGJERE5qMUVXbU9ybHZqaERDRmhDZDVjaVpaRGtSZnZtODNuWXUyZ2NmeElQYVpHUEphQQ?oc=5",
               "source": "전남일보|진일보",
@@ -597,17 +599,49 @@
               "kind": "news"
             },
             {
-              "title": "파키스탄 광산 인질극 24시간 만에 진압...인질 8명·군인 1명 사망",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5WX19RcHllQ0lUeFFlZXNpc2I4VTdxT3VGZ1RaU0U3VmpFanBFNGltaWc2czhXbTdtOTlrVmRPRnBIdnEzNmlNbmdfb0Nmd0NxRFk4SGhCdWd2TXotdHc?oc=5",
-              "source": "YTN",
-              "publishedAt": "2026-12-06T05:33:00.000Z",
-              "kind": "news"
-            },
-            {
               "title": "파키스탄, 무장단체 광산 인질극 진압…인질 8명·군인 1명 숨져",
               "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8wSEMzM0FscWNiVnBlYnpFRUVGaDZhY0JZQXNua2o4cl9ZdXNtUnBPWTZzTFFoS2g1UHJRMV90c1dOWmw0QndZd3EzY1IyS0VfbUoxTkNJV0dtUmhQMUdoadIBYEFVX3lxTE8wSEMzM0FscWNiVnBlYnpFRUVGaDZhY0JZQXNua2o4cl9ZdXNtUnBPWTZzTFFoS2g1UHJRMV90c1dOWmw0QndZd3EzY1IyS0VfbUoxTkNJV0dtUmhQMUdoaQ?oc=5",
               "source": "연합뉴스",
               "publishedAt": "2026-12-06T04:47:06.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "이스라엘 아이젠코트, 정부 구성 선언…네타냐후 실각 가시화",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "이스라엘 아이젠코트, '소수 정부' 선언…네타냐후 실각 가시화(종합)",
+              "source": "연합뉴스 한민족센터"
+            }
+          ],
+          "span": "12.07",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "이스라엘 아이젠코트, 정부 구성 선언…네타냐후 실각 가시화",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB0a2hKclQ3UXpFQUV4eGZQUnJNeUZ5ZnFEWjNxV3dkSUktcVZCcUJZU2piTkhBV0RFSHRsM0RhQXVEVEdjSl9MT0p3Wk5fakdndzBwbjMzendkdGRSX0ZCRi1FTGV1WkhVck1JR3J6MNIBc0FVX3lxTE5lN2FpQXJfMnVWMmxOZ0Rmc083aURUYm9PSGVOZ2RmODRGRGQ0cmZyZG9qRjF1ZE1TcmdiUUhnUjBvd0ZVaEdqZE1ab0s1MnB4YmZpdWZuZGs5TGZhX0t5QnRoWXd2YjNFaG9BUkY1RVQ0REE?oc=5",
+              "source": "여성신문",
+              "publishedAt": "2026-12-06T22:06:25.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "이스라엘 아이젠코트, '소수 정부' 선언…네타냐후 실각 가시화(종합)",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1pemJZdTZuT0xlcDJ6TDJRenljOUJIR0I0cnh1cDNJUW4tSzRRM2lkaTMwMGZROGVVMUFWRXdSVmViczBldTBxdWwycVF3N1ZTS05uVng3dW9Hdjg1ei1QNmdabzJKUEEwUzhwS3hodlVLNWls?oc=5",
+              "source": "연합뉴스 한민족센터",
+              "publishedAt": "2026-12-06T19:42:32.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "이스라엘 아이젠코트, 새 정부 구성 선언…네타냐후 실각 가시화",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9VOWRvNHNReWx4eU1BLTZ6SHI3d2ZEdlE5MXBTVlQ0MzV0dXVvb0ZTVU5EdzN3VjlKTElVMmdWc0ptQTZsc3RfTEhUTXJfdHhoU1plZmE0U3k4YVZDX2QxUzliYS1sd1ZNS2V6WXM3b0ZBemlJ?oc=5",
+              "source": "연합뉴스 한민족센터",
+              "publishedAt": "2026-12-06T19:36:16.000Z",
               "kind": "news"
             }
           ]
@@ -645,34 +679,27 @@
           ]
         },
         {
-          "title": "이스라엘 아이젠코트, '소수 정부' 선언…네타냐후 실각 가시화(종합)",
+          "title": "나이지리아, 에볼라 종식 선언…진원지 민주콩고는 계속 확산",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
-          "span": "12.07",
+          "span": "12.08",
           "days": 1,
           "hasPress": false,
           "sourceCount": 1,
-          "articleCount": 2,
+          "articleCount": 1,
           "articles": [
             {
-              "title": "이스라엘 아이젠코트, '소수 정부' 선언…네타냐후 실각 가시화(종합)",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1pemJZdTZuT0xlcDJ6TDJRenljOUJIR0I0cnh1cDNJUW4tSzRRM2lkaTMwMGZROGVVMUFWRXdSVmViczBldTBxdWwycVF3N1ZTS05uVng3dW9Hdjg1ei1QNmdabzJKUEEwUzhwS3hodlVLNWls?oc=5",
-              "source": "연합뉴스 한민족센터",
-              "publishedAt": "2026-12-06T19:42:32.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "이스라엘 아이젠코트, 새 정부 구성 선언…네타냐후 실각 가시화",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9VOWRvNHNReWx4eU1BLTZ6SHI3d2ZEdlE5MXBTVlQ0MzV0dXVvb0ZTVU5EdzN3VjlKTElVMmdWc0ptQTZsc3RfTEhUTXJfdHhoU1plZmE0U3k4YVZDX2QxUzliYS1sd1ZNS2V6WXM3b0ZBemlJ?oc=5",
-              "source": "연합뉴스 한민족센터",
-              "publishedAt": "2026-12-06T19:36:16.000Z",
+              "title": "나이지리아, 에볼라 종식 선언…진원지 민주콩고는 계속 확산",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85UmVTN0tHQUh3ckZydkJRS2pLVGlJcDhScWZkdGZfMEpzZ1psMkdmcllFbGhfMVQwRVRVbUdLdkh2Y3hlYnNfYmU4azhtRXlLaDgxazJQVFZ2UkXSAWBBVV95cUxNN1lmMG1pT1ZNc2JkejFULTB3ZGY1ajhsZHRtcVM4V1hPWWZMaE03ZEZ1ejZOWFBialRzNk9ma0hpQTJjUy1UUlJHY2YycDQtM2pQWFY0OGE1RGgzRWFTT0w?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-07T19:15:37.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "나이지리아 무장공격…“희생자 대부분 기독교인”",
+          "title": "나이지리아, 에볼라 감염자 입국 후 42일 동안 확산 제로…'청정' 선언",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
@@ -683,30 +710,10 @@
           "articleCount": 1,
           "articles": [
             {
-              "title": "나이지리아 무장공격…“희생자 대부분 기독교인”",
-              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Qalg0ajljOWZoSGhITmpibF9MWXFLbW1oNUhyTGhJalRtdk1pU3VTTmpQSldTR01QVk5GWV9mMzl6cHFIaFp3VnYyMEd5M1Fh0gFTQVVfeXFMTWgxVzZsWUxiUHdpbHBURmpGOGs3amJ1LVFWcHJvT2ZpY04wc0lHNW9oaWJqcEtrSng3T09pc2ZjMTNMSUU5NFJBV01LNTFuLW5YSU0?oc=5",
-              "source": "VOA 한국어 홈페이지",
-              "publishedAt": "2026-12-06T19:23:54.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "나이지리아 무장 괴한 습격 최소 72명 사망...종교·자원 갈등 속 민간인 희생 : 국제",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "12.06",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 1,
-          "articles": [
-            {
-              "title": "나이지리아 무장 괴한 습격 최소 72명 사망...종교·자원 갈등 속 민간인 희생 : 국제",
-              "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9lX2NBM19lZk9vSC11ZUM4RHFRSGZfWnBFaEVWM2Jqb2NRSW5mazdZNFA4YVY5UW9yZ0NfZWV2d1NyRjg?oc=5",
-              "source": "veritas.kr",
-              "publishedAt": "2026-12-06T14:54:57.000Z",
+              "title": "나이지리아, 에볼라 감염자 입국 후 42일 동안 확산 제로…'청정' 선언",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9obkNLbkxYVWN3T18tNElQTGNpcDNFYVJNbWdtZ0VuTndIbzFncFNEQUp3dXdVQmk4alNBTFgyOFJtZVN1aXI3WDBYakl6X2Fyc3RQcWVPcEl3bWZ1dWJUetIBeEFVX3lxTE55WUNjNkh1RlZvU2tSbGZnVTlYRnM5QzFTeThuYjQ5TEE0aEpNbVB3NzRlYTFTUlh4SHRLeVZxenZYUWdXd0lXVW5aOEpiRFR5ZFFOdjd2eS1wU2dpQ1ZXcDg0ZUJDajI5SXZxd1RIaGtuU3hfVDRGMg?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-12-07T12:12:14.000Z",
               "kind": "news"
             }
           ]

@@ -11,7 +11,7 @@
     "monthsAvailable": 6,
     "monthsTotal": 6
   },
-  "updatedAt": "2026-12-06T21:13:31.926Z",
+  "updatedAt": "2026-12-07T21:25:07.591Z",
   "trends": {
     "months": [
       "2026-07",
@@ -31,7 +31,7 @@
           5.9,
           7,
           8.3,
-          6.6
+          3.4
         ]
       },
       {
@@ -42,7 +42,7 @@
           0,
           8.1,
           16.7,
-          8.3
+          7.9
         ]
       },
       {
@@ -53,29 +53,18 @@
           0,
           0,
           10.9,
-          11.5
+          16.6
         ]
       },
       {
-        "word": "통과",
-        "values": [
-          6.8,
-          4.8,
-          0,
-          0,
-          4.2,
-          3.8
-        ]
-      },
-      {
-        "word": "김민석",
+        "word": "민주당",
         "values": [
           2.3,
-          2.6,
-          5.2,
+          3.5,
           0,
-          2.6,
-          5.9
+          5.2,
+          3.1,
+          5.5
         ]
       },
       {
@@ -90,14 +79,25 @@
         ]
       },
       {
-        "word": "민주당",
+        "word": "통과",
+        "values": [
+          6.8,
+          4.8,
+          0,
+          0,
+          4.2,
+          2.8
+        ]
+      },
+      {
+        "word": "김민석",
         "values": [
           2.3,
-          3.5,
-          0,
+          2.6,
           5.2,
-          3.1,
-          4.2
+          0,
+          2.6,
+          5.2
         ]
       },
       {
@@ -114,15 +114,11 @@
     ],
     "rising": [
       {
-        "word": "조희대",
-        "change": null
-      },
-      {
         "word": "반대",
         "change": null
       },
       {
-        "word": "정청래",
+        "word": "조희대",
         "change": null
       },
       {
@@ -130,11 +126,15 @@
         "change": null
       },
       {
-        "word": "대법원장",
+        "word": "정청래",
         "change": null
       },
       {
-        "word": "김정",
+        "word": "서울중앙지법",
+        "change": null
+      },
+      {
+        "word": "대법원장",
         "change": null
       }
     ],
@@ -145,7 +145,7 @@
       },
       {
         "word": "대통령",
-        "change": -38
+        "change": -51
       },
       {
         "word": "의혹",
@@ -158,53 +158,59 @@
     ]
   },
   "stats": {
-    "articles": 1248
+    "articles": 1250
   },
   "ai": false,
-  "headline": "최근 6개월 정치: 「전국 법원장들 “부당한 탄핵 등 정치적 시도 단호히 반대”」",
-  "overview": "2026.07부터 2026.12까지 6개월치 정치 기사 1,248건을 월별로 묶어 이었습니다. 기간 후반으로 갈수록 조희대, 반대, 정청래, 부당한 언급은 늘고, 종합특검, 대통령, 의혹 언급은 줄었습니다.",
+  "headline": "최근 6개월 정치: 「서울중앙지법 단독판사들 “재판 독립 흔드는 부당한 탄핵 반대”」",
+  "overview": "2026.07부터 2026.12까지 6개월치 정치 기사 1,250건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「서울중앙지법 단독판사들 “재판 독립 흔드는 부당한 탄핵 반대”」(2개월)입니다. 기간 후반으로 갈수록 반대, 조희대, 부당한, 정청래 언급은 늘고, 종합특검, 대통령, 의혹 언급은 줄었습니다.",
   "keyPoints": [],
   "issues": [
     {
-      "title": "전국 법원장들 “부당한 탄핵 등 정치적 시도 단호히 반대”",
-      "span": "2026.12",
-      "monthCount": 1,
-      "articleCount": 14,
+      "title": "서울중앙지법 단독판사들 “재판 독립 흔드는 부당한 탄핵 반대”",
+      "span": "2026.11~2026.12",
+      "monthCount": 2,
+      "articleCount": 48,
       "summary": "",
       "headlines": [
         {
-          "title": "전국 법원장들 “부당한 탄핵 등 정치적 시도 단호히 반대”",
+          "title": "서울중앙지법 단독판사들 “재판 독립 흔드는 부당한 탄핵 반대”",
           "source": "2026.12"
-        }
-      ],
-      "articles": [
+        },
         {
-          "title": "\"부당한 탄핵 단호히 반대\"‥사법부 반발 확산",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9UYjVNdF9aOEpsSTJjSFQ4MWtnT2Ztdnd5d2FZT3B5SkFyaWRycV9aV2dGSHV0OUJsLW5MTXdvY01MTFNTX0VBZU1lVnZOUVVFVm50VkdZY3BobVp5V19PY2VVS1BXUjRHVUl1azZkRFZsYTVfenBmRmFR0gF6QVVfeXFMUE9Fa3BiaGM1RDVodEVrYjZxZ0FFQnRyekhOV2k1dVZrdjBrbXA2UGgtYUhlRWF1dlNwVFRMb1ptMDBlTUR2bHVndFdjdDkzSGJEamtfN0o1dXN6RmZqdXgyNXhXY0pIS0tHNG5vclNrbjFraDlMaGV4M1E?oc=5",
-          "source": "MBC 뉴스",
-          "publishedAt": "2026-12-04T22:10:06.000Z",
-          "kind": "news"
-        }
-      ],
-      "whyItMatters": ""
-    },
-    {
-      "title": "법관대표회의 “재판 독립 흔드는 부당한 탄핵 시도 반대”",
-      "span": "2026.11",
-      "monthCount": 1,
-      "articleCount": 13,
-      "summary": "",
-      "headlines": [
+          "title": "서울중앙지법 단독판사회의 '대법원장 탄핵 반대' 공동입장",
+          "source": "2026.12"
+        },
+        {
+          "title": "서울중앙지법 단독판사회의…‘조희대 탄핵’ 논의",
+          "source": "2026.12"
+        },
         {
           "title": "법관대표회의 “재판 독립 흔드는 부당한 탄핵 시도 반대”",
           "source": "2026.11"
-        },
-        {
-          "title": "전국법관대표 “사법권 흔드는 부당한 탄핵 반대”",
-          "source": "2026.11"
         }
       ],
       "articles": [
+        {
+          "title": "중앙지법 부장판사회의도 '탄핵 반대' 성명...반발 확산하나",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5PaWZsbVF1dVBJT0k2Tk9telNlU1EwRkRiSTBzNGI1QkFFWG1FSlJEdThRYlFnc1A5TjZ2anRtR2FmSEZvbFpRNHh1ak5sSG9pNHRIbmJWSGJ4bWJiZXc?oc=5",
+          "source": "YTN",
+          "publishedAt": "2026-12-07T11:09:00.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "서울중앙지법 판사들도 대법원장 탄핵 추진 반대 입장 표명",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10dkFZblBoTlBCbkVhZFJIam15VUZtMzFiT1Z6VkVkXzFjcmF5OUk4eFBUdkxOZEdCT2pQRjlHVVJOTk1udzhNMDg0ZjIxRVZ3MUxJdk54TTdBZENhNWZuUHY4cDB3elZFNVHSAWpBVV95cUxNdHZBWW5QaE5QQm5FYWRSSGpteVVGbTMxYk9WelZFZF8xY3JheTlJOHhQVHZMTmRHQk9qUEY5R1VSTk5Nbnc4TTA4NGYyMUVWdzFMSXZOeE03QWRDYTVmblB2OHAwd3pWRTVR?oc=5",
+          "source": "VOA 한국어 홈페이지",
+          "publishedAt": "2026-12-07T17:13:15.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "서울중앙지법 부장판사회의 35분 늦게 시작…'曺탄핵 대응' 논의",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4yRERCellHeVg5RFo2Vk5jQmpsMTBhSGplRm9rQ2R2MU9uTzBJY0NUbGJzdXBYeWhxUlB1d0FuaENUWVMtT3hhYUtldFB0Z0hoV1dwV1M4aGpxUk3SAWBBVV95cUxOLXhNcFNwSDVualBTSTV6Wkg2cGhheFh6aVRQM0V0UDhVZERuZ1lmdFhBelZXaHpoRlZReXpVWmM0VjEwY1VjeFZpX0ZpYWpUaU5tNkJQTENUbTZRNnQ0ME4?oc=5",
+          "source": "연합뉴스",
+          "publishedAt": "2026-12-07T07:54:56.000Z",
+          "kind": "news"
+        },
         {
           "title": "법관회의 \"재판 독립 흔드는 탄핵 시도 반대\"",
           "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1jektJWnlBUDM5MjlZMEJmRVh1Zk5lNTFWUUtlbmxyaEZ0SEF2cFhzUmd4QzkwQTFmTzN1aTdDV1BBemNhWWMzaVpFSzdQMUFEQ0NBN09LOTVZVFZEZUk1ZEdQVm5VOEwxcVBtbmdkQUlUXzJuZlAxLVZ30gF6QVVfeXFMTXRib3F1MndYRHBmdHVTa3R6TVh3YjF0VnU1eVZ4SlJhX1ktZXI4b1pEUTJuWmxYX3g4LW1HVy0xcjZxX2p2UjZMRXo0V255S3EyOGRkRmY1WEJfVjJyUU5YSWZWRkloOGtmVFIxRzFseVFQcGlGVWNxLWc?oc=5",
@@ -226,7 +232,7 @@
       "title": "깃발 든 정청래…\"당대표 1인 중심 정당 안돼\"",
       "span": "2026.12",
       "monthCount": 1,
-      "articleCount": 13,
+      "articleCount": 8,
       "summary": "",
       "headlines": [
         {
@@ -236,79 +242,56 @@
       ],
       "articles": [
         {
-          "title": "“대표 1인 정당 아니다” 정청래, 김민석에 반기",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE03LVBaWXEtUmUwTzRVZ3dRbnVQc3RtaWt1eEpERUdWYWp0bExzTlM0dldSYUJ3dHFxTjZ1eUNqVlQzOGNISTNrTEwyQWJ1aHFiY2ZFRGtn?oc=5",
-          "source": "중앙일보",
-          "publishedAt": "2026-12-06T15:02:00.000Z",
+          "title": "청와대 만찬 D-1 ‘깃발’ 든 정청래 “당대표 1인 정당 돼선 안돼”…김민석 “원칙있게 정리하겠다”",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAyQk1FckttdVZKaG9GNHdFODR4dk51TW1YaFEzTWhVZXFQdjBNOE5nWlhJNDNnT1N6REJkV2NkMVZ6b3BzVGNkNF9YdlRLM1JCaEdoaXFmWG5LVV9XM2xR0gFfQVVfeXFMUDJCTUVyS211Vkpob0Y0d0U4NHh2TnVNbVhoUTNNaFVlcVB2ME04TmdaWEk0M2dPU3pEQmRXY2QxVnpvcHNUY2Q0X1h2VEszUkJoR2hpcWZYbktVX1czbFE?oc=5",
+          "source": "경향신문",
+          "publishedAt": "2026-12-06T08:28:00.000Z",
           "kind": "news"
         }
       ],
       "whyItMatters": ""
     },
     {
-      "title": "정청래 \"위헌·범법정당 만든 게 누군가…당원주권정당으로 쇄신해야\" |",
-      "span": "2026.12",
-      "monthCount": 1,
-      "articleCount": 9,
-      "summary": "",
-      "headlines": [
-        {
-          "title": "정청래 \"위헌·범법정당 만든 게 누군가…당원주권정당으로 쇄신해야\" |",
-          "source": "2026.12"
-        }
-      ],
-      "articles": [
-        {
-          "title": "정청래 \"위헌·범법 정당 만든 것 누구\"…김민석 체제에 반기",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ieURweU5wTWY5dTVWQ0ZjaDdTT1lYRVlwd3N6UEFubnd5LTZld2U3MkFzSnkwSFNwRWIyU2ZHNF9BWkdEUHVYZjZtUGZRT3phN0UzNWlULU05eDlIOFdERFFiVnJYQk0?oc=5",
-          "source": "연합뉴스TV",
-          "publishedAt": "2026-12-06T20:30:00.000Z",
-          "kind": "news"
-        }
-      ],
-      "whyItMatters": ""
-    },
-    {
-      "title": "서울중앙지법 부장판사 회의 소집···‘대법원장 탄핵 반대’ 논의",
+      "title": "정청래 \"위헌·범법정당 만든 게 누군가…당원주권정당으로 쇄신해야\"",
       "span": "2026.12",
       "monthCount": 1,
       "articleCount": 7,
       "summary": "",
       "headlines": [
         {
-          "title": "서울중앙지법 부장판사 회의 소집···‘대법원장 탄핵 반대’ 논의",
+          "title": "정청래 \"위헌·범법정당 만든 게 누군가…당원주권정당으로 쇄신해야\"",
           "source": "2026.12"
         }
       ],
       "articles": [
         {
-          "title": "서울중앙지법 부장·단독판사 내일(7일) 회의…‘대법원장 탄핵 반대’ 논의",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ydUh5SnRmWnZTZGNZYmdxMEM3eEc0RHZ1dDh4anl3eWM5R25aNVc2MW0wenFOdzYwYy1BaUtUcTk4Y0MweUc4SWxtbFdzYWlROERrQjZjNXJoZHM?oc=5",
-          "source": "KBS 뉴스",
-          "publishedAt": "2026-12-06T12:17:00.000Z",
+          "title": "반기 든 정청래 “민주당, 되는 게 없어…위헌·범법 정당 만든 게 누군가”",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4tRHBtVnFzdlBReTFVQ3ZBNTB0TUpGVE1JNnhTLUd3UzhaTWIwQ3BvNXJ2ZDVpYVFoSzQxTUNneEd5dnlCY0VpWFhZU2ZfdGk4VlJ3R054U19fTXhRT0cwUmJWLWlrY0Zrdmh0NFYtcW9Cam1H?oc=5",
+          "source": "한겨레",
+          "publishedAt": "2026-12-06T04:43:00.000Z",
           "kind": "news"
         }
       ],
       "whyItMatters": ""
     },
     {
-      "title": "북한, 태권도 유네스코 인류무형유산 단독 등재...남북공동 무산",
+      "title": "전국 법원장들 “부당한 탄핵 등 정치적 시도 단호히 반대”",
       "span": "2026.12",
       "monthCount": 1,
       "articleCount": 7,
       "summary": "",
       "headlines": [
         {
-          "title": "북한, 태권도 유네스코 인류무형유산 단독 등재...남북공동 무산",
+          "title": "전국 법원장들 “부당한 탄핵 등 정치적 시도 단호히 반대”",
           "source": "2026.12"
         }
       ],
       "articles": [
         {
-          "title": "북한 태권도, 유네스코 인류무형유산 단독 등재",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1jZTd3RlBMV2x2bGpxbHhBRGFqV2NwUVpDRW9HSDRZZ1l3VHIxOEV4TWpzSUdFX0hpUjhNRkVlSXJjdU1xaUk3aDZVYWkzYk14UW5DMjFQVlFKaFZ3RTh6btIBYEFVX3lxTE1jZTd3RlBMV2x2bGpxbHhBRGFqV2NwUVpDRW9HSDRZZ1l3VHIxOEV4TWpzSUdFX0hpUjhNRkVlSXJjdU1xaUk3aDZVYWkzYk14UW5DMjFQVlFKaFZ3RTh6bg?oc=5",
-          "source": "연합뉴스",
-          "publishedAt": "2026-12-03T15:47:49.000Z",
+          "title": "전국 법원장들 “재판 독립 침해하는 부당한 탄핵, 단호히 반대”",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5sMDdkY0pPRzYwNE1JeE5ZaVFVQ1BuQzdRMldrUldPRHNjVWdqaWpYMmNIVi1uSE54WmdPaU5WQnUzSjhiZTNoRXZIcXV2NHVGWEJpakhtV3RWc1dBY0NrNks0d01yeFJzWGI5eW1oWDNmdw?oc=5",
+          "source": "한겨레",
+          "publishedAt": "2026-12-05T07:08:00.000Z",
           "kind": "news"
         }
       ],
@@ -332,6 +315,52 @@
           "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1wTFE1dWxyb0ZSSEgzU1hjckViYTZ0dTFsSFozWlkyM3Y2cl93YmdhNm13R2dpQmc0cXhOZUliX1ROZnZnMjRhZWdaanNfZk91MEV0VjJPY3ZJY0o4Znc?oc=5",
           "source": "YTN",
           "publishedAt": "2026-11-30T19:57:00.000Z",
+          "kind": "news"
+        }
+      ],
+      "whyItMatters": ""
+    },
+    {
+      "title": "북한, 태권도 유네스코 단독 등재 보도…\"평양택견이 뿌리\"",
+      "span": "2026.12",
+      "monthCount": 1,
+      "articleCount": 6,
+      "summary": "",
+      "headlines": [
+        {
+          "title": "북한, 태권도 유네스코 단독 등재 보도…\"평양택견이 뿌리\"",
+          "source": "2026.12"
+        }
+      ],
+      "articles": [
+        {
+          "title": "북한, 태권도 유네스코 등재 보도…정부 \"공동 등재 노력할 것\"",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zeE5GVTdjdEktSGNuODZPQmdXZDF6RTFWS1cyVkoza1QtM1I4WUFFaDNSQ1R0UERlbmQtQ1AyTkpIQWZwY1hXWlNYZkRINTF0dVJ5NldCajVtbUpFMjRZaEdpcElTN3M?oc=5",
+          "source": "연합뉴스TV",
+          "publishedAt": "2026-12-07T04:36:00.000Z",
+          "kind": "news"
+        }
+      ],
+      "whyItMatters": ""
+    },
+    {
+      "title": "국정원 \"김정은 오늘 중국행…단둥 경유해 정상외교후 내달3일 복귀\"",
+      "span": "2026.11",
+      "monthCount": 1,
+      "articleCount": 6,
+      "summary": "",
+      "headlines": [
+        {
+          "title": "국정원 \"김정은 오늘 중국행…단둥 경유해 정상외교후 내달3일 복귀\"",
+          "source": "2026.11"
+        }
+      ],
+      "articles": [
+        {
+          "title": "국정원 \"김정은 어제 중국행…단둥 경유해 정상외교후 3일 복귀\"",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEUWdSalh1Y0JhVC1LU1YxVUpmYlRvaHB2OEFXVXVyaFNMbHFMcUJjU2sxQjRUT2FMQVBuRUN6UGtJRXBseGlUUnMyTWJuVWhlZ3gtdzIybXQ0aGFmNlY5RkpiMTBIWlk?oc=5",
+          "source": "연합뉴스TV",
+          "publishedAt": "2026-11-30T16:09:00.000Z",
           "kind": "news"
         }
       ],
@@ -361,7 +390,7 @@
     },
     {
       "date": "2026.12",
-      "event": "전국 법원장들 “부당한 탄핵 등 정치적 시도 단호히 반대”"
+      "event": "서울중앙지법 단독판사들 “재판 독립 흔드는 부당한 탄핵 반대”"
     }
   ],
   "outlook": ""

@@ -2,14 +2,14 @@
   "region": "southAsia",
   "label": "남·동남아시아",
   "range": {
-    "from": "2026-12-01",
-    "to": "2026-12-07"
+    "from": "2026-12-02",
+    "to": "2026-12-08"
   },
-  "updatedAt": "2026-12-06T21:13:36.388Z",
+  "updatedAt": "2026-12-07T21:25:11.630Z",
   "ai": false,
-  "overview": "최근 1주 남·동남아시아 관련 국내 언론 기사 262건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 정치 분야의 「파키스탄 무장단체, 광산 공격 5명 사망…20여 명 붙잡고 인질극」(기사 10건)입니다.",
+  "overview": "최근 1주 남·동남아시아 관련 국내 언론 기사 267건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 정치 분야의 「파키스탄 무장단체, 광산 공격 5명 사망…20여 명 붙잡고 인질극」(기사 10건)입니다.",
   "stats": {
-    "articles": 262
+    "articles": 267
   },
   "themes": {
     "economy": {
@@ -21,23 +21,19 @@
           "count": 9
         },
         {
-          "word": "인상",
-          "count": 8
-        },
-        {
-          "word": "협력",
-          "count": 8
-        },
-        {
-          "word": "성장",
-          "count": 7
-        },
-        {
-          "word": "기준금리",
+          "word": "한국",
           "count": 6
         },
         {
-          "word": "하락",
+          "word": "협력",
+          "count": 6
+        },
+        {
+          "word": "기준금리",
+          "count": 5
+        },
+        {
+          "word": "인상",
           "count": 5
         },
         {
@@ -45,13 +41,60 @@
           "count": 5
         },
         {
-          "word": "한국",
-          "count": 5
+          "word": "RBI",
+          "count": 4
+        },
+        {
+          "word": "달성",
+          "count": 4
         }
       ],
       "items": [
         {
-          "title": "부산진해경제자유구역청, 인도네시아서 투자유치 보폭 넓히기에 나서",
+          "title": "베트남 하노이에 제주 상품 전용관 오픈",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "제주경제통상진흥원, 베트남 하노이에 ‘제주상품 전용관’ 개소",
+              "source": "뉴스제주"
+            },
+            {
+              "title": "제주 상품 베트남 하노이 시장 공략 ‘주목’",
+              "source": "제주도민일보"
+            }
+          ],
+          "span": "12.07",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "베트남 하노이에 제주 상품 전용관 오픈",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FZ1JwZjV6YWx6TVBGQmo1WEltT1FNdVNOSW5CbEhsaTR5LTI3Q0l1YkpTckNtUW1IaWk5ZEZjWTFaeGw0Sy0tZHlST2JqMlo5ZWdBWC1fY19pYnl2OVR1UkYtdmx1ZmE3U3daaw?oc=5",
+              "source": "제주매일",
+              "publishedAt": "2026-12-07T08:03:22.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "제주경제통상진흥원, 베트남 하노이에 ‘제주상품 전용관’ 개소",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8tYkNGb0xxM1BZczV4elhCeEhCaGhsdDQwWW1VNnNYSkZIdXBqMDBIdHJmRVFhaUlDa3pHaWZoVHpzdG1MbVV5eVpEa1dpbWswODQ5RnBtdGEyMC1SanZ5Vk80Ym1sRERHR1FR?oc=5",
+              "source": "뉴스제주",
+              "publishedAt": "2026-12-07T06:34:33.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "제주 상품 베트남 하노이 시장 공략 ‘주목’",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE45cHlvdFo1UTdaOXVCcWo1SWwwaHV6SnBRb1ZQaF9WeWh4WnJNbkZtbldYVEFjVHM1X2RuNklkd0JzVjNkNURMR0hpQThoX2JMQXBYUUJXWU9yM05BQ1lYM3kyOEstbEVhbTdETS1kbw?oc=5",
+              "source": "제주도민일보",
+              "publishedAt": "2026-12-07T05:28:30.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "부산진해경제자유구역청, 인도네시아서 투자유치 확대 나선다",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
@@ -62,23 +105,19 @@
             {
               "title": "부산진해경제자유구역청, 대형건설사 협력·인도네시아 투자유치 추진",
               "source": "글로벌이코노믹"
-            },
-            {
-              "title": "부산진해경제자유구역청, 인도네시아까지 투자유치 행보 확대",
-              "source": "LG헬로비전"
             }
           ],
-          "span": "12.04~12.06",
+          "span": "12.04~12.07",
           "days": 2,
           "hasPress": false,
-          "sourceCount": 4,
-          "articleCount": 4,
+          "sourceCount": 3,
+          "articleCount": 3,
           "articles": [
             {
-              "title": "부산진해경제자유구역청, 인도네시아서 투자유치 보폭 넓히기에 나서",
-              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDeURfX3k0Q3hXREh5eV95OXRiOGNybHp4WUt4LUNjXzdzUUhBQ19BTFhSRWlpZDNkYmlyaExzb201a1NKS0Q5N0xaNUxpYkR6V29MS29HNmZRTno2MGQ1a0xZT0FhR2ll?oc=5",
-              "source": "뉴스경남",
-              "publishedAt": "2026-12-06T02:24:00.000Z",
+              "title": "부산진해경제자유구역청, 인도네시아서 투자유치 확대 나선다",
+              "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBxYkRDU25VSkpoY1dsS0xxWFR1MnRQS2RnVGJLa2s1ZUZOLXIzMG9iV2FLTXJsQ3U0ZVpIRWVlcjFQbmVVV3A2cFpnTFpTeWRWOXplYWFGdEVYUXlYaURlancyQQ?oc=5",
+              "source": "쿠키뉴스",
+              "publishedAt": "2026-12-06T21:30:47.000Z",
               "kind": "news"
             },
             {
@@ -94,162 +133,133 @@
               "source": "글로벌이코노믹",
               "publishedAt": "2026-12-04T08:04:53.000Z",
               "kind": "news"
-            },
-            {
-              "title": "부산진해경제자유구역청, 인도네시아까지 투자유치 행보 확대",
-              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBDX0FhZHE2aDBtQVdFZjVOcVpkR3BSU2ZBb1VhWUZORUpDWVlaX2Y2UUlNZXdpMXJEb3MtT0NIUmRNMjlVSzEwcEdBeEhVUjBSMW1XTTJzVHJBQ0dTZzdQVHlTSGt1TFZHZ3NJeWZzbWlCUi12YXfSAXZBVV95cUxQQ19BYWRxNmgwbUFXRWY1TnFaZEdwUlNmQW9VYVlGTkVKQ1lZWl9mNlFJTWV3aTFyRG9zLU9DSFJkTTI5VUsxMHBHQXhIVVIwUjFtV00yc1RyQUNHU2c3UFR5U0hrdUxWR2dzSXlmc21pQlItdmF3?oc=5",
-              "source": "LG헬로비전",
-              "publishedAt": "2026-12-04T05:57:25.000Z",
-              "kind": "news"
             }
           ]
         },
         {
-          "title": "필리핀뉴스 필리핀 11월 물가상승률 7.4%…전달보다 둔화",
+          "title": "산업통상부, 한-아세안 자유무역협정 개선 제3차 공식 협상 개최",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "필리핀 11월 소비자물가 상승률 7.4%…예상보다 큰 폭 둔화",
-              "source": "Investing.com 한국어"
+              "title": "한-아세안 자유무역협정 개선 제3차 공식 협상 부산서 개최",
+              "source": "한국미래일보"
             }
           ],
-          "span": "12.04~12.06",
-          "days": 3,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 3,
-          "articles": [
-            {
-              "title": "필리핀뉴스 필리핀 물가상승률 11월 7.4%…전달보다 낮아져",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjOGdQc2VwZEJFZGhNeFYxNmd2bUx4Wl9Pb2ttemFoSVNtdTNJblA4cmFDTVZlamZ3a0NVblhRR1hCeF9BSDY2ODIxWjBOWHpHaVd0UTFsQ3pXdw?oc=5",
-              "source": "뉴스케이",
-              "publishedAt": "2026-12-06T10:03:26.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "필리핀 11월 소비자물가 상승률 7.4%…예상보다 큰 폭 둔화",
-              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE16eWF4U01vZk1tZWNwN1ZDa3JYYlZYR1VoTnRjT0JaWWttLXA2elBYdjlzcWtxX0lVWmhmaXVFMllSUHFraTZiamlmc0pHbDNNdkVsNVlEcHRZLVVjblk5d2dSR0NILUc3S0N6N1RKeUZOTE0?oc=5",
-              "source": "Investing.com 한국어",
-              "publishedAt": "2026-12-04T03:53:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "필리핀뉴스 필리핀 11월 물가상승률 7.4%…전달보다 둔화",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1VNUJLUGNmWXk1U1JKWl8waTRuZjJTcVVndU4wenVvLUdCY2UtcW1zcWdOM3ppV0V2Zm5JX0QtTGkzdE5XZm5FdkdrM2g1dWZjZTFqNThybGNpZw?oc=5",
-              "source": "뉴스케이",
-              "publishedAt": "2026-12-05T00:29:46.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "인도 기준금리 50bp 인상…니프티 상승 끝?",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "인도 중앙은행, 기준금리 50bp 깜짝 인상…인플레 압력",
-              "source": "연합인포맥스"
-            }
-          ],
-          "span": "12.04~12.05",
-          "days": 2,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "인도 기준금리 50bp 인상…니프티 상승 끝?",
-              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAyUDA5djhwZTBlY2hVVzRBTnFxWjl1Wlc2c201V2VmYVVZOVQtTzZ5N1JCa0cwMkVZZWdLdzItc3NFamtpUF9vLWppN19jcHJVS1pHLXgzMXE1Y21RZ0x3ak5GalpWWWlRNlRiOVVPX2tvUQ?oc=5",
-              "source": "BeInCrypto",
-              "publishedAt": "2026-12-04T16:34:19.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "인도 중앙은행, 기준금리 50bp 깜짝 인상…인플레 압력",
-              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GaVFnZXg2Q0dIY3ZSalR3cXNGZ2JqZ3BZS0drWExKR1l0aW5GUzJ0VkVHb1V0Z2tNWkRsbnhqS0ZoWWxCa1FDd2V3LTB6OHlZSFozUmZOQ2luZWc0TXRnOU1HazNBX2FRcDZ2c0JOX0E?oc=5",
-              "source": "연합인포맥스",
-              "publishedAt": "2026-12-04T07:05:11.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "NH투자증권, 인도 초이스 증권 지분투자 기념식 개최",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "NH투자증권, 인도 초이스증권 지분투자 완료",
-              "source": "한국경제"
-            }
-          ],
-          "span": "12.04",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "NH투자증권, 인도 초이스 증권 지분투자 기념식 개최",
-              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1wcFl2bDdjVjdNZld3ZWdpakhDSGptOVZ0MUY1Z2xHVENrSDdYcG9hdUVTcUdKSGJlT2tSVDJrQnVSd1YzdXFhcHVEZlJqX1hoQUU1ckVhclY4M1U2cEJqV3BxM2FoZkVoZTFj?oc=5",
-              "source": "CNB뉴스",
-              "publishedAt": "2026-12-04T08:58:33.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "NH투자증권, 인도 초이스증권 지분투자 완료",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KbFFUYUxPSTkzQzB3MVdib3dEZEJzaEJ2NlNiaVVkNHZFX1c4ZHo1WGpsRjJJY2o0N2YzMUdXU1cyNHpmX2dYVlRQdnRmQkkwaW1Pbnh6OEk3UQ?oc=5",
-              "source": "한국경제",
-              "publishedAt": "2026-12-04T08:40:59.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "베트남은 헝가리 데브레첸에서 비즈니스 관계를 증진하고 경제, 무역 및 투자 협력을 확대하고 있습니다.",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "12.01~12.02",
-          "days": 2,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "베트남은 헝가리 데브레첸에서 비즈니스 관계를 증진하고 경제, 무역 및 투자 협력을 확대하고 있습니다.",
-              "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNHp6QTltMThnUTZFOXdiR01UZGQ4M3hFSF9iU0NPUTA4a2hWZ08tMlN6LUo2ZGt3SUlVZjVDUkVKRS1KaFFzNnNmTE5HLTlBRjJnaWZuRjBVNVd6TlBxc0VDZHFkQldaMVNPejhaLXRaSm5xc3pxOFRJR1VkME9QSUVmVzJhOV91WmdGeldyUTl3YW1mZGU5NVU4SnBzLU15Uy1uZGlEWERqQXFVck41VlJ3UFRSNTBfaE9YSW5wbHJQdGQxMmc?oc=5",
-              "source": "Vietnam.vn",
-              "publishedAt": "2026-12-02T11:48:32.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "베트남과 헝가리 간의 비즈니스 관계를 증진하고 경제 협력을 확대합니다.",
-              "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWVMyUzR6ZXBuZ2xQT0pNNlUxQTNqb1JrVlg5emFiUk5EbzJwbmQ3S2pGTnNTbk9uTDUxb1ZNRm5OSnpWbFNmWGpQMEt2c3FCQlZBdVU3bFZrN2M1eU5NNVNvUGJZWUNHZEF4WGFqZmYzdlNyb2t0a0hCRUJpU1d2TEVDM0J1NUhKYlo0bU90N1JUa2h6V0hSQ1haMzg?oc=5",
-              "source": "Vietnam.vn",
-              "publishedAt": "2026-12-01T08:00:00.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "대출 35% 불린 베트남우리은행, 금리·심사 부실에 7건 시정 뭇매",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
           "span": "12.07",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 1,
+          "sourceCount": 2,
+          "articleCount": 2,
           "articles": [
             {
-              "title": "대출 35% 불린 베트남우리은행, 금리·심사 부실에 7건 시정 뭇매",
-              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zQ3B0ZDBLd1lIbUFUbFVIQ0hGaEFvRkxyQVJEWlNLLWxFX0MzTkxHSXRRMFY1dWNkRWcyQTNqUjg2M0lGNVRPRERxSWl6OTlYaGFGMmxjU1BUTjBJM0ZfNDBiOGZxVGUtbXRr?oc=5",
-              "source": "한국신용신문",
-              "publishedAt": "2026-12-06T20:42:00.000Z",
+              "title": "산업통상부, 한-아세안 자유무역협정 개선 제3차 공식 협상 개최",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9vRGpwYlRGVW5pbjZ1Wk9fSGo1dUZfVjMzVDYzUE1LckR6NnU5TWhPR0FkZWphNFQyeWNPZTNaSktndXpLOS01Z3ZLZnBIRi02UVNJeF9ZUl9MUnVH?oc=5",
+              "source": "누리일보",
+              "publishedAt": "2026-12-07T07:11:37.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "한-아세안 자유무역협정 개선 제3차 공식 협상 부산서 개최",
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE81S0VYUUJXUTd1Nk13T2w2Rm9lZzh4TmRocVdRampBNHdjdHhBZTlSUGV5bWlvclBPLVJHQklpdnE4VFltN3JvUjFqNUtlRUxIM193RzJmRzBsa2Y1NDF4S0NmV3hGSnR2Ry1VWnR3MDJydw?oc=5",
+              "source": "한국미래일보",
+              "publishedAt": "2026-12-07T02:00:12.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "현대차정몽구재단, 인도네시아 장학생 교류 확대",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "현대차 정몽구 재단, 인도네시아 자카르타서 ‘홈커밍데이’ 개최",
+              "source": "헤럴드경제"
+            }
+          ],
+          "span": "12.07",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "현대차정몽구재단, 인도네시아 장학생 교류 확대",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFByUW9wbmJIR25ldk0tUkZ4bWVmd25nMHU0TnNRY1FlZlFDSjRWVE1scVk5U3VEYU82eEdlalVlNlZFUWR1cm14UXZyeV9vanZxUmNTdGxQYUxZYnREMWFuUW1ndGM?oc=5",
+              "source": "매일일보",
+              "publishedAt": "2026-12-07T05:18:01.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "현대차 정몽구 재단, 인도네시아 자카르타서 ‘홈커밍데이’ 개최",
+              "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBfT19SRDRzakVJZGV4d1FOZUtuNUxfZFM4dlg0YlJyd1BPazlQdVFFMjdxQmJHMnlTQU1pSDVrZGZ2UmFxSEp0dUppNmI3SEYtUVBuSzNwdw?oc=5",
+              "source": "헤럴드경제",
+              "publishedAt": "2026-12-06T23:30:33.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "박찬대 시장, 주한인도대사와 경제·문화 교류 확대 방안 논의",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "박찬대 인천시장, 주한 인도대사 접견…경제·문화 교류 확대 논의",
+              "source": "한국NGO신문"
+            }
+          ],
+          "span": "12.07",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "박찬대 시장, 주한인도대사와 경제·문화 교류 확대 방안 논의",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5fdXl5VUZXUUdIV1JibWRLQWhhcFIyeTZ3MWpILW5UWXU5aTNGRUxQdnN5dXZaZTVjT0VuUy11QlZFREZuZWZieHRuM3llLWZZcHpITVp1N3hMVVZOOUtrWEVodWFicklDalNn?oc=5",
+              "source": "미디어인천신문",
+              "publishedAt": "2026-12-07T03:32:50.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "박찬대 인천시장, 주한 인도대사 접견…경제·문화 교류 확대 논의",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE84ajlTanAyUW51dVFjT2VvbFZ0b1IxZGNzQnVvVlYtdTVNWDhKTWZGOVl1RkJ3Y29LY20wTlQ2SEFobVk2Sm8zQm5DYllHdFF2a1ktcVduOV9YaWZTZ0I2MUUyZXVONlhn?oc=5",
+              "source": "한국NGO신문",
+              "publishedAt": "2026-12-07T02:46:22.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "무역보험공사, 케이피항공 베트남 다낭 공장 건설에 900만 달러 지원",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "무역보험공사, 케이피항공 베트남 공장 건설에 900만 달러 지원",
+              "source": "이뉴스투데이"
+            }
+          ],
+          "span": "12.07",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "무역보험공사, 케이피항공 베트남 다낭 공장 건설에 900만 달러 지원",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE94N2p2dW5CVlBWOHdzVXpoZjY3NkdMR3FBM0pXYTJNVmpmR3d0UFViSEtZNWFHX01oY0J3QU5STU5xSXI0QmQ1TnozRTFLcWZjVlVKVENnUDRwTUJ5UE1Oa21MeGbSAWhBVV95cUxNU3lwWFUxamY5cjdXMnc3TVpsdThEQ2xoZkpYMVFLTUFBeGpFbEt6ajhWdXRWTlltT2hubTVxbXBlOFdOdXE4UVhheWdjUWN1WGNYZVZjNlVqb01QS2hSZENKSTZuRkpOSA?oc=5",
+              "source": "경인방송 뉴스",
+              "publishedAt": "2026-12-07T00:16:01.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "무역보험공사, 케이피항공 베트남 공장 건설에 900만 달러 지원",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5xT2xGdWVkY3JTekIxQjdfX3V2ZVpKbVVlbHZUdUFndWVZY1k0dndpWlZBQU16UTR4emN4YU1xZ016cHg2eDJKY0RLekpfYXNiZF9zeG83UGtmTkNFYUJ4Z21zbUk5dGJrQWViaFduTHTSAXRBVV95cUxOQU1rcmVpY3RUaVZ6TU1lWXZYYjZTTWlWSmRmZVhtSldYUl9lUmVFU1pvN3JMSHNKb2RyYjJVb1AxbDZxSURRc3haeEtCZXBZVTItYURkck0wN29UWkEyOXZtTkNha2VLT3A2S1F0dEJUSjl4WQ?oc=5",
+              "source": "이뉴스투데이",
+              "publishedAt": "2026-12-06T23:25:00.000Z",
               "kind": "news"
             }
           ]
@@ -262,77 +272,82 @@
       "keywords": [
         {
           "word": "전시회",
-          "count": 8
+          "count": 9
+        },
+        {
+          "word": "미국",
+          "count": 5
         },
         {
           "word": "국제",
           "count": 5
         },
         {
-          "word": "장비",
-          "count": 4
-        },
-        {
-          "word": "공격",
-          "count": 4
-        },
-        {
-          "word": "파견",
-          "count": 4
-        },
-        {
           "word": "국방",
+          "count": 5
+        },
+        {
+          "word": "협력",
           "count": 4
         },
         {
-          "word": "전투기",
-          "count": 3
+          "word": "방산",
+          "count": 4
         },
         {
-          "word": "이란",
-          "count": 3
+          "word": "전시된",
+          "count": 4
+        },
+        {
+          "word": "장비들",
+          "count": 4
         }
       ],
       "items": [
         {
-          "title": "후티 공격 속 파키스탄, 사우디아라비아에 병력 파견",
+          "title": "2026년 베트남 국제 방위산업 전시회에 전시된 막강한 군사 장비들.",
           "summary": "",
           "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "파키스탄, 사우디아라비아 방어력 강화를 위해 병력 파견",
-              "source": "IDNFinancials"
-            },
-            {
-              "title": "파키스탄, 후티 공격 받는 사우디에 병력 파견",
-              "source": "뉴스핌"
-            }
-          ],
-          "span": "11.30~12.01",
-          "days": 2,
+          "headlines": [],
+          "span": "12.05~12.07",
+          "days": 3,
           "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
+          "sourceCount": 1,
+          "articleCount": 5,
           "articles": [
             {
-              "title": "후티 공격 속 파키스탄, 사우디아라비아에 병력 파견",
-              "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORlNIWUg1d2NFNVp4dFI0TXZLYVhsZW9SZHVERThBc2VVV01QZHJPNkJsQ0lWOHNOS1Z6Rk11YVBKZjJ2eVdyUmdFeFVyNjhMWVpSY2tPMFFnYnZxS0w0ZUFTcVcyaW1jaWhlUGRmUUJETk9JbG4wQ3N1VGdNUWJ4S2pwUENDd3RmNVlWb2hRZy16UWxBaEZjczRMVQ?oc=5",
-              "source": "Mezha.net",
-              "publishedAt": "2026-12-01T13:45:00.000Z",
+              "title": "2026년 베트남 국제 방위산업 전시회에 전시된 최신 무기들을 몇 가지 살펴보겠습니다.",
+              "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWEtsZnIwdlBjdjllcENjMHk4YmkwaE1tU3hRbEMyeF9MVUVMWVdfTmlZeFZNM0pEbzRzRDQ3Vnl3aklDNXdnX0pxdllrckF1SW9DSW85ZW1jN1p2enU1OC0zaGNZZTItcWwxWE8wOFVRNGV4ZmplM2NpY29SUHRDRnZ3c3psWGlIZ05PWnd0d0NkMlNreUlsNHJOcjlaZGdjUU5VSVlneVkzYk42UUE2LTJFR1dCbU1FeWZYTw?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-07T07:21:08.000Z",
               "kind": "news"
             },
             {
-              "title": "파키스탄, 사우디아라비아 방어력 강화를 위해 병력 파견",
-              "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxOOXp0REg1QXpuOC1wVjMxSlI2LVd4cmdhcHZsc3FjNURzTFdGakdRSi11Q3VFNDJfOFprU3d4ek41Y3ZrdGlDWjRmM19OZW5mVXZNQWJSWjY4V3o3TlBYYktDU2k2VjdtWG82Y0tFZFg0OUFxbmhEVkp4UjR0Wjd4b3FTdklyVE4wWFRPUnRqUEFMLU5LYndUbUQ5TFFDNzQxWE5GZnluU1hXYmM2TDcxN05hZHQ2eGs2ZllEejBETTBycWZuV19WY0tpMTNNaDE0c2JoZHVlb0hjZVFZeThQWUxQMjl4TGZKcWozUVRNWjdDVnNzbHZaazVYNk1HRHBOdmhsalZZdTBpcGNieGNwZm9JUmo0TUtiNllWZTlEY2hWUGctWk85cU1WX3FDSXdJdkVLWEIyQTBSRVdDVENvOGdPVHNabjdraW5tQk1aRVpQMlF1VTduM3FFbkYyekU5YUx2ckZDelVkekNZTGh5ZFhRUQ?oc=5",
-              "source": "IDNFinancials",
-              "publishedAt": "2026-11-30T11:20:00.000Z",
+              "title": "2026년 베트남 국제 방위산업 전시회에 전시된 막강한 군사 장비들.",
+              "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOajdpM1ZiYTdPM05maW1JemVFeDI4enBlYTJvWWR1VEtDeURHTnduSGttdTJtNkd0MmNrb2V5YVo4RVlXWXpJWUVqN2MxM1FRRFpmUktWVGt5VXY2MFNWcndiTUJFc2VhNURBMFE3TkRPRHg0WWprOWt6YkpndVBQclpONjZiaklDWEhKZk55ekE2VjVLNUlRT3VWRFNpQmM?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-07T04:28:15.000Z",
               "kind": "news"
             },
             {
-              "title": "파키스탄, 후티 공격 받는 사우디에 병력 파견",
-              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBYOE1sYTJUM2x0X21ZUmF2VWhRRWtpcWZRcjR0QmRWcDZVdEMwcTlZb1kzNmZJb0VFVWtjc0hrb05ndkNiX1pVREJyc2R2ZUJQbHhSMzBDTmxIb1Fx?oc=5",
-              "source": "뉴스핌",
-              "publishedAt": "2026-11-30T06:03:00.000Z",
+              "title": "2026년 베트남 국제 방위산업 전시회가 개막 준비를 마쳤습니다.",
+              "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPX2xlS3AtZ0xFZFliRG9WdGRiM2c1NWdBNTZzdktLd0o2QXpYd0RCRUdVRzVJbkFBOExrdGI4b1NicG9iS0h1N1U1OHZpNU9iQWd4cmVOcUcxX3FfU3M5U3lqSE9ob0p5NWdjZHlSbEhIUU82eG12MHRkajFmZzFjZWthdFA4bEd2NXRYOXdaSmVOS21EMXZHRQ?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-06T05:07:40.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "2026년 국제방위산업전시회 리허설에 전시된 최신 군사 장비들.",
+              "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMHVQRUF4aWE5d0ZaaUVEZTNyWkVxRlZreWZsdS1FdlZNb0hITjRTRU1uNm9sMGdHMFFWNUU2R3JSRFVueXN0OHBhQU9heks1ZTRkUnZ1cHZTMjF1XzJtYk1VcUE5RURKeHc5Q2ZMVkliY3ZVaVZtNi0zT2VXM01SRU1wblV0cUdvZnpFQzZ1SVYwbmZFVUlMYW9Jdw?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-05T14:17:12.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "2026년 방산전시회에서 막강한 군사 장비들이 공개될 예정이다.",
+              "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSDM1VXRfMHdKV3JiT3ktam9jVFhCMHNDWmZfSWVqTkhhTEFRUThuUjJFTngxcmROOExxOHNlUDQxc1lhd1BqZmZxYW5UWDRiYzNNUFl4dHJCYkczN0F4VW9sUzdMSS1idWlhWEV5WjlCam04MGFaUno4WjByeTJkeGVPTmJCcXJXMzR6dw?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-05T11:08:29.000Z",
               "kind": "news"
             }
           ]
@@ -370,40 +385,6 @@
           ]
         },
         {
-          "title": "2026년 베트남 국제 방위산업 전시회에는 어떤 무기와 장비가 전시될 예정인가요?",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "11.30~12.06",
-          "days": 3,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 3,
-          "articles": [
-            {
-              "title": "2026년 베트남 국제 방위산업 전시회가 개막 준비를 마쳤습니다.",
-              "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPX2xlS3AtZ0xFZFliRG9WdGRiM2c1NWdBNTZzdktLd0o2QXpYd0RCRUdVRzVJbkFBOExrdGI4b1NicG9iS0h1N1U1OHZpNU9iQWd4cmVOcUcxX3FfU3M5U3lqSE9ob0p5NWdjZHlSbEhIUU82eG12MHRkajFmZzFjZWthdFA4bEd2NXRYOXdaSmVOS21EMXZHRQ?oc=5",
-              "source": "Vietnam.vn",
-              "publishedAt": "2026-12-06T05:07:40.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "2026년 베트남 국제 방위산업 전시회에는 어떤 무기와 장비가 전시될 예정인가요?",
-              "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOLWdVd3l0MGVxNTdmODF5cnNTRFAtVnlxSFhYQUJ5czM2dWtHUG9pM3B0bHJVclg5R0c2Q1pwUEZSSjFjMmNXTjJtTlh5TVRqWVRmRGwxYXJoVmI0clR6cW9vVlhNQ3NtazdOMWUwdmItb21fSHdWUkFzSUJ3Wkc4eHFrTTBjX2ZBeDBwY3VhaUxCWHA3WExlQ0p1aEVFMFlUX1FzUg?oc=5",
-              "source": "Vietnam.vn",
-              "publishedAt": "2026-12-03T11:11:46.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "베트남 국제 방위산업 전시회에서 무기와 장비가 전시될 예정입니다.",
-              "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYW1na0ttY0w2TE0zMlRrOFo3WTBGamloeTRRX21pVHFIcnpQTjVONlBsTTEyaTZfNlRNTXZuWC1oX3ZKUGNhVTBzSGxDb21TeTM0SVh0NmNjUnR6N0FrMjNEXzRSbDZsbHh0d1JoN0FxdGgzUEpjUDg2SHlPNWtQOWFHVHJVakJXMWZqeGpkOWk4WGVMYUtwSkpCdw?oc=5",
-              "source": "Vietnam.vn",
-              "publishedAt": "2026-11-30T04:36:37.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
           "title": "인도, 필리핀에 9조 원대 전투기·미사일 제안…한국산 FA-50·KF-21과 맞붙는다",
           "summary": "",
           "whyItMatters": "",
@@ -431,7 +412,34 @@
           ]
         },
         {
-          "title": "전쟁이 만든 ‘정유 골드러시’⋯美ㆍ인도 웃고 유럽 울고 [글로벌 경유 공급망의 균열]",
+          "title": "베트남은 다른 국가들과의 국방 협력을 강화하고 있다.",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "12.02~12.03",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "베트남은 다른 국가들과의 국방 협력을 강화하고 있다.",
+              "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObXZ2SnN4VWJZWlJDclJTc3hpMXFLOW1BdW53b0Q5cUxPMW9jc0ZfcjhVSWJDb21nVzFJc2VjNjVsbU04LXUzbG1RY3lGelhjZXRvNHd1UlE3bTd5dWkyelZEc2htajNCSk5lSDRVSUJKQnlZNXNDbS1MTkxOSUxwV1ZfZw?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-03T02:49:40.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "베트남은 역내 파트너 국가들과의 국방 협력을 확대하고 있다.",
+              "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNEJLVUZOZXk4NDVtZ1lVZjdGZDA3eFJ6QnRPakUtalRjRTlXU2RUM21NZm5IR19xUUtUVXQzSXI5WHRpVk42a2lOQ3d4TnJZODF6dUZtVEFJVzZ0UEptWlJIVW1PSVJpN2ViNTZtVDZvSlVDenBGRFNTempEV1pVWHhGZlBFVGNNT1BkZnl2TDVCTVJsV2c?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-02T12:25:43.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "전쟁 사진 속 전사한 베트남 군인들의 유해를 찾아 나선 한 미국 참전 용사의 여정.",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
@@ -442,30 +450,30 @@
           "articleCount": 1,
           "articles": [
             {
-              "title": "전쟁이 만든 ‘정유 골드러시’⋯美ㆍ인도 웃고 유럽 울고 [글로벌 경유 공급망의 균열]",
-              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Wc1VibnV6N1ZIV25NTjBRRmJfOWJTc0VWUHN5ZDdXLXZHWVd1MUd0cUVqaXQ0VDg1djYyV0RTTlVxUXRQNWNGb1pWNjc2cVpOYXMwVw?oc=5",
-              "source": "이투데이",
-              "publishedAt": "2026-12-06T20:00:00.000Z",
+              "title": "전쟁 사진 속 전사한 베트남 군인들의 유해를 찾아 나선 한 미국 참전 용사의 여정.",
+              "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOF9IdmszNG5ONS0tT0Nyc3JoR08teGY3SFRSYmlHS1E5aWlESlU3WVJNdFlGNWtPNmdnRVZ2d1M5cmJva0hheE5LZlVlM3VpdGo2NVNLbl82YlQ5NnVDZGg0WXhGR3VPRGZFNEhEeGk0ZHRkUFZ6aUZrTFF6dWhUUDZ1bnplSXNEckFPbDVvWmgtbUdpS3BuQzNodWI3Sl9DWDg0UzhiQVNyWWt2WVZpRQ?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-07T10:37:53.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "새로운 시대의 국방 요구에 부응하는 강력하고 포괄적인 베트남 인민군을 건설한다.",
+          "title": "외국인 친구들이 전하는 베트남 이야기",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
-          "span": "12.06",
+          "span": "12.07",
           "days": 1,
           "hasPress": false,
           "sourceCount": 1,
           "articleCount": 1,
           "articles": [
             {
-              "title": "새로운 시대의 국방 요구에 부응하는 강력하고 포괄적인 베트남 인민군을 건설한다.",
-              "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPX256Q21EZUc5NG5WQ0tiWDFCZmxjcVlIRThnMnRXM1FvQ191TF9OazJNUDlSRm01dXQ5TFlIYk9sZ29rUGRfYk1uZmp3anlxTXVVZkxGQ3lSRHRWc2M5SXZ3SG9RdTNkalhTMjJFNVJfTGVzQ19yanUwZ282ZzJjRS1KUDVMcHZHcmNOZlBwYUxmaUwxYlVQQ1drVEJVS3lwdHhrVTRaVEJTQ2tIQVFZcVhIZHlKR1VBUlpKT2FkR3NUa2VVMk5WVXJrckc?oc=5",
-              "source": "Vietnam.vn",
-              "publishedAt": "2026-12-06T12:50:13.000Z",
+              "title": "외국인 친구들이 전하는 베트남 이야기",
+              "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQclR4VmphNkgtbXJSQU1oNnJQSWV4YWgyT1JZczlwRW9ITmUzaUl4V1plb01XZHNUemdTX251MnhVMzhmeE9TWUF1N2dmZFAyWFRVRE9vRGRWNWJBcDNiemxRdmIzVTZQeE9OVU5BWHcyZXNJQjB2eTdRdzNZMkFEbEptcm85RWNpRWlfemN2QVpYZm8?oc=5",
+              "source": "VOV World",
+              "publishedAt": "2026-12-07T09:33:15.000Z",
               "kind": "news"
             }
           ]
@@ -478,7 +486,7 @@
       "keywords": [
         {
           "word": "광산",
-          "count": 22
+          "count": 23
         },
         {
           "word": "인질극",
@@ -489,11 +497,15 @@
           "count": 13
         },
         {
-          "word": "사망",
+          "word": "협력",
           "count": 13
         },
         {
           "word": "외국인",
+          "count": 12
+        },
+        {
+          "word": "사망",
           "count": 12
         },
         {
@@ -502,11 +514,7 @@
         },
         {
           "word": "습격",
-          "count": 7
-        },
-        {
-          "word": "회담",
-          "count": 6
+          "count": 8
         }
       ],
       "items": [
@@ -520,11 +528,11 @@
               "source": "호주 톱뉴스"
             },
             {
-              "title": "파키스탄 광산 인질극 24시간 만에 종료…외국인 등 9명 사망",
-              "source": "전남일보|진일보"
+              "title": "파키스탄 무장단체, 광산 습격해 ‘30명 인질극’",
+              "source": "문화일보"
             },
             {
-              "title": "파키스탄 광산 인질극 24시간 만에 진압...인질 8명·군인 1명 사망",
+              "title": "파키스탄 무장단체, 광산 습격 인질극...외국인 등 8명 살해",
               "source": "YTN"
             }
           ],
@@ -549,99 +557,31 @@
               "kind": "news"
             },
             {
-              "title": "파키스탄 광산 인질극 24시간 만에 종료…외국인 등 9명 사망",
-              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8wb205X293ci1OWDI1c3ZidEJWLWYwVF9temQzR1JnTkd1NXE3SUNDRXRkMjRZcnktcHE1dGJERE5qMUVXbU9ybHZqaERDRmhDZDVjaVpaRGtSZnZtODNuWXUyZ2NmeElQYVpHUEphQQ?oc=5",
-              "source": "전남일보|진일보",
-              "publishedAt": "2026-12-06T05:44:37.000Z",
+              "title": "파키스탄 무장단체, 광산 습격해 ‘30명 인질극’",
+              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBiM01HV0p3Y04welBOcWJCZnVaNjB4S3ExeUl3cS0xME91b3QxcTFjTEpRcW9qYnNRVk5ESzYyUmhUOFMzMDBaanYtczVfelpf?oc=5",
+              "source": "문화일보",
+              "publishedAt": "2026-12-06T01:37:58.000Z",
               "kind": "news"
             },
             {
-              "title": "파키스탄 광산 인질극 24시간 만에 진압...인질 8명·군인 1명 사망",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5WX19RcHllQ0lUeFFlZXNpc2I4VTdxT3VGZ1RaU0U3VmpFanBFNGltaWc2czhXbTdtOTlrVmRPRnBIdnEzNmlNbmdfb0Nmd0NxRFk4SGhCdWd2TXotdHc?oc=5",
+              "title": "파키스탄 무장단체, 광산 습격 인질극...외국인 등 8명 살해",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1QcTdYOE85ODFpTjlmRHpqLXlRLUdwWkZnSVpWLXJ0Nk9taTFUejNuYlNqaVFWVUVEeDhqNEVod1hvcEJlZnFLQXBGVVFZY3QxWEZkVkg1QkhKRkNqMmc?oc=5",
               "source": "YTN",
-              "publishedAt": "2026-12-06T05:33:00.000Z",
+              "publishedAt": "2026-12-06T01:19:00.000Z",
               "kind": "news"
             },
             {
-              "title": "파키스탄 광산 인질극 진압… 외국인 3명 등 8명 사망",
-              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdkhqM3czbHdod0wwejZpZDQ1blNXQncyRDlhMmNGa0FZWWMySzNZc2dpdEVWd0pqdE84dFl2SHVvakZ6S2NMZnJjRU1MMWRFNHFKaEtZY3hSUlpOd2wzTXJqM0R6SFpZd3RxQnYzTXVJYzRQVUdqS292VmotUjdHWHYxUjFKVnJ6UVZ0WkQzQld6Q0g1RmN0T1VqeVkwQdIBsgFBVV95cUxOd01ON0NnektxMzQ0SndtTWd6allJeXdTN29aZU5SaDdfUHlrbFZESW9uOTQwcWE4dzFVcHJnaUNTMGp3cjhzdG5KQ2VnWU9pQmNTV0dDbG9kRzc3UXRvbnh0a0dBZ0JvbGZjOVVZejZyWEdHMk1Dc0tzLXJtTVZDOFRkUVFmOVhuczJuTHMxSUpPSURJSm94ZXZzSm1RbGNlMnF5Z21NaHJtS1lIcFJRZUx3?oc=5",
-              "source": "Chosunbiz",
-              "publishedAt": "2026-12-06T05:25:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "파키스탄, 무장단체 광산 인질극 진압…인질 8명·군인 1명 숨져",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8wSEMzM0FscWNiVnBlYnpFRUVGaDZhY0JZQXNua2o4cl9ZdXNtUnBPWTZzTFFoS2g1UHJRMV90c1dOWmw0QndZd3EzY1IyS0VfbUoxTkNJV0dtUmhQMUdoadIBYEFVX3lxTE8wSEMzM0FscWNiVnBlYnpFRUVGaDZhY0JZQXNua2o4cl9ZdXNtUnBPWTZzTFFoS2g1UHJRMV90c1dOWmw0QndZd3EzY1IyS0VfbUoxTkNJV0dtUmhQMUdoaQ?oc=5",
+              "title": "파키스탄 무장단체, 광산 공격 5명 사망…20여명 붙잡고 인질극(종합)",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ubkozSzR2NlNaR0lqLVJrcDA2VnJiWDFpcTZXeXZ5eUJXdjQ0aFBpZ1hTSlJmU1NmdmZXbUdqd0tHNXZmS0NiaTY2N3dSUmVRancwVVB5QUI4dU3SAWBBVV95cUxNUUJiY25heTlSTncxenIxZEoyT3M0bmxWYmg5MkJ2VzMzMmpFaTRvMnAyU0xCSlZqV2pfNEdIZ242V0ZrYXhpZnJ0eDdOcGw2UnlYQTF0S2xKdndhbWN1cF8?oc=5",
               "source": "연합뉴스",
-              "publishedAt": "2026-12-06T04:47:06.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "파키스탄 무장단체, 광산 습격…외국인 포함 30여명 인질극",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "파키스탄 금·구리 광산 습격에 5명 숨져…외국인 등 20여명 인질",
-              "source": "한국경제"
-            },
-            {
-              "title": "파키스탄 금·구리 광산 무장단체 습격…외국인 포함 30여명 인질",
-              "source": "전남일보|진일보"
-            },
-            {
-              "title": "파키스탄 광산 습격한 무장단체… 외국인 포함 30여명 인질극",
-              "source": "Chosunbiz"
-            }
-          ],
-          "span": "12.05",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 8,
-          "articleCount": 8,
-          "articles": [
-            {
-              "title": "파키스탄 금·구리 광산 습격에 5명 숨져…외국인 등 20여명 인질",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Ramhnd3NJZ3YtSm81TkpQR205NFF2LTI4T0FTbHZlYWlER3J0S0d4QTB2TmJYYlZ0Y0Y2UUpRT3d1NXctbHVOa1UwQ1h5N2l5cTlndnBKdVpMZw?oc=5",
-              "source": "한국경제",
-              "publishedAt": "2026-12-05T11:02:14.000Z",
+              "publishedAt": "2026-12-05T10:22:50.000Z",
               "kind": "news"
             },
             {
-              "title": "파키스탄 금·구리 광산 무장단체 습격…외국인 포함 30여명 인질",
-              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9tdjdBMC1Mc3E4aHBfay1kSFdna0p2MkhFUVAwekJKa3l1YjBEMWJtWVJ3SW9KZ1NPYU43WDNpWlBEUWdDa05VeWJ2RWh2dGhmQWsyY0dySTRfa21tb3NRVlBBZ243NzhUOXhFTEx0VQ?oc=5",
-              "source": "전남일보|진일보",
-              "publishedAt": "2026-12-05T08:37:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "파키스탄 무장단체, 광산 습격…외국인 포함 30여명 인질극",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5sM2pOM3E1anVGQzhVeVRhb003TmNBX3M0Wk5ueC1FZjZLaDVELVVheUdWeW0xaWEtNFFPblFaSk5wUExRQmZvOUo3UzRla0NQd0gwaWdVMGktZ9IBWEFVX3lxTE9UeDY3R0xwLWNxWTZQVEVxMWxyekJzdnBxNkdfcm1mb1ZTTUs5b0dyeUs2ODQwY0JZSzhXNEFfbVhpMEM2ZWxNZWNuWWNEVzlWMG9MYmVLd0I?oc=5",
-              "source": "아주경제",
-              "publishedAt": "2026-12-05T07:56:06.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "파키스탄 광산 습격한 무장단체… 외국인 포함 30여명 인질극",
-              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQ1FvZEhxTlR3LVoySFlLQ0xJd0p5NW01YVBidzlQTGo2UkZibHl2NzF0RG5sVHJVTW5OcE1hV1hMZmNZTjJxRjRXald0YURGbzBMaDRCbzAtc05uQ2JsdGl0Ul80UWNvZmlvZF9tbFdGNDJkenBZbm94X3BCbGZWN29XNGN3MWlVcWFQZTVDcXNsalM1SUNZUGNidExHd9IBsgFBVV95cUxPeVJZZGJTWENENW9WeTBpU3pkSV9LR0xvdmxVakVHZ1pTQ2oxdU9NSGdPUXhVSHAtTUFlN0M2NXkyYmVKX1E2Y29QM0E5ZTNyQWpST0xHOGpnZm1FNFdOX2dJcFhTQ2lLTUF6a18ydXVCRnBJM2pOUjBwTEg1UTBaUmpqVE1OV1l1bFNENmhmUldocHFtUGQzR1g3NmRvaVhYdWxiOVBnV3pkOGxzVDFwRTFR?oc=5",
-              "source": "Chosunbiz",
-              "publishedAt": "2026-12-05T07:39:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "파키스탄서 무장단체 광산 습격…호주인 등 30여명 붙잡고 인질극",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE15Qkd4SlpvcDFwMnJpSmFkLUh1VkFTRXJabHJWbWdHc0Q2WVJCcF84bnVxZWVJRWI5Q1N4LXRjMm1uanYyQ1VUcGNnTU4yWFBfTDh1RVlRR3RGQQ?oc=5",
-              "source": "파이낸셜뉴스",
-              "publishedAt": "2026-12-05T07:35:30.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "파키스탄서 무장단체 인질극…외국인 등 30여명 붙잡혀",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9PeHBWYUh4TUc3VmlUSE1lMDNuTFo2M0lVR3AtYkxteDk5Y2Rac0dMdDhRdWI0UHpKcE1kNDBqeXFyV25qQ3pIZGs5ckFsUkszeDMwcFZsUDNrYlhocWVaQVQzNXpJVmc?oc=5",
-              "source": "연합뉴스TV",
-              "publishedAt": "2026-12-05T07:28:00.000Z",
+              "title": "파키스탄 무장세력 광산 개발 현장 공격…5명 사망·20여명 억류",
+              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBJX2kyNlJuLW85VzFNb25NUnVfRGZhc1A5Wi12YjNmXzJXTlRJUnBfUk5nZWROYW9lSHBUM0hYR2VfTHZ3eWpWS3g2cU1IZWJkN1RFM01nV010UEFzQUY1Rkl3c1VEd2czTUt3SmdYYkV3Q3dVbFRxcNIBeEFVX3lxTFBJX2kyNlJuLW85VzFNb25NUnVfRGZhc1A5Wi12YjNmXzJXTlRJUnBfUk5nZWROYW9lSHBUM0hYR2VfTHZ3eWpWS3g2cU1IZWJkN1RFM01nV010UEFzQUY1Rkl3c1VEd2czTUt3SmdYYkV3Q3dVbFRxcA?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-12-05T08:40:25.000Z",
               "kind": "news"
             }
           ]
@@ -679,9 +619,9 @@
             },
             {
               "title": "파키스탄 총리 “美·이란, 이슬라마바드서 협상 재개하자”",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ERVc5OWlBVHBYRXZQb1V2LU1uMDZUN1hlbi0xaXZlajF2aWhRWlVQV2JiYk9jNEtzV0FWbkl3dHU3X0xTOElmal9KdF9FUk5JRG95WkJlRUhmYmoxYTFlLVZkSWp0dHkzNVd4clR30gFyQVVfeXFMTVFSUjdJRy0xQ3hoLVIxdEpuZXU0LWczbzJEQXdKRmFHcHo4TFVOdEtqdGdEbFlVTFBCN0h6ekFrZHAydFZ4b3d0bl9fNTBlLS1ob2E4WkJ1TzdFRFNSYXVOcFJzZXpoaHZrQXl4cEpxbVZR?oc=5",
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1RUlI3SUctMUN4aC1SMXRKbmV1NC1nM28yREF3SkZhR3B6OExVTnRLanRnRGxZVUxQQjdIenpBa2RwMnRWeG93dG5fXzUwZS0taG9hOFpCdU83RURTUmF1TnBSc2V6aGh2a0F5eHBKcW1WUdIBckFVX3lxTE1RUlI3SUctMUN4aC1SMXRKbmV1NC1nM28yREF3SkZhR3B6OExVTnRLanRnRGxZVUxQQjdIenpBa2RwMnRWeG93dG5fXzUwZS0taG9hOFpCdU83RURTUmF1TnBSc2V6aGh2a0F5eHBKcW1WUQ?oc=5",
               "source": "뉴스아이이에스",
-              "publishedAt": "2026-12-05T22:20:42.000Z",
+              "publishedAt": "2026-12-05T22:22:34.000Z",
               "kind": "news"
             },
             {
@@ -710,6 +650,121 @@
               "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0wLUF6S0NrcEVzRzViQTNVaUFzanBmc1FXeWRWSjBuMi13bndldm9sb1Q0SzVPeGJtejdIdjZqdWJjMHUzLTFRVXRlRmEzcXQxZUNHVEtORzJjU3VkQUNOYjV0dllzV2hvV3c?oc=5",
               "source": "SBS 뉴스",
               "publishedAt": "2026-12-04T16:49:56.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "파키스탄 무장단체, 광산 습격…외국인 포함 30여명 인질극",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "파키스탄 금·구리 광산 습격에 5명 숨져…외국인 등 20여명 인질",
+              "source": "한국경제"
+            },
+            {
+              "title": "파키스탄 금·구리 광산 무장단체 습격…외국인 포함 30여명 인질",
+              "source": "전남일보|진일보"
+            },
+            {
+              "title": "파키스탄 광산 습격한 무장단체… 외국인 포함 30여명 인질극",
+              "source": "Chosunbiz"
+            }
+          ],
+          "span": "12.05",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 5,
+          "articleCount": 5,
+          "articles": [
+            {
+              "title": "파키스탄 금·구리 광산 습격에 5명 숨져…외국인 등 20여명 인질",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Ramhnd3NJZ3YtSm81TkpQR205NFF2LTI4T0FTbHZlYWlER3J0S0d4QTB2TmJYYlZ0Y0Y2UUpRT3d1NXctbHVOa1UwQ1h5N2l5cTlndnBKdVpMZw?oc=5",
+              "source": "한국경제",
+              "publishedAt": "2026-12-05T11:02:14.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "파키스탄 금·구리 광산 무장단체 습격…외국인 포함 30여명 인질",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9tdjdBMC1Mc3E4aHBfay1kSFdna0p2MkhFUVAwekJKa3l1YjBEMWJtWVJ3SW9KZ1NPYU43WDNpWlBEUWdDa05VeWJ2RWh2dGhmQWsyY0dySTRfa21tb3NRVlBBZ243NzhUOXhFTEx0VQ?oc=5",
+              "source": "전남일보|진일보",
+              "publishedAt": "2026-12-05T08:37:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "파키스탄 무장단체, 광산 습격…외국인 포함 30여명 인질극",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5sM2pOM3E1anVGQzhVeVRhb003TmNBX3M0Wk5ueC1FZjZLaDVELVVheUdWeW0xaWEtNFFPblFaSk5wUExRQmZvOUo3UzRla0NQd0gwaWdVMGktZ9IBWEFVX3lxTE9UeDY3R0xwLWNxWTZQVEVxMWxyekJzdnBxNkdfcm1mb1ZTTUs5b0dyeUs2ODQwY0JZSzhXNEFfbVhpMEM2ZWxNZWNuWWNEVzlWMG9MYmVLd0I?oc=5",
+              "source": "아주경제",
+              "publishedAt": "2026-12-05T07:56:06.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "파키스탄 광산 습격한 무장단체… 외국인 포함 30여명 인질극",
+              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQ1FvZEhxTlR3LVoySFlLQ0xJd0p5NW01YVBidzlQTGo2UkZibHl2NzF0RG5sVHJVTW5OcE1hV1hMZmNZTjJxRjRXald0YURGbzBMaDRCbzAtc05uQ2JsdGl0Ul80UWNvZmlvZF9tbFdGNDJkenBZbm94X3BCbGZWN29XNGN3MWlVcWFQZTVDcXNsalM1SUNZUGNidExHd9IBsgFBVV95cUxPeVJZZGJTWENENW9WeTBpU3pkSV9LR0xvdmxVakVHZ1pTQ2oxdU9NSGdPUXhVSHAtTUFlN0M2NXkyYmVKX1E2Y29QM0E5ZTNyQWpST0xHOGpnZm1FNFdOX2dJcFhTQ2lLTUF6a18ydXVCRnBJM2pOUjBwTEg1UTBaUmpqVE1OV1l1bFNENmhmUldocHFtUGQzR1g3NmRvaVhYdWxiOVBnV3pkOGxzVDFwRTFR?oc=5",
+              "source": "Chosunbiz",
+              "publishedAt": "2026-12-05T07:39:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "파키스탄서 무장단체 인질극…외국인 등 30여명 붙잡혀",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9PeHBWYUh4TUc3VmlUSE1lMDNuTFo2M0lVR3AtYkxteDk5Y2Rac0dMdDhRdWI0UHpKcE1kNDBqeXFyV25qQ3pIZGs5ckFsUkszeDMwcFZsUDNrYlhocWVaQVQzNXpJVmc?oc=5",
+              "source": "연합뉴스TV",
+              "publishedAt": "2026-12-05T07:28:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "파키스탄 광산 인질극 24시간 만에 진압...인질 8명·군인 1명 사망",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "파키스탄 광산 인질극 24시간 만에 종료…외국인 등 9명 사망",
+              "source": "전남일보|진일보"
+            },
+            {
+              "title": "파키스탄 광산 인질극 진압… 외국인 3명 등 8명 사망",
+              "source": "Chosunbiz"
+            },
+            {
+              "title": "파키스탄, 무장단체 광산 인질극 진압…인질 8명·군인 1명 숨져",
+              "source": "연합뉴스"
+            }
+          ],
+          "span": "12.06",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 4,
+          "articleCount": 4,
+          "articles": [
+            {
+              "title": "파키스탄 광산 인질극 24시간 만에 진압...인질 8명·군인 1명 사망",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1qNVhHMnVLUzA5d2JjcUdQWktHZS1pR05ka1RobDRFOTl3SjBBb3VhWlJsOTBhTUxpYnFoc3cyNDdMUndxQkQ1bFBma3kyaURHTFNqSHdiR052SXlWMXc?oc=5",
+              "source": "YTN",
+              "publishedAt": "2026-12-06T13:17:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "파키스탄 광산 인질극 24시간 만에 종료…외국인 등 9명 사망",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8wb205X293ci1OWDI1c3ZidEJWLWYwVF9temQzR1JnTkd1NXE3SUNDRXRkMjRZcnktcHE1dGJERE5qMUVXbU9ybHZqaERDRmhDZDVjaVpaRGtSZnZtODNuWXUyZ2NmeElQYVpHUEphQQ?oc=5",
+              "source": "전남일보|진일보",
+              "publishedAt": "2026-12-06T05:44:37.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "파키스탄 광산 인질극 진압… 외국인 3명 등 8명 사망",
+              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdkhqM3czbHdod0wwejZpZDQ1blNXQncyRDlhMmNGa0FZWWMySzNZc2dpdEVWd0pqdE84dFl2SHVvakZ6S2NMZnJjRU1MMWRFNHFKaEtZY3hSUlpOd2wzTXJqM0R6SFpZd3RxQnYzTXVJYzRQVUdqS292VmotUjdHWHYxUjFKVnJ6UVZ0WkQzQld6Q0g1RmN0T1VqeVkwQdIBsgFBVV95cUxOd01ON0NnektxMzQ0SndtTWd6allJeXdTN29aZU5SaDdfUHlrbFZESW9uOTQwcWE4dzFVcHJnaUNTMGp3cjhzdG5KQ2VnWU9pQmNTV0dDbG9kRzc3UXRvbnh0a0dBZ0JvbGZjOVVZejZyWEdHMk1Dc0tzLXJtTVZDOFRkUVFmOVhuczJuTHMxSUpPSURJSm94ZXZzSm1RbGNlMnF5Z21NaHJtS1lIcFJRZUx3?oc=5",
+              "source": "Chosunbiz",
+              "publishedAt": "2026-12-06T05:25:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "파키스탄, 무장단체 광산 인질극 진압…인질 8명·군인 1명 숨져",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8wSEMzM0FscWNiVnBlYnpFRUVGaDZhY0JZQXNua2o4cl9ZdXNtUnBPWTZzTFFoS2g1UHJRMV90c1dOWmw0QndZd3EzY1IyS0VfbUoxTkNJV0dtUmhQMUdoadIBYEFVX3lxTE8wSEMzM0FscWNiVnBlYnpFRUVGaDZhY0JZQXNua2o4cl9ZdXNtUnBPWTZzTFFoS2g1UHJRMV90c1dOWmw0QndZd3EzY1IyS0VfbUoxTkNJV0dtUmhQMUdoaQ?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-06T04:47:06.000Z",
               "kind": "news"
             }
           ]
@@ -758,83 +813,42 @@
           ]
         },
         {
-          "title": "인도네시아 “2000억 달러 희토류 발견”",
+          "title": "베트남과 카자흐스탄 간 의회 협력 증진.",
           "summary": "",
           "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "파르보워 \"인도네시아 11월 2000억 달러 희토류 발견\"",
-              "source": "CNews"
-            },
-            {
-              "title": "인니 대통령 \"지난달 2000억 달러 희토류 발견\"",
-              "source": "글로벌이코노믹"
-            }
-          ],
-          "span": "12.04~12.05",
-          "days": 2,
+          "headlines": [],
+          "span": "12.05~12.07",
+          "days": 3,
           "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
+          "sourceCount": 1,
+          "articleCount": 4,
           "articles": [
             {
-              "title": "파르보워 \"인도네시아 11월 2000억 달러 희토류 발견\"",
-              "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA0dUxsM1BaQjNlMndudGZQQ3VDZ2hhVUQ2cTNHZF9EZzJMb1dONUNSWHlsNVJJQ29SNTFPUGNOMEEtazJ6R3VEOWtEamxxNWgteUFXOTVYbHJlYksxcUUya2Q2TGl6SXEwTmZ6bU5GS3A5VENZZEpz?oc=5",
-              "source": "CNews",
-              "publishedAt": "2026-12-05T01:00:00.000Z",
+              "title": "베트남과 러시아 연방 간 의회 협력 강화.",
+              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNWJRNThaekhiNVhacHNsLWtsWjZHWnVfQ0c4djlfLUw1NWZyUXRoTF83M3J5T0hfRk5kNnNpV292UUVKU1BVTTVTQ2diOHBObU4wOWR1bGk0OHM5SDRPcnhsSUtubFlWNTNIMm5kRnRfakVhZjBHeUJqMUVLWThxYw?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-07T01:42:50.000Z",
               "kind": "news"
             },
             {
-              "title": "인도네시아 “2000억 달러 희토류 발견”",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9KUjRhVlRLdnBNc0VWQTNXdDR6anZOR0tfQzJUQUN0U3MtVi1ULWpLdUx1RFpvdFBlSlJFZ2ZRUnA5OGxaVHpLOVJWUU1lSXFlMmdYMFhGRVN2UEJkang0Mm10Mjg0RXJSMnc?oc=5",
-              "source": "OBC 뉴스",
-              "publishedAt": "2026-12-04T09:28:13.000Z",
+              "title": "베트남과 카자흐스탄 간 의회 협력 증진.",
+              "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBFZEFnRi1oMHh6Z3JWU0pmZ01WLTF2YmlnVnJUNkxYNm5CTkFodDJ2WU9IR25Gc0E3MkI1V080WURWSEMzQ1lpVjFuck44bkdjblFqbE9zMjJ5SGkyaE1EVEJyYW9VaXk2MkZ4UjEwQ3hCMV9ORlpMd21SNlg?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-06T18:33:38.000Z",
               "kind": "news"
             },
             {
-              "title": "인니 대통령 \"지난달 2000억 달러 희토류 발견\"",
-              "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONzZWRElpMDNfWlV1RmJUMnVPVWxDVzdKU29MS1RodnJMZVh4MFhGcV9qWVF2MThFQ3hzeG9iVHZ6WEl3Yms3ZjcydkpnU09keFRCZmszZWQ5N3ItWWxhanpmYk5DTjYzMWlZR28wYUUtUFVuMjJ3Qll3WXFjbk5qR1hLLXE0QURE?oc=5",
-              "source": "글로벌이코노믹",
-              "publishedAt": "2026-12-03T20:54:14.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "캄보디아도 '취업사기로 러시아군 입대' 자국민 조사·구출 착수",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "취업 사기에 속아 러시아군 입대...캄보디아 정부, 자국민 구출 착수",
-              "source": "M이코노미뉴스"
-            }
-          ],
-          "span": "12.01~12.03",
-          "days": 2,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 3,
-          "articles": [
-            {
-              "title": "취업 사기에 속아 러시아군 입대...캄보디아 정부, 자국민 구출 착수",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE03d3RmeVNZR3hKbGpLWlZYczBjdTNCMTMxTVBHREZzNGtqVGRHcjZyY0FvSm5GUG9aZEFHdExOaGRPZ1FtdWMxQzJmek9Ua3ZFM2Q4TjFoR1IyZ1R6NF9fN2lLaWdjUU0?oc=5",
-              "source": "M이코노미뉴스",
-              "publishedAt": "2026-12-03T06:29:25.000Z",
+              "title": "베트남과 카자흐스탄 간 의회 협력을 증진하고 중앙아시아 지역과의 연계를 확대합니다.",
+              "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxON3ZMWFRFcHEwWkVUN0tFcFV5MVZhcnByOXpiVnBSbnB3ZmM5dlFEZEV1aWZ2M00yVHNyZ2JHQ3F6NFNVSWhWOXU5S2twaldLTldsbHY3blpmVm1uandDRWxRb3BKZ3kxVlZYS0xpX0w2Y2VOYW1rbUNHbUN3ajhDSFo2VHIxemxhUFFaNEl0ZW1MNy1xMGdkYi0xbFZLc3poVDBKTkdrNXM2cUVi?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-06T07:41:10.000Z",
               "kind": "news"
             },
             {
-              "title": "캄보디아도 '취업사기로 러시아군 입대' 자국민 조사·구출 착수",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlN1EwMjNpT0pHdU1mek9FM3dMUHJoYktXSVJsNFpKX0RMMnJtRHdEbnBldjUwRXpHR09fRHZpU2VtX2d3Vjg1X2pkeWJWaThRWnAyUFEtN0JoT0gwY0VUbdIBYEFVX3lxTFBlN1EwMjNpT0pHdU1mek9FM3dMUHJoYktXSVJsNFpKX0RMMnJtRHdEbnBldjUwRXpHR09fRHZpU2VtX2d3Vjg1X2pkeWJWaThRWnAyUFEtN0JoT0gwY0VUbQ?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-03T06:20:39.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "\"취업 사기로 러시아군 입대\"…필리핀 정부, 30여 명 구출 작전",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZTEVGa0lwZHhKWHNfcEFKUWxUamJteVJ0TXlPTXRBMWRVM3JfR0c1YXdPeGRRck1YWGt5ZS1GdTByN2V2eTNvZno3TUN5VkZUZzFVZkNlcExpM3fSAWBBVV95cUxOU3J6V1ZZNnlGRTQyR2RBaXdoVUdPb3lES3NERWNEMWFuYVktY0NuYzVxbE1meUNxRlZ4eEcxQWRlb3lEWnh3clhJTjFVQ2ROOEExaER1bnhjTjZxbFJsUGs?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-01T02:31:31.000Z",
+              "title": "베트남과 싱가포르 국회 간의 의회 협력 증진.",
+              "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVTZGeHFGa2I3ejBJU2hERGJTekVLUFc0NVNPYkxWbG5WOFUwYVM1VzFUWGNzc2NuY0xDV2ZmTF9OUW9uWF9COXRXWUJGWXp3OXlad1BaRm82b0c1eG5tMGlBZDQ3eXNzYnA5MWdHZFFpaTZOT0s1cXZ4bnlSRlV0RWlrbERSM21GczdTWndDWjluUkJRNDNWN3FPR3pKYS02MFc0Zg?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-05T05:59:19.000Z",
               "kind": "news"
             }
           ]

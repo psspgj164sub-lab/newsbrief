@@ -11,7 +11,7 @@
     "monthsAvailable": 6,
     "monthsTotal": 6
   },
-  "updatedAt": "2026-12-06T21:13:31.934Z",
+  "updatedAt": "2026-12-07T21:25:07.596Z",
   "trends": {
     "months": [
       "2026-07",
@@ -31,7 +31,7 @@
           12.9,
           6.6,
           9.5,
-          7.5
+          7.2
         ]
       },
       {
@@ -42,18 +42,7 @@
           10.9,
           8.6,
           4,
-          5.1
-        ]
-      },
-      {
-        "word": "급락",
-        "values": [
-          8.1,
-          3.7,
-          0,
-          11.2,
-          6,
-          7.8
+          7.2
         ]
       },
       {
@@ -64,7 +53,18 @@
           5.9,
           7.1,
           4,
-          4.8
+          6.5
+        ]
+      },
+      {
+        "word": "급락",
+        "values": [
+          8.1,
+          3.7,
+          0,
+          11.2,
+          6,
+          4.4
         ]
       },
       {
@@ -86,18 +86,7 @@
           9.9,
           3.6,
           8,
-          3.1
-        ]
-      },
-      {
-        "word": "AI",
-        "values": [
-          3.7,
-          3.4,
-          4.5,
-          8.6,
-          3.5,
-          5.5
+          2.4
         ]
       },
       {
@@ -108,7 +97,18 @@
           6.4,
           7.1,
           4.5,
-          3.8
+          4.1
+        ]
+      },
+      {
+        "word": "마감",
+        "values": [
+          4.4,
+          4.9,
+          4,
+          5.1,
+          3,
+          5.1
         ]
       }
     ],
@@ -122,20 +122,20 @@
         "change": null
       },
       {
-        "word": "증가",
+        "word": "KT",
         "change": null
       },
       {
-        "word": "연준",
-        "change": 284
+        "word": "최저",
+        "change": null
+      },
+      {
+        "word": "돌파",
+        "change": 173
       },
       {
         "word": "최대",
-        "change": 98
-      },
-      {
-        "word": "트럼프",
-        "change": null
+        "change": 86
       }
     ],
     "falling": [
@@ -149,7 +149,7 @@
       },
       {
         "word": "연속",
-        "change": -78
+        "change": -84
       },
       {
         "word": "인상",
@@ -162,7 +162,7 @@
   },
   "ai": false,
   "headline": "최근 6개월 경제: 「코스피, 4%대 급등…매수 사이드카 발동」",
-  "overview": "2026.07부터 2026.12까지 6개월치 경제 기사 1,297건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「코스피, 4%대 급등…매수 사이드카 발동」(4개월), 「한은, 기준금리 연 3%로 인상...2회 연속 인상」(2개월), 「8월 수출 983억달러로 역대 3위…반도체 사상 최대」(2개월)입니다. 기간 후반으로 갈수록 수상, 증안펀드, 증가, 연준 언급은 늘고, 기준금리, 한은, 연속 언급은 줄었습니다.",
+  "overview": "2026.07부터 2026.12까지 6개월치 경제 기사 1,297건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「코스피, 4%대 급등…매수 사이드카 발동」(4개월), 「한은, 기준금리 연 3%로 인상...2회 연속 인상」(2개월), 「8월 수출 983억달러로 역대 3위…반도체 사상 최대」(2개월)입니다. 기간 후반으로 갈수록 수상, 증안펀드, KT, 최저 언급은 늘고, 기준금리, 한은, 연속 언급은 줄었습니다.",
   "keyPoints": [],
   "issues": [
     {
@@ -312,6 +312,40 @@
       "whyItMatters": ""
     },
     {
+      "title": "원/달러 환율 1,314.4원‥장중 2년 2개월 만에 최저",
+      "span": "2026.10~2026.12",
+      "monthCount": 2,
+      "articleCount": 12,
+      "summary": "",
+      "headlines": [
+        {
+          "title": "원/달러 환율 1,314.4원‥장중 2년 2개월 만에 최저",
+          "source": "2026.12"
+        },
+        {
+          "title": "원/달러 환율 1,310원대 근접…명목실효환율 2년만에 최고",
+          "source": "2026.10"
+        }
+      ],
+      "articles": [
+        {
+          "title": "달러 대비 원화 환율 1314.4원… 2년 2개월 만에 최저",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUjg0a0NiRlB5U3JReTZyci1XS0QyZWxtMHhNZDNqZ1VMNXJjamRCQzZqdWlCQU90aHFRRzRveEk4b3hoNnBnQjl3blZ6RWhlcDlOU2dtTkFvd2R2dEc5ZTFJeU1TVTFDd2lZNzd3aEFzQjFMRXdqVGc2S3N5X1lfZ3Q0cThuZ1lXR3pR?oc=5",
+          "source": "조선일보",
+          "publishedAt": "2026-12-07T09:19:02.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "’1,310원대 근접’ 원·달러 환율…명목실효환율 2년 만에 최고",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE93M1h6SUhDYnRsN0dpNFRkQU5hOEI1Zzc2MXVwbnlWQkdpS0dPTTJiQTlBU3pJQXRXWGlqQjFVMk1tM2RJR0NWc2U1S1VtZVJhalBKMUlZSEJoR2pkOUg4eDdkS2JMdHM?oc=5",
+          "source": "연합뉴스TV",
+          "publishedAt": "2026-10-26T07:00:00.000Z",
+          "kind": "news"
+        }
+      ],
+      "whyItMatters": ""
+    },
+    {
       "title": "8월 수출도 900억달러 돌파…1조 고지 보인다",
       "span": "2026.07~2026.09",
       "monthCount": 2,
@@ -346,102 +380,68 @@
       "whyItMatters": ""
     },
     {
-      "title": "현대무벡스, ‘7000만불 수출의 탑’ 수상",
+      "title": "KT&G, 제63회 무역의 날 ‘9억불 수출의 탑’ 수상",
       "span": "2026.12",
       "monthCount": 1,
-      "articleCount": 19,
+      "articleCount": 27,
       "summary": "",
       "headlines": [
         {
-          "title": "현대무벡스, ‘7000만불 수출의 탑’ 수상",
+          "title": "KT&G, 제63회 무역의 날 ‘9억불 수출의 탑’ 수상",
           "source": "2026.12"
         },
         {
-          "title": "삼양식품, 식품업계 최초 ‘10억불 수출의 탑’ 수상",
+          "title": "KT&G, 9억불 수출의 탑 수상…9년 만에 수출 기록 경신",
           "source": "2026.12"
         }
       ],
       "articles": [
         {
-          "title": "현대무벡스, ‘7000만달러 수출의 탑’ 수상…해외 매출 성장세",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1OLUNPTm9qXzlWNzcwRTROMXRBVXhxWUpBaWliODFqQkFzRW5oWEdkZVNFN19FV2dIa01GYVB3LVg0N3BEZkRKQ3BRQXhXNzVlbjFHVGVRaTBxTkNUQm5wMnF4aTZPaUpEOVp2cVRB?oc=5",
-          "source": "이지경제",
-          "publishedAt": "2026-12-04T06:33:10.000Z",
+          "title": "KT＆G, 제63회 무역의 날 '9억불 수출의 탑' 수상",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1raE5VcGVqLTlRVnhiTVJ3MkxfT3p5QWlJX25PQmdvSENtTGdGcXlEeHAzNHQ4eDhhSTJYREZQM1l1ZUxRUThvaldXbXVIWldKbnpTU0diU09CcXc?oc=5",
+          "source": "연합뉴스",
+          "publishedAt": "2026-12-07T07:34:50.000Z",
           "kind": "news"
         },
         {
-          "title": "삼양식품, 식품업계 최초 10억달러 수출의 탑…불닭이 성장 견인",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5wempSTUYyNHFNOElyQWlpeGhGeU9ndUtZTS1xWHJtOE5RMVBsX3lxYnpDdDBuTXY3WmZBcW5qMTFxUDg0VkYwekpJMGNreTZyeWpXeVYtM3czbC1zU1VuZDQ4YWU?oc=5",
-          "source": "위런치",
-          "publishedAt": "2026-12-05T12:34:49.000Z",
+          "title": "KT&G, 수출 9억5315만달러 달성… 9년 만에 수출 기록 경신",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UcHRoVDJaNko3UkVBUkdLbDRjMjdWTkY0ZUpyVXpRSzhOWGZhSHQ2X0NLV1c3UGhNdTM1YUd5SWNaeUpKamNGUHk0aHFiZHRPZ0o1cHlNR2lpZUtNSHJnY2pscUUzYXdPVDVUOFUzNzg?oc=5",
+          "source": "Korea IT Times",
+          "publishedAt": "2026-12-07T05:41:11.000Z",
           "kind": "news"
         }
       ],
       "whyItMatters": ""
     },
     {
-      "title": "코스피·코스닥, 오픈AI 쇼크에 5%대 급락 마감",
+      "title": "삼천당제약, 3천만불 수출의 탑 수상",
       "span": "2026.12",
       "monthCount": 1,
       "articleCount": 11,
       "summary": "",
       "headlines": [
         {
-          "title": "코스피·코스닥, 오픈AI 쇼크에 5%대 급락 마감",
+          "title": "삼천당제약, 3천만불 수출의 탑 수상",
           "source": "2026.12"
         },
         {
-          "title": "‘오픈AI발 충격’에 코스피·코스닥 동시 매도 사이드카",
+          "title": "비마이프렌즈, ‘700만불 수출의 탑’···수출 10배로",
           "source": "2026.12"
         }
       ],
       "articles": [
         {
-          "title": "상승세였는데…오픈AI 쇼크에 코스피 5% 급락",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE90X1QyelFuRzhhZUVlWGRXNEpaMmU4dC1ZaURrRW9aZEZFRkJTWlpXenk5Um9uRVd2LV94VWZSaDdDcGJQbUdCSENvdVA1R2xKY2hUR0NlNG15U1lSbU13ZFRhUTRaVkE?oc=5",
-          "source": "연합뉴스TV",
-          "publishedAt": "2026-12-04T11:55:00.000Z",
+          "title": "삼천당제약, 3천만불 수출의 탑 수상",
+          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBPSHpkNElmb1hMbEsxWDUzdVJXMTk5dThFeEZteENydHZGM0lfdS1faWlHOHVRYzRUZWxHemJBRkpLYzJn?oc=5",
+          "source": "후생신보",
+          "publishedAt": "2026-12-07T06:23:00.000Z",
           "kind": "news"
         },
         {
-          "title": "‘오픈AI 충격’ 韓증시 덮쳤다… 코스피-코스닥 매도 사이드카",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DaDFlc2NERk1DTzNLWERNS3hLVF9xeVZYcGtWbThOcTF4MzZhVGNwYkFZbHg1X2pHTkxJcFVVOHQzQVVFQ2EzVTlPaWUtdmtmQ0RPdkxiWFBaQXF0eThqZ0szdEljWno1Z0NNTUgybEhVWmk2QkHSAWZBVV95cUxOYmZDak5aeEJKXzRQTTVvM2JIa190R2VkSkx1dTBrakMxRmRqSXBPRzFWaFhqRWxBTzlKcXFhWkpKWVdRSk12aGNaQ3VHaHpOQnF4SGd3bFJrTGtLNzc2d01nVWpfV1E?oc=5",
-          "source": "동아일보",
-          "publishedAt": "2026-12-04T16:40:00.000Z",
-          "kind": "news"
-        }
-      ],
-      "whyItMatters": ""
-    },
-    {
-      "title": "코스피, 증안펀드 기대감에 6.2% 급등…'5천피' 탈환(종합)",
-      "span": "2026.11",
-      "monthCount": 1,
-      "articleCount": 9,
-      "summary": "",
-      "headlines": [
-        {
-          "title": "코스피, 증안펀드 기대감에 6.2% 급등…'5천피' 탈환(종합)",
-          "source": "2026.11"
-        },
-        {
-          "title": "코스피, 2%대 상승‥'5천피' 탈환",
-          "source": "2026.11"
-        }
-      ],
-      "articles": [
-        {
-          "title": "코스피 6% 급등 5천 탈환‥증안펀드 기대감",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBVWkJScVBaSjFhVUpjUVN5VVl6TktYcVprbmZ1dDNMNTBRRTM0ZC1CTHhhblNuU254dDVJZnQ0ZHBJMk5fUlNaQjI2UkxhZWhRaThnMGtubE1nV1hDUzdaNk9ucWtOVVRCejNKWllFdDFPMURiSFFvNNIBeEFVX3lxTFA2WmZzczRNaEZMMzV6ZHFaVjFkb3RkazhoaWpvLW1qOFV3aURYbjc4cXJpNFN3YXhvWWs3Z0hGLU8zLVdaZ1h6TWtjVVBLZDlPR1QzQkZFRnBmNjhldElBNWtEOW44ZXVyM3NjOW52UkJXeGVqOC1pWA?oc=5",
-          "source": "MBC 뉴스",
-          "publishedAt": "2026-11-30T15:18:05.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "코스피, 장중 '5천피' 탈환",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CYXUxVGl1MThFaGFIdEx3N1ZPWnlJMy11RzNSMnJPWlM2R0d6TTJOSERGRjExMTVja2ZETjY5MHVDekJ4cnAyaHppcDdfM05HNU9rcHdzd0d2N2VYaWkyd9IBYEFVX3lxTE1CYXUxVGl1MThFaGFIdEx3N1ZPWnlJMy11RzNSMnJPWlM2R0d6TTJOSERGRjExMTVja2ZETjY5MHVDekJ4cnAyaHppcDdfM05HNU9rcHdzd0d2N2VYaWkydw?oc=5",
-          "source": "연합뉴스",
-          "publishedAt": "2026-11-30T00:21:31.000Z",
+          "title": "비마이프렌즈, ‘700만불 수출의 탑’···수출 10배로",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAzUlpLMzZlcm9rMXl0LXZnMzlBTDVGaFBzR0hvZ2V0UFhHdTVXclpxdmFKTE5TdkhDanpOS2xBb0otNHVUNTNmQ053LVUtcWZxUFVMTlV5eDVzUFp5MnNSTnZJb1MtMVFyeXc?oc=5",
+          "source": "서울파이낸스",
+          "publishedAt": "2026-12-07T07:33:06.000Z",
           "kind": "news"
         }
       ],
@@ -471,7 +471,7 @@
     },
     {
       "date": "2026.12",
-      "event": "현대무벡스, ‘7000만불 수출의 탑’ 수상"
+      "event": "KT&G, 제63회 무역의 날 ‘9억불 수출의 탑’ 수상"
     }
   ],
   "outlook": ""
