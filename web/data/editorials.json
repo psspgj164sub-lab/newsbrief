@@ -1,484 +1,52 @@
 {
-  "updatedAt": "2026-12-07T21:25:15.297Z",
-  "date": "2026-12-08",
+  "updatedAt": "2026-12-08T21:18:25.150Z",
+  "date": "2026-12-09",
   "papers": [
     {
       "id": "chosun",
       "label": "조선일보",
-      "count": 6
+      "count": 0
     },
     {
       "id": "donga",
       "label": "동아일보",
-      "count": 6
+      "count": 0
     },
     {
       "id": "joongang",
       "label": "중앙일보",
-      "count": 5
+      "count": 0
     },
     {
       "id": "hani",
       "label": "한겨레",
-      "count": 4
+      "count": 0
     },
     {
       "id": "khan",
       "label": "경향신문",
-      "count": 4
+      "count": 0
     },
     {
       "id": "hankook",
       "label": "한국일보",
-      "count": 6
+      "count": 0
     },
     {
       "id": "imaeil",
       "label": "매일신문",
-      "count": 6
+      "count": 0
     }
   ],
-  "common": [
-    {
-      "label": "한준호 · 후보자",
-      "paperCount": 5,
-      "items": [
-        {
-          "paper": "joongang",
-          "paperLabel": "중앙일보",
-          "title": "끝없는 한준호 후보자 거짓말 의혹…공직자 자격에 의문",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlVGx0TGZvX3J2ZVRJZnp5VWFPMkMyZ3NjVFlneE00VVYxbDMycV8yZXl2cWEwZkpuNXhnbm5zd0hOZ09iUC1iNi14b3RzNWpZcW11VzRR?oc=5",
-          "snippet": "",
-          "publishedAt": "2026-12-06T15:28:00.000Z"
-        },
-        {
-          "paper": "hani",
-          "paperLabel": "한겨레",
-          "title": "한준호, ‘행안부 수장’ 자격 있는지 스스로 성찰하길",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tUEpyNWpMSjIwZXB4aTFKb2MwUkdEcjBRREVCWDljckFyTHVlWGlDVVpzU1VFaHFFUlBOZGhDVWJtd0p1OXppSTlIQTdMY3FGMGo4UnFydmsta0dKMzM5ZkhnZDJIenZYZUE?oc=5",
-          "snippet": "",
-          "publishedAt": "2026-12-07T13:32:00.000Z"
-        },
-        {
-          "paper": "khan",
-          "paperLabel": "경향신문",
-          "title": "학력·인종차별 논란 한준호 후보자, 진솔하게 소명하고 사과하길",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZQXdnM1d5TV96LXV3Q1pmTmdpT2l5ejRFeC16Nm5maHQwT19iTzYxQi1LWWt2TE5zTmdNNlVRQVlhM1hkazJZRzdQTlZQcXpxVVltbmhPdHlJd9IBX0FVX3lxTFBmelFrUDNjT01hVjlKUnFTYVUtQUVqNmtkM2lTRl9UbEVKRVJ1akl1VndmUkdrdDZ0ck9rbTN1MmdrVzZRU25qNW5MRWtTOWI2QmN3SEpKVWl2UWZoNDBZ?oc=5",
-          "snippet": "",
-          "publishedAt": "2026-12-06T09:56:00.000Z"
-        },
-        {
-          "paper": "hankook",
-          "paperLabel": "한국일보",
-          "title": "외신까지 번진 한준호 후보자의 ‘인종 비하’ 논란",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Cc0xhUE1VdXIzaFJDV0J6OWprWHlMTFVfZnVpQWR0Q3dBZHBRSTQ3TEs0RDk3UGJKWVRIQ1hnV1pLYl9nXzhQYW5CWFVFYS1mTlBVak1jdGhBM193ZDI5LTRLTUc2N01iSnV2aTl30gFzQVVfeXFMTkNmSkN0ak80dUJ3YmlQWGpRS3lzWG1fNWs4U045Y2pCRjktLTJGMS1MYmlndHNKZE9HZE9pQXp0RExUbncwMjFoRGNVS0owSm8wcVFwaFpnNmxMUEtKSmdOS3pZVldtcFBsWTF2VlFnQ3Y5cw?oc=5",
-          "snippet": "",
-          "publishedAt": "2026-12-06T15:10:00.000Z"
-        },
-        {
-          "paper": "imaeil",
-          "paperLabel": "매일신문",
-          "title": "어디까지가 진실인지 모를 사람이 행안부 수장 자격 있나",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9aRXRvOUIwa0ZsYTBrc2Z1LXNNZ3NhTjNmdEhMZXdHQ1ZhYUJHMVB5QlcyUVJWZlFkM1RyaDlfQ0Y5U2pXb1hOSkNJb0RhbVl5TGlhelk0UHh5TXE0STh4T3Jn?oc=5",
-          "snippet": "",
-          "publishedAt": "2026-12-07T20:00:00.000Z"
-        },
-        {
-          "paper": "imaeil",
-          "paperLabel": "매일신문",
-          "title": "학력·경력 논란 한준호 장관 후보자, 의문 해소 못 하면 사퇴하라",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5zSG9uNHZnanM5ZnMyUUlCMzVrUVhWeWZnLUEycnZBeF9lTjY4VXFzNFlhd3dHamttSnhtN193X04zQll2Z3p2dVFUOURxYmJPUVdwRldpNHYwaVBCcEljYjFn?oc=5",
-          "snippet": "",
-          "publishedAt": "2026-12-06T20:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "label": "사이버 · 안보",
-      "paperCount": 3,
-      "items": [
-        {
-          "paper": "chosun",
-          "paperLabel": "조선일보",
-          "title": "금융·공공 뚫리더니 생산라인까지 셧다운, ‘사이버 안보’ 새판 짜야",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOT1ZHem9sTGY0SGZaZjNXYm85VWd2MVRRU1RwN18tQzd5d0tOazE4WkZUZVpnc1hLMnVmWG1uRU1IQU96R2s0Y0pQV1psM1dVVDEtZWx4WmFwaGJFUTctMXpLaGkwaXB4YThCclpSNkNJMkdWRmhQWWYxZFZIakpKbVlwcFJjUQ?oc=5",
-          "snippet": "",
-          "publishedAt": "2026-12-07T15:20:00.000Z"
-        },
-        {
-          "paper": "hani",
-          "paperLabel": "한겨레",
-          "title": "공장까지 멈춰 세운 사이버 공격, 국가 차원 대응해야",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ybmtYMGxQdHExem52OExvUzRKLU14UGJ4OW1OOE1yd0RYaV9OLXlDWUJuSEloS2dWSFg2VTRZMjVfMDg1UDJkMngtZ3h0VkNfeFdBSHdPMUxJUkZxMzMyVEdleUhiMjJ1R0E?oc=5",
-          "snippet": "",
-          "publishedAt": "2026-12-07T15:38:00.000Z"
-        },
-        {
-          "paper": "khan",
-          "paperLabel": "경향신문",
-          "title": "기업 생산까지 멈춘 사이버 공격, ‘경제 안보’ 차원 대응 시급하다",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WMXN3NVdiX3RnZkF0Q3FzbF9RNFdCZ1NBYlNZbFZEMXktb0M1OHlIaTMxOUpCQ3UzS0lPSWZpYnBQTUZJM1JVaXNFYzk5Z0tNdHB5ZUpJdUg0QdIBX0FVX3lxTE0wWGh4MDZ3aGJCMndFdUlHMnp4dFg4ajNKeUxRYUV6NUZNeWdfZXFyNVF4OWVncm9WUlhMbXhzNTdZWjZuSkpXVUE3a0t3OVYtcTZ0OFdmWlgyaXVhWUNR?oc=5",
-          "snippet": "",
-          "publishedAt": "2026-12-07T10:03:00.000Z"
-        }
-      ]
-    },
-    {
-      "label": "특수본 · 내란",
-      "paperCount": 2,
-      "items": [
-        {
-          "paper": "chosun",
-          "paperLabel": "조선일보",
-          "title": "내란 특수본 찾아간 이 대통령, 수사 지침 하달인가",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNENtLUI1NXJoNXoxSmZxbGE5NDZiMGJ2WXZCS3BWN3NwY2JUMjFud3lfRVFjYlpOZHZqRjExMkhxTEZaYVprdExDd2JxOFJNVUtJU2F1cjdGZnljZ3ltWEpJUVZpZHRXclpQeHZ3WFc4cW9DR1BxV1NCc2w4TzQ1RWhfR1g1dw?oc=5",
-          "snippet": "",
-          "publishedAt": "2026-12-06T15:11:31.000Z"
-        },
-        {
-          "paper": "imaeil",
-          "paperLabel": "매일신문",
-          "title": "이제는 내란 특수본…추경호 조사, 정치 보복 비판 못 피한다",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBIY1BKZHMwV1FsVUxId2VLWjB0OFlCdWg4eC02WE9vc3poclNKZjhCaGFjYzF2Z1BlaVRVY2FMLXYteldxNG5sMmExYXRPb0pwQ1BTWERMZi1naW5qMndDUWZB?oc=5",
-          "snippet": "",
-          "publishedAt": "2026-12-07T20:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "label": "반대 · 탄핵",
-      "paperCount": 2,
-      "items": [
-        {
-          "paper": "joongang",
-          "paperLabel": "중앙일보",
-          "title": "판사들 잇따른 반대에도 대법원장 탄핵 강행하려는 여당",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBEUFh0c3NKdUJUUm90Z2xFcGVXeTY1SGViVG5vbFFFbkZXZ1JsUDBsMTUtNWJ4RmVRZmhJSmdqTXRQVG9rdVkxN1hoZHVCejNlOXZ5cGpB?oc=5",
-          "snippet": "",
-          "publishedAt": "2026-12-07T15:22:00.000Z"
-        },
-        {
-          "paper": "khan",
-          "paperLabel": "경향신문",
-          "title": "‘탄핵 반대’ 릴레이 나선 법원, 시민은 안중에 없나",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LLXJhNTRLMTAyU2MweDE1N0E0Tk55MV8tUHN2a3BxSzBRX2RmZzBqU3lwc0x3c0JFMnd2TlJ0MktYaHRlUU9zR20yYTVqYWdvam9hanRxN1UwZ9IBX0FVX3lxTE9sMDZYVk1BbTVzRDFWODljbzV2VmlaWFRzTTVpaERrWF8xRlR3dXJzOXdkOFR0bVNXb3M4RnFLTmxSM3RIVGJLYU1DT2doWnVDY2EwbFM1QkN1Nk5NcGtv?oc=5",
-          "snippet": "",
-          "publishedAt": "2026-12-07T11:21:00.000Z"
-        }
-      ]
-    }
-  ],
+  "common": [],
   "byPaper": {
-    "chosun": [
-      {
-        "paper": "chosun",
-        "paperLabel": "조선일보",
-        "title": "금융·공공 뚫리더니 생산라인까지 셧다운, ‘사이버 안보’ 새판 짜야",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOT1ZHem9sTGY0SGZaZjNXYm85VWd2MVRRU1RwN18tQzd5d0tOazE4WkZUZVpnc1hLMnVmWG1uRU1IQU96R2s0Y0pQV1psM1dVVDEtZWx4WmFwaGJFUTctMXpLaGkwaXB4YThCclpSNkNJMkdWRmhQWWYxZFZIakpKbVlwcFJjUQ?oc=5",
-        "snippet": "",
-        "publishedAt": "2026-12-07T15:20:00.000Z"
-      },
-      {
-        "paper": "chosun",
-        "paperLabel": "조선일보",
-        "title": "민주당엔 ‘이런 사람’밖에 없나, 아니면 ‘이런 사람’만 발탁되나",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdTUyR2ZZTjdRVXN5ZjU5MmgtQlQ5VjlhYm40cTB4Q3dfd2NYaXBoaEsxNC1nNWRvdmFPcDRlNmhiM0tZcXZ0WEdvYkhFX29KRUdSMDNzZTBYSE9Kc29GTU9kbzl3V1A4Zm1LbGstQTNRRzV0ZmNqaUZ0eVZIQ1gxM1dHV1RqQQ?oc=5",
-        "snippet": "",
-        "publishedAt": "2026-12-07T15:10:00.000Z"
-      },
-      {
-        "paper": "chosun",
-        "paperLabel": "조선일보",
-        "title": "공소청이 인정한 ‘정원오 칸쿤 의혹’, 경찰은 왜 “허위”라 했던 건가",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMDNjWlhnc2Y2V2VUOUZONTdJaXh2YThPS3VIMEpiX0ZqOE9TZXN2MTdHaWpONVlXVlRuSTMxNFRxTEdtLVZ2TVRtOXI3T0g2Q2c5S1JyelczaU1fbS1EcUhNbktKS25EMnFJNVhkbFBpdGpyaFRJWkpzVzR1TjNCZGdDcTFDdw?oc=5",
-        "snippet": "",
-        "publishedAt": "2026-12-07T15:02:46.000Z"
-      },
-      {
-        "paper": "chosun",
-        "paperLabel": "조선일보",
-        "title": "OECD \"인플레\" 경고하는데 또 추경 짜 현금 뿌리겠다니",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQR2ZvUWlvYkF4N3pwS21wcmJGYXJ3VlBpenRIb2dwejJKNi0yWExqYnFkLVRNVy1USG1BQzNoYzBOclB3d3pEYmF4WllfMnlUZWdUUTZQLVVrcHloRGdWM3otSHlDWTVYT0tYZjUtTXM2czB6dzFaeG9RanVuRl9lQXVKRWtoQQ?oc=5",
-        "snippet": "",
-        "publishedAt": "2026-12-06T15:20:00.000Z"
-      },
-      {
-        "paper": "chosun",
-        "paperLabel": "조선일보",
-        "title": "‘명·청 전쟁’ 재발, 국민 삶과 관계없는 그들만의 싸움",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNUtvTTJObl9ycmdlUGtSdHVRc1BXdFZmWjljZVhPUFhtaWNuUVBVVzVTYUpxRXhlTjBWMDAzTWM5dTlqNWM4R1VTdUNsb0JhODRDM01rSXNEVC1lOEZXS19OY0szZnVrWkRuRnhvN1I3T0NqLXplOHcwTGRYMjNZX1NTalFRUQ?oc=5",
-        "snippet": "",
-        "publishedAt": "2026-12-06T15:14:19.000Z"
-      },
-      {
-        "paper": "chosun",
-        "paperLabel": "조선일보",
-        "title": "내란 특수본 찾아간 이 대통령, 수사 지침 하달인가",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNENtLUI1NXJoNXoxSmZxbGE5NDZiMGJ2WXZCS3BWN3NwY2JUMjFud3lfRVFjYlpOZHZqRjExMkhxTEZaYVprdExDd2JxOFJNVUtJU2F1cjdGZnljZ3ltWEpJUVZpZHRXclpQeHZ3WFc4cW9DR1BxV1NCc2w4TzQ1RWhfR1g1dw?oc=5",
-        "snippet": "",
-        "publishedAt": "2026-12-06T15:11:31.000Z"
-      }
-    ],
-    "donga": [
-      {
-        "paper": "donga",
-        "paperLabel": "동아일보",
-        "title": "LG엔솔 글로벌 15개 공장 동시 셧다운… 해킹 안전지대 없다",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tWFNOTWlQNlRFcURLbXpMZWh3Y0paV3VoOEUwdkF4bUJMMDFrams5RlQxOHFnLUpfSW5JVWlwU3Q1MklKQTJnQ1cwZ0o4cFNDa3ppOGY5V2t5UzVFLU9xVnpKVkR5THY4bnBYTmFPRm9rNmJZSGfSAWZBVV95cUxPX01nUldwX2xmLUtuMzR5R0g4VlZDeWlNcFVwT0MzR3dnZXBhSlpqMktySG12dnU5c3l6a290WWFUZVJwVkpSZ055NHE0aHZULUFzVGxnakp4am1UYUNmT1pOWEZMVmc?oc=5",
-        "snippet": "",
-        "publishedAt": "2026-12-07T14:30:00.000Z"
-      },
-      {
-        "paper": "donga",
-        "paperLabel": "동아일보",
-        "title": "‘주식피해 구제에 공적자금도’… 그게 정청래 쌈짓돈인가",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBrbHN3ZHBzX0stVFNGTXQwMDUxbHdyR19NQmZWalFIeDJtMU5QSGJlRnpXN2txOENlQjk2andIMVhOQ3EyQzVLcEtfQXJCV0hYc21CUUF3cWZEU3Q2b1RGVFNXcnp5YTVGR1N5MTZCZHZUS3dHTlHSAWZBVV95cUxOa2NLbDIxeHF4aUdGM2NYZ3N6WUxicnlqU284S2VZTmQzanZGcHdQX2lOckdpQTd1YXpwRWxaRDRzS2pnams1eUFGVVBOUkJIRkVyM1JqOFFrQ3RvVkNOZGkwekV1dXc?oc=5",
-        "snippet": "",
-        "publishedAt": "2026-12-07T14:27:00.000Z"
-      },
-      {
-        "paper": "donga",
-        "paperLabel": "동아일보",
-        "title": "3년 회의 안 한 90곳, 위원 한 명 없는 34곳… ‘유령’ 정부위원회",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvZVFBRXFtdk9XNDVvLXBhWHJ1ODVYYXFNV3BKUWVTcGtsdWZBUkp0SGVYZ3dNMEc5N0t5b0I0OXBwWWVjUHJyZW5CWnlHdFhTNXRMWVFvUUUtdS0xMklCeGFBeFQ1emw3M0JSLUdmRkdSdS1lTGfSAWZBVV95cUxNN3Y4OHFsNjN6ODVLSWZMZTBHTE15aUFNa1VFNzR1U09FYXlHRlFoMUNqdm5ja1hRRnB0RXpORWl3WnloazcyNHJNcGI4Y0pGQTJ1ckJfenl3MGpqQWhzMUsydnlCeHc?oc=5",
-        "snippet": "",
-        "publishedAt": "2026-12-07T14:24:00.000Z"
-      },
-      {
-        "paper": "donga",
-        "paperLabel": "동아일보",
-        "title": "오픈AI-앤스로픽도 보안 무력화 경고… 국가 생존의 문제",
-        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5NR3lrelMyMk9CallqeW5wTjkwNVhlcjhBeG5lT0k0Wml3SXZ4YkFxT09XVVZ5Qk9Qakl2enp0dElERHd5eVVWT1A5blpFeUJzQV9yZkVzTC0yQTFNNWg3QXVjZERhRVZPWnhZLWVCa214WW1WTG0zQkJCaWE?oc=5",
-        "snippet": "",
-        "publishedAt": "2026-12-06T14:30:00.000Z"
-      },
-      {
-        "paper": "donga",
-        "paperLabel": "동아일보",
-        "title": "‘공룡’ 미래기금, 성장동력 확충 외엔 한눈팔면 안 된다",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE01VEhfMWVNSFpDdVNTMndlM0o1X3RxTkd5T3pXX1BTcnNCNjR5LVloS3VpOGJNalpNTU9KYnpNczA0eExPQTJHOGE0NHVQQkc1aHc0NURkUHB0WGtPMkF1aHhRNE1rUEIyTmVN0gFmQVVfeXFMTl9EWlNPM2duZXZwa0NPSFA1M3lCZE15cU5ob1VVWWxUTXg1cVRIOHR1ajNkT3FLZDNaN3hiem4xajJnSGR0M1dDX0lDODBDZk1fS1JGVGY0b240RUxrT0RpQzNibWhB?oc=5",
-        "snippet": "",
-        "publishedAt": "2026-12-06T14:27:00.000Z"
-      },
-      {
-        "paper": "donga",
-        "paperLabel": "동아일보",
-        "title": "실질임금 줄고 AI발 채용 위축까지… 더 내몰리는 20대",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1sM2diMTM5dXpRQldJS2JfS18xSnFDM3BfR3FtdTlyMTctdzVQbUJtQ0FMOWV6S1ZSM19yd1FRSGFmTDBNTjI4UmNneGdhdXY2QTN0OThmM2RPTnZ5UDNVRW81MkVPQXpSSnlwMWtBQk9KWWljRkHSAWZBVV95cUxNQ0xEUHBOeTUwSy1WMUNfTnkyLTI4YU1OTjlCaGx1bS1JbElEMGJ1MzZERWlXVnFqUGZCNGM4NjZVbFZUWkU5cVhUMnpyN0RFT1V4cTl5b1FIVllQbHVxVU15ZzIxY2c?oc=5",
-        "snippet": "",
-        "publishedAt": "2026-12-06T14:24:00.000Z"
-      }
-    ],
-    "joongang": [
-      {
-        "paper": "joongang",
-        "paperLabel": "중앙일보",
-        "title": "사상 최대 예산 잉크도 안 말랐는데 추경 저울질 하나",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5mN19EZGNydUlBTGhiTjIzT3NzZ0lXc2E3RktMVTlORTBabEFUYzZXaElCdlJVakxkZndJYUw1MzNiemk3cGh6SWo3Nktsb0l0cGZYLWpB?oc=5",
-        "snippet": "",
-        "publishedAt": "2026-12-07T15:26:00.000Z"
-      },
-      {
-        "paper": "joongang",
-        "paperLabel": "중앙일보",
-        "title": "판사들 잇따른 반대에도 대법원장 탄핵 강행하려는 여당",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBEUFh0c3NKdUJUUm90Z2xFcGVXeTY1SGViVG5vbFFFbkZXZ1JsUDBsMTUtNWJ4RmVRZmhJSmdqTXRQVG9rdVkxN1hoZHVCejNlOXZ5cGpB?oc=5",
-        "snippet": "",
-        "publishedAt": "2026-12-07T15:22:00.000Z"
-      },
-      {
-        "paper": "joongang",
-        "paperLabel": "중앙일보",
-        "title": "끝없는 한준호 후보자 거짓말 의혹…공직자 자격에 의문",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlVGx0TGZvX3J2ZVRJZnp5VWFPMkMyZ3NjVFlneE00VVYxbDMycV8yZXl2cWEwZkpuNXhnbm5zd0hOZ09iUC1iNi14b3RzNWpZcW11VzRR?oc=5",
-        "snippet": "",
-        "publishedAt": "2026-12-06T15:28:00.000Z"
-      },
-      {
-        "paper": "joongang",
-        "paperLabel": "중앙일보",
-        "title": "정권 따라 손바닥 뒤집듯 결론 달라지는 감사원",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWUkUwdUZDV18xN1E3NWRXV0R6OUJRa1RBZTl0bURGTXJiMW5JbEZkNkRGRWdiRTVEd0wxemVkZmpEOXJGZDRWSngySjNZU0xET2QyMEtB?oc=5",
-        "snippet": "",
-        "publishedAt": "2026-12-06T15:26:00.000Z"
-      },
-      {
-        "paper": "joongang",
-        "paperLabel": "중앙일보",
-        "title": "선거사범들만 웃게 만든 검사 보완수사권 폐지",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBSNXNFc1FQRnY5aU9WNWRIRXIxQ0Vya0hpbFNLeGFYSUJTRkx6dUVaMFc3V2J6MTVMTDltcU5NeG5vT2E5ei1PMHExeHhrbHRkRERYRkV3?oc=5",
-        "snippet": "",
-        "publishedAt": "2026-12-06T15:24:00.000Z"
-      }
-    ],
-    "hani": [
-      {
-        "paper": "hani",
-        "paperLabel": "한겨레",
-        "title": "공장까지 멈춰 세운 사이버 공격, 국가 차원 대응해야",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ybmtYMGxQdHExem52OExvUzRKLU14UGJ4OW1OOE1yd0RYaV9OLXlDWUJuSEloS2dWSFg2VTRZMjVfMDg1UDJkMngtZ3h0VkNfeFdBSHdPMUxJUkZxMzMyVEdleUhiMjJ1R0E?oc=5",
-        "snippet": "",
-        "publishedAt": "2026-12-07T15:38:00.000Z"
-      },
-      {
-        "paper": "hani",
-        "paperLabel": "한겨레",
-        "title": "한준호, ‘행안부 수장’ 자격 있는지 스스로 성찰하길",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tUEpyNWpMSjIwZXB4aTFKb2MwUkdEcjBRREVCWDljckFyTHVlWGlDVVpzU1VFaHFFUlBOZGhDVWJtd0p1OXppSTlIQTdMY3FGMGo4UnFydmsta0dKMzM5ZkhnZDJIenZYZUE?oc=5",
-        "snippet": "",
-        "publishedAt": "2026-12-07T13:32:00.000Z"
-      },
-      {
-        "paper": "hani",
-        "paperLabel": "한겨레",
-        "title": "자본시장전환위, ‘대주주 1주=일반주주 1주’ 관철을",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2WjdzMlh3ekZaRUV1Z2w3Y1RxTDVlSUljY0JFV1BYM3VGMVlMbmlfbjlrNXJhUERBaDhmdVhoMzBVTUg2WGJHUW9udnlHZkkyaGF3ZGI3NURqZm80S0Z5aVNsdWs0d1BqSHc?oc=5",
-        "snippet": "",
-        "publishedAt": "2026-12-07T09:08:00.000Z"
-      },
-      {
-        "paper": "hani",
-        "paperLabel": "한겨레",
-        "title": "정청래 전 대표가 치켜든 ‘여당 쇄신’ 깃발, 누굴 위한 것인가",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DM3h3R09DemYwVmhlZnZfVzA5eHBWT1hKWnFKRHVGaFJRQ1V3M1hLWE1mUFdlUzlPRkd3dk1qeGxRdnRlQnI2WEhBbFBuWEN6YzVGckxuc21mRGM0TDlsVS12UXI3SGJ0Rmc?oc=5",
-        "snippet": "",
-        "publishedAt": "2026-12-06T10:00:00.000Z"
-      }
-    ],
-    "khan": [
-      {
-        "paper": "khan",
-        "paperLabel": "경향신문",
-        "title": "‘탄핵 반대’ 릴레이 나선 법원, 시민은 안중에 없나",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LLXJhNTRLMTAyU2MweDE1N0E0Tk55MV8tUHN2a3BxSzBRX2RmZzBqU3lwc0x3c0JFMnd2TlJ0MktYaHRlUU9zR20yYTVqYWdvam9hanRxN1UwZ9IBX0FVX3lxTE9sMDZYVk1BbTVzRDFWODljbzV2VmlaWFRzTTVpaERrWF8xRlR3dXJzOXdkOFR0bVNXb3M4RnFLTmxSM3RIVGJLYU1DT2doWnVDY2EwbFM1QkN1Nk5NcGtv?oc=5",
-        "snippet": "",
-        "publishedAt": "2026-12-07T11:21:00.000Z"
-      },
-      {
-        "paper": "khan",
-        "paperLabel": "경향신문",
-        "title": "기업 생산까지 멈춘 사이버 공격, ‘경제 안보’ 차원 대응 시급하다",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WMXN3NVdiX3RnZkF0Q3FzbF9RNFdCZ1NBYlNZbFZEMXktb0M1OHlIaTMxOUpCQ3UzS0lPSWZpYnBQTUZJM1JVaXNFYzk5Z0tNdHB5ZUpJdUg0QdIBX0FVX3lxTE0wWGh4MDZ3aGJCMndFdUlHMnp4dFg4ajNKeUxRYUV6NUZNeWdfZXFyNVF4OWVncm9WUlhMbXhzNTdZWjZuSkpXVUE3a0t3OVYtcTZ0OFdmWlgyaXVhWUNR?oc=5",
-        "snippet": "",
-        "publishedAt": "2026-12-07T10:03:00.000Z"
-      },
-      {
-        "paper": "khan",
-        "paperLabel": "경향신문",
-        "title": "학교 안전 강화 대책, 다시 소 잃고 외양간 고치는 일 없어야",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90S0RIaUprWk9zOEI2OXl1ZlVDT1RVTzNtUkhaX3hCQkhlaTd2Y2UxYVhXNGRMVDh6bzBtNTJEU3ZIeTdtMW8zdUlybHREdElxVHV2RmxfSGxCd9IBX0FVX3lxTFBTMEJiVE5GZUtXVzRGRzRXdVBLYVNPZFh2Y1RJNGZ6Vnk2Y2pLd2hIQ1A1c0pYVVREa1FQV0h4elA4bUUyLW1hWERXUHh1dmZ1bEo5YWp3UnlTd1otTTZJ?oc=5",
-        "snippet": "",
-        "publishedAt": "2026-12-07T09:15:00.000Z"
-      },
-      {
-        "paper": "khan",
-        "paperLabel": "경향신문",
-        "title": "학력·인종차별 논란 한준호 후보자, 진솔하게 소명하고 사과하길",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZQXdnM1d5TV96LXV3Q1pmTmdpT2l5ejRFeC16Nm5maHQwT19iTzYxQi1LWWt2TE5zTmdNNlVRQVlhM1hkazJZRzdQTlZQcXpxVVltbmhPdHlJd9IBX0FVX3lxTFBmelFrUDNjT01hVjlKUnFTYVUtQUVqNmtkM2lTRl9UbEVKRVJ1akl1VndmUkdrdDZ0ck9rbTN1MmdrVzZRU25qNW5MRWtTOWI2QmN3SEpKVWl2UWZoNDBZ?oc=5",
-        "snippet": "",
-        "publishedAt": "2026-12-06T09:56:00.000Z"
-      }
-    ],
-    "hankook": [
-      {
-        "paper": "hankook",
-        "paperLabel": "한국일보",
-        "title": "정청래 분열 정치, 김민석 리더십 부재에 국정은 뒷전",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5UV3ZLa1Y3VUdIWlM4NUNUMXJNZVowSWdsZTBIb1Fna0FjeG0xTXF6N0kwNFlRNjlfd3hnclVhTlZCZm41VW02RFZzUTk4MUZSQV9rNkl4dG9MSXBKUzAtbEM5Zm54SThqeTc3R1R30gFzQVVfeXFMTWhxOW5OdWV1ZGxjc0xLc1R4djkzX3pLTTYxb0NWYkN1QUY5ZndtLUY2aHg3WncyRnB0c0JJSDJjWG00di1SRDZWR0JoRWd6WGV0V3JOS29yYl9YUzByWUwyNi00ekt2TzBRMmRYQWp6eG1Qdw?oc=5",
-        "snippet": "",
-        "publishedAt": "2026-12-07T15:10:00.000Z"
-      },
-      {
-        "paper": "hankook",
-        "paperLabel": "한국일보",
-        "title": "전례 없는 공소청 정보해킹... 조직 혼란·기강해이 탓 아닌가",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9pbUpvZ202QTJGWHc2cmVndFAwUEM5T2dWV0N6dDMyWmctLTFuZGktUXRldDNRVlVlaTJLdTRFcXQ3OUdYSHo3V0Z6YWdQem5saHZ1dEQxaGFwbHEwTldhTWZfZm9pOGs5eVRla3FzZVdfcDTSAXNBVV95cUxPaW1Kb2dtNkEyRlh3NnJlZ3RQMFBDOU9nVldDenQzMlpnLS0xbmRpLVF0ZXQzUVZVZWkyS3U0RXF0NzlHWEh6N1dGemFnUHpubGh2dXREMWhhcGxxME5XYU1mX2ZvaThrOXlUZWtxc2VXX3A0?oc=5",
-        "snippet": "",
-        "publishedAt": "2026-12-07T15:10:00.000Z"
-      },
-      {
-        "paper": "hankook",
-        "paperLabel": "한국일보",
-        "title": "들불처럼 번지는 판사 집단저항, 與 으름장 해결책 아니다",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5NZlFFS0Q1VHFxaVVvQV9rSkoyLWlCQkRPeGw5ZUVYZy1JNUd4Ykl0dXVLZnJYZzU4WXdtaE04VnRSNEpUTmRRbmpaMXBkYUJCVnM4VnF2ekhudmMyaERKcklnZ0gwRkdFcWl0RXpzTDM2VEnSAXNBVV95cUxOTWZRRUtENVRxcWlVb0Ffa0pKMi1pQkJET3hsOWVFWGctSTVHeGJJdHV1S2ZyWGc1OFl3bWhNOFZ0UjRKVE5kUW5qWjFwZGFCQlZzOFZxdnpIbnZjMmhESnJJZ2dIMEZHRXFpdEV6c0wzNlRJ?oc=5",
-        "snippet": "",
-        "publishedAt": "2026-12-07T15:10:00.000Z"
-      },
-      {
-        "paper": "hankook",
-        "paperLabel": "한국일보",
-        "title": "일괄 정년연장, 공기업·대기업만 혜택 보는 것 아닌가",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1aTkRHRzFBRXdUWFBEXzBiUjBTTFdKUFN3ZFlMLVVSSjVWeHRHZ1BucXBCRFdHa3M3bHFKTXN6bkw5UExaaUkxZ2tDZ2ZYNXBNcGRBeVNNVWRFeDJTbTVlV0ZZTHVodVhhTElldWd30gFzQVVfeXFMUHItMUhSMkNtdGtIbW8yVWRueU1QNzVYN19PSUZZUGZlX0JDbUtqU2tiNzFyM0ZLMEd4QmtLMGlvYjlEVUVCdnZISHlNRWUtSGRtemEyRkxIa2w4RUdNM2lKRks0Y2h6NGN3Vk4xZm9HbnZXdw?oc=5",
-        "snippet": "",
-        "publishedAt": "2026-12-06T15:10:00.000Z"
-      },
-      {
-        "paper": "hankook",
-        "paperLabel": "한국일보",
-        "title": "비트코인 덮친 암호 쇼크… 새 ‘자물쇠’ 체계 서둘러야",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1oV0o0MERpT2ZWRGMyM1lyUHFRS19ocFFjeHU5SmRsalNaRWhMNWlLNE9HMVpRVmxtUTZhcU52WmhZQ3kzQjhNel9uSHIwU0lCeTFFTEdNN3l0eXdJS1RKQU9IbTl0RWctS2tVbnhB0gFzQVVfeXFMTVFfVV9jUXJTbW5aNlk2RzFxdGNTaGRKWWpSTGtOQ2FkbEVyaG9EVHNZdDVVYzNXUzZJTDhBRHBVS3l1RGVWWGVLMmtKZVhfX1lLNmVsSHFQd2tqS0MyVnBTQ29WRUxsZTNRSThYZHl4OHkyaw?oc=5",
-        "snippet": "",
-        "publishedAt": "2026-12-06T15:10:00.000Z"
-      },
-      {
-        "paper": "hankook",
-        "paperLabel": "한국일보",
-        "title": "외신까지 번진 한준호 후보자의 ‘인종 비하’ 논란",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Cc0xhUE1VdXIzaFJDV0J6OWprWHlMTFVfZnVpQWR0Q3dBZHBRSTQ3TEs0RDk3UGJKWVRIQ1hnV1pLYl9nXzhQYW5CWFVFYS1mTlBVak1jdGhBM193ZDI5LTRLTUc2N01iSnV2aTl30gFzQVVfeXFMTkNmSkN0ak80dUJ3YmlQWGpRS3lzWG1fNWs4U045Y2pCRjktLTJGMS1MYmlndHNKZE9HZE9pQXp0RExUbncwMjFoRGNVS0owSm8wcVFwaFpnNmxMUEtKSmdOS3pZVldtcFBsWTF2VlFnQ3Y5cw?oc=5",
-        "snippet": "",
-        "publishedAt": "2026-12-06T15:10:00.000Z"
-      }
-    ],
-    "imaeil": [
-      {
-        "paper": "imaeil",
-        "paperLabel": "매일신문",
-        "title": "이제는 내란 특수본…추경호 조사, 정치 보복 비판 못 피한다",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBIY1BKZHMwV1FsVUxId2VLWjB0OFlCdWg4eC02WE9vc3poclNKZjhCaGFjYzF2Z1BlaVRVY2FMLXYteldxNG5sMmExYXRPb0pwQ1BTWERMZi1naW5qMndDUWZB?oc=5",
-        "snippet": "",
-        "publishedAt": "2026-12-07T20:00:00.000Z"
-      },
-      {
-        "paper": "imaeil",
-        "paperLabel": "매일신문",
-        "title": "전공의 수도권 쏠림 악순환, `지방 의료 붕괴` 특단의 대책을",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Wd2tNd2hCcnJibnZTa045WnNxcDhJY002ejRCQl9jQThycVJ1aUxjMlU2aFJUT01VVzN0LWFBdTgwUXAxNFIxZG5Bc3hySU5DZl84eWF4bXVROU12VGsxdnJn?oc=5",
-        "snippet": "",
-        "publishedAt": "2026-12-07T20:00:00.000Z"
-      },
-      {
-        "paper": "imaeil",
-        "paperLabel": "매일신문",
-        "title": "어디까지가 진실인지 모를 사람이 행안부 수장 자격 있나",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9aRXRvOUIwa0ZsYTBrc2Z1LXNNZ3NhTjNmdEhMZXdHQ1ZhYUJHMVB5QlcyUVJWZlFkM1RyaDlfQ0Y5U2pXb1hOSkNJb0RhbVl5TGlhelk0UHh5TXE0STh4T3Jn?oc=5",
-        "snippet": "",
-        "publishedAt": "2026-12-07T20:00:00.000Z"
-      },
-      {
-        "paper": "imaeil",
-        "paperLabel": "매일신문",
-        "title": "한동훈, 보수 통합 주장 전에 의혹부터 말끔히 해소하라",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ycEg1REt5dXVjZ1pvLXZqZkx0LVRKaEN6aVlObG0zRDNKOGlfZnJPUk01YlQ1ZG8weEllbUNpZ1FKdWRiSWRGODY4ZGthV2M0SzlIb1RsU1ZEMXBmMVIxSkZn?oc=5",
-        "snippet": "",
-        "publishedAt": "2026-12-06T20:00:00.000Z"
-      },
-      {
-        "paper": "imaeil",
-        "paperLabel": "매일신문",
-        "title": "동대구~창원~가덕도신공항 고속철, 이름부터 바꿔라",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBic1poY3RHTzRoSkh1R3FLN0d4c1lVQjNiX1hhXzNEVUk1TzkzcjVRamVrUXYyWE9CQi1pNHhORzRFakZmMTdNN05qSXBqc3ZYbVZfSkx3ZFc3TmlWNlRwOWp3?oc=5",
-        "snippet": "",
-        "publishedAt": "2026-12-06T20:00:00.000Z"
-      },
-      {
-        "paper": "imaeil",
-        "paperLabel": "매일신문",
-        "title": "학력·경력 논란 한준호 장관 후보자, 의문 해소 못 하면 사퇴하라",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5zSG9uNHZnanM5ZnMyUUlCMzVrUVhWeWZnLUEycnZBeF9lTjY4VXFzNFlhd3dHamttSnhtN193X04zQll2Z3p2dVFUOURxYmJPUVdwRldpNHYwaVBCcEljYjFn?oc=5",
-        "snippet": "",
-        "publishedAt": "2026-12-06T20:00:00.000Z"
-      }
-    ]
+    "chosun": [],
+    "donga": [],
+    "joongang": [],
+    "hani": [],
+    "khan": [],
+    "hankook": [],
+    "imaeil": []
   },
   "weekly": {
     "from": "2026-12-02",
