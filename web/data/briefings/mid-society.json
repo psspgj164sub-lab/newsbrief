@@ -11,7 +11,7 @@
     "monthsAvailable": 6,
     "monthsTotal": 6
   },
-  "updatedAt": "2026-12-08T21:16:02.560Z",
+  "updatedAt": "2026-12-09T21:30:30.854Z",
   "trends": {
     "months": [
       "2026-07",
@@ -31,7 +31,7 @@
           2.4,
           7.7,
           5.3,
-          2.1
+          3.5
         ]
       },
       {
@@ -42,7 +42,7 @@
           0,
           4.2,
           1.8,
-          3.1
+          4.2
         ]
       },
       {
@@ -53,7 +53,7 @@
           10.6,
           0,
           0,
-          2.8
+          3.5
         ]
       },
       {
@@ -64,7 +64,7 @@
           2.4,
           2.4,
           0,
-          2.1
+          3.5
         ]
       },
       {
@@ -75,18 +75,7 @@
           1.8,
           0,
           3,
-          3.1
-        ]
-      },
-      {
-        "word": "인정",
-        "values": [
-          2.7,
-          0,
-          5.3,
-          0,
-          0,
-          3.1
+          0
         ]
       },
       {
@@ -97,34 +86,33 @@
           0,
           0,
           0,
-          5.9
+          3.9
         ]
       },
       {
-        "word": "없어",
+        "word": "부상",
         "values": [
-          1.6,
-          1.3,
-          1.8,
-          1.8,
+          2.7,
           0,
-          2.8
+          0,
+          3,
+          3,
+          0
+        ]
+      },
+      {
+        "word": "최태원",
+        "values": [
+          8.2,
+          0,
+          0,
+          0,
+          0,
+          0
         ]
       }
     ],
     "rising": [
-      {
-        "word": "통상임금",
-        "change": null
-      },
-      {
-        "word": "개최",
-        "change": null
-      },
-      {
-        "word": "서울",
-        "change": 247
-      },
       {
         "word": "리트",
         "change": null
@@ -134,8 +122,12 @@
         "change": null
       },
       {
-        "word": "겨울철",
-        "change": null
+        "word": "사망",
+        "change": 64
+      },
+      {
+        "word": "서울",
+        "change": 165
       }
     ],
     "falling": [
@@ -148,68 +140,23 @@
         "change": -100
       },
       {
-        "word": "의료기기",
+        "word": "경기",
         "change": -100
       },
       {
-        "word": "경기",
-        "change": -100
+        "word": "필수의료",
+        "change": -67
       }
     ]
   },
   "stats": {
-    "articles": 1129
+    "articles": 1122
   },
   "ai": false,
-  "headline": "최근 6개월 사회: 「서울버스 통상임금 첫 판결…'월 209시간' 인정·1인당 2776만원 추가 지급(종합2보)」",
-  "overview": "2026.07부터 2026.12까지 6개월치 사회 기사 1,129건을 월별로 묶어 이었습니다. 기간 후반으로 갈수록 통상임금, 개최, 서울, 리트 언급은 늘고, 최태원, 노소영, 의료기기 언급은 줄었습니다.",
+  "headline": "최근 6개월 사회: 「법원 \"최태원, 노소영에 재산 분할 9440억 원 지급\"」",
+  "overview": "2026.07부터 2026.12까지 6개월치 사회 기사 1,122건을 월별로 묶어 이었습니다. 기간 후반으로 갈수록 리트, 만점자, 사망, 서울 언급은 늘고, 최태원, 노소영, 경기 언급은 줄었습니다.",
   "keyPoints": [],
   "issues": [
-    {
-      "title": "서울버스 통상임금 첫 판결…'월 209시간' 인정·1인당 2776만원 추가 지급(종합2보)",
-      "span": "2026.12",
-      "monthCount": 1,
-      "articleCount": 19,
-      "summary": "",
-      "headlines": [
-        {
-          "title": "서울버스 통상임금 첫 판결…'월 209시간' 인정·1인당 2776만원 추가 지급(종합2보)",
-          "source": "2026.12"
-        },
-        {
-          "title": "서울 시내버스 통상임금 소송 첫 판결…법원, 월 209시간 기준 인정",
-          "source": "2026.12"
-        },
-        {
-          "title": "법원, 서울버스 기사 1명당 평균 2776만원 추가 지급 판결",
-          "source": "2026.12"
-        }
-      ],
-      "articles": [
-        {
-          "title": "서울버스 통상임금 첫 판결, 기사 일부 승소지만…기준은 사측 '209시간'",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1hemdlekxBWG13bnFWdjZFdVNWSkZBai1rZjFWdkpTMzRPRW40aXdoMDdHRk1fTmwweENBZDVuSUE4OENjNU83SXh2cFE1WW9YRW5KZkdYeE9oYnNO?oc=5",
-          "source": "교통일보",
-          "publishedAt": "2026-12-07T04:56:51.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "서울버스 임금소송 첫 판결…법원, 기준시간 209시간 적용",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5zTEF6eEsyRUw1R2FNakFWVWlib0dqd0I2SG9OZFJYa1hyRnJmSDRnSlEtbHNQWGFSQzFleHFEYzIxaG9hSlRoQWZWdzZnNlhaQW93?oc=5",
-          "source": "شبكة تواصل الإخبارية",
-          "publishedAt": "2026-12-05T06:42:01.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "법원, 서울버스 기사 1명당 평균 2776만원 지급 판결",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwQlJuOThtdkwtVk5qUGFGaURaZjk4TjZoeVFfZVlLaU4tcFhQN0FNcEdGMnN1czNuSk5oQ29sZms3dHRIampLamJseFFqYlhsY25fUVhWbXlYSjJteER4Z2F4Ri1qY3lBYkE?oc=5",
-          "source": "천지일보",
-          "publishedAt": "2026-12-04T01:12:52.000Z",
-          "kind": "news"
-        }
-      ],
-      "whyItMatters": ""
-    },
     {
       "title": "법원 \"최태원, 노소영에 재산 분할 9440억 원 지급\"",
       "span": "2026.07",
@@ -239,6 +186,29 @@
           "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE82dWV5S1Z6OHNjYmRtUzVpaWJXWDNnT2dsNzJldWVHc2xodWZiVzV1QWV5bkV0MW9PcXoxOFlTMTNKRm5SRzRJNmFsQU04eGVlME9GUXhtLXM2amU0Ni1xQkkxcDFIRVk?oc=5",
           "source": "연합뉴스TV",
           "publishedAt": "2026-07-24T07:00:00.000Z",
+          "kind": "news"
+        }
+      ],
+      "whyItMatters": ""
+    },
+    {
+      "title": "법원, 서울버스 기사 1명당 평균 2776만원 추가 지급 판결",
+      "span": "2026.12",
+      "monthCount": 1,
+      "articleCount": 11,
+      "summary": "",
+      "headlines": [
+        {
+          "title": "법원, 서울버스 기사 1명당 평균 2776만원 추가 지급 판결",
+          "source": "2026.12"
+        }
+      ],
+      "articles": [
+        {
+          "title": "서울버스 통상임금 첫 판결, 기사 일부 승소지만…기준은 사측 '209시간'",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1hemdlekxBWG13bnFWdjZFdVNWSkZBai1rZjFWdkpTMzRPRW40aXdoMDdHRk1fTmwweENBZDVuSUE4OENjNU83SXh2cFE1WW9YRW5KZkdYeE9oYnNO?oc=5",
+          "source": "교통일보",
+          "publishedAt": "2026-12-07T04:56:51.000Z",
           "kind": "news"
         }
       ],
@@ -337,23 +307,23 @@
       "whyItMatters": ""
     },
     {
-      "title": "법원, 정유미 검사장 '강등 인사' 2심도 취소 판결",
+      "title": "NHN페이코 606만 명 개인정보 유출…경찰 수사 착수",
       "span": "2026.12",
       "monthCount": 1,
       "articleCount": 3,
       "summary": "",
       "headlines": [
         {
-          "title": "법원, 정유미 검사장 '강등 인사' 2심도 취소 판결",
+          "title": "NHN페이코 606만 명 개인정보 유출…경찰 수사 착수",
           "source": "2026.12"
         }
       ],
       "articles": [
         {
-          "title": "정유미 검사장 강등 인사, 항소심도 취소 판결",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1zTXBnbXNpX0lmOXhuNFdZaVJnY01hNUxjMWJmZGt3SWZHTFZvTjdYclVfcEVvTUJPMXpEUXg1NVZHM0JucGdxVWdaUlA3dFcxYW9z?oc=5",
-          "source": "شبكة تواصل الإخبارية",
-          "publishedAt": "2026-12-03T08:38:05.000Z",
+          "title": "NHN, 페이코 570만명 개인정보 유출 사고에 1.54% 하락(종합)",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ncldjSC1WVVp4QV9uV0lTcjlfMi1VOEk3a0xhY2g2S0p1cVdzVWNrOU1yV0pWUXY2bUd1NzJKV0NlZXdDd0czcC1XQ20wUUhBV3VVdF80d0hZTVnSAWBBVV95cUxPZHVSWnRleXNYcWtUdllDZTI1VURLMjJ0eG90VDI4UFFJdDlaYXVIM25FV2pETFpYQ1RDVEg4TW1icHB5NVQzZzd4RUhMazlYTjlTOFAyZWw1OXF2ejVpOTQ?oc=5",
+          "source": "연합뉴스",
+          "publishedAt": "2026-12-09T07:05:45.000Z",
           "kind": "news"
         }
       ],
@@ -383,7 +353,7 @@
     },
     {
       "date": "2026.12",
-      "event": "서울버스 통상임금 첫 판결…'월 209시간' 인정·1인당 2776만원 추가 지급(종합2보)"
+      "event": "법원, 서울버스 기사 1명당 평균 2776만원 추가 지급 판결"
     }
   ],
   "outlook": ""

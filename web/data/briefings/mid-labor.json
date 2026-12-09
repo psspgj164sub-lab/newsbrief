@@ -11,7 +11,7 @@
     "monthsAvailable": 6,
     "monthsTotal": 6
   },
-  "updatedAt": "2026-12-08T21:16:02.552Z",
+  "updatedAt": "2026-12-09T21:30:30.844Z",
   "trends": {
     "months": [
       "2026-07",
@@ -24,14 +24,14 @@
     "unit": "기사 100건당 언급",
     "series": [
       {
-        "word": "노동자",
+        "word": "총파업",
         "values": [
-          8.7,
-          4.6,
-          7.4,
-          9.2,
-          6,
-          2.9
+          0,
+          0,
+          2.5,
+          2.5,
+          17.1,
+          18.2
         ]
       },
       {
@@ -42,18 +42,29 @@
           0,
           0,
           22.6,
-          6.1
+          14.1
         ]
       },
       {
-        "word": "총파업",
+        "word": "노동자",
         "values": [
-          0,
-          0,
-          2.5,
-          2.5,
-          17.1,
-          3.6
+          8.7,
+          4.6,
+          7.4,
+          9.2,
+          6,
+          0
+        ]
+      },
+      {
+        "word": "교섭",
+        "values": [
+          2.8,
+          3.2,
+          4.9,
+          3.7,
+          3.2,
+          8.6
         ]
       },
       {
@@ -68,17 +79,6 @@
         ]
       },
       {
-        "word": "교섭",
-        "values": [
-          2.8,
-          3.2,
-          4.9,
-          3.7,
-          3.2,
-          1.8
-        ]
-      },
-      {
         "word": "준법투쟁",
         "values": [
           0,
@@ -86,7 +86,7 @@
           0,
           0,
           16.1,
-          2.9
+          2.4
         ]
       },
       {
@@ -101,14 +101,14 @@
         ]
       },
       {
-        "word": "대통령",
+        "word": "타결",
         "values": [
-          2.4,
+          2.1,
+          1.8,
           0,
-          0,
-          12.9,
-          0,
-          0
+          3.7,
+          5.1,
+          2.7
         ]
       }
     ],
@@ -134,7 +134,7 @@
         "change": null
       },
       {
-        "word": "지연",
+        "word": "열차",
         "change": null
       }
     ],
@@ -152,17 +152,17 @@
         "change": -73
       },
       {
-        "word": "기업",
-        "change": -100
+        "word": "노동자",
+        "change": -55
       }
     ]
   },
   "stats": {
-    "articles": 1349
+    "articles": 1363
   },
   "ai": false,
   "headline": "최근 6개월 노동: 「2027년 최저임금 1만700원 확정」",
-  "overview": "2026.07부터 2026.12까지 6개월치 노동 기사 1,349건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「2027년 최저임금 1만700원 확정」(2개월), 「1년간 3명 이상 산재 사망 기업에 영업이익 5% 과징금」(2개월), 「김영훈 \"'노동자 끼임사망' HL만도 대표 중대재해법 입건\"」(2개월)입니다. 기간 후반으로 갈수록 철도노조, 총파업, 준법투쟁, 학교 언급은 늘고, 현대차, 포스코, 사망 언급은 줄었습니다.",
+  "overview": "2026.07부터 2026.12까지 6개월치 노동 기사 1,363건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「2027년 최저임금 1만700원 확정」(2개월), 「1년간 3명 이상 산재 사망 기업에 영업이익 5% 과징금」(2개월), 「김영훈 \"'노동자 끼임사망' HL만도 대표 중대재해법 입건\"」(2개월)입니다. 기간 후반으로 갈수록 철도노조, 총파업, 준법투쟁, 학교 언급은 늘고, 현대차, 포스코, 사망 언급은 줄었습니다.",
   "keyPoints": [],
   "issues": [
     {
@@ -290,6 +290,51 @@
       "whyItMatters": ""
     },
     {
+      "title": "철도 노사 임단협 잠정합의…10일 오전 총파업 유보, 열차 정상 운행",
+      "span": "2026.12",
+      "monthCount": 1,
+      "articleCount": 28,
+      "summary": "",
+      "headlines": [
+        {
+          "title": "철도 노사 임단협 잠정합의…10일 오전 총파업 유보, 열차 정상 운행",
+          "source": "2026.12"
+        },
+        {
+          "title": "철도노사 교섭 잠정 합의…\"총파업 유보\"",
+          "source": "2026.12"
+        },
+        {
+          "title": "철도노사 교섭 잠정 합의…열차 정상 운행",
+          "source": "2026.12"
+        }
+      ],
+      "articles": [
+        {
+          "title": "철도 노사, 총파업 9시간 전 극적 쟁점합의…10일 열차 정상운행(종합)",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fSjRzazB0MnlndEx6V013LWJJSkw4SGs3eFo0WTNCOWxJOHNCRm5tMUNuMHpzdVZvV1JMejdnRUZya3dQRDlzcVRfUDJycHlIdGFpUmVmYV93cFnSAWBBVV95cUxPcDdQa25vakFOTmJSeUpDSXlNLTVwS1RhWWJ2MzRLbjRsRjN3ekNWWHZJRDVrS0xabEpydjVsLWlLbldhanFXREozbldyQmZwYURUVEFNZk0zcDdwbnBLT0E?oc=5",
+          "source": "연합뉴스",
+          "publishedAt": "2026-12-09T15:54:17.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "철도 노사, 총파업 앞두고 교섭 잠정 타결…파업 유보",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuUjBMSXdwYkU3T1M1YlQwcVduZlR6dlJyTmU4dE5SOGtUMk92RThrOVBhT1o1emh3YVpFc0lCR2l0aTJpYW1ZajUxcFNpakw1VDZsOC1TWnltcG8?oc=5",
+          "source": "KBS 뉴스",
+          "publishedAt": "2026-12-09T16:01:00.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "철도 노사, 막판 교섭서 잠정 합의…출근길 열차 정상 운행",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9XTE5kRGR1SldtY1R1RUhuOVAxN3loNnVvcEs5bmtxUTY3ZjQ4SHFOZGFvd1IxblBObmRxUUI0WEZUTDNjRVhSVUJjOUxPQVJMbWNXUjFZcUJNWkIwaHluWUUxYnlTZw?oc=5",
+          "source": "KBS 뉴스",
+          "publishedAt": "2026-12-09T21:07:00.000Z",
+          "kind": "news"
+        }
+      ],
+      "whyItMatters": ""
+    },
+    {
       "title": "학교 비정규직 총파업…급식·돌봄 차질",
       "span": "2026.11",
       "monthCount": 1,
@@ -401,51 +446,6 @@
         }
       ],
       "whyItMatters": ""
-    },
-    {
-      "title": "경기 버스노사 오늘 최종 조정회의…결렬 시 내일 첫차부터 파업",
-      "span": "2026.10",
-      "monthCount": 1,
-      "articleCount": 8,
-      "summary": "",
-      "headlines": [
-        {
-          "title": "경기 버스노사 오늘 최종 조정회의…결렬 시 내일 첫차부터 파업",
-          "source": "2026.10"
-        },
-        {
-          "title": "부산교통공사 노사 단체교섭 결렬…내일 첫차부터 파업",
-          "source": "2026.10"
-        },
-        {
-          "title": "경기 버스 노사 임단협 극적 타결…첫차부터 정상 운행",
-          "source": "2026.10"
-        }
-      ],
-      "articles": [
-        {
-          "title": "경기 버스노사 오늘 최종 조정회의…결렬 시 내일 첫차부터 파업",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tVmQ1dmVCNTVVVGVSOWtJLVJCN1psYkN2LTlRSU9kRnp1bzZqNzdadjhjcl9JR0dxaEh1MWsxNXl2RzV5S0xIVDlwdUlGVlh5Z3JCeWU4OHRnZjjSAWBBVV95cUxPNFZTaDlkXzVNNmtkdGl3OXNCOGkyeDdtTVN4WDFrcWpJazJSVG9adUpad3Excmh6bkZhRURIOVVQc0VuSmk2bWhmUkVmUU5MSlVOUk12X0RmaFBqYkdjb2k?oc=5",
-          "source": "연합뉴스",
-          "publishedAt": "2026-10-29T07:00:00.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "부산교통공사 노사 단체교섭 결렬…노조 파업 선언",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBFbVlid200dEp0akR4UFlEVHFwRjR3ZVZMUnJGZmEtS0N2TVRpUU83cFJhOVNTdWVTdzYtSUlNREoyMXMtd2Y1eWdZcVZPTzNtZ19rWGFBa1dxR3BFLWlpMWxhVFdyZE0?oc=5",
-          "source": "연합뉴스TV",
-          "publishedAt": "2026-10-22T07:00:00.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "경기 버스 노사 임단협 극적 타결…첫차부터 정상 운행",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1pQ05OQ1cxc3hiMEM5YkJCNjU2YUcxLW50TDdURmd1YWE0ZHBwLUVRT19BT3ZqRllaRlhmcVpqY0xzUG85MTN5NE5oelRrUWRDaFJvVEZSYmo3ZWNvVzg0SmlLdjZSZw?oc=5",
-          "source": "KBS 뉴스",
-          "publishedAt": "2026-10-30T07:00:00.000Z",
-          "kind": "news"
-        }
-      ],
-      "whyItMatters": ""
     }
   ],
   "timeline": [
@@ -471,7 +471,7 @@
     },
     {
       "date": "2026.12",
-      "event": "“20대 비정규직 비중 5년 새 40→44%…월평균 임금은 1.6%↓”"
+      "event": "철도 노사 임단협 잠정합의…10일 오전 총파업 유보, 열차 정상 운행"
     }
   ],
   "outlook": ""

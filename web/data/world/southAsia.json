@@ -2,33 +2,910 @@
   "region": "southAsia",
   "label": "남·동남아시아",
   "range": {
-    "from": "2026-12-03",
-    "to": "2026-12-09"
+    "from": "2026-12-04",
+    "to": "2026-12-10"
   },
-  "updatedAt": "2026-12-08T21:17:06.921Z",
+  "updatedAt": "2026-12-09T21:30:36.634Z",
   "ai": false,
-  "overview": "",
+  "overview": "최근 1주 남·동남아시아 관련 국내 언론 기사 258건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 경제 분야의 「영원무역, 인도에 ‘패션시티’ 조성한다」(기사 16건)입니다.",
   "stats": {
-    "articles": 0
+    "articles": 258
   },
   "themes": {
     "economy": {
       "label": "경제",
       "summary": "",
-      "keywords": [],
-      "items": []
+      "keywords": [
+        {
+          "word": "영원무역",
+          "count": 18
+        },
+        {
+          "word": "조성",
+          "count": 16
+        },
+        {
+          "word": "패션시티",
+          "count": 15
+        },
+        {
+          "word": "경제협력",
+          "count": 12
+        },
+        {
+          "word": "핵심광물",
+          "count": 7
+        },
+        {
+          "word": "미국",
+          "count": 7
+        },
+        {
+          "word": "텔랑가나주",
+          "count": 7
+        },
+        {
+          "word": "FTA",
+          "count": 5
+        }
+      ],
+      "items": [
+        {
+          "title": "영원무역, 인도에 ‘패션시티’ 조성한다",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "영원무역, 인도 텔랑가나주와 '패션시티' 조성 MOU",
+              "source": "머니투데이"
+            },
+            {
+              "title": "영원무역, 인도 사업 '판' 키운다…하이데라바드 '패션시티' 조성 추진",
+              "source": "필드뉴스"
+            },
+            {
+              "title": "성기학 영원무역 회장, 텔랑가나주와 MOU…인도 ‘생산·개발’ 투트랙",
+              "source": "아시아투데이"
+            }
+          ],
+          "span": "12.08~12.09",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 16,
+          "articleCount": 16,
+          "articles": [
+            {
+              "title": "영원무역, 인도 텔랑가나주와 '패션시티' 조성 MOU",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5tUGdNMEJsSzBvVzVVQ3NSZzJCQUdJOHkwM0JFeVQtUjE1Mzc5NnFsR0JPaEdFZjN2cDItOGFHRjEzOERSNTBPTGZGZm5VMUtQTjdJNWVNSWp1bUlmT0gzUl9UX29jN05MS2fSAW9BVV95cUxPRDkwekIzMzN2cnk1OVVKNjJrMWZiZHFVZFBQMzUwZUYzZjNwUjY0S0xreU1LdXVvd2NPbEhBbV91d2I1d1ZTOThoQlRNZ2dFQy1EUEZJbEo3dkpyMVBORnBtVC1pQ3JPTmlUTG5TdVk?oc=5",
+              "source": "머니투데이",
+              "publishedAt": "2026-12-09T01:56:44.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "영원무역, 인도에 ‘패션시티’ 조성한다",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIX2g4VTJpbndZb2dvTGpRakVxSDd5Z1V0dlVROWFtMDQyWV9uLWwxeVVaQW9aYXlnVTdKNTNCUzVkRzFCaFN4dDZrOFZVOVd5d1ZmdVZrQlliQQ?oc=5",
+              "source": "파이낸셜뉴스",
+              "publishedAt": "2026-12-08T09:12:36.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "영원무역, 인도 사업 '판' 키운다…하이데라바드 '패션시티' 조성 추진",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zNlNWVFhRYmt4Z3VYdEtjQTUydGlZb01RckgxemdBU0ttZDViUEkxRWZNU004SlR1d2lCdHFvc2tORGp1YzVZWmEzXzZFT0c2YmNlRElWelRmOF9sV3k4SnRGTTJ6aEp5dGfSAWxBVV95cUxPa3VtbXE0Ny0yVVhJUVhwSUVtcVRkY19haGU3MjVwWVNpaVdXcDdTUEJOdEdFaGhBOHVpWXBCazAxTzdya0NyTC0tNE9aQ2xoVE9EZW5McHVwa2FWUEVianpGZVlwU2hISjNEbmU?oc=5",
+              "source": "필드뉴스",
+              "publishedAt": "2026-12-08T08:46:47.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "성기학 영원무역 회장, 텔랑가나주와 MOU…인도 ‘생산·개발’ 투트랙",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5YcGNIRVN0WUNEd1YwUGI0N0liYnFoeWYxN0o4VXdZbnlOTmpuR0lXcGk1bDRYcWkyalVzb2xUenZIQlJzd0FWeUNGNGI4eVllMXFUbFZQYVNlQzNVdlB6Wi0taGliV0VDZ1pLVw?oc=5",
+              "source": "아시아투데이",
+              "publishedAt": "2026-12-08T08:30:42.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "영원무역, 인도에 '패션시티' 조성 추진 외",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9NdHZLUk1mZjJqeFl6N2ZTV2IyZlVqOWtxa0k4aUVOWlctMDluYUVzaHYtcjFIa3lZaFZHODlMYjQyaGJNRjcyeWpWSC1oa0VsZVBWOHVDbWpmdjRHZWpPaWthTDlyOHB4bkE?oc=5",
+              "source": "서울파이낸스",
+              "publishedAt": "2026-12-08T08:28:12.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "영원무역, 인도에 ‘패션시티’ 조성… 현지 사업 다각화 추진",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1OcXp5LVFJQzhlX2FSSGQ5dkFOekM0V0EzOVFxMDUxNFlSQ0F3ZG01eGtYVGR5WWxWUlBLZ3VFeC1QUzZpUU1aSnBybUlmUUgxaGw3d0oxZTJyb3JkUjIyQ1FsY0tLQ25PSnRWeEJ5ZzA?oc=5",
+              "source": "비즈트리뷴",
+              "publishedAt": "2026-12-08T06:24:39.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "한-아세안 경제협력 확대…FTA 개선·핵심광물 공급망 협력 강화",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "정부, G7·아세안과 핵심광물 공급망 협력 확대…다변화·재자원화 속도",
+              "source": "페로타임즈"
+            },
+            {
+              "title": "한-아세안 경제협력 확대…FTA 개선·핵심광물 공급망 공조 강화",
+              "source": "전기신문"
+            },
+            {
+              "title": "한·아세안, 핵심광물 공급망 등 경제협력 성과 확산",
+              "source": "인사이트에너지뉴스"
+            }
+          ],
+          "span": "12.09",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 5,
+          "articleCount": 5,
+          "articles": [
+            {
+              "title": "정부, G7·아세안과 핵심광물 공급망 협력 확대…다변화·재자원화 속도",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9DaWVuNWVCa2Rab0V1VHg3TTFVV3FTUU4wbzNSZFUwU0dvakZlbUdGbnpVWjlscm13eU82Unc5SHdNTEZPVlVPdTJqNDctUmlmNS04eXRNZWdPSXpPazh6bklfclEweHJyYWg5VA?oc=5",
+              "source": "페로타임즈",
+              "publishedAt": "2026-12-09T10:58:27.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "한-아세안 경제협력 확대…FTA 개선·핵심광물 공급망 협력 강화",
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ZeVBpblQ4cGVkbnFCSFd3Y2JGS0N1TmhkRnlYZmFDSWRhN1VOVU1XMmtHTEZaT0JzYjl0OWE4eFdGQkVRejFUNm1Md1VBWklXNG5Nazd6Y2VOMk05eGxiZHJkN1UxdFRRaUZMMUotdU51QQ?oc=5",
+              "source": "에너지신문",
+              "publishedAt": "2026-12-09T02:30:24.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "한-아세안 경제협력 확대…FTA 개선·핵심광물 공급망 공조 강화",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0ySVdxUHFFWnhpTXp3OHdPVzdjRFZCT0NvY3Iyc1hNQzNFZS16RmN6OVpSM0hrTlp3T2xUR1JaNHFSOUdiLVhXSlhwWlVkYlFBM1BOTjFoWkI3dkxTdC11VG5haVdPdmxXTW94LdIBcEFVX3lxTFBFLWFrTGJGaWJzOGxmYm56Y0RXcjcxWldlbWFZR2d1bUc2OEJjSDJpb2JpQl9kMkZrckRBNTRQcDktaHNXek9KMnpkY2xlZ1NmcnFFUWUzWmVIckpRV1JlMjBiNDE2YldYOXg0THpoWWg?oc=5",
+              "source": "전기신문",
+              "publishedAt": "2026-12-09T02:00:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "한·아세안, 핵심광물 공급망 등 경제협력 성과 확산",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE41QVB0bURpTXJnLVZrRjV6dkFuZ1kybFo5VXFvRUdicHg2c3ppcEJMdFd3eXFuTkpBUjRWanM0MkpBT1RFSXQ3VzVud19vR2IxOG0yYV9MQUNKdTZIbUQyNW1LSkhLQlnSAWtBVV95cUxNYjhxQkgtWUlyc2Rab1otd1VxUUdRQmRrN3lNdWhsYVVBLUJZYWhEd1MxTjdxdUI5dG94NTRRQ2NXNWVuQkJ0R1R6VGdsekpMUDI0OC1ua3BGQzNvRWVtVjNidXdPSXI0Z2lkYw?oc=5",
+              "source": "인사이트에너지뉴스",
+              "publishedAt": "2026-12-09T02:00:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "한-아세안 FTA 개선 속도…핵심광물·통상 인재까지 경제협력 확대",
+              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4ydWVlLWk1Vjk3YjR0ZWI0VWZwNFRnZVJ5V2VXc2JaMHVaMnk5T3ZuaXhJTDg1YjNSaDNERTJ2TjRCZE54NXlmMHNVV25vM2I0Y3NsT28yTFrSAVhBVV95cUxOMnVlZS1pNVY5N2I0dGViNFVmcDRUZ2VSeVdlV3NiWjB1WjJ5OU92bml4SUw4NWIzUmgzREUydk40QmROeDV5ZjBzVVdubzNiNGNzbE9vMkxa?oc=5",
+              "source": "미디어펜",
+              "publishedAt": "2026-12-09T02:00:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "핵심광물부터 통상 인재까지, 한-아세안 경제협력 지평을 넓힌다",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "\"핵심광물부터 인재까지\"…산업부, 아세안과 경제협력 확대",
+              "source": "뉴시스"
+            },
+            {
+              "title": "AI 데이터센터부터 전력망까지…한·아세안 경제협력 지평 넓힌다",
+              "source": "아시아경제"
+            }
+          ],
+          "span": "12.09",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "핵심광물부터 통상 인재까지, 한-아세안 경제협력 지평을 넓힌다",
+              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9uQUpMVVlMUTRndWN4X25wczUxY2dLQmNROUpSRzJEVTFybmwyREJwaEJGck50WTlqdU1ZYlFydko5MWRzVEVveGxZUm0yOGRub2Zrcm0yaFhQME82TVdPMVl3?oc=5",
+              "source": "서울Pn",
+              "publishedAt": "2026-12-09T03:02:32.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "\"핵심광물부터 인재까지\"…산업부, 아세안과 경제협력 확대",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE44bVBzM3ZkdUVSNU1VWXY4TkZhekx1X2RqVmlVeWhicHg3dmZnR1JUT2t6aml5ZDN6TUxUNFhqdmhET0J6V2VUcFpKcnZRQVF6RHFKYzFMVmFkNFVzVFptMdIBeEFVX3lxTE5JNlJ6MGdVOWk4XzZaUzNPcHFzMDdYYS04TVhySWFkZTVaMEhtMzhnWDlZcG1lQkNzSG9samlfcm81T3FMNlJrdERkVHFBamNrM3F5amxwUk1Xa0dXeXd5NmtOM1ZOb29WeVR1bnNqaXVYU3BVMmxKcA?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-12-09T02:00:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "AI 데이터센터부터 전력망까지…한·아세안 경제협력 지평 넓힌다",
+              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSmYwbXREbDMyMVVHNEhyRHZ0X3puVkVXeUNHYWNEVThSeEMteVNfU2dLUXNxVmpaeldmcVYzVzZrdFdtc3l6OEhDQnlXWktEQzhBT05UUFRrUmR4blNJT1FFdk1tYXp6REZRdzZlMmVQUndoYWZyUTRsWFZvdWlaQVln?oc=5",
+              "source": "아시아경제",
+              "publishedAt": "2026-12-08T23:59:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "농협경제지주, 안성인삼농협과 ‘K-인삼’ 베트남 시장 공략 나선다",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "농협, ‘K-인삼’으로 베트남 시장 공략 나선다",
+              "source": "매일일보"
+            },
+            {
+              "title": "농협경제지주, 베트남 인삼 공략…안성인삼농협 75만 달러 계약",
+              "source": "푸드투데이"
+            }
+          ],
+          "span": "12.08~12.09",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "농협경제지주, 안성인삼농협과 ‘K-인삼’ 베트남 시장 공략 나선다",
+              "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE1DVm85YmxudThIcFZuQzBWS3B1ZWNhR2NodU9SZTh6My1zWGZwV2NlOGZCUkhMRGktUlkyRGk5WQ?oc=5",
+              "source": "사회적경제뉴스",
+              "publishedAt": "2026-12-09T00:18:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "농협, ‘K-인삼’으로 베트남 시장 공략 나선다",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WakdVeUFIWVl3SU05SXhWeDR2RjNTck9JTk1qUGI3MmJBQUs5b1JGWHVXcEtzbE16cjg0VEFGbHo3WXZESVhRY1FZYW1ZbUZEZ3Z1ZFpiclRxX01EbUNJTWdDeFk?oc=5",
+              "source": "매일일보",
+              "publishedAt": "2026-12-08T01:37:06.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "농협경제지주, 베트남 인삼 공략…안성인삼농협 75만 달러 계약",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBmOXpKakpSMDc1T3gzUjNQMVRBT1hEQnN4RzVGelJhV3ZIbDl3bDlpZkRMT2NMWFpONFhFVUtNLU94MmVIWWNlbG9RTXR3Rm5NTGhKb1NOS2hhUFFLczVoQW5NeHc?oc=5",
+              "source": "푸드투데이",
+              "publishedAt": "2026-12-07T23:59:25.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "인도 증시, 글로벌 AI 자금 이탈 피난처로 강보합 마감",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "글로벌 AI 자금 이탈 피난처 된 인도 증시…IT 강세에 강보합 마감",
+              "source": "뉴스핌"
+            }
+          ],
+          "span": "12.09",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "인도 증시, 글로벌 AI 자금 이탈 피난처로 강보합 마감",
+              "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcnNTOWItN2xPQncyRzg2akxVYktDazdmYktOaUYwYlplUE1CbE1zb09wWENJSHhtQXg2ekp3YVBTOVNOc2RZcXpyZmI3NHp3SGxDa3QwV0xQeGQzNVJoRktYMG9EVEdiNjNuMzNDN1ZKNFFHQ0lGSnU0ekw3LXVXVW1oT3BOWmVlRUhlaV9CcS1TUFFmd3ZZTA?oc=5",
+              "source": "데일리바이트",
+              "publishedAt": "2026-12-09T10:43:32.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "글로벌 AI 자금 이탈 피난처 된 인도 증시…IT 강세에 강보합 마감",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5kY2xNRlA1LVZxS0VhSUFxbm1IX3FOTFdfSlB3ck05U2VGeHFpbmJtUVh1SG9JVmxJdnRXQ0dMazFJOTM3NlpDeUJHbXZSaEU3aTU5S29kQlI4N3hE?oc=5",
+              "source": "뉴스핌",
+              "publishedAt": "2026-12-09T10:43:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "영원무역, 인도 글로벌 패션 거점 조성…사업 다각화 추진",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "영원무역, 인도에 글로벌 패션 비즈니스 허브 조성",
+              "source": "한국섬유신문"
+            }
+          ],
+          "span": "12.08",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "영원무역, 인도 글로벌 패션 거점 조성…사업 다각화 추진",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5lcDgtRkt5V2FQRzJuSm9VZDNPNm9ZeEJwT25Hel9IUjdGQmVUR0dsR1dVaGk3WFBuckI0VlNzZDVvX3FXaVFhajZyOXN1cVJ5ZEtmYXhXd3FCcUZqUG5ySTRySXBsM3BqVXBTYi1Jb2LSAXRBVV95cUxOLTJSSWR4Q2hEZVBaZGV3dk5Rd2ExZmlBTnJoWjVZWFUwUi0yenZfTkZLem1OZnFJSFctaHMxREJwY2JSWTBZZVpTZkhNVUZDajdyd2J1bEo3Z3drY0hmRlR4VHlab2ZKd1NFdFA4d0c1cVE4Rg?oc=5",
+              "source": "주간한국",
+              "publishedAt": "2026-12-08T07:09:13.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "영원무역, 인도에 글로벌 패션 비즈니스 허브 조성",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5qSm1paEJDeTF4a096MnFsVG5EWFBWYllEVkxpdU4zcDVSTVZzbERwUlJSeXpQWHdkQ29MWEMxNGZXa1hDLUxYNklwNUlyVWM0Yl9LOXdMYkVPUVBfMlltQ0NCQW04Zw?oc=5",
+              "source": "한국섬유신문",
+              "publishedAt": "2026-12-08T01:27:00.000Z",
+              "kind": "news"
+            }
+          ]
+        }
+      ]
     },
     "war": {
       "label": "전쟁·안보",
       "summary": "",
-      "keywords": [],
-      "items": []
+      "keywords": [
+        {
+          "word": "전시회",
+          "count": 14
+        },
+        {
+          "word": "국제",
+          "count": 13
+        },
+        {
+          "word": "보복",
+          "count": 10
+        },
+        {
+          "word": "방위산업",
+          "count": 9
+        },
+        {
+          "word": "아프간",
+          "count": 8
+        },
+        {
+          "word": "사상",
+          "count": 8
+        },
+        {
+          "word": "아프가니스탄",
+          "count": 8
+        },
+        {
+          "word": "공격",
+          "count": 6
+        }
+      ],
+      "items": [
+        {
+          "title": "파키스탄 공습받은 아프간, 보복 공격…\"군인 24명 사상\"",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "아프간, 파키스탄 군 정보시설 보복 공습…24명 사상",
+              "source": "아시아투데이"
+            },
+            {
+              "title": "파키스탄 공습받은 아프간, 보복 공격‥\"군인 24명 사상\"",
+              "source": "MBC 뉴스"
+            },
+            {
+              "title": "아프간, 파키스탄 공습에 보복 공격…군인 24명 사상 주장",
+              "source": "뉴스21 통신"
+            }
+          ],
+          "span": "12.09",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 7,
+          "articleCount": 7,
+          "articles": [
+            {
+              "title": "아프간, 파키스탄 군 정보시설 보복 공습…24명 사상",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBHQXpNOXBoVFVGUVF5d3J3M2dBaFhzd2h4S0MwUDZoOFZmNXB3UzA0M3hpVVVEeTFLRXh3X1hmNU9QdERER2dvWnpTdmtoeEdMYjhvRElIMGhoNXNvcllwN2d4NjBkZmhpSWJLQ2h3?oc=5",
+              "source": "아시아투데이",
+              "publishedAt": "2026-12-09T08:35:38.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "파키스탄 공습받은 아프간, 보복 공격‥\"군인 24명 사상\"",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1TM3JWX29hbjdIRS15YU0xQkE4RjRqbUxrSUxicVh0MzRyT2owcFF0cklPR2NOUV9vSlNzeFl4S2pkMng1Wm1LQ19kOTVCVW1qeHZ0OEEyZ19WQnZFWEs5QWVKc3BWWjN6VXlnSGtvYzl6bmc10gF0QVVfeXFMTkNtV0ZjcDhvd1BRa0RtbmNOOVdBYUp3SXRxWUp0aHhmdjJXamd0Qm9YcmszY3VlUVA1QVlaSENwMWM2Z1F2ckpVQjctb3hNNU1CZ3VrV1JsQktWVFpnSG1IS3h1SWU3Qi1HVjRHdFktcVdYVWM?oc=5",
+              "source": "MBC 뉴스",
+              "publishedAt": "2026-12-09T01:46:46.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "아프간, 파키스탄 공습에 보복 공격…군인 24명 사상 주장",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zbzJaYlJTbC1mNHBCOFYwSDQ2cTBHbXJQQ2ZYeGp0MEMzZ3NWYmpKeHRNODZBVzY5cHVranJzS3RvbC0wMGRRR0hMMnZhajN0Y0tvbVp3?oc=5",
+              "source": "뉴스21 통신",
+              "publishedAt": "2026-12-09T01:42:07.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "아프간, 파키스탄 보복 공습…\"정보요원 등 24명 사상\"",
+              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNS254YndNdU9pdHVubElhYS0yQl9iWkhKN2NTWVU2SmJ0dU1yNHRwVXFSLXRqWXYyaEJ1djdvRV9VTnhRV2ZucFdJVW9veUYyaV94dFVtc25rSHVKUmNUUnpBUFVwVExUN3cydENiX29YaTB6bEFDRVFSSEtCU2ZuZA?oc=5",
+              "source": "이데일리",
+              "publishedAt": "2026-12-09T01:32:51.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "파키스탄 공습받은 아프간, 보복 공격 감행…“군인 24명 사상”",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNTlhuWGMwMGM0c0g3TS1SXzlSWHVPZHhUYkM1XzJtNEJQMkhPcjN3V0s1VW93MkozU1hCeTNnQm1WeVRfMnI2ZHp3MllibHBvY1daMGJkRjdpVjg?oc=5",
+              "source": "KBS 뉴스",
+              "publishedAt": "2026-12-09T01:23:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "파키스탄 공습받은 아프간, 보복 공격…\"군인 24명 사상\"",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBhSzJhdkZlcWpOdFR3elhLLURvNUdOeU12blZYNE9FTTY2OWNNQ0dkNWtnSUR0V0pYbG1Pb2Q0TUZxeVhkNXR4LU9Da0VITXpsWjNocERIR05MQkdsUTlURNIBYEFVX3lxTFBhSzJhdkZlcWpOdFR3elhLLURvNUdOeU12blZYNE9FTTY2OWNNQ0dkNWtnSUR0V0pYbG1Pb2Q0TUZxeVhkNXR4LU9Da0VITXpsWjNocERIR05MQkdsUTlURA?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-09T01:01:11.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "2026 베트남 국제 방위산업 전시회에서 많은 장비들이 처음으로 공개되었습니다.",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "12.06~12.10",
+          "days": 4,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 11,
+          "articles": [
+            {
+              "title": "비엣텔은 2026 베트남 국제 방산전시회에서 두 가지 신형 미사일 시스템을 처음으로 선보였습니다.",
+              "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQLV82RWpaWlFJY0E1LS05NGc4YlpUeWRzQ0g2bDY5bDZFclJwTS13bFE1bm9NOVRBX3pCWWFsUkpTbVI1enFNdE80Y3JTSm1TRjdHNmt3VDh1cWFSZ2pSSEpWZ3dIOWwwRWVNVnZXZzNRdUlhdGZhelh5MllKVzVnSXBXakM4SDBsTVFSbkcxaThVX0ZaZlAzeVFCaDRxM1lPdVFZWmlLMVlzbFNVeE9xSTA3czRPZkhYc2RFUjRCUQ?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-09T18:26:01.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "2026 베트남 국제 방위산업 전시회에서 많은 장비들이 처음으로 공개되었습니다.",
+              "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU1haLUt3VzYzU19NelFrVlVJa2hucXRDUFhsdmNyVjl5dFR4NWJQSmRzd2hGRG5ETVZGMjVHclMwVGFUbkdBZGx6UTRzRklBcjZlSnVERUpXY3p1dFM3NDIxM2FieXVrX01RUDdFNEVreGxkSE9jdXJsT0Zlem5Pd3ZEcVU0T1Juemtkc3BzbHFicy0zc2U2SVJ6Y1ZrNVVwZ1hCSXg5YjFlS00?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-09T17:14:38.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "많은 러시아 및 미국 군사 장비들이 2026년 베트남 국제 방위산업 전시회에서 처음으로 공개될 예정입니다.",
+              "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNzJORERNT1haMEszazg3clpxdmUtMThDWXVnaUFwQ01BTkE5aWFoUmw2V1o5bFlMUVROTDJoQ3Btbi1kem1YVnlxbWdqeUNzb3VqakpBZjRQQnc0RjF3S1gtZUJISmdSRGVKT3VGRjhlN2ZwWVhELTZrcVlkOUVrVzNMTUZzYjZmZVNUWnV6WEo4b0ZmMkVZT1cxXzlTMEtHOWlTSjVJVXY5d1dIaU5QQ2tqZnRVUQ?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-08T13:42:56.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "2026년 베트남 국제 방위산업 전시회 두 번째 리허설.",
+              "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOa1NMb1JuVHFHN0dncmZCRWJGX1liOGdXX1FycWtiRXBxQmN6V0VkREpTY2pmYVM4OVdrTnlFWmlSeGxWSGgwSGZjUFEzZnFBWElTRGNzRjc0ZHNzcmppTnVHSUx4cFU3Q2dFa251RHJZX0VnQmVsZFZ5V0V5WHJsV21pV1p2QmVZVmZBbDln?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-08T12:42:07.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "2026 베트남 국제 방위산업 전시회에서 다양한 신형 군사 장비가 최초로 공개되었습니다.",
+              "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOd1ZBWVltLXdtbjNWNjlVOGR1WDAyeVVtOFQ1dll2MHUtUUU3UkhwcVlTTUwzeXp6MzlRTjhMZ1hYaHJCZ3prLXdLaF9udkJSVHpzYjNSVGhsZmxMZ2YxTHFMQlBVanZqeE10YVNHWnpEa1NieFk4aHhzek1QMlkyUGtNdjNWYXBiNkNxSnVlY2J0S1owdEp3Q1JMNFIyYU80QmZ0cm1uZTZPcnJvRE12N0hKMUM5dTA?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-08T10:29:32.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "2026 베트남 국제 방산전시회: 송마(VSM-02) 미사일",
+              "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPR0JIT0NOYWI5UTFsU2FrWkR3VXpyZXNLSTltR0xxemZhdTBHUmU5N3hXSnQzTmd0X3hVSTQ0WjhzVElYcGhidl9mNEFuRkl3T1FNRkdhQWNlVDdQNU9kQjcyNFIzMkpJeG1PeWN0MmFnWXB6OW1sNVhiSWpad2FodlRtUEtBek9tTmt2TENULUxmcTBnT2xsUU9ESQ?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-08T09:34:27.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "방산전시회에서 살펴본 베트남의 미사일 시스템.",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "국방 전시회에서 베트남 미사일 시스템을 살펴보세요",
+              "source": "Laodong.vn"
+            }
+          ],
+          "span": "12.06~12.08",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "전시회 개막 전 베트남의 미사일 시스템과 대함 순항 미사일 사진들.",
+              "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNE4wdzNncVpxQThmczNFYmd4dkZDYlR3RDlUSGtxaWRENGJIb2E1VTRTTExTVDFYTGU3RFB2cDJlQTl6dHY0cmRUVGtKRlV1NVhsNlJBLU1jd3pYZzAwSzVISlpiTXhIbHNiSXhTcjV2QUtfNEVKZ01zcUpLVVBMYmhkZTZLMlJvaW5jVHJySC1SMk4wbTlMczVEcXh4MlRlWnBVOE1WcHgyOGRnS29neVhOMFBlMUJmMzFB?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-08T09:32:24.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "국방 전시회에서 베트남 미사일 시스템을 살펴보세요",
+              "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQc0V3QTZ0NGZvRGRybnp0dGlTM2FIN3U5YXRfdFlCQXJPNWdPZ1FpVDRqUWxLSWM3UTZQcXhQWEFzN3pzSkEtdHdBSFJqbkJCUE9aWjVLbEo4LUdWUER4a2FOOUcxaGJYTXhVMEhqcnIwVlVHc3g4RDNTWnZhMU1rY0h1RXh3MFFvMkVqel9qMTdMTkxoNlNnd2EtUllVTERjUUN6ZW5R?oc=5",
+              "source": "Laodong.vn",
+              "publishedAt": "2026-12-06T05:25:14.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "방산전시회에서 살펴본 베트남의 미사일 시스템.",
+              "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObHI4blJCQm5HVFBsVWpmYlAwZW52R0k0ZmFwMW0xV21uZG5ZN29XeXB0Zm5vbUtxWm9IQUpBeXVDalVjX2VJRTRBbmtzNHZRUlhUcWZYeUxNU09Cd0t6ZmN1eVdINVFnWHNfT0RoSjVoQzZVd0I0MUt1Y0RLVEtrbzBTZVVKOERwaUVvTTBOTXZ0VlE?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-06T10:35:44.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "아프가니스탄, 파키스탄에 대한 보복 공습 확인.",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "12.09",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 4,
+          "articles": [
+            {
+              "title": "파키스탄과 아프가니스탄이 보복 공습을 주고받고 있다.",
+              "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ19tOGJMUEt4ZXI0emY4d0ZGSkFlcVVlNFd5LVFnQVA0SndnTnZCZW02VnZFMTFrMFhkUjVraG5EcHB2Q1k1NHBUbU1qVlAxc2pESmRPZGVaVjBna0ZXdWJkSGJBWXdJLUE1UGE3TDVKUEtZbWozbllON29fVnI2TXlYVQ?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-09T11:26:39.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "아프가니스탄이 파키스탄에 대한 보복 공습을 발표하면서 국경 긴장이 고조되고 있다.",
+              "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTldJTjZkT0RERzBNRkRlaFh2b1JVYWhpeGdxVEhLSzYxYks5bHJfZFV6QVVaSHJDUnExT09pcVBaMFQ3ZlprUW1rSDUxNzZKcGIzX2tWN2ZtSlJwSUJzZTRYNDdVNGwwdThfTG9HMXFKU0hWd1djV3dmaHYyMjRCRFhMQzc1VHgwblNYbUc2by1GSzIzTElHT2hfR3VrbHhPQlp4UU1xbw?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-09T10:21:25.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "아프가니스탄, 파키스탄에 대한 보복 공습 확인.",
+              "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5WbjIwWEtYdlpsODB4bm5VSm9NQkFBQVA4ZDNkTWU3MjJWRVJqQWtQVnhnUWhPWmtMb2MwOXlIeWlhUWpmYjZaN3d4aGpSbDRNOTF4SkluT3h0TXJDV3RmdW80aG9RV1l2UzVRSjlqMXRXaXIzeFVfdWx3azQyRVE?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-09T04:09:22.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "아프가니스탄이 파키스탄에 보복 공격을 가했다.",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBuLUhyb0ZLWDZ3NnYwTFN4Z0NvV3h2eEJKQl9CQjFZVmZTd21USzJEZThCSDJ5ZjBTa1E0NGhfVWJ1ck9nYThITURLM0dSX2UwU1BLZ2JMM1VUNkI1SExvLVlyWXlaa0hZNEVCWmRNTlQ?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-09T00:32:57.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "미 해군이 1만 번째 토마호크 미사일을 인도받았습니다.",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "12.05~12.08",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "미 해군이 1만 번째 토마호크 미사일을 인도받았습니다.",
+              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb2N4azJuREZaX3huOHhMc0FFak9iV00xelFKVEtmR0gtZGxMNEtpemc2UjBNWFpVbkQ1LTZXbDhScG91ZFhDRXJEemdKcExxSENMVlBqVkE5Wk1uRnAzendobzlpNVBqdDN6M21HWW80c2VtUWU4RG91UnlfRDNYUw?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-08T06:40:13.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "미 해군이 1만 번째 토마호크 순항 미사일을 인도받으며 역사적인 이정표를 세웠습니다.",
+              "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMDRyWGtycXlTeXNvRDBQek5mcVlNUTN6cEp6TU02UnhfeTJqaTdzajF1WGNkYWJjLTJCYzlLRmtfUVg0WWwtOEdVbDlHZFNNTzMzb0wwdFJVZUQ2cDA2eElqRkRGVk1YTk1SNzhzamtCLS1YbmF4WGVEMmNkNWNCa0pMaHlra2xoQl80THZ6Zk9Bd0FxbVctRGZwU1h2cVNhUWtj?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-05T03:38:21.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "인도, 필리핀에 9조 원대 전투기·미사일 제안…한국산 FA-50·KF-21과 맞붙는다",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "12.06",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "인도, 필리핀에 9조 원대 전투기·미사일 제안…한국산 FA-50·KF-21과 맞붙는다",
+              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUWVvMVVQU1ZGakg0NHZNbUQ4Y2hsYWdDLVZGdld0U0NyQ0I5RmxtYUNna1FtTW9RbGRCZzV3MlkyU1VJVDlQeU1WY3lvZkJOa2Z3dWJGaG1vclY1R0h6Y2dLQmxkbkpWTVIzUlJGRURNSEI3QlZ1d1BMQ2NvOEZJQ09R?oc=5",
+              "source": "글로벌이코노믹",
+              "publishedAt": "2026-12-05T22:28:42.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "인도, 한국산 FA-50 진출한 필리핀에 국산 전투기·방공미사일 판매 도전",
+              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSU9BVlFQaEYtY0hTVno0N0o2Z2NaWDI3dklOaHFQZi1jVUh5RExDZmhFYTB2UWhqal9sRmJoNkU4Y2dSbEs5U212QnVOUmtTaUtlekNac1dzWDIxRWdScWkxa2lOTG41MlJLLXNOYzVoN2luSS04ZkxoUGoxWXlhdURB?oc=5",
+              "source": "글로벌이코노믹",
+              "publishedAt": "2026-12-05T20:15:40.000Z",
+              "kind": "news"
+            }
+          ]
+        }
+      ]
     },
     "politics": {
       "label": "정치",
       "summary": "",
-      "keywords": [],
-      "items": []
+      "keywords": [
+        {
+          "word": "협력",
+          "count": 11
+        },
+        {
+          "word": "체코",
+          "count": 7
+        },
+        {
+          "word": "미국",
+          "count": 7
+        },
+        {
+          "word": "회담",
+          "count": 6
+        },
+        {
+          "word": "영원무역",
+          "count": 6
+        },
+        {
+          "word": "모디",
+          "count": 5
+        },
+        {
+          "word": "인질극",
+          "count": 5
+        },
+        {
+          "word": "달러",
+          "count": 5
+        }
+      ],
+      "items": [
+        {
+          "title": "스타트업 축제 '컴업 2026' 인도 부스 방문한 한성숙 총리",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "한성숙 총리, '컴업 2026' 인도관 방문…글로벌 스타트업 동향 살펴",
+              "source": "파이낸스투데이"
+            },
+            {
+              "title": "인도 부스 방문한 한성숙 총리",
+              "source": "뉴시스"
+            }
+          ],
+          "span": "12.09",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 4,
+          "articles": [
+            {
+              "title": "한성숙 총리, '컴업 2026' 인도관 방문…글로벌 스타트업 동향 살펴",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zZEJlTGRna29sWUE1NzFCS1NlMmdPRnhLR0dqTlNjTUVFbUtTa2ZsS09yT0RvaXROVWNmcjFXdTJ0allfMjEyOUFNQm01OVN3WUI4U3pfc3Q5anVmWmJ1TzRKcjdxcFZoandtNw?oc=5",
+              "source": "파이낸스투데이",
+              "publishedAt": "2026-12-09T07:42:24.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "스타트업 축제 '컴업 2026' 인도 부스 방문한 한성숙 총리",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1iaGh2bnFiZnl1d3A2X3VQZUUwdy1zYW9LTU9FSUxTZFdpbFh0aGhlQ2prMTJXZmNvSTFpNEg1TlFweUR1YnRNWTY2QQ?oc=5",
+              "source": "뉴스1",
+              "publishedAt": "2026-12-09T06:54:45.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "인도 부스 방문한 한성숙 총리",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE80dVAwbW01XzNHeU9wdUMwYl9veDFCNmVEMWtjdVFqbnBiZG8tWjhkTW1xODBQZGp1OVpaREZwMmt4ZWc2YnY5Sl9HNnAycUZrbl9sVFJJWC1HRnFGTHBaeQ?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-12-09T06:32:31.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "한성숙 국무총리, '컴업 2026' 인도 부스 방문",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBXMkRfNnNoaG14QlpObUxZTEN3UkNYY2ZOeGVzcTAwQ0R3cVloTTRNT1hsZjRndHFvQmN4ckRlZUpVSmVMTW9odDFudw?oc=5",
+              "source": "뉴스1",
+              "publishedAt": "2026-12-09T06:54:42.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "아프간, 파키스탄 공습에 보복 공격…군인 24명 사상 주장",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "아프간, 파키스탄 군 정보시설 보복 공습…24명 사상",
+              "source": "아시아투데이"
+            },
+            {
+              "title": "파키스탄 공습받은 아프간, 보복 공격…\"군인 24명 사상\"",
+              "source": "연합뉴스"
+            }
+          ],
+          "span": "12.09",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "아프간, 파키스탄 군 정보시설 보복 공습…24명 사상",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBHQXpNOXBoVFVGUVF5d3J3M2dBaFhzd2h4S0MwUDZoOFZmNXB3UzA0M3hpVVVEeTFLRXh3X1hmNU9QdERER2dvWnpTdmtoeEdMYjhvRElIMGhoNXNvcllwN2d4NjBkZmhpSWJLQ2h3?oc=5",
+              "source": "아시아투데이",
+              "publishedAt": "2026-12-09T08:35:38.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "아프간, 파키스탄 공습에 보복 공격…군인 24명 사상 주장",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zbzJaYlJTbC1mNHBCOFYwSDQ2cTBHbXJQQ2ZYeGp0MEMzZ3NWYmpKeHRNODZBVzY5cHVranJzS3RvbC0wMGRRR0hMMnZhajN0Y0tvbVp3?oc=5",
+              "source": "뉴스21 통신",
+              "publishedAt": "2026-12-09T01:42:07.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "파키스탄 공습받은 아프간, 보복 공격…\"군인 24명 사상\"",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBhSzJhdkZlcWpOdFR3elhLLURvNUdOeU12blZYNE9FTTY2OWNNQ0dkNWtnSUR0V0pYbG1Pb2Q0TUZxeVhkNXR4LU9Da0VITXpsWjNocERIR05MQkdsUTlURNIBYEFVX3lxTFBhSzJhdkZlcWpOdFR3elhLLURvNUdOeU12blZYNE9FTTY2OWNNQ0dkNWtnSUR0V0pYbG1Pb2Q0TUZxeVhkNXR4LU9Da0VITXpsWjNocERIR05MQkdsUTlURA?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-09T01:01:11.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "“영원무역, 인도 텔랑가나주 정부와 ‘패션시티’ 조성 MOU 체결”",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "영원무역, 성기학 회장 직접 방문…인도 텔랑가나주 정부와 ‘패션시티’ 조성 MOU 체결",
+              "source": "시사캐스트"
+            },
+            {
+              "title": "영원무역, 인도 텔랑가나주 정부와 패션시티 조성 MOU 체결",
+              "source": "뉴스1"
+            }
+          ],
+          "span": "12.08",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "“영원무역, 인도 텔랑가나주 정부와 ‘패션시티’ 조성 MOU 체결”",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1CcVE4ZXJtNVRDTGVhT3JLazI3Rmg3WXRsTzVqZ3htWFdCSnU0aDZDZllNTnFUMG5PZW1ZZ0ktdm1yRFRoU0pDeDN5QXcxNTBTLVdhejJJY1dCR2huYi0zYlkyUUNMbzQ?oc=5",
+              "source": "국제섬유신문",
+              "publishedAt": "2026-12-08T03:52:35.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "영원무역, 성기학 회장 직접 방문…인도 텔랑가나주 정부와 ‘패션시티’ 조성 MOU 체결",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1lZC1uVXFvTnhvaUNDYXhaQ05jNjNfWUVjbklVdlNLWTRLODJIZk90MXVJU1lMOFV0cXJhd1dXcWlpbXNCU3ZicU1MT0pLOGdVeFM3bDFVTmVSZnBJTl9CWlZ3LUE1UThv?oc=5",
+              "source": "시사캐스트",
+              "publishedAt": "2026-12-08T01:15:43.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "영원무역, 인도 텔랑가나주 정부와 패션시티 조성 MOU 체결",
+              "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mVjlYNWhVa2dITXlPQWdHUzllaGxURjhTaFhhcEJvcmNBdjVscnlESE5GZFBOYXYxTHpDNXVhRDhRMWk1Z052T29JQXhoU3JqcWh5eHVpY2xxZG5BOUpB?oc=5",
+              "source": "뉴스1",
+              "publishedAt": "2026-12-08T01:12:36.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "파키스탄, 무장단체 광산 인질극 진압…인질 8명·군인 1명 숨져",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "파키스탄 광산 인질극 24시간 만에 진압...인질 8명·군인 1명 사망",
+              "source": "YTN"
+            }
+          ],
+          "span": "12.06",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "파키스탄 광산 인질극 24시간 만에 진압...인질 8명·군인 1명 사망",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1qNVhHMnVLUzA5d2JjcUdQWktHZS1pR05ka1RobDRFOTl3SjBBb3VhWlJsOTBhTUxpYnFoc3cyNDdMUndxQkQ1bFBma3kyaURHTFNqSHdiR052SXlWMXc?oc=5",
+              "source": "YTN",
+              "publishedAt": "2026-12-06T13:17:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "파키스탄, 무장단체 광산 인질극 진압…인질 8명·군인 1명 숨져",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CNjMyd3pyZzdWR25HbUV3bGZMcW43RE9JTngxTzJmY09pcHFabDVnclRNWi1VRkU5ZTRqanlDZUlvcGJ1REJDSi1kT3ZNQ1FibExFQnRhaDhQcjTSAWBBVV95cUxPMEhDMzNBbHFjYlZwZWJ6RUVFRmg2YWNCWUFzbmtqOHJfWXVzbVJwT1k2c0xRaEtoNVByUTFfdHNXTlpsNEJ3WXdxM2NSMktFX21KMU5DSVdHbVJoUDFHaGk?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-06T04:47:06.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "파키스탄 무장단체, 광산 습격 인질극...외국인 등 8명 살해",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1QcTdYOE85ODFpTjlmRHpqLXlRLUdwWkZnSVpWLXJ0Nk9taTFUejNuYlNqaVFWVUVEeDhqNEVod1hvcEJlZnFLQXBGVVFZY3QxWEZkVkg1QkhKRkNqMmc?oc=5",
+              "source": "YTN",
+              "publishedAt": "2026-12-06T01:19:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "모디 인도 총리, 10~17일 체코·캐나다·미국·벨기에 순방",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "모디 인도 총리, 10∼17일 체코·캐나다·미국·벨기에 순방",
+              "source": "연합뉴스"
+            }
+          ],
+          "span": "12.08",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "모디 인도 총리, 10~17일 체코·캐나다·미국·벨기에 순방",
+              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1aSHZCb1FuYXlMOG9oemdQWFJsa2Z0NTUyS1F0UGdtMVFhZ2VmZ3VuX1NBV0ZyNkxFTEV0a1pWaVRjTnAybm1jS0p4Qkx2QzZ2RFktdkRJakQ1ZzRZSF92WlRFdkZyNnNmcTZSNlNqR1lTdWZ6UW9GZdIBeEFVX3lxTE1aSHZCb1FuYXlMOG9oemdQWFJsa2Z0NTUyS1F0UGdtMVFhZ2VmZ3VuX1NBV0ZyNkxFTEV0a1pWaVRjTnAybm1jS0p4Qkx2QzZ2RFktdkRJakQ1ZzRZSF92WlRFdkZyNnNmcTZSNlNqR1lTdWZ6UW9GZQ?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-12-08T07:11:48.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "모디 인도 총리, 10∼17일 체코·캐나다·미국·벨기에 순방",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYXy1QVjBZWS1wbExpNUJtWE1xZVkxeFBwb2RNenc3dHZLZWZwRU1RQXc1RVlYTlNnQ2ktcHhFOE1sMXJRcXA2T3hKcjREXzZxSU9wTXB0ZXY5LW_SAWBBVV95cUxPZmdxaUJMVE9mTjJqNDZEa3VqVjdVT0ZPbURuLWtZc1VLLV9qVC1saVJBMWFoWE0wWWtfdmRfaXZyTkR5Z3ZLTU4ydEFmdmF5V0xGd05QY21kVDZhNnN3QWU?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-08T00:51:58.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "동서발전, 인니 칼셀발전소 '수브로토 상' 3년 연속 수상",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "동서발전, 인니 칼셀발전소 ‘수브로토 어워드’ 3년 연속 수상",
+              "source": "에너지타임뉴스"
+            }
+          ],
+          "span": "12.07~12.08",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "동서발전, 인니 칼셀발전소 '수브로토 상' 3년 연속 수상",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04c3BSVmhjWk9IWHJ6NXNmQkdsY1lkeEJ4eVhkNE9BQzRIV1FTanBLLXhNSTJHU0NVTk4yTlV1ZXB2akFEWG1uN1NZdExab3R2bV85dDF0WFFHYVnSAWBBVV95cUxPQ2QzRWMxMTNPTWhSY29aUEhxdThldVRLQlRuTThsdHlPTnZERGpialpYZjlxN3J0eXlGS3Q2Q3ZGUV9QVDkyNFZZcjg0SUlJN09yOFhSSlBPQ3gtN0pVWDk?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-08T01:21:16.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "동서발전, 인니 칼셀발전소 ‘수브로토 어워드’ 3년 연속 수상",
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9PdG9pNndQUHdzVkxMelZjU1R1VXRVcmM5WWRzUVAxQ3VZRlF3VTVrcmJaVjRFdFV4TTRmTUpMd252SWtlSVBBOUJrdE9tX0ZvMGxmTVkwWUo1elg2NEt5aG9HaWxMODhJNW1OYlJqNGVWZ9IBdkFVX3lxTFBYTHFrWk1wZFF4ZUF4VEdkS3Z4NEwxT2hmekNJMjBkUmhja3RSZWJxWEpRVmtGYVZ4WnJQYkRONC15N2MtbmdjREgtOVE5X1JZMnZXVlpLX0FDblJPdWZPR1VKZmxWZl9ZVlJYMXB1U1VKUmQ0NlE?oc=5",
+              "source": "에너지타임뉴스",
+              "publishedAt": "2026-12-07T05:12:15.000Z",
+              "kind": "news"
+            }
+          ]
+        }
+      ]
     }
   }
 }

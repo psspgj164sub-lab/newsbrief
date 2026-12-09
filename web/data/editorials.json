@@ -1,56 +1,550 @@
 {
-  "updatedAt": "2026-12-08T21:18:25.150Z",
-  "date": "2026-12-09",
+  "updatedAt": "2026-12-09T21:30:41.187Z",
+  "date": "2026-12-10",
   "papers": [
     {
       "id": "chosun",
       "label": "조선일보",
-      "count": 0
+      "count": 6
     },
     {
       "id": "donga",
       "label": "동아일보",
-      "count": 0
+      "count": 8
     },
     {
       "id": "joongang",
       "label": "중앙일보",
-      "count": 0
+      "count": 5
     },
     {
       "id": "hani",
       "label": "한겨레",
-      "count": 0
+      "count": 4
     },
     {
       "id": "khan",
       "label": "경향신문",
-      "count": 0
+      "count": 6
     },
     {
       "id": "hankook",
       "label": "한국일보",
-      "count": 0
+      "count": 6
     },
     {
       "id": "imaeil",
       "label": "매일신문",
-      "count": 0
+      "count": 6
     }
   ],
-  "common": [],
+  "common": [
+    {
+      "label": "촉법소년 · 하향",
+      "paperCount": 4,
+      "items": [
+        {
+          "paper": "donga",
+          "paperLabel": "동아일보",
+          "title": "촉법소년 연령 13세로 하향… ‘사이다’ 처벌로 끝나선 안 된다",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oRmJPdjZCM25TM0JZMmJWdFk4X1N1M21rbDE5WnYzemdxRGhNdGxBNXVyWWROUlJ5Y1YzRHB5WDM0OGtwSjYzM1ZJd2IwT1ZxTDhCaHB6R0NQb09xb3lSU2d0cDdfXzZwcWJ1SkNXTGJyVTI2UGfSAWZBVV95cUxQLUdnNTZXRXV1akdONTZSbVFTcHRjYjBLRm1DLV9yTEpkdks1VUxCN0ZlemQxWHpYRk5rWUdJOGtUcTBFQTkxajB3M2hqN2Vib1ZWVG43ZllTN3VWbVphQWJwdGVDVVE?oc=5",
+          "snippet": "",
+          "publishedAt": "2026-12-09T14:24:00.000Z"
+        },
+        {
+          "paper": "hani",
+          "paperLabel": "한겨레",
+          "title": "AI 숨기고 가짜 번역자로 ‘딸깍 출판’, 대책 마련해야",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15bkVjLVdudHFyenBiZFhUVV92WjVCVWVyZV9VeVppb3ppWk1UUEk1NjJuS1dGUVg3NEx2MzlTcDRrUEotRUVOb25Nak1JLVdRLUhQb0NGdktHNUpwaHlFbHk2MWZ3QXpBYlE?oc=5",
+          "snippet": "",
+          "publishedAt": "2026-12-09T09:34:00.000Z"
+        },
+        {
+          "paper": "khan",
+          "paperLabel": "경향신문",
+          "title": "촉법소년 연령 결국 하향, 재사회화 뒷받침할 후속대책 마련해야",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yU0VzaFpGbFkzdTlyNnh0Z29DN1FWcGFwMV9SbDVYaExoMmNISFlxMmhYeGQxeV9NMjhGOWN3Z3FMeDN6MjJzSi1Zei1weHVmUzljb3IyNURDZw?oc=5",
+          "snippet": "",
+          "publishedAt": "2026-12-08T10:23:00.000Z"
+        },
+        {
+          "paper": "hankook",
+          "paperLabel": "한국일보",
+          "title": "73년 만의 촉법소년 13세 하향, 교정 인프라 개선 병행돼야",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Ja0NrSTBvclZPSUNNWXZUdnc3MTVxc1Bpemx4UEJ3Zy1xaWdvbEgtaXNCd1AydEtWZ1dkRjBDOHhQLU5hRDNMcTktZWQzN0dBX3VmeWl1eVc3TGp4LU4tRXpuRlVKem8wMHVrQW9n0gFzQVVfeXFMTmZTQjQxaHhDVUFfdU1hSnRRR3Iza210dm80SHJuV1FwUkhXZWdJZDNyYUxKb2NaM29CR1JIa09aQ3Q5ZEFQZzg4TnZvM1l6Ull0UkFIcVlQOTNybWp0cU13WTc3c1dXdklMZWJBWkh6ZlVWWQ?oc=5",
+          "snippet": "",
+          "publishedAt": "2026-12-08T15:10:00.000Z"
+        }
+      ]
+    },
+    {
+      "label": "한준호 · 청문회",
+      "paperCount": 4,
+      "items": [
+        {
+          "paper": "donga",
+          "paperLabel": "동아일보",
+          "title": "한준호 청문회는 시간낭비… 당장 자진사퇴나 임명 철회를",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBTakNkS1hubl9JZHlqMTZMSzk2VGEyb1J0d0ZaS3M1N3lpZXFCT05wOWhCSXY4enpLV3VWNHpZUTkzbklLS3hITFo0SWVxZ00tUEhVS3QzcWR6Z2JpckhtSVdyVjVoaTBpS2RNS3pUMFlUb3Z1aGfSAWZBVV95cUxObDRmSzRGOElteXlfRzJ2SVZ6b052akFuTjJVWGZvM3RiM3JJTTNNT1dFOE40VHE2ckRYWmtGV0o4VGh6UzJQOFVRbllLOGk1SmxnRWhUTndlVkgzZzNFYlZmcXBiQ2c?oc=5",
+          "snippet": "",
+          "publishedAt": "2026-12-08T14:30:00.000Z"
+        },
+        {
+          "paper": "khan",
+          "paperLabel": "경향신문",
+          "title": "국민 신뢰 잃은 한준호 후보, 국무위원 자격 있나",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RUG9mX2ZCQThvVElFeXlvQi1KWmdtYy1IdnhENndiRm5jMW9VWG5uS2ZWNFhoOTNScUZxV0F0N3ktMU5kZzRhWFdGMzNuOHdpU3p2eWMwdVRXdw?oc=5",
+          "snippet": "",
+          "publishedAt": "2026-12-09T09:10:00.000Z"
+        },
+        {
+          "paper": "hankook",
+          "paperLabel": "한국일보",
+          "title": "숱한 허위로 얼룩진 한준호, 이 청문회 의미 있나",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qZDFZS3UtQW81blpMMnIwdUZfck1hbkFGTUliZHdKdE5ZU1E1aUpGS2Rodzh1MTV1MXZWQWhzX3NoeXZmRFVYNWRrWEtsSHNaMWZ2V1EtWWRfZkgyOUJqZGhOOFdTdzgtWHJsT3BRSklhX03SAXNBVV95cUxPamQxWUt1LUFvNW5aTDJyMHVGX3JNYW5BRk1JYmR3SnROWVNRNWlKRktkaHc4dTE1dTF2VkFoc19zaHl2ZkRVWDVka1hLbEhzWjFmdldRLVlkX2ZIMjlCamRoTjhXU3c4LVhybE9wUUpJYV9N?oc=5",
+          "snippet": "",
+          "publishedAt": "2026-12-09T15:10:00.000Z"
+        },
+        {
+          "paper": "imaeil",
+          "paperLabel": "매일신문",
+          "title": "`가짜 인생` 한준호 장관 임명 강행 시 조기 레임덕뿐",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAtYkhFVGp1SmxpeWFlVENXNFNqdnVCZEZGWWM1QldpQzJnN3NOQVo4TjdTbEhkSi1rQU9IMUxmR2VqUmdHV2UwRDFiVnFTQUFPSmRuR29sb1VhQVpWdVJ0SUJ3?oc=5",
+          "snippet": "",
+          "publishedAt": "2026-12-08T20:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "label": "대법원장 · 탄핵",
+      "paperCount": 4,
+      "items": [
+        {
+          "paper": "joongang",
+          "paperLabel": "중앙일보",
+          "title": "타당성도, 명분도 없이 대법원장 ‘탄핵열차’ 출발시킨 여당",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9YWnJkWUc2dGF2S29vQmdzelBIV0R4Q2hjY1Q5VENkc3pxZmtVUWJzdEhQbEZIR2NhNUJyajNQcXdfVVBIa1JtY3QtQlVVQktjcFVjRXBR?oc=5",
+          "snippet": "",
+          "publishedAt": "2026-12-08T15:26:00.000Z"
+        },
+        {
+          "paper": "khan",
+          "paperLabel": "경향신문",
+          "title": "집권여당의 대법원장 탄핵안 발의, 모두의 패배로 귀착될 것",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByM2ZxN1dZZnVqaWZYdjVoRVpIbVd2X3djSnhZbC0tcmtScWFaNkJNcHRTQnhkSFNHX2RuaHlPdkw1RjJlX1E3R3laQUh4Rmh6VHEwQzJYNy13QQ?oc=5",
+          "snippet": "",
+          "publishedAt": "2026-12-09T09:10:00.000Z"
+        },
+        {
+          "paper": "hankook",
+          "paperLabel": "한국일보",
+          "title": "국제사회엔 망신, 법치엔 오점이 될 대법원장 탄핵 무리수",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1MHdfMlhTTm1IcnVXRXpFcmlFeVBIdWJrT0lkX3BSRS1wRFh6RFl5dlhCc1JuRUxweVV3UnhFS29UcXZ3ZHJ1ckFrdEp0blpRUnhwQks4WjBfdEt5OUNUZDc0RGZ2ajJWLVR6YUt3?oc=5",
+          "snippet": "",
+          "publishedAt": "2026-12-09T15:10:00.000Z"
+        },
+        {
+          "paper": "imaeil",
+          "paperLabel": "매일신문",
+          "title": "민주당 대법원장 탄핵 속도전, 동참자들 의원직 걸어라",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9VRkkxT0ctbk5URlprNU9iZy1nUHV6X3hCTldSZnZjRDU0WE1GWEswNDBUSnY4ZHM1Umk3WENNSnFmNVE2UDFGVXZreUZBS0hCNmsyQi1KTmdBSmpCX3JXT1hn?oc=5",
+          "snippet": "",
+          "publishedAt": "2026-12-08T20:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "label": "국민소득 · 달러",
+      "paperCount": 2,
+      "items": [
+        {
+          "paper": "donga",
+          "paperLabel": "동아일보",
+          "title": "국민소득 4.5만 달러… 일자리-내수 위해 서비스업 빗장 풀 때",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xN3FXS0pZQ2h6UW9sV29tV1J4VW1PalA4TmRFRVpjNG5wSmMtUnBQRE1WX0p2Yk5zZXJPWFlJODZRQTVhQ0xJOWRMcWRDdVhpc1RKREdkRndCRlNLX21xYXRvdjFVU3R5VmhaZGxkRTJQSlBGcFHSAWZBVV95cUxORzN5a19qeEU4T0F1UU9ZZjN1SkxHZGZtNTIxNFdwcTVzSVZLTVVKTGxicnJ5VkE0eUZPMUpUbE9sZmpYN2k0elVjcXJnS0RJZ0Q5ZnNGYUNWOG5BdjRlTC0zTTVuNUE?oc=5",
+          "snippet": "",
+          "publishedAt": "2026-12-09T14:30:00.000Z"
+        },
+        {
+          "paper": "hankook",
+          "paperLabel": "한국일보",
+          "title": "1인당 국민소득 5만 달러 문턱... 착시 경계, 체질 개선을",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1KUElYUW05bUEzRWJkMlJjZjVNNVR2Wm1vZEJKaEdOQjY1ZjRHNE4wUXNIVXR4SjAxLTBsNTVsMmtBRmJ0aUw3cHNZQWJqaWRFUFFpaVRra3VhVUN6NHBDZk9ZZkhyVkg0VzRfMDhZZThXRHPSAXNBVV95cUxNSlBJWFFtOW1BM0ViZDJSY2Y1TTVUdlptb2RCSmhHTkI2NWY0RzROMFFzSFV0eEowMS0wbDU1bDJrQUZidGlMN3BzWUFiamlkRVBRaWlUa2t1YVVDejRwQ2ZPWWZIclZINFc0XzA4WWU4V0Rz?oc=5",
+          "snippet": "",
+          "publishedAt": "2026-12-09T15:10:00.000Z"
+        }
+      ]
+    },
+    {
+      "label": "검색 · 검증",
+      "paperCount": 2,
+      "items": [
+        {
+          "paper": "joongang",
+          "paperLabel": "중앙일보",
+          "title": "인터넷 검색만 해봤어도…안 한 것만도 못한 한준호 검증",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9kMnNCc0pTRXpZcXF0TkRfY3RmN1AxRzVfdGNvaTg1WWRaMUxrd255MmtjNTlVV3FNbjVnSHNPNW9ZNjdFVWplbl9QR05wc2xYcE9WYWdR?oc=5",
+          "snippet": "",
+          "publishedAt": "2026-12-08T15:24:00.000Z"
+        },
+        {
+          "paper": "hankook",
+          "paperLabel": "한국일보",
+          "title": "검색만 해도 나올 ‘짜깁기 이력’ 못 거른 靑 인사 검증",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE90ZjRqbTgxVVNVVlFlRmpOTTJQYVRjQTZ4bmdKTXhsNUcxcU5KWHRQZG5ZLXZxRWEyRXVXd1l0R0FvMlIxWVJ1bGNXTFJzb1JTODdLRktEM2JzOVk5dGR4ZHA2WlZyVUhfSnczcUp0S3dYS03SAXNBVV95cUxPdGY0am04MVVTVVZRZUZqTk0yUGFUY0E2eG5nSk14bDVHMXFOSlh0UGRuWS12cUVhMkV1V3dZdEdBbzJSMVlSdWxjV0xSc29SUzg3S0ZLRDNiczlZOXRkeGRwNlpWclVIX0p3M3FKdEt3WEtN?oc=5",
+          "snippet": "",
+          "publishedAt": "2026-12-08T15:10:00.000Z"
+        }
+      ]
+    }
+  ],
   "byPaper": {
-    "chosun": [],
-    "donga": [],
-    "joongang": [],
-    "hani": [],
-    "khan": [],
-    "hankook": [],
-    "imaeil": []
+    "chosun": [
+      {
+        "paper": "chosun",
+        "paperLabel": "조선일보",
+        "title": "공무원 해고사유인 허위 학력 기재, 장관이면 괜찮은 건가",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQemZKdmVnd19vQ2tCSWw0Skd4bFpGWHlVdXllaHZ2akZEVnNxWFMxNXhuSTJBLVNHaGtnMVlSRXIzeVpNUmVPcHQ1VDlWaE8xMERvLURpdUZUWHctZ3M1Y2wzY2RmdWxaUDNNY3FMY3FLeWpMZVkwYU9yX0lidXdLV2VDVTJaUQ?oc=5",
+        "snippet": "",
+        "publishedAt": "2026-12-09T15:20:00.000Z"
+      },
+      {
+        "paper": "chosun",
+        "paperLabel": "조선일보",
+        "title": "K 프리미엄 시대에 ‘K사법’만 南美 수준 만든 이재명 정권",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPelNjRkI3NUJ6b1FPeG5Xc3dFd1RmMTQ1dTJwUWEyZjhhVnhlcU5zbWFhbzFrcHFaa2pLYjR5MUNxMmNyaTNhd0YydVkxZFBaclVCVTNVZmY4QV90SHUtcGlOQWlHX2thOTMydzdLX0pseDhiZ1NvR21xSkJSSmxHLWY0d3Q3Zw?oc=5",
+        "snippet": "",
+        "publishedAt": "2026-12-09T15:10:00.000Z"
+      },
+      {
+        "paper": "chosun",
+        "paperLabel": "조선일보",
+        "title": "말따로 행동따로 ‘김성환 리스크’에 발목 잡힌 한국 경제",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZTFsTXljblhETzNKTFBQcm8zSU5rdGhpTHM4OFo2NWIyMU14LXVEQkVKVkNjUUNlWTliTG9FNEtfOHRfQmx2amhTXzFSazQwaGFUcXhGQ1pNVFlacUl6VDVjXzhZOVk1WTBnU19hZ3lwLXJ3UTZ1dFFpbmQwZ2k2Mmg0SjRhUQ?oc=5",
+        "snippet": "",
+        "publishedAt": "2026-12-09T15:08:11.000Z"
+      },
+      {
+        "paper": "chosun",
+        "paperLabel": "조선일보",
+        "title": "\"죽었다 깨어나도 기각 못한다\"던 탄핵안, 너절한 잡동사니뿐",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQc3VlTmFCN3ZNMC1mMy11MGptaVBsSXZ2YXhmanEzRFBuVndPN1ZsNF9MMlF0YUpWejVhRzVFYXdqUEJycFI5RWlnV1pBZnh0d0JxWERiS05RS1FBVEpaa19rZjlMNVl1QVlGWnZmZUl0a1cxSVhMaFVucFpYRXRyQkVQdnlLUQ?oc=5",
+        "snippet": "",
+        "publishedAt": "2026-12-08T15:25:15.000Z"
+      },
+      {
+        "paper": "chosun",
+        "paperLabel": "조선일보",
+        "title": "이화영 변호인이 먼저 ‘거래’ 제안, 이래도 대북송금이 조작인가",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYlc1Mi1OQmhQZ0xCR2tQRGxySjJUX3RpTjVFdjVjUHJrbVRLZC1WTFVBOXhOdjVWM0lOMHNaNXBUQ3BPcktvdE93aUMyemNLRC1PVEhac2laX2Y4cWE0RVNMRTh6OE9YZEZURDRkNXpOa25LTGFRdHgyYWZJYnJhcENnTGd5QQ?oc=5",
+        "snippet": "",
+        "publishedAt": "2026-12-08T15:10:00.000Z"
+      },
+      {
+        "paper": "chosun",
+        "paperLabel": "조선일보",
+        "title": "일자리 지키려 ‘더 일하고 덜 받겠다’는 獨 벤츠 노조",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQR2N5Q1FGaDY1bEN4cHhLRDRMaG1nU2N6Zm1fV1J3OEpZby0yMWdzWFZPLU9iQVBoRHg1OW8wSEhtV2EzckJNSjJKeERoVFRBcmJaRUk4TVR0SW95RHN0V2FRNjN0OV9BVnFDX3RpSGVabWtzcFROMGZSVnBZUGdkQmJqaDY3Zw?oc=5",
+        "snippet": "",
+        "publishedAt": "2026-12-08T15:00:00.000Z"
+      }
+    ],
+    "donga": [
+      {
+        "paper": "donga",
+        "paperLabel": "동아일보",
+        "title": "국민소득 4.5만 달러… 일자리-내수 위해 서비스업 빗장 풀 때",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xN3FXS0pZQ2h6UW9sV29tV1J4VW1PalA4TmRFRVpjNG5wSmMtUnBQRE1WX0p2Yk5zZXJPWFlJODZRQTVhQ0xJOWRMcWRDdVhpc1RKREdkRndCRlNLX21xYXRvdjFVU3R5VmhaZGxkRTJQSlBGcFHSAWZBVV95cUxORzN5a19qeEU4T0F1UU9ZZjN1SkxHZGZtNTIxNFdwcTVzSVZLTVVKTGxicnJ5VkE0eUZPMUpUbE9sZmpYN2k0elVjcXJnS0RJZ0Q5ZnNGYUNWOG5BdjRlTC0zTTVuNUE?oc=5",
+        "snippet": "",
+        "publishedAt": "2026-12-09T14:30:00.000Z"
+      },
+      {
+        "paper": "donga",
+        "paperLabel": "동아일보",
+        "title": "핵잠-핵연료 협상 1년 넘게 답보… 대미투자와 보조 맞춰야",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5vVXktSXVUWkFtTUlSaWVfWXA1aUlkazRZVlFZanZKdE1jZGJrS0xpd1U4OVYzLW1PYzFpZ09yQ2cyMlVlSllYQmF6cTBxa0gzS1ZBOG9LOWVzVVJaRHBqN1A5OFFfMG9Xd29xTFliRWhvUmV5QkHSAWZBVV95cUxPQWlWeDFrTmE3eW5ENVBKUnc5RTVvNGl6WHFSMEdYTGV0NHU0UGlkU3JlNXVsNTBzckdXdjBxeURCN1NFX3dCRkZwS0RHSTRaMUxURm5NdTU5THdvU0dxWEhMendmVlE?oc=5",
+        "snippet": "",
+        "publishedAt": "2026-12-09T14:27:00.000Z"
+      },
+      {
+        "paper": "donga",
+        "paperLabel": "동아일보",
+        "title": "촉법소년 연령 13세로 하향… ‘사이다’ 처벌로 끝나선 안 된다",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oRmJPdjZCM25TM0JZMmJWdFk4X1N1M21rbDE5WnYzemdxRGhNdGxBNXVyWWROUlJ5Y1YzRHB5WDM0OGtwSjYzM1ZJd2IwT1ZxTDhCaHB6R0NQb09xb3lSU2d0cDdfXzZwcWJ1SkNXTGJyVTI2UGfSAWZBVV95cUxQLUdnNTZXRXV1akdONTZSbVFTcHRjYjBLRm1DLV9yTEpkdks1VUxCN0ZlemQxWHpYRk5rWUdJOGtUcTBFQTkxajB3M2hqN2Vib1ZWVG43ZllTN3VWbVphQWJwdGVDVVE?oc=5",
+        "snippet": "",
+        "publishedAt": "2026-12-09T14:24:00.000Z"
+      },
+      {
+        "paper": "donga",
+        "paperLabel": "동아일보",
+        "title": "2달 만에 대미투자 2차 송금 검토… 깜깜이 투자는 안 될 말｜퍼가기",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbFYtcDhCQ3pycnJpZGc0bE15RWtFT3pQMjFaNjRteEFBYW5RZVI0NkF0TzhNYzdEREJGY0Z3NE9XTmUtT3FNLXVmOE1pOGJ5d2MzSzVicm1nbnEwOTM0eGtRY1A2LU05YlpvTy1JU3FwVHVrLWtuaUpFQl91RmhOeA?oc=5",
+        "snippet": "",
+        "publishedAt": "2026-12-08T23:29:34.000Z"
+      },
+      {
+        "paper": "donga",
+        "paperLabel": "동아일보",
+        "title": "여당은 자제하고, 법원은 의연해야｜퍼가기",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQVEteE9LOWR1UkRlUG9iYnNuOGpsNFBxTV9rMk4wblozdEZ0LXdvX1VNMWlIM2FIUFI3WnZGM1JwTWNLVVdsQlJFbjRZYmNGdm9WTVA4R1VwNjdXSWhxT0dsbno4cXYwWHh0dThlNlJFcTBUR0oySWhrLTJGMnpzZA?oc=5",
+        "snippet": "",
+        "publishedAt": "2026-12-08T17:12:47.000Z"
+      },
+      {
+        "paper": "donga",
+        "paperLabel": "동아일보",
+        "title": "한준호 청문회는 시간낭비… 당장 자진사퇴나 임명 철회를",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBTakNkS1hubl9JZHlqMTZMSzk2VGEyb1J0d0ZaS3M1N3lpZXFCT05wOWhCSXY4enpLV3VWNHpZUTkzbklLS3hITFo0SWVxZ00tUEhVS3QzcWR6Z2JpckhtSVdyVjVoaTBpS2RNS3pUMFlUb3Z1aGfSAWZBVV95cUxObDRmSzRGOElteXlfRzJ2SVZ6b052akFuTjJVWGZvM3RiM3JJTTNNT1dFOE40VHE2ckRYWmtGV0o4VGh6UzJQOFVRbllLOGk1SmxnRWhUTndlVkgzZzNFYlZmcXBiQ2c?oc=5",
+        "snippet": "",
+        "publishedAt": "2026-12-08T14:30:00.000Z"
+      },
+      {
+        "paper": "donga",
+        "paperLabel": "동아일보",
+        "title": "여당은 자제하고, 법원은 의연해야",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5vYkZKOTFDNG9HYWFFOEEwOHRSNW1wUlA2Y2V5MUxSQ3NtUmpPamlDUnhMcU5oa0Rxa1hDVFRjRnF0a1c4bGJRS2ZQc2JOQjNfZnp5MVZjeE5iLVZFS1JTSFIzaGU4QjFJandWU2tJRHgxN0YwOUHSAWZBVV95cUxORkFKSTlMOGpfalZFSkxxTzc2S1VBMm5Dbm1aZ1dhVDVmSDRXcE54bnZwVXRGVmpWQ3hJMWxjVHc0YzhuRkhPZnpRdzRUQmlkZUFhTHN4VGtkMmJJSU9OMFdhaWk0SlE?oc=5",
+        "snippet": "",
+        "publishedAt": "2026-12-08T14:27:00.000Z"
+      },
+      {
+        "paper": "donga",
+        "paperLabel": "동아일보",
+        "title": "2달 만에 대미투자 2차 송금 검토… 깜깜이 투자는 안 될 말",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE94SXFpS0Q3UU80OHdMLUQxUVJ6RThlQ1FpRjhaYkRwRmdEcWdDWm5jZ2NDY3cwczZkOHBwMEtvZHJFVXRNT2UydnpEUHlUMzN6UDJIMWh5SkpwMFpHaTgzVjNCMVJUbmVReHNJ0gFmQVVfeXFMUHp2V2RuT2JrZHVtdFFHSnBOSTNsVTJSUmdickdmbHQtd0NkOXVNMlVwenFPajJtV2pnQzRIZFZVYm1VdW9zZlhyUDdtZkl0N0xvQVBkejBuWHhWU0FDMG5KazBYUEp3?oc=5",
+        "snippet": "",
+        "publishedAt": "2026-12-08T14:24:00.000Z"
+      }
+    ],
+    "joongang": [
+      {
+        "paper": "joongang",
+        "paperLabel": "중앙일보",
+        "title": "북핵이 ‘체제 생존용’이라는 강금실 국정원장 후보자",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE04b0RjT3NiVmoyRUs1akJxU3pSZE1FdTFqUDlIdGdRZHBGUW5ScmlPeHFZSjA2bzF0V0lBc0dSM0VreFZRbFNHcjZ0Ukd2eWhaT1BfaUVR?oc=5",
+        "snippet": "",
+        "publishedAt": "2026-12-09T15:26:00.000Z"
+      },
+      {
+        "paper": "joongang",
+        "paperLabel": "중앙일보",
+        "title": "일상이 된 대해킹…구시대적 방패로는 안 된다",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1QVmdjMVhKTW9QbEFvaGM0RGJJQ2U1UVd6THBTZWZSeW55MF8wY0lwbF9HWVFxbVJFbElMRVBlMnVra3BFRG04dWVmcjJ3V2xjSVRydk9R?oc=5",
+        "snippet": "",
+        "publishedAt": "2026-12-09T15:24:00.000Z"
+      },
+      {
+        "paper": "joongang",
+        "paperLabel": "중앙일보",
+        "title": "타당성도, 명분도 없이 대법원장 ‘탄핵열차’ 출발시킨 여당",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9YWnJkWUc2dGF2S29vQmdzelBIV0R4Q2hjY1Q5VENkc3pxZmtVUWJzdEhQbEZIR2NhNUJyajNQcXdfVVBIa1JtY3QtQlVVQktjcFVjRXBR?oc=5",
+        "snippet": "",
+        "publishedAt": "2026-12-08T15:26:00.000Z"
+      },
+      {
+        "paper": "joongang",
+        "paperLabel": "중앙일보",
+        "title": "인터넷 검색만 해봤어도…안 한 것만도 못한 한준호 검증",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9kMnNCc0pTRXpZcXF0TkRfY3RmN1AxRzVfdGNvaTg1WWRaMUxrd255MmtjNTlVV3FNbjVnSHNPNW9ZNjdFVWplbl9QR05wc2xYcE9WYWdR?oc=5",
+        "snippet": "",
+        "publishedAt": "2026-12-08T15:24:00.000Z"
+      },
+      {
+        "paper": "joongang",
+        "paperLabel": "중앙일보",
+        "title": "주 52시간 굴레 없는 실리콘밸리서 성공한 우리 청년들",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE83b3U1RFdFOFpBU1QxQjhtdG91Q3BMaVRQZDBfdjJ0REh5enlIbzFHUV9UQk5DVEJGUmtrLTI0dEN5aHgxTVJ2SkNRSjB0NU0xZnpVdUJn?oc=5",
+        "snippet": "",
+        "publishedAt": "2026-12-08T15:23:00.000Z"
+      }
+    ],
+    "hani": [
+      {
+        "paper": "hani",
+        "paperLabel": "한겨레",
+        "title": "한국 OECD 가입 30년, 새 이정표 세울 때",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wYmpwMThxNDdfU1RfRzVwUmFlYkRYMmJJcFVpc2RwVkpBa3ZjdWJqZ3hDcUdocUhmdnE0OFBnTlJmRmRRS2Q5QkpRd3JIanYzbVZMYjEwSDZ4a1N3WmNRTEJOdXFyNERDRlE?oc=5",
+        "snippet": "",
+        "publishedAt": "2026-12-09T10:02:00.000Z"
+      },
+      {
+        "paper": "hani",
+        "paperLabel": "한겨레",
+        "title": "G20 앞두고 안보실장 방미, 한-미 현안 돌파구 찾아야",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9SSHI4RHlQaUZETlFTZUNoZ24wU2VkUXZ3SV9yUTYwT0t4ZURrMG9VWnR5OVdfOElYaksxeVB1NUVab3BVMWY4TXVUUDRfR0pZaHdQOC1HWkhIbTZoWTJOdG80aUZELUlfMkE?oc=5",
+        "snippet": "",
+        "publishedAt": "2026-12-09T09:49:00.000Z"
+      },
+      {
+        "paper": "hani",
+        "paperLabel": "한겨레",
+        "title": "AI 숨기고 가짜 번역자로 ‘딸깍 출판’, 대책 마련해야",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15bkVjLVdudHFyenBiZFhUVV92WjVCVWVyZV9VeVppb3ppWk1UUEk1NjJuS1dGUVg3NEx2MzlTcDRrUEotRUVOb25Nak1JLVdRLUhQb0NGdktHNUpwaHlFbHk2MWZ3QXpBYlE?oc=5",
+        "snippet": "",
+        "publishedAt": "2026-12-09T09:34:00.000Z"
+      },
+      {
+        "paper": "hani",
+        "paperLabel": "한겨레",
+        "title": "민주당은 탄핵소추 숙고하고, 조희대는 사퇴해야",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB3MEVaVkRhVFo4dU04WGxHTGpTUFFHLVVjRGpPXzBtRUR3QjFyaE1tQzJuT1RBMXdZdTloLVhxZ3dBSXdMN21sREVXY2Rxd3NtZFU3cmdJckRYQWlUb21FdTZyanRkWHBCTnc?oc=5",
+        "snippet": "",
+        "publishedAt": "2026-12-08T10:34:00.000Z"
+      }
+    ],
+    "khan": [
+      {
+        "paper": "khan",
+        "paperLabel": "경향신문",
+        "title": "폐기물 순환경제 첫발, 감축 없는 재활용만으론 기후위기 못막는다",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPaDJtN0ZzWENqQXFaLVVEX3hHeUx3R0t4QmF1a2l5Q2dEVUtjbEVHVTA4X3FLNVRXVUNGcERFbVFveFFVcDVvNXNWV0xrMkJ2REhJai1qNkdxQQ?oc=5",
+        "snippet": "",
+        "publishedAt": "2026-12-09T09:41:00.000Z"
+      },
+      {
+        "paper": "khan",
+        "paperLabel": "경향신문",
+        "title": "집권여당의 대법원장 탄핵안 발의, 모두의 패배로 귀착될 것",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByM2ZxN1dZZnVqaWZYdjVoRVpIbVd2X3djSnhZbC0tcmtScWFaNkJNcHRTQnhkSFNHX2RuaHlPdkw1RjJlX1E3R3laQUh4Rmh6VHEwQzJYNy13QQ?oc=5",
+        "snippet": "",
+        "publishedAt": "2026-12-09T09:10:00.000Z"
+      },
+      {
+        "paper": "khan",
+        "paperLabel": "경향신문",
+        "title": "국민 신뢰 잃은 한준호 후보, 국무위원 자격 있나",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RUG9mX2ZCQThvVElFeXlvQi1KWmdtYy1IdnhENndiRm5jMW9VWG5uS2ZWNFhoOTNScUZxV0F0N3ktMU5kZzRhWFdGMzNuOHdpU3p2eWMwdVRXdw?oc=5",
+        "snippet": "",
+        "publishedAt": "2026-12-09T09:10:00.000Z"
+      },
+      {
+        "paper": "khan",
+        "paperLabel": "경향신문",
+        "title": "장애인 가구 열악한 주거 현실, 적극적 대책 시급하다",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9UcVB3dUp2ZnFaZm9tRmVtek8xWG1RaXZNSEdxQjY1UFlSVzB0ejJvSFpTUklkLXF6bGloV1VpNXc4dnlXczJGb3RXaEdqdTlNaGxfRFpDdldVZw?oc=5",
+        "snippet": "",
+        "publishedAt": "2026-12-08T10:24:00.000Z"
+      },
+      {
+        "paper": "khan",
+        "paperLabel": "경향신문",
+        "title": "촉법소년 연령 결국 하향, 재사회화 뒷받침할 후속대책 마련해야",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yU0VzaFpGbFkzdTlyNnh0Z29DN1FWcGFwMV9SbDVYaExoMmNISFlxMmhYeGQxeV9NMjhGOWN3Z3FMeDN6MjJzSi1Zei1weHVmUzljb3IyNURDZw?oc=5",
+        "snippet": "",
+        "publishedAt": "2026-12-08T10:23:00.000Z"
+      },
+      {
+        "paper": "khan",
+        "paperLabel": "경향신문",
+        "title": "대통령 중재에도 모호한 균열 봉합, ‘석·청’ 통합 리더십 발휘하길",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE91Q3hmUl9ZaU9mRmtBd1ZUZFJaQU94WUY5WVlnQlpXM0hCcWxJUk5XODJVRURRRzVJNm5FdHFpSjBxR0NMWnlsQ0NrWUVoaG55WVUyR2E0dUJLdw?oc=5",
+        "snippet": "",
+        "publishedAt": "2026-12-08T10:21:00.000Z"
+      }
+    ],
+    "hankook": [
+      {
+        "paper": "hankook",
+        "paperLabel": "한국일보",
+        "title": "숱한 허위로 얼룩진 한준호, 이 청문회 의미 있나",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qZDFZS3UtQW81blpMMnIwdUZfck1hbkFGTUliZHdKdE5ZU1E1aUpGS2Rodzh1MTV1MXZWQWhzX3NoeXZmRFVYNWRrWEtsSHNaMWZ2V1EtWWRfZkgyOUJqZGhOOFdTdzgtWHJsT3BRSklhX03SAXNBVV95cUxPamQxWUt1LUFvNW5aTDJyMHVGX3JNYW5BRk1JYmR3SnROWVNRNWlKRktkaHc4dTE1dTF2VkFoc19zaHl2ZkRVWDVka1hLbEhzWjFmdldRLVlkX2ZIMjlCamRoTjhXU3c4LVhybE9wUUpJYV9N?oc=5",
+        "snippet": "",
+        "publishedAt": "2026-12-09T15:10:00.000Z"
+      },
+      {
+        "paper": "hankook",
+        "paperLabel": "한국일보",
+        "title": "1인당 국민소득 5만 달러 문턱... 착시 경계, 체질 개선을",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1KUElYUW05bUEzRWJkMlJjZjVNNVR2Wm1vZEJKaEdOQjY1ZjRHNE4wUXNIVXR4SjAxLTBsNTVsMmtBRmJ0aUw3cHNZQWJqaWRFUFFpaVRra3VhVUN6NHBDZk9ZZkhyVkg0VzRfMDhZZThXRHPSAXNBVV95cUxNSlBJWFFtOW1BM0ViZDJSY2Y1TTVUdlptb2RCSmhHTkI2NWY0RzROMFFzSFV0eEowMS0wbDU1bDJrQUZidGlMN3BzWUFiamlkRVBRaWlUa2t1YVVDejRwQ2ZPWWZIclZINFc0XzA4WWU4V0Rz?oc=5",
+        "snippet": "",
+        "publishedAt": "2026-12-09T15:10:00.000Z"
+      },
+      {
+        "paper": "hankook",
+        "paperLabel": "한국일보",
+        "title": "국제사회엔 망신, 법치엔 오점이 될 대법원장 탄핵 무리수",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1MHdfMlhTTm1IcnVXRXpFcmlFeVBIdWJrT0lkX3BSRS1wRFh6RFl5dlhCc1JuRUxweVV3UnhFS29UcXZ3ZHJ1ckFrdEp0blpRUnhwQks4WjBfdEt5OUNUZDc0RGZ2ajJWLVR6YUt3?oc=5",
+        "snippet": "",
+        "publishedAt": "2026-12-09T15:10:00.000Z"
+      },
+      {
+        "paper": "hankook",
+        "paperLabel": "한국일보",
+        "title": "73년 만의 촉법소년 13세 하향, 교정 인프라 개선 병행돼야",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Ja0NrSTBvclZPSUNNWXZUdnc3MTVxc1Bpemx4UEJ3Zy1xaWdvbEgtaXNCd1AydEtWZ1dkRjBDOHhQLU5hRDNMcTktZWQzN0dBX3VmeWl1eVc3TGp4LU4tRXpuRlVKem8wMHVrQW9n0gFzQVVfeXFMTmZTQjQxaHhDVUFfdU1hSnRRR3Iza210dm80SHJuV1FwUkhXZWdJZDNyYUxKb2NaM29CR1JIa09aQ3Q5ZEFQZzg4TnZvM1l6Ull0UkFIcVlQOTNybWp0cU13WTc3c1dXdklMZWJBWkh6ZlVWWQ?oc=5",
+        "snippet": "",
+        "publishedAt": "2026-12-08T15:10:00.000Z"
+      },
+      {
+        "paper": "hankook",
+        "paperLabel": "한국일보",
+        "title": "검색만 해도 나올 ‘짜깁기 이력’ 못 거른 靑 인사 검증",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE90ZjRqbTgxVVNVVlFlRmpOTTJQYVRjQTZ4bmdKTXhsNUcxcU5KWHRQZG5ZLXZxRWEyRXVXd1l0R0FvMlIxWVJ1bGNXTFJzb1JTODdLRktEM2JzOVk5dGR4ZHA2WlZyVUhfSnczcUp0S3dYS03SAXNBVV95cUxPdGY0am04MVVTVVZRZUZqTk0yUGFUY0E2eG5nSk14bDVHMXFOSlh0UGRuWS12cUVhMkV1V3dZdEdBbzJSMVlSdWxjV0xSc29SUzg3S0ZLRDNiczlZOXRkeGRwNlpWclVIX0p3M3FKdEt3WEtN?oc=5",
+        "snippet": "",
+        "publishedAt": "2026-12-08T15:10:00.000Z"
+      },
+      {
+        "paper": "hankook",
+        "paperLabel": "한국일보",
+        "title": "주 52시간 특례 전에 유연근로제 간소화부터",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE55RVFubHRhWkRnZTBYb0piSnBnVk5aV2pRdy1HUkpvTTJGdm9nQkFyUV94bndlNmgwX3FfcU9GYlZSMzNMX3pxZE8zeE9pSHRVNlZNcmRFV2lJelRkSmVKOFhxclpkVHJuNmEyM2VQc18tOXPSAXNBVV95cUxOeUVRbmx0YVpEZ2UwWG9KYkpwZ1ZOWldqUXctR1JKb00yRnZvZ0JBclFfeG53ZTZoMF9xX3FPRmJWUjMzTF96cWRPM3hPaUh0VTZWTXJkRVdpSXpUZEplSjhYcXJaZFRybjZhMjNlUHNfLTlz?oc=5",
+        "snippet": "",
+        "publishedAt": "2026-12-08T15:10:00.000Z"
+      }
+    ],
+    "imaeil": [
+      {
+        "paper": "imaeil",
+        "paperLabel": "매일신문",
+        "title": "먹는 임신중지약 허가, 철저한 안전관리로 부작용 최소화해야",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9GTGNjdjdXWGJpUEhReTgtZXBURFRtUE5HUTlhWU1jWldXSEU2ZnJZN051azdOYWtUQTBtT1R2ZWltc0lBRnZZWG5RQWpscjkxN2JxYmY1X1R1anVieWN0ejZR?oc=5",
+        "snippet": "",
+        "publishedAt": "2026-12-09T20:00:00.000Z"
+      },
+      {
+        "paper": "imaeil",
+        "paperLabel": "매일신문",
+        "title": "SK와 손잡은 대구, AI 산업 생태계 구축의 기회로",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9MS3Rmc0stTHBtN01SYXNxVGtNUTdNMzV1emJaVnZ1bDI4RzBtNlpfeWVSWUF6TWloNTJORDZuR3RvT0RfR1luMTRSNnpYRlVhYVhmMUJSU2NfcE1SN2lJNXpB?oc=5",
+        "snippet": "",
+        "publishedAt": "2026-12-09T20:00:00.000Z"
+      },
+      {
+        "paper": "imaeil",
+        "paperLabel": "매일신문",
+        "title": "헌재엔 당근 주고 법관은 협박, 조희대 탄핵 추진의 속셈",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9UVUdRWGp4anpENmc1Q1ZJY3JpMHhwbFR0WGNaRmxrRnhROFBzOHNCa0w2T19PdzVUX0Q2X0VmQlFUaVYydDNvekE2NmZ1QlEwQ1BJZUhQVXZIVnVxR3B2VWp3?oc=5",
+        "snippet": "",
+        "publishedAt": "2026-12-09T20:00:00.000Z"
+      },
+      {
+        "paper": "imaeil",
+        "paperLabel": "매일신문",
+        "title": "도시철도 4호선 공론화, 철저한 검증과 숙의로 진행해야",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Ha0VpVFNzZkpFT3dfZldnQzFVclJpYTlkN0ZLMmFGSHlNV3MzbG9ZTXYxQXllY1l6SWh0NnRpd1BZU18ySUxKc1VMOUo2dUhJR2paRjNoY3ZxMmNfeTI5MGJ3?oc=5",
+        "snippet": "",
+        "publishedAt": "2026-12-08T20:00:00.000Z"
+      },
+      {
+        "paper": "imaeil",
+        "paperLabel": "매일신문",
+        "title": "민주당 대법원장 탄핵 속도전, 동참자들 의원직 걸어라",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9VRkkxT0ctbk5URlprNU9iZy1nUHV6X3hCTldSZnZjRDU0WE1GWEswNDBUSnY4ZHM1Umk3WENNSnFmNVE2UDFGVXZreUZBS0hCNmsyQi1KTmdBSmpCX3JXT1hn?oc=5",
+        "snippet": "",
+        "publishedAt": "2026-12-08T20:00:00.000Z"
+      },
+      {
+        "paper": "imaeil",
+        "paperLabel": "매일신문",
+        "title": "`가짜 인생` 한준호 장관 임명 강행 시 조기 레임덕뿐",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAtYkhFVGp1SmxpeWFlVENXNFNqdnVCZEZGWWM1QldpQzJnN3NOQVo4TjdTbEhkSi1rQU9IMUxmR2VqUmdHV2UwRDFiVnFTQUFPSmRuR29sb1VhQVpWdVJ0SUJ3?oc=5",
+        "snippet": "",
+        "publishedAt": "2026-12-08T20:00:00.000Z"
+      }
+    ]
   },
   "weekly": {
-    "from": "2026-12-02",
-    "to": "2026-12-08",
+    "from": "2026-12-03",
+    "to": "2026-12-10",
     "days": 7,
     "papers": [
       {
@@ -59,11 +553,7 @@
         "count": 36,
         "keywords": [
           {
-            "word": "탄핵",
-            "count": 5
-          },
-          {
-            "word": "헌재",
+            "word": "내란",
             "count": 4
           },
           {
@@ -71,7 +561,7 @@
             "count": 4
           },
           {
-            "word": "내란",
+            "word": "탄핵",
             "count": 4
           },
           {
@@ -79,7 +569,11 @@
             "count": 4
           },
           {
-            "word": "반대",
+            "word": "헌재",
+            "count": 3
+          },
+          {
+            "word": "대북송금",
             "count": 3
           }
         ]
@@ -87,30 +581,30 @@
       {
         "id": "donga",
         "label": "동아일보",
-        "count": 43,
+        "count": 44,
         "keywords": [
           {
             "word": "퍼가기",
-            "count": 6
+            "count": 7
           },
           {
             "word": "미래기금",
             "count": 4
           },
           {
-            "word": "많은",
+            "word": "계엄",
             "count": 3
           },
           {
-            "word": "조작",
+            "word": "반도체",
             "count": 3
           },
           {
-            "word": "기소",
+            "word": "기술탈취",
             "count": 3
           },
           {
-            "word": "특검",
+            "word": "대형",
             "count": 3
           }
         ]
@@ -122,14 +616,6 @@
         "keywords": [
           {
             "word": "예산",
-            "count": 5
-          },
-          {
-            "word": "대법원장",
-            "count": 4
-          },
-          {
-            "word": "탄핵",
             "count": 4
           },
           {
@@ -141,27 +627,27 @@
             "count": 4
           },
           {
-            "word": "시한",
-            "count": 2
+            "word": "대법원장",
+            "count": 4
+          },
+          {
+            "word": "북핵",
+            "count": 3
+          },
+          {
+            "word": "못한",
+            "count": 3
           }
         ]
       },
       {
         "id": "hani",
         "label": "한겨레",
-        "count": 22,
+        "count": 23,
         "keywords": [
           {
             "word": "내란",
             "count": 4
-          },
-          {
-            "word": "사법부",
-            "count": 2
-          },
-          {
-            "word": "자성",
-            "count": 2
           },
           {
             "word": "예산안",
@@ -174,36 +660,44 @@
           {
             "word": "처리",
             "count": 2
+          },
+          {
+            "word": "신속",
+            "count": 2
+          },
+          {
+            "word": "집행",
+            "count": 2
           }
         ]
       },
       {
         "id": "khan",
         "label": "경향신문",
-        "count": 22,
+        "count": 24,
         "keywords": [
           {
             "word": "내란",
-            "count": 5
+            "count": 4
           },
           {
             "word": "시급하다",
+            "count": 4
+          },
+          {
+            "word": "한준호",
             "count": 3
           },
           {
-            "word": "학교",
+            "word": "막은",
             "count": 2
           },
           {
-            "word": "유죄",
+            "word": "시민들",
             "count": 2
           },
           {
-            "word": "이게",
-            "count": 2
-          },
-          {
-            "word": "탄핵",
+            "word": "부끄러운",
             "count": 2
           }
         ]
@@ -215,58 +709,58 @@
         "keywords": [
           {
             "word": "한준호",
-            "count": 4
-          },
-          {
-            "word": "분열",
-            "count": 3
-          },
-          {
-            "word": "아니다",
-            "count": 3
-          },
-          {
-            "word": "김정",
-            "count": 3
-          },
-          {
-            "word": "시진핑",
-            "count": 3
+            "count": 5
           },
           {
             "word": "대법원장",
             "count": 3
+          },
+          {
+            "word": "탄핵",
+            "count": 3
+          },
+          {
+            "word": "무리수",
+            "count": 3
+          },
+          {
+            "word": "아닌",
+            "count": 3
+          },
+          {
+            "word": "폭주",
+            "count": 2
           }
         ]
       },
       {
         "id": "imaeil",
         "label": "매일신문",
-        "count": 26,
+        "count": 28,
         "keywords": [
           {
             "word": "집중",
             "count": 4
           },
           {
+            "word": "강행",
+            "count": 3
+          },
+          {
+            "word": "대구",
+            "count": 3
+          },
+          {
             "word": "수도권",
             "count": 3
           },
           {
-            "word": "대구경북",
-            "count": 2
+            "word": "한준호",
+            "count": 3
           },
           {
-            "word": "현안",
-            "count": 2
-          },
-          {
-            "word": "직접",
-            "count": 2
-          },
-          {
-            "word": "챙겨달라",
-            "count": 2
+            "word": "장관",
+            "count": 3
           }
         ]
       }

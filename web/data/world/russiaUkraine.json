@@ -2,33 +2,937 @@
   "region": "russiaUkraine",
   "label": "러시아·우크라이나",
   "range": {
-    "from": "2026-12-03",
-    "to": "2026-12-09"
+    "from": "2026-12-04",
+    "to": "2026-12-10"
   },
-  "updatedAt": "2026-12-08T21:16:39.112Z",
+  "updatedAt": "2026-12-09T21:30:33.627Z",
   "ai": false,
-  "overview": "",
+  "overview": "최근 1주 러시아·우크라이나 관련 국내 언론 기사 280건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 전쟁·안보 분야의 「젤렌스키 \"러시아, 북한군 5만명 추가 파병 추진\"」(기사 8건)입니다.",
   "stats": {
-    "articles": 0
+    "articles": 280
   },
   "themes": {
     "economy": {
       "label": "경제",
       "summary": "",
-      "keywords": [],
-      "items": []
+      "keywords": [
+        {
+          "word": "김정",
+          "count": 11
+        },
+        {
+          "word": "협력",
+          "count": 10
+        },
+        {
+          "word": "베트남",
+          "count": 10
+        },
+        {
+          "word": "방문",
+          "count": 9
+        },
+        {
+          "word": "귀국",
+          "count": 8
+        },
+        {
+          "word": "중국",
+          "count": 8
+        },
+        {
+          "word": "방중",
+          "count": 7
+        },
+        {
+          "word": "유럽",
+          "count": 7
+        }
+      ],
+      "items": [
+        {
+          "title": "北 ’경제통’ 김덕훈, 러시아 방문 마치고 귀국…경제협력 논의한 듯",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "北 김덕훈, 러시아 방문 마치고 귀국…통일부 관련 동향 파악 중",
+              "source": "아주경제"
+            },
+            {
+              "title": "김정은, 중국방문 마치고 귀국...경제팀은 러시아로",
+              "source": "YTN"
+            }
+          ],
+          "span": "12.05~12.07",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "北 ’경제통’ 김덕훈, 러시아 방문 마치고 귀국…경제협력 논의한 듯",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5iVXZwVlY5SkFqakZDT2l4UnZfR3lhUXVvdDlBMElzbUJycUIza2ZxN0RwazQ4TmlkcDNUZWhERTlaRERDdlVjal93c1BTSDFXdm1YS0JYT0g4OTBpMWhLdUJsODVhNmM?oc=5",
+              "source": "연합뉴스TV",
+              "publishedAt": "2026-12-07T04:54:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "北 김덕훈, 러시아 방문 마치고 귀국…통일부 관련 동향 파악 중",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kLXg2OVNBck9vc2dfVVhyTEgxcWxwbEN0ck5NczZCUWl2cF9abERFOTVQYzZhMzdMS0NIaWV1MEhERncycXdCS0U3RXNNb1o2VzFuR1RQVS00d9IBWEFVX3lxTE1HZ19yZGJ6QUtxandVYVBCQWNTc2UxRnEtYjFlTTI0RmFjOEdnVlN5bFVZb0E1NkhmT3dqOEZZS051YmNYQzR2cFotRUg5R1dNTzNyNUd5aFg?oc=5",
+              "source": "아주경제",
+              "publishedAt": "2026-12-07T02:17:17.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "김정은, 중국방문 마치고 귀국...경제팀은 러시아로",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBSV1laczZxU2kxSHkyNG54MGNaOHVjSExiUElFVV9FZjdKVnMwT0JCMWhoRXNlN1pCRS16RVJ2TVdraTRMXzVDSGRTZ21BQkhOUG1UdmViMWR5Ymd2Rnc?oc=5",
+              "source": "YTN",
+              "publishedAt": "2026-12-05T01:42:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "중국·러시아·몽골, 안보 협력 강화...외부 간섭 배제·경제회랑 건설 가속",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "베이징서 중국·러시아·몽골 안보회담…'외부간섭 배제' 강조",
+              "source": "연합뉴스"
+            }
+          ],
+          "span": "12.09",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "중국·러시아·몽골, 안보 협력 강화...외부 간섭 배제·경제회랑 건설 가속",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91ak9fdkhkS0JXSlpyTjVjZF9YSFhmeS1udmt3UzFnVlpoLTVGeVFPMXBOWVFsX3ZMQ2t5LWg0TnRtVm9Cc0dVQUhZeE1xYmFybllOSm15dTBVaGZ0MFFzd2VVNjYyUDA?oc=5",
+              "source": "M이코노미뉴스",
+              "publishedAt": "2026-12-09T05:22:13.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "베이징서 중국·러시아·몽골 안보회담…'외부간섭 배제' 강조",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBeWhGLXY4aXZ1NWY4OTZwX2dNMWFvcm5uWWgxN2U2M0hpNlFmYkhURXl5RktpUlZOS2tXaDZxRGZkZ0J5cEU3dk5INlVFVlJiLTlTWkxSS3ZCMGvSAWBBVV95cUxPWU44VWZuWUJ5ZjZfQzNmNm1yRXRJbjVtWlppQ0x3a0FkT3F4YW9ZMnFlX2NUSmJEYmZrSW9HbE9EQk01aGcxNlVRYTB6YlRjV3BnQnJMbHltTDBQTXVnUUs?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-09T04:27:53.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "알로사 러시아 증시 하락세 속 2%대 상승 마감",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "러시아 증시 알로사, 2%대 상승 마감하며 66루블 기록",
+              "source": "شبكة تواصل الإخبارية"
+            }
+          ],
+          "span": "12.06~12.09",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "알로사 러시아 증시 하락세 속 2%대 상승 마감",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9kV1E4UEhwZ1ZXUmZOQl9PVklfTEtXRUxGaHVuN0VXdDZMeWZhZFlGM0NjeDA2WFYya1BTWHFSYnFyUG9MeGpzcC1xUQ?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-12-09T03:50:06.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "러시아 증시 알로사, 2%대 상승 마감하며 66루블 기록",
+              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Ib2JpcDd5X05zQUZlbGZJRUNsSWZsVVBUZU1zSkVLNXJ2WXBwdkpKWlltdWxDTFBhVTA3M0V6cjdvaFNvZ2FTb29uU0tPMDhCcVBj?oc=5",
+              "source": "شبكة تواصل الإخبارية",
+              "publishedAt": "2026-12-06T11:42:01.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "전쟁에 재정난 커진 우크라…IMF와 16억 달러 대출 협상 마쳐",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "우크라이나, IMF와 16억 달러 지원 합의",
+              "source": "데일리바이트"
+            }
+          ],
+          "span": "12.07",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "전쟁에 재정난 커진 우크라…IMF와 16억 달러 대출 협상 마쳐",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBVWnFIQ0hGd2JfWDkyUkRxbkhlTlVTWi0yQVNTOXNyRXlkUG9DUF9Xb05ITHpibU1FdjRLX2pUY3N3MXZKdmpfQXJ5VVdNbkw3ank2RVJUWVp2N2xjZTB3VtIBeEFVX3lxTE5qQk4zbWR6Q3R1SGxuLWlpSTlNMXlfOThneTRSTXZwMS1LYWwxb1VZelhyYVZtNHdzV09MY0dvUzhZUWxSbjFreFBDNFJMSTBNVWo5VW5rMHJwajBXME1LeFhjY3FjS0RFR3UzdmtVRHhPdDVEdVRGNw?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-12-07T07:11:40.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "우크라이나, IMF와 16억 달러 지원 합의",
+              "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYmxRRllsRG00eEdZNS1jbUhiVlhUbE8tME5fQXBIa05mcV9uVjZfc29NZ1g5Qk5uY283TjZsaVZPbnEwVnY1VEdWT2t6UVYxNENrLVNuc1k4dnZUTk55bjB0MFRzWnBtQ0VzY3hfb1prai1uaS04Wk1ZNHNWQ1JTZnoxMkJYQk5qMkwxNVRWa2phUEdkTHR5bQ?oc=5",
+              "source": "데일리바이트",
+              "publishedAt": "2026-12-06T15:23:21.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "'김정은 방중' 때 러시아행 北 대표단 어제 귀국‥경제협력 논의한 듯",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "'김정은 방중' 때 러시아 간 北경제통 귀국…경제협력 논의한 듯",
+              "source": "연합뉴스"
+            }
+          ],
+          "span": "12.07",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "'김정은 방중' 때 러시아행 北 대표단 어제 귀국‥경제협력 논의한 듯",
+              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBYdkQxd3hyYWZwaVRqbU91TUlFanFyQ0JrOWhNa1dBZXVKRVBfNFBrbHdvcDJjZUl1ZDJ4TFoxSm5iSUhIUVItLVJZS0c4WllKUE15djJMWVA5RGI3bGhaN0Y5ZnJEQUN2cGF0TThKOS0tTHFuOTQtbtIBeEFVX3lxTE5jNHI3MWxYOWtGVmZFd1JBQ1FCLWVZZXhuMGdZRHM1aDFROTAwczVneWd6Z21XTGZkRFRFU3EtTi1JVThwRk5BTEsyRjNGNHdJcU5fNWlGUEhpMXBXOGRIWWFpZFpPc1ozYzVGZ2JLd3JYV3FYb1ZtLQ?oc=5",
+              "source": "MBC 뉴스",
+              "publishedAt": "2026-12-07T04:10:36.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "'김정은 방중' 때 러시아 간 北경제통 귀국…경제협력 논의한 듯",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yUmEzRDAxX0VwMmx5LWxYOHdPT3h5Q05rOVRfTUNaMXY1YlAxd1Q4ZnJ1QU5vTE9GZ3VnRGdxRnNTZTk2LUJOckQ3Z0lqNlgtR2tia1Z1NXppek3SAWBBVV95cUxOaW9JWkRJVHNYaDBnUy1IaGt3bkxBSXJXT0MwX0FxaGdobzBIX0k1bWI0cExhc3ZlWmk5ZUduYnVkUGhXV2VPNGtlUWJRVUZ2TkRrX29tbTlVZDVLOUpiSkM?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-07T02:46:57.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "드미트리 체르니셴코 러시아 부총리가 베트남을 공식 방문할 예정이다.",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "12.08~12.09",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "드미트리 체르니셴코 러시아 부총리가 베트남을 공식 방문할 예정이다.",
+              "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMXhIOHJ0S2xVeHNJUDFNT044d1IwRmEtRTJUOHMxdi1yaWZSamlhQS1LZi1Rei02R3lXcENqQjZhNUdXVVMyeGVUZTNpd2p4UEtycVVPbm14NkZsQzlueUlpSWFRVTV2dlgyXzBEb0dHbHJBcHBzTGx3TW5vanFQMzJSVHZqaGhNWHRuUzlzNG94NHJ0RUxEbi1tZU5PTVBUdDFzd0syWTVyM1hwYUZWdg?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-08T17:31:46.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "드미트리 체르니셴코 러시아 부총리가 베트남을 공식 방문하여 제26차 베트남-러시아 정부간 위원회 회의를 공동 주재했습니다.",
+              "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPYTlqQUVkTDZ2blFqeTFXR0czSGNVajZMN2ZUM043Mkx5WHlYSm1PdDk1NHIwdUt0X0EwVGVyZmFqXzFyOEF6aEVfYzRXcC1JVW1iaTAyWkVnNVF5bHFCTC1rZjdsaVo2WlZiWF9nTkpPVkVQM2dUQUVDalpkb0pkLUJYVl80RnlOMDAtMUotQnpxTjJ0NEVUVndCRXhxT2w4c0F0NEctdVBsOEFlalV6ajB0OXIyeVMxaXlFVEFIWHRqUEZaR2d0cFlaSm5BME5YVUI5SmRGREl6UWRiN0dENkVaUzQxNTNJVUJ0V3RpWC0?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-08T10:33:15.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "드미트리 체르니셴코 러시아 부총리가 당 민 코이 주베트남 러시아 대사를 접견하고 제26차 베트남-러시아 정부간 위원회 회의를 적극적으로 준비하고 있다.",
+              "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNbXRkQTY4QWdKNXdXeko3Wjd0N0lsc1k4UF9RNmxiSGpWVExlaUFWcWdJZHMwX3BEU2t0d01FVnhHeFI3YjY4bzVETEhtLV9mby13bExQSjl1a09QTUJOR2w5SngxUjN5dGhxWnlHVzUyZkxQSjBaem1wVnh6SVp2UThLaHJEdTZYcDJDWmVtVEpTdFF3NFVTalBQc3oxU3lnLUdMTWwyVHE1WUJSTUNCU0RjbUhFdE5VcTY5TVVlLTBnVkJRWU44WXFyQ2FBVlJsQUZsR3hXYWJFbFF5czlzN2RKSkVQYVYxQjNIY0RhWi04X2VGWFNqZ0lYYw?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-08T08:10:08.000Z",
+              "kind": "news"
+            }
+          ]
+        }
+      ]
     },
     "war": {
       "label": "전쟁·안보",
       "summary": "",
-      "keywords": [],
-      "items": []
+      "keywords": [
+        {
+          "word": "우크라",
+          "count": 23
+        },
+        {
+          "word": "젤렌스키",
+          "count": 16
+        },
+        {
+          "word": "푸틴",
+          "count": 12
+        },
+        {
+          "word": "북한군",
+          "count": 9
+        },
+        {
+          "word": "추가",
+          "count": 9
+        },
+        {
+          "word": "지원",
+          "count": 8
+        },
+        {
+          "word": "독일",
+          "count": 8
+        },
+        {
+          "word": "드론",
+          "count": 7
+        }
+      ],
+      "items": [
+        {
+          "title": "젤렌스키 \"러시아, 북한군 5만명 추가 파병 추진\"",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "젤렌스키 \"러시아, 북한군 5만 명 추가 파병 추진… 유럽 안보 직접 겨냥\"",
+              "source": "타임뉴스"
+            },
+            {
+              "title": "젤렌스키 “러시아, 북한군 5만명 추가 파병 받을 것”",
+              "source": "강원도민일보"
+            },
+            {
+              "title": "젤렌스키 \"러, 북한군 5만명 파병 계획 중…우크라 겨냥 아냐\"",
+              "source": "JTBC"
+            }
+          ],
+          "span": "12.08~12.09",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 8,
+          "articleCount": 8,
+          "articles": [
+            {
+              "title": "젤렌스키 \"러시아, 북한군 5만 명 추가 파병 추진… 유럽 안보 직접 겨냥\"",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4wcUxjRnRGT19lUWRQd18tVWFKQ19nel9LUG9QcUoxeWVfdHl3eWZIeTJsTHhQekFSNThPN1dJS0tNZ2RBVC0xR2FEVnh6WkJ3Z181NQ?oc=5",
+              "source": "타임뉴스",
+              "publishedAt": "2026-12-09T01:14:02.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "젤렌스키 “러시아, 북한군 5만명 추가 파병 받을 것”",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9OWTdYb0hmQ19FMVB5SkJXYzdWWkhZVHAyQVQ4WVZOS1NrZXh6VlF1T1VYbkllMDlJU0h1ck9lejMyanNIX1NHaWE3SXRmaFhYQ0JDRnVKVGs2S2Z4RGxNMEEza2t5cVpX?oc=5",
+              "source": "강원도민일보",
+              "publishedAt": "2026-12-09T00:05:49.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "젤렌스키 \"러시아, 북한군 5만명 추가 파병 추진\"",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XZ2g4VEgzeEhCVFpadGF2SnMzUzkyc3lYU1BJRF9GOW9wT0xpT2gtMlVMX2ZyUlAzUGM2UHREMGdGRkdQT1UyQ0M0Y0h3dUJfcm9NeGVaXzNrNzE4MHNsSVU4NUhxVDV2?oc=5",
+              "source": "한국NGO신문",
+              "publishedAt": "2026-12-08T22:35:46.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "젤렌스키 \"러, 북한군 5만명 파병 계획 중…우크라 겨냥 아냐\"",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9iMG14WjVSQnlwaXB6ZUhvcktZd3JfNFhQUkYyYmVjU2lwZHZtYVVaVHpEMmwwNEJkVFlvQzlYNHpLQXk2SWs5VV9LU3ZfRHJyTlRtSQ?oc=5",
+              "source": "JTBC",
+              "publishedAt": "2026-12-08T21:30:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "젤렌스키 \"러시아, 북한군 5만명 추가 파병 계획…전쟁 확대 획책\"",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42YmpLTWRPaGd1NnkyNHhUbVdzcXhLS0dmaV9vV2dRN0l6d0tHNWM1cUNjbU5DZUhtdWZTRFZwbF9DN0JZZy15V3VuZl9HdVJac3dzYlBnaEFJQQ?oc=5",
+              "source": "파이낸셜뉴스",
+              "publishedAt": "2026-12-08T20:58:40.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "젤렌스키 \"러, 북한군 5만명 파병 받을 계획\" 다시 언급",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE40VXRWUzFXUF9yV0FTbzR4ZXQ0VmVVM1BSUWxTOUNMVlpWVzVWZUdXcllKZXRkc18zYVl2anIzV2g0WTJGNHVBeDN0aUtVbG5GcEFaLXY0UVRFWGF6d3ljdNIBYEFVX3lxTE40VXRWUzFXUF9yV0FTbzR4ZXQ0VmVVM1BSUWxTOUNMVlpWVzVWZUdXcllKZXRkc18zYVl2anIzV2g0WTJGNHVBeDN0aUtVbG5GcEFaLXY0UVRFWGF6d3ljdA?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-08T19:11:01.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "\"독일, 우크라에 표적 정보 제공…군사지원 강화\"",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "“독일, 우크라 군사작전 지원 확대…’표적 정보’ 제공“",
+              "source": "연합뉴스TV"
+            },
+            {
+              "title": "\"독일, 우크라에 '표적 정보' 제공…사이버군 파견 검토\"",
+              "source": "연합뉴스"
+            }
+          ],
+          "span": "12.07~12.08",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "\"독일, 우크라에 표적 정보 제공…군사지원 강화\"",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1UUHEyQTNoTEpleUVlNEJPVGUybGt4YjJaVnBRdWI5VEFKcXA4MGhDeUlaY3pWeE9hVW1FeDdSX1pmS3E0S0FCNWlPMjVGemVmRlhPN3paeVh0TUNoNFc2VtIBeEFVX3lxTFBUYUhnQVdKRnRDNG04Q01zUDQ5c2pLR0dtNkZaZTdsbThWVDFaOXQ1aWJQQndTMFlkLVNLcXlNRVpWcUJ6LXY1dV9EQTM4SUVWRm4tYVpUR1lGYzUyaUVsVnl1WEJvQ2tLanpEbXZwMjl1WS1nd0FqZg?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-12-07T20:29:22.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "“독일, 우크라 군사작전 지원 확대…’표적 정보’ 제공“",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9POWVHbm9CSmVzUHZieWtvc1NoVGdGMW5EdGJYR05Rams2VkV6Skx5TWZUNkNhSURVeHJOWGVOTUxRQVVZZk5vRERieHVHR0w3Qnk0ZjBzNnpDcGdjQXMzcmhkRHVJaW8?oc=5",
+              "source": "연합뉴스TV",
+              "publishedAt": "2026-12-07T09:34:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "\"독일, 우크라에 '표적 정보' 제공…사이버군 파견 검토\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52SVBBa0tFNG9NWWlQakZucHBVWFRBakxYSm5IOTJ3a0I3NGxDaFM3TkRJZ2NZajNIblBhaFRqQkk3TlZIQ1Bjcm1rcTkwTnBjREsxZ1FUMm5OcmvSAWBBVV95cUxOYXBWbUh5RThGSDVPLXMtRkNjYVgta2E1TUtJY1lPS2NKTVhfWXAwZUR2MDhGQUZUMGFPSjJzb0J0Ql96akJQNWdlck9fdTVqUm5jYy05VXFYcW1oY21NZ2k?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-07T09:24:13.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "美CIA국장 “푸틴, 우크라 전쟁 낙관적 보고…러군 70만명 사망”",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "美 CIA 국장 “러시아군 우크라서 70만명 사망”…푸틴 전쟁 지속 전망",
+              "source": "서울신문"
+            },
+            {
+              "title": "美CIA국장 \"푸틴, 낙관적 전황 보고받아…러군 70만명 사망\"",
+              "source": "연합뉴스"
+            }
+          ],
+          "span": "12.07~12.08",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "美CIA국장 “푸틴, 우크라 전쟁 낙관적 보고…러군 70만명 사망”",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCYnc2LXdTMVctTEV3VVZSM3h5b2NnWV9UZ3VCYUFjcG8wM2lWekdpQUZpOGJZcWR5MnlXd0t3SU8xNS1UOEdaUXJFY2pzV1IxSUFyRVh3?oc=5",
+              "source": "중앙일보",
+              "publishedAt": "2026-12-07T16:50:15.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "美 CIA 국장 “러시아군 우크라서 70만명 사망”…푸틴 전쟁 지속 전망",
+              "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5zRFZmVkxVc1p3VENSUmlQUUVoWHZFODZGeGdoallyREYzMUozWkxQa2tmbE1TSDJ4WnVaSUFfNEVnWFplR1Z2dXVqNzFoWldvUk03OGJLOVJKOF9mTXFHck8xN1lBVjMxYmx3THUyd05VTlowZE8w?oc=5",
+              "source": "서울신문",
+              "publishedAt": "2026-12-07T05:09:11.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "美CIA국장 \"푸틴, 낙관적 전황 보고받아…러군 70만명 사망\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5peGxCYzlCd0tBSmVGME1HZVJudV94cUFadE5lQXpxZ2hZZTV2VExrcWpabEJnSUs5Z042ZGZLM0dHOV9NS2FkQkV6Um5HTllHUDdrY0dFQ0VpTnfSAWBBVV95cUxNd3dPSU1rZlpKanQzWW9wbU1vMFFHX25KYTFoWmQxZlNNdWNpdlJnNk9KcXRYa253cnR0NmdyUFZzTEhLcF9ZUkZsYnBlQzdMYWtfU1VSVDlEeTZvSk5fNjc?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-07T00:01:08.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "우크라 \"러시아, 외국인 용병 확대…54개국 출신\"",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "우크라 \"러시아, 동원령 부담에 외국인 모병 확대\"",
+              "source": "연합뉴스TV"
+            }
+          ],
+          "span": "12.09",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "우크라 \"러시아, 외국인 용병 확대…54개국 출신\"",
+              "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVWdGWnZQVWYtVktrbG91cVhQZFN0WGxTVFdfSjJYLThvTTlNSU9wWXpJcDMtU0tpUE5PM0dkODF2eTljTzFzSlRjTmpYRjVBeEJERkVBR05kbVVXdGtLNl9sS0E3M3NhdXlTV0NCTFg2M3hkYzgxNURmc0prUmV0aHhpeEFYRUcxeXVJQjBZWQ?oc=5",
+              "source": "news.sbs.co.kr",
+              "publishedAt": "2026-12-09T10:34:51.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "우크라 \"러시아, 동원령 부담에 외국인 모병 확대\"",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1hRm5abnpzUXdiLUozUXdMaUZ1MzhuRDE1M2d5ZkZoMER5Mlc5VXA1Q1l2TEw4cERrendVaV9lLWV1dUh1S1BVamJZdWl1V1JBZFFuOW9aSGR2OTIxYjl3a1ExaVdEaDA?oc=5",
+              "source": "연합뉴스TV",
+              "publishedAt": "2026-12-09T10:29:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "美·유럽·우크라, 수일 내 브뤼셀 군사 회담 개최…전후 안보 논의",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "美·우크라·유럽·나토, 수일 내 브뤼셀서 전후 안보 논의",
+              "source": "연합뉴스"
+            }
+          ],
+          "span": "12.09",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "美·유럽·우크라, 수일 내 브뤼셀 군사 회담 개최…전후 안보 논의",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10bzVGd2pGYU9xYW5rZW5hSjNQZ2YyaU5XVVhZc1FSNkx1OHgzM2ZDM3QwbFp0MjFVR0l5eDF0REZnUVI0ZUpNcUszMWlPMThVUUI4dmU3a05kTk1sM3ZTQdIBeEFVX3lxTFBBOHh5NFZsWl9WS2g3cUNNWWhMb1UxUFd2aVVFVG1Jb1lQM0RZd1Qzd3h1SWU0cXRCZUN5UjQwQ0xWa1U0OXhXZVM0NXZaS1BLeTgwakk0SW1VRkNKZVg3bTQ2SkhrT1RsUHJhVkxFV1RUcGFnVmZ2eQ?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-12-09T08:54:33.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "美·우크라·유럽·나토, 수일 내 브뤼셀서 전후 안보 논의",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Fb0E3ZTVHYS15YWNiVkxDbTBNTUkzX2Jfejd2UXFUMVBkWjBEalM1al81bUZvVjBIc1BsR256bXE2ejJoN2dVczdSNC1lTmI5N05RT29lUWVuMUXSAWBBVV95cUxNWFBod1FkM1hUb0FpVEtQLXlrSm5oY0lSNW1ReU1uRWt2MHpqamZnZGpRMmRBX1BVTElPRlZtRk9uY0cwY1FyX0FfWHlVQ0EyX21heHlESEpYWDBfdzJDNVI?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-09T01:46:41.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "코번트리 IOC 위원장 \"전쟁 중이라도 선수는 출전해야\"",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "“국가가 전쟁중이라도 선수들 경기에 출전해야” 논란",
+              "source": "문화일보"
+            }
+          ],
+          "span": "12.09",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "코번트리 IOC 위원장 \"전쟁 중이라도 선수는 출전해야\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wU0dJc3ZTX01VSy1YMHdoOThMYlhEaHdqekIzMlhLNk9nUGtFOEFaMFRhdGY1RmxmV1FvYVpia2pxMVprWTR0dFdja3p5ZXMxYlBqQjdnUk1xUE3SAWBBVV95cUxOSVZBXzZCTUlRRFRDVlMwRHg5MkVqMGJnMnZWMlNIWFIwUzZ6UUZTNXR0cnlkc1B6U3ZTajBHZ1kzeDJmWDc2VURLM2ltZHR1bTMxX01EVUE3VVd6ZW5Eb0I?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-09T04:57:44.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "“국가가 전쟁중이라도 선수들 경기에 출전해야” 논란",
+              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBJTW9FX05yZHQxYnotay1jU1UyYmFEemNpUjVtV3JVYUh5S2dvWmdKVS14elgtNEFJb1I0VjF3WVFZOTZqOThjVE9vVmdFRHAw?oc=5",
+              "source": "문화일보",
+              "publishedAt": "2026-12-09T02:20:41.000Z",
+              "kind": "news"
+            }
+          ]
+        }
+      ]
     },
     "politics": {
       "label": "정치",
       "summary": "",
-      "keywords": [],
-      "items": []
+      "keywords": [
+        {
+          "word": "젤렌스키",
+          "count": 48
+        },
+        {
+          "word": "트럼프",
+          "count": 27
+        },
+        {
+          "word": "우크라",
+          "count": 21
+        },
+        {
+          "word": "지원",
+          "count": 16
+        },
+        {
+          "word": "푸틴",
+          "count": 16
+        },
+        {
+          "word": "압박",
+          "count": 10
+        },
+        {
+          "word": "가장",
+          "count": 10
+        },
+        {
+          "word": "북한군",
+          "count": 9
+        }
+      ],
+      "items": [
+        {
+          "title": "젤렌스키 \"러시아, 북한군 5만명 추가 파병 추진\"",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "젤렌스키 \"러시아, 북한군 5만 명 추가 파병 추진… 유럽 안보 직접 겨냥\"",
+              "source": "타임뉴스"
+            },
+            {
+              "title": "젤렌스키 \"러, 북한군 5만명 추가 확보 계획\"…우크라 너머 유럽 겨냥",
+              "source": "뉴스핌"
+            },
+            {
+              "title": "젤렌스키 “러시아, 북한군 5만명 추가 파병 받을 것”",
+              "source": "강원도민일보"
+            }
+          ],
+          "span": "12.08~12.09",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 8,
+          "articleCount": 8,
+          "articles": [
+            {
+              "title": "젤렌스키 \"러시아, 북한군 5만 명 추가 파병 추진… 유럽 안보 직접 겨냥\"",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4wcUxjRnRGT19lUWRQd18tVWFKQ19nel9LUG9QcUoxeWVfdHl3eWZIeTJsTHhQekFSNThPN1dJS0tNZ2RBVC0xR2FEVnh6WkJ3Z181NQ?oc=5",
+              "source": "타임뉴스",
+              "publishedAt": "2026-12-09T01:14:02.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "젤렌스키 \"러, 북한군 5만명 추가 확보 계획\"…우크라 너머 유럽 겨냥",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ucFFXTEIxaDBLR3hOZXBvZ0NuMVB1Z0NVczZ5SWV3NWw0d095QjVjWDVjY0FLeVAxbDl2VHByYTFxd3hzTU1nbjc5cTJHYWtvLUZiNVlYcHRLbW4y?oc=5",
+              "source": "뉴스핌",
+              "publishedAt": "2026-12-09T00:17:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "젤렌스키 “러시아, 북한군 5만명 추가 파병 받을 것”",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9OWTdYb0hmQ19FMVB5SkJXYzdWWkhZVHAyQVQ4WVZOS1NrZXh6VlF1T1VYbkllMDlJU0h1ck9lejMyanNIX1NHaWE3SXRmaFhYQ0JDRnVKVGs2S2Z4RGxNMEEza2t5cVpX?oc=5",
+              "source": "강원도민일보",
+              "publishedAt": "2026-12-09T00:05:49.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "젤렌스키 \"러시아, 북한군 5만명 추가 파병 추진\"",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XZ2g4VEgzeEhCVFpadGF2SnMzUzkyc3lYU1BJRF9GOW9wT0xpT2gtMlVMX2ZyUlAzUGM2UHREMGdGRkdQT1UyQ0M0Y0h3dUJfcm9NeGVaXzNrNzE4MHNsSVU4NUhxVDV2?oc=5",
+              "source": "한국NGO신문",
+              "publishedAt": "2026-12-08T22:35:46.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "젤렌스키 \"러, 북한군 5만명 파병 계획 중…우크라 겨냥 아냐\"",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9iMG14WjVSQnlwaXB6ZUhvcktZd3JfNFhQUkYyYmVjU2lwZHZtYVVaVHpEMmwwNEJkVFlvQzlYNHpLQXk2SWs5VV9LU3ZfRHJyTlRtSQ?oc=5",
+              "source": "JTBC",
+              "publishedAt": "2026-12-08T21:30:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "젤렌스키 \"러시아, 북한군 5만명 추가 파병 계획…전쟁 확대 획책\"",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42YmpLTWRPaGd1NnkyNHhUbVdzcXhLS0dmaV9vV2dRN0l6d0tHNWM1cUNjbU5DZUhtdWZTRFZwbF9DN0JZZy15V3VuZl9HdVJac3dzYlBnaEFJQQ?oc=5",
+              "source": "파이낸셜뉴스",
+              "publishedAt": "2026-12-08T20:58:40.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "젤렌스키 \"러, 전장서 수년 만에 가장 약한 상태\"",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "젤렌스키 \"러, 수년 만에 전장서 가장 약한 상태… 우리가 주도권 갖고 작전 전개\"",
+              "source": "뉴스핌"
+            },
+            {
+              "title": "英방문 젤렌스키 “러 전장서 가장 약한 상태…압박 강화땐 종전”",
+              "source": "동아일보"
+            },
+            {
+              "title": "젤렌스키 \"러, 전장서 가장 약해진 상태\"…佛 르펜 부상에 우려 표명(종합)",
+              "source": "뉴시스"
+            }
+          ],
+          "span": "12.08",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 6,
+          "articleCount": 6,
+          "articles": [
+            {
+              "title": "젤렌스키 \"러, 수년 만에 전장서 가장 약한 상태… 우리가 주도권 갖고 작전 전개\"",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1UV2EwVEo4WHRoOF9PQmVNY2N1Mmdfc1BIbjN1SVV4X2V0dnkyekZvbFhjdWNlS3A1UEFENFJRNDB3TzRsQXI0YXlnc1BvTC1vRml5eGN1LVBLN1lQ?oc=5",
+              "source": "뉴스핌",
+              "publishedAt": "2026-12-08T11:14:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "英방문 젤렌스키 “러 전장서 가장 약한 상태…압박 강화땐 종전”",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1QRjdtY0F0dVBJUEVsS3ZqMEc1RWhfazA1LU5BZU9ZTlJVaE1Wck81bUlEMnc2dXZ3M1lSdE4xRHBhT0gwYlJEUzlZMGU2WTh2bEk3Mjc0LWpwb0FNYnpGeEY0UlpNbGZLSlUyQVRCSnluZHfSAWZBVV95cUxNd1plY3lhRXl3aGlVZXVnSVFLQlpiMWtDcWFhbm9QSUE2T29iQjRBdUY2WlFqVHRZckRnZXU5V0VCX1c4bWpfNm9PQzBLbjVTWDg5VWtpZ1N3VWNPeUVJeF9abXNlVmc?oc=5",
+              "source": "동아일보",
+              "publishedAt": "2026-12-08T06:16:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "젤렌스키 \"러, 전장서 가장 약해진 상태\"…佛 르펜 부상에 우려 표명(종합)",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5wNmdjVVowVHZadEJtXzJxR1VqcjBVYUQyMVdLdTUtRmlhY2NiellpNC1RTklPTktveVNCYzZDM1RDU2hRbVo0UGhNLWpXWTJ5LUZ5V1d6dlJDM0YtSmVab9IBeEFVX3lxTE1JZTEwb1lNdzJrUFFkOE1ERmJzNnNsMGJ5X21SVzAzOWFLclhVSVRTcWxoWmx1QjFJaDA4SGRXMnJtQ0VCWGJvVUpMaEE5YlA2UU03R1BOM055RDRRNzJ4MjJuOThBOGVnUGJHY3RsY0FIek11VWZIUQ?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-12-08T01:33:25.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "젤렌스키 \"러, 전장서 수년 만에 가장 약한 상태\"",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ZZ0xMTjNvLXFWTkRBY3otT1o4bzlhemRSRW5VdTBvZjRLUG9nV3BuZHItRV8xcTBkSE1LSklTcmNsc1o2OUdBODktUmdxRFpzTUpwRDEzMTZkZUtIWEIzMTk1Y003VnVpT2hmbHQzNVFrRmVw?oc=5",
+              "source": "연합뉴스 한민족센터",
+              "publishedAt": "2026-12-08T01:15:14.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "젤렌스키 “러, 전장에서 수년 만에 가장 약해져”…서방에 방공망 지원 촉구",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zZ1oxS0Y1aTBJOUJCbHBkWjI0YXVzb2hmTkctVHRHc2MtbzBQZF9EbkpFM0VnUGQ5WUYzRXhWcjBSRVVTZ01wX093WjFadk1wYnJYNktjdHFjX01OZ1RhbkREVks1NXpRM2dv?oc=5",
+              "source": "SPN 서울평양뉴스",
+              "publishedAt": "2026-12-07T22:39:15.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "젤렌스키 \"러, 전장서 최근 몇년만에 가장 약한 상태\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HQ1FXa1ItQjBVcUgzdktKYmFvWkxKMXRUOU5WUlczSEE0QV9uV2V4cDI0cEFHamNiTHlMNG53YUd2anQ0SGZqZzlVRloxekItTUM0ZEpFNjJzZTDSAWBBVV95cUxQZGlYWVFsRzdUdkZWNnFfX3BET2NNalZOOWtWeHBlMHpYTE1MbktfR0lNMTU5Q2tQS3JraDdUb25IbWNwVEF1UXpPZ0dPUUEzS0x6NVpFckF0MC1Deks1S2U?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-07T16:33:15.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "젤렌스키 \"러시아, 수년 만에 가장 약해져\"…대러 압박 촉구",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "G20 배제된 젤렌스키 “러시아, 수년 만에 가장 약해져”…英, 스톰섀도 추가 지원",
+              "source": "헤럴드경제"
+            },
+            {
+              "title": "젤렌스키 “러시아 수년 만에 가장 약해져”...국제사회 압박 강화 촉구",
+              "source": "M이코노미뉴스"
+            },
+            {
+              "title": "젤렌스키 \"러, 전장서 약해져…대러 압박 강화해야\"",
+              "source": "연합뉴스TV"
+            }
+          ],
+          "span": "12.08",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 6,
+          "articleCount": 6,
+          "articles": [
+            {
+              "title": "G20 배제된 젤렌스키 “러시아, 수년 만에 가장 약해져”…英, 스톰섀도 추가 지원",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1pUXVuYjRMc2NQVXlNaVl6c3BzWGVLZEpINlk1UFRCUVBoa0dyYlNFVmQyNlNfYzB5Z3BPN0h6eUlpTE1yU2pWTWd5SUhnTUdFRkNWcENB?oc=5",
+              "source": "헤럴드경제",
+              "publishedAt": "2026-12-08T04:00:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "젤렌스키 \"러시아, 수년 만에 가장 약해져\"…대러 압박 촉구",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5icmdPNVlHTG9jdEIzSmszbExhdjNUZG0wbXZsX0RLTzNvQlNLa2lOTThSUnZpc0t0WVh1T21GTy1nRk5XSk9FbXF2NF80NHB0RlVwR0QtZWw3QVNFMEYzX0NBUDRsNXZBcHRiV3cwdm0?oc=5",
+              "source": "신아일보",
+              "publishedAt": "2026-12-08T01:02:44.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "젤렌스키 “러시아 수년 만에 가장 약해져”...국제사회 압박 강화 촉구",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA5d1RWek02VGtUaF9GRWI1RmdIX3J1ODRVRWI1MlVwUXlHWHVLOUUya1lDS1JmeGI0MHg5MWZ5a1F4NzJmUkRsTV9VMy1mNWRoelp3blBGUXd3ZVJlUEtLdDNJY28wZWM?oc=5",
+              "source": "M이코노미뉴스",
+              "publishedAt": "2026-12-07T22:52:23.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "젤렌스키 \"러, 전장서 약해져…대러 압박 강화해야\"",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9nT1dYSDJSaGFfM3BJM0UwMkR1TmY4NDJKcEhydWlUN05uVnUyREdxMll3dDF4Q2pNQ09RWXg2UnZJN09QbkJkRkVBNXRTaTg5b3ptNnpwOFpXbmN0aE5NNFR0MjRCR2c?oc=5",
+              "source": "연합뉴스TV",
+              "publishedAt": "2026-12-07T20:52:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "젤렌스키 \"러, 전장서 약해져…르펜 대통령 되면 걱정\"(종합)",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MMHh4WWFxOUNkQnBYSW1oQml1dGFYU2JGUTVyYTE5M1lNNEJxTWMyclhDTG9wb1l6WV80LWJPQXhYaWZ4UVg2U2pZRndNWDBzcG1hNEhiVkxYQWPSAWBBVV95cUxNb2lVdjZBTjVZQlNDMUhrV3N0XzQ2MTJ5bjBvWmpXY2ZrMENrejdJcjlxb2hWUDZZSWJYbkxzNzN0UkdMc0c1ZDQ3NDg1ZlJhVUdsYTJyTUtrWGcyVm1RNkk?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-07T19:58:47.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "젤렌스키 \"러시아군 전장서 부쩍 약해져…美 대러 압박 늘려야\"",
+              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9yQkJWZjVtVGhncjRxei1HLWtDYXk3QkJSaldhRWh6MUVhOVVqZUd1NGlsRDFTSXBmZ0dDb1JKRzQ2VUpuUDQ0c25mRjRlTlIwY1dR?oc=5",
+              "source": "뉴스1",
+              "publishedAt": "2026-12-07T18:58:15.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "젤렌스키 \"트럼프는 내 친구 아냐…우크라이나에 더 많은 압박\"",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "젤렌스키 “트럼프는 친구 아냐”…“우크라에 더 많은 압박 가해”",
+              "source": "전남일보|진일보"
+            },
+            {
+              "title": "젤렌스키 \"미군 철수 안 된다...트럼프는 친구 아냐\"",
+              "source": "YTN"
+            },
+            {
+              "title": "젤렌스키 “트럼프, 내 친구 아니다”…미국의 ‘우크라 압박’ 공개 비판",
+              "source": "https://www.sisaworld.kr/"
+            }
+          ],
+          "span": "12.08~12.09",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 5,
+          "articleCount": 5,
+          "articles": [
+            {
+              "title": "젤렌스키 “트럼프는 친구 아냐”…“우크라에 더 많은 압박 가해”",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE81b3h3VzIxWXpmNU0zNkdPZTRVY1pUTTM4MUE5dlFxYW42ZGduZk1fSmVaZzBqMUQyYlBMNUhvakxqZElUVDBYQWtGRFJmdlBGMFRrVUhXMVdSdWt4Rm8xWTZtcXYyNFNkZG5IUGFpaw?oc=5",
+              "source": "전남일보|진일보",
+              "publishedAt": "2026-12-09T00:52:43.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "젤렌스키 \"미군 철수 안 된다...트럼프는 친구 아냐\"",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5sMnBuallnSE9WQmdyQWRqaUVvRnpMa0hnZVZEdTZRYTdRbTBaemloY0Fwd3Z0VVhMTE1IcHBpSzZZdWVmaVB4QXN4Q0xrcDZqbTZVdDgzeTBxelhZenY2OXRNc25raTFvdEdXYUdjLVFQc08wWUE?oc=5",
+              "source": "YTN",
+              "publishedAt": "2026-12-08T21:00:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "젤렌스키 “트럼프, 내 친구 아니다”…미국의 ‘우크라 압박’ 공개 비판",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5LMjVrWGN6eWhDX1RoMF9JQ3MweUE1THhLMWh2TjhhWkozODFTTHRLcXVSR1dlQWpYVnpQc2hKQnN4WWJETHhoUkduR0FQM1h1WnZrSC1ObVo2b0lIdTBiMlBkQV92b2tzTVE?oc=5",
+              "source": "https://www.sisaworld.kr/",
+              "publishedAt": "2026-12-08T10:22:14.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "젤렌스키 \"트럼프는 내 친구 아냐…우크라이나에 더 많은 압박\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSWW5FR0RTZHd1dEV2OFFLUUlHMjlvT2tqTFZuLUkwd2NmajFDT2NsZTVITkY2MFVzbUNORS0yNTFUaGFIaDh0bVVMOE1UMWgyY2xPc2x1RlFYc2_SAWBBVV95cUxOT09ucTRab0VBR2lzYjEydVl1bFNkX3J5Q0U1aFdrNG9zMHRUenVyTlhXWTlHclNMck5ONFlCWjdUckFuT0kzejRBMU1SS2x2Sks5LVZMTzVuelhBdk9CZ3E?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-08T08:44:34.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "젤렌스키 “트럼프, 내 친구 아니다”…‘푸틴 내 친구’ 발언 겨냥",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ENnBQV0pXZ05POGZjQjZZSzlQZkZEenlEaFJSdEZVRjhNQU9pM1NhZDI0R1BWbWpneWVGaVlrLVJ4NVlwcjNFeDk4cml2NXQ0RTN4aTNscGxzdw?oc=5",
+              "source": "경향신문",
+              "publishedAt": "2026-12-08T05:40:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "젤렌스키 \"트럼프, 우크라 승리 원치 않아…충분한 지원 안해\"",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "젤렌스키 “트럼프, 우크라이나 승리 원치 않아…충분한 지원 안 해”",
+              "source": "KBS 뉴스"
+            },
+            {
+              "title": "젤렌스키 \"트럼프는 우크라 승리 원치 않아…좌절감 느껴\"",
+              "source": "JTBC"
+            }
+          ],
+          "span": "12.09",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "젤렌스키 “트럼프, 우크라이나 승리 원치 않아…충분한 지원 안 해”",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBzRjhWSTBscjgyc25DQ2JoeVFTV3Z6aS1FR2dTRFNTWGxjOVpUVDFibDJtdXBWd29FTjMzU2FNNEZ4d013WjdTUUNLRGgyem00S19DRnpIeFhkVlZuUlVsNTFVbUFnUQ?oc=5",
+              "source": "KBS 뉴스",
+              "publishedAt": "2026-12-09T14:48:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "젤렌스키 \"트럼프는 우크라 승리 원치 않아…좌절감 느껴\"",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1reTRhdVByZTY0Y3NtQ3k4RnphMzI5aGdFVlkzTFA0MEI1QVVTdlNCOVM3VWNmTVo3Z3BTaXpNMGVvWG9FaEU4WVZYa0JnUzlxYy10cQ?oc=5",
+              "source": "JTBC",
+              "publishedAt": "2026-12-09T14:46:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "젤렌스키 \"트럼프, 우크라 승리 원치 않아…충분한 지원 안해\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DeFRNa2IyNXpWbTZ3UGlCRU55VGJxTnhXRUpnV0s0TGZZcmN0dzA4V0czM0lINEN2LW1BT0wxbmZhNmJURTliSlJ0NWpfMUFEQVc4aGpzTWExcmvSAWBBVV95cUxOZzIwTXlaY1B3RHNSY0E4V3puR0JxdjhQWjJoLXN6QTVrYmNHMVVzRlFYY0JwVkc1cXhHazdNd1dvclVKSnh0YmpNTG5rT29iY1ZVeVJuUWxnVjRwejBFaGg?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-09T13:32:27.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "젤렌스키, 핀란드서 우크라 방공호 지원 호소…\"1천200개 필요\"(종합)",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "젤렌스키, 핀란드서 우크라이나 방공호 지원 호소…“1천200개 필요”",
+              "source": "KBS 뉴스"
+            }
+          ],
+          "span": "12.08~12.09",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "젤렌스키, 핀란드서 우크라이나 방공호 지원 호소…“1천200개 필요”",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85TVJoZWJZSHc5aTUxMEJEdHl4ekw3N2U5SlVrWUhROVJCeW5PdlJNcFJFQ0dXbVRGLXpKTVZtOTJ4Z3dROUJxUkFkMjdRMjB6b3lrR0xQbEtybk0?oc=5",
+              "source": "KBS 뉴스",
+              "publishedAt": "2026-12-08T20:29:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "젤렌스키, 핀란드서 우크라 방공호 지원 호소…\"1천200개 필요\"(종합)",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VckRpQldDZlB3U3Z6dFh1UTExU2FEUzQyay1OUThmQXNWa2ZrR08zVDNzVW50VEQ3dmh0anU0aDBpRGpLUG8xNjZWdmVOTGN5Q0F5dWFPTHRoakHSAWBBVV95cUxNMG5tQ3hlQVNVNUpaX1Vsc2NkSGVqdDlvZlYyOUozSFh5SXFMWVA1RGk5VEVTUFdqTmFCUkZBNlh3ZDJsMGQyYi1tcGxnaEFSU1B0SUJGWFVSZHREazNvSTM?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-08T20:11:41.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "G20 초청 불발 젤렌스키, 핀란드서 우크라 민방위 지원 호소",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LRnpmUmZoNkJvWk1hSC1YT3I2bjY0bGs2SDR1Y2hQdGliclhxdEVZZmgteGZuTThkN3dDRUZsM1FwRnRLWUJvX3Jsa21NQWg2NElHY05YYmN3NnfSAWBBVV95cUxOTUY2dHk2OGVqZ2lXRmpXRmVqbjBtSUZzdnFQWWtoc0RpN09oZ1NYNkdmQ0JrbDhweTVjYmtpMEtiVkpGUzEtRHhLZkJJV1B6Sm5mVElsZE5SV2hwSHV2aXc?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-08T09:26:45.000Z",
+              "kind": "news"
+            }
+          ]
+        }
+      ]
     }
   }
 }

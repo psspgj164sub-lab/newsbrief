@@ -2,33 +2,1033 @@
   "region": "eastAsia",
   "label": "동아시아",
   "range": {
-    "from": "2026-12-03",
-    "to": "2026-12-09"
+    "from": "2026-12-04",
+    "to": "2026-12-10"
   },
-  "updatedAt": "2026-12-08T21:16:58.707Z",
+  "updatedAt": "2026-12-09T21:30:35.237Z",
   "ai": false,
-  "overview": "",
+  "overview": "최근 1주 동아시아 관련 국내 언론 기사 288건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 정치 분야의 「트럼프 \"정부 셧다운 시 한국·일본에도 영향\"」(기사 12건)입니다.",
   "stats": {
-    "articles": 0
+    "articles": 288
   },
   "themes": {
     "economy": {
       "label": "경제",
       "summary": "",
-      "keywords": [],
-      "items": []
+      "keywords": [
+        {
+          "word": "하락",
+          "count": 12
+        },
+        {
+          "word": "약세",
+          "count": 9
+        },
+        {
+          "word": "상승",
+          "count": 9
+        },
+        {
+          "word": "급락",
+          "count": 8
+        },
+        {
+          "word": "AI",
+          "count": 8
+        },
+        {
+          "word": "엔비디아",
+          "count": 7
+        },
+        {
+          "word": "반등",
+          "count": 6
+        },
+        {
+          "word": "수출",
+          "count": 6
+        }
+      ],
+      "items": [
+        {
+          "title": "중국 11월 생산자물가 5.3% 올라…내수 부진 속 소비자물가 0.6% 상승",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "中 11월 생산자물가 5.3% 상승⋯유가 하락에 넉 달 만에 둔화",
+              "source": "포커스온경제"
+            },
+            {
+              "title": "중국 11월 생산자물가 5.3% 올라…'유가 주춤'에 상승률 둔화",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "11월 중국 소비자물가 0.6%↑ 생산자물가 5.3%↑…\"CPI 0.1%P 둔화\"",
+              "source": "뉴시스"
+            }
+          ],
+          "span": "12.09",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 4,
+          "articleCount": 4,
+          "articles": [
+            {
+              "title": "中 11월 생산자물가 5.3% 상승⋯유가 하락에 넉 달 만에 둔화",
+              "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE90Yng2MnI1RXdKTzkwWWhheWtqd1dOWTFEcmtKanpFMFdGRkNxdWd4Tm9LNWFHbGxWX1RkUG5WVWVaMXdJN3pXdXBrODB0LVluWkRKWS03ZEQxQWFMdDZZ?oc=5",
+              "source": "포커스온경제",
+              "publishedAt": "2026-12-09T04:30:47.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "중국 11월 생산자물가 5.3% 올라…내수 부진 속 소비자물가 0.6% 상승",
+              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9zRExjZFJwdk8tbnM3U3haVEZsMmNnOGJ2ejBrX1EzdkNPMURKYnFHSDNrYlVoMDZET2d2clhnSHdPY0dzcVdNOE0xRHdRclh4WU9xVUpOcjnSAVhBVV95cUxPc0RMY2RScHZPLW5zN1N4WlRGbDJjZzhidnowa19RM3ZDTzFESmJxR0gza2JVaDA2RE9ndnJYZ0h3T2NHc3FXTThNMUR3UXJYeFlPcVVKTnI5?oc=5",
+              "source": "SBS Biz",
+              "publishedAt": "2026-12-09T04:26:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "중국 11월 생산자물가 5.3% 올라…'유가 주춤'에 상승률 둔화",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nVE9Ld1VkdmlzMWp6WW0xS3pVTlVtQVJnQjdBM3lNQ1hjYWJfeFVEQWNtdUJYS2RXQVFDV0lKOVdkNDJLd2ppbk1tdTN3TmI3Z3l4Rk9pRXZnVzDSAWBBVV95cUxONXJMZ0RmM3ZxREpkdmVNVUxmVnh4NVZ2Z3EtclB1V294YjlTY2U1cWYyZWx5RFJYVWNEaGVkY3VKYzZRWDN2M0ZQcXMxYUVLWkZKVWNRZHB0VnZMR2JSWGE?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-09T03:51:08.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "11월 중국 소비자물가 0.6%↑ 생산자물가 5.3%↑…\"CPI 0.1%P 둔화\"",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rNDA0OFZyT1llSDlCOW9haWhMTjltNjRaUlAxbXZxWEJXMEw3ZDVoUUtlclpPYUsyR014X2lZa0M1aUM5SE9VMFdPOGJYV0FsOTEzMl9jZmFkdUZUb0N1cdIBeEFVX3lxTE1SbnkxV2x0ZXEzNUlnd3YyOTZ0SXdpal9wb0FjRmUycFJnNXR1MDU5MV9hSDN0LXBkYl9BVUF4QlpoWTdrekdYU0d1YzJ6NDEtSHplVnljRWdFZHBRVFRxZW5QaV9PbGZPZ1JBQW4zdl9LRk9XbXE3eQ?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-12-09T01:50:51.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "\"한국은 훨훨 나는데\"…일본 경제 4분기 만에 '역성장'",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "일본 경제 4분기 만에 역성장…3분기 GDP 연율 0.8%↓",
+              "source": "뉴시스"
+            },
+            {
+              "title": "“한국 훨훨 나는데 우리는”…일본 3분기 경제성장률 0.2% 역성장",
+              "source": "매일경제"
+            },
+            {
+              "title": "日 3분기 경제성장률 -0.2%…연율 환산시 0.8% 역성장",
+              "source": "연합뉴스"
+            }
+          ],
+          "span": "12.08",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 4,
+          "articleCount": 4,
+          "articles": [
+            {
+              "title": "\"한국은 훨훨 나는데\"…일본 경제 4분기 만에 '역성장'",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16dUEwUWtLeFIxUXJ2UmoyVGxwY3F1MDNvbWE4aUhvelRnZjJ0SDF3aFpHZk5KSDM3cU5VRVRjV3ZLSkFQVWNOLXp5ZGNibDdfNkdTYUkzU2UxSGJrMzRiZGZQT0VvYW1qSm9TZw?oc=5",
+              "source": "한경매거진",
+              "publishedAt": "2026-12-08T06:31:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "일본 경제 4분기 만에 역성장…3분기 GDP 연율 0.8%↓",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB0cXpTZFN4QkhYZHhreUFuRHF1MzZjeWlfTmhmMkwtTDZyclJTN3E2WjFHS09RU25Tc3gtWUZYNzZBa3JGWktwajJWRjFVbXN0UHJlMWdvWXZEVkt5cWZlNtIBeEFVX3lxTE1qalItWC1xNmJDWE83Q21YOTJLTFVmSnN1UG43SGJqZEE0Y19aMkdTRkU1Z1pUcVlLcUEzWUItTko5ZkVPaHBGMkthak5iUnhvSnFmRWkwVG44c3haeGo0VURXcU9YUmtRTU9rVVFib0xNUFA2VzNjNQ?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-12-08T02:03:32.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "“한국 훨훨 나는데 우리는”…일본 3분기 경제성장률 0.2% 역성장",
+              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBrTkZRNHVzeXhKR0lNcTB1UjN5U19QUmZDU09YMVJySkhFMlRlTFRtQzFaR0FzRjI3UlJjQjZQZlVwQXFSMnktcFFRMVFIb3piMVE?oc=5",
+              "source": "매일경제",
+              "publishedAt": "2026-12-08T01:54:02.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "日 3분기 경제성장률 -0.2%…연율 환산시 0.8% 역성장",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81MzdLazJzTXZDcVFkeGUtbFZkMTdVdzAycWlwSjFveDJfeTRuZDhGc0VxNDVmNTl3RkdQRFdoaWNzLXFlMkFIclR2QS14WDBzcXc1aVota3ZKYkXSAWBBVV95cUxPaF9SbWRTUEgyQy1NUEdYR1prTkt3UjRJbjdkT2VmU09XSlRNLVhOVzR2V3hjdWpLYlIzd0xwTUhLVTYwajFPRGtCcDM3M21vM1VnLUhmaXhLczh1VTZqWmk?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-08T01:26:32.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "“중국, 세계 제조업 30% 장악”…중국發 글로벌 경제위기 경고도",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "중국, 세계 제조업 30% 차지…서방 공급망 흔들고 경제위기 경고",
+              "source": "전남일보|진일보"
+            },
+            {
+              "title": "\"중국, 세계 제조업 30% 장악\"…중국發 글로벌 경제위기 경고도",
+              "source": "연합뉴스"
+            }
+          ],
+          "span": "12.08",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "중국, 세계 제조업 30% 차지…서방 공급망 흔들고 경제위기 경고",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1uTzJlM09YWFRQMkdEM1M5UFV0MVdKNGM4TEJsTGkzVGp1WFJ2WFY5R2Z1MDlKUUFlRkJBdjZXa0o2N285ZGZ0ZjJ4c1RvYk1acGZIT2pTTFN5NDRzaDFYTlhmN3VtRlhZNVJSTWx0dw?oc=5",
+              "source": "전남일보|진일보",
+              "publishedAt": "2026-12-08T00:35:44.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "“중국, 세계 제조업 30% 장악”…중국發 글로벌 경제위기 경고도",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4tbnBhbkVHSVZwdUFRMzBieUVyZl84RG5haWNqUjcwc2JNWWc5ZDEtUGRTNm15U2RnQWpLNVMxQWdpWWF0ZkZhMUZvXy13ay1hZjk3S1hCWF9ScFk1bHRPbWhGdHFVdw?oc=5",
+              "source": "KBS 뉴스",
+              "publishedAt": "2026-12-07T22:21:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "\"중국, 세계 제조업 30% 장악\"…중국發 글로벌 경제위기 경고도",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00TTNqRzlraEhOX2N6bjBDb0FYZHZVdC11SVotRy1DUHBKV28wWnpiZWM2VVBId0wzRXNxdUJ1dGFqQXNFTmN5dlRnZnRPX3FWcU5HSE1Sa2luS1nSAWBBVV95cUxOZ0plWU9UaU45cS1Tc1JmYktUNzhqTGRKOFNWcjJxR1dydTJVYVhNcDF6eUlBWURFdGlXNFR3NmRhblM2NkpHSHlxRHFpN1FvVGR6SVhHbTFzOXRueTNlU2g?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-07T21:25:18.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "OE \"中 무역 흑자엔 AI 필요 없어…亞 다른 나라와 차별\" |",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "OE \"中 무역 흑자엔 AI 필요 없어…亞 다른 나라와 차별\"",
+              "source": "KB Think"
+            }
+          ],
+          "span": "12.09",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "OE \"中 무역 흑자엔 AI 필요 없어…亞 다른 나라와 차별\" |",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBndjlkaEZiVTVINnpWbWVmcmloUWh6aUxSSVV3Mkpjc29JQ1ZDQlNGV2xwM2JoSEZOVXlWeUdLZ0hLakJkd1k5VldHUWRORnlNTDVVTHFwdVlfM3plMU5qVC1pdGNqd1lkeW5NdkljMGozXzhD?oc=5",
+              "source": "연합인포맥스",
+              "publishedAt": "2026-12-09T01:32:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "OE \"中 무역 흑자엔 AI 필요 없어…亞 다른 나라와 차별\"",
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9BczI5czQ3a21iTmNuZDdYeGdPZzVBZWR3UV9nd2EzUFk4ZG1hVEtpdUt4VVlXUGVXWjA3ZzF5T0dYdEp6Zk1obVRhRTRXMVc3c3ZZQk1EVWdnZ0k4Z3lTdDlWZ3hrdzdXNWpEVnlsNHAyUQ?oc=5",
+              "source": "KB Think",
+              "publishedAt": "2026-12-08T23:23:44.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "서울·상하이, 디지털경제·금융·과학기술 협력 확대… 서울 기업 중국 진출 지원",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "서울-상하이, 디지털 경제 등 미래산업 협력 확대...서울 기업 중국 진출 지원",
+              "source": "BBS불교방송"
+            }
+          ],
+          "span": "12.08",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "서울·상하이, 디지털경제·금융·과학기술 협력 확대… 서울 기업 중국 진출 지원",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ud3kyN3R6YUFIYWd4eEo3OEYwOXptUUk0M20tUmJkTng0cG1SdW51M1RZVjlmOGVfWTQtSnRIWWQ4VWNSZFNRM1FkUkNNLTh3SV9qSnpHTXEyV1FZR1E?oc=5",
+              "source": "한국방송뉴스",
+              "publishedAt": "2026-12-08T05:07:04.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "서울-상하이, 디지털 경제 등 미래산업 협력 확대...서울 기업 중국 진출 지원",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1jUnh4eUloc1p1N1NNcnczcC1ZSjIzakdKMC1XNGp2bHVpQlNmbHNtdEItUHhBRFJWZ2VYcUVLS2pKYmpCOXdLWnBfOEk3ODQxMnVzcS1jUlFYVWNJRVJfbGYtbDNZc1hMZzNF?oc=5",
+              "source": "BBS불교방송",
+              "publishedAt": "2026-12-08T02:15:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "대만 증시 5% 급락‥엔비디아발 반도체 공급망 불안 확산",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "대만 증시 5% 급락…엔비디아발 반도체 공급망 불안 확산",
+              "source": "연합뉴스"
+            }
+          ],
+          "span": "12.07",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "대만 증시 5% 급락‥엔비디아발 반도체 공급망 불안 확산",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBOUmxxaEdKTUdMNFFHQjZKMmV5NE45YkpiblJXVlpld3pvZFlRM3VDdVNuNHBRY3BqRXk2UjBKRDU1RnVjeHcteHZ1QTdtYkRqTFhaMC1lQ2pBSmlKc0Z3ZjEteTE4TTlOWXVvLUNXNEduM05K0gF0QVVfeXFMTzJCQzdDTE92NkcxdlhUeDE4YXRpdmJxT0hTMC1mMEljY0NiLUhicU5ZNnA0OThKODBweG9RNGpTbUdCZVgtV1psYkZ0Y0lweTB6aUZ2Z3k4eTRRTW5CWkhaQnVOUWpDWmZ6YmlqVkdtX0dDVUc?oc=5",
+              "source": "MBC 뉴스",
+              "publishedAt": "2026-12-07T07:17:10.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "대만 증시 5% 급락…엔비디아발 반도체 공급망 불안 확산",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BMjIteE1FRW5pYURlS2dyLU5kV3JzNVZMVUlaRFJBNDFGb2NlY1dNQWI0T3lFRTNDMVhFSW03RUFnUzFZUWl1VDJJSVAwdEM5Mmk1Ymt5OXpSSXPSAWBBVV95cUxQQlR1alNyQmpxZ1JwbTJLUnhVamNVbGttdnlWelhpUF9LY0lDZC1mTkRMNFpXdU1teVNKSWF6REFJUEJvalQ3NTE4c1F6U0RJMDN5YV9qSHQzanM4RVc1NWo?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-07T06:48:30.000Z",
+              "kind": "news"
+            }
+          ]
+        }
+      ]
     },
     "war": {
       "label": "전쟁·안보",
       "summary": "",
-      "keywords": [],
-      "items": []
+      "keywords": [
+        {
+          "word": "러시아",
+          "count": 12
+        },
+        {
+          "word": "배치",
+          "count": 11
+        },
+        {
+          "word": "탄도미사일",
+          "count": 11
+        },
+        {
+          "word": "요격",
+          "count": 10
+        },
+        {
+          "word": "발사",
+          "count": 10
+        },
+        {
+          "word": "극초음속",
+          "count": 10
+        },
+        {
+          "word": "북한",
+          "count": 9
+        },
+        {
+          "word": "DF",
+          "count": 8
+        }
+      ],
+      "items": [
+        {
+          "title": "“中 DF-17 개량 미사일, 미·일 방어망 잿더미 만들 수 있다”",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "\"中 개량형 DF-17 미사일, 美·日 방어망 뚫고 주일미군기지 '잿더미' 만들 수도\"",
+              "source": "파이낸셜뉴스"
+            },
+            {
+              "title": "\"中 개량형 DF-17 미사일, 주일미군기지 '잿더미' 만들 수도\"",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "\"美·日 방어망 잿더미 만들 수 있다\"…中군사지, '마하10' DF-17 위협",
+              "source": "뉴시스"
+            }
+          ],
+          "span": "12.07",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 4,
+          "articleCount": 5,
+          "articles": [
+            {
+              "title": "\"中 개량형 DF-17 미사일, 美·日 방어망 뚫고 주일미군기지 '잿더미' 만들 수도\"",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ueUFac05mUEU5VnNKR1NiSUlVcjY4V1gtUDJaRl82c3BFVno3OTVmT1NfYW5CekFvZVczcDJ6QVo2eEVlZHREUFREX2F6YUZuOEVRMHRQNWtwdw?oc=5",
+              "source": "파이낸셜뉴스",
+              "publishedAt": "2026-12-07T14:44:40.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "\"中 개량형 DF-17 미사일, 주일미군기지 '잿더미' 만들 수도\"",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YZ3ppM0hUYXFxYXlpWnRYYktGa2NlOFo3NHdVckgxNXp5NUVtbXpLSTFQdm4yMV9UQWxxQTZ5c3kzblNFRExJWlN5RmZSSTU3Z3hfeURDQktGa0EtREN3QtIBYEFVX3lxTE9YZ3ppM0hUYXFxYXlpWnRYYktGa2NlOFo3NHdVckgxNXp5NUVtbXpLSTFQdm4yMV9UQWxxQTZ5c3kzblNFRExJWlN5RmZSSTU3Z3hfeURDQktGa0EtREN3Qg?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-07T14:27:55.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "“中 DF-17 개량 미사일, 미·일 방어망 잿더미 만들 수 있다”",
+              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAtVWtMUjgzZnJzeEo5bEdSVC0xY2Rkd2JiQ2J1SGFTcDZRUFJ3TkVuWEo0S1ZMZ1piOWptbkt1cllvMHc1b1JsS1ZjS1BqWVdMb0HSAVNBVV95cUxON3pyYzlpZWF2cEZSVDFlX3laVEN3bERZTmprbGJBVUJJbHlOdWxzUGVmY1l4dWhDc2piSVhQWkNmNndjQlpOREJOSmVNRDA2X3p3QQ?oc=5",
+              "source": "서울경제",
+              "publishedAt": "2026-12-07T09:19:44.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "\"美·日 방어망 잿더미 만들 수 있다\"…中군사지, '마하10' DF-17 위협",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAxcnVZSThoQjR3el96WndxUDhDcTN5SFlzdUtvTkNxbEZWYmpfZnU3RVRsaDhhcHY5SUwzaU5MV3hMa3RVcmd6TmV3b2FoYTJxUk15eEZ1bHJRTGVwS0UtOdIBeEFVX3lxTE5IZnljOEc0UTN6Q3NILTF6SUFGOGo2dGltc3I4ZlJBSXEwUDMzRE5aRV8yOGhiY1J0VFRvenh3UklXQ0JWNlR0akdtajJ5eWJ0V2xLNXl4bU9mU0pHVUxEVFd1Q2F0dmNNb2pNck53Qm1KSlZCTEluRg?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-12-07T01:01:49.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "중국 군사전문지 “DF-17 개량 미사일, 미·일 방어망 잿더미 만들 수 있다”",
+              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1wR2poZTAzNWVOQ0VMQ2RHR0xEVFNna2liUFowa1N4RkZfUG50TDBQTEFJSU0ybHNYYmZZZU03QkhWVmNMTFlrWlhfejBEQ0FVQWfSAVNBVV95cUxPbDJ4c2JUUG11cTM5TFk3Q2ZkVUhiVjVJOVdyWjBkUGJIUWllUEJNOVZxeFhzR2d5WnhGNURmcktZcHY4WGE3UzlHOERVbC1PUGhhOA?oc=5",
+              "source": "서울경제",
+              "publishedAt": "2026-12-07T07:27:41.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "일본 \"북, 탄도미사일 최소 2발 발사…일 EEZ 밖 낙하\"",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "日 \"北, 탄도미사일 최소 2발 발사…일본 EEZ 밖 낙하\"",
+              "source": "아시아경제"
+            },
+            {
+              "title": "일본 방위성 \"북한, 탄도미사일 최소 2발 발사…EEZ 밖 낙하\"",
+              "source": "스페셜타임스"
+            },
+            {
+              "title": "일본 “북한, 탄도미사일 최소 2발 발사…동해 낙하”",
+              "source": "KBS 뉴스"
+            }
+          ],
+          "span": "12.09",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 4,
+          "articleCount": 4,
+          "articles": [
+            {
+              "title": "일본 \"북, 탄도미사일 최소 2발 발사…일 EEZ 밖 낙하\"",
+              "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSkxxMmhBZzMzbGVld2pubUVTeTJCa2lmXzdfRlhyYzZXM2dsRkZ5UnppRlcxNkc2RlJSeFR2VGVzQmFRRHRMQlhYc2lFNXdSSVNHMjBvRE82b0k2NlBDdmNEVTJtTER1LVVxbXkxeU5fTmE1aFJURTJUYnZWRjBnNnYzMjI5b2I3UGhOQlMtYw?oc=5",
+              "source": "news.sbs.co.kr",
+              "publishedAt": "2026-12-09T13:51:51.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "日 \"北, 탄도미사일 최소 2발 발사…일본 EEZ 밖 낙하\"",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1oZHBVU2t1bE1CT1pTNEVtNGVIUFZiazc0STNIV1JYbXNrUGd1V2Frc1JmT1lhb3VUQ2pKcWRDNzJXR3liU0FlVjBmU24ybmVqQ3ZfS0RYR3FBWlc5c1hjZQ?oc=5",
+              "source": "아시아경제",
+              "publishedAt": "2026-12-09T12:20:27.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "일본 방위성 \"북한, 탄도미사일 최소 2발 발사…EEZ 밖 낙하\"",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9LZ3V5TjZMQ1RCMGlfNnNqaU1FLUNGSkxSYWZhOG0wM29fa044cEgzVjA5NGRvZGNzb2lYX2RNZVcxTUV5aHNLNnozNTEtZEFkeEpXbnlwcWdrcFc2bTl4dzJubkZfNENJaHFkWExHX09qb0E?oc=5",
+              "source": "스페셜타임스",
+              "publishedAt": "2026-12-09T12:06:14.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "일본 “북한, 탄도미사일 최소 2발 발사…동해 낙하”",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XVHF5RkFvYzBqUEtjaE5aRUxLc1VBa05RRE1laTE0ZHVoV2ZjcFNZQll6TzRuUkFPcU1MR3pnVWdoWl8yUWtHSFY3eWM4VmpmZlF4aTZRU3Z5R3M?oc=5",
+              "source": "KBS 뉴스",
+              "publishedAt": "2026-12-09T08:32:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "美 “중국, 위성서 미사일 요격 시험”…우주 군비경쟁 격화",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "미국, 내년 우주서 미사일 요격 시험…중국 견제 나서나",
+              "source": "재경일보"
+            },
+            {
+              "title": "중국에 질세라…美공군장관 \"내년 우주기반 미사일 요격 시험\"",
+              "source": "연합뉴스"
+            }
+          ],
+          "span": "12.07~12.10",
+          "days": 3,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 4,
+          "articles": [
+            {
+              "title": "미국, 내년 우주서 미사일 요격 시험…중국 견제 나서나",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ZRDZVMGQza0RfUUtLemgxWG9RRkJ3eWNSUF9EREZZV0tQWG9SVFUtU3VhY25ENzR0clJ0R2NtNHlHUXI0SkpsLUJGTQ?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-12-09T20:33:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "중국에 질세라…美공군장관 \"내년 우주기반 미사일 요격 시험\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBERlNHUjZ2MnRsQzhyR1pJd1ZpbXA4b09DZ1RJbUp1T2I2RWZYV1J1N0JTYkRpVTFNR3F5dzlMV283Mm5yVHEzUmpNaXpRQ0VFUndIOVMxUEk3cHfSAWBBVV95cUxPdzhPNDlPQUQ2V2Y4V2VoNmVKdG5qRUNEYkd3QjRUTHBVZUt1MkU0N1I4RkdkaFhoRXBEbExoanJmQldwX3phYTZScXM5QldhZC1mT3RUb3U1clVkUF9NSEg?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-09T19:57:03.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "美 “중국, 위성서 미사일 요격 시험”…우주 군비경쟁 격화",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1NYm9EMDVjVDdqM0VSeTNMZkFBdVFzcV9mYmFUbm1TUnl4bEQ0WWN1NHRMY04tRnpvaXVNdGRHYzVnYzJSb21CR29aMzlvMWk5MTExRUJVeFVRX3RUcXZJUDZQdXdlR0NlVFE?oc=5",
+              "source": "OBC 뉴스",
+              "publishedAt": "2026-12-07T12:31:48.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "중국, 위성서 미사일 요격 시험…미국도 추격 나섰다",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1kRHZUeWJ1TjVaM2tBZ2szSnh1SnpDODJEbXhTc3VScDBxdTV3OFNYS2lRM0l0NmZpY001SElTbWVqbEx1RUFOSUh2NA?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-12-09T06:58:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "일본 \"북한, 탄도미사일 가능성 물체 연달아 발사…이미 낙하한 듯\"",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "일본 방위성 \"북한, 탄도미사일 추정 물체 연달아 발사…이미 낙하\"",
+              "source": "스페셜타임스"
+            },
+            {
+              "title": "일본 방위성 \"북한, 탄도미사일 가능성 물체 발사\"",
+              "source": "연합뉴스TV"
+            }
+          ],
+          "span": "12.09",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 4,
+          "articles": [
+            {
+              "title": "일본 \"북한, 탄도미사일 가능성 물체 연달아 발사…이미 낙하한 듯\"",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5BLU15bTlHZm13eVlDUjFWSk0tdDVfZzdnem9pWVJvME5aTHdLOG9NMlpBWEJMYW12dE9oeWtnMjZxMkE2b2lpdGcwUEt4cHZTYUs1NFNWVnA4cVhPV0ZmRjVyVHBWaVFJNlE?oc=5",
+              "source": "SBS 뉴스",
+              "publishedAt": "2026-12-09T08:36:30.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "일본 방위성 \"북한, 탄도미사일 추정 물체 연달아 발사…이미 낙하\"",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9QazdTUjI3d1pqbzBiMEpscVk3QkNPZ0xGQXhKRURJemdBVmdZZFpFNUlwOVY0aWNXYWxyRTh2TmEwNjUwekp0UjhTelczMWpjMEtDMHlXUGlCdFNMbF9Gd1pic3VKb2NMVVQ3Q2hVTkh2Nzg?oc=5",
+              "source": "스페셜타임스",
+              "publishedAt": "2026-12-09T08:28:06.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "일본 방위성 \"북한, 탄도미사일 가능성 물체 발사\"",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5mNmU5WDNMYWtpLVhENVNLbnJYbTBoYTItSTVBTW1XMTN0T1lQeUd2aC05LWxfZUg5VUJoRXRzakdaQWUxV3h4c1JOM1JrUEdVM3VhbnQ4ekpRQndneTlnY3h3Ync5T00?oc=5",
+              "source": "연합뉴스TV",
+              "publishedAt": "2026-12-09T07:53:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "일본 \"북한, 탄도미사일 가능성 물체 발사…일본 EEZ 밖 낙하\"",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9GSmJpSGRCU2x0UzdLMEhGc1Jqb0ZRODFibW1kcl9FcmY0cWRTbFZaRzFCV3NOa1ByRzMzY1REaWtrbXdJT2wtN2lzV216QjVvZVBMTTVKTDY5Z3FBTXlqaXE4T1hTbXFiWVE?oc=5",
+              "source": "SBS 뉴스",
+              "publishedAt": "2026-12-09T07:58:16.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "러시아는 일본의 홋카이도 미사일 배치 계획에 대해 경고했다.",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "러시아, 일본 홋카이도 미사일 배치에 “대응 조치” 경고",
+              "source": "재경일보"
+            }
+          ],
+          "span": "12.09",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 5,
+          "articles": [
+            {
+              "title": "러시아는 일본의 신형 미사일 배치 계획을 규탄했다.",
+              "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOTJodEdWR0FIc29sVl8wM2lrM1lXNXJ2elRtS294OXU1S0dicnBQOHQ0SEFzX3NRSTYzYUVicGpLVElrLS1FTlAwcnlfNHlHRW0ybmNBbFc3MVJzMFBRM19hR1BEZmtGNUN0eW5XanB6Rk9vTlptaGJuV3A4OEVRRU5tU3E4Nk10?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-09T10:24:53.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "러시아, 일본 홋카이도 미사일 배치에 “대응 조치” 경고",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1KSEVSNkJka053Mm5iOENhOGFRRXVqUTdNemFwX2FEamVCaENKSzJHZ2NUNWlyNUdYZjRTUng3cnpYdHB2NXFKV3prSQ?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-12-09T00:07:08.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "러시아는 일본의 홋카이도 미사일 배치 계획에 대해 경고했다.",
+              "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTWo4QkstNGJQYVVyR2Q2WXA1Vzh3RW45Z3pVV1doS3VMNnhSSGJWck5PaFA0TzdSalZaQ1dHaGplaDBhOWVDLWV5d05aTnFfS3FxT0hhcTVqeG9kT2dDX2xCZER2QWZKUXNvbEt6NUQ1RDFfUVpNZkNuR2d2b2RTZDlqYU54S0c1YjFGRTc4eGU2ZW1qWWc?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-09T10:21:20.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "러시아는 일본이 홋카이도에 미사일을 배치할 경우 보복 조치를 취할 것이라고 경고했다.",
+              "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVWRyclRWUjRfSUNlVUR4Z0pXQVJBYzZnQWZjMFBIQzFQN01fMEVFQUpCZ0NtT1VZYjl1b3VRclRjX2otcWh6NVl1dlVIS1I2QkVwcE9adDdYWUY0UjdKRHJweHBTMWNqT2JhQjBTMzRudDVYclMxWk1KbDdSZjFJQ3FTY3ViaFF0NTBfVVVB?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-09T06:19:13.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "러시아는 일본의 홋카이도 섬 극초음속 미사일 배치에 반대한다.",
+              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxONGNrMTV5YkZyN0swUkMtYmYwWE1zc2laa2NJcEpkSVJRR0hrandKWWlXaUdDNGpneDNBTTJ3cU16QU93OUY3UkJaTThqVDdqQ1F0NUl4ZTlMQ2ZpSmFWS3F4VGVUb0ktWnhHZ2xJZ3o1ZC1BU0xsMkdfZlJ0WU9VbTJrSERlOFBlaUtWY0FlMEtmZG9TQWtYbWVEVzhkQQ?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-09T00:57:52.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "트럼프, 진주만 공습 85주년 추모일에 \"절대 잊지 않겠다\"",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "진주만 공습 85주년… 트럼프 “우리는 절대 잊지 않겠다”",
+              "source": "서울STV뉴스"
+            },
+            {
+              "title": "“절대 잊지 않겠다”… 트럼프, 진주만 공습 85주년 맞아 희생자 추모",
+              "source": "Chosunbiz"
+            }
+          ],
+          "span": "12.08",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "진주만 공습 85주년… 트럼프 “우리는 절대 잊지 않겠다”",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE50NkY5bUpmSUlVT3ZHWjk5VXZfa0l0OHJOaVZ2OVNQOGRMTzhGVEdUSndJU3A4YXlfb1N2MXlYQldVaTNOUHJKZHZxdHgzNjBiR2RKb1JmUWpwTk9jdmlsS21GUTlnd0U?oc=5",
+              "source": "서울STV뉴스",
+              "publishedAt": "2026-12-08T06:18:58.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "“절대 잊지 않겠다”… 트럼프, 진주만 공습 85주년 맞아 희생자 추모",
+              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNU1BpNVh6Z0ItdTFzdGFrSHNoNDRDbV96RlJXdkM1UDMtNVRaLUR0TTVfTmkteU1UcURuWUVtX0VrTDQtRkF2OHBYeXJvcmRzTW9KU2U2XzFCT0tVVi15R3RTVzg3R3BUbk5YVklmRWNfbnFXZkt3Nzdqd21XWkF5eEFCX3k0RmM0WFNBM0lnZkQ3SUxoQ0wzTWlzRll6UdIBsgFBVV95cUxNUGNaVVRSM0NQRkZEWThzbUlrdlRmQTB6akU4NWNOTXhyT2lnNnVTWVFlcUJBdlVPTlhGdWdSaVkzalJPaDZHZzktaXNGd29OY1UtVGtDSUxQTTJldElTNGR2Z2lxY1Yyenp2MnB3OEtrTW5fN0dqb3FKV29RVG9fQ3F6d25JU2gwWHYyWG9yQ01Ta01TSlRDWTdDc2NrQk1QRVpZU01mX2w2M1RpLW5ERU9n?oc=5",
+              "source": "Chosunbiz",
+              "publishedAt": "2026-12-07T23:42:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프, 진주만 공습 85주년 추모일에 \"절대 잊지 않겠다\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB4cFBLSUFfbGxDME16QUZZNkI3VkNGQmNURFpIMmJOU3ZTOTFNZVQtUU9xTnVzczJKXzd2c09lSmFqOGxEUFR6NEtJUDhwblBiRjFBX1RUUTFoakXSAWBBVV95cUxNRVItUDFhbG51TnplOUxPN0xHdThVdUZIWEdUNENMRG5hWWpHUUVZRFZrLVRDWjZoRTd6Q28xMjN2ZGVQX2FBZExXMWxJWjhlV1VyVGF3SG1ab2padmgxcjc?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-07T23:11:53.000Z",
+              "kind": "news"
+            }
+          ]
+        }
+      ]
     },
     "politics": {
       "label": "정치",
       "summary": "",
-      "keywords": [],
-      "items": []
+      "keywords": [
+        {
+          "word": "트럼프",
+          "count": 17
+        },
+        {
+          "word": "한국",
+          "count": 17
+        },
+        {
+          "word": "영향",
+          "count": 10
+        },
+        {
+          "word": "마운자",
+          "count": 9
+        },
+        {
+          "word": "원정",
+          "count": 9
+        },
+        {
+          "word": "여성",
+          "count": 9
+        },
+        {
+          "word": "조사",
+          "count": 8
+        },
+        {
+          "word": "셧다운",
+          "count": 7
+        }
+      ],
+      "items": [
+        {
+          "title": "트럼프 \"정부 셧다운 시 한국·일본에도 영향\"",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "트럼프 \"정부 셧다운시 한국·일본·우크라에 줄 돈 없을 것\"",
+              "source": "머니투데이"
+            },
+            {
+              "title": "美의회 또 셧다운?…트럼프 \"한국·일본에도 영향\"",
+              "source": "매일신문"
+            },
+            {
+              "title": "트럼프 \"정부 셧다운되면 한국, 일본 주둔군에도 영향…우크라 지원 자금 없을 것\" 의회 압박",
+              "source": "프레시안"
+            }
+          ],
+          "span": "12.08~12.09",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 11,
+          "articleCount": 12,
+          "articles": [
+            {
+              "title": "트럼프 \"정부 셧다운시 한국·일본·우크라에 줄 돈 없을 것\"",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1hU2IxSHpST0YyeG9URTFRTXhUcU5kbUdIS2tCcHFmaDhKR1QxS3p5WWUyQU9NV3VMcDhzeU8tSFlRR1F3S2VlOTMyNnJKX2lCODRfdzdGUmVYX0xfZWQtYWc3UEU4WUkt0gFuQVVfeXFMT3hoeFY5emRHQ0VWekMxOXZOVzlZa21FUTFxTDJvNzhkREQ3NnlRTHRRYWsxTVlOZW13UmxlQzBPbVdkQnBoUndSUHVZb0JLTDF5eGdza0V3V0E5QXhWUGRJanZDT01kRkwxRVBTclE?oc=5",
+              "source": "머니투데이",
+              "publishedAt": "2026-12-09T02:04:41.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "美의회 또 셧다운?…트럼프 \"한국·일본에도 영향\"",
+              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1uQjE4UEJyMXRfaVFpQ0hybnpuaXRpcXBRV3pxZjZzSWJleEV3RmY2c19sLXZ1Q3dRZm1GS0FNaW5na0ozMkc1NzRtVC1mckEycU1Xajk3OUFNbHBoaVhONExR?oc=5",
+              "source": "매일신문",
+              "publishedAt": "2026-12-08T06:14:20.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프 \"정부 셧다운되면 한국, 일본 주둔군에도 영향…우크라 지원 자금 없을 것\" 의회 압박",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5qRjl6ajIyXzNlNUNwY05MX2duU1M0Sk5iaTdnMlp1OGJ1alFzbFhQdHEzLVBwRjZPWWJGYk5OMnk4aGRkbHpzb2NqVXZlcmwyMVBzd0Vla1J0MXNrS0cyWkJZRGNlYUN2d2NJ?oc=5",
+              "source": "프레시안",
+              "publishedAt": "2026-12-08T02:12:25.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프 \"정부 셧다운 시 한국·일본에도 영향\"",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGZDdNSllHT1dTenVZN2h3blBNVWNCUDUwTWM1UHh3aXdPS0hQbHBCRlY3dEhzeGZhbXllRWZhVU11RTZ1ekhRSEJacFo4ZkN6bGVmUURFSWppak02Um1mdg?oc=5",
+              "source": "뉴스토마토",
+              "publishedAt": "2026-12-08T01:59:35.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프 “연방정부 셧다운 시 한국·일본에도 영향 줄 것”",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBIeVNObUxzVGVzTGtwdzVVSkJVZmV1dGtiaUZzSmFYX0pyZlNYUGxWRnhLS043TWtRSXZxVmI4aThFNUNuNWRPOW9ibzVmS0NCUXNESndxS2hPZ3VmQVVqRkktQl9hbmNWZFQxeWR3?oc=5",
+              "source": "서울이코노미뉴스",
+              "publishedAt": "2026-12-08T01:49:15.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프 “연방정부 셧다운되면 한국·일본에도 영향 줄 것”",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qYzQ5S0FrVnNVOTV2UmI2cUZyUVJNS0hyOVhGWTFfanc5Wkd3OHdIZ1c3NFFJV0JMc3d5VWE3WTR2Z09kNDZXVlV6TGdWR2c4WEdWYTZKbEM2MVU?oc=5",
+              "source": "경기일보",
+              "publishedAt": "2026-12-08T01:33:30.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "일본 정부, 대마도 '마운자로 원정 구매' 정조준…물류업체 조사",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "대마도 ‘마운자로 원정 구매’ 정조준…일본 정부, 물류업체 조사",
+              "source": "채널A"
+            },
+            {
+              "title": "日정부, 대마도 ’마운자로 원정 구매’ 실태조사",
+              "source": "연합뉴스TV"
+            },
+            {
+              "title": "일본 정부, 마운자로 원정 구매 겨냥⋯“부적절한 처방 등 조사”",
+              "source": "이투데이"
+            }
+          ],
+          "span": "12.08~12.09",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 7,
+          "articleCount": 8,
+          "articles": [
+            {
+              "title": "대마도 ‘마운자로 원정 구매’ 정조준…일본 정부, 물류업체 조사",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBIN0hIUHpKNWNRS3pXUVdSMXJCZnppRVZ5NFVnNjFyQzc0SHl2ZUtoX3pCNDhNTDhxRDVSRUw5dWF1MzdpRjBkVDlOYjFGTmlyTzFxUnQ4RGs2VDU5cXfSAWNBVV95cUxOUUNFQUYyTGJWa1EycWxldXlaamZaTW05QkdZOWpzaFY5eWd2UXRPX1ktZXN3dXRmMHc1M0o1dGc1S2lZd2h5RmpjNlZ4TTlDbUNBdS1aUTdpOGxETVNHeVhjQkk?oc=5",
+              "source": "채널A",
+              "publishedAt": "2026-12-09T00:27:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "日정부, 대마도 ’마운자로 원정 구매’ 실태조사",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9UeGJYRzB6bDMyUWpZZzBmZEdzVVJEdDJVZGVEdFBPdEJsb2pZd0o0YVlaLWdQSzVPTjVrODdiSmk2SWdxS2JqX09TQThnaWd3QTZQTUVtN3VhZS0tQmpMXzBRSkZzWTg?oc=5",
+              "source": "연합뉴스TV",
+              "publishedAt": "2026-12-08T08:06:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "일본 정부, 마운자로 원정 구매 겨냥⋯“부적절한 처방 등 조사”",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1HRTBoWHR6czhpSWs3MEl0aW1MeVh3Vks4XzlNaE1HZ2ZUUUpZVEJMZE5fWV8wbHFBLWRwRnR2Wlh4SzZ1TUxuWkxfeWtuOW0zYzk0cQ?oc=5",
+              "source": "이투데이",
+              "publishedAt": "2026-12-08T07:45:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "일본 정부, 대마도 '마운자로 원정' 물류업체 실태 조사",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kb1pzVTl4TXBOMml3UTNodGFRVE9hUlRoUFM1TjJMc2pqbW9vRXMxRW1rSFpkLTdSaTNSZnE3ZXItQVU5OXFyRXh1NGUybEUwYkNQRkhpS0lNWERlcWtKUFhWRmR1TE40VGJITmphZTY5dXpJZ3c?oc=5",
+              "source": "YTN",
+              "publishedAt": "2026-12-08T07:22:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "일본 정부, 대마도 '마운자로 원정 구매' 정조준…물류업체 조사",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1oVUFXdWpFeXlVOFZZQ2poNE1iWjNPdGlvM3pkektDVjZCZ1g4S1EydHE2eW55TXlTQmNOSi02QVcxRUlFaHhDRFJLaXRFb1hINERoM01aREZDT2toRDQteURDS01RLXVNSWxr?oc=5",
+              "source": "m.news.sbs.co.kr",
+              "publishedAt": "2026-12-08T06:41:12.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "日정부, 대마도 '마운자로 원정 구매' 정조준‥물류업체 조사",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAzc2cwT1BHVFpPSnBOSzVRQVdud3ZDZ0FGOXp5bmpiSUpnUzE1TjAwSDdoMHh4dDRmZlkwLUdOY1RMUDJQeDFrSmMxdU93WDNxazFiZGVtT3JyR1FibHVyWHdxM0NxRlgxOVZ0RWx6dWw5aVVL0gF0QVVfeXFMUEx2YkthYXdpYXVDbF9HN0VPQTVGOUhCckp0Tl9EU0NELXRiRHF6S1BMNERDVmoxaVFuVGFBVDVrX2FaX3dyeFpTal9EYUVfNzE3NkRJbHJXUHd1b01PWllRMGh3TEVlSnJxV1h0b2xlbW1QVkM?oc=5",
+              "source": "MBC 뉴스",
+              "publishedAt": "2026-12-08T06:39:53.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "다카이치, 포브스 선정 가장 영향력 있는 여성 1위",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "다카이치, ‘세계서 가장 영향력 있는 여성’ 1위",
+              "source": "조선일보"
+            },
+            {
+              "title": "韓총리, 포브스 '세계 가장 영향력 있는 여성 100인'서 57위(종합)",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "다카이치 ‘세계 영향력 여성’ 1위…한성숙 총리는 57위",
+              "source": "중앙일보"
+            }
+          ],
+          "span": "12.08~12.09",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 7,
+          "articleCount": 8,
+          "articles": [
+            {
+              "title": "다카이치, ‘세계서 가장 영향력 있는 여성’ 1위",
+              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOam11ZkZLcjUybmMzdVh3dkhScWJzY1JENjNnQ2NvbFRGaUZ4OV90M3Zael9oN2owdzZlYlBfYmxDN1lsUjBRZEhvT09wMHJUVEszV3VwNUFkVmlxWkVqUXh5S1FnNzh3S3EzQTl3eG5zMUFrTzU5d2Ewel9keUx5ZGZCWW5HYUtIdVEySFhyQnJGem5URV82THBzYlA2QQ?oc=5",
+              "source": "조선일보",
+              "publishedAt": "2026-12-08T15:39:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "韓총리, 포브스 '세계 가장 영향력 있는 여성 100인'서 57위(종합)",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YLTlNWXMydUREQlVneXVoTWZfT0oxaUlXMnVVSTVDU1FibTNBWWJxOHpuOG5fRWFlXzZLYmZObHlLT3R0ajBTWkJwcERETi1DOVJ2M2hQaEgydTJfeVlqMtIBYEFVX3lxTE9YLTlNWXMydUREQlVneXVoTWZfT0oxaUlXMnVVSTVDU1FibTNBWWJxOHpuOG5fRWFlXzZLYmZObHlLT3R0ajBTWkJwcERETi1DOVJ2M2hQaEgydTJfeVlqMg?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-08T11:07:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "다카이치 ‘세계 영향력 여성’ 1위…한성숙 총리는 57위",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBGU0dWN2hWbkU4bVlpTUMyd3J3ZVFYYkFtVUpWbE9yVUFBbGxiMVR2cURkREVya2hURDBZMDZPclpFMjNSMGtUcmdoVjJWZHFONDJzZlNB?oc=5",
+              "source": "중앙일보",
+              "publishedAt": "2026-12-08T06:21:01.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "다카이치, 포브스 선정 가장 영향력 있는 여성 1위",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Yc1N4SVlwSjdCNEotWmQtVFBnUnRLay1WcUQ1eHhSTm1Odk5GcGhwOVRQOTdsUVpVanhlTmlZQjFBeEFwcXFya05uWkdpbmhtbDZrbWVocW1DSzF6T0E?oc=5",
+              "source": "YTN",
+              "publishedAt": "2026-12-08T04:08:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "다카이치, EU수장 제치고 '세계 여성 파워' 1위…한성숙 총리 57위",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vNUMySTJEd2Y4RllzREFYTkhjbDBtejBzYXlFdE84ZTlDMHBjNUxTVGRGbHdtLWt2YzRpWnJSVEtuaUlyaWk0TjQ4VzQ1cjJhdHN6V0JLSEd2c0taVGtzVXk4UndwekdQ0gFuQVVfeXFMUGNZcURxdlhkckZaTGhuQnlsZmZNZGlsYnpKNlU4X3ZoYW9IMllNczZldU9WdGNSQm1ETzdVVFhhWVdlM1B3dVFHUVBvVTZjWFNsN3loa1VQVHIyYXBrYU1jN3hnb2h3TGdZekxaQ1E?oc=5",
+              "source": "머니투데이",
+              "publishedAt": "2026-12-08T02:43:26.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "다카이치, 포브스 선정 ’세계에서 가장 영향력 있는 여성’ 1위",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1kMGxRWVNCMTZ3cjEzYlVsRmZ6dm11N2JuMHBERjUxRTB2VU9EQUloUVNBT241aVZyVVczZkNPODE1VWpWWTEzTTY0ZVA3V2NHQ3pGZzBScTFNQlhaQXhXZmcyRk9sRGs?oc=5",
+              "source": "연합뉴스TV",
+              "publishedAt": "2026-12-08T02:27:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "일본은행 \"이달 기준금리 1.5%로 인상 방침\"…정부에 전달",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "일본은행, 정부에 기준금리 0.25% 인상 방침 전달",
+              "source": "이투데이"
+            },
+            {
+              "title": "\"일본은행, 기준금리 '1.5% 정도'로 인상 방침 정부에 전달\"",
+              "source": "오피니언뉴스"
+            },
+            {
+              "title": "교도 “일본은행, 정부에 기준금리 1.5% 인상 방침 전달”",
+              "source": "서울경제"
+            }
+          ],
+          "span": "12.06~12.07",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 5,
+          "articleCount": 5,
+          "articles": [
+            {
+              "title": "일본은행, 정부에 기준금리 0.25% 인상 방침 전달",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE56QnhvY1RGLU1HSmtmaU8xMlhOd1AxeUpGUXpyVVRUVUV0amFWcmxScmNjRGJXSnRBRDAxakMzQzJiSmVMb21RVmlLSjdVdkNlZFF1Nw?oc=5",
+              "source": "이투데이",
+              "publishedAt": "2026-12-06T22:35:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "\"일본은행, 기준금리 '1.5% 정도'로 인상 방침 정부에 전달\"",
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4zVVNENktURkZXMklzdHd1aUtBZkV2aTFFZ0Y5VGpvUnhTdnN0X21uTWdXQVFmQ0FzdUI0eDBBUFozZUJXb0M0dGM1N3dVTXNhNXQ2Q0M4bjZSdEs2VmhocnhlUDNLZHYzSWQxNXRQcmh1QQ?oc=5",
+              "source": "오피니언뉴스",
+              "publishedAt": "2026-12-06T22:16:15.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "교도 “일본은행, 정부에 기준금리 1.5% 인상 방침 전달”",
+              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBkNWJnOEdSMkFPYThEUU80RDFnakpRR282cjhiZUhIc3RoWS1zOWprS0VTMjF0WmVXVmphSm41alU1dWFHOVJheXdXSFY5R1lsUWfSAVNBVV95cUxOM1NNZ3NaVGRKdm1vdm5BcG5ZSzlDYlFGeEJ3VTQyaG42OVNJZFpJcWxRNHlBeXBKODBXTWpjektrelFZUzVGSHhhcmFnVGdScEdiZw?oc=5",
+              "source": "서울경제",
+              "publishedAt": "2026-12-06T20:54:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "일본은행 \"이달 기준금리 1.5%로 인상 방침\"…정부에 전달",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9jckxkUFdjVjNnR3R3OHJ5U0RNczdQRXFaYmlRcHZONE1tdm0zQjRub1JhYjFiNFkzdkhjb1NKeFYyLWJyVnRpb29Sc0puczlORGc0RjhuU3NhTjRFV3V0S1dsSk1MOXBXSnR2b3NPa2hVeWM?oc=5",
+              "source": "마켓인",
+              "publishedAt": "2026-12-06T10:44:14.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "\"일본은행, 이달 기준금리 1.5%로 인상 방침…정부에 전달\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mb0FCNjdYaGs2anhGTVpaNjk3WFBMcEhxYnRDYWRueElWYUhzNzlQTVZpNmJ0emQxQ1VuQXRsMnFvMUpTTU1JWDl0R2hLblZNSF9DajJVTm5NWDDSAWBBVV95cUxPT1RxQ1psWWNvTmhPRXdJNEVDdVk2cy10UlJTVGJpZHJCZUZpblRfOGlHSnZyNXktVk9hUUlEdi16SEtIeV9laWx0RjVLN3pDZGJMUllhV0RtSk5SMUppd2w?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-06T08:19:24.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "“미국 비자발급 지연·거부 잇따라”…중국 유학생들 정부에 지원 요청",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "美 비자발급 지연·거부…중국 유학생들 정부에 지원 요청",
+              "source": "중앙일보"
+            },
+            {
+              "title": "\"美비자발급 지연·거부 잇따라\"…中유학생들 정부에 지원 요청",
+              "source": "연합뉴스"
+            }
+          ],
+          "span": "12.08",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "美 비자발급 지연·거부…중국 유학생들 정부에 지원 요청",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE94am9vQ3pYX3dHb3RpaEFSb0xoZDhLRGdGaWFBMTNvX08wcVhpbERKdS1qOWNVT1cxdkUzcVJBazkwSVlpNGsyc3ZVR093X2hJdVdkZHlB?oc=5",
+              "source": "중앙일보",
+              "publishedAt": "2026-12-08T04:22:20.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "“미국 비자발급 지연·거부 잇따라”…중국 유학생들 정부에 지원 요청",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuQkFMdW1rdVRUVmUzdFppR0ppdzNGRnhfdkNmQ3ctU3U4RUhQSkpjNUpDSGxRQjFUaW1OaHpKODNpTmowODE4Z2RJbnlmUHBQRWFTb1JtSlZNQXM?oc=5",
+              "source": "KBS 뉴스",
+              "publishedAt": "2026-12-08T03:25:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "\"美비자발급 지연·거부 잇따라\"…中유학생들 정부에 지원 요청",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpNGhmWlRJUUZtYXRoVm01VXNmRFVQYTVQSTRUNTJFN3dNX3luYW5FQmgxVUJlNlltcldwNGJQYnpEM3lSdlRaSTUxLXVPMDZ1ZUdKU2Q4elZUdVnSAWBBVV95cUxQbUJzeHRqQnB2OTFHWlljYWRvWW1sbUhPTENaUC0xekwzVEt0eVJabmJ2TjJad3F6UW15bWJiTGlHTGhJa25VTHBvdjFaWHlyclJaQVRhRTVheUhQcVE5eXE?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-08T02:40:24.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "일 정부, '신군국주의' 비판 중국·러시아에 반박",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "日정부, '신군국주의' 비판 중러 반박…\"전수방위 원칙 불변\"",
+              "source": "연합뉴스"
+            }
+          ],
+          "span": "12.09",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "일 정부, '신군국주의' 비판 중국·러시아에 반박",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1MZ3VTeUhMU2YyMGphNFNZM1NvSkhWcnBtUmV1NlRVckgwNERZVkVpbmZLYmxpdlhTSnNOLXhMbDhtcVU2LTdnMDRULTB1dy1MaDhYbnNVLVZHNVRXcnc?oc=5",
+              "source": "YTN",
+              "publishedAt": "2026-12-09T05:02:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "日정부, '신군국주의' 비판 중러 반박…\"전수방위 원칙 불변\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9KUWh3T2JjTXFHVkg5QnFWVEctYmpBSkdFSDdvZHVuVWhIY3AxeTZYTzJtLVFoS2kyUXdsMXYwZzN5YWRMN2xfRGVNaVJ2cF84bzJxd0NzRGs1ck3SAWBBVV95cUxOVkJEM1lxeGFxWWFMZ1VId2dMMUhreWJQQlNKSkhMZTRfWW00TFhDcGpBR2dLMEFuaXJSSkpEUU1RSVNyeXNWcnhLcHRvd2hjXzcza19BRlFZZDZYZmtLNWo?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-09T04:38:54.000Z",
+              "kind": "news"
+            }
+          ]
+        }
+      ]
     }
   }
 }

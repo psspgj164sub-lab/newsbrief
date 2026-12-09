@@ -11,7 +11,7 @@
     "monthsAvailable": 6,
     "monthsTotal": 6
   },
-  "updatedAt": "2026-12-08T21:16:02.563Z",
+  "updatedAt": "2026-12-09T21:30:30.857Z",
   "trends": {
     "months": [
       "2026-07",
@@ -31,7 +31,7 @@
           12.9,
           6.6,
           9.5,
-          7.2
+          6.9
         ]
       },
       {
@@ -42,7 +42,7 @@
           10.9,
           8.6,
           4,
-          7.2
+          9.7
         ]
       },
       {
@@ -53,18 +53,7 @@
           5.9,
           7.1,
           4,
-          6.5
-        ]
-      },
-      {
-        "word": "급락",
-        "values": [
-          8.1,
-          3.7,
-          0,
-          11.2,
-          6,
-          4.4
+          6.9
         ]
       },
       {
@@ -75,7 +64,7 @@
           0,
           3.6,
           6,
-          4.4
+          8
         ]
       },
       {
@@ -86,18 +75,18 @@
           9.9,
           3.6,
           8,
-          2.4
+          3.1
         ]
       },
       {
-        "word": "상승",
+        "word": "급락",
         "values": [
+          8.1,
+          3.7,
           0,
-          4.5,
-          6.4,
-          7.1,
-          4.5,
-          4.1
+          11.2,
+          6,
+          0
         ]
       },
       {
@@ -108,7 +97,18 @@
           4,
           5.1,
           3,
-          5.1
+          5.9
+        ]
+      },
+      {
+        "word": "AI",
+        "values": [
+          3.7,
+          3.4,
+          4.5,
+          8.6,
+          3.5,
+          3.5
         ]
       }
     ],
@@ -118,51 +118,51 @@
         "change": null
       },
       {
+        "word": "연준",
+        "change": 337
+      },
+      {
         "word": "증안펀드",
         "change": null
       },
       {
-        "word": "KT",
-        "change": null
-      },
-      {
-        "word": "최저",
-        "change": null
-      },
-      {
-        "word": "돌파",
-        "change": 173
+        "word": "반등",
+        "change": 164
       },
       {
         "word": "최대",
-        "change": 86
+        "change": 99
+      },
+      {
+        "word": "돌파",
+        "change": 186
       }
     ],
     "falling": [
       {
-        "word": "기준금리",
-        "change": -80
+        "word": "연속",
+        "change": -100
       },
       {
         "word": "한은",
-        "change": -84
+        "change": -68
       },
       {
-        "word": "연속",
-        "change": -84
+        "word": "기준금리",
+        "change": -54
       },
       {
-        "word": "인상",
-        "change": -39
+        "word": "급락",
+        "change": -49
       }
     ]
   },
   "stats": {
-    "articles": 1297
+    "articles": 1292
   },
   "ai": false,
   "headline": "최근 6개월 경제: 「코스피, 4%대 급등…매수 사이드카 발동」",
-  "overview": "2026.07부터 2026.12까지 6개월치 경제 기사 1,297건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「코스피, 4%대 급등…매수 사이드카 발동」(4개월), 「한은, 기준금리 연 3%로 인상...2회 연속 인상」(2개월), 「8월 수출 983억달러로 역대 3위…반도체 사상 최대」(2개월)입니다. 기간 후반으로 갈수록 수상, 증안펀드, KT, 최저 언급은 늘고, 기준금리, 한은, 연속 언급은 줄었습니다.",
+  "overview": "2026.07부터 2026.12까지 6개월치 경제 기사 1,292건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「코스피, 4%대 급등…매수 사이드카 발동」(4개월), 「8월 수출 983억달러로 역대 3위…반도체 사상 최대」(2개월), 「미 연준, 기준금리 0.25%p 인상…“내년 인상 2회 전망”」(2개월)입니다. 기간 후반으로 갈수록 수상, 연준, 증안펀드, 반등 언급은 늘고, 연속, 한은, 기준금리 언급은 줄었습니다.",
   "keyPoints": [],
   "issues": [
     {
@@ -222,62 +222,6 @@
       "whyItMatters": ""
     },
     {
-      "title": "한은, 기준금리 연 3%로 인상...2회 연속 인상",
-      "span": "2026.07~2026.08",
-      "monthCount": 2,
-      "articleCount": 19,
-      "summary": "",
-      "headlines": [
-        {
-          "title": "기준금리 3% 시대‥한은, 두 달 연속 인상",
-          "source": "2026.08"
-        },
-        {
-          "title": "한은, 기준금리 연 3%로 인상...2회 연속 인상",
-          "source": "2026.08"
-        },
-        {
-          "title": "한국은행 기준금리 2회 연속 인상‥연 3.0%",
-          "source": "2026.08"
-        },
-        {
-          "title": "한은, 기준금리 2.75%로 0.25%p 인상",
-          "source": "2026.07"
-        }
-      ],
-      "articles": [
-        {
-          "title": "한은 두 달 연속 기준금리 인상, 연 2.75%→3%로",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJVFoxckxWa3U2T05GZXRpdXVKd2pjLTR6U2h1V1dNRGhIeWtUOXZLRWpFbjY0M1BsUlFhaU0yZ0hlWHM5LXBtWUxVSS13Z3RZU2lFOVlwSWtOd9IBX0FVX3lxTE91eE9HeHp5TFJreTJzZU9EUThYbUYxcDhUTk0yXy1XNDFZR1o0VHJrX25QWmV1ZmZkb2h0UVMwWWZFVXdRUEY0YjJFNVlLVnRrSHVDRV9FemN5d3VndVdr?oc=5",
-          "source": "경향신문",
-          "publishedAt": "2026-08-27T07:00:00.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "한은, 기준금리 연속 인상…“고물가 선제 대응”",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMWEcyNEhLRVR2R3ZYckVnY1QtMlMtUW55dF90NTc2T0NCR1h5SGJ5aGNYSEtfWFlFVnJubGlOdnF3d3NNTC1PZ2ROWW9FU1hBVTZzUjRmY09rM28?oc=5",
-          "source": "KBS 뉴스",
-          "publishedAt": "2026-08-28T07:00:00.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "한국은행 기준금리 2회 연속 인상‥연 3.0%",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBsRjZPYUtqRzVMNnBIZ1E5VEt1ZF9IQUdVd1NPSTZFTlpHSzBENGFaQjRGVVNEaFRKek5ZNXUybHA0WXBETW83QlJaN2VGZ084N25lbEIyNW5TbkN4anBqeUQ0RzZBTjQxS1VCU1FOdWpzUmxf0gF0QVVfeXFMTmM4Z2E0Q01EeDU4d1JSUEhoQnFERVdfYk9vdUlCaGVEQ1phYmJKbHNqLTBSMEpCOEtrTVJsYlFnOUZvUEpSM2ZtTVZSX255OFBwMFBrRHZDUFRMX3JBVmxBMDJZSlZHcmwzRVVyZllRLWdRNnQ?oc=5",
-          "source": "MBC 뉴스",
-          "publishedAt": "2026-08-27T07:00:00.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "한은, 기준금리 2.75%로 0.25%p 인상",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rV01VY3dycW5IRHd6U1lRck51YzdpSWt4NWtGQnJ6ZjV5QmI2WUlJaTl2ZUE5MmpFcUExN0NoUXU2cEZSbndhTEhVSGl0Y216ZkRDTV9uejFDZkJGUmI5WDRjclZvYVk?oc=5",
-          "source": "연합뉴스TV",
-          "publishedAt": "2026-07-16T07:00:00.000Z",
-          "kind": "news"
-        }
-      ],
-      "whyItMatters": ""
-    },
-    {
       "title": "8월 수출 983억달러로 역대 3위…반도체 사상 최대",
       "span": "2026.08~2026.09",
       "monthCount": 2,
@@ -312,34 +256,34 @@
       "whyItMatters": ""
     },
     {
-      "title": "원/달러 환율 1,314.4원‥장중 2년 2개월 만에 최저",
-      "span": "2026.10~2026.12",
+      "title": "미 연준, 기준금리 0.25%p 인상…“내년 인상 2회 전망”",
+      "span": "2026.07~2026.12",
       "monthCount": 2,
-      "articleCount": 12,
+      "articleCount": 9,
       "summary": "",
       "headlines": [
         {
-          "title": "원/달러 환율 1,314.4원‥장중 2년 2개월 만에 최저",
+          "title": "미 연준, 기준금리 0.25%p 인상…“내년 인상 2회 전망”",
           "source": "2026.12"
         },
         {
-          "title": "원/달러 환율 1,310원대 근접…명목실효환율 2년만에 최고",
-          "source": "2026.10"
+          "title": "한은, 기준금리 2.75%로 0.25%p 인상",
+          "source": "2026.07"
         }
       ],
       "articles": [
         {
-          "title": "달러 대비 원화 환율 1314.4원… 2년 2개월 만에 최저",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUjg0a0NiRlB5U3JReTZyci1XS0QyZWxtMHhNZDNqZ1VMNXJjamRCQzZqdWlCQU90aHFRRzRveEk4b3hoNnBnQjl3blZ6RWhlcDlOU2dtTkFvd2R2dEc5ZTFJeU1TVTFDd2lZNzd3aEFzQjFMRXdqVGc2S3N5X1lfZ3Q0cThuZ1lXR3pR?oc=5",
-          "source": "조선일보",
-          "publishedAt": "2026-12-07T09:19:02.000Z",
+          "title": "트럼프 압박에도‥미 연준, 기준금리 0.25%p 인상",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE91d1VLVEVrMHc3akcxZTZvUXhDMi1LNkozV1FsaDJ1TnZuRmtGN0pHbTFtU1NOQ282YUg3Q2NmYXV2YVBvcWJfNnhiNEtvR05naU5scVhpb1BiaGNUakRuSTB6WGpaSVlZRFdhLWgyQ1l5OWc2aTlrX2ZB0gF6QVVfeXFMT0R5N0E0Q0M3bk9xVDNUVGotckwyenM1STdINXh2TFVGcENzQi02aU5rVnRsdUl5cG1KZHVyaFowNUhKZEs1UWFka1N2UFE4MzcyOXo0bC1aOWFQQ2R2Rl9rUnFwSExMSFB3WWZBU2I3Yi1UU2ZRdFJyd1E?oc=5",
+          "source": "MBC 뉴스",
+          "publishedAt": "2026-12-09T21:12:56.000Z",
           "kind": "news"
         },
         {
-          "title": "’1,310원대 근접’ 원·달러 환율…명목실효환율 2년 만에 최고",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE93M1h6SUhDYnRsN0dpNFRkQU5hOEI1Zzc2MXVwbnlWQkdpS0dPTTJiQTlBU3pJQXRXWGlqQjFVMk1tM2RJR0NWc2U1S1VtZVJhalBKMUlZSEJoR2pkOUg4eDdkS2JMdHM?oc=5",
+          "title": "한은, 기준금리 2.75%로 0.25%p 인상",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rV01VY3dycW5IRHd6U1lRck51YzdpSWt4NWtGQnJ6ZjV5QmI2WUlJaTl2ZUE5MmpFcUExN0NoUXU2cEZSbndhTEhVSGl0Y216ZkRDTV9uejFDZkJGUmI5WDRjclZvYVk?oc=5",
           "source": "연합뉴스TV",
-          "publishedAt": "2026-10-26T07:00:00.000Z",
+          "publishedAt": "2026-07-16T07:00:00.000Z",
           "kind": "news"
         }
       ],
@@ -380,68 +324,102 @@
       "whyItMatters": ""
     },
     {
-      "title": "KT&G, 제63회 무역의 날 ‘9억불 수출의 탑’ 수상",
+      "title": "미래산업, '5000만불 수출의 탑' 수상",
       "span": "2026.12",
       "monthCount": 1,
-      "articleCount": 27,
+      "articleCount": 17,
       "summary": "",
       "headlines": [
         {
-          "title": "KT&G, 제63회 무역의 날 ‘9억불 수출의 탑’ 수상",
-          "source": "2026.12"
-        },
-        {
-          "title": "KT&G, 9억불 수출의 탑 수상…9년 만에 수출 기록 경신",
+          "title": "미래산업, '5000만불 수출의 탑' 수상",
           "source": "2026.12"
         }
       ],
       "articles": [
         {
-          "title": "KT＆G, 제63회 무역의 날 '9억불 수출의 탑' 수상",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1raE5VcGVqLTlRVnhiTVJ3MkxfT3p5QWlJX25PQmdvSENtTGdGcXlEeHAzNHQ4eDhhSTJYREZQM1l1ZUxRUThvaldXbXVIWldKbnpTU0diU09CcXc?oc=5",
-          "source": "연합뉴스",
-          "publishedAt": "2026-12-07T07:34:50.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "KT&G, 수출 9억5315만달러 달성… 9년 만에 수출 기록 경신",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UcHRoVDJaNko3UkVBUkdLbDRjMjdWTkY0ZUpyVXpRSzhOWGZhSHQ2X0NLV1c3UGhNdTM1YUd5SWNaeUpKamNGUHk0aHFiZHRPZ0o1cHlNR2lpZUtNSHJnY2pscUUzYXdPVDVUOFUzNzg?oc=5",
-          "source": "Korea IT Times",
-          "publishedAt": "2026-12-07T05:41:11.000Z",
+          "title": "갤럭시코퍼레이션, 제63회 무역의 날 '500만불 수출의 탑' 수상",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1pQUxJWnF5N3VCU0Jwc05td21HWTR0S1AyTTB6dDdNYW91Q0NQU2F6VjJjUnVsTkh5Rm0yQUtod3V6MjdfVWZNbHhST1RHUnB4bkkwWktXR0tfQQ?oc=5",
+          "source": "한국경제",
+          "publishedAt": "2026-12-09T06:24:32.000Z",
           "kind": "news"
         }
       ],
       "whyItMatters": ""
     },
     {
-      "title": "삼천당제약, 3천만불 수출의 탑 수상",
-      "span": "2026.12",
+      "title": "한은, 기준금리 연 3%로 인상...2회 연속 인상",
+      "span": "2026.08",
       "monthCount": 1,
-      "articleCount": 11,
+      "articleCount": 15,
       "summary": "",
       "headlines": [
         {
-          "title": "삼천당제약, 3천만불 수출의 탑 수상",
-          "source": "2026.12"
+          "title": "기준금리 3% 시대‥한은, 두 달 연속 인상",
+          "source": "2026.08"
         },
         {
-          "title": "비마이프렌즈, ‘700만불 수출의 탑’···수출 10배로",
-          "source": "2026.12"
+          "title": "한은, 기준금리 연 3%로 인상...2회 연속 인상",
+          "source": "2026.08"
+        },
+        {
+          "title": "한국은행 기준금리 2회 연속 인상‥연 3.0%",
+          "source": "2026.08"
         }
       ],
       "articles": [
         {
-          "title": "삼천당제약, 3천만불 수출의 탑 수상",
-          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBPSHpkNElmb1hMbEsxWDUzdVJXMTk5dThFeEZteENydHZGM0lfdS1faWlHOHVRYzRUZWxHemJBRkpLYzJn?oc=5",
-          "source": "후생신보",
-          "publishedAt": "2026-12-07T06:23:00.000Z",
+          "title": "한은 두 달 연속 기준금리 인상, 연 2.75%→3%로",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJVFoxckxWa3U2T05GZXRpdXVKd2pjLTR6U2h1V1dNRGhIeWtUOXZLRWpFbjY0M1BsUlFhaU0yZ0hlWHM5LXBtWUxVSS13Z3RZU2lFOVlwSWtOd9IBX0FVX3lxTE91eE9HeHp5TFJreTJzZU9EUThYbUYxcDhUTk0yXy1XNDFZR1o0VHJrX25QWmV1ZmZkb2h0UVMwWWZFVXdRUEY0YjJFNVlLVnRrSHVDRV9FemN5d3VndVdr?oc=5",
+          "source": "경향신문",
+          "publishedAt": "2026-08-27T07:00:00.000Z",
           "kind": "news"
         },
         {
-          "title": "비마이프렌즈, ‘700만불 수출의 탑’···수출 10배로",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAzUlpLMzZlcm9rMXl0LXZnMzlBTDVGaFBzR0hvZ2V0UFhHdTVXclpxdmFKTE5TdkhDanpOS2xBb0otNHVUNTNmQ053LVUtcWZxUFVMTlV5eDVzUFp5MnNSTnZJb1MtMVFyeXc?oc=5",
-          "source": "서울파이낸스",
-          "publishedAt": "2026-12-07T07:33:06.000Z",
+          "title": "한은, 기준금리 연속 인상…“고물가 선제 대응”",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMWEcyNEhLRVR2R3ZYckVnY1QtMlMtUW55dF90NTc2T0NCR1h5SGJ5aGNYSEtfWFlFVnJubGlOdnF3d3NNTC1PZ2ROWW9FU1hBVTZzUjRmY09rM28?oc=5",
+          "source": "KBS 뉴스",
+          "publishedAt": "2026-08-28T07:00:00.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "한국은행 기준금리 2회 연속 인상‥연 3.0%",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBsRjZPYUtqRzVMNnBIZ1E5VEt1ZF9IQUdVd1NPSTZFTlpHSzBENGFaQjRGVVNEaFRKek5ZNXUybHA0WXBETW83QlJaN2VGZ084N25lbEIyNW5TbkN4anBqeUQ0RzZBTjQxS1VCU1FOdWpzUmxf0gF0QVVfeXFMTmM4Z2E0Q01EeDU4d1JSUEhoQnFERVdfYk9vdUlCaGVEQ1phYmJKbHNqLTBSMEpCOEtrTVJsYlFnOUZvUEpSM2ZtTVZSX255OFBwMFBrRHZDUFRMX3JBVmxBMDJZSlZHcmwzRVVyZllRLWdRNnQ?oc=5",
+          "source": "MBC 뉴스",
+          "publishedAt": "2026-08-27T07:00:00.000Z",
+          "kind": "news"
+        }
+      ],
+      "whyItMatters": ""
+    },
+    {
+      "title": "코스피, 증안펀드 기대감에 6.2% 급등…'5천피' 탈환(종합)",
+      "span": "2026.11",
+      "monthCount": 1,
+      "articleCount": 9,
+      "summary": "",
+      "headlines": [
+        {
+          "title": "코스피, 증안펀드 기대감에 6.2% 급등…'5천피' 탈환(종합)",
+          "source": "2026.11"
+        },
+        {
+          "title": "코스피, 2%대 상승‥'5천피' 탈환",
+          "source": "2026.11"
+        }
+      ],
+      "articles": [
+        {
+          "title": "코스피 6% 급등 5천 탈환‥증안펀드 기대감",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBVWkJScVBaSjFhVUpjUVN5VVl6TktYcVprbmZ1dDNMNTBRRTM0ZC1CTHhhblNuU254dDVJZnQ0ZHBJMk5fUlNaQjI2UkxhZWhRaThnMGtubE1nV1hDUzdaNk9ucWtOVVRCejNKWllFdDFPMURiSFFvNNIBeEFVX3lxTFA2WmZzczRNaEZMMzV6ZHFaVjFkb3RkazhoaWpvLW1qOFV3aURYbjc4cXJpNFN3YXhvWWs3Z0hGLU8zLVdaZ1h6TWtjVVBLZDlPR1QzQkZFRnBmNjhldElBNWtEOW44ZXVyM3NjOW52UkJXeGVqOC1pWA?oc=5",
+          "source": "MBC 뉴스",
+          "publishedAt": "2026-11-30T15:18:05.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "코스피, 장중 '5천피' 탈환",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CYXUxVGl1MThFaGFIdEx3N1ZPWnlJMy11RzNSMnJPWlM2R0d6TTJOSERGRjExMTVja2ZETjY5MHVDekJ4cnAyaHppcDdfM05HNU9rcHdzd0d2N2VYaWkyd9IBYEFVX3lxTE1CYXUxVGl1MThFaGFIdEx3N1ZPWnlJMy11RzNSMnJPWlM2R0d6TTJOSERGRjExMTVja2ZETjY5MHVDekJ4cnAyaHppcDdfM05HNU9rcHdzd0d2N2VYaWkydw?oc=5",
+          "source": "연합뉴스",
+          "publishedAt": "2026-11-30T00:21:31.000Z",
           "kind": "news"
         }
       ],
@@ -471,7 +449,7 @@
     },
     {
       "date": "2026.12",
-      "event": "KT&G, 제63회 무역의 날 ‘9억불 수출의 탑’ 수상"
+      "event": "미래산업, '5000만불 수출의 탑' 수상"
     }
   ],
   "outlook": ""

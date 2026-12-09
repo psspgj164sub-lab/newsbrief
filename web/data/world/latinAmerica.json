@@ -2,33 +2,909 @@
   "region": "latinAmerica",
   "label": "중남미",
   "range": {
-    "from": "2026-12-03",
-    "to": "2026-12-09"
+    "from": "2026-12-04",
+    "to": "2026-12-10"
   },
-  "updatedAt": "2026-12-08T21:17:18.942Z",
+  "updatedAt": "2026-12-09T21:30:36.593Z",
   "ai": false,
-  "overview": "",
+  "overview": "최근 1주 중남미 관련 국내 언론 기사 238건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 경제 분야의 「정부, 중남미 핵심광물에 최대 5억달러 금융지원…韓기업 참여 추진」(기사 8건)입니다.",
   "stats": {
-    "articles": 0
+    "articles": 238
   },
   "themes": {
     "economy": {
       "label": "경제",
       "summary": "",
-      "keywords": [],
-      "items": []
+      "keywords": [
+        {
+          "word": "AI",
+          "count": 15
+        },
+        {
+          "word": "핵심광물",
+          "count": 15
+        },
+        {
+          "word": "재개",
+          "count": 14
+        },
+        {
+          "word": "메르코수르",
+          "count": 13
+        },
+        {
+          "word": "최대",
+          "count": 11
+        },
+        {
+          "word": "시장",
+          "count": 11
+        },
+        {
+          "word": "남미",
+          "count": 11
+        },
+        {
+          "word": "하락",
+          "count": 10
+        }
+      ],
+      "items": [
+        {
+          "title": "정부, 중남미 핵심광물에 최대 5억달러 금융지원…韓기업 참여 추진",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "수은, 중남미 핵심광물 공급망 구축에 5억달러 금융지원",
+              "source": "인더스트리뉴스"
+            },
+            {
+              "title": "정부, 중남미 핵심광물 공급망에 최대 5억 달러 금융지원 및 AI 협력 확대",
+              "source": "https://www.2news.co.kr/"
+            },
+            {
+              "title": "정부, 중남미 핵심광물 5억달러 금융지원…AI 협력 확대",
+              "source": "더팩트"
+            }
+          ],
+          "span": "12.06~12.07",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 7,
+          "articleCount": 8,
+          "articles": [
+            {
+              "title": "수은, 중남미 핵심광물 공급망 구축에 5억달러 금융지원",
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9xSFN3WUprekQ1RjY0aVdXX2tKRXVuYUhPZDd3ZkFxRXBTbVBheTFkOWc3S1BSZ1V4QkNyTEFZUWp0cUZkUjRlZUZLZUJtMDFzeGsyT2JZay1CLWR6b0ZQX2ZZb0NPTFJwb08zMW9VNWxYdw?oc=5",
+              "source": "인더스트리뉴스",
+              "publishedAt": "2026-12-07T02:00:23.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "정부, 중남미 핵심광물 공급망에 최대 5억 달러 금융지원 및 AI 협력 확대",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTRkY1VXJ0c1ZHMktRNEZrU25EVGNRdVpPbWMwSWlhMkJRaF9NNFBudHJ6WEptVVpuRFZaVFkwc190YmtDaGVCZVg5LVVIYTYtanNPUHd2dnlrU09TYUxXM1lpNEpTLVB2?oc=5",
+              "source": "https://www.2news.co.kr/",
+              "publishedAt": "2026-12-06T08:44:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "정부, 중남미 핵심광물 5억달러 금융지원…AI 협력 확대",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5od1BLeFBTb21GdDNjV3Z4Q1hpbVNzR0piaGhTVUs0dHRqSktLVTE5aF93cnVmY2dGXzFoTVBLN1lNMHgyTDVtY25ZRHo3VTJuS1pQU3hnUzlsZ9IBVEFVX3lxTFBaLTBOOE1HdXNjdV85ZUVRQ0t2YUItQXIwMkluMkFoeDBKVS1mYVBDR3YtS1pZNlBXcU94N0ZPTGpzQ3ZYYWZxX1BVRkJkcjZfUFFTSA?oc=5",
+              "source": "더팩트",
+              "publishedAt": "2026-12-06T07:44:37.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "정부, 중남미 핵심광물에 최대 5억달러 금융지원…韓기업 참여 추진",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ITjdsUG9CV3dLV3FmclNoaTYyNWluVHVyUWtRREJTUUdSb2lnbXVWb1dGRkEwMFhtRURtNG8tbUJ0Z3NLRHBWdS1QYzkyeGFZVEp1UW02emFya1BmN29vaHpQVmFsaVJ2YVl30gFwQVVfeXFMUHM0TVhPOWs3N2RuWE5QVjRob3lLUW4yU0U0aS1uUnZ5ZXhSVGJENFBiZXVPWUl5SlAtcUhOTEhpVFozX2pONnkzTXhkYXk1RkVKVGdxdHpLclRFUGt2YzAwaG9RMDZUY3J5bkNKajhjeQ?oc=5",
+              "source": "머니투데이",
+              "publishedAt": "2026-12-06T07:11:13.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "정부, 중남미 핵심광물에 최대 5억弗 금융지원…韓기업 참여 추진",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YUXM3TnlQeGg3MTU2N0xIV1BsR01VM0x0Zlc5bWVtWDM5YTFOTHJPSEpocW96M2gyeXVpdElhOG1HZHA1Uy1ra1NsLVZoX0lmUFhwYmJMZEdyc3Y4MmQ4cdIBeEFVX3lxTE5xWFBZMjZvTmRqeWU3cUdfWEZuemprTG56UDV0MUhoNHFGc1QzQkw5bGhvN2xWMHRHQzNNVm0wSVhCLUJGYlVJcjZpbEZOemEzWnVMZVA2bFRmV0NNdUtfV0t0V0hPOW9LMFpJdUd1ZFRxdUNyUy05Qg?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-12-06T07:00:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "중남미 핵심광물에 최대 5억 달러 금융지원…AI 사업·투자 추진",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4xY1JrLWloNHcwRmRkYlJ3QWwwYUVvTDhLNlloMVNjb1YxQUJtS04tM2xpQ3ppb0RrMDVqQXlZU09NZXFkeF8zMkpzUldKRkF5X2dzWA?oc=5",
+              "source": "뉴스1",
+              "publishedAt": "2026-12-06T07:00:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "한·메르코수르 무역협상 5년 만에 재개",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "메르코수르 무역협상 5년 만에 재개…K-소비재·핵심광물 중남미 협력 확대",
+              "source": "아주경제"
+            },
+            {
+              "title": "韓, ‘남미 최대 경제블록’ 메르코수르와 무역협정 협상 5년 만 재개",
+              "source": "브릿지경제"
+            },
+            {
+              "title": "한-메르코수르 무역협정 협상 5년만에 재개 결정",
+              "source": "연합뉴스"
+            }
+          ],
+          "span": "12.05~12.09",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 6,
+          "articleCount": 6,
+          "articles": [
+            {
+              "title": "메르코수르 무역협상 5년 만에 재개…K-소비재·핵심광물 중남미 협력 확대",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBhdklzY1VLbWY5YXFVeWJubm4xaS1vbFNSVV9Bdk5NQnduTU5lMjVjcUNVZFB5ZXI5NGtNTHBKN09QdkpSRzZMaGl3UmNSOFdrc3pZMnpVdVgzQdIBWEFVX3lxTE44NlZJc2lBQlJGNjVFNjJyQmtZTUFGbHhSVHNSYmxURmdDSmtPcjY0eEltdl9BWnlBRWFhbnFDNXBWUmFocGhMdEQyNDByRmpRNnZ5Tnltb0U?oc=5",
+              "source": "아주경제",
+              "publishedAt": "2026-12-08T21:00:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "한·메르코수르 무역협상 5년 만에 재개",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10Tzd3QVBXbnpPRnc3blluaUNkNmJJZlhEQl9vQzJyN3ktVHpCRkNNMUZ5RTlocjlncTNVdGxFUHB2VE1lSkNWWksxQ1p5b2VWdl91dno4SndQUUVIT2EzNlc0XzY1Q1luNkHSAW5BVV95cUxOWkZDaDZEdFVYN2taMHFsVDVzMWtvdldTMUhOMnVJSVMzRUxtaFkwaldrczZXbkFvdmE5dnN2Z3V0TGlQWkdCWU1pZXZyNU82dnFTU2g4NE5FXzY5VWZYN0hiOGxoQXVmT19tbjJ3Zw?oc=5",
+              "source": "산업저널",
+              "publishedAt": "2026-12-05T07:59:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "韓, ‘남미 최대 경제블록’ 메르코수르와 무역협정 협상 5년 만 재개",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE41bzUwb0J5TDhQYThOcUxLUG1ET3FKeUZMSm90Y1RPOERkYnNidUw2cXBfWTduTUNtajdHZm1PblFtOGhvSF95b1VZZmFvclo5SDVudUM2LU5qQQ?oc=5",
+              "source": "브릿지경제",
+              "publishedAt": "2026-12-05T02:34:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "한-메르코수르 무역협정 협상 5년만에 재개 결정",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RdVFLcWtCYm1xYlhDME80UlRoYl93Z0dLenVONG1UeklEay12TWhBYUlMdVp3Q1NoRDR5LUtZdFFkblJheGdxd2N1dzFvTU9GeC1QZTNBOFc2VHfSAWBBVV95cUxOR2x0bFd0V1FkeWZ2YVcxbVFxN0J5SXdUSlhfRjBpblRNUXVoUUszZVM4OUcwSkttalc1SW9NLU04U3R3YWY5Nmw4djNwZVIzeHVpVElvZnFHMzFxV0N1Qnc?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-04T23:16:44.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "한·메르코수르 무역협정 협상 5년 만에 재개…2.7억명 남미시장 겨냥",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43X01Ta0JEYkQ4QXNXNjh0ZGlCaGY5TFZqN0YyNFBObHduWXNCZjc5LXkyWXQ0bnhXYXlTWGZ3WU15aHlieEc1RkZVblNLM0RoZVIwbFhkS3FNdkxnX0Mxc9IBeEFVX3lxTE82cFczQlg5Skg3cDNJR0VCbS1NTkttSkh5LUM5elRfRHVZQUpuTmxJZlpXVExIc1NXWDZ4aXhXSGppQTFaci1ZblplYURHbXFYc1VHcnQxSjZ2SEU5aExLa2NZSHVXUW1FWFZLZVI0VnJ4NmtnaVBTMQ?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-12-04T22:52:57.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "한-메르코수르 무역협상 5년만에 재개…2.7억명 거대 남미시장 열린다",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LUFk5X2ZKRXBnVXhRQkxvWE1hWjI2aGVsQldYOUY0cmtJMENZNlc3eU50UU9fNGxId1hkZzRHNGZuSWpHNE12eEc5bzNtdVV3c3FBd25xUXZ0MUk1?oc=5",
+              "source": "뉴스핌",
+              "publishedAt": "2026-12-04T21:20:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "한-메르코수르 무역협정 협상, 5년 만에 재개…'남미 시장 문 다시 두드린다'",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "한-메르코수르 무역협정 협상 5년 만에 재개…남미 정상들, 공동성명에 농산물 검역 절차 병행 명시",
+              "source": "이포커스"
+            },
+            {
+              "title": "‘남미 거대 시장’의 문 다시 두드린다…한-메르코수르 무역협정 협상 5년만에 재개",
+              "source": "부산일보"
+            },
+            {
+              "title": "2억7000만명 남미 시장 열린다...한-메르코수르 무역협정 협상 5년 만에 재개",
+              "source": "도농라이프타임즈"
+            }
+          ],
+          "span": "12.05~12.06",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 4,
+          "articleCount": 4,
+          "articles": [
+            {
+              "title": "한-메르코수르 무역협정 협상 5년 만에 재개…남미 정상들, 공동성명에 농산물 검역 절차 병행 명시",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5iNXhJUUpaWmR1dG50QkR0Z0VrOVJOaHdHclgtdUVHSzg1dmJiZjVNYUFaZ2x4Tnc5TnNLWDV0MXJ5NURoc0dmaS1EcjZ2SXR3WTJsdXYtQTZvamJmRFd4U3ZCdWk1ZFR6bmN2Y3VB?oc=5",
+              "source": "이포커스",
+              "publishedAt": "2026-12-06T03:31:42.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "‘남미 거대 시장’의 문 다시 두드린다…한-메르코수르 무역협정 협상 5년만에 재개",
+              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE80NDZoTWRUemhENTJDTE9oenF3d0lGcnJKTFd1bFVxM3BleWxyazRrUFd6aDN5dWVFXzNXUTBlR1FLakQxb3g3a1Fmd1ZRZi1rZzJhZE0xWDM3YkxodHRlQlMzTzR5YWdjM01jbTdzX3lLOF9JQTczVw?oc=5",
+              "source": "부산일보",
+              "publishedAt": "2026-12-05T08:45:55.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "2억7000만명 남미 시장 열린다...한-메르코수르 무역협정 협상 5년 만에 재개",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE91cldUcEhEeExGMGNVLTFVaVhsY3FHS295dnRpajF6c3piR1ZyVDJwUlhXUi1pT0ZmZ0tNbG11VW52NjBNYTVLdjBkUFp4VG9wekxxNHZoRU52ekhZODB4RUZfMGRMWEJ6TngxSQ?oc=5",
+              "source": "도농라이프타임즈",
+              "publishedAt": "2026-12-05T05:52:45.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "한-메르코수르 무역협정 협상, 5년 만에 재개…'남미 시장 문 다시 두드린다'",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9OaHdiX185WGMtWkZCelFoUm8yY3RBbEowZlQ2aHBSbU9LVG5FaXh6TGZJSDBLOVhGMEU2NExtY2tROVltOGFXOXhOaXdWeUpNQk1VV256amhLOWdqRzRjOFZ5UHRXNmRGUHY4?oc=5",
+              "source": "BBS",
+              "publishedAt": "2026-12-04T23:20:35.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "산업통상부, 제30차 한-중남미 비즈니스 포럼 개최",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "한-중남미 비즈니스 포럼…정상외교 성과 사업화 모색",
+              "source": "에너지신문"
+            },
+            {
+              "title": "산업부, '韓·중남미 비즈니스 포럼' 개최",
+              "source": "뉴스후플러스"
+            }
+          ],
+          "span": "12.09",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "산업통상부, 제30차 한-중남미 비즈니스 포럼 개최",
+              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE93R0tBQU9wLXJYdGh1OTE0ZEhSNUU1WHYtNUN2cktOdW9vSlhlWUlpdW1JTm1TNWdBdHJ5NHFHMURhaFA4Q1dKMWJZY0lMdHp0Z3fSAVJBVV95cUxPd0dLQUFPcC1yWHRodTkxNGRIUjVFNVh2LTVDdnJLTnVvb0pYZVlJaXVtSU5tUzVnQXRyeTRxRzFEYWhQOENXSjFiWWNJTHR6dGd3?oc=5",
+              "source": "프레스뉴스",
+              "publishedAt": "2026-12-09T05:20:16.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "한-중남미 비즈니스 포럼…정상외교 성과 사업화 모색",
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5aSEVpaDRUQjVySUV4WHBxUVpLdWduUVF5WHc0bWplRDc0cjZMMTJlMGtVQnFOX3Q1Y1p0eGVpY3YzQ2dSR1dIVF9hM1JyS1dVYUl3NUxKTEctWUFkYXpxaVVjX1MtNGpORm0wdFZVNE5UZw?oc=5",
+              "source": "에너지신문",
+              "publishedAt": "2026-12-09T02:32:22.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "산업부, '韓·중남미 비즈니스 포럼' 개최",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBsWWhSY1ZCd252R05wWEJEY0JacFRRQmU0NzY0OHJKT0VtMGpIeUl6QWRRT0RON2pXRUczZTdiVHF2RklJaFBFd3I5NzFDeHo4VFZjSXlPaXF2YmJrblh5MEdmTGNaOFMxQ2lldldB?oc=5",
+              "source": "뉴스후플러스",
+              "publishedAt": "2026-12-09T01:15:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "수은, 미주투자공사와 5억달러 금융협력…중남미 핵심광물 확보 지원",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "수은, 미주투자공사와 5억 달러 금융협력",
+              "source": "서울경제"
+            },
+            {
+              "title": "수은, 중남미 핵심광물 확보에 5억달러 금융협력",
+              "source": "아주경제"
+            }
+          ],
+          "span": "12.07",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "수은, 미주투자공사와 5억 달러 금융협력",
+              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1xTUlPWHB1dkxObk1VN1RiOUI5UU1FaGJNVFgzRUpVNEphQ3RqVXhjYUszSTBGSnRpanRmLTYtenBUV1Z5OGlPZzl4Rjd1cE9iUkNn0gFTQVVfeXFMTXFNSU9YcHV2TE5uTVU3VGI5QjlRTUVoYk1UWDNFSlU0SmFDdGpVeGNhSzNJMEZKdGlqdGYtNi16cFRXVnk4aU9nOXhGN3VwT2JSQ2c?oc=5",
+              "source": "서울경제",
+              "publishedAt": "2026-12-07T05:43:10.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "수은, 미주투자공사와 5억달러 금융협력…중남미 핵심광물 확보 지원",
+              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGUVBnTU0xamhoWC02bDkzVXExcG9lamdfMkFmT2xHSkFrQzduWHNkcHVaaVlxazRWMG1HbF82V0tzUTE3TEYzLWVvME5KVUdpaTJtT1hoZ1dpRlMwR0ZwUlRXV2NoZzNNLXR6c0UzaHdTRWl4Mng2YdIBeEFVX3lxTFBGUVBnTU0xamhoWC02bDkzVXExcG9lamdfMkFmT2xHSkFrQzduWHNkcHVaaVlxazRWMG1HbF82V0tzUTE3TEYzLWVvME5KVUdpaTJtT1hoZ1dpRlMwR0ZwUlRXV2NoZzNNLXR6c0UzaHdTRWl4Mng2YQ?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-12-07T01:23:06.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "수은, 중남미 핵심광물 확보에 5억달러 금융협력",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAxT1VwLXFyMXVSMzRIcHFWUGppdnNaaF9XQUJ4THdOMzhuVGhqY0J3YXZLUUg4MHNxZl9uMEg5UlVGUnpuMDM5MzhXNTlTMWhXaGl2OWlGcVdnQdIBWEFVX3lxTE5hNTViajk0Qlp2QXlZbXR6a1lzYjFxamNKaDE4aEp6THlDWF9QUk43eWVhMGZ4cTRLcC1qMjhnQWVvZkU1eUZkME1CX0ozUHJmcVQ4ZGhiY0k?oc=5",
+              "source": "아주경제",
+              "publishedAt": "2026-12-06T23:33:24.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "아르헨티나 증시서 2.64% 하락 마감 : 기업주식정보",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "아르헨티나 증시 YPF, 전일 대비 5.32% 하락 마감",
+              "source": "شبكة تواصل الإخبارية"
+            }
+          ],
+          "span": "12.04~12.09",
+          "days": 3,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "팜파에네르히아, 아르헨티나 증시서 2.64% 하락 마감",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5xNGFyQ1BhS1BRa1psNGo0dnQzaUJ4RTJzaXE5MHAyMXFjQ21CSWJtelNUX3VBSS1DdnFQNlowYmptTm0wZlN1OHgtVQ?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-12-09T04:56:07.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "아르헨티나 증시 YPF, 전일 대비 5.32% 하락 마감",
+              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE90WE5veEFWdTROYUVTVC15V2xjdi1va3RSWUkyOWdudWxZUFRsdWFfckpyVjgwNjNjamhGb0xhMWV5dld4V2FBVWdrLTRmc1EtSldR?oc=5",
+              "source": "شبكة تواصل الإخبارية",
+              "publishedAt": "2026-12-04T05:05:02.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "아르헨티나 증시서 2.64% 하락 마감 : 기업주식정보",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5YM1dsLU5Vd2FZOFJ2R2QwQ0kxVGRUanNtQzRKa0RhM3RyOVIwX0czZVZaQmRfU1N2MUdfT1VFczRHNVQ4LVI1MGRHWQ?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-12-08T04:29:05.000Z",
+              "kind": "news"
+            }
+          ]
+        }
+      ]
     },
     "war": {
       "label": "전쟁·안보",
       "summary": "",
-      "keywords": [],
-      "items": []
+      "keywords": [
+        {
+          "word": "마약왕",
+          "count": 10
+        },
+        {
+          "word": "병원",
+          "count": 7
+        },
+        {
+          "word": "볼리비아",
+          "count": 6
+        },
+        {
+          "word": "갱단",
+          "count": 5
+        },
+        {
+          "word": "헤그세스",
+          "count": 5
+        },
+        {
+          "word": "마두",
+          "count": 4
+        },
+        {
+          "word": "무장",
+          "count": 4
+        },
+        {
+          "word": "국방예산",
+          "count": 4
+        }
+      ],
+      "items": [
+        {
+          "title": "대담한 갱단들…마약왕 구하려 볼리비아 병원 급습",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "마약왕 구출하려 병원 급습한 무장 갱단…볼리비아 경찰 총격 대응",
+              "source": "이슈밸리"
+            },
+            {
+              "title": "무장 갱단, '브라질 마약왕' 구하러 볼리비아 병원 급습...\"전례 없는 일\"",
+              "source": "YTN"
+            }
+          ],
+          "span": "12.08",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "마약왕 구출하려 병원 급습한 무장 갱단…볼리비아 경찰 총격 대응",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB3YlZCTjRaVEdXTW9JUjBQcm8yY2tBa2dUWnF5akZpbGVvc1JqaGxFMUdWRkFrdG52dnEzVGlUcHdyRjc2YzZuWUc0VHZsV2JqM0xzOGhteW02T1RVME4xeFlJMnNucU1KX0hOZDB3?oc=5",
+              "source": "이슈밸리",
+              "publishedAt": "2026-12-08T06:37:25.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "무장 갱단, '브라질 마약왕' 구하러 볼리비아 병원 급습...\"전례 없는 일\"",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE14TGI1ZjV2bmRoTGZHQkJHSm5oeDcwRjJlYW9wZjdDYWJmdkxudWI5WXcxcU1ySFBDdmdpUjBQVXJDNzRvU1NucVdMMFRkZjd0aFg1UERnSVQ0YzBxQ0E?oc=5",
+              "source": "YTN",
+              "publishedAt": "2026-12-07T21:48:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "대담한 갱단들…마약왕 구하려 볼리비아 병원 급습",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CWTBiVDcyU2pWTUQ3bVdWRm1vc0RMNjl6cnRJNzFkM2p6b2lFZDBQZ2JtMXhBTzgzcjc2dFB3S3Q0d05NZUNlRy1TR0NrRl96dVFSU2hJTVZJOTTSAWBBVV95cUxPU05YNFBGVnV0dkJkSjBLSUJ6WmtfVkVmNmlIYzF0RHFpZlZzZUZNTzhTblpub3g0Vmc0NFZjTXBJdjEtWVREZmF6R052SnYxNkt6ajBucDd3N0ltenY5ejM?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-07T20:43:15.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "\"두목 빼내라\" 볼리비아 병원 덮친 중무장 갱단…경찰과 총격전",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "두목 구하러 병원 덮친 무장 갱단 32명…경찰과 총격전 벌여",
+              "source": "경기일보"
+            }
+          ],
+          "span": "12.08",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "\"두목 빼내라\" 볼리비아 병원 덮친 중무장 갱단…경찰과 총격전",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1nYWVIQjFhRDRienNNRzFOaGRHc2hWN2lrQWtyRGp5LTl5SGhtSG5ydFdDcG5OeGJZN3RFSG5XNkVDZUZZcDhrT2hicXQ3Z1BjTXNhNWtGblozWjg5VFVXdNIBYEFVX3lxTE1nYWVIQjFhRDRienNNRzFOaGRHc2hWN2lrQWtyRGp5LTl5SGhtSG5ydFdDcG5OeGJZN3RFSG5XNkVDZUZZcDhrT2hicXQ3Z1BjTXNhNWtGblozWjg5VFVXdA?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-08T04:55:11.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "두목 구하러 병원 덮친 무장 갱단 32명…경찰과 총격전 벌여",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LbWFKZmx5dGtUWXlYbzA1MWE0XzA3UndiY3dYelJCbnBlZnBBckVWQXJKQWpJenpscFRxdmRVTHVqSHMyMlZ6UjZIYWtYY182aUJPdDBqWGk4T2s?oc=5",
+              "source": "경기일보",
+              "publishedAt": "2026-12-08T00:22:33.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "美, 카리브해 마약 의심 선박 또 폭격…2명 사망·누적 248명",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "미군 또 카리브해 \"마약선 혐의\" 선박공격 2명 살해, 누적 248명",
+              "source": "뉴시스"
+            }
+          ],
+          "span": "12.07",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "美, 카리브해 마약 의심 선박 또 폭격…2명 사망·누적 248명",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1lbkp3anhLb2R5dW5qTWw2N1AyZlFxZGVmbTlXal9ud3Z2SldXMFZGTjVZVVdZbE9hLXhFM3U0UWhQYXZqdlNKUXNtYmVRSUxMY0QzamhTbEd1bFp3MHc3SEwwV2gwVTVfVHc?oc=5",
+              "source": "OBC 뉴스",
+              "publishedAt": "2026-12-07T01:59:37.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "미군 또 카리브해 \"마약선 혐의\" 선박공격 2명 살해, 누적 248명",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YanJDN1ItckZqWmFwODk5UXlfVnVMTkFWeDEzYW5MQlBCREg1LXVaRGdqdXNzU213OU91RzJ5WVY2aDdTY0h2WlpHWXRsU2hpQVJ6OTREMGRBNzhTd2NyN9IBeEFVX3lxTFBfTTVmOFlOM21CcjhTc3l5TjB0MFk5TGE1UURyM3dpYWw1OVlJV0owNk1QS0c2U2hNODljNFJyMTlXQ1NVa1dNVE9EQUxHSVJfekZEVTYxbXVBY21aVFBnUzEzZWExNnFzQzdweHZKM2IwdTFVUVZ6Yw?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-12-07T00:11:28.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "달라진 헤그세스…1.5조달러 국방예산에 읍소",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "\"1.5조달러 국방예산, 헤그세스로는 어렵다\"…팔짱 낀 민주당 의회",
+              "source": "뉴스1"
+            }
+          ],
+          "span": "12.04~12.06",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "달라진 헤그세스…1.5조달러 국방예산에 읍소",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE13UXFzdWVtSFNiWER0YUxLajVrOGVPVktwdTRzaE1MSnRJQl8tSlpHX1U3dkxlTlo3NndpbzhyZVRER2hfQ0FOUjU2NkVha3NmVFl2TldGRUxmbV9rYWozTzV1d0xyTHBYQ1E?oc=5",
+              "source": "OBC 뉴스",
+              "publishedAt": "2026-12-06T06:19:10.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "\"1.5조달러 국방예산, 헤그세스로는 어렵다\"…팔짱 낀 민주당 의회",
+              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFByMm1HdDlGLUxRbEsyNWI3bEVaU3VVdGtyRVc1eHBxSkhrNTVtOTZHSUZlN280RHhIQUM4RXl1U3ZpWUxzNThJT2FvTWtXUzZlZkl1NGtFRzc?oc=5",
+              "source": "뉴스1",
+              "publishedAt": "2026-12-04T07:08:32.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "마약왕 벌벌 떠는 ‘박쥐부대’…멕시코판 델타포스",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "멕시코의 '델타포스'…마약왕 제거하는 '박쥐부대'",
+              "source": "연합뉴스"
+            }
+          ],
+          "span": "12.04",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "마약왕 벌벌 떠는 ‘박쥐부대’…멕시코판 델타포스",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9SNTdFX0ZlX3lWUy1QaEd0V3ZHOEhFZ2QyZy05UHg5aUtjVmhkenJaLUNGN2s0WVFsT3g1UnZMNzhhTWdIU1lRNk1pMHc1bjlYWW1PTFVRMWFhaV9YVUHSAWNBVV95cUxNQmozZmdHc09KRWFrZkRWWWM4LUtiUVNYVlBwMzIxYUJibXhETzhwdEdJb0JoQUw4NkI4aDVCdTFjWDdYOUVhV0NlSWF5azV6ZjhLTEtDRGpLWjJ6VUtPMEdYdHc?oc=5",
+              "source": "채널A",
+              "publishedAt": "2026-12-04T10:35:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "멕시코의 '델타포스'…마약왕 제거하는 '박쥐부대'",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xLVlvcFZyMVFmUE1DVkFLMHFOOXhzdVZhTS15d1RhdXdWdTR0TWlMb01ra2Y3RDFTckU0by1DeUoxZlRnS29rT1J6RHB3NmpxZm1qTTVVczlxR1XSAWBBVV95cUxQMG9JTWdsdmFmcGF4aHlDaDFpY2pQU1otOW03SjdrakRuZi0yRTRnWU02RXY4UUw4V2s1Q0ExYTMwdWNxTVFoUWx5Y3F3MUtQeUNLTG5jOUVzaVBwZlc3MEM?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-03T20:29:29.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "70km 날던 대함미사일, 200km 넘어선다…브라질 MANSUP-ER 첫 발사",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "12.10",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 1,
+          "articles": [
+            {
+              "title": "70km 날던 대함미사일, 200km 넘어선다…브라질 MANSUP-ER 첫 발사",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5weWZRWmRlLVhFR1B0SEw2UXpZdGRKdGxhbGNxNnhDVElxQ053cEhLUVlEQ0tJenZ6am1RRGo0bWcxNWV0WjFnTVFQWEF4SXhSQ05mRHFKT0prNUhLSW43enZEQ05SQmVFdnlSWFJLY3U?oc=5",
+              "source": "데일리방산",
+              "publishedAt": "2026-12-09T15:00:00.000Z",
+              "kind": "news"
+            }
+          ]
+        }
+      ]
     },
     "politics": {
       "label": "정치",
       "summary": "",
-      "keywords": [],
-      "items": []
+      "keywords": [
+        {
+          "word": "룰라",
+          "count": 10
+        },
+        {
+          "word": "핵심광물",
+          "count": 9
+        },
+        {
+          "word": "최대",
+          "count": 9
+        },
+        {
+          "word": "협력",
+          "count": 9
+        },
+        {
+          "word": "베네수",
+          "count": 7
+        },
+        {
+          "word": "AI",
+          "count": 7
+        },
+        {
+          "word": "금융지원",
+          "count": 6
+        },
+        {
+          "word": "석유",
+          "count": 6
+        }
+      ],
+      "items": [
+        {
+          "title": "정부, 중남미 핵심광물에 최대 5억달러 금융지원…韓기업 참여 추진",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "정부, 중남미 핵심광물 공급망에 최대 5억 달러 금융지원 및 AI 협력 확대",
+              "source": "https://www.2news.co.kr/"
+            },
+            {
+              "title": "정부, 중남미 핵심광물 5억달러 금융지원…AI 협력 확대",
+              "source": "더팩트"
+            },
+            {
+              "title": "정부, 중남미 핵심광물에 최대 5억弗 금융지원…韓기업 참여 추진",
+              "source": "뉴시스"
+            }
+          ],
+          "span": "12.06",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 6,
+          "articleCount": 7,
+          "articles": [
+            {
+              "title": "정부, 중남미 핵심광물 공급망에 최대 5억 달러 금융지원 및 AI 협력 확대",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTRkY1VXJ0c1ZHMktRNEZrU25EVGNRdVpPbWMwSWlhMkJRaF9NNFBudHJ6WEptVVpuRFZaVFkwc190YmtDaGVCZVg5LVVIYTYtanNPUHd2dnlrU09TYUxXM1lpNEpTLVB2?oc=5",
+              "source": "https://www.2news.co.kr/",
+              "publishedAt": "2026-12-06T08:44:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "정부, 중남미 핵심광물 5억달러 금융지원…AI 협력 확대",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5od1BLeFBTb21GdDNjV3Z4Q1hpbVNzR0piaGhTVUs0dHRqSktLVTE5aF93cnVmY2dGXzFoTVBLN1lNMHgyTDVtY25ZRHo3VTJuS1pQU3hnUzlsZ9IBVEFVX3lxTFBaLTBOOE1HdXNjdV85ZUVRQ0t2YUItQXIwMkluMkFoeDBKVS1mYVBDR3YtS1pZNlBXcU94N0ZPTGpzQ3ZYYWZxX1BVRkJkcjZfUFFTSA?oc=5",
+              "source": "더팩트",
+              "publishedAt": "2026-12-06T07:44:37.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "정부, 중남미 핵심광물에 최대 5억달러 금융지원…韓기업 참여 추진",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ITjdsUG9CV3dLV3FmclNoaTYyNWluVHVyUWtRREJTUUdSb2lnbXVWb1dGRkEwMFhtRURtNG8tbUJ0Z3NLRHBWdS1QYzkyeGFZVEp1UW02emFya1BmN29vaHpQVmFsaVJ2YVl30gFwQVVfeXFMUHM0TVhPOWs3N2RuWE5QVjRob3lLUW4yU0U0aS1uUnZ5ZXhSVGJENFBiZXVPWUl5SlAtcUhOTEhpVFozX2pONnkzTXhkYXk1RkVKVGdxdHpLclRFUGt2YzAwaG9RMDZUY3J5bkNKajhjeQ?oc=5",
+              "source": "머니투데이",
+              "publishedAt": "2026-12-06T07:11:13.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "정부, 중남미 핵심광물에 최대 5억弗 금융지원…韓기업 참여 추진",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YUXM3TnlQeGg3MTU2N0xIV1BsR01VM0x0Zlc5bWVtWDM5YTFOTHJPSEpocW96M2gyeXVpdElhOG1HZHA1Uy1ra1NsLVZoX0lmUFhwYmJMZEdyc3Y4MmQ4cdIBeEFVX3lxTE5xWFBZMjZvTmRqeWU3cUdfWEZuemprTG56UDV0MUhoNHFGc1QzQkw5bGhvN2xWMHRHQzNNVm0wSVhCLUJGYlVJcjZpbEZOemEzWnVMZVA2bFRmV0NNdUtfV0t0V0hPOW9LMFpJdUd1ZFRxdUNyUy05Qg?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-12-06T07:00:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "중남미 핵심광물에 최대 5억 달러 금융지원…AI 사업·투자 추진",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4xY1JrLWloNHcwRmRkYlJ3QWwwYUVvTDhLNlloMVNjb1YxQUJtS04tM2xpQ3ppb0RrMDVqQXlZU09NZXFkeF8zMkpzUldKRkF5X2dzWA?oc=5",
+              "source": "뉴스1",
+              "publishedAt": "2026-12-06T07:00:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "한·중남미 핵심광물 협력 확대…최대 5억 달러 공동 융자 추진",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKOWR6R1R4ckNwUGNwcm5PM24zRWRlVkVVOC0xUVMyOEFqN1NKNlQzdDFQMkFaWjdUSUJ4YWhLcFFhbHpfNlh2R3RhLWFjTUZxSXN4d3hhS24xd9IBWEFVX3lxTE80R2VUYzU5VUdzT3h0LUE1TzFEemJuaDFzRlF6TXpUNEJLNWNlbU5qU21vNjdVbmxUaExZcnR0akZfMWcweFdTWjhrSHl1OGNVZnRhS3phM1c?oc=5",
+              "source": "아주경제",
+              "publishedAt": "2026-12-06T07:00:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "네 번째 임기 앞둔 룰라 브라질 대통령 피부암 수술",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "룰라 브라질 대통령 피부암 수술…7일 정상 업무 복귀",
+              "source": "재경일보"
+            },
+            {
+              "title": "룰라 브라질 대통령, 팔 피부암 병변·눈꺼풀 수술 무사히 마쳐",
+              "source": "Dosya Haber"
+            }
+          ],
+          "span": "12.06~12.07",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 4,
+          "articles": [
+            {
+              "title": "룰라 브라질 대통령 피부암 수술…7일 정상 업무 복귀",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE91MUE3enFBVk14NzVyT0t4ZlhaZlNhQldNeEJDRWUxeHpkVFpvRk04WG1tdnB5UG1qYXY0a245N3NqbnRqSDdhLUd6MA?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-12-06T23:50:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "룰라 브라질 대통령, 팔 피부암 병변·눈꺼풀 수술 무사히 마쳐",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5uLUNNMVY2OHN2TS1xUVhrSU9EelFWaE4wNmpfV3hzQTQyV0gzb2tfVEVJLUlwN3NJZ001ZWRRMnoxZU5ZZDVMYjE5V21vY3pSZWx6M19zNFZscVIyOUo0MXptNVQ?oc=5",
+              "source": "Dosya Haber",
+              "publishedAt": "2026-12-06T10:52:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "네 번째 임기 앞둔 룰라 브라질 대통령 피부암 수술",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9DNXNwQ3RveUwtandhZzJ6SW5mRnVBazZ2dExPNWdzN2dKTWZnN01UR0Z5c0hEWWJ2RkV2WVh4NjQ5dGZfTllkaXFoVjBid05WSHk3MmVwYjYzUG_SAWBBVV95cUxQSmZKRDg5LXN6QWpVbHNhSHpiSy1saVVtNlB5NUt5N0loSlZxUGM5OVdfbm1TbWpsQTZUT3kyZ09WMWZWRE1EempjLW9UelJ6UmtiSEpEN1ppMnYzZm5veEE?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-06T01:57:32.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "룰라 브라질 대통령 피부암 수술…합병증 없이 종료 : 국제",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBSOTJhOUg5WkpNVkx5ZG8tQ09tVTN6d05xX0xOS2k3ZHNmS25Xak5IWHhNNTZSQl9RajdIbTRUM20zZXI5aGRUQVpKYw?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-12-06T02:18:51.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "중국, 마두로 축출 후 베네수 원유 첫 수입",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "中, 마두로 축출 후 베네수 원유 첫 수입…미중관계 신호 주목",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "중국, 마두로 축출 후 베네수엘라 원유 첫 수입",
+              "source": "데일리바이트"
+            }
+          ],
+          "span": "12.08",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "중국, 마두로 축출 후 베네수 원유 첫 수입",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBLZUhobW83QTdOSUl2V3VHdlF1bmNLb29STmpkRi1hcHRLTGNOOWNBU1FkRU9Qc0FLbEIyT18wSFJHT0NGay1lQ3BXTko0VmpPVEZvV2xJV0lGTWM0Y0Y2dWZkZjBtOW8?oc=5",
+              "source": "연합뉴스TV",
+              "publishedAt": "2026-12-08T04:27:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "中, 마두로 축출 후 베네수 원유 첫 수입…미중관계 신호 주목",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KZGV3V1J5TjN1amQza2pqczJsLTJQOVVTbWczSDVkbHZHbmRaR3NJdXhOVTJ5cEgzQkNNa0h6T0liaXdINHZQRlJ2VXU0WVVVV3lXdDRQM3E1aVnSAWBBVV95cUxNMXhWcXRfLUpiektLRjNZSWx3djlFLWdxVXVDNnpjRlNHYmE4NU1rSTJScHpkWlBPa01zYks3cUFrZ2NVWkZnVFJxUVVKemRYcTFnbFlVZzB2ZFpVSXdpSkU?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-08T04:01:55.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "중국, 마두로 축출 후 베네수엘라 원유 첫 수입",
+              "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcVNvRktmWDV0dFljc1ZEc1RObGFlb3ZUQTFOUG9xRC16M1E4SmFGZDhqMEQxQXJOOFNJNURrNU5IUEREZDg2WFV5TG1Ba1BuVVdVdmtzWHRDMzdvRlFHbGlFbnRzZ2xlVl9UTjZuWllKVzdfbUU4WDRvVWN0Z09yS184eGxPVTdkZGhEMkhIM0JoOENRVndsVw?oc=5",
+              "source": "데일리바이트",
+              "publishedAt": "2026-12-08T04:01:55.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "백악관, 마차도 측에 베네수엘라 석유 계약 변경 경고 : 국제",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "美 백악관, 베네수엘라 야권에 경고… 석유 계약 변경 움직임 견제",
+              "source": "Chosunbiz"
+            },
+            {
+              "title": "백악관, 베네수 마차도에 \"미 석유 계약 건들지 말라\" 경고",
+              "source": "연합뉴스"
+            }
+          ],
+          "span": "12.07",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "美 백악관, 베네수엘라 야권에 경고… 석유 계약 변경 움직임 견제",
+              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSmJkX1l2MnhsTFh0Z3Y5N3g2cUFaX1pTWTE1QW83eUNkbXZ6QVNuTkplVFh2ZzNPYlBfVkxZaTVueG9oSGxqUUQ0STUzMV9tWUlYalpIaGR5c0RBMFdWd2RFR3VNZU1FamdXZjJqYm9nbktjZnhhcXJRTjZHMlJuWWlQYk9rNmk4bjAzUlhma3JsbDRxUWN1MG9PQjhvUdIBsgFBVV95cUxPOUxnbUVvb0M3dHJpb25TV0FjeV9kOGJjb0lqTlJMaVFFQnppUjBKb2U4SmtHTUMwaC1PM0pLOXB4bHhlSzNfNl9FTkp3YmNTYkR2d2FEbnNrUFRGME9wNjgwWkRkTXhjRDVJRF9DbTJRUzVuNFc5WmVIVWY5dEoxeDVFbTFNNmowaWdCUGl4TVVtRjRiZkc1R2VWZXBhYnliQjlMOEF5QmxXUE1rVnVBSkxn?oc=5",
+              "source": "Chosunbiz",
+              "publishedAt": "2026-12-06T23:41:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "백악관, 마차도 측에 베네수엘라 석유 계약 변경 경고 : 국제",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4zeHkyNkpMNlN2NG9DeG1La2ZKOU1ObG5oLWU1MUpmUnBSUW01enNGMnQwOXpUM3RUMEU3VEo4Vi1CZkotQzQxc2xHTQ?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-12-06T23:17:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "백악관, 베네수 마차도에 \"미 석유 계약 건들지 말라\" 경고",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ORHlPVk9rNTZwNzRCRGpWcmNydkJJRGloVkFjd0xkaFlPb3ZmRTIxbGVhS1lhc0U5RWRXZjZoeXpmWlhUWkExVkdGWlNNazFWTjlHTHJlRUJnNFnSAWBBVV95cUxPNTdOdUlfcHJQaV90RUxKamYxTkw2MWdCTlREQTVVWEFVanJtTWdLZ0FrZTVrREh6YWFLbUg0MXhsSUk1SjJWUE5kYlFNeF80bng1VUFZbmdLU0RNTnRwYXU?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-06T23:03:19.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "브라질 정부, 중남미 첫 '판다본드' 발행…1조원 조달 계획",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "'中밀착' 브라질, 중남미 최초 '판다본드' 발행…1조 규모",
+              "source": "아시아경제"
+            }
+          ],
+          "span": "12.09",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "브라질 정부, 중남미 첫 '판다본드' 발행…1조원 조달 계획",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBDeXh4d2xlSGljZVh0c1BWMjVkRVdMMkFaLVFNRGI2Q1dDeUpQdnFEbDZfYjd3VjFXNTU4TWFBeXFvTF9SNWlCSDhZYWNFOVRhSW5tT2FMTXA2NGVr?oc=5",
+              "source": "뉴스1",
+              "publishedAt": "2026-12-09T07:03:52.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "'中밀착' 브라질, 중남미 최초 '판다본드' 발행…1조 규모",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1iTUYzOW5udktVQWtKVUM2NmFHRjBNWVUwel80a0tTaUF3bEFncGJNYkREakVLQ0k3aDh0dXZ0ckVnOWE4RE9qajlMbE9SdG5JUkJfZDJVT3lsSHFnV2dqRg?oc=5",
+              "source": "아시아경제",
+              "publishedAt": "2026-12-09T02:07:40.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "메르코수르 무역협상 5년 만에 재개…K-소비재·핵심광물 중남미 협력 확대",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "‘남미 거대 시장’의 문 다시 두드린다…한-메르코수르 무역협정 협상 5년만에 재개",
+              "source": "부산일보"
+            }
+          ],
+          "span": "12.05~12.09",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "메르코수르 무역협상 5년 만에 재개…K-소비재·핵심광물 중남미 협력 확대",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBhdklzY1VLbWY5YXFVeWJubm4xaS1vbFNSVV9Bdk5NQnduTU5lMjVjcUNVZFB5ZXI5NGtNTHBKN09QdkpSRzZMaGl3UmNSOFdrc3pZMnpVdVgzQdIBWEFVX3lxTE44NlZJc2lBQlJGNjVFNjJyQmtZTUFGbHhSVHNSYmxURmdDSmtPcjY0eEltdl9BWnlBRWFhbnFDNXBWUmFocGhMdEQyNDByRmpRNnZ5Tnltb0U?oc=5",
+              "source": "아주경제",
+              "publishedAt": "2026-12-08T21:00:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "‘남미 거대 시장’의 문 다시 두드린다…한-메르코수르 무역협정 협상 5년만에 재개",
+              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE80NDZoTWRUemhENTJDTE9oenF3d0lGcnJKTFd1bFVxM3BleWxyazRrUFd6aDN5dWVFXzNXUTBlR1FLakQxb3g3a1Fmd1ZRZi1rZzJhZE0xWDM3YkxodHRlQlMzTzR5YWdjM01jbTdzX3lLOF9JQTczVw?oc=5",
+              "source": "부산일보",
+              "publishedAt": "2026-12-05T08:45:55.000Z",
+              "kind": "news"
+            }
+          ]
+        }
+      ]
     }
   }
 }

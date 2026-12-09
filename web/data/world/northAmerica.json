@@ -2,21 +2,327 @@
   "region": "northAmerica",
   "label": "북미",
   "range": {
-    "from": "2026-12-03",
-    "to": "2026-12-09"
+    "from": "2026-12-04",
+    "to": "2026-12-10"
   },
-  "updatedAt": "2026-12-08T21:16:20.223Z",
+  "updatedAt": "2026-12-09T21:30:32.252Z",
   "ai": false,
-  "overview": "",
+  "overview": "최근 1주 북미 관련 국내 언론 기사 197건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 0개, 정치 6개 이슈). 가장 많이 보도된 이슈는 경제 분야의 「트럼프 \"美에 공장 안 지으면 300% 관세\"... 한국도 콕 집어 거론」(기사 6건)입니다.",
   "stats": {
-    "articles": 0
+    "articles": 197
   },
   "themes": {
     "economy": {
       "label": "경제",
       "summary": "",
-      "keywords": [],
-      "items": []
+      "keywords": [
+        {
+          "word": "인상",
+          "count": 22
+        },
+        {
+          "word": "트럼프",
+          "count": 19
+        },
+        {
+          "word": "연준",
+          "count": 14
+        },
+        {
+          "word": "기준금리",
+          "count": 13
+        },
+        {
+          "word": "한국",
+          "count": 9
+        },
+        {
+          "word": "거래",
+          "count": 8
+        },
+        {
+          "word": "하락",
+          "count": 8
+        },
+        {
+          "word": "공장",
+          "count": 7
+        }
+      ],
+      "items": [
+        {
+          "title": "트럼프 \"美에 공장 안 지으면 300% 관세\"... 한국도 콕 집어 거론",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "트럼프 \"각국 관세에 미국 타격‥미국에 공장 안 지으면 300% 관세\"",
+              "source": "MBC 뉴스"
+            },
+            {
+              "title": "\"미국 공장 안 지으면 300% 관세\"…한국도 거론한 트럼프",
+              "source": "한국경제"
+            },
+            {
+              "title": "트럼프 “美에 공장 안 지으면 300% 관세”…한국도 콕 집었다",
+              "source": "중앙일보"
+            }
+          ],
+          "span": "12.05",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 6,
+          "articleCount": 6,
+          "articles": [
+            {
+              "title": "트럼프 \"각국 관세에 미국 타격‥미국에 공장 안 지으면 300% 관세\"",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5zVXVvSFVYZk1wenUwVHNvRXpJd0lCb0h1YUNaUVBVRnZTMmw5Ukl1TVU5bnk5VGtfNFBuQnRWZ1pnT3Z5ellCUWNOS3E0bzVKYlQ1cWpGVmtXeks2ZVp3aGdIQ1QzNV9BNlBkSjlKSDBGS0N00gF0QVVfeXFMT0hLUnZVYnBzNXhub2M4VTJaVU1YY0hRQ1pWYVFtU1BRMUVwQ3oyRTZQdGdMTHAwbVFnMGJYeUFWQVRjX01tX085RWJIempUaUtMWWRsUy1MdElSZm82NmtxZTBQUUFPSVh5NUxINEMtUzNlYTQ?oc=5",
+              "source": "MBC 뉴스",
+              "publishedAt": "2026-12-05T04:42:03.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "\"미국 공장 안 지으면 300% 관세\"…한국도 거론한 트럼프",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFcmtHdkRWQ1pack5JWUxZaTNzQnFkZWphVGJ4UkEwQmc1ZWY0TGVyZVZwejQxRmhBVmZ4UWprZ2FYTS1rWklKSU9mNDZBbGdpWEs3QnNiOXAzQQ?oc=5",
+              "source": "한국경제",
+              "publishedAt": "2026-12-05T04:18:49.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프 \"美에 공장 안 지으면 300% 관세\"... 한국도 콕 집어 거론",
+              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMEZkUWNVbDJWbFE5WHUxa1RBZm04QXoyMElXYXR5cGtyVmZDN0wxakNGT3ZmZHVoSjAyclVXbU0zM18yeTZWOGxGQURPZzVYWVJFRzhqcjFlMUwwVHdqVGlNMk1RNXRsNE1pd2FORWN5elhsa1hvcjFWRzg5X1Z2Yk1QOU9JZVR4NXI0UmR6RTRJY1N5M2NZODgxVExvUQ?oc=5",
+              "source": "조선일보",
+              "publishedAt": "2026-12-05T04:17:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프 “美에 공장 안 지으면 300% 관세”…한국도 콕 집었다",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE01X1hTMng5OXBXa1Nici05OEV6UzdJRHlVaTNIUjJlRGEwWnliMjk3cWdUWnBuYjZGQ2IzYXlXd2JnLXdfT0h1cEluaUxOYjRoN294YlVB?oc=5",
+              "source": "중앙일보",
+              "publishedAt": "2026-12-05T03:36:11.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프 “미국에 공장 안 지으면 최대 300% 관세”…한국도 콕 집어 거론",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TNE12QXNaNlI4d2wxQzJhYzBjV0djX2tzZ3FtcjNlTllLbzhFRjZzTkNWaEZWUG44NEpyemlUVjhaeUJzQ0NmaV9Gd3dsY1RaZW1Fa2tudVpuUQ?oc=5",
+              "source": "경향신문",
+              "publishedAt": "2026-12-05T03:25:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프 \"각국 관세에 美 타격…美에 공장 안지으면 300% 관세\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5jOGxtYWJBYnNDaE9XZDBBV0hOblZVa1dmdHdIZW5nLVRsUWhSLWphRkQ0YkROQU5kd296bk9LU3pWUXZIaHRiekVicWZJRTBfWHNESU5CUGd5RW_SAWBBVV95cUxNNzBCYlVTU0NrdVpFbW54UGx3alh5SzFKNVVEMEtXWnhpVDVIdzMyWTJ5WEk5NE1QNGh0VXAwaWtVeUtmWXRySTlzaW1KWXRmdjUtUTNyS21nZ2tTZ2JQNWE?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-05T02:58:09.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "캐나다, 기준금리 2.5%→2.75%로 올려… 2회 연속 인상",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "캐나다, 기준금리 2.75%로 인상…두 차례 연속",
+              "source": "블루밍비트"
+            },
+            {
+              "title": "캐나다, 기준금리 연 2.75%로 올려…고물가에 2회 연속 인상",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "캐나다 기준금리 9일 인상 유력, 2.75% 전망",
+              "source": "미주중앙일보"
+            }
+          ],
+          "span": "12.09~12.10",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 4,
+          "articleCount": 4,
+          "articles": [
+            {
+              "title": "캐나다, 기준금리 2.75%로 인상…두 차례 연속",
+              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9YNXRsdkdxaDNrX2l4dXVSLXc0VzM2VEpxY184enVqam1YdGJlUm9kbENmclJPNXZoRThsM2JDM09IRGNqSTNhWlNYdU5nczU3?oc=5",
+              "source": "블루밍비트",
+              "publishedAt": "2026-12-09T19:30:09.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "캐나다, 기준금리 2.5%→2.75%로 올려… 2회 연속 인상",
+              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdVhjeEVoNS1UMy1DeDdodWtXanhpME9ZUlFPZl90bjcwR1RnamF6M1NaZUZ6RlNlMWFvMTJMY0dyOG1aN2hOLUxXcC1ORVp1RnVxdmRSMktZaERmTURkcFRjM1lsOHA1WnluSi1MWnloMFZsc2U3dFFfSnlNSjNZTnE5UVRHczZVUmJsRHd0SzhSYmRXeV9pLXBaNGJ0QdIBsgFBVV95cUxOTG1lb3lid2xDMWdMM3FzcXluYVBWeDVHUnRlUmRkWFV1WlBFNVRvNTNGRllPdUtydzMtcHg3NHJGakNDNHZlWlBzdGFSQVNHenFPcEVGN05NVUp2el9kUk1ZWXNxSEtsVTloWFQ3N3hSVVZBaVdmTFJnSEtmeGlZWU9oS0UtWXBhQmJIRnlja2FnN3o1NGRGdTBzRm9OMzJiWHZHNkQzaVlQQnVDUzNRUHRB?oc=5",
+              "source": "Chosunbiz",
+              "publishedAt": "2026-12-09T16:44:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "캐나다, 기준금리 연 2.75%로 올려…고물가에 2회 연속 인상",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93b0EteXdNQ2hRdURnYTQyWFFmRnFHV0dKaldQRTYxZmdjOFVYelkyZkFSS2lKR01FLVhRa09kbDEzbGxPTHBPV1BSc1lkdE41RTBOVFljaHRSNDjSAWBBVV95cUxPcDZYLUJvaV9lMkZvLVRLaVU2SFNtMHBhQWNlN2dLM2h0aUo3SjJPWUlmSlRMSlUyZ0k2MV9vdjFlMkdheS1WeXZYemh3aDh2dmsxN2xTTk1XbWhFazd5NmY?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-09T16:25:41.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "캐나다 기준금리 9일 인상 유력, 2.75% 전망",
+              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBacWR3aW5qdVhrLVdSU1FhQXh3VGdXY0lrWlBGUXpFSWRFOFM4dWNTTC1yZllVeG85ZDc2REtUOGpzLUdqOFlTWmJTVXpsOXZEVV9ZWDM3bE1GTHVpWW45Y3RB?oc=5",
+              "source": "미주중앙일보",
+              "publishedAt": "2026-12-09T01:29:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "트럼프, 금리 결정 앞둔 연준 압박…“미국 금리 세계 최저여야”",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "트럼프, 금리 인상 앞둔 연준 겨냥…\"미국, 세계 최저 금리 돼야\"",
+              "source": "머니투데이"
+            },
+            {
+              "title": "트럼프, 금리 결정 앞둔 연준 압박…\"美금리, 세계 최저여야\"",
+              "source": "연합뉴스"
+            }
+          ],
+          "span": "12.09~12.10",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "트럼프, 금리 인상 앞둔 연준 겨냥…\"미국, 세계 최저 금리 돼야\"",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1UUXFpaC1DZEVULVZwb01rTnBRbFVmd09fd1JLMEh2bnJUZjFpWWdLUTJmYWVtZHE3MGo1ZVhXV2p3LVdaSjhIZVhtUzJUV2Zxa1hGMU1WQVpBMDNjUnJNNmFUQkdtQUd60gFuQVVfeXFMT1AxejlqNEFzMVB6OV8zVy1hamxQUUNlZ0lnWmI4TVZYZUxIZjZ1aTFhcXdQcnc0U1c0Z0N4OXIxSEN3MHB2eUF5QThuM2QyMGZKQmZIQlo0cjJFcVYxREc0VTVRM2QzM2Z5Z1B2aEE?oc=5",
+              "source": "머니투데이",
+              "publishedAt": "2026-12-09T20:52:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프, 금리 결정 앞둔 연준 압박…“미국 금리 세계 최저여야”",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE82a3YtNWNueE9iS0pTYmh3SS1veDVLUXlSYTZCMVo3M0tUQXRKV0hVSl91TkY5QWZidkdmcFFyakxFNmdyNXZpQ19kTjhzRXFRcnpfYjNtN01UWnNPU1h3NjhNVGhNNlE0R2FIeFl5VQ?oc=5",
+              "source": "전남일보|진일보",
+              "publishedAt": "2026-12-09T02:20:27.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프, 금리 결정 앞둔 연준 압박…\"美금리, 세계 최저여야\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LUl9oY3BEcTRaYktmQVlXczIxbzZsZDVLTzIwUXhSM2pHTXRON0d1STZQenlpOFFTOG1raFZ3NU9NZU5uNUhyN290NlIwbnFMb1g5eVV1NTMzVzjSAWBBVV95cUxQd1lDNUtEWnZPdkdGd3IxbEt4Tmc5SDNaVkZyWGh6NjE0OW1mX3JzMmo0N3doLUNObFgzclJFb2NaMjJtOUFYb2pWeWNIcHlXYTZjNERoM3FZSE1PQjhrZFE?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-09T01:44:06.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "미국 연준, 기준금리 4.00~4.25%로 0.25%p 인상‥내년 두 차례 추가 인상 시사",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "美연준, 기준금리 0.25%p 인상…내년 2차례 추가 인상 시사(종합)",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "미국 연준, 기준금리 0.25%p 인상…4.00~4.25%",
+              "source": "연합뉴스TV"
+            }
+          ],
+          "span": "12.10",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "美연준, 기준금리 0.25%p 인상…내년 2차례 추가 인상 시사(종합)",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFByS0VwZW1pVkpkWGlTTjZUVktLamJsNmRHYW9ESm82Wm9mOGdBQjExajFDRmxzV0oxaG9aTUNERllRNWdTV1JULUYxaGlRZF9venNISTdsN1l5UlnSAWBBVV95cUxNRnVyV3lsczh3OTc4ZHo2TVZkeGQ5WTZXN0RTYmtLajBkQUZYSWtnbjFORHdLSmt4eXB3dEVEWjl2ajZ1MHNKSUttU0NlYWNRZ0J6Nmk0QWFCZjlHelJCYnI?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-09T19:38:03.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "미국 연준, 기준금리 0.25%p 인상…4.00~4.25%",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jbGVoZmpSQUNNcXNCSjBTbkJvdU4ydXF2NFRTcFZrcUxaMFNCbWEtQXBqX29JMEYzZC1QOC16M21zdVdHOEJibVJMbTlpTXRWUFJ4dDdLUS1nR3FSbGdHc2RMSlQ5X1E?oc=5",
+              "source": "연합뉴스TV",
+              "publishedAt": "2026-12-09T19:22:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "미국 연준, 기준금리 4.00~4.25%로 0.25%p 인상‥내년 두 차례 추가 인상 시사",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBkWDdwcGpHQ0lMWmhyWnc0S0VPQVctZkJVendrMk02Qkk5RFBUUjJuZXNnZFZrQW5FZzRBbkphbUpHYkZrTnNuSnVrLTFPd3dveXQxMUF6WmVReFdPbnVHa014clJoMkRveWNSS2ltM0prVnpu0gF0QVVfeXFMUHl1TEZVWUxuTWRkMFl3ajVaTWpXUDdrVlVpR0wtaGdtY0hNbC10MUVDakxFUXlZaGYwdFRVV2lUbmhwanBMakRkQURHeExCUlEyWmljUDJndFpUVkhJUElMZnRoSHJVWjlIamhoU3BBRW9ZMUw?oc=5",
+              "source": "MBC 뉴스",
+              "publishedAt": "2026-12-09T19:09:24.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "미국 내일 기준금리 결정…인상은 기정사실·점도표 주목",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "미국 금리인상 기정사실…점도표 주목",
+              "source": "헤럴드경제 미주판"
+            }
+          ],
+          "span": "12.08~12.09",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "미국 내일 기준금리 결정…인상은 기정사실·점도표 주목",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9tS01ldUlxQVRRSlFTdXhySE9TYm1jeWxVc1FzS0NHLWRhQzQ3X1hoYmREbDBnR05sTmgtbjlYSW5aX2NRM0ZFOFRsZ0hMNTdrY0QwSUFJdzExUnPSAWBBVV95cUxPV1h0MTY2VnZmMktBN3Q4aFBsN2M1UkRIN2l1d0lPRXg0THdiUTd0cEFLSlhSM2N6dkR1LXBKMVVqU2Jsd00yNXVZZzFFaEF5dk1TRGpWZ1E2WFFwOHBBQ04?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-08T23:09:30.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "미국 금리인상 기정사실…점도표 주목",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1meVROcGE0U1ljV0FrWU83czYxWjNWVXVUblRPUlI3VVViVEV0Wk00WEpKYTZ2Uzh5OEZvaDBMZ0ZybGRCbUJCOTRUUW9wdHBTeHpRQllfTHhGN3dvbWV2VA?oc=5",
+              "source": "헤럴드경제 미주판",
+              "publishedAt": "2026-12-08T09:20:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "\"미국 금리 올려도 코스피 5500 간다\"…'산타랠리' 기대하는 이유는?",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "\"미국 금리 올려도 환율 안정…연말 코스피 5,500 전망\"",
+              "source": "연합뉴스"
+            }
+          ],
+          "span": "12.07~12.08",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "\"미국 금리 올려도 코스피 5500 간다\"…'산타랠리' 기대하는 이유는?",
+              "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBoRHFBV21zWVhiMGx6dFZMOTR3X1NiaUFfNVRmNG0zQkNxUjlOUm81ZkZBQmRURUVvNmFTNUZfYmM4RWhud3I2WTdJdGJVNXgwY3BycDE0OWVVS1J2MHdV?oc=5",
+              "source": "조세일보",
+              "publishedAt": "2026-12-08T01:30:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "\"미국 금리 올려도 환율 안정…연말 코스피 5,500 전망\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLaThReGc5bHBPWXZiWUVmc0VtSS03ZGhBTVkwTzc1WXl6U3dMYkdXU1lDYkhnNTl1YmpNQ3E3NjRucVZnSGhXNmFYbXVYbHYyQ0dhMHBYa05kaU3SAWBBVV95cUxQZ0dkM0tzZ2g1VW9hMTR6by1Mckk0UGV1NVlXQjNvZkppZUE1cnF6RW0xT29UTVJybTc0eG5vUUliaUljd1VNa2t4UVplYnVtOVhySF8wRzlCTUw1YWpRTzM?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-07T06:23:50.000Z",
+              "kind": "news"
+            }
+          ]
+        }
+      ]
     },
     "war": {
       "label": "전쟁·안보",
@@ -27,8 +333,332 @@
     "politics": {
       "label": "정치",
       "summary": "",
-      "keywords": [],
-      "items": []
+      "keywords": [
+        {
+          "word": "트럼프",
+          "count": 50
+        },
+        {
+          "word": "한국",
+          "count": 14
+        },
+        {
+          "word": "일본",
+          "count": 10
+        },
+        {
+          "word": "셧다운",
+          "count": 9
+        },
+        {
+          "word": "영향",
+          "count": 9
+        },
+        {
+          "word": "미군",
+          "count": 8
+        },
+        {
+          "word": "전작권",
+          "count": 6
+        },
+        {
+          "word": "공장",
+          "count": 6
+        }
+      ],
+      "items": [
+        {
+          "title": "트럼프 “연방정부 셧다운되면 한국·일본에도 영향 줄 것”",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "트럼프 \"정부 셧다운 땐 한국·일본에도 영향…줄 돈 없다\"",
+              "source": "머니투데이"
+            },
+            {
+              "title": "트럼프 “연방정부 셧다운 땐 韓·日에도 영향”",
+              "source": "부산일보"
+            },
+            {
+              "title": "美의회 또 셧다운?…트럼프 \"한국·일본에도 영향\"",
+              "source": "매일신문"
+            }
+          ],
+          "span": "12.08~12.09",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 5,
+          "articleCount": 6,
+          "articles": [
+            {
+              "title": "트럼프 \"정부 셧다운 땐 한국·일본에도 영향…줄 돈 없다\"",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE52eHlIbjUyZm5Nd0E0a1pfalFYcExvUG9tc1VjQktTbl94VDRxVGlpMWlac25wZ1Fya0dTNWJQUmcyRkdLMFdXUjI0V1ExX3NqTk1DcnBBSHdzUms4MXAxdXVienFpM0dt0gFuQVVfeXFMTmoycXRtZno3eEI3eElwNnJjSlFmUmNRdTZScGttMlpsSDdsSzRlbEl5WWNDYTV1a0tpdmIxOWVJZ1NLN18xWUt3dE9BLWliNzdsdXI2YUJzcTFnVVNfb0xPMm5oSWNDOEtDUElWN1E?oc=5",
+              "source": "머니투데이",
+              "publishedAt": "2026-12-09T11:49:50.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프 “연방정부 셧다운 땐 韓·日에도 영향”",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAxbEsyQkJmcnFXaVBYcXYxUlIxYy03TGh2Rm43Sng4OUxqamNDMFljaks3TEVJcUpkTmZDZENoRkZvelJ2Tk0waFNBeWlsUERaTzZSNnpkalFYeUJZQ3RQTUo4SkJPaGVtZ0t3RFB5alJNYVhZ?oc=5",
+              "source": "부산일보",
+              "publishedAt": "2026-12-08T09:10:25.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "美의회 또 셧다운?…트럼프 \"한국·일본에도 영향\"",
+              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1uQjE4UEJyMXRfaVFpQ0hybnpuaXRpcXBRV3pxZjZzSWJleEV3RmY2c19sLXZ1Q3dRZm1GS0FNaW5na0ozMkc1NzRtVC1mckEycU1Xajk3OUFNbHBoaVhONExR?oc=5",
+              "source": "매일신문",
+              "publishedAt": "2026-12-08T06:14:20.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프 “연방정부 셧다운되면 한국·일본에도 영향 줄 것”",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qYzQ5S0FrVnNVOTV2UmI2cUZyUVJNS0hyOVhGWTFfanc5Wkd3OHdIZ1c3NFFJV0JMc3d5VWE3WTR2Z09kNDZXVlV6TGdWR2c4WEdWYTZKbEM2MVU?oc=5",
+              "source": "경기일보",
+              "publishedAt": "2026-12-08T01:33:30.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프 \"연방정부 셧다운시 일본·한국에도 영향 줄 것\"",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBTakFvam1nLTU3Q1JXT0NUS0J0LWRwRFRTQS1wakw3NmFoYldweGQ1TERiUFJfMF9GS1BrcmFGV2M5RjJHajI0N0JHbS1FR3JIWU1lMmNsT2l2LTlxcDl4b19tM1c2LWQ5UG9aTER4WThha0dS?oc=5",
+              "source": "연합뉴스 한민족센터",
+              "publishedAt": "2026-12-08T01:05:26.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프 \"정부 셧다운시 우크라·일본·한국에 줄 돈 없을 것\"",
+              "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4yN2NmWnlOWktHUnJJcVhjMGFWTmV3UlZkMTg0LUU3bG1uQjQxa2RYdy1xWG52eVNQT0swS1oxb2haN1lqVUVWRU9xSG43cjVHSFRnVF9DckFvWkc4dnJrVU96Z0lhODJFb3U2N2s1T2RrM25TaEFlV25aZw?oc=5",
+              "source": "부산일보",
+              "publishedAt": "2026-12-08T00:50:35.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "미국 의회, 주한미군 감축·전작권 전환 감독권 강화한다",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "미국 의회, 한국 전작권 전환 견제…주한미군 감축도 제한",
+              "source": "연합뉴스TV"
+            },
+            {
+              "title": "미 의회, 전작권 전환 견제...주한미군 감축도 제한",
+              "source": "YTN"
+            },
+            {
+              "title": "美의회, 전작권전환 견제…한미 합의해도 '예산동결' 깐깐한 통제(종합)",
+              "source": "연합뉴스"
+            }
+          ],
+          "span": "12.09~12.10",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 4,
+          "articleCount": 5,
+          "articles": [
+            {
+              "title": "미국 의회, 한국 전작권 전환 견제…주한미군 감축도 제한",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ZTFZ1ZTAwelpJZGtHV202WDJoQk9IcDdqTHZieDlCMDV3bnFra2JsLUVxUmV1Z2JNSWVMdWt1UF9UU21yNjZUSmQxeGlpWkZFNlFVZUFkZExZVnRGSGsxRXNOajM0Mm8?oc=5",
+              "source": "연합뉴스TV",
+              "publishedAt": "2026-12-09T20:11:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "미 의회, 전작권 전환 견제...주한미군 감축도 제한",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE55UmhGTkM0R25maFU3TTZnaTIyNmlKR3lxS0FMTGVQdVpkQ0tXa1duRUhHYS1PMjFRYjVDWF9zTjMwM3RSTXRPNjl2X1BjNWRYZ2R0ZTR5X2Q3aUF0RHc?oc=5",
+              "source": "YTN",
+              "publishedAt": "2026-12-09T17:18:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "美의회, 전작권전환 견제…한미 합의해도 '예산동결' 깐깐한 통제(종합)",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MdU5EeHNQVTJ6eG5yUWRuX3ZHbHU2RkF0cm00SFBsY0xCWGNwNUNaU3Q2YlhaSktnLWZsXzJkd3d0bDUwUmtsRWFvaDk2R1FNams1dDhScXNMdXPSAWBBVV95cUxOQzE2a2Zrb19CLUpUcDFxMml5QjY2Vk51WWN6ZEI5ay1TcFR6Mkl2NFVzbDBYMVNqUlRYaDF2RDNsa2VTWnBscTdzLU5NeHFiREVlc1E5TFJhdEs3bmdTMWk?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-09T16:15:33.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "미국 의회, 주한미군 감축·전작권 전환 감독권 강화한다",
+              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1pUlJjM1NIZXRlcEpwcS1JS1Mzdk80Nldta3JfeWZmUUFFQWZqQWp2UEtFZjNaN01hYm9wU2paTEQ4aVNWLTEzLTFkYTNZMGdMNFZSLWxRTGhrekQ2c01BaFZEX1NPeUh5bXFlemZQQWNGYWJMQ3pYbA?oc=5",
+              "source": "news.sbs.co.kr",
+              "publishedAt": "2026-12-09T08:14:32.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "미 의회, 주한미군 감축·전작권 전환 감독권 강화한다",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44Y095b3VhUTg0YlRzNmRBRWxTYkpqcmwtaVp3ZGpTUmR4NzVJSXN5c0RqdVhrN3hZM2lYa3FjSTZURmM4eFJCUmVtVFJVSmttQzhvamF0VWM5UVnSAWBBVV95cUxOQkZjLVFOVzItOUc4dHhFNk5zOEdGQU9kaTB6X1RPS3RIanJQenlNbjR1dDZwWG12ZjRKNDRlQ09mbW5UYjI3N1RnZWg2R29DVFBabWdCVmVkb2ctc291V2o?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-09T08:03:09.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "트럼프 \"각국 관세에 미국 타격‥미국에 공장 안 지으면 300% 관세\"",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "\"미국 공장 안 지으면 300% 관세\"…한국도 거론한 트럼프",
+              "source": "한국경제"
+            },
+            {
+              "title": "트럼프 “미국에 공장 안 지으면 최대 300% 관세”…한국도 콕 집어 거론",
+              "source": "경향신문"
+            },
+            {
+              "title": "트럼프 \"각국 관세에 美 타격…美에 공장 안지으면 300% 관세\"",
+              "source": "연합뉴스"
+            }
+          ],
+          "span": "12.05",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 4,
+          "articleCount": 4,
+          "articles": [
+            {
+              "title": "트럼프 \"각국 관세에 미국 타격‥미국에 공장 안 지으면 300% 관세\"",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5zVXVvSFVYZk1wenUwVHNvRXpJd0lCb0h1YUNaUVBVRnZTMmw5Ukl1TVU5bnk5VGtfNFBuQnRWZ1pnT3Z5ellCUWNOS3E0bzVKYlQ1cWpGVmtXeks2ZVp3aGdIQ1QzNV9BNlBkSjlKSDBGS0N00gF0QVVfeXFMT0hLUnZVYnBzNXhub2M4VTJaVU1YY0hRQ1pWYVFtU1BRMUVwQ3oyRTZQdGdMTHAwbVFnMGJYeUFWQVRjX01tX085RWJIempUaUtMWWRsUy1MdElSZm82NmtxZTBQUUFPSVh5NUxINEMtUzNlYTQ?oc=5",
+              "source": "MBC 뉴스",
+              "publishedAt": "2026-12-05T04:42:03.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "\"미국 공장 안 지으면 300% 관세\"…한국도 거론한 트럼프",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFcmtHdkRWQ1pack5JWUxZaTNzQnFkZWphVGJ4UkEwQmc1ZWY0TGVyZVZwejQxRmhBVmZ4UWprZ2FYTS1rWklKSU9mNDZBbGdpWEs3QnNiOXAzQQ?oc=5",
+              "source": "한국경제",
+              "publishedAt": "2026-12-05T04:18:49.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프 “미국에 공장 안 지으면 최대 300% 관세”…한국도 콕 집어 거론",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TNE12QXNaNlI4d2wxQzJhYzBjV0djX2tzZ3FtcjNlTllLbzhFRjZzTkNWaEZWUG44NEpyemlUVjhaeUJzQ0NmaV9Gd3dsY1RaZW1Fa2tudVpuUQ?oc=5",
+              "source": "경향신문",
+              "publishedAt": "2026-12-05T03:25:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프 \"각국 관세에 美 타격…美에 공장 안지으면 300% 관세\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5jOGxtYWJBYnNDaE9XZDBBV0hOblZVa1dmdHdIZW5nLVRsUWhSLWphRkQ0YkROQU5kd296bk9LU3pWUXZIaHRiekVicWZJRTBfWHNESU5CUGd5RW_SAWBBVV95cUxNNzBCYlVTU0NrdVpFbW54UGx3alh5SzFKNVVEMEtXWnhpVDVIdzMyWTJ5WEk5NE1QNGh0VXAwaWtVeUtmWXRySTlzaW1KWXRmdjUtUTNyS21nZ2tTZ2JQNWE?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-05T02:58:09.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "트럼프, 셧다운 땐 ‘미군 철수’ 엄포…“한국과 일본도 영향”",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "트럼프 \"셧다운되면 일본과 한국 주둔 미군에도 영향 미쳐\"",
+              "source": "SPN 서울평양뉴스"
+            },
+            {
+              "title": "트럼프 “미국 셧다운 땐 한국·일본도 영향”…해외 미군 철수 언급",
+              "source": "전남일보|진일보"
+            }
+          ],
+          "span": "12.08~12.09",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "트럼프 \"셧다운되면 일본과 한국 주둔 미군에도 영향 미쳐\"",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1xMmNuUmxhR2NCdTFnR093elBiaUIyWFU5aTlUUmdfOGkzNzFZcDJodmNEM0h0a0R6QzUwUjVoTjBORDA1NXZsTnp5cFhQR25vMmkyYVpNSUM1ODBwd0ZYRE56TEZadVN6bXdZ?oc=5",
+              "source": "SPN 서울평양뉴스",
+              "publishedAt": "2026-12-08T21:49:54.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프, 셧다운 땐 ‘미군 철수’ 엄포…“한국과 일본도 영향”",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGVXFqT2F2eFROa2dQZlhZUGFMWnU5LW1wVUpMYlRncnJNV2hFZ0VrSjN2WXdxUHFMSUF2VHozd0l1YWk3RGFMTFZRYldOdGtOUXUwdmRIOENJODk4MmdaTjFzaF9YdFdJdU5JMVRmWQ?oc=5",
+              "source": "한겨레",
+              "publishedAt": "2026-12-08T14:54:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프 “미국 셧다운 땐 한국·일본도 영향”…해외 미군 철수 언급",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1BWjRSNkc1U0tMYklmTTYydjFZdFN4T05ROVZNLU5lZFZHOUdCdTFJMzcwaEJpOEtuSWlOd0tRMDJNRFpPWFdyTEJFclAyZlFhRDFhU003VlM3XzBnaVJqSzRxQTlEZXItcWdXS1d3dw?oc=5",
+              "source": "전남일보|진일보",
+              "publishedAt": "2026-12-08T01:10:39.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "트럼프, 3주간 백악관 비운다…\"마러라고서 23일간 체류 예정\"",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "트럼프, ‘겨울 백악관’ 마러라고서 23일 체류... 집권 1·2기 통틀어 최장",
+              "source": "조선일보"
+            }
+          ],
+          "span": "12.09",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "트럼프, 3주간 백악관 비운다…\"마러라고서 23일간 체류 예정\"",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5LekhfQ093MGlueVB3WFdMTVNyU1dUTGQ0aWg3NklVSTgtaWdwanZ3ekZnSkp3TlFMd09TX0h2aUZ3MzVJUWt4WEtRYXZNUEpkZFlwRWNQdjI0Zi1ZU3VhX2I3MXA0UVk?oc=5",
+              "source": "연합뉴스TV",
+              "publishedAt": "2026-12-09T07:38:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프, ‘겨울 백악관’ 마러라고서 23일 체류... 집권 1·2기 통틀어 최장",
+              "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcGpoZ1JVY1FYSFd2RWpzdHc4REhkbVhNZGdEcGsxM1VnaWctaVotaGFUekZCcjdxNEFvTzhDMmhwQldtNU1iM0VTalJKQ3A4OUNsbmdJNjh1YjMwTGlkaGVyODduWmFrQ1pTOFo5N3RobFo2eEFuOC1BWFdMMzVwXzZaaEw?oc=5",
+              "source": "조선일보",
+              "publishedAt": "2026-12-09T06:13:08.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "젤렌스키 \"트럼프, 내 친구 아냐…푸틴은 서툰 배우\"",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "젤렌스키 \"트럼프는 내 친구 아냐…우크라이나에 더 많은 압박\"",
+              "source": "연합뉴스"
+            }
+          ],
+          "span": "12.08",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "젤렌스키 \"트럼프, 내 친구 아냐…푸틴은 서툰 배우\"",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1QMC1QdHJtc3dGRERnZjhHajZ4d0NDNHFEZVl3WEsxQVZkT0pwamNkblM4Q3AyZURucVRwVUh0ZUg3MDdNZTM3ZWd1bVNkYUk0R1FvT2xuSlRvWklyNzdMSVdLNHpPdmc?oc=5",
+              "source": "연합뉴스TV",
+              "publishedAt": "2026-12-08T09:38:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "젤렌스키 \"트럼프는 내 친구 아냐…우크라이나에 더 많은 압박\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSWW5FR0RTZHd1dEV2OFFLUUlHMjlvT2tqTFZuLUkwd2NmajFDT2NsZTVITkY2MFVzbUNORS0yNTFUaGFIaDh0bVVMOE1UMWgyY2xPc2x1RlFYc2_SAWBBVV95cUxOT09ucTRab0VBR2lzYjEydVl1bFNkX3J5Q0U1aFdrNG9zMHRUenVyTlhXWTlHclNMck5ONFlCWjdUckFuT0kzejRBMU1SS2x2Sks5LVZMTzVuelhBdk9CZ3E?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-08T08:44:34.000Z",
+              "kind": "news"
+            }
+          ]
+        }
+      ]
     }
   }
 }

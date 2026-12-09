@@ -11,7 +11,7 @@
     "monthsAvailable": 36,
     "monthsTotal": 36
   },
-  "updatedAt": "2026-12-08T21:16:02.608Z",
+  "updatedAt": "2026-12-09T21:30:30.902Z",
   "trends": {
     "months": [
       "2024-01",
@@ -91,7 +91,7 @@
           5.9,
           7,
           8.3,
-          3.4
+          3.1
         ]
       },
       {
@@ -173,7 +173,7 @@
           0,
           0,
           4.2,
-          2.8
+          4.5
         ]
       },
       {
@@ -255,7 +255,7 @@
           0,
           5.2,
           3.1,
-          5.5
+          3.8
         ]
       },
       {
@@ -337,7 +337,7 @@
           6.7,
           2.6,
           0,
-          0
+          1.7
         ]
       },
       {
@@ -378,14 +378,14 @@
           3,
           2.2,
           2.6,
-          0
+          5.2
         ]
       }
     ],
     "rising": [
       {
         "word": "통과",
-        "change": 774
+        "change": 801
       },
       {
         "word": "조희대",
@@ -393,14 +393,14 @@
       },
       {
         "word": "국힘",
-        "change": 907
-      },
-      {
-        "word": "종합특검",
-        "change": null
+        "change": 1054
       },
       {
         "word": "본회의",
+        "change": null
+      },
+      {
+        "word": "종합특검",
         "change": null
       },
       {
@@ -419,28 +419,32 @@
       },
       {
         "word": "민주",
-        "change": -55
+        "change": -37
       }
     ]
   },
   "stats": {
-    "articles": 6572
+    "articles": 6569
   },
   "ai": false,
   "headline": "최근 3년 정치: 「'대미투자특별법' 국회 본회의 통과」",
-  "overview": "2024.01부터 2026.12까지 36개월치 정치 기사 6,572건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「'대미투자특별법' 국회 본회의 통과」(8개월), 「북한스러운 ‘북한판 이지스함’ – RFA 자유아시아방송」(5개월), 「윤석열 대통령 탄핵소추안 가결」(3개월)입니다. 기간 후반으로 갈수록 통과, 조희대, 국힘, 종합특검 언급은 늘고, 윤석열, 이재명, 민주 언급은 줄었습니다.",
+  "overview": "2024.01부터 2026.12까지 36개월치 정치 기사 6,569건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「'대미투자특별법' 국회 본회의 통과」(10개월), 「북한스러운 ‘북한판 이지스함’ – RFA 자유아시아방송」(5개월), 「윤석열 대통령 탄핵소추안 가결」(3개월)입니다. 기간 후반으로 갈수록 통과, 조희대, 국힘, 본회의 언급은 늘고, 윤석열, 이재명, 민주 언급은 줄었습니다.",
   "keyPoints": [],
   "issues": [
     {
       "title": "'대미투자특별법' 국회 본회의 통과",
-      "span": "2025.07~2026.08",
-      "monthCount": 8,
-      "articleCount": 50,
+      "span": "2025.07~2026.12",
+      "monthCount": 10,
+      "articleCount": 54,
       "summary": "",
       "headlines": [
         {
-          "title": "'이진숙 제명 촉구안' 민주 주도 국회 본회의 통과",
-          "source": "2026.08"
+          "title": "825조 규모 내년도 예산안, 국회 본회의 통과",
+          "source": "2026.12"
+        },
+        {
+          "title": "26.2조 ‘전쟁 추경’ 예산안, 국회 본회의 통과…소득하위 70%에 지원금",
+          "source": "2026.04"
         },
         {
           "title": "'대미투자특별법' 국회 본회의 통과",
@@ -449,18 +453,21 @@
         {
           "title": "'개헌 관문' 국민투표법 개정안 국회 본회의 통과",
           "source": "2026.03"
-        },
-        {
-          "title": "'대법관 증원법' 국회 본회의 통과",
-          "source": "2026.02"
         }
       ],
       "articles": [
         {
-          "title": "'이진숙 제명 촉구안' 민주 주도 국회 본회의 통과",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1RRC1uaWxNTEhxVUlHbWZweUF1elJwOUZlclIzc19kb3VsOWlwMGNBTElwS0dENnpxQ0NYQW41bjBQNmxJamtVb0ZPMEMxVTFiN0JjRzRMb3JucHR3VVE?oc=5",
-          "source": "YTN",
-          "publishedAt": "2026-08-26T07:00:00.000Z",
+          "title": "825조 내년도 예산안 국회 통과…정부안보다 4.1조 순증",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5aZFprOVpwZG5Eek5BdE8wV3VxclRfYzhGN043R0RFZXJPVDhaMThnLXNydUhQNTI3dzdDVXFoMm85TkVnWkVJOS05d2o5Zk9RMDVhWnppcVhlOVRFTGVnS2JGQlVFclhIMlI4UWQwSnJKUlVq?oc=5",
+          "source": "한겨레",
+          "publishedAt": "2026-12-03T04:07:00.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "26.2조 ‘전쟁 추경’ 예산안, 국회 본회의 통과…소득하위 70%에 지원금",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TYkl2dXZnWkk4SkJmNkxTZ29rTGF3S1JxeUYyOGItaGp3T0xqRXl4LXFCM1dJd2xFY2hpZ194YmlLTHdQM3hRWExaSmtqaldaSEJNVmNPT1RJbVE?oc=5",
+          "source": "KBS 뉴스",
+          "publishedAt": "2026-04-11T07:00:00.000Z",
           "kind": "news"
         },
         {
@@ -489,13 +496,6 @@
           "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8xRHJtQ3RVeHpuTU5fUlAxZlVWa2ZPTnhvY1A3eGRUdDJ5dmstYjRjakMtNzNRTWpLeTRHaUZfT3I3R1ZvejFFUFlrR1U0b2pSMlVhUFIybzNQUzJISVRtUkRneGxRZGZORFJqNUVB0gFyQVVfeXFMTmpKc2dENVhBQWg5MkdqR0tPNXBYU29jYmwxLUJGUWJfbTVWZjFwUmthMzBadTBsLUpvUERVQTlPSVl4eGh5aVp0UDNhLURoSTR4czlGZU8zSEtIclRvNGdBdXpRQlJuQmdTQUtITUpEbmJ3?oc=5",
           "source": "법률신문",
           "publishedAt": "2026-02-27T08:00:00.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "‘자사주 소각 의무화’ 상법 개정안, 국회 통과",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5tNUsyamtlV095eHhoVFhaSUdWLTRyUmIzanBMMWNpYVg4b1dNM2U5blFOdGV3WDJla3NJZkVhYXBHdnUzZGYyamlFMGhnUDdDR243QnJVa1hhRzdBczhzYS03eE0wdndmNUZN?oc=5",
-          "source": "문화체육관광부 한국문화원",
-          "publishedAt": "2026-02-26T08:00:00.000Z",
           "kind": "news"
         }
       ],
@@ -680,63 +680,45 @@
       "whyItMatters": ""
     },
     {
-      "title": "서울중앙지법 단독판사들 “재판 독립 흔드는 부당한 탄핵 반대”",
-      "span": "2026.11~2026.12",
+      "title": "조희대 대법원장 탄핵소추안 국회 본회의 보고",
+      "span": "2025.10~2026.12",
       "monthCount": 2,
-      "articleCount": 48,
+      "articleCount": 25,
       "summary": "",
       "headlines": [
         {
-          "title": "서울중앙지법 단독판사들 “재판 독립 흔드는 부당한 탄핵 반대”",
+          "title": "조희대 대법원장 탄핵소추안 국회 본회의 보고",
           "source": "2026.12"
         },
         {
-          "title": "서울중앙지법 단독판사회의 '대법원장 탄핵 반대' 공동입장",
+          "title": "조희대 탄핵안, 국회 본회의 보고…이르면 내일 표결 처리",
           "source": "2026.12"
         },
         {
-          "title": "서울중앙지법 단독판사회의…‘조희대 탄핵’ 논의",
-          "source": "2026.12"
-        },
-        {
-          "title": "법관대표회의 “재판 독립 흔드는 부당한 탄핵 시도 반대”",
-          "source": "2026.11"
+          "title": "조국혁신당 ‘조희대 대법원장 탄핵소추안’ 공개",
+          "source": "2025.10"
         }
       ],
       "articles": [
         {
-          "title": "중앙지법 부장판사회의도 '탄핵 반대' 성명...반발 확산하나",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5PaWZsbVF1dVBJT0k2Tk9telNlU1EwRkRiSTBzNGI1QkFFWG1FSlJEdThRYlFnc1A5TjZ2anRtR2FmSEZvbFpRNHh1ak5sSG9pNHRIbmJWSGJ4bWJiZXc?oc=5",
-          "source": "YTN",
-          "publishedAt": "2026-12-07T11:09:00.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "서울중앙지법 판사들도 대법원장 탄핵 추진 반대 입장 표명",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10dkFZblBoTlBCbkVhZFJIam15VUZtMzFiT1Z6VkVkXzFjcmF5OUk4eFBUdkxOZEdCT2pQRjlHVVJOTk1udzhNMDg0ZjIxRVZ3MUxJdk54TTdBZENhNWZuUHY4cDB3elZFNVHSAWpBVV95cUxNdHZBWW5QaE5QQm5FYWRSSGpteVVGbTMxYk9WelZFZF8xY3JheTlJOHhQVHZMTmRHQk9qUEY5R1VSTk5Nbnc4TTA4NGYyMUVWdzFMSXZOeE03QWRDYTVmblB2OHAwd3pWRTVR?oc=5",
+          "title": "범여권 5개 정당, 대법원장 탄핵소추안 국회 제출, 10일 표결 예정",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1rd1FKQjROR0VncFlxLVZDZXRtQXNTMlp6VW5lUHh1Tng4ZzFHNUJOR2ZxX01wUHFYR2ZaeVVhWHVMZHhGVVVVUDZuTGRPVm9nenNub0FGMk1wZGZUYnQ1NVpRTFJfSEtzMURKd0RsR3VjUHfSAXZBVV95cUxQd29feG5nblU1bkVMdDRvcGg0dlVVRzUwT2E4RGZsV2RiUHJMYzdyTU1kbHJhSU1acGVoRm4ya3ZoZ2pwcnVQZl9jX3pRQy1aT0JOblJIa3p5WGc2Sm1QeHF4Q2J6MFliN3dnNE9xNU9tMmp5d3FB?oc=5",
           "source": "VOA 한국어 홈페이지",
-          "publishedAt": "2026-12-07T17:13:15.000Z",
+          "publishedAt": "2026-12-09T18:07:26.000Z",
           "kind": "news"
         },
         {
-          "title": "서울중앙지법 부장판사회의 35분 늦게 시작…'曺탄핵 대응' 논의",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4yRERCellHeVg5RFo2Vk5jQmpsMTBhSGplRm9rQ2R2MU9uTzBJY0NUbGJzdXBYeWhxUlB1d0FuaENUWVMtT3hhYUtldFB0Z0hoV1dwV1M4aGpxUk3SAWBBVV95cUxOLXhNcFNwSDVualBTSTV6Wkg2cGhheFh6aVRQM0V0UDhVZERuZ1lmdFhBelZXaHpoRlZReXpVWmM0VjEwY1VjeFZpX0ZpYWpUaU5tNkJQTENUbTZRNnQ0ME4?oc=5",
-          "source": "연합뉴스",
-          "publishedAt": "2026-12-07T07:54:56.000Z",
+          "title": "조희대 탄핵안, 국회 본회의 보고⋯與, 이르면 10일 표결 처리",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wVDhJcWFUZ0ZyTDRKWXdwT1VONWZZRUVyd2o2ZzJORUxKYS1KblZSMVFqNThraVY3M1FyNVM0Ry1vN1JxS1lINUxTbUFwNWFPem5fVTRJUnp0VjA?oc=5",
+          "source": "강원일보",
+          "publishedAt": "2026-12-09T08:55:29.000Z",
           "kind": "news"
         },
         {
-          "title": "법관회의 \"재판 독립 흔드는 탄핵 시도 반대\"",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1jektJWnlBUDM5MjlZMEJmRVh1Zk5lNTFWUUtlbmxyaEZ0SEF2cFhzUmd4QzkwQTFmTzN1aTdDV1BBemNhWWMzaVpFSzdQMUFEQ0NBN09LOTVZVFZEZUk1ZEdQVm5VOEwxcVBtbmdkQUlUXzJuZlAxLVZ30gF6QVVfeXFMTXRib3F1MndYRHBmdHVTa3R6TVh3YjF0VnU1eVZ4SlJhX1ktZXI4b1pEUTJuWmxYX3g4LW1HVy0xcjZxX2p2UjZMRXo0V255S3EyOGRkRmY1WEJfVjJyUU5YSWZWRkloOGtmVFIxRzFseVFQcGlGVWNxLWc?oc=5",
-          "source": "MBC 뉴스",
-          "publishedAt": "2026-11-30T21:12:18.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "전국법관대표 “사법권 흔드는 부당한 탄핵 반대”",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9veUEySUdFeWtiUXRmamQ1czU1eTBuRnVnLTZOZlpISUdNVHNqN0xZQ2xNYm1LdmUyRWVQT3FhMjZwNFZOOEtRWVhwVDVCdXk4NGVmVUZiSGhqalk?oc=5",
-          "source": "KBS 뉴스",
-          "publishedAt": "2026-11-30T21:17:00.000Z",
+          "title": "조국혁신당 ‘조희대 대법원장 탄핵소추안’ 공개",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5GbHMtU3ByRVUxR0p4NHRyUWRHVXhsc3FBaEtFYU0xOVNpdGo2LV9iS3VRaXdMREhKZlp6VUR3MkkwcEFKY3pmT3dLRk1NRE9JcjZzWnhncTNtSmIybDFxTF8xNklVdm5mdXhIU1dJX0Q?oc=5",
+          "source": "매일노동뉴스",
+          "publishedAt": "2025-10-17T07:00:00.000Z",
           "kind": "news"
         }
       ],
@@ -892,7 +874,7 @@
     },
     {
       "date": "2026.12",
-      "event": "서울중앙지법 단독판사들 “재판 독립 흔드는 부당한 탄핵 반대”"
+      "event": "조희대 대법원장 탄핵소추안 국회 본회의 보고"
     }
   ],
   "outlook": ""
