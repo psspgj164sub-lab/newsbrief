@@ -2,12 +2,12 @@
   "region": "europe",
   "label": "유럽",
   "range": {
-    "from": "2026-12-04",
-    "to": "2026-12-10"
+    "from": "2026-12-05",
+    "to": "2026-12-11"
   },
-  "updatedAt": "2026-12-09T21:30:32.538Z",
+  "updatedAt": "2026-12-10T21:43:36.907Z",
   "ai": false,
-  "overview": "최근 1주 유럽 관련 국내 언론 기사 258건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 정치 분야의 「독일 '극우 방화벽' 붕괴…AfD, 나치 이후 첫 주정부 집권(종합2보)」(기사 7건)입니다.",
+  "overview": "최근 1주 유럽 관련 국내 언론 기사 258건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 정치 분야의 「독일 극우당 AfD, 나치 이후 첫 주정부 집권...'방화벽' 붕괴」(기사 5건)입니다.",
   "stats": {
     "articles": 258
   },
@@ -18,22 +18,26 @@
       "keywords": [
         {
           "word": "연준",
-          "count": 12
+          "count": 15
         },
         {
           "word": "중국",
-          "count": 10
+          "count": 11
         },
         {
           "word": "하락",
           "count": 9
         },
         {
-          "word": "앞두고",
+          "word": "인상",
           "count": 8
         },
         {
-          "word": "인상",
+          "word": "공급망",
+          "count": 8
+        },
+        {
+          "word": "앞두고",
           "count": 7
         },
         {
@@ -41,12 +45,8 @@
           "count": 6
         },
         {
-          "word": "폴란드",
+          "word": "대응",
           "count": 6
-        },
-        {
-          "word": "ECB",
-          "count": 5
         }
       ],
       "items": [
@@ -86,7 +86,7 @@
             },
             {
               "title": "EU, 中과 장기 무역전쟁 대비…'킬 스위치' 도입 추진",
-              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE15UzFDanBiMm9XTkFVV0hNd3NUdUxvVFZVTTFsT1ZveXBNelI4THBNR3NyOG5MVnBDOUFuc2NkYzFHNHhWOGR1U3c1SGdYREFfNUpkSWl3djN4Z3VSU243RWJaWVc3bXpJYkdIa3BJNlBQaXZ1M09TN9IBeEFVX3lxTE15UzFDanBiMm9XTkFVV0hNd3NUdUxvVFZVTTFsT1ZveXBNelI4THBNR3NyOG5MVnBDOUFuc2NkYzFHNHhWOGR1U3c1SGdYREFfNUpkSWl3djN4Z3VSU243RWJaWVc3bXpJYkdIa3BJNlBQaXZ1M09TNw?oc=5",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uYjFkQnI4dFl0Ump4RkJ5amxaazI4ZGc3VzMzNlRwbVFJUG00UGxFX0hEaWZaMDdIZjk2LS16cENYSkZWRVNRUkF6dG5yX0VPXzEyVXRiM0xFNll2SU9uSNIBeEFVX3lxTE15UzFDanBiMm9XTkFVV0hNd3NUdUxvVFZVTTFsT1ZveXBNelI4THBNR3NyOG5MVnBDOUFuc2NkYzFHNHhWOGR1U3c1SGdYREFfNUpkSWl3djN4Z3VSU243RWJaWVc3bXpJYkdIa3BJNlBQaXZ1M09TNw?oc=5",
               "source": "뉴시스",
               "publishedAt": "2026-12-09T14:48:48.000Z",
               "kind": "news"
@@ -132,6 +132,70 @@
               "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fcEZJRE1kZFc2V3lrbEJFS0g5V0FYRWlyazNobS1YSk51cGh6V3VZVjI3UkNtOWJ4eXliOWtQSkJraHNoWi1HdWsxTFdXdXR2RzJiWmEwNEJ0LUnSAWBBVV95cUxOMjVNdXFTYWF0SERpR3dzRmpsTzJ3bHo3djZnYm94SDVnNndxSlRjYUxaTDBlNElqZGNZU0lUaDN6VWxrMDYtYUo5Rlkxel9IUGRlN0tmemZHa3JHX2dkM1A?oc=5",
               "source": "연합뉴스",
               "publishedAt": "2026-12-09T16:55:20.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "中, EU 무역 흑자 급등에…EU 지도부, G20서 시진핑 회동 추진",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "시진핑·EU 지도부, G20 전날 회동 추진…\"통상·안보 의제 논의\"",
+              "source": "뉴시스"
+            }
+          ],
+          "span": "12.10",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "中, EU 무역 흑자 급등에…EU 지도부, G20서 시진핑 회동 추진",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB4T05EWl9wdFJST1lVdlV1NzBuenl6UWcyajBkTzZHbVhVM0NCc3BRb3JEOFNGMU5jMHRhZVdNcGNJeWc2WHZuazRvTkhobndnVEJ2SlFSRHhNeXc0OHlTc252NlM0RXRvR1gtZEhR0gFzQVVfeXFMTy1wRVNZLVByRTIzQ3BqM2NtU0tGMXo5dERac2VPZk1KZ2FzS01OQS0yYnlvYlJhdWw5QnhVUjJZV3F2cHpnU0x0OEgyWUVxVDBUWndnR1Myb3FjRlpWUXoxTDF3ZWxaSno1N0ZDbHU4ZTJBbw?oc=5",
+              "source": "한국일보",
+              "publishedAt": "2026-12-10T08:56:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "시진핑·EU 지도부, G20 전날 회동 추진…\"통상·안보 의제 논의\"",
+              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9KWjJCSXRFRTJNM2NwenN1V1RudFlTRjNLN1h4N2YxRDJKbmZLb3R5R0ZDYTFCOTJ3MXk5dDZnQ3BwVTRyTGhwU3laQnBRMjVpdzJia3lmRmRuSlEyQTgzVFk0TWl1U2stVEZvc2hUQlBZcDhXay1OX9IBeEFVX3lxTE9KWjJCSXRFRTJNM2NwenN1V1RudFlTRjNLN1h4N2YxRDJKbmZLb3R5R0ZDYTFCOTJ3MXk5dDZnQ3BwVTRyTGhwU3laQnBRMjVpdzJia3lmRmRuSlEyQTgzVFk0TWl1U2stVEZvc2hUQlBZcDhXay1OXw?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-12-10T02:19:50.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "EU 회원국, 韓부품 등 '메이드 인 유럽' 합의 불발",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "EU회원국, 韓부품 등 '메이드 인 유럽' 인정에 이견…합의 불발",
+              "source": "연합뉴스"
+            }
+          ],
+          "span": "12.10",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "EU 회원국, 韓부품 등 '메이드 인 유럽' 합의 불발",
+              "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA2T2o3WGpjYnBuMUYxRGRrLU1oVHkyRWNyOUQwX2QydXdkeWk0ck5yX2RVbURIN1BUQUVjUDFBa0tiUHpGTUlCdVhtNW84UQ?oc=5",
+              "source": "전자신문",
+              "publishedAt": "2026-12-10T00:50:19.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "EU회원국, 韓부품 등 '메이드 인 유럽' 인정에 이견…합의 불발",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yb0ZObUFIeEwzTnBqR3YwMU5kOFhFWnRVMXB3MWF4MTJQeFJEdUJzMFNTZEo1WEw0aHQ1dzRIVTBUWEFNY1pjQV8zLU0xZEVlZGpzaFpIQXRyU0RoQlhxQtIBYEFVX3lxTE5yb0ZObUFIeEwzTnBqR3YwMU5kOFhFWnRVMXB3MWF4MTJQeFJEdUJzMFNTZEo1WEw0aHQ1dzRIVTBUWEFNY1pjQV8zLU0xZEVlZGpzaFpIQXRyU0RoQlhxQg?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-09T18:04:48.000Z",
               "kind": "news"
             }
           ]
@@ -199,70 +263,6 @@
               "kind": "news"
             }
           ]
-        },
-        {
-          "title": "독일 제조업 회복세 제동…자동차 생산 12.3% 급감",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "독일 산업생산 2.8% 감소…자동차 생산 12.3% 급감",
-              "source": "글로벌이코노믹"
-            }
-          ],
-          "span": "12.09",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "독일 제조업 회복세 제동…자동차 생산 12.3% 급감",
-              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1lTDU1Y0hmSEkzMXQxai1KTGxzRHFXS1BPa2czTVVLSDhyRlFFdm53NHVNSnNEeFlRaXFxZW8zdlR6WktDdy13Yklad0dqLXM4Nk55Q3JIUW1CeXNYZzF4QnFsaWppZzFuUEdVU2hmcHLSAXRBVV95cUxNNkdmaElPVmNRUTlVTER4MmdEMTE0WWF3TklrWHFxRXk1akJLVzI0N0czWFNBLVBhNDljWlRZelYxbHN5MTVRdDdyNXYwRERxREhfWldjSDhGSlg2UFJ0QllCR3Zha3FIRUswX3M1ZFh3U1VPRQ?oc=5",
-              "source": "팩트인뉴스",
-              "publishedAt": "2026-12-09T04:25:40.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "독일 산업생산 2.8% 감소…자동차 생산 12.3% 급감",
-              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPY3FXM2lBeGdSZVBVU2JNRHZrYUxISkNDQkdDSXFXQVk0alFfNHhmUlBLVDZESmhYcVRXbW02OVA2TmN2UGJBTjdHelBHU3NLSG5NZ1ZoX2VuWnB5cHVUNlBXWDRwT25RRnBBWTYwc3lUSldUTHR5MkppM2FJeExaU0FB?oc=5",
-              "source": "글로벌이코노믹",
-              "publishedAt": "2026-12-08T19:00:00.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "독일과 경제협력 강조 中, ‘하나의 중국’ 수용 촉구",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "中, 독일과 경제협력 강조…대만 문제엔 \"하나의중국 철저 준수\"",
-              "source": "연합뉴스"
-            }
-          ],
-          "span": "12.08",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "독일과 경제협력 강조 中, ‘하나의 중국’ 수용 촉구",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1BRC1wSHdKbHkzSGE5TlVEcXdjb0FfbU9HUF9NOFYzMDBjZmpJOVNwTWpCOGVVX2NwdXFocExTWnNzZWw0RmFvN1dzcmtVb2I2Y0xHYkxTSWxUazNJY2xJZHFrX1dtcWxMNEJrelVB?oc=5",
-              "source": "아시아투데이",
-              "publishedAt": "2026-12-08T13:24:32.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "中, 독일과 경제협력 강조…대만 문제엔 \"하나의중국 철저 준수\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBYkhiLTU0bDhKRHMzaEEwMWx0TnlMeVlGZXNCYU5YUmNmWk1xTFMzUEltNHBtaUdpRWNMWGd0aFlVT0ZsNTQyOUQ3VVBONU1nOGwwMHFtc3I0c2_SAWBBVV95cUxNOGR5NGpKVXRZdXhRUDNNeVQzXzBSTnFnVWJUNnN6clVqdXo1cWp5QW5kRXl4a2lQTXJ6ejNxREhYbDhid0JkWFI5TEoyTHR6V0NQS3dGelVma3BwZWFrRjk?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-08T03:52:40.000Z",
-              "kind": "news"
-            }
-          ]
         }
       ]
     },
@@ -275,117 +275,63 @@
           "count": 13
         },
         {
+          "word": "이동",
+          "count": 10
+        },
+        {
           "word": "우크라",
-          "count": 12
+          "count": 6
         },
         {
           "word": "우크라이나",
-          "count": 8
+          "count": 6
+        },
+        {
+          "word": "합의",
+          "count": 5
         },
         {
           "word": "폴란드",
-          "count": 7
+          "count": 5
+        },
+        {
+          "word": "허가",
+          "count": 4
         },
         {
           "word": "경고",
-          "count": 5
-        },
-        {
-          "word": "독일대사관",
-          "count": 5
-        },
-        {
-          "word": "나토",
-          "count": 5
-        },
-        {
-          "word": "최대",
           "count": 4
         }
       ],
       "items": [
         {
-          "title": "폴란드 \"유럽 최대 50만 병력 목표\"…징병제 논의 시동",
+          "title": "푸틴 “유럽 공격할 계획 없어”…우크라 전쟁 자신감 강조",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "폴란드, 유럽 최대 규모 50만 병력 확보 추진…징병제 도입 논란",
-              "source": "미주중앙일보"
-            },
-            {
-              "title": "’나토 3위 병력’ 폴란드 “유럽 최대 50만 확보 목표“",
-              "source": "연합뉴스TV"
+              "title": "푸틴 “유럽 공격할 의도 전혀 없다”…우크라 전쟁은 계속",
+              "source": "KNEWSLA"
             }
           ],
-          "span": "12.03",
+          "span": "12.10",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
+          "sourceCount": 2,
+          "articleCount": 2,
           "articles": [
             {
-              "title": "폴란드, 유럽 최대 규모 50만 병력 확보 추진…징병제 도입 논란",
-              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4ybmptNWM1ZzM5WEZzLWt4MllTMUNOaU8yaW4zYzlySzZBZ0lYRjJ0eVZDbGpSRVBQOVF5U3NFdmpiU3BkQUtkVi1TYUJzajl1aTJnX0tESjhiSUtkckZpQjVn?oc=5",
-              "source": "미주중앙일보",
-              "publishedAt": "2026-12-03T14:18:00.000Z",
+              "title": "푸틴 “유럽 공격할 계획 없어”…우크라 전쟁 자신감 강조",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBTSGZmdktMMEJQMm1OeEdrOXNjenh4RTFreXhFSXhFdE50ODZsbnlxenh0SlFpQllpck9UbkdGMFphLWNnSVVxblRNYw?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-12-10T11:31:17.000Z",
               "kind": "news"
             },
             {
-              "title": "’나토 3위 병력’ 폴란드 “유럽 최대 50만 확보 목표“",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Mbl9Wa2JZMlVfZmVMZHAzM3dqQUtGT2tXWk04NTlyMFJYYU50YUxBeHdmTDVocTNfZ0VLNDlUWXg4cTRMYzYzcThPUHJLNUsyNlFPNmJtR01HZGdMQWlwamFiU01qYXM?oc=5",
-              "source": "연합뉴스TV",
-              "publishedAt": "2026-12-03T12:35:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "폴란드 \"유럽 최대 50만 병력 목표\"…징병제 논의 시동",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qZTU0RHRmRGtRbU5aWTRtVnRsZENtcHJMZ0ZTUUNPZDNIekE1WTI3Z0RicU90MFd2eHlNbUctNGlGZmZiemlydnhLTC1IYnBZUHJ2YXZlUjFBUDTSAWBBVV95cUxOcUgxV25jRXdWME0wQXliM0xpcU5NWEd2X0Vzb09GQ2NpWUJXYm11M3JteTJTOFExX1VQMzQzcThfeXZyX2tXX3VfM0JBYVVvQTAzRXM1d200NkdOUGpaamQ?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-03T12:21:40.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "러, 우크라 전역 공습…24명 숨지고 독일대사관도 피해",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "러, 우크라 대규모 공습…독일대사관 등도 피해",
-              "source": "이데일리"
-            },
-            {
-              "title": "러, 우크라 전역 공습…최소 24명 숨지고 독일대사관도 피해",
-              "source": "연합뉴스TV"
-            }
-          ],
-          "span": "12.03",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
-          "articles": [
-            {
-              "title": "러, 우크라 대규모 공습…독일대사관 등도 피해",
-              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUkFUQ3hSc2ZpZVROaVA4akZrTnBGWlBnNENwVEQ5RnZLUkpKemVuUmZPMUNiZ09OX1BoSEtYQWxVVlY3WW9KZUJVWFJ4TE11anNESHZvM1paZmR1emI5ZTRlaklza0ozTTlnRjFXdWZtTl9ndFB5RUVyTlp4c1dvdw?oc=5",
-              "source": "이데일리",
-              "publishedAt": "2026-12-03T03:55:03.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "러, 우크라 전역 공습…최소 24명 숨지고 독일대사관도 피해",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBLT2tZaUl3elZHZ0FTbkVOUUhzWU9HdXpZZXN4RzhMOEN2eVhKR3dWWEg3aHd0LVkycFVCVjRXaTV3VFRFYnRKZjEydENuSHVKcW1rbGRhU25aTWR2b2V0VjV4TnozaFU?oc=5",
-              "source": "연합뉴스TV",
-              "publishedAt": "2026-12-02T23:35:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "러, 우크라 전역 공습…24명 숨지고 독일대사관도 피해",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04RWNMREVpZGtEQW1aXzlyU1d1b3E2dmhnWG1mM0NjVHlKWm1rVkpJZGVTT2tnMW1CMWtuZTRnN1ZkS2lzUF9LY3FhZTB1clM4emhXOVdlMzdBTFXSAWBBVV95cUxPRE51SnQ0ZmhENGdoV1QxaVZ6M0hFSWRaeUVPdUtpWUFLaFUyMi1XQ1oySjQtd255SWRUVjEzb0laeTd2VHNVcW9ybXZ1QmNFdFhQdEhKRUR0NkNRMndPelo?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-02T23:14:52.000Z",
+              "title": "푸틴 “유럽 공격할 의도 전혀 없다”…우크라 전쟁은 계속",
+              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9UdmZYQUR3Q0U4UDZxUng4WGZKSVpobVl0VWFQdktFQjVqX1NVTWVRNVFSbVA2dzI5Z2s5UUFZX2FSMUZ1NUN0dDlVVHk3c1d1Nmdj?oc=5",
+              "source": "KNEWSLA",
+              "publishedAt": "2026-12-10T11:11:58.000Z",
               "kind": "news"
             }
           ]
@@ -423,73 +369,95 @@
           ]
         },
         {
-          "title": "독일 극우파, 우크라이나에 러시아 군사 목표 좌표 제공 의도에 반대",
+          "title": "EU, 국경을 넘나드는 군사 이동성 강화를 위한 합의 도출.",
           "summary": "",
           "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "독일, 우크라에 러시아 군사목표 좌표 제공 검토 : 국제",
-              "source": "재경일보"
-            }
-          ],
-          "span": "12.07~12.08",
-          "days": 2,
+          "headlines": [],
+          "span": "12.10",
+          "days": 1,
           "hasPress": false,
-          "sourceCount": 2,
+          "sourceCount": 1,
           "articleCount": 2,
           "articles": [
             {
-              "title": "독일 극우파, 우크라이나에 러시아 군사 목표 좌표 제공 의도에 반대",
-              "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc09EQWxQNFd4V1dNZWZfbl9qZnpkd0o4bjJHUWtqb1Y3OHRlTnQ5ci12bFI0QnNvVzc0UUFJaER2UVpSdE5VOTZlMDIwNnNlbzQ4aXpGc2o2Zk1ROVNSRTdUZEJ6NkJocWdYTjVXVGo0OEw2Smp4aC0yUGRVR21ES3dQekJVaEd1aHg2dU9hTXJFd2kxUmRtcU5FMDNTN3lBY3ZNd3dRZDhBNFNCam55RUdnbExCRDJYVU1j?oc=5",
-              "source": "Laodong.vn",
-              "publishedAt": "2026-12-08T00:38:50.000Z",
+              "title": "EU, 국경을 넘나드는 군사 이동성 강화를 위한 합의 도출.",
+              "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaUNLY0EzOTA2aW5mRWNYQUt6NldOYU9tbFBJMVFuMHNqb1VzR1JTMXpoLU1NQzBVSWZBZzZsRms3dnN4UkFzMlNYdE11TDZyVmJCZkptVzJ1VkdqTEZ2UlNoYm1jTXRONGNuYU5GVURYOUdSZ3lkVVBOakZybS0ySE0wd2JJZmRQS3BzNTFQN1djV2pGc25Ed1dnSQ?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-10T14:00:03.000Z",
               "kind": "news"
             },
             {
-              "title": "독일, 우크라에 러시아 군사목표 좌표 제공 검토 : 국제",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9zVWtrT2hOS0QtcUp4a3pQU2UwTkJfazdzanA2SzlkRUZVSDNycGU0TU54OXZqR0F4eHpzZ05IZXVFR09RcDA5MzFzdw?oc=5",
-              "source": "재경일보",
-              "publishedAt": "2026-12-07T09:39:47.000Z",
+              "title": "EU, 국경을 넘는 군사 이동에 관한 합의 도출.",
+              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONDBDV2xlc2dIWldqaThSNTdXSnU5b1RJc3d5MXd3TzNFQ09LR2lHS2RwOVo0TERnMUgzOElHbUs5eTFFZ3VPSGJ1UmdKY0xLX3NFd3pjaEVVN3hQZUNSVlZSRjFoeEZUM2RDZFpJczcydzZFek1ZY2JnTloySHlHMg?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-10T11:46:10.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "中, 독일·폴란드·프랑스 연쇄 외교… 유럽과 관세 전쟁 막기 나서",
+          "title": "UN, 북한 미사일 발사에 “한반도 긴장 완화 촉구”…EU “유엔 안보리 결의 위반”",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
-          "span": "12.09",
+          "span": "12.10",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "UN, 북한 미사일 발사에 “한반도 긴장 완화 촉구”…EU “유엔 안보리 결의 위반”",
+              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1QUmcyZ3JWOE9uUWJWUDdfa0xyeDZDRnRxQU12cHFjdTAzNlUzSmJsblp0QjBjR0VzOWc5Ym9qZFp4b3Y5eU1IbjlIazAxMmVWd2RicDFVWmdheWV5LXNiQmtNNDMyWGJ6MnZ1VGpOcHVwdnFjRVFpQ9IBe0FVX3lxTE5aUVVoSGdkRlBhblN4NVM5U2llWDFwY2EtV2dlbE1FcFBWRGd2ZlpxcGttbHE5ejMwbWZnM0hsQ3YtdDJFbXRaM2RxdF83Vy1FNUdwdVNZalVQRGxfYU9nMzJScE45RDR6cFc5WGQyVE50bFRWbWdSN0lJNA?oc=5",
+              "source": "VOA 한국어 홈페이지",
+              "publishedAt": "2026-12-09T17:01:09.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "EU “북한 미사일 발사, 안보리 결의 위반…자제해야”",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1OaHhrYnY1ek9KN1Z4MGZiSUNmWDlWUEYxM3NJVlJvVEJJSmloZEFFOExiWEF5aDNqYllTV2xSam5naE11WHdlWk45YjRKMExLYTduWVVMbm9aQlEtQ2JXQk5vaFp6T2tKczEtbXpGd9IBckFVX3lxTE1CSXBPbHNxdHFycWdHbDJ3b3FpcTRId3dvZVZBZU95UmdqdVh6bml5aW1RRmxicFBGVGk4MUh6QjJYbnRMOEFxanBlUjNDUXJpVmVNeXJ3aFp1NUxqaVhiSjFnWEhsaDZEZExXRUk3VV9UZw?oc=5",
+              "source": "VOA 한국어 홈페이지",
+              "publishedAt": "2026-12-09T15:56:27.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "이동 중 12㎞ 요격, 독일 차세대 대공미사일 전차 공개",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "12.11",
           "days": 1,
           "hasPress": false,
           "sourceCount": 1,
           "articleCount": 1,
           "articles": [
             {
-              "title": "中, 독일·폴란드·프랑스 연쇄 외교… 유럽과 관세 전쟁 막기 나서",
-              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQelhlaDBkQlF4UWFZSVptSXNqbUlyeXlDOXNFQUVhQ2tjZnlYMkpzVFBUQ1hlU0gtWVJDVWwyOUVzcjQ2dC1MbVBjRHdmbFM4SGpwZmlCZWN0NnZuLXVvT2NiNklKNXZUckNFc0F1RmRQNEdaR2lhUjJwcnJ4aDlYb21XWFhRTm5NdC1RVGItT2VoM0hrZWp6S0Y3dFM5Zw?oc=5",
-              "source": "조선일보",
-              "publishedAt": "2026-12-09T12:31:37.000Z",
+              "title": "이동 중 12㎞ 요격, 독일 차세대 대공미사일 전차 공개",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5xQWdTQ0RYc1F6ZUk5U0FjWkI0VFhsMEVZU2NrSEZuMVRHZmlBam9fY0xqN2FGcTBkTTVPOUs0ckVEVnYxcW9ITVQ5QjV4d25haFVLRHlOOGxiYWxlTmI0UWhBRTdWaGpjSzBfMlk1akY?oc=5",
+              "source": "데일리방산",
+              "publishedAt": "2026-12-10T18:09:00.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "\"미 의존 벗어나자\"…유럽 우주 인프라 투자 2013년 이후 갑절",
+          "title": "프랑스 대통령은 세계가 '제5차 전쟁 시대'에 진입했다고 선언했다.",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
-          "span": "12.09",
+          "span": "12.11",
           "days": 1,
           "hasPress": false,
           "sourceCount": 1,
           "articleCount": 1,
           "articles": [
             {
-              "title": "\"미 의존 벗어나자\"…유럽 우주 인프라 투자 2013년 이후 갑절",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBIcnE1OGxTbHUxVFc1NUlHaFhHZEtVM0h2T1g5UWFVUXgyd3JFVTlCQnRNV24xcElaM0c3amUyNkowbURJdmRIYmNpYmJ6Y3RfMVRxMDZGa3NhdXpoSGJoc9IBYEFVX3lxTFBIcnE1OGxTbHUxVFc1NUlHaFhHZEtVM0h2T1g5UWFVUXgyd3JFVTlCQnRNV24xcElaM0c3amUyNkowbURJdmRIYmNpYmJ6Y3RfMVRxMDZGa3NhdXpoSGJocw?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-09T12:19:18.000Z",
+              "title": "프랑스 대통령은 세계가 '제5차 전쟁 시대'에 진입했다고 선언했다.",
+              "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbGFNOTRfRU54dkRSMy1sSzBBSFl5TzFHZ0VpNElTVWF0NzNZdk0tRFcyekFpOGE0ZWJvamRaRTBrZXQycjc5NWszVEpOajhicmNnVExJVG9jcm9TYUdjcktUSjJMbkw4YlNHaVNqVUt0ODBYcjlOeDNDYWVkSTlmcGgxbVVUamlpOVpzeFlTa2NKc2xrZW5zZXB1VWo?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-10T17:17:11.000Z",
               "kind": "news"
             }
           ]
@@ -502,40 +470,40 @@
       "keywords": [
         {
           "word": "극우",
-          "count": 27
+          "count": 26
         },
         {
           "word": "주총리",
           "count": 16
         },
         {
-          "word": "르펜",
-          "count": 11
+          "word": "주정부",
+          "count": 10
         },
         {
-          "word": "주정부",
-          "count": 9
+          "word": "르펜",
+          "count": 10
         },
         {
           "word": "집권",
-          "count": 9
+          "count": 8
         },
         {
           "word": "AFD",
           "count": 8
         },
         {
-          "word": "나치",
+          "word": "마크롱",
           "count": 7
         },
         {
-          "word": "방화벽",
+          "word": "유럽의회",
           "count": 7
         }
       ],
       "items": [
         {
-          "title": "독일 '극우 방화벽' 붕괴…AfD, 나치 이후 첫 주정부 집권(종합2보)",
+          "title": "독일 극우당 AfD, 나치 이후 첫 주정부 집권...'방화벽' 붕괴",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
@@ -548,15 +516,15 @@
               "source": "BBC"
             },
             {
-              "title": "독일 '극우 방화벽' 뚫렸다, 메르츠 총리에 큰 타격 : 2차 대전 이후 처음 극우 정당이 주 정부 집권",
-              "source": "허프포스트코리아"
+              "title": "독일 '극우 방화벽' 붕괴…AfD, 나치 이후 첫 주정부 집권(종합2보)",
+              "source": "연합뉴스"
             }
           ],
           "span": "12.08~12.09",
           "days": 2,
           "hasPress": false,
-          "sourceCount": 5,
-          "articleCount": 7,
+          "sourceCount": 4,
+          "articleCount": 5,
           "articles": [
             {
               "title": "독일 극우 AfD, 2차대전 이후 첫 지방정부 장악",
@@ -573,15 +541,8 @@
               "kind": "news"
             },
             {
-              "title": "독일 '극우 방화벽' 뚫렸다, 메르츠 총리에 큰 타격 : 2차 대전 이후 처음 극우 정당이 주 정부 집권",
-              "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA2SjRja3pCMWpfVk1HZ09tdE8wOUJWWno1cXBycWhDcjNhVHRpS3BwaVVXVDNWVVRuVGJJdjJpWjVSVUlPQW5HYkNFeW9yaDZtLTNtWk1HVQ?oc=5",
-              "source": "허프포스트코리아",
-              "publishedAt": "2026-12-09T02:19:51.000Z",
-              "kind": "news"
-            },
-            {
               "title": "독일 극우당 AfD, 나치 이후 첫 주정부 집권...'방화벽' 붕괴",
-              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5YT0MxRjB4SFg1VlNuX09oelZ1RWJYU1I3dUVXdW96eWIzTmZQbEZLZHF3d2Z6MW5Fcm0yYWtPbHpYU09YWnhxUDVVeTdKZnF5WU9CNTVacTlCOXY0QUpvZk1rS09KN09BLU00QnBVLWxjYllSNEE?oc=5",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5iOWcyMEs4LXVPUWkzcDJQYXRrTjJyM21HYzdkeHY5LUtYQm11SEdEeHdvREN3bmlpVXotU0VtV0tOdmpFZGJwMmlRa1luSkJTb296Yk5aS3cyMUFpaWc?oc=5",
               "source": "YTN",
               "publishedAt": "2026-12-08T20:19:00.000Z",
               "kind": "news"
@@ -594,118 +555,64 @@
               "kind": "news"
             },
             {
-              "title": "독일 '극우 방화벽' 무너져…AfD, 나치 이후 첫 주정부 집권(종합)",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBRNjlGRFYzNlkyWmw3cVVrTHljNTdqSy0zMS1QU0tvUmNScUVNVWVCZC00b2Q1VnBrLW1FS05McmU3eWRMZEswdm1CRkNyMk1WcUZPSHR3Nmg5b1XSAWBBVV95cUxPc0k3Tk8yVjZNWGpNekxsb2hhVUFiTWFYMUtVUE1nMndQOG5sY0FSNnAxUHVwOURmNlpvWnV3M0hzTFZ1UFhZSjhQcWpQa2ZJVVVUZ2xNRWM0czczRWhHLWI?oc=5",
+              "title": "독일 극우당 전후 첫 주정부 집권…AfD 후보 주총리 선출",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YZURNZ0NXdVNscDhTcm8xaWtnWDJVVnAyWWozcGtuVExRQmg0WGV1NWRMOXY2ZmdCaVlmWGVIZ3lzcWhLNGpxQkFnWmVrRm9fUzQ2aWlCTWxPNmM?oc=5",
               "source": "연합뉴스",
-              "publishedAt": "2026-12-08T13:18:18.000Z",
+              "publishedAt": "2026-12-08T11:49:48.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "독일, 2차 대전 후 첫 ‘극우 주총리’ 탄생…작센안할트주 집권 성공",
+          "title": "성평등가족부, 유럽의회와 디지털성범죄 대응 협력방안 논의",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "독일서 2차대전 후 첫 극우 주총리…AfD 옛 동독 작센안할트주서 집권",
-              "source": "뉴스웍스"
+              "title": "성평등부, 유럽의회 성평등위와 디지털성범죄 대응 논의",
+              "source": "연합뉴스"
             },
             {
-              "title": "‘독일에서 가장 위험한 남자’... 2차대전 후 첫 극우 주총리 탄생",
-              "source": "조선일보"
+              "title": "성평등가족부, 유럽의회에 디지털성범죄 피해 영상물 삭제 협력 제안",
+              "source": "뉴스핌"
             },
             {
-              "title": "독일, 2차 대전 후 첫 극우 주총리 탄생…'방화벽' 무너졌다(종합)",
-              "source": "뉴스1"
+              "title": "\"디지털성범죄 공동 대응\"…성평등부, 유럽의회와 온라인 정책간담회",
+              "source": "뉴시스"
             }
           ],
-          "span": "12.08~12.09",
-          "days": 2,
-          "hasPress": false,
-          "sourceCount": 4,
-          "articleCount": 4,
-          "articles": [
-            {
-              "title": "독일, 2차 대전 후 첫 ‘극우 주총리’ 탄생…작센안할트주 집권 성공",
-              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZ1JDR1NUSDk4VGd6N3BtQV94QmRjNVhVbWlURjV2cWFFZV9NUW50MHprWjRZblhTa01kbUhKM1pNaV85OVFGODl0OEJKY0wzS19OVGhxYV85YVpDSW95aUFvbHhQQ01xN2h2eUZWWmM0ckQyaFBfTXRGYVBvTlFwdThB?oc=5",
-              "source": "한겨레",
-              "publishedAt": "2026-12-09T01:26:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "독일서 2차대전 후 첫 극우 주총리…AfD 옛 동독 작센안할트주서 집권",
-              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE91WnhPcHhHVl9Yek5abjFiQTFveGlOdndDbDJmUGlPV1ljcmlRMXJwSFlTLXFRZTZLOEdpcVo1d0YyQnBvSzk0YzFOaUo2dnJVUkZpR3p0RzZwMkFha2lKTXVyS2ZSQmxDczhwREtoc9IBc0FVX3lxTE1MNFV5VDBoRVNGc0YtVmdaaVZ2TDVQN3lqSkZkeWFmOENaTE1ZQXVORUlsdHpZQkowWUVFMHd1b1BONW9WbTVvcERUUm1SRmp1UHJMWXpEV3BqbHRlRmlrT1JmTWZSS3FhVVFhbExzbHY5MjA?oc=5",
-              "source": "뉴스웍스",
-              "publishedAt": "2026-12-09T00:45:01.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "‘독일에서 가장 위험한 남자’... 2차대전 후 첫 극우 주총리 탄생",
-              "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOLXduX1RjZ2c5VU1CNmRORm13bXZtcm5yaEpHNG9TdHk3M0hMVXpLRGFSNDVZbXlWMVptaUFmZnBpNDh2TXRQb0pQMW0zS2VDUWpiMENkM3JKekloTWhvYVVzV0Zrc2t4OVQwSzFuVWxPdnpZbDBCT0JCTEFjVlkzQ3A2YS1CTEdUYWc?oc=5",
-              "source": "조선일보",
-              "publishedAt": "2026-12-08T14:11:58.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "독일, 2차 대전 후 첫 극우 주총리 탄생…'방화벽' 무너졌다(종합)",
-              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1xaG5xNzMteVhVODg0N1dlQjBBdnFWbXJUU21VMHhuQUM4QzhEODRmVUdLUDNUdlhORzI3T2xFbC1iTng4dkxSSy0yMWxxNTl0N20w?oc=5",
-              "source": "뉴스1",
-              "publishedAt": "2026-12-08T13:33:25.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "영국, 내년 5월부터 16세 미만 SNS 금지…\"호주보다 엄격하게\"",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "영국, 내년 5월부터 16세 미만 SNS 금지···200여개 앱·사이트 규제 전망",
-              "source": "경향신문"
-            },
-            {
-              "title": "영국 정부 “내년 5월부터 16세 미만 SNS 사용 금지”…강력 규제 예고",
-              "source": "KBS 뉴스"
-            },
-            {
-              "title": "영국, 내년 5월부터 16세 미만 청소년 소셜미디어 앱 사용 금지",
-              "source": "YTN 사이언스"
-            }
-          ],
-          "span": "12.08",
+          "span": "12.10",
           "days": 1,
           "hasPress": false,
           "sourceCount": 4,
           "articleCount": 4,
           "articles": [
             {
-              "title": "영국, 내년 5월부터 16세 미만 SNS 금지···200여개 앱·사이트 규제 전망",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9CRHBHMlhtdjVOZmlwR05ocnhZT1ZDY0dlRWc4WURhMG5hVTRrVWhJUGhINmVPNE5wemFwZC1kMlg1azlLNWVldDIwMUxBdUhQa1dBLW52d1lpZw?oc=5",
-              "source": "경향신문",
-              "publishedAt": "2026-12-08T11:43:00.000Z",
+              "title": "성평등가족부, 유럽의회와 디지털성범죄 대응 협력방안 논의",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xNnFQdXlQbV9UdU9lY2F1dU9vanI1TXg5VWpQRHQ3ZlpGckhqa0tNdXRCUV96WkNqUTJSM2lhSlZONDBMck13VkpCZHVwZzRsX3VDY3JfV2RGSF9MRk9WZmZKSHBZNGkyUlYyMkNWOA?oc=5",
+              "source": "여성신문",
+              "publishedAt": "2026-12-10T00:28:13.000Z",
               "kind": "news"
             },
             {
-              "title": "영국 정부 “내년 5월부터 16세 미만 SNS 사용 금지”…강력 규제 예고",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wMUhjS2RiaFN1V1ZPSl9QT3BSNHE1YjVtSWdEdlRMam1IX3JjTkxqVWMybEg5TjB2ajg1MFpGR2NFMFpZUkhncjE5Nm9nbWJpRFRPTDh3VmlyX3c?oc=5",
-              "source": "KBS 뉴스",
-              "publishedAt": "2026-12-08T11:07:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "영국, 내년 5월부터 16세 미만 SNS 금지…\"호주보다 엄격하게\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16U1FlSXFlYW13bkF0bUlqcjFLcjdfa09mWDZBUkctTDlHV2JYRGJaSzRNX3dNQXFGalQtbWJ4YWdweF9INkZ5WnNYYkJEVk0tZHc5OHdCajNCd1HSAWBBVV95cUxPSThUcHJ6ZndHOUVBZWx1MGJTS1BQeWJoa1hzSV9HdDBZeTZ2MkQwQW9BcWppUTdPYnBYM1pZS0tFYkNwajlrUkczMGZ6R09seXJjaUJNTElpYUxzTEhKVk0?oc=5",
+              "title": "성평등부, 유럽의회 성평등위와 디지털성범죄 대응 논의",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XRDF5eVpWWlF2UUlxSUROSHk3ZDczUzhzVUlBbUhFR2ZLUEVham9EeEo1ZWUwaHhHQkt5YUgxNkRvdXVvcEpCMWtHa1lzQ1BxUmtnOEtuQWRLUFnSAWBBVV95cUxPMWpkaDFoWkZVQ2hwOTlLeG5wc3ZYald6TW5MamduLVlraV9ycXhmN2V1d2JVdDlMNDR1SnRGdEJtUE9oYkN5akw2SUpaWWdLb2t2dFpqZEphbkNGckZTdVA?oc=5",
               "source": "연합뉴스",
-              "publishedAt": "2026-12-08T10:50:21.000Z",
+              "publishedAt": "2026-12-09T21:00:12.000Z",
               "kind": "news"
             },
             {
-              "title": "영국, 내년 5월부터 16세 미만 청소년 소셜미디어 앱 사용 금지",
-              "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVGotTmpaWVV3aTFGRDgzSkZCUko3Sl8xRmlvZ3dQVklabjlQMVlCWjliWUYtTHZ0ZFJCb2hhUjl5eGh1S3k4Q0lvS3YyckJ0eVgwRnRVZklKWGdLRFNQbDlMVFBhZER4dnNad29tT3dpSEtkdmM0SFVpMU1qdmxHRTBBNHU?oc=5",
-              "source": "YTN 사이언스",
-              "publishedAt": "2026-12-08T07:03:48.000Z",
+              "title": "성평등가족부, 유럽의회에 디지털성범죄 피해 영상물 삭제 협력 제안",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1KU051OS1BcTkyRGZXbzJGc3RyU25MU2Z4d1pJWjRid2F2V1J6TGozT0FRbllTUS1ubGZnaEhRMmtZdVVjMzZ0bVl3dlk1M0YxaDlUcjF6d0ZCSGRR?oc=5",
+              "source": "뉴스핌",
+              "publishedAt": "2026-12-09T21:00:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "\"디지털성범죄 공동 대응\"…성평등부, 유럽의회와 온라인 정책간담회",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqbzFncTFxenVSNkZVNXJyQ241bVFIQWJzTlM5WUNMVXcyQ2lReTB0dVBUU2RSdGZmWVZzNGhqSDIyT1FaNHBHeEMtV0QwcWw3ZkxjNEVRanFGb3ctR3dzNNIBeEFVX3lxTE1JeVRHLXd0Vk96ZHZkVXlqME5SSGN1MnRfOThaMkg3Q3AyUmdPMFprV3FqU19xdlFldGNKS19qb09SdEdBcnBoY3l2Ql82UVpHS3RFU1cwQ3pDQkNQTHhKOTlBRF9CLWQtcm9UVVdpWWxaQnNadHlMTw?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-12-09T21:00:00.000Z",
               "kind": "news"
             }
           ]
@@ -716,8 +623,8 @@
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "“노동절 다음날 대선? 좌파 유리” 프 우파 반발에 마크롱 “변경 검토”",
-              "source": "KBS 뉴스"
+              "title": "노동절 다음날 佛대선 결선…마크롱, 날짜 변경 검토 지시",
+              "source": "연합뉴스"
             },
             {
               "title": "마크롱, 佛 대선일 변경 검토…노동절 이튿날 결선투표 우려",
@@ -738,10 +645,10 @@
               "kind": "news"
             },
             {
-              "title": "“노동절 다음날 대선? 좌파 유리” 프 우파 반발에 마크롱 “변경 검토”",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zUDBZdkFwVjdIYTY3Ry1fRVpzTVI1TnhTeDVibUFib3U3WmVsZk5pc3A0ZndwVEV5ZmFEeGFlY3JYN21XT2FET3FZNExSdE9weXA3UnU4S0NiVEE?oc=5",
-              "source": "KBS 뉴스",
-              "publishedAt": "2026-12-09T14:48:00.000Z",
+              "title": "노동절 다음날 佛대선 결선…마크롱, 날짜 변경 검토 지시",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zMEpLU0dKZUdwQW5mcm5RakxiZkEzRTJxcFBnMi05TmJvaklZbThUdlFOd0V0UUNXUVdUb19XQ1JZcXNHdU1nMEo2ejhqY1FfcHpucXVfcXNma0XSAWBBVV95cUxNZzI5dFNMZW1ZdjlNdWRyZF9IRncxMG5jd0RSTmIwOXJIYjJXMUVoM3lGcnJMd3hrQVktMlNLMS1Hcno2cHlCOWpIcVRoT3hBNkVtbkxJWXMxQThkdnFCX3I?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-09T14:29:30.000Z",
               "kind": "news"
             },
             {
@@ -754,65 +661,119 @@
           ]
         },
         {
-          "title": "성평등부, 유럽의회 성평등위와 디지털성범죄 대응 논의",
+          "title": "독일, 2차 대전 후 첫 ‘극우 주총리’ 탄생…작센안할트주 집권 성공",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "성평등가족부, 유럽의회에 디지털성범죄 피해 영상물 삭제 협력 제안",
-              "source": "뉴스핌"
+              "title": "독일서 2차대전 후 첫 극우 주총리…AfD 옛 동독 작센안할트주서 집권",
+              "source": "뉴스웍스"
+            },
+            {
+              "title": "독일, 2차 대전 후 첫 극우 주총리 탄생…'방화벽' 무너졌다(종합)",
+              "source": "뉴스1"
             }
           ],
-          "span": "12.10",
-          "days": 1,
+          "span": "12.08~12.09",
+          "days": 2,
           "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
+          "sourceCount": 3,
+          "articleCount": 3,
           "articles": [
             {
-              "title": "성평등부, 유럽의회 성평등위와 디지털성범죄 대응 논의",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XRDF5eVpWWlF2UUlxSUROSHk3ZDczUzhzVUlBbUhFR2ZLUEVham9EeEo1ZWUwaHhHQkt5YUgxNkRvdXVvcEpCMWtHa1lzQ1BxUmtnOEtuQWRLUFnSAWBBVV95cUxPMWpkaDFoWkZVQ2hwOTlLeG5wc3ZYald6TW5MamduLVlraV9ycXhmN2V1d2JVdDlMNDR1SnRGdEJtUE9oYkN5akw2SUpaWWdLb2t2dFpqZEphbkNGckZTdVA?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-09T21:00:12.000Z",
+              "title": "독일, 2차 대전 후 첫 ‘극우 주총리’ 탄생…작센안할트주 집권 성공",
+              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZ1JDR1NUSDk4VGd6N3BtQV94QmRjNVhVbWlURjV2cWFFZV9NUW50MHprWjRZblhTa01kbUhKM1pNaV85OVFGODl0OEJKY0wzS19OVGhxYV85YVpDSW95aUFvbHhQQ01xN2h2eUZWWmM0ckQyaFBfTXRGYVBvTlFwdThB?oc=5",
+              "source": "한겨레",
+              "publishedAt": "2026-12-09T01:26:00.000Z",
               "kind": "news"
             },
             {
-              "title": "성평등가족부, 유럽의회에 디지털성범죄 피해 영상물 삭제 협력 제안",
-              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1KU051OS1BcTkyRGZXbzJGc3RyU25MU2Z4d1pJWjRid2F2V1J6TGozT0FRbllTUS1ubGZnaEhRMmtZdVVjMzZ0bVl3dlk1M0YxaDlUcjF6d0ZCSGRR?oc=5",
-              "source": "뉴스핌",
-              "publishedAt": "2026-12-09T21:00:00.000Z",
+              "title": "독일서 2차대전 후 첫 극우 주총리…AfD 옛 동독 작센안할트주서 집권",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE91WnhPcHhHVl9Yek5abjFiQTFveGlOdndDbDJmUGlPV1ljcmlRMXJwSFlTLXFRZTZLOEdpcVo1d0YyQnBvSzk0YzFOaUo2dnJVUkZpR3p0RzZwMkFha2lKTXVyS2ZSQmxDczhwREtoc9IBc0FVX3lxTE1MNFV5VDBoRVNGc0YtVmdaaVZ2TDVQN3lqSkZkeWFmOENaTE1ZQXVORUlsdHpZQkowWUVFMHd1b1BONW9WbTVvcERUUm1SRmp1UHJMWXpEV3BqbHRlRmlrT1JmTWZSS3FhVVFhbExzbHY5MjA?oc=5",
+              "source": "뉴스웍스",
+              "publishedAt": "2026-12-09T00:45:01.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "독일, 2차 대전 후 첫 극우 주총리 탄생…'방화벽' 무너졌다(종합)",
+              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1xaG5xNzMteVhVODg0N1dlQjBBdnFWbXJUU21VMHhuQUM4QzhEODRmVUdLUDNUdlhORzI3T2xFbC1iTng4dkxSSy0yMWxxNTl0N20w?oc=5",
+              "source": "뉴스1",
+              "publishedAt": "2026-12-08T13:33:25.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "독일 극우 주총리 \"이민 문제 최우선\"…유대인 단체도 우려(종합)",
+          "title": "영국 정부 “내년 5월부터 16세 미만 SNS 사용 금지”…강력 규제 예고",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "독일 극우 주총리 “이민 문제 최우선”…유대인 단체도 우려",
-              "source": "KBS 뉴스"
+              "title": "영국, 내년 5월부터 16세 미만 SNS 금지…\"호주보다 엄격하게\"",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "영국, 내년 5월부터 16세 미만 청소년 소셜미디어 앱 사용 금지",
+              "source": "YTN 사이언스"
             }
           ],
-          "span": "12.09~12.10",
+          "span": "12.08",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "영국 정부 “내년 5월부터 16세 미만 SNS 사용 금지”…강력 규제 예고",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wMUhjS2RiaFN1V1ZPSl9QT3BSNHE1YjVtSWdEdlRMam1IX3JjTkxqVWMybEg5TjB2ajg1MFpGR2NFMFpZUkhncjE5Nm9nbWJpRFRPTDh3VmlyX3c?oc=5",
+              "source": "KBS 뉴스",
+              "publishedAt": "2026-12-08T11:07:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "영국, 내년 5월부터 16세 미만 SNS 금지…\"호주보다 엄격하게\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16U1FlSXFlYW13bkF0bUlqcjFLcjdfa09mWDZBUkctTDlHV2JYRGJaSzRNX3dNQXFGalQtbWJ4YWdweF9INkZ5WnNYYkJEVk0tZHc5OHdCajNCd1HSAWBBVV95cUxPSThUcHJ6ZndHOUVBZWx1MGJTS1BQeWJoa1hzSV9HdDBZeTZ2MkQwQW9BcWppUTdPYnBYM1pZS0tFYkNwajlrUkczMGZ6R09seXJjaUJNTElpYUxzTEhKVk0?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-08T10:50:21.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "영국, 내년 5월부터 16세 미만 청소년 소셜미디어 앱 사용 금지",
+              "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOUpJT1BkZm40cXJaczR0cVdSWWFpODNQRnpqZnNxelpCUGlMTk9iem5ETEpkNXhhaXJYTFVJZVdidHBjczJGRmE4dUJpOXlvY2JvakY3Z3dDMEdKbHM0a2NoSFM3MUM5NjB0cWF1RU5xSG5jWDdBWWE1UGhVc29fLXhPVFRJbmE4TVlrdA?oc=5",
+              "source": "YTN 사이언스",
+              "publishedAt": "2026-12-08T07:03:48.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "독일에서 가장 위험한 남자, 극우 州총리 첫 일성 “난민 추방”",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "독일 극우 주총리 첫 일성은 ‘난민 추방’",
+              "source": "서울신문"
+            }
+          ],
+          "span": "12.10~12.11",
           "days": 2,
           "hasPress": false,
           "sourceCount": 2,
           "articleCount": 2,
           "articles": [
             {
-              "title": "독일 극우 주총리 \"이민 문제 최우선\"…유대인 단체도 우려(종합)",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TX3ZGMGlKR1otc0F4ZmpMQ2RzSXUxTmZEUHg4NGZGMkFJdUd4V1JZTmNiODFRVEdCM1BiRmx6d2FvNzB1bkdfTzU4a0RESjh1WnZPYnBYSHRDakXSAWBBVV95cUxQT1B6Sl8yM2VOMHNGUGIxQ0JiTmxOblRMQ1RGUXdBOHN3TE1mdnVnVkwxZHFMNDNWMTNyeWxSVTNMNV9LWU9lQ1A2WVVrbExYQklGc05UcWJBTHFwYWxEZlQ?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-09T16:26:24.000Z",
+              "title": "독일에서 가장 위험한 남자, 극우 州총리 첫 일성 “난민 추방”",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9jUG5CNVJneG9Meld1WWtxWUxsdHQ1NGhZd3o3TEpWN3VfU0FIeW9Jcm5ESGZlLU1Edk84Mzd2aDJMMnlhQmdDVm9HQVhWRi1vZl9UamtYRE8xcVpsaTVtWi1OV1NSYm9hRTdCeVdTMFJlWFHSAWZBVV95cUxOR2JYTGI4aUE2ZnBRSFhkRnVBaE1ZdWREajJqcmtTZmhqWkZiTjY2NFRyMEZQWW5DTmNsNkNlUkItMmphU3VZVGgzbmlUeU5GRmFYR0pkc0M0azZ6Y0dNSHhfM25MVVE?oc=5",
+              "source": "동아일보",
+              "publishedAt": "2026-12-10T19:30:00.000Z",
               "kind": "news"
             },
             {
-              "title": "독일 극우 주총리 “이민 문제 최우선”…유대인 단체도 우려",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rNVRiYVJTVkFSWU5nVVBVVWp2REVDdVN2VGI0Uk55NGMyRGhlVEZQT1F0M2l3SVNJS2lpZF9XM3RHampqRlBzb2pKd1VWcjJiaXFYbjR4SFYtV2c?oc=5",
-              "source": "KBS 뉴스",
-              "publishedAt": "2026-12-09T14:48:00.000Z",
+              "title": "독일 극우 주총리 첫 일성은 ‘난민 추방’",
+              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVlBpNHNscUNEekJWSUIyNTlndjJIcUNpWjBybWhGallZd2hJX3VkZmJyX0JJVDVvMXE0czYydXlXRlRzX1lkenA3ZmZXN2hqV1o1VTFuUF82VThZNGxNdkN4OG5qaVRBa0lvaVlPbmJtQV93bFJCYXFGb2VHb2JIRw?oc=5",
+              "source": "서울신문",
+              "publishedAt": "2026-12-09T15:01:19.000Z",
               "kind": "news"
             }
           ]

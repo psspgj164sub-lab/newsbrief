@@ -11,7 +11,7 @@
     "monthsAvailable": 6,
     "monthsTotal": 6
   },
-  "updatedAt": "2026-12-09T21:30:30.854Z",
+  "updatedAt": "2026-12-10T21:43:35.508Z",
   "trends": {
     "months": [
       "2026-07",
@@ -31,7 +31,7 @@
           2.4,
           7.7,
           5.3,
-          3.5
+          4.6
         ]
       },
       {
@@ -42,7 +42,7 @@
           0,
           4.2,
           1.8,
-          4.2
+          3.9
         ]
       },
       {
@@ -53,7 +53,7 @@
           10.6,
           0,
           0,
-          3.5
+          0
         ]
       },
       {
@@ -64,7 +64,29 @@
           2.4,
           2.4,
           0,
-          3.5
+          2.1
+        ]
+      },
+      {
+        "word": "인정",
+        "values": [
+          2.7,
+          0,
+          5.3,
+          0,
+          0,
+          2.5
+        ]
+      },
+      {
+        "word": "지원",
+        "values": [
+          0,
+          2.7,
+          2.9,
+          0,
+          1.8,
+          1.8
         ]
       },
       {
@@ -88,31 +110,21 @@
           0,
           3.9
         ]
-      },
-      {
-        "word": "부상",
-        "values": [
-          2.7,
-          0,
-          0,
-          3,
-          3,
-          0
-        ]
-      },
-      {
-        "word": "최태원",
-        "values": [
-          8.2,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
       }
     ],
     "rising": [
+      {
+        "word": "통상임금",
+        "change": null
+      },
+      {
+        "word": "서울",
+        "change": 236
+      },
+      {
+        "word": "사망",
+        "change": 83
+      },
       {
         "word": "리트",
         "change": null
@@ -122,12 +134,8 @@
         "change": null
       },
       {
-        "word": "사망",
-        "change": 64
-      },
-      {
-        "word": "서울",
-        "change": 165
+        "word": "추가",
+        "change": 112
       }
     ],
     "falling": [
@@ -140,12 +148,12 @@
         "change": -100
       },
       {
-        "word": "경기",
+        "word": "필수의료",
         "change": -100
       },
       {
-        "word": "필수의료",
-        "change": -67
+        "word": "의료기기",
+        "change": -100
       }
     ]
   },
@@ -153,10 +161,33 @@
     "articles": 1122
   },
   "ai": false,
-  "headline": "최근 6개월 사회: 「법원 \"최태원, 노소영에 재산 분할 9440억 원 지급\"」",
-  "overview": "2026.07부터 2026.12까지 6개월치 사회 기사 1,122건을 월별로 묶어 이었습니다. 기간 후반으로 갈수록 리트, 만점자, 사망, 서울 언급은 늘고, 최태원, 노소영, 경기 언급은 줄었습니다.",
+  "headline": "최근 6개월 사회: 「서울버스 통상임금 첫 판결…'월 209시간' 인정·1인당 2776만원 추가 지급(종합2보)」",
+  "overview": "2026.07부터 2026.12까지 6개월치 사회 기사 1,122건을 월별로 묶어 이었습니다. 기간 후반으로 갈수록 통상임금, 서울, 사망, 리트 언급은 늘고, 최태원, 노소영, 필수의료 언급은 줄었습니다.",
   "keyPoints": [],
   "issues": [
+    {
+      "title": "서울버스 통상임금 첫 판결…'월 209시간' 인정·1인당 2776만원 추가 지급(종합2보)",
+      "span": "2026.12",
+      "monthCount": 1,
+      "articleCount": 13,
+      "summary": "",
+      "headlines": [
+        {
+          "title": "서울버스 통상임금 첫 판결…'월 209시간' 인정·1인당 2776만원 추가 지급(종합2보)",
+          "source": "2026.12"
+        }
+      ],
+      "articles": [
+        {
+          "title": "서울버스 통상임금 첫 판결, 기사 일부 승소지만…기준은 사측 '209시간'",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1hemdlekxBWG13bnFWdjZFdVNWSkZBai1rZjFWdkpTMzRPRW40aXdoMDdHRk1fTmwweENBZDVuSUE4OENjNU83SXh2cFE1WW9YRW5KZkdYeE9oYnNO?oc=5",
+          "source": "교통일보",
+          "publishedAt": "2026-12-07T04:56:51.000Z",
+          "kind": "news"
+        }
+      ],
+      "whyItMatters": ""
+    },
     {
       "title": "법원 \"최태원, 노소영에 재산 분할 9440억 원 지급\"",
       "span": "2026.07",
@@ -192,23 +223,34 @@
       "whyItMatters": ""
     },
     {
-      "title": "법원, 서울버스 기사 1명당 평균 2776만원 추가 지급 판결",
+      "title": "국회 정문서 차량 화재…50대 운전자 분신 시도",
       "span": "2026.12",
       "monthCount": 1,
-      "articleCount": 11,
+      "articleCount": 7,
       "summary": "",
       "headlines": [
         {
-          "title": "법원, 서울버스 기사 1명당 평균 2776만원 추가 지급 판결",
+          "title": "국회 정문서 차량 화재…50대 운전자 분신 시도",
+          "source": "2026.12"
+        },
+        {
+          "title": "국회 정문 앞 차량 화재…분신 추정",
           "source": "2026.12"
         }
       ],
       "articles": [
         {
-          "title": "서울버스 통상임금 첫 판결, 기사 일부 승소지만…기준은 사측 '209시간'",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1hemdlekxBWG13bnFWdjZFdVNWSkZBai1rZjFWdkpTMzRPRW40aXdoMDdHRk1fTmwweENBZDVuSUE4OENjNU83SXh2cFE1WW9YRW5KZkdYeE9oYnNO?oc=5",
-          "source": "교통일보",
-          "publishedAt": "2026-12-07T04:56:51.000Z",
+          "title": "국회 정문서 차량 화재…50대 운전자 분신 시도",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QdmlrRzkxRzhFYVctZHBNdEtoeGkyRHFCdzhnbVZFMExCLUtjUDYwWnZTdWV5dTVHR0RmVkxsOFFwUG5zajJ2LTU2cGVzZ1N2cHQ2dUFhbHd1MXVXd0kza2VzLWIxUWs?oc=5",
+          "source": "연합뉴스TV",
+          "publishedAt": "2026-12-10T05:31:00.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "국회 정문 앞 분신 추정 차량 화재…트렁크엔 태극기",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1nZEF4ek14STE4M3E5ZXR0RkJzR0d0amdPcEJDSzdtOGhZbHRGYUo5VVAyZ0tLT0t4NmdiSzZtMlhWZnJzZ2RLUFpmSGRkX3h4NGdtTFpZV1hxVUtVcGIySmdpazlwdHotVnhtZXBBRS01UQ?oc=5",
+          "source": "한겨레",
+          "publishedAt": "2026-12-10T05:08:00.000Z",
           "kind": "news"
         }
       ],
@@ -232,29 +274,6 @@
           "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE45dWlNbzVmNl9WM1lyWThRVlNUcjBtd0ZnMkxzODNoVHNwU2d2aWxZcnZ4eEVDbXE1MWNncHpDVkRRam5ZQkY5d0JwcTBZX0ZiOFpoVjFleTJtRTg5eEpac1p0THRPZGVETkHSAWZBVV95cUxOMTlFUEY2Vk5TdTdSTmcweVlwd2d1UkhHdUxJQ0JaR3pkeFpBTE04RFJaSmxQdmhtVkVYWE84Ni13X0lfU1ZNTFdxVGRaWjlRNW9HNVZaZjFIZXJCLV96ODAwS2FESGc?oc=5",
           "source": "SBS 뉴스",
           "publishedAt": "2026-09-16T07:00:00.000Z",
-          "kind": "news"
-        }
-      ],
-      "whyItMatters": ""
-    },
-    {
-      "title": "‘작은 그것 가진 다비드상’ 농담한 넷플릭스 영화 6억원 배상 판결",
-      "span": "2026.12",
-      "monthCount": 1,
-      "articleCount": 6,
-      "summary": "",
-      "headlines": [
-        {
-          "title": "‘작은 그것 가진 다비드상’ 농담한 넷플릭스 영화 6억원 배상 판결",
-          "source": "2026.12"
-        }
-      ],
-      "articles": [
-        {
-          "title": "'다비드상 성기 농담' 넷플릭스에 철퇴…伊법원 6억대 배상 판결",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPenpIMFExUi1IVVVsME5GVTN1dEdKbk9VaUp4d3pYR2N0Vnd2OU1zdTd3OE9vY0dVcHdYUFlMOEtYSUV1ZE1Jb1hnZEVkanVHcTFKQmJVbXBLLVA4cWRhRWpXa3RaN2pacFdiOTlVQ0pWNUpaaC1lYXZDaHBpUjl1ZA?oc=5",
-          "source": "이데일리",
-          "publishedAt": "2026-12-03T22:42:52.000Z",
           "kind": "news"
         }
       ],
@@ -307,23 +326,23 @@
       "whyItMatters": ""
     },
     {
-      "title": "NHN페이코 606만 명 개인정보 유출…경찰 수사 착수",
+      "title": "12시간 근무 후 숨진 부산항 청원경찰…법원 \"업무 부담이 원인\"",
       "span": "2026.12",
       "monthCount": 1,
       "articleCount": 3,
       "summary": "",
       "headlines": [
         {
-          "title": "NHN페이코 606만 명 개인정보 유출…경찰 수사 착수",
+          "title": "12시간 근무 후 숨진 부산항 청원경찰…법원 \"업무 부담이 원인\"",
           "source": "2026.12"
         }
       ],
       "articles": [
         {
-          "title": "NHN, 페이코 570만명 개인정보 유출 사고에 1.54% 하락(종합)",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ncldjSC1WVVp4QV9uV0lTcjlfMi1VOEk3a0xhY2g2S0p1cVdzVWNrOU1yV0pWUXY2bUd1NzJKV0NlZXdDd0czcC1XQ20wUUhBV3VVdF80d0hZTVnSAWBBVV95cUxPZHVSWnRleXNYcWtUdllDZTI1VURLMjJ0eG90VDI4UFFJdDlaYXVIM25FV2pETFpYQ1RDVEg4TW1icHB5NVQzZzd4RUhMazlYTjlTOFAyZWw1OXF2ejVpOTQ?oc=5",
-          "source": "연합뉴스",
-          "publishedAt": "2026-12-09T07:05:45.000Z",
+          "title": "12시간 근무 후 숨진 부산항 청원경찰…법원 \"업무 부담이 사망 원인\"",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBrRTRyd2hNZzAxdFc0NDJ2R1dNZ2MyS25EdkQ4Mmc3bzZYRWk5LUVlNTA0TTh5cXdGYUJKWlh5cFJBbC12SUlzdHBQbGRuVnl6alpDbHd1Q2Ria3UxamZKUlBBQmtEMjlOb2NB?oc=5",
+          "source": "폴리스TV",
+          "publishedAt": "2026-12-10T08:47:33.000Z",
           "kind": "news"
         }
       ],
@@ -353,7 +372,7 @@
     },
     {
       "date": "2026.12",
-      "event": "법원, 서울버스 기사 1명당 평균 2776만원 추가 지급 판결"
+      "event": "서울버스 통상임금 첫 판결…'월 209시간' 인정·1인당 2776만원 추가 지급(종합2보)"
     }
   ],
   "outlook": ""

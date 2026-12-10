@@ -2,14 +2,14 @@
   "region": "latinAmerica",
   "label": "중남미",
   "range": {
-    "from": "2026-12-04",
-    "to": "2026-12-10"
+    "from": "2026-12-05",
+    "to": "2026-12-11"
   },
-  "updatedAt": "2026-12-09T21:30:36.593Z",
+  "updatedAt": "2026-12-10T21:43:40.703Z",
   "ai": false,
-  "overview": "최근 1주 중남미 관련 국내 언론 기사 238건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 경제 분야의 「정부, 중남미 핵심광물에 최대 5억달러 금융지원…韓기업 참여 추진」(기사 8건)입니다.",
+  "overview": "최근 1주 중남미 관련 국내 언론 기사 253건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 경제 분야의 「정부, 중남미 핵심광물에 최대 5억달러 금융지원…韓기업 참여 추진」(기사 7건)입니다.",
   "stats": {
-    "articles": 238
+    "articles": 253
   },
   "themes": {
     "economy": {
@@ -17,36 +17,36 @@
       "summary": "",
       "keywords": [
         {
-          "word": "AI",
-          "count": 15
+          "word": "핵심광물",
+          "count": 14
         },
         {
-          "word": "핵심광물",
-          "count": 15
+          "word": "메르코수르",
+          "count": 14
         },
         {
           "word": "재개",
           "count": 14
         },
         {
-          "word": "메르코수르",
-          "count": 13
-        },
-        {
-          "word": "최대",
-          "count": 11
-        },
-        {
-          "word": "시장",
+          "word": "AI",
           "count": 11
         },
         {
           "word": "남미",
-          "count": 11
+          "count": 10
         },
         {
           "word": "하락",
-          "count": 10
+          "count": 9
+        },
+        {
+          "word": "시장",
+          "count": 9
+        },
+        {
+          "word": "협력",
+          "count": 9
         }
       ],
       "items": [
@@ -71,8 +71,8 @@
           "span": "12.06~12.07",
           "days": 2,
           "hasPress": false,
-          "sourceCount": 7,
-          "articleCount": 8,
+          "sourceCount": 6,
+          "articleCount": 7,
           "articles": [
             {
               "title": "수은, 중남미 핵심광물 공급망 구축에 5억달러 금융지원",
@@ -128,19 +128,19 @@
               "source": "아주경제"
             },
             {
-              "title": "韓, ‘남미 최대 경제블록’ 메르코수르와 무역협정 협상 5년 만 재개",
-              "source": "브릿지경제"
-            },
-            {
               "title": "한-메르코수르 무역협정 협상 5년만에 재개 결정",
               "source": "연합뉴스"
+            },
+            {
+              "title": "한·메르코수르 무역협정 협상 5년 만에 재개…2.7억명 남미시장 겨냥",
+              "source": "뉴시스"
             }
           ],
           "span": "12.05~12.09",
           "days": 2,
           "hasPress": false,
-          "sourceCount": 6,
-          "articleCount": 6,
+          "sourceCount": 5,
+          "articleCount": 5,
           "articles": [
             {
               "title": "메르코수르 무역협상 5년 만에 재개…K-소비재·핵심광물 중남미 협력 확대",
@@ -154,13 +154,6 @@
               "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10Tzd3QVBXbnpPRnc3blluaUNkNmJJZlhEQl9vQzJyN3ktVHpCRkNNMUZ5RTlocjlncTNVdGxFUHB2VE1lSkNWWksxQ1p5b2VWdl91dno4SndQUUVIT2EzNlc0XzY1Q1luNkHSAW5BVV95cUxOWkZDaDZEdFVYN2taMHFsVDVzMWtvdldTMUhOMnVJSVMzRUxtaFkwaldrczZXbkFvdmE5dnN2Z3V0TGlQWkdCWU1pZXZyNU82dnFTU2g4NE5FXzY5VWZYN0hiOGxoQXVmT19tbjJ3Zw?oc=5",
               "source": "산업저널",
               "publishedAt": "2026-12-05T07:59:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "韓, ‘남미 최대 경제블록’ 메르코수르와 무역협정 협상 5년 만 재개",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE41bzUwb0J5TDhQYThOcUxLUG1ET3FKeUZMSm90Y1RPOERkYnNidUw2cXBfWTduTUNtajdHZm1PblFtOGhvSF95b1VZZmFvclo5SDVudUM2LU5qQQ?oc=5",
-              "source": "브릿지경제",
-              "publishedAt": "2026-12-05T02:34:00.000Z",
               "kind": "news"
             },
             {
@@ -246,12 +239,12 @@
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "한-중남미 비즈니스 포럼…정상외교 성과 사업화 모색",
-              "source": "에너지신문"
-            },
-            {
               "title": "산업부, '韓·중남미 비즈니스 포럼' 개최",
               "source": "뉴스후플러스"
+            },
+            {
+              "title": "한-중남미 비즈니스 포럼서 시장 진출전략 공유",
+              "source": "연합뉴스"
             }
           ],
           "span": "12.09",
@@ -268,17 +261,17 @@
               "kind": "news"
             },
             {
-              "title": "한-중남미 비즈니스 포럼…정상외교 성과 사업화 모색",
-              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5aSEVpaDRUQjVySUV4WHBxUVpLdWduUVF5WHc0bWplRDc0cjZMMTJlMGtVQnFOX3Q1Y1p0eGVpY3YzQ2dSR1dIVF9hM1JyS1dVYUl3NUxKTEctWUFkYXpxaVVjX1MtNGpORm0wdFZVNE5UZw?oc=5",
-              "source": "에너지신문",
-              "publishedAt": "2026-12-09T02:32:22.000Z",
-              "kind": "news"
-            },
-            {
               "title": "산업부, '韓·중남미 비즈니스 포럼' 개최",
               "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBsWWhSY1ZCd252R05wWEJEY0JacFRRQmU0NzY0OHJKT0VtMGpIeUl6QWRRT0RON2pXRUczZTdiVHF2RklJaFBFd3I5NzFDeHo4VFZjSXlPaXF2YmJrblh5MEdmTGNaOFMxQ2lldldB?oc=5",
               "source": "뉴스후플러스",
               "publishedAt": "2026-12-09T01:15:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "한-중남미 비즈니스 포럼서 시장 진출전략 공유",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14a0I3a2ZZVk5WVEdqZUdsa0JIdkxpcE5WVVpxT1p3TkJoa2huOG5KTVh0alc3dGNSNlhmTXZxdE4zeWptRk5zbmZJQ09iUW9ONkdjdzQ3QzgyWlnSAWBBVV95cUxQYWFoWHFfdF9aeUdDV25xQ1lXc1BObndpTFBmR2dVVVFId1R4dVFVY1JHeEZRWm1kblJ4R0hjZ0QySE9PSldaLU1tNmw1MndOSU50RllYZllTaE1DRFBEOC0?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-08T21:00:10.000Z",
               "kind": "news"
             }
           ]
@@ -312,7 +305,7 @@
             },
             {
               "title": "수은, 미주투자공사와 5억달러 금융협력…중남미 핵심광물 확보 지원",
-              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGUVBnTU0xamhoWC02bDkzVXExcG9lamdfMkFmT2xHSkFrQzduWHNkcHVaaVlxazRWMG1HbF82V0tzUTE3TEYzLWVvME5KVUdpaTJtT1hoZ1dpRlMwR0ZwUlRXV2NoZzNNLXR6c0UzaHdTRWl4Mng2YdIBeEFVX3lxTFBGUVBnTU0xamhoWC02bDkzVXExcG9lamdfMkFmT2xHSkFrQzduWHNkcHVaaVlxazRWMG1HbF82V0tzUTE3TEYzLWVvME5KVUdpaTJtT1hoZ1dpRlMwR0ZwUlRXV2NoZzNNLXR6c0UzaHdTRWl4Mng2YQ?oc=5",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9mczd1eE9NWkM0V216eWRHZFlfdVNrcTlra2FNLUxKN2RJSW53N2EwTHQ5ZnpkZFR5ZkVPQkNuMnJiMGJTY1dXSEVGLUdZQjdjTjNBdUpEMmFkYm96NTM0N9IBeEFVX3lxTFBGUVBnTU0xamhoWC02bDkzVXExcG9lamdfMkFmT2xHSkFrQzduWHNkcHVaaVlxazRWMG1HbF82V0tzUTE3TEYzLWVvME5KVUdpaTJtT1hoZ1dpRlMwR0ZwUlRXV2NoZzNNLXR6c0UzaHdTRWl4Mng2YQ?oc=5",
               "source": "뉴시스",
               "publishedAt": "2026-12-07T01:23:06.000Z",
               "kind": "news"
@@ -327,21 +320,30 @@
           ]
         },
         {
-          "title": "아르헨티나 증시서 2.64% 하락 마감 : 기업주식정보",
+          "title": "팜파에네르히아, 아르헨티나 증시서 2.64% 하락 마감",
           "summary": "",
           "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "아르헨티나 증시 YPF, 전일 대비 5.32% 하락 마감",
-              "source": "شبكة تواصل الإخبارية"
-            }
-          ],
-          "span": "12.04~12.09",
+          "headlines": [],
+          "span": "12.08~12.10",
           "days": 3,
           "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 3,
+          "sourceCount": 1,
+          "articleCount": 5,
           "articles": [
+            {
+              "title": "아르헨티나 증시서 2.81% 상승하며 5845페소 마감",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5LVWhYaGRqTk9lRk9FQThpeU5JT3VDSXo3OFN1bUZ6UWZPNUhhWXJHenR2aFNBYTJjOWdIUE9tTFFLWXk3dVVzTGZ5dw?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-12-10T05:00:09.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "팜파에네르히아 아르헨티나 증시서 2.95% 상승 마감",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE12R3VzaWFsNzhKdm5VVjF1eWZKbUw3dks4Q1NBTHBfYmNkZkNVSjBJUWVrdE9SNGJaLTJ2WnlOQWFzWnVlN0xBak1ERQ?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-12-10T04:54:05.000Z",
+              "kind": "news"
+            },
             {
               "title": "팜파에네르히아, 아르헨티나 증시서 2.64% 하락 마감",
               "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5xNGFyQ1BhS1BRa1psNGo0dnQzaUJ4RTJzaXE5MHAyMXFjQ21CSWJtelNUX3VBSS1DdnFQNlowYmptTm0wZlN1OHgtVQ?oc=5",
@@ -350,10 +352,10 @@
               "kind": "news"
             },
             {
-              "title": "아르헨티나 증시 YPF, 전일 대비 5.32% 하락 마감",
-              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE90WE5veEFWdTROYUVTVC15V2xjdi1va3RSWUkyOWdudWxZUFRsdWFfckpyVjgwNjNjamhGb0xhMWV5dld4V2FBVWdrLTRmc1EtSldR?oc=5",
-              "source": "شبكة تواصل الإخبارية",
-              "publishedAt": "2026-12-04T05:05:02.000Z",
+              "title": "그루포수페르비엘, 아르헨티나 증시서 3.91% 하락 마감",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9WN29yQ1ZoZEF2YnlxQVJaRzR3MjV3d3hBVTB0bGczUUJwYllLMTcxYWxVNW51MkNHYk9Mam9BbDlIdkU3Vndpbm9hcw?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-12-09T04:50:08.000Z",
               "kind": "news"
             },
             {
@@ -373,77 +375,66 @@
       "keywords": [
         {
           "word": "마약왕",
-          "count": 10
-        },
-        {
-          "word": "병원",
-          "count": 7
-        },
-        {
-          "word": "볼리비아",
           "count": 6
         },
         {
-          "word": "갱단",
+          "word": "병원",
           "count": 5
         },
         {
-          "word": "헤그세스",
-          "count": 5
-        },
-        {
-          "word": "마두",
-          "count": 4
-        },
-        {
-          "word": "무장",
+          "word": "볼리비아",
           "count": 4
         },
         {
           "word": "국방예산",
           "count": 4
+        },
+        {
+          "word": "트럼프",
+          "count": 4
+        },
+        {
+          "word": "헤그세스",
+          "count": 4
+        },
+        {
+          "word": "한국",
+          "count": 3
+        },
+        {
+          "word": "마약",
+          "count": 3
         }
       ],
       "items": [
         {
-          "title": "대담한 갱단들…마약왕 구하려 볼리비아 병원 급습",
+          "title": "美국무, 베네수엘라 野에 경고 \"집권해도 석유 계약 파기 말라\"",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "마약왕 구출하려 병원 급습한 무장 갱단…볼리비아 경찰 총격 대응",
-              "source": "이슈밸리"
-            },
-            {
-              "title": "무장 갱단, '브라질 마약왕' 구하러 볼리비아 병원 급습...\"전례 없는 일\"",
-              "source": "YTN"
+              "title": "美국무, 베네수 野에 경고…\"집권시 석유계약 파기하면 美와 문제 생길 것\"",
+              "source": "뉴시스"
             }
           ],
-          "span": "12.08",
+          "span": "12.10",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
+          "sourceCount": 2,
+          "articleCount": 2,
           "articles": [
             {
-              "title": "마약왕 구출하려 병원 급습한 무장 갱단…볼리비아 경찰 총격 대응",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB3YlZCTjRaVEdXTW9JUjBQcm8yY2tBa2dUWnF5akZpbGVvc1JqaGxFMUdWRkFrdG52dnEzVGlUcHdyRjc2YzZuWUc0VHZsV2JqM0xzOGhteW02T1RVME4xeFlJMnNucU1KX0hOZDB3?oc=5",
-              "source": "이슈밸리",
-              "publishedAt": "2026-12-08T06:37:25.000Z",
+              "title": "美국무, 베네수엘라 野에 경고 \"집권해도 석유 계약 파기 말라\"",
+              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBuaFgxRTR5NTdDYndBRzBPQXJ0RGVDYzFNVF9HS3lHeDhiLW9vU0dfeXZ2X2RDWG9fRUs3UFhDOGRlNzdXVlVMYVE3UzhfUkU2MGM5ZVZfdU0?oc=5",
+              "source": "뉴스1",
+              "publishedAt": "2026-12-09T23:30:03.000Z",
               "kind": "news"
             },
             {
-              "title": "무장 갱단, '브라질 마약왕' 구하러 볼리비아 병원 급습...\"전례 없는 일\"",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE14TGI1ZjV2bmRoTGZHQkJHSm5oeDcwRjJlYW9wZjdDYWJmdkxudWI5WXcxcU1ySFBDdmdpUjBQVXJDNzRvU1NucVdMMFRkZjd0aFg1UERnSVQ0YzBxQ0E?oc=5",
-              "source": "YTN",
-              "publishedAt": "2026-12-07T21:48:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "대담한 갱단들…마약왕 구하려 볼리비아 병원 급습",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CWTBiVDcyU2pWTUQ3bVdWRm1vc0RMNjl6cnRJNzFkM2p6b2lFZDBQZ2JtMXhBTzgzcjc2dFB3S3Q0d05NZUNlRy1TR0NrRl96dVFSU2hJTVZJOTTSAWBBVV95cUxPU05YNFBGVnV0dkJkSjBLSUJ6WmtfVkVmNmlIYzF0RHFpZlZzZUZNTzhTblpub3g0Vmc0NFZjTXBJdjEtWVREZmF6R052SnYxNkt6ajBucDd3N0ltenY5ejM?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-07T20:43:15.000Z",
+              "title": "美국무, 베네수 野에 경고…\"집권시 석유계약 파기하면 美와 문제 생길 것\"",
+              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBJbGxGbHE3RTNZcE5ia1RyOWRZQXQtRWlfaWwtRW9zM3VzYTVSQ25TdmxzNVdSWDVWNGRDVXdYLWNEZUZaMGxKMEtLUEFBRzVteG50WkJPbEpEZHpzSXhvaVB4ME9QVHVGZkRNMm40N3lsMjlIbEd0cNIBeEFVX3lxTFBJbGxGbHE3RTNZcE5ia1RyOWRZQXQtRWlfaWwtRW9zM3VzYTVSQ25TdmxzNVdSWDVWNGRDVXdYLWNEZUZaMGxKMEtLUEFBRzVteG50WkJPbEpEZHpzSXhvaVB4ME9QVHVGZkRNMm40N3lsMjlIbEd0cA?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-12-09T22:39:05.000Z",
               "kind": "news"
             }
           ]
@@ -476,6 +467,38 @@
               "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LbWFKZmx5dGtUWXlYbzA1MWE0XzA3UndiY3dYelJCbnBlZnBBckVWQXJKQWpJenpscFRxdmRVTHVqSHMyMlZ6UjZIYWtYY182aUJPdDBqWGk4T2s?oc=5",
               "source": "경기일보",
               "publishedAt": "2026-12-08T00:22:33.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "무장 갱단, '브라질 마약왕' 구하러 볼리비아 병원 급습...\"전례 없는 일\"",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "대담한 갱단들…마약왕 구하려 볼리비아 병원 급습",
+              "source": "연합뉴스"
+            }
+          ],
+          "span": "12.08",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "무장 갱단, '브라질 마약왕' 구하러 볼리비아 병원 급습...\"전례 없는 일\"",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE14TGI1ZjV2bmRoTGZHQkJHSm5oeDcwRjJlYW9wZjdDYWJmdkxudWI5WXcxcU1ySFBDdmdpUjBQVXJDNzRvU1NucVdMMFRkZjd0aFg1UERnSVQ0YzBxQ0E?oc=5",
+              "source": "YTN",
+              "publishedAt": "2026-12-07T21:48:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "대담한 갱단들…마약왕 구하려 볼리비아 병원 급습",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CWTBiVDcyU2pWTUQ3bVdWRm1vc0RMNjl6cnRJNzFkM2p6b2lFZDBQZ2JtMXhBTzgzcjc2dFB3S3Q0d05NZUNlRy1TR0NrRl96dVFSU2hJTVZJOTTSAWBBVV95cUxPU05YNFBGVnV0dkJkSjBLSUJ6WmtfVkVmNmlIYzF0RHFpZlZzZUZNTzhTblpub3g0Vmc0NFZjTXBJdjEtWVREZmF6R052SnYxNkt6ajBucDd3N0ltenY5ejM?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-07T20:43:15.000Z",
               "kind": "news"
             }
           ]
@@ -545,53 +568,33 @@
           ]
         },
         {
-          "title": "마약왕 벌벌 떠는 ‘박쥐부대’…멕시코판 델타포스",
+          "title": "트럼프 \"美서 생산 안하는 외국 기업에 300% 관세 부과\" 경고",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "멕시코의 '델타포스'…마약왕 제거하는 '박쥐부대'",
-              "source": "연합뉴스"
+              "title": "트럼프 \"美서 생산 안 하면 300% 관세\"…한국 車 콕 집어",
+              "source": "이데일리"
             }
           ],
-          "span": "12.04",
+          "span": "12.05",
           "days": 1,
           "hasPress": false,
           "sourceCount": 2,
           "articleCount": 2,
           "articles": [
             {
-              "title": "마약왕 벌벌 떠는 ‘박쥐부대’…멕시코판 델타포스",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9SNTdFX0ZlX3lWUy1QaEd0V3ZHOEhFZ2QyZy05UHg5aUtjVmhkenJaLUNGN2s0WVFsT3g1UnZMNzhhTWdIU1lRNk1pMHc1bjlYWW1PTFVRMWFhaV9YVUHSAWNBVV95cUxNQmozZmdHc09KRWFrZkRWWWM4LUtiUVNYVlBwMzIxYUJibXhETzhwdEdJb0JoQUw4NkI4aDVCdTFjWDdYOUVhV0NlSWF5azV6ZjhLTEtDRGpLWjJ6VUtPMEdYdHc?oc=5",
-              "source": "채널A",
-              "publishedAt": "2026-12-04T10:35:00.000Z",
+              "title": "트럼프 \"美서 생산 안하는 외국 기업에 300% 관세 부과\" 경고",
+              "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5KVk1MU2lRbVktNGplN1FuZXhQenJ6ajdZc1pQR0RGNkJuVHMyT0tqU2V3SGpnOTB0cjI2SFg1aENLQTZMQ05ibUlyMnNHS0NrSWh3ZkFjWdIBUkFVX3lxTE9Pb2wwQS1ObEZKd1NZWDZUUnRRaGpVVnREX1VhSnJ0LWI2NWZjdmFpQjNOdnFTbjB4S1NYS211YVpqVnU5TjNqRHd6TExZU2xpaEE?oc=5",
+              "source": "더팩트",
+              "publishedAt": "2026-12-05T05:13:01.000Z",
               "kind": "news"
             },
             {
-              "title": "멕시코의 '델타포스'…마약왕 제거하는 '박쥐부대'",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xLVlvcFZyMVFmUE1DVkFLMHFOOXhzdVZhTS15d1RhdXdWdTR0TWlMb01ra2Y3RDFTckU0by1DeUoxZlRnS29rT1J6RHB3NmpxZm1qTTVVczlxR1XSAWBBVV95cUxQMG9JTWdsdmFmcGF4aHlDaDFpY2pQU1otOW03SjdrakRuZi0yRTRnWU02RXY4UUw4V2s1Q0ExYTMwdWNxTVFoUWx5Y3F3MUtQeUNLTG5jOUVzaVBwZlc3MEM?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-03T20:29:29.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "70km 날던 대함미사일, 200km 넘어선다…브라질 MANSUP-ER 첫 발사",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "12.10",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 1,
-          "articles": [
-            {
-              "title": "70km 날던 대함미사일, 200km 넘어선다…브라질 MANSUP-ER 첫 발사",
-              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5weWZRWmRlLVhFR1B0SEw2UXpZdGRKdGxhbGNxNnhDVElxQ053cEhLUVlEQ0tJenZ6am1RRGo0bWcxNWV0WjFnTVFQWEF4SXhSQ05mRHFKT0prNUhLSW43enZEQ05SQmVFdnlSWFJLY3U?oc=5",
-              "source": "데일리방산",
-              "publishedAt": "2026-12-09T15:00:00.000Z",
+              "title": "트럼프 \"美서 생산 안 하면 300% 관세\"…한국 車 콕 집어",
+              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPa3BfYWhjTFVYQWRfRy15czZZZjlKdldOVnBaQXBiUm5RNGdhTk1RNURvSk9DZ1NyWDdrMi1tclVra2lyWkpqZFhXNnl0T2JHOVUwWjBOZUg1VUZIYmZHMVd3Rk9MQVZSTHF4X2d1V2lPUGQ2LURGSDBaYUVLWGlKeg?oc=5",
+              "source": "이데일리",
+              "publishedAt": "2026-12-05T04:48:16.000Z",
               "kind": "news"
             }
           ]
@@ -607,31 +610,31 @@
           "count": 10
         },
         {
-          "word": "핵심광물",
+          "word": "베네수",
           "count": 9
         },
         {
-          "word": "최대",
-          "count": 9
+          "word": "핵심광물",
+          "count": 8
         },
         {
           "word": "협력",
-          "count": 9
+          "count": 8
         },
         {
-          "word": "베네수",
+          "word": "최대",
           "count": 7
         },
         {
-          "word": "AI",
-          "count": 7
+          "word": "최저임금",
+          "count": 6
         },
         {
           "word": "금융지원",
           "count": 6
         },
         {
-          "word": "석유",
+          "word": "메르코수르",
           "count": 6
         }
       ],
@@ -657,8 +660,8 @@
           "span": "12.06",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 6,
-          "articleCount": 7,
+          "sourceCount": 5,
+          "articleCount": 6,
           "articles": [
             {
               "title": "정부, 중남미 핵심광물 공급망에 최대 5억 달러 금융지원 및 AI 협력 확대",
@@ -696,10 +699,64 @@
               "kind": "news"
             },
             {
-              "title": "한·중남미 핵심광물 협력 확대…최대 5억 달러 공동 융자 추진",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKOWR6R1R4ckNwUGNwcm5PM24zRWRlVkVVOC0xUVMyOEFqN1NKNlQzdDFQMkFaWjdUSUJ4YWhLcFFhbHpfNlh2R3RhLWFjTUZxSXN4d3hhS24xd9IBWEFVX3lxTE80R2VUYzU5VUdzT3h0LUE1TzFEemJuaDFzRlF6TXpUNEJLNWNlbU5qU21vNjdVbmxUaExZcnR0akZfMWcweFdTWjhrSHl1OGNVZnRhS3phM1c?oc=5",
-              "source": "아주경제",
-              "publishedAt": "2026-12-06T07:00:00.000Z",
+              "title": "정부, 중남미 핵심광물 확보에 최대 5억 달러 금융지원 추진",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTY182bFlrTzFNMFVmQ3JueUc4UEpVUkNNUndFS3FTT0txeGY4QUJDeTNPVTV3bzBrZzBreFV3ZjNHWlhORGp1NWxHWk1xTWEyLTYxYUdJLWtwRzlRTktwSVRMdFdCOFFh?oc=5",
+              "source": "https://www.2news.co.kr/",
+              "publishedAt": "2026-12-06T07:10:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "루비오, 베네수엘라 야권에 경고…“집권해도 美 석유계약 파기 안 돼”",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "美국무, 베네수엘라 野에 경고 \"집권해도 석유 계약 파기 말라\"",
+              "source": "뉴스1"
+            },
+            {
+              "title": "美국무, 베네수 野에 경고…\"집권시 석유계약 파기하면 美와 문제 생길 것\"",
+              "source": "뉴시스"
+            },
+            {
+              "title": "루비오, 베네수엘라 야권에 “미국 석유계약 깨지 말라”",
+              "source": "재경일보"
+            }
+          ],
+          "span": "12.10",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 4,
+          "articleCount": 4,
+          "articles": [
+            {
+              "title": "루비오, 베네수엘라 야권에 경고…“집권해도 美 석유계약 파기 안 돼”",
+              "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxONExyOTRka3ZQQW03V0d0TEl2MHY4QldsN213RV85VTNmSEUweW9kcGJRVEpsLTRiYmZ6MzhDMzZxcWRBeGVEWGtVQ01rcWphWEx2MEIxamFpbXd6dHVjV2hnRE9rTVZkYlRHV2NRbnM5LUMxZnpIVHAtSE51Q05IaEU0bHFibnlEU3dGUlcyUHZWN2g0VXoxbkJzdmJzei11YXN5SElWNzU0MjdtclYxVXZuekcwdHoxOGpVODBKUEltbDRCSHRkaFByY0ptQVlMVUVJTklQWkFLNFI3T0VRel82OFEzRE5OSTBsMUdac3RZSGlGZFJsNVZ2ZTd2dGs4SHhlQTM2THJSX19abEdfUTNtZTRLV0ZZT0owVW82cDBhRlZIZlhWRm1DRTVzUQ?oc=5",
+              "source": "데일리안",
+              "publishedAt": "2026-12-10T01:05:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "美국무, 베네수엘라 野에 경고 \"집권해도 석유 계약 파기 말라\"",
+              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBuaFgxRTR5NTdDYndBRzBPQXJ0RGVDYzFNVF9HS3lHeDhiLW9vU0dfeXZ2X2RDWG9fRUs3UFhDOGRlNzdXVlVMYVE3UzhfUkU2MGM5ZVZfdU0?oc=5",
+              "source": "뉴스1",
+              "publishedAt": "2026-12-09T23:30:03.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "美국무, 베네수 野에 경고…\"집권시 석유계약 파기하면 美와 문제 생길 것\"",
+              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBJbGxGbHE3RTNZcE5ia1RyOWRZQXQtRWlfaWwtRW9zM3VzYTVSQ25TdmxzNVdSWDVWNGRDVXdYLWNEZUZaMGxKMEtLUEFBRzVteG50WkJPbEpEZHpzSXhvaVB4ME9QVHVGZkRNMm40N3lsMjlIbEd0cNIBeEFVX3lxTFBJbGxGbHE3RTNZcE5ia1RyOWRZQXQtRWlfaWwtRW9zM3VzYTVSQ25TdmxzNVdSWDVWNGRDVXdYLWNEZUZaMGxKMEtLUEFBRzVteG50WkJPbEpEZHpzSXhvaVB4ME9QVHVGZkRNMm40N3lsMjlIbEd0cA?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-12-09T22:39:05.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "루비오, 베네수엘라 야권에 “미국 석유계약 깨지 말라”",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBibHVSamVSMVZuLTJMRUJtVm1tSkxWa29nc3VULXBuV1BRazVSRmlXUXlFV2NEQUN0dFZfZnhxTTNycTl5UWR5a0FVVQ?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-12-09T21:35:00.000Z",
               "kind": "news"
             }
           ]
@@ -798,108 +855,65 @@
           ]
         },
         {
-          "title": "백악관, 마차도 측에 베네수엘라 석유 계약 변경 경고 : 국제",
+          "title": "멕시코 정부, 전·현직 시장 38명 체포…“범죄조직 결탁”",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "美 백악관, 베네수엘라 야권에 경고… 석유 계약 변경 움직임 견제",
-              "source": "Chosunbiz"
-            },
-            {
-              "title": "백악관, 베네수 마차도에 \"미 석유 계약 건들지 말라\" 경고",
+              "title": "멕시코 정부, 전·현직 시장 38명 체포…\"범죄조직 결탁\"",
               "source": "연합뉴스"
             }
           ],
-          "span": "12.07",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
-          "articles": [
-            {
-              "title": "美 백악관, 베네수엘라 야권에 경고… 석유 계약 변경 움직임 견제",
-              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSmJkX1l2MnhsTFh0Z3Y5N3g2cUFaX1pTWTE1QW83eUNkbXZ6QVNuTkplVFh2ZzNPYlBfVkxZaTVueG9oSGxqUUQ0STUzMV9tWUlYalpIaGR5c0RBMFdWd2RFR3VNZU1FamdXZjJqYm9nbktjZnhhcXJRTjZHMlJuWWlQYk9rNmk4bjAzUlhma3JsbDRxUWN1MG9PQjhvUdIBsgFBVV95cUxPOUxnbUVvb0M3dHJpb25TV0FjeV9kOGJjb0lqTlJMaVFFQnppUjBKb2U4SmtHTUMwaC1PM0pLOXB4bHhlSzNfNl9FTkp3YmNTYkR2d2FEbnNrUFRGME9wNjgwWkRkTXhjRDVJRF9DbTJRUzVuNFc5WmVIVWY5dEoxeDVFbTFNNmowaWdCUGl4TVVtRjRiZkc1R2VWZXBhYnliQjlMOEF5QmxXUE1rVnVBSkxn?oc=5",
-              "source": "Chosunbiz",
-              "publishedAt": "2026-12-06T23:41:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "백악관, 마차도 측에 베네수엘라 석유 계약 변경 경고 : 국제",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4zeHkyNkpMNlN2NG9DeG1La2ZKOU1ObG5oLWU1MUpmUnBSUW01enNGMnQwOXpUM3RUMEU3VEo4Vi1CZkotQzQxc2xHTQ?oc=5",
-              "source": "재경일보",
-              "publishedAt": "2026-12-06T23:17:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "백악관, 베네수 마차도에 \"미 석유 계약 건들지 말라\" 경고",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ORHlPVk9rNTZwNzRCRGpWcmNydkJJRGloVkFjd0xkaFlPb3ZmRTIxbGVhS1lhc0U5RWRXZjZoeXpmWlhUWkExVkdGWlNNazFWTjlHTHJlRUJnNFnSAWBBVV95cUxPNTdOdUlfcHJQaV90RUxKamYxTkw2MWdCTlREQTVVWEFVanJtTWdLZ0FrZTVrREh6YWFLbUg0MXhsSUk1SjJWUE5kYlFNeF80bng1VUFZbmdLU0RNTnRwYXU?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-06T23:03:19.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "브라질 정부, 중남미 첫 '판다본드' 발행…1조원 조달 계획",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "'中밀착' 브라질, 중남미 최초 '판다본드' 발행…1조 규모",
-              "source": "아시아경제"
-            }
-          ],
-          "span": "12.09",
+          "span": "12.11",
           "days": 1,
           "hasPress": false,
           "sourceCount": 2,
           "articleCount": 2,
           "articles": [
             {
-              "title": "브라질 정부, 중남미 첫 '판다본드' 발행…1조원 조달 계획",
-              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBDeXh4d2xlSGljZVh0c1BWMjVkRVdMMkFaLVFNRGI2Q1dDeUpQdnFEbDZfYjd3VjFXNTU4TWFBeXFvTF9SNWlCSDhZYWNFOVRhSW5tT2FMTXA2NGVr?oc=5",
-              "source": "뉴스1",
-              "publishedAt": "2026-12-09T07:03:52.000Z",
+              "title": "멕시코 정부, 전·현직 시장 38명 체포…“범죄조직 결탁”",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6NVZ0S0I2c3Z5SVRsNkV0UG1OQlgyaDg0OVVGOVgzZWxyNmFhN3BqZHdPUng2T2dLM25DaG5fOWRDWFQxNGUwVC0zLTVQeDdCalpMWGh6MVB4R1k?oc=5",
+              "source": "KBS 뉴스",
+              "publishedAt": "2026-12-10T18:31:00.000Z",
               "kind": "news"
             },
             {
-              "title": "'中밀착' 브라질, 중남미 최초 '판다본드' 발행…1조 규모",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1iTUYzOW5udktVQWtKVUM2NmFHRjBNWVUwel80a0tTaUF3bEFncGJNYkREakVLQ0k3aDh0dXZ0ckVnOWE4RE9qajlMbE9SdG5JUkJfZDJVT3lsSHFnV2dqRg?oc=5",
-              "source": "아시아경제",
-              "publishedAt": "2026-12-09T02:07:40.000Z",
+              "title": "멕시코 정부, 전·현직 시장 38명 체포…\"범죄조직 결탁\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE56ODE3OEJmYkxnU3pZVGY3b3dXM0FuSnpVNHJCWklDdWdTbzM3bW5lcExnczNSYm0tMkp0R2dPcEV0VFBFWnZJZExkTnd0SC1NNlA4elQ0c0dTZDTSAWBBVV95cUxPeTFQQ0JyZ2pLc1NlYWxmTjNvMndwTjBEUHkyaVBhMkFmZHhVeUtOaHVteDFTQVdoUnd1c282b29oeVNCTktQMnFpS1llQmtMMUVyaHU4VFFJVFhxSHEzOFQ?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-10T17:08:18.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "메르코수르 무역협상 5년 만에 재개…K-소비재·핵심광물 중남미 협력 확대",
+          "title": "클라우디아 셰인바움 멕시코 대통령, 최저임금 인상 발표",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "‘남미 거대 시장’의 문 다시 두드린다…한-메르코수르 무역협정 협상 5년만에 재개",
-              "source": "부산일보"
+              "title": "클라우디아 셰인바움(Claudia Sheinbaum)",
+              "source": "제주투데이"
             }
           ],
-          "span": "12.05~12.09",
+          "span": "12.07~12.10",
           "days": 2,
           "hasPress": false,
           "sourceCount": 2,
           "articleCount": 2,
           "articles": [
             {
-              "title": "메르코수르 무역협상 5년 만에 재개…K-소비재·핵심광물 중남미 협력 확대",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBhdklzY1VLbWY5YXFVeWJubm4xaS1vbFNSVV9Bdk5NQnduTU5lMjVjcUNVZFB5ZXI5NGtNTHBKN09QdkpSRzZMaGl3UmNSOFdrc3pZMnpVdVgzQdIBWEFVX3lxTE44NlZJc2lBQlJGNjVFNjJyQmtZTUFGbHhSVHNSYmxURmdDSmtPcjY0eEltdl9BWnlBRWFhbnFDNXBWUmFocGhMdEQyNDByRmpRNnZ5Tnltb0U?oc=5",
-              "source": "아주경제",
-              "publishedAt": "2026-12-08T21:00:00.000Z",
+              "title": "클라우디아 셰인바움 멕시코 대통령, 최저임금 인상 발표",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAxczRhVXA1Y3k4QkgwZzBKaUMyY1FPZFp0MTR1V19TS0Y0SzZSalVVNlNXLXdwM2tPVnF4Q2pRU05XX0FKNDlkUHJfMEt6Y1prS3Y1aVF3RmU0V1QxRm5XbkR3VXVGak1mMlYtUVNB0gFuQVVfeXFMUDFzNGFVcDVjeThCSDBnMEppQzJjUU9kWnQxNHVXX1NLRjRLNlJqVVU2U1ctd3Aza09WcXhDalFTTldfQUo0OWRQcl8wS3pjWmtLdjVpUXdGZTRXVDFGblduRHdVdUZqTWYyVi1RU0E?oc=5",
+              "source": "피렌체의식탁",
+              "publishedAt": "2026-12-10T05:42:45.000Z",
               "kind": "news"
             },
             {
-              "title": "‘남미 거대 시장’의 문 다시 두드린다…한-메르코수르 무역협정 협상 5년만에 재개",
-              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE80NDZoTWRUemhENTJDTE9oenF3d0lGcnJKTFd1bFVxM3BleWxyazRrUFd6aDN5dWVFXzNXUTBlR1FLakQxb3g3a1Fmd1ZRZi1rZzJhZE0xWDM3YkxodHRlQlMzTzR5YWdjM01jbTdzX3lLOF9JQTczVw?oc=5",
-              "source": "부산일보",
-              "publishedAt": "2026-12-05T08:45:55.000Z",
+              "title": "클라우디아 셰인바움(Claudia Sheinbaum)",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9IMWlZSFpKcXlLMzRJM2x6REVNYmowS2NXaWloNnc0NmJFdHl5Q2o5V2dJX1JOU25iaEs1WGVYS2J4bHZXc1c0aTFRUnBGSU1DajM4WDhxMEFyZVpVVUwyd0tYWjd1TVl2c19rM2ln?oc=5",
+              "source": "제주투데이",
+              "publishedAt": "2026-12-06T21:00:00.000Z",
               "kind": "news"
             }
           ]

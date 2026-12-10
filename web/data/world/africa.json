@@ -2,14 +2,14 @@
   "region": "africa",
   "label": "아프리카",
   "range": {
-    "from": "2026-12-04",
-    "to": "2026-12-10"
+    "from": "2026-12-05",
+    "to": "2026-12-11"
   },
-  "updatedAt": "2026-12-09T21:30:37.870Z",
+  "updatedAt": "2026-12-10T21:43:40.444Z",
   "ai": false,
-  "overview": "최근 1주 아프리카 관련 국내 언론 기사 170건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 경제 분야의 「대웅제약, 엔블로 아프리카 판매망 넓힌다…남아공∙튀니지 수출 계약」(기사 5건)입니다.",
+  "overview": "최근 1주 아프리카 관련 국내 언론 기사 173건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 경제 분야의 「BBQ, 아프리카 영토 넓힌다…동아프리카 4개국 진출」(기사 5건)입니다.",
   "stats": {
-    "articles": 170
+    "articles": 173
   },
   "themes": {
     "economy": {
@@ -17,100 +17,39 @@
       "summary": "",
       "keywords": [
         {
-          "word": "진출",
-          "count": 10
-        },
-        {
           "word": "수출",
-          "count": 8
+          "count": 11
         },
         {
           "word": "엔블",
+          "count": 8
+        },
+        {
+          "word": "대웅제약",
+          "count": 7
+        },
+        {
+          "word": "진출",
           "count": 7
         },
         {
           "word": "BBQ",
-          "count": 7
+          "count": 5
+        },
+        {
+          "word": "EU",
+          "count": 5
         },
         {
           "word": "동아프리카",
-          "count": 6
+          "count": 4
         },
         {
-          "word": "영토",
-          "count": 5
-        },
-        {
-          "word": "대웅제약",
-          "count": 5
-        },
-        {
-          "word": "증시서",
-          "count": 5
+          "word": "계약",
+          "count": 4
         }
       ],
       "items": [
-        {
-          "title": "대웅제약, 엔블로 아프리카 판매망 넓힌다…남아공∙튀니지 수출 계약",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "대웅제약 '엔블로', 남아공·튀니지 수출 계약",
-              "source": "서울경제TV"
-            },
-            {
-              "title": "대웅제약 엔블로, 남아공 진출…아프리카 시장 공략 확대",
-              "source": "스트레이트뉴스"
-            },
-            {
-              "title": "대웅제약, ‘엔블로’ 영토 확장…이번엔 아프리카",
-              "source": "한스경제"
-            }
-          ],
-          "span": "12.08",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 5,
-          "articleCount": 5,
-          "articles": [
-            {
-              "title": "대웅제약 '엔블로', 남아공·튀니지 수출 계약",
-              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBqRnZ2MEppQ0R4dGNWVVdBOEhuUWxJREZYWHRtUEFsY0FVdk5QQkk3M3JOMmNSaG9iVHhrZHVtUzNBTHhqcDdWM1FrUE9nYnFfOXFlbDVoMmRySUNOOERscUhHbDE?oc=5",
-              "source": "서울경제TV",
-              "publishedAt": "2026-12-08T08:26:29.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "대웅제약 엔블로, 남아공 진출…아프리카 시장 공략 확대",
-              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5uSGNYVkJXSXZydUhaRllwdHItUmU1S1djWFRDOVlWQkw4eHllX1hTUG0yQkphYV9wd3c0LWVQX3lqbnZBcnRCbkh1LUFqYm9nUS1qLVhJZXhNdGVNOXFfVS1Gb05BNjBLTGhtNmdQVjM3bXfSAXdBVV95cUxOYTlUbjBMVEticWdWMVNQUGdWa0lFUUZpTVd0ZEZkNXBTRHVYb3NEY0NEeFdvenFkb1l1YVJqaVZ0Q3Q2eVpLNnRaRGo4LURZMVRCbkZYbG14Nmg3S2pUaVh0Q0J0ck1md2hBM1A5QmtjR3hFMlRyaw?oc=5",
-              "source": "스트레이트뉴스",
-              "publishedAt": "2026-12-08T06:55:37.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "대웅제약, ‘엔블로’ 영토 확장…이번엔 아프리카",
-              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBidm8zeHRTblBTblExWm52Q2tyRjBOQ1lNSzBaNGlZa25Cd0JJM0NkVV9hV3RVbzMyUkNDSmJ2Skw1dVQzS1JsZkNNLU1OYW9YVlFwb28ycVd6NTNqTldYYzNyN0JTWEZlSm5zdg?oc=5",
-              "source": "한스경제",
-              "publishedAt": "2026-12-08T06:00:45.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "대웅제약 ‘엔블로’, 사하라 이남 아프리카 첫 진출… 해외 수출 28개국으로 확대",
-              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE03VTNoQVkxeGNPSUFUQWJieXpUSHRoV3RGWWowWnlQTkZiOV9ldk16b0ViQUVrLWZGZUxGUlBIdnhqb3JYR0VnQ0xJWW9LSFJ4WEZ2WFZvRTEzM2RuNW1yUHFB?oc=5",
-              "source": "경인뷰",
-              "publishedAt": "2026-12-08T05:56:52.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "대웅제약, 엔블로 아프리카 판매망 넓힌다…남아공∙튀니지 수출 계약",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE82c2pOMlpPRUppS0U1U2hRZnFHMWpqWnA1SVAtVzVNbUg2ejd3c19PZU9lVVVwZnY2ZEl4NjVjREdQcVlXYjRBX0pWYUdNLTBHNU9iNHh5X0xvMnV2OWt0cnBRNnppckE5QWc?oc=5",
-              "source": "한국면세뉴스",
-              "publishedAt": "2026-12-08T05:48:33.000Z",
-              "kind": "news"
-            }
-          ]
-        },
         {
           "title": "BBQ, 아프리카 영토 넓힌다…동아프리카 4개국 진출",
           "summary": "",
@@ -125,8 +64,8 @@
               "source": "서울경제TV"
             },
             {
-              "title": "BBQ, 동아프리카 4개국 진출…내년 에티오피아 첫 매장",
-              "source": "서울경제"
+              "title": "아프리카 영토 넓히는 BBQ…에티오피아 등 4개국 진출 추진",
+              "source": "디지털데일리"
             }
           ],
           "span": "12.07",
@@ -150,13 +89,6 @@
               "kind": "news"
             },
             {
-              "title": "BBQ, 동아프리카 4개국 진출…내년 에티오피아 첫 매장",
-              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5RS1N3SlhNYU9nb19DdE5XS0lMZTlzSTFUZDlUcHFoTVpUWUpZazVFTzV2X1pRMVdITkotWlU2dWNVc19IQUFWc0JEYmxjLVcxRVHSAVNBVV95cUxPNkdJeUFFUWdZSHpSSTJKdV85VHgwZ0M3QWtTUWJyQ3U4bjA2N0xLQjV6b1Z1cGoyOWVBOE1aUlZteDlwOXNUcUFINkNtSDBnRm1tNA?oc=5",
-              "source": "서울경제",
-              "publishedAt": "2026-12-07T00:48:54.000Z",
-              "kind": "news"
-            },
-            {
               "title": "아프리카 영토 넓히는 BBQ…에티오피아 등 4개국 진출 추진",
               "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YY19nUkg3Yk5wbG40UFB3endBM1NEREFWcnhfNWlPRDZvLUpXRFJFZnVXaFhoaGJLc3I4YTctUHNUYVVpLTVsQ3BEV19FX0YyYXpFNzd1QW8ybXd2c1lBaXZIZmE?oc=5",
               "source": "디지털데일리",
@@ -169,63 +101,6 @@
               "source": "더팩트",
               "publishedAt": "2026-12-07T00:10:13.000Z",
               "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "골드필즈 남아공 증시서 2.88% 상승 마감",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "앵글로골드아샨티 남아공 증시서 3.68% 상승 마감",
-              "source": "شبكة تواصل الإخبارية"
-            }
-          ],
-          "span": "12.04~12.09",
-          "days": 2,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "골드필즈 남아공 증시서 2.88% 상승 마감",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9TNjZVcVNabXFPOWVGbmlqOXdlOUtOLXYybUdGcGJGd1VVU1lPd3BXNUV0VlZUV1NrZDJqSHJXT2lkMVRETks1bVhhSQ?oc=5",
-              "source": "재경일보",
-              "publishedAt": "2026-12-09T04:14:05.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "앵글로골드아샨티 남아공 증시서 3.68% 상승 마감",
-              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ON0xRcjlUSVpwMW92MmZSb0c4OUFTbk9iWnB3NXNEZ3RjVFR1NUoyRFhQanRTVzI1b05XdVhuZDZRQ2V5Y2w1MkJieGZRNjhVdG1V?oc=5",
-              "source": "شبكة تواصل الإخبارية",
-              "publishedAt": "2026-12-04T04:18:01.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "BBQ, 아프리카 시장 확대 가속",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "BBQ, 동아프리카 4개국 진출…아프리카 시장 확대 가속",
-              "source": "매일일보"
-            }
-          ],
-          "span": "12.07",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "BBQ, 아프리카 시장 확대 가속",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9UdmhRQ0IxRVpkRF9wV0p6eV9FREZRT0tnTEtZZWNIR0g3czdEbUNsNWVKSFV6UWNJbVhsSTB2R0lMT1RpMmdCOTBZQXVvVWdsX3pFMGQyY0Nrdml6cl9ZVDF1U0IyMWtacDk5UmRn0gFwQVVfeXFMTVktSjlmQjE0T3E2SEVQZHpKdUhZLTN2Ym9LS2JTUVlTNUtrQ0dkdWh5S0tMcGpOdE5zM0FIRG4zalZPTzRhbWNSVnlJT2dNQ09PVzF3SUxsbENYdW9JaWd5MWJ2T2JuS2xURXBTZXB0Ng?oc=5",
-              "source": "뉴스케이프",
-              "publishedAt": "2026-12-07T00:33:57.000Z",
-              "kind": "news"
             },
             {
               "title": "BBQ, 동아프리카 4개국 진출…아프리카 시장 확대 가속",
@@ -237,48 +112,189 @@
           ]
         },
         {
-          "title": "남아공 증시서 1.83% 상승하며 2만1520센트 마감 : 기업주식정보",
+          "title": "대웅제약, 엔블로 아프리카 판매망 넓힌다…남아공∙튀니지 수출 계약",
           "summary": "",
           "whyItMatters": "",
-          "headlines": [],
-          "span": "12.05",
+          "headlines": [
+            {
+              "title": "대웅제약 '엔블로', 남아공·튀니지 수출 계약",
+              "source": "서울경제TV"
+            },
+            {
+              "title": "대웅제약 엔블로, 남아공 진출…아프리카 시장 공략 확대",
+              "source": "스트레이트뉴스"
+            },
+            {
+              "title": "대웅제약 ‘엔블로’, 사하라 이남 아프리카 첫 진출… 해외 수출 28개국으로 확대",
+              "source": "경인뷰"
+            }
+          ],
+          "span": "12.08",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 2,
+          "sourceCount": 4,
+          "articleCount": 4,
           "articles": [
             {
-              "title": "남아공 증시서 1.83% 상승하며 2만1520센트 마감 : 기업주식정보",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBuMV9tNS11RVBHZW9TdWx1ckpMTGtFdVZxRmlIWU05ck1LaUFYN3pnUXNsOGFEdUFyZ09QNlBKMWlYM29idkhHS1FnRQ?oc=5",
-              "source": "재경일보",
-              "publishedAt": "2026-12-05T04:19:06.000Z",
+              "title": "대웅제약 '엔블로', 남아공·튀니지 수출 계약",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBqRnZ2MEppQ0R4dGNWVVdBOEhuUWxJREZYWHRtUEFsY0FVdk5QQkk3M3JOMmNSaG9iVHhrZHVtUzNBTHhqcDdWM1FrUE9nYnFfOXFlbDVoMmRySUNOOERscUhHbDE?oc=5",
+              "source": "서울경제TV",
+              "publishedAt": "2026-12-08T08:26:29.000Z",
               "kind": "news"
             },
             {
-              "title": "쇼프라이트홀딩스, 남아공 증시서 1.90% 상승 마감 : 기업주식정보",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE95UmxIREdmSlEyQm5wOUdvTW5GY0xvUzZINXpXNHpzbVFTTl92dThVMGFzYVVkdjJ1aV95ZmtFWE9FNkhMVjNCNzY5RQ?oc=5",
-              "source": "재경일보",
-              "publishedAt": "2026-12-05T04:15:06.000Z",
+              "title": "대웅제약 엔블로, 남아공 진출…아프리카 시장 공략 확대",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5uSGNYVkJXSXZydUhaRllwdHItUmU1S1djWFRDOVlWQkw4eHllX1hTUG0yQkphYV9wd3c0LWVQX3lqbnZBcnRCbkh1LUFqYm9nUS1qLVhJZXhNdGVNOXFfVS1Gb05BNjBLTGhtNmdQVjM3bXfSAXdBVV95cUxOYTlUbjBMVEticWdWMVNQUGdWa0lFUUZpTVd0ZEZkNXBTRHVYb3NEY0NEeFdvenFkb1l1YVJqaVZ0Q3Q2eVpLNnRaRGo4LURZMVRCbkZYbG14Nmg3S2pUaVh0Q0J0ck1md2hBM1A5QmtjR3hFMlRyaw?oc=5",
+              "source": "스트레이트뉴스",
+              "publishedAt": "2026-12-08T06:55:37.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "대웅제약 ‘엔블로’, 사하라 이남 아프리카 첫 진출… 해외 수출 28개국으로 확대",
+              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE03VTNoQVkxeGNPSUFUQWJieXpUSHRoV3RGWWowWnlQTkZiOV9ldk16b0ViQUVrLWZGZUxGUlBIdnhqb3JYR0VnQ0xJWW9LSFJ4WEZ2WFZvRTEzM2RuNW1yUHFB?oc=5",
+              "source": "경인뷰",
+              "publishedAt": "2026-12-08T05:56:52.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "대웅제약, 엔블로 아프리카 판매망 넓힌다…남아공∙튀니지 수출 계약",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE82c2pOMlpPRUppS0U1U2hRZnFHMWpqWnA1SVAtVzVNbUg2ejd3c19PZU9lVVVwZnY2ZEl4NjVjREdQcVlXYjRBX0pWYUdNLTBHNU9iNHh5X0xvMnV2OWt0cnBRNnppckE5QWc?oc=5",
+              "source": "한국면세뉴스",
+              "publishedAt": "2026-12-08T05:48:33.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "세계 관광 성장률이 둔화되는 가운데 아프리카는 예상치 못하게 급증했다.",
+          "title": "대웅제약 '엔블로', 아프리카에 새로운 수출길 열었다",
           "summary": "",
           "whyItMatters": "",
-          "headlines": [],
+          "headlines": [
+            {
+              "title": "대웅제약 당뇨병 치료제 ‘엔블로’…아프리카 시장도 뚫었다",
+              "source": "헤럴드경제"
+            },
+            {
+              "title": "대웅제약, ‘엔블로’ 영토 확장…이번엔 아프리카",
+              "source": "한스경제"
+            }
+          ],
+          "span": "12.08~12.10",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "대웅제약 당뇨병 치료제 ‘엔블로’…아프리카 시장도 뚫었다",
+              "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1RVkRlZnE0cWdsM2NoZ1EwdUhFTTBiTG9LN1dtMFFCWjJIVHlycGlRalFkM1RjVThHUEhQX0h3MXM0Ty16bjJBSUlSSnhHT1RQcGRuWWM1cw?oc=5",
+              "source": "헤럴드경제",
+              "publishedAt": "2026-12-10T02:10:59.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "대웅제약 '엔블로', 아프리카에 새로운 수출길 열었다",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBSRFJNVW8yQk1XZlJWVlFncHVLWXFVbWI2NkdPNk0taTRIV01jaFlTTEFOdUtZenNNVk55dXRwamsydlRLY0xqMkxkMGpIamFYUXBvZVhXSVRQam44VVIwWlEtUHJrQXFRNjhRYXRpT2dWQ3Jw?oc=5",
+              "source": "파이낸셜포스트",
+              "publishedAt": "2026-12-08T06:08:31.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "대웅제약, ‘엔블로’ 영토 확장…이번엔 아프리카",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBidm8zeHRTblBTblExWm52Q2tyRjBOQ1lNSzBaNGlZa25Cd0JJM0NkVV9hV3RVbzMyUkNDSmJ2Skw1dVQzS1JsZkNNLU1OYW9YVlFwb28ycVd6NTNqTldYYzNyN0JTWEZlSm5zdg?oc=5",
+              "source": "한스경제",
+              "publishedAt": "2026-12-08T06:00:45.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "금리 인상에 급발진한 트럼프 “연준, 경제 죽이려 온갖 수단 동원”[이태규의 워싱턴 플레이북]",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "트럼프, 금리 인상 연준 맹비난…\"美 경제 죽이려 모든 수단 동원\"",
+              "source": "뉴스1"
+            }
+          ],
           "span": "12.10",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 1,
+          "sourceCount": 2,
+          "articleCount": 2,
           "articles": [
             {
-              "title": "세계 관광 성장률이 둔화되는 가운데 아프리카는 예상치 못하게 급증했다.",
-              "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNlFPMTNkaVJXSDk4N0x5WWhmeG4tOU5QRDZIcEhWQ3B1ZXhIaS1XZTFWNXFDLUFTUDhxLTdKRS1NazJMZWhJZjJJdFlBaUV0NUFBaFVFTzZ0QWtrbnQ5RUJ3VFBqc096dWcyNDlEOTNGdjdNNW85TmtUamJWYjhnczhCYTd1MHpjandFbw?oc=5",
-              "source": "Vietnam.vn",
-              "publishedAt": "2026-12-09T17:02:38.000Z",
+              "title": "금리 인상에 급발진한 트럼프 “연준, 경제 죽이려 온갖 수단 동원”[이태규의 워싱턴 플레이북]",
+              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9xS1lNVlJIM3NOdjBodkdHR2hJZERHcXctRmtOZHFvRDY3MEQwN3lYY2NIZDNNX0YtMmc4UkV5Q3U2OVZid2RWUGtST1BSSlVaQ3fSAVNBVV95cUxQTmRSTFg5dHNrQWJGSXlWMy1xTXlzeVhVOXBpR2kzRXRFeXd1UzBzNWQyMFZMOVhHNzZVeHRUSzdYWVFPYlhROWhyRGVVcDhiV3hQQQ?oc=5",
+              "source": "서울경제",
+              "publishedAt": "2026-12-09T21:48:29.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프, 금리 인상 연준 맹비난…\"美 경제 죽이려 모든 수단 동원\"",
+              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE90MTdOc2RlUV9vcVFTYjNHdm1qMEU4U2s0YWlzZ292OHJxbU9oeXZ1ekpIeTNyVUV3YmVEcWZMQUJXMTlycG9lVmpPUHhrd2FsSG5CTDJwTDE?oc=5",
+              "source": "뉴스1",
+              "publishedAt": "2026-12-09T21:34:43.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "해수부, 아프리카 4개국과 간담회…부산 해양총회 협력",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "2028년 부산 유엔해양총회…아프리카 4개국과 협력 확대",
+              "source": "헤럴드경제"
+            }
+          ],
+          "span": "12.09",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "해수부, 아프리카 4개국과 간담회…부산 해양총회 협력",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1NcVRWTXlWLWJONTljUHQ4ZDcwSW5PX05aUXZHVzhjOUpza2VLRGE4amlESEcyTzhtUW92MDUweWFzbnRtWS1NWlVvaEFEQ3dRRFdUaTI0YmhhTG9FZmxJV1ozZmFlNWQ1V3U3bnhsb9IBc0FVX3lxTFBmeENLemFUSnRBOE5DVTJzTG51TTdQU0VxUWZxdjVqeUpLWkZ5b1drVnJRZm95bmxDS1NIdHYyQllFd3pCcS1ZTGlqRDJVNURmZTlLRmlkQTRjU2JldGNPVnpzdmVpVFRXOExnemhZLXA2SVE?oc=5",
+              "source": "뉴스웍스",
+              "publishedAt": "2026-12-09T03:46:16.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "2028년 부산 유엔해양총회…아프리카 4개국과 협력 확대",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5uYTNfR0dLRDkxOXh6dVNxRzJmWmpmZ2VHTWJLMElhejN4SUtDQ184Tk9pNUdJOHZtb3NTMTRSSGJ0YXhWZG9qbDc5NFdXZjJlQ1JLM0h3?oc=5",
+              "source": "헤럴드경제",
+              "publishedAt": "2026-12-09T02:00:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "골드필즈 남아공 증시서 2.88% 상승 마감",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "12.04~12.09",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "골드필즈 남아공 증시서 2.88% 상승 마감",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9TNjZVcVNabXFPOWVGbmlqOXdlOUtOLXYybUdGcGJGd1VVU1lPd3BXNUV0VlZUV1NrZDJqSHJXT2lkMVRETks1bVhhSQ?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-12-09T04:14:05.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "앵글로골드아샨티 남아공 증시서 3.68% 상승 마감",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE94OHVvc0xtUDBSeFVkUHJiQ3dsVWRyRE9fblR5UzZSWW5NbkRNa3hXSDUwX1FMZHRMV3J3eFNvNjE2NkNiZWlXWmRQVQ?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-12-04T04:15:06.000Z",
               "kind": "news"
             }
           ]
@@ -291,38 +307,92 @@
       "keywords": [
         {
           "word": "트럼프",
-          "count": 10
-        },
-        {
-          "word": "경고",
-          "count": 10
-        },
-        {
-          "word": "셧다운",
-          "count": 7
+          "count": 8
         },
         {
           "word": "지원",
           "count": 7
         },
         {
-          "word": "러시아",
-          "count": 6
-        },
-        {
           "word": "강금실",
-          "count": 6
+          "count": 7
         },
         {
           "word": "생존",
           "count": 6
         },
         {
-          "word": "미군",
+          "word": "셧다운",
           "count": 6
+        },
+        {
+          "word": "경고",
+          "count": 6
+        },
+        {
+          "word": "러시아",
+          "count": 5
+        },
+        {
+          "word": "개발",
+          "count": 5
         }
       ],
       "items": [
+        {
+          "title": "강금실 “北, 위협이자 대화 대상…북핵은 체제 생존 보장 수단”",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "강금실 \"北 위협이자 대화·협력 대상…북핵은 체제 생존 수단\"",
+              "source": "뉴스핌"
+            },
+            {
+              "title": "강금실 \"北, 위협이자 대화 대상…북핵은 체제 생존 보장 수단\"(종합2보)",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "강금실 \"北, 체제 생존 수단으로 핵·미사일 개발…대화·협력 대상\"",
+              "source": "뉴시스"
+            }
+          ],
+          "span": "12.09",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 4,
+          "articleCount": 4,
+          "articles": [
+            {
+              "title": "강금실 \"北 위협이자 대화·협력 대상…북핵은 체제 생존 수단\"",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wZmhNNHNZdVpNdFlLTHRTaFVZWnN4RWlkVVdhUEw4X2tpNXJZTDZWbWxxcmR0cG44ejZ1YUFRRUZ0endzWkVoZlRxN2lRSm9PZ2F0Y0k0LTI0TGZz?oc=5",
+              "source": "뉴스핌",
+              "publishedAt": "2026-12-09T11:10:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "강금실 “北, 위협이자 대화 대상…북핵은 체제 생존 보장 수단”",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5XbHVnMWhMUHkzODhYNG5NcVJBcVRtSEg1S2pRSWw0RWtsblliV3ZoSlJndHF1cDk0OGw2RHJkTjZXUVl6eHY4Vzg5R2hFRmtZam5tQ3B1T2xGRDYxVzdEcExmbkpxbHlVN0pN0gFvQVVfeXFMT3BpVVRXUm9IZ0RxUktQMUFfWHNfVktQSVcweWl1cDBPWjJxengyYW5hZEcza3U2bmM3ajVKRWdYT0xEUmtpc2pPa1RXeW9wVWliOFJ0RGdfYXBrQWFaZnFCQWhnSGtNTkpBS2ozM18w?oc=5",
+              "source": "한스경제",
+              "publishedAt": "2026-12-09T10:07:35.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "강금실 \"北, 위협이자 대화 대상…북핵은 체제 생존 보장 수단\"(종합2보)",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fTzctUVJRWHAwdWsxYmhEZ2dQYlhaUkh4dnBGdnRhZ1lWRk5KUTcyRHdpQzhHaWJUeHFfSHN0RF9KN1RxNEFqU1VaM2E2aUd4a1NzYncyYUZiQ2fSAWBBVV95cUxOUjEtN2x3cDMwRUVpTnRYMlB4RC1BbWhfeU9FR3lEU1E2VEdoaFVTTzEyeXJZYVVnOWl5VGZuNmhlUmZJTVRzNTBqVjhZS3YyRXpULURrb0EtdVZ3Nm9nM3Y?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-09T09:06:41.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "강금실 \"北, 체제 생존 수단으로 핵·미사일 개발…대화·협력 대상\"",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xZnJiNUZNTE12dEV3QXdvZG5nY3hmbFY0aklCdmNfcHBPLVA1dnBGbUdaMk02RW83TDlQa1N4SkJtYi1Zd0FSZGxoOHp0Z0tQZUpFQlgyR3gwU2hhNEVWUNIBeEFVX3lxTE1SZDJBQm9GeGZZV0NEMHJFOXJNNGpkYmNSNlJJOU1IcFhvSktKdWVURmowRXd0YWxsWkxsMlUwS29GWW1uWWp5MEM4MkZMOFlnUWFjUmtiVlZuTXhOdXJQRDVXN1M0LXg2andkSG9nY1g3ZmF2RFdzag?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-12-09T09:00:56.000Z",
+              "kind": "news"
+            }
+          ]
+        },
         {
           "title": "트럼프 \"셧다운 땐 해외 미군 철수\"…한국·일본도 지목",
           "summary": "",
@@ -333,19 +403,15 @@
               "source": "뉴스아이이에스"
             },
             {
-              "title": "트럼프 \"셧다운 땐 한국·일본에도 영향\"(상보) |",
-              "source": "연합인포맥스"
-            },
-            {
-              "title": "트럼프, 셧다운 앞두고 '해외 미군 철수' 경고…우크라 지원도 압박 카드로",
-              "source": "뉴스로드"
+              "title": "트럼프 \"셧다운 땐 한국·일본에도 영향\"(상보)",
+              "source": "KB Think"
             }
           ],
           "span": "12.08~12.09",
           "days": 2,
           "hasPress": false,
-          "sourceCount": 4,
-          "articleCount": 4,
+          "sourceCount": 3,
+          "articleCount": 3,
           "articles": [
             {
               "title": "트럼프 “셧다운 땐 해외 주둔 미군 철수”…우크라 지원 중단도 경고",
@@ -362,72 +428,22 @@
               "kind": "news"
             },
             {
-              "title": "트럼프 \"셧다운 땐 한국·일본에도 영향\"(상보) |",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBEOHg4WWROTVpncHRjUEhmRkg5QUNNU2FJZy1Vd3A0cE5heGJtUnc1UHU3aEFHdXVrYjNzV29kVk1pWXVfX2NtS1dqMG1WT2RjbXRtX0w5TWI3c1VyaC0wTDZNVHFGQ1h2ZTVwQXMxUHlmVzV4?oc=5",
-              "source": "연합인포맥스",
-              "publishedAt": "2026-12-08T02:10:30.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "트럼프, 셧다운 앞두고 '해외 미군 철수' 경고…우크라 지원도 압박 카드로",
-              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE50aUxWUFp3Z0RMN1NkbXA3MkhQNWZsSlgydmFES052WDR3ZWhkU3QxUzV1NWlMRzRDOU9JcHVxMWFXRXluS2FBc0FjRWdsT0cwU3ozZmNmT2FfWDVvYmU0bFR5dVlQOTVEMVpHdEtLNNIBb0FVX3lxTE50aUxWUFp3Z0RMN1NkbXA3MkhQNWZsSlgydmFES052WDR3ZWhkU3QxUzV1NWlMRzRDOU9JcHVxMWFXRXluS2FBc0FjRWdsT0cwU3ozZmNmT2FfWDVvYmU0bFR5dVlQOTVEMVpHdEtLNA?oc=5",
-              "source": "뉴스로드",
-              "publishedAt": "2026-12-08T00:05:13.000Z",
+              "title": "트럼프 \"셧다운 땐 한국·일본에도 영향\"(상보)",
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1VN2xQSi1INi1mTThBbDB6V19INEhDSENZMi01ejJVU2tseW5JaUpBTjFuaWVCSlRRNVB5Mm9RQk5sTXFqVFR2S09ROVVhamxpX0tNT2FvZkQ0cUExU0xWbVZiVmdjZ2FZQ0R4aUlkWWNHdw?oc=5",
+              "source": "KB Think",
+              "publishedAt": "2026-12-08T02:01:12.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "강금실 \"北 위협이자 대화·협력 대상…북핵은 체제 생존 수단\"",
+          "title": "강금실 \"北, 생존 위해 핵·미사일 개발한다\"",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "강금실 “北, 위협이자 대화 대상…북핵은 체제 생존 보장 수단”",
-              "source": "한스경제"
-            },
-            {
-              "title": "강금실 \"北, 체제 생존 수단으로 핵·미사일 개발…대화·협력 대상\"",
-              "source": "뉴시스"
-            }
-          ],
-          "span": "12.09",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
-          "articles": [
-            {
-              "title": "강금실 \"北 위협이자 대화·협력 대상…북핵은 체제 생존 수단\"",
-              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wZmhNNHNZdVpNdFlLTHRTaFVZWnN4RWlkVVdhUEw4X2tpNXJZTDZWbWxxcmR0cG44ejZ1YUFRRUZ0endzWkVoZlRxN2lRSm9PZ2F0Y0k0LTI0TGZz?oc=5",
-              "source": "뉴스핌",
-              "publishedAt": "2026-12-09T11:10:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "강금실 “北, 위협이자 대화 대상…북핵은 체제 생존 보장 수단”",
-              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9waVVUV1JvSGdEcVJLUDFBX1hzX1ZLUElXMHlpdXAwT1oycXp4MmFuYWRHM2t1Nm5jN2o1SkVnWE9MRFJraXNqT2tUV3lvcFVpYjhSdERnX2Fwa0FhWmZxQkFoZ0hrTU5KQUtqMzNfMNIBb0FVX3lxTE9waVVUV1JvSGdEcVJLUDFBX1hzX1ZLUElXMHlpdXAwT1oycXp4MmFuYWRHM2t1Nm5jN2o1SkVnWE9MRFJraXNqT2tUV3lvcFVpYjhSdERnX2Fwa0FhWmZxQkFoZ0hrTU5KQUtqMzNfMA?oc=5",
-              "source": "한스경제",
-              "publishedAt": "2026-12-09T10:11:11.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "강금실 \"北, 체제 생존 수단으로 핵·미사일 개발…대화·협력 대상\"",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xZnJiNUZNTE12dEV3QXdvZG5nY3hmbFY0aklCdmNfcHBPLVA1dnBGbUdaMk02RW83TDlQa1N4SkJtYi1Zd0FSZGxoOHp0Z0tQZUpFQlgyR3gwU2hhNEVWUNIBeEFVX3lxTE1SZDJBQm9GeGZZV0NEMHJFOXJNNGpkYmNSNlJJOU1IcFhvSktKdWVURmowRXd0YWxsWkxsMlUwS29GWW1uWWp5MEM4MkZMOFlnUWFjUmtiVlZuTXhOdXJQRDVXN1M0LXg2andkSG9nY1g3ZmF2RFdzag?oc=5",
-              "source": "뉴시스",
-              "publishedAt": "2026-12-09T09:00:56.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "강금실 국정원장 후보자 “북한, 생존 위해 핵·미사일 개발'",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "강금실 \"北, 생존 위해 핵·미사일 개발한다\"",
-              "source": "조선일보"
+              "title": "강금실 국정원장 후보자 “북한, 생존 위해 핵·미사일 개발'",
+              "source": "위키트리"
             }
           ],
           "span": "12.09",
@@ -437,17 +453,17 @@
           "articleCount": 2,
           "articles": [
             {
+              "title": "강금실 \"北, 생존 위해 핵·미사일 개발한다\"",
+              "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcEh3OUhjWDRXbnpmaE83ZndzaTdUR0g5Mmd5Q0lZREVPV3VWNXZxb0ZROGJmeHM0R0UyeXVsQzVwYVpOZGJwdkQwNW1XSWJyYnJrN3BpSUxNekZ0SkZBeXI5RWtYWml4LVphbFpvaVlVWUlkTVNsS0FCMWJ1b3VWUlFYclRodw?oc=5",
+              "source": "조선일보",
+              "publishedAt": "2026-12-09T10:03:11.000Z",
+              "kind": "news"
+            },
+            {
               "title": "강금실 국정원장 후보자 “북한, 생존 위해 핵·미사일 개발'",
               "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3dzNjZXRCSTI1SFktQUQzSlBLdGJyTXBweEcwblZIb2VGYklrS0RLSkxYcVZnUkNPWFdkMENDX0k4cGVfSGE2UDBEVzA1aE1oUXIxOUln?oc=5",
               "source": "위키트리",
               "publishedAt": "2026-12-09T08:44:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "강금실 \"北, 생존 위해 핵·미사일 개발한다\"",
-              "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcEh3OUhjWDRXbnpmaE83ZndzaTdUR0g5Mmd5Q0lZREVPV3VWNXZxb0ZROGJmeHM0R0UyeXVsQzVwYVpOZGJwdkQwNW1XSWJyYnJrN3BpSUxNekZ0SkZBeXI5RWtYWml4LVphbFpvaVlVWUlkTVNsS0FCMWJ1b3VWUlFYclRodw?oc=5",
-              "source": "조선일보",
-              "publishedAt": "2026-12-09T06:57:00.000Z",
               "kind": "news"
             }
           ]
@@ -470,7 +486,7 @@
           "articles": [
             {
               "title": "수단 다르푸르, 중증 영양실조 아동 입원 1년 새 최대 90% 늘어",
-              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9yQWxPMDA3QUZvNkN4X3djc0hYSXZGNWdFaEZzU3VpMHVZMjIzZDB6LWN5QXVPVlNpcmpwOVhKZDhUam9jX1YwRUJzLWdQTnJHazFBMGxlck9adzRPaTVURzhQMGNTQdIBZkFVX3lxTE9yQWxPMDA3QUZvNkN4X3djc0hYSXZGNWdFaEZzU3VpMHVZMjIzZDB6LWN5QXVPVlNpcmpwOVhKZDhUam9jX1YwRUJzLWdQTnJHazFBMGxlck9adzRPaTVURzhQMGNTQQ?oc=5",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91VDJISGt0WjVrV21pUDhjdTBoRUpndFpiWjREdWh6T2xvUEtmOHhabzlIdUZ1N0JGVS00Q0g1ekE3dDFqel9VclRHMWdBemVjOEs4Z1YzT21ZRktBZmFvNVRLQjR6dWljUDZOYlB4N2VhQTB4QlHSAWZBVV95cUxPckFsTzAwN0FGbzZDeF93Y3NIWEl2RjVnRWhGc1N1aTB1WTIyM2Qwei1jeUF1T1ZTaXJqcDlYSmQ4VGpvY19WMEVCcy1nUE5yR2sxQTBsZXJPWnc0T2k1VEc4UDBjU0E?oc=5",
               "source": "동아일보",
               "publishedAt": "2026-12-09T08:19:38.000Z",
               "kind": "news"
@@ -512,21 +528,21 @@
           ]
         },
         {
-          "title": "북, 평양 일대에서 단거리 탄도미사일 여러 발 발사",
+          "title": "이스라엘 '아이젠코트호' 출범…전쟁출구 찾기 시험대",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
-          "span": "12.09",
+          "span": "12.11",
           "days": 1,
           "hasPress": false,
           "sourceCount": 1,
           "articleCount": 1,
           "articles": [
             {
-              "title": "북, 평양 일대에서 단거리 탄도미사일 여러 발 발사",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1vbEFyNVlWSTI1cWN4a0FzMm9iMXZaaGJFUTA4NlBoT0UxWWZ5aDFfbWRqdl82TUxTN25mNXc3N1VMZlE4enRNM1hQNnltWUZmUFB0QUtrTTV4WnhFQW40N0MzVnpycG1JdmVYb3BB?oc=5",
-              "source": "통일뉴스",
-              "publishedAt": "2026-12-09T10:52:47.000Z",
+              "title": "이스라엘 '아이젠코트호' 출범…전쟁출구 찾기 시험대",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4wa0ItdHcyTmJiZHZkcGZ4ZXcxYW5lVVVxVmpRSTl0alNJNmxFMEM3NnFYaHhlMDU4dkk0RDZmOEJwWGRvTHllS3BBLURaeTBLeXR4OVYyU0w0cGg4Zzh0eHZVYnk0dVNrNmdDV1A0N2VvZVky?oc=5",
+              "source": "연합뉴스 한민족센터",
+              "publishedAt": "2026-12-10T20:38:58.000Z",
               "kind": "news"
             }
           ]
@@ -539,19 +555,7 @@
       "keywords": [
         {
           "word": "트럼프",
-          "count": 6
-        },
-        {
-          "word": "이스라엘",
-          "count": 5
-        },
-        {
-          "word": "선언",
-          "count": 5
-        },
-        {
-          "word": "네타냐후",
-          "count": 4
+          "count": 8
         },
         {
           "word": "파키스탄",
@@ -566,7 +570,19 @@
           "count": 4
         },
         {
+          "word": "이스라엘",
+          "count": 3
+        },
+        {
+          "word": "네타냐후",
+          "count": 3
+        },
+        {
           "word": "에볼라",
+          "count": 3
+        },
+        {
+          "word": "선언",
           "count": 3
         }
       ],
@@ -593,9 +609,9 @@
           "articles": [
             {
               "title": "파키스탄 광산 인질극 24시간 만에 진압...인질 8명·군인 1명 사망",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1qNVhHMnVLUzA5d2JjcUdQWktHZS1pR05ka1RobDRFOTl3SjBBb3VhWlJsOTBhTUxpYnFoc3cyNDdMUndxQkQ1bFBma3kyaURHTFNqSHdiR052SXlWMXc?oc=5",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5WX19RcHllQ0lUeFFlZXNpc2I4VTdxT3VGZ1RaU0U3VmpFanBFNGltaWc2czhXbTdtOTlrVmRPRnBIdnEzNmlNbmdfb0Nmd0NxRFk4SGhCdWd2TXotdHc?oc=5",
               "source": "YTN",
-              "publishedAt": "2026-12-06T13:17:00.000Z",
+              "publishedAt": "2026-12-06T05:33:00.000Z",
               "kind": "news"
             },
             {
@@ -615,13 +631,84 @@
           ]
         },
         {
+          "title": "‘트럼프 조롱’ 노벨 평화상 필라이 “ICC 존속할 것”",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "트럼프가 조롱한 노벨평화상 필라이 \"ICC, 존속할 것으로 확신\"",
+              "source": "연합뉴스"
+            }
+          ],
+          "span": "12.10",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "‘트럼프 조롱’ 노벨 평화상 필라이 “ICC 존속할 것”",
+              "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GRkFvb1JhVktDTjFObXlLLWFzVTlNRTRKZG10SS13MjRDaWlVOWpueG5LQlplMUY1MmtHbTlub3Jqa3JqV01qRFFpSUpEcTJzYzJ5ZlA1U2MzaHpIeWZr?oc=5",
+              "source": "경향신문",
+              "publishedAt": "2026-12-10T11:13:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프가 조롱한 노벨평화상 필라이 \"ICC, 존속할 것으로 확신\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xbWVYRkpnYTE3VnNsSHQ2YVExZ1RaQVk5THNXdjR1alIxWGh0VVkxbzRGNEZQWU5NcmtKanVOd29VM1lvb3c3RktXQ1pYS1JhZmtvU09pV0YzRFXSAWBBVV95cUxQMHowMVRfQVFJSWwwSjRlQTczeTkzNGZ2NWJZMGlHQzBlb2NVWHNsa0ZKd0J6WUVuLTZXVjdXUGFjb2dpTkp0ekRJU3NCSElrRHZUbmRZbXZSM1JsRTNUM3A?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-09T20:33:08.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "노벨평화상 필라이, 트럼프 보란 듯 “ICC, 존속할 것”",
+              "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBabDhyZ3ZNa3pwRHZWdFFCUDIwVVVKYk9rbkZfay14cldyQzQ1a3ZOWEJMUnVZcV95MWZ5N0QwaVF1WXJVTG1KeXpaTWQyejcxVkdjUE1BenZ2eFZiVjRv?oc=5",
+              "source": "경향신문",
+              "publishedAt": "2026-12-09T23:18:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "금리 인상에 급발진한 트럼프 “연준, 경제 죽이려 온갖 수단 동원”[이태규의 워싱턴 플레이북]",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "트럼프, 금리 인상 연준 맹비난…\"美 경제 죽이려 모든 수단 동원\"",
+              "source": "뉴스1"
+            }
+          ],
+          "span": "12.10",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "금리 인상에 급발진한 트럼프 “연준, 경제 죽이려 온갖 수단 동원”[이태규의 워싱턴 플레이북]",
+              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9xS1lNVlJIM3NOdjBodkdHR2hJZERHcXctRmtOZHFvRDY3MEQwN3lYY2NIZDNNX0YtMmc4UkV5Q3U2OVZid2RWUGtST1BSSlVaQ3fSAVNBVV95cUxQTmRSTFg5dHNrQWJGSXlWMy1xTXlzeVhVOXBpR2kzRXRFeXd1UzBzNWQyMFZMOVhHNzZVeHRUSzdYWVFPYlhROWhyRGVVcDhiV3hQQQ?oc=5",
+              "source": "서울경제",
+              "publishedAt": "2026-12-09T21:48:29.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프, 금리 인상 연준 맹비난…\"美 경제 죽이려 모든 수단 동원\"",
+              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE90MTdOc2RlUV9vcVFTYjNHdm1qMEU4U2s0YWlzZ292OHJxbU9oeXZ1ekpIeTNyVUV3YmVEcWZMQUJXMTlycG9lVmpPUHhrd2FsSG5CTDJwTDE?oc=5",
+              "source": "뉴스1",
+              "publishedAt": "2026-12-09T21:34:43.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
           "title": "나이지리아, 에볼라 종식 선언…42일간 추가 확진 없어",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
               "title": "나이지리아, 에볼라 종식 선언…진원지 민주콩고는 계속 확산",
-              "source": "KBS 뉴스"
+              "source": "연합뉴스"
             }
           ],
           "span": "12.08",
@@ -639,96 +726,49 @@
             },
             {
               "title": "나이지리아, 에볼라 종식 선언…진원지 민주콩고는 계속 확산",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zS3lucWVzRTNzYkI4c09DRnhHelo4Y3NwRDdoUnVBTUhDeUdmUzJCRjBfT2Q4S3kzMG1pMXNGd2o4bmtFMjFrdThycHJaekdFYlRYTnhnTU0tcEk?oc=5",
-              "source": "KBS 뉴스",
-              "publishedAt": "2026-12-07T19:27:00.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "이스라엘 아이젠코트, '소수 정부' 선언…네타냐후 실각 가시화(종합)",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "12.07",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "이스라엘 아이젠코트, '소수 정부' 선언…네타냐후 실각 가시화(종합)",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1pemJZdTZuT0xlcDJ6TDJRenljOUJIR0I0cnh1cDNJUW4tSzRRM2lkaTMwMGZROGVVMUFWRXdSVmViczBldTBxdWwycVF3N1ZTS05uVng3dW9Hdjg1ei1QNmdabzJKUEEwUzhwS3hodlVLNWls?oc=5",
-              "source": "연합뉴스 한민족센터",
-              "publishedAt": "2026-12-06T19:42:32.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "이스라엘 아이젠코트, 새 정부 구성 선언…네타냐후 실각 가시화",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9VOWRvNHNReWx4eU1BLTZ6SHI3d2ZEdlE5MXBTVlQ0MzV0dXVvb0ZTVU5EdzN3VjlKTElVMmdWc0ptQTZsc3RfTEhUTXJfdHhoU1plZmE0U3k4YVZDX2QxUzliYS1sd1ZNS2V6WXM3b0ZBemlJ?oc=5",
-              "source": "연합뉴스 한민족센터",
-              "publishedAt": "2026-12-06T19:36:16.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "트럼프가 조롱한 노벨평화상 필라이 \"ICC, 존속할 것으로 확신\"",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "12.10",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 1,
-          "articles": [
-            {
-              "title": "트럼프가 조롱한 노벨평화상 필라이 \"ICC, 존속할 것으로 확신\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xbWVYRkpnYTE3VnNsSHQ2YVExZ1RaQVk5THNXdjR1alIxWGh0VVkxbzRGNEZQWU5NcmtKanVOd29VM1lvb3c3RktXQ1pYS1JhZmtvU09pV0YzRFXSAWBBVV95cUxQMHowMVRfQVFJSWwwSjRlQTczeTkzNGZ2NWJZMGlHQzBlb2NVWHNsa0ZKd0J6WUVuLTZXVjdXUGFjb2dpTkp0ekRJU3NCSElrRHZUbmRZbXZSM1JsRTNUM3A?oc=5",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85UmVTN0tHQUh3ckZydkJRS2pLVGlJcDhScWZkdGZfMEpzZ1psMkdmcllFbGhfMVQwRVRVbUdLdkh2Y3hlYnNfYmU4azhtRXlLaDgxazJQVFZ2UkXSAWBBVV95cUxNN1lmMG1pT1ZNc2JkejFULTB3ZGY1ajhsZHRtcVM4V1hPWWZMaE03ZEZ1ejZOWFBialRzNk9ma0hpQTJjUy1UUlJHY2YycDQtM2pQWFY0OGE1RGgzRWFTT0w?oc=5",
               "source": "연합뉴스",
-              "publishedAt": "2026-12-09T20:33:08.000Z",
+              "publishedAt": "2026-12-07T19:15:37.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "한·아프리카재단, 국내 스타트업 아프리카 진출 지원…수출·현지 매출 약 2억원",
+          "title": "이스라엘 아이젠코트, 정권교체 성공…네타냐후 실각",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
-          "span": "12.10",
+          "span": "12.11",
           "days": 1,
           "hasPress": false,
           "sourceCount": 1,
           "articleCount": 1,
           "articles": [
             {
-              "title": "한·아프리카재단, 국내 스타트업 아프리카 진출 지원…수출·현지 매출 약 2억원",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE03ZHYwSVBFSHhTeUw5Z1kyZHFBYWNCem9FMGEwd05Pc0l6WlEzUHoxQUtwV3ZLU2tQaF9DSWVyZW1jeHU0NkRBUnJZamd4eFNjMGNSNFNMM1NGMlhUbV9PX1QtOTZ6U25XdXYtYldB?oc=5",
-              "source": "뉴스코리아",
-              "publishedAt": "2026-12-09T15:06:10.000Z",
+              "title": "이스라엘 아이젠코트, 정권교체 성공…네타냐후 실각",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9sOXVmbGNRcGhsNkZ3RFVyYmZaekljQl83MVJJVElmWkFvNEZEcm52VWJSQXRTUWtsMkNac1MwbzdNWjN4ZFpUb3JLR19YUVNmcmRTNHA1NUFjSTFKR29JLWxJNjhGb2p0dUpfdHhXeGNtYUFu?oc=5",
+              "source": "연합뉴스 한민족센터",
+              "publishedAt": "2026-12-10T20:25:19.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "분석가들이 도널드 트럼프 대통령의 미국 정부 셧다운 가능성 경고에 대해 논평했습니다.",
+          "title": "남아공 대통령은 사임 요구를 거부하며 연립 정부를 옹호했습니다.",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
-          "span": "12.09",
+          "span": "12.11",
           "days": 1,
           "hasPress": false,
           "sourceCount": 1,
           "articleCount": 1,
           "articles": [
             {
-              "title": "분석가들이 도널드 트럼프 대통령의 미국 정부 셧다운 가능성 경고에 대해 논평했습니다.",
-              "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVGhwM3R2a0NNSUVYTXFkdTVXSDNNMXhsU0ViV1ZsODhuMDZCYzhxc3FmN292aThvWF91XzJqOVJ4dVh3MGdKZVBEdTBncE5MUjJaNWZUeXd0b1hfSEZCaktmZXM2VnJSa21mYUhlMzgyV3JmVThKMUN1ZzJUTGVyZUFTc3BYNTRMVE1DX2FtWHV6c05EVE1penRuWThmUWtNMG1BM3dqbTI0Uzc0bUE?oc=5",
+              "title": "남아공 대통령은 사임 요구를 거부하며 연립 정부를 옹호했습니다.",
+              "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTUJKWG04V0NEbFZteDMwUEo3RDkzUVp3ZDItS3AwMW1haFduMGRMV05iSnRrbDBZQ01GTXVORjlpejhjUWpRMk1PdGQtTFRPWDJ2ZFFvaWp3czZIbk1ZdXFRWFMxWV9lLXRKQktWZ2k0MktCcDhhNmxoNHc0T25taVVOSmdGTmFvMnFhQ2VCUWZ4djFfNUhSZg?oc=5",
               "source": "Vietnam.vn",
-              "publishedAt": "2026-12-09T10:24:51.000Z",
+              "publishedAt": "2026-12-10T18:07:20.000Z",
               "kind": "news"
             }
           ]
