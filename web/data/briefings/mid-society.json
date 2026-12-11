@@ -11,7 +11,7 @@
     "monthsAvailable": 6,
     "monthsTotal": 6
   },
-  "updatedAt": "2026-12-10T21:43:35.508Z",
+  "updatedAt": "2026-12-11T21:30:56.632Z",
   "trends": {
     "months": [
       "2026-07",
@@ -31,7 +31,7 @@
           2.4,
           7.7,
           5.3,
-          4.6
+          3.7
         ]
       },
       {
@@ -42,7 +42,7 @@
           0,
           4.2,
           1.8,
-          3.9
+          5.1
         ]
       },
       {
@@ -64,7 +64,7 @@
           2.4,
           2.4,
           0,
-          2.1
+          1.5
         ]
       },
       {
@@ -75,18 +75,7 @@
           5.3,
           0,
           0,
-          2.5
-        ]
-      },
-      {
-        "word": "지원",
-        "values": [
-          0,
-          2.7,
-          2.9,
-          0,
-          1.8,
-          1.8
+          1.5
         ]
       },
       {
@@ -101,29 +90,36 @@
         ]
       },
       {
-        "word": "지급",
+        "word": "부상",
         "values": [
-          4.9,
+          2.7,
+          0,
+          0,
+          3,
+          3,
+          0
+        ]
+      },
+      {
+        "word": "최태원",
+        "values": [
+          8.2,
           0,
           0,
           0,
           0,
-          3.9
+          0
         ]
       }
     ],
     "rising": [
       {
-        "word": "통상임금",
+        "word": "겨울철",
         "change": null
       },
       {
-        "word": "서울",
-        "change": 236
-      },
-      {
-        "word": "사망",
-        "change": 83
+        "word": "예방",
+        "change": null
       },
       {
         "word": "리트",
@@ -134,8 +130,12 @@
         "change": null
       },
       {
-        "word": "추가",
-        "change": 112
+        "word": "차량",
+        "change": null
+      },
+      {
+        "word": "사망",
+        "change": 66
       }
     ],
     "falling": [
@@ -152,42 +152,19 @@
         "change": -100
       },
       {
-        "word": "의료기기",
+        "word": "지급",
         "change": -100
       }
     ]
   },
   "stats": {
-    "articles": 1122
+    "articles": 1111
   },
   "ai": false,
-  "headline": "최근 6개월 사회: 「서울버스 통상임금 첫 판결…'월 209시간' 인정·1인당 2776만원 추가 지급(종합2보)」",
-  "overview": "2026.07부터 2026.12까지 6개월치 사회 기사 1,122건을 월별로 묶어 이었습니다. 기간 후반으로 갈수록 통상임금, 서울, 사망, 리트 언급은 늘고, 최태원, 노소영, 필수의료 언급은 줄었습니다.",
+  "headline": "최근 6개월 사회: 「법원 \"최태원, 노소영에 재산 분할 9440억 원 지급\"」",
+  "overview": "2026.07부터 2026.12까지 6개월치 사회 기사 1,111건을 월별로 묶어 이었습니다. 기간 후반으로 갈수록 겨울철, 예방, 리트, 만점자 언급은 늘고, 최태원, 노소영, 필수의료 언급은 줄었습니다.",
   "keyPoints": [],
   "issues": [
-    {
-      "title": "서울버스 통상임금 첫 판결…'월 209시간' 인정·1인당 2776만원 추가 지급(종합2보)",
-      "span": "2026.12",
-      "monthCount": 1,
-      "articleCount": 13,
-      "summary": "",
-      "headlines": [
-        {
-          "title": "서울버스 통상임금 첫 판결…'월 209시간' 인정·1인당 2776만원 추가 지급(종합2보)",
-          "source": "2026.12"
-        }
-      ],
-      "articles": [
-        {
-          "title": "서울버스 통상임금 첫 판결, 기사 일부 승소지만…기준은 사측 '209시간'",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1hemdlekxBWG13bnFWdjZFdVNWSkZBai1rZjFWdkpTMzRPRW40aXdoMDdHRk1fTmwweENBZDVuSUE4OENjNU83SXh2cFE1WW9YRW5KZkdYeE9oYnNO?oc=5",
-          "source": "교통일보",
-          "publishedAt": "2026-12-07T04:56:51.000Z",
-          "kind": "news"
-        }
-      ],
-      "whyItMatters": ""
-    },
     {
       "title": "법원 \"최태원, 노소영에 재산 분할 9440억 원 지급\"",
       "span": "2026.07",
@@ -217,40 +194,6 @@
           "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE82dWV5S1Z6OHNjYmRtUzVpaWJXWDNnT2dsNzJldWVHc2xodWZiVzV1QWV5bkV0MW9PcXoxOFlTMTNKRm5SRzRJNmFsQU04eGVlME9GUXhtLXM2amU0Ni1xQkkxcDFIRVk?oc=5",
           "source": "연합뉴스TV",
           "publishedAt": "2026-07-24T07:00:00.000Z",
-          "kind": "news"
-        }
-      ],
-      "whyItMatters": ""
-    },
-    {
-      "title": "국회 정문서 차량 화재…50대 운전자 분신 시도",
-      "span": "2026.12",
-      "monthCount": 1,
-      "articleCount": 7,
-      "summary": "",
-      "headlines": [
-        {
-          "title": "국회 정문서 차량 화재…50대 운전자 분신 시도",
-          "source": "2026.12"
-        },
-        {
-          "title": "국회 정문 앞 차량 화재…분신 추정",
-          "source": "2026.12"
-        }
-      ],
-      "articles": [
-        {
-          "title": "국회 정문서 차량 화재…50대 운전자 분신 시도",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QdmlrRzkxRzhFYVctZHBNdEtoeGkyRHFCdzhnbVZFMExCLUtjUDYwWnZTdWV5dTVHR0RmVkxsOFFwUG5zajJ2LTU2cGVzZ1N2cHQ2dUFhbHd1MXVXd0kza2VzLWIxUWs?oc=5",
-          "source": "연합뉴스TV",
-          "publishedAt": "2026-12-10T05:31:00.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "국회 정문 앞 분신 추정 차량 화재…트렁크엔 태극기",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1nZEF4ek14STE4M3E5ZXR0RkJzR0d0amdPcEJDSzdtOGhZbHRGYUo5VVAyZ0tLT0t4NmdiSzZtMlhWZnJzZ2RLUFpmSGRkX3h4NGdtTFpZV1hxVUtVcGIySmdpazlwdHotVnhtZXBBRS01UQ?oc=5",
-          "source": "한겨레",
-          "publishedAt": "2026-12-10T05:08:00.000Z",
           "kind": "news"
         }
       ],
@@ -326,6 +269,29 @@
       "whyItMatters": ""
     },
     {
+      "title": "공인중개사·주거복지사도 복지 사각지대 발굴 나선다",
+      "span": "2026.12",
+      "monthCount": 1,
+      "articleCount": 3,
+      "summary": "",
+      "headlines": [
+        {
+          "title": "공인중개사·주거복지사도 복지 사각지대 발굴 나선다",
+          "source": "2026.12"
+        }
+      ],
+      "articles": [
+        {
+          "title": "공인중개사·주거복지사도 복지 사각지대 발굴 나선다",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBjemJuTGtOY0didHRtN3piaVdiVl8teFhORkhfS1d5bzZSTzktSG5jdVl1Qm5DZXlGd2RPQjUwVXluR3hKRmx2NnFscjdTREVIQmFfVWRfTXhJcmkt?oc=5",
+          "source": "티제이비",
+          "publishedAt": "2026-12-11T06:33:50.000Z",
+          "kind": "news"
+        }
+      ],
+      "whyItMatters": ""
+    },
+    {
       "title": "12시간 근무 후 숨진 부산항 청원경찰…법원 \"업무 부담이 원인\"",
       "span": "2026.12",
       "monthCount": 1,
@@ -340,9 +306,32 @@
       "articles": [
         {
           "title": "12시간 근무 후 숨진 부산항 청원경찰…법원 \"업무 부담이 사망 원인\"",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBrRTRyd2hNZzAxdFc0NDJ2R1dNZ2MyS25EdkQ4Mmc3bzZYRWk5LUVlNTA0TTh5cXdGYUJKWlh5cFJBbC12SUlzdHBQbGRuVnl6alpDbHd1Q2Ria3UxamZKUlBBQmtEMjlOb2NB?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0yUi14WXg2QVEyWmNuSEx3d01adEd5TGloUUlzUXgtdlFEWXdPNG0xbVRaVVpSOHBXRzYtczk4QjktQlYxbl95SklrRE9hbHlXN2gxNzBKcFhPVEc5S0tJNU9vLURtaDFaMjkweg?oc=5",
           "source": "폴리스TV",
           "publishedAt": "2026-12-10T08:47:33.000Z",
+          "kind": "news"
+        }
+      ],
+      "whyItMatters": ""
+    },
+    {
+      "title": "서울 지하철 5호선 광나루역 화재로 열차 운행 정지",
+      "span": "2026.12",
+      "monthCount": 1,
+      "articleCount": 3,
+      "summary": "",
+      "headlines": [
+        {
+          "title": "서울 지하철 5호선 광나루역 화재로 열차 운행 정지",
+          "source": "2026.12"
+        }
+      ],
+      "articles": [
+        {
+          "title": "서울 지하철 5호선 광나루역 화재로 한때 열차 운행 정지",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hNHo4anFwb1JLcnZRWmJZZXpmSU5QOTFrLWQyNEZybllNdTJDV0dBMmpoREFXYzZweDlhVDU5ZTNrNGRESE8wQldScU90V2hDelh3bFZn?oc=5",
+          "source": "중앙일보",
+          "publishedAt": "2026-12-09T23:46:30.000Z",
           "kind": "news"
         }
       ],
@@ -372,7 +361,7 @@
     },
     {
       "date": "2026.12",
-      "event": "서울버스 통상임금 첫 판결…'월 209시간' 인정·1인당 2776만원 추가 지급(종합2보)"
+      "event": "공인중개사·주거복지사도 복지 사각지대 발굴 나선다"
     }
   ],
   "outlook": ""

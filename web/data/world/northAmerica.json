@@ -2,14 +2,14 @@
   "region": "northAmerica",
   "label": "북미",
   "range": {
-    "from": "2026-12-05",
-    "to": "2026-12-11"
+    "from": "2026-12-06",
+    "to": "2026-12-12"
   },
-  "updatedAt": "2026-12-10T21:43:36.928Z",
+  "updatedAt": "2026-12-11T21:30:58.129Z",
   "ai": false,
-  "overview": "최근 1주 북미 관련 국내 언론 기사 289건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 경제 분야의 「美연준, 기준금리 0.25%p 인상…내년 2차례 추가 인상 시사」(기사 12건)입니다.",
+  "overview": "최근 1주 북미 관련 국내 언론 기사 293건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 정치 분야의 「트럼프, 아이젠코트 이스라엘 총리와 통화…\"백악관으로 초청\"」(기사 10건)입니다.",
   "stats": {
-    "articles": 289
+    "articles": 293
   },
   "themes": {
     "economy": {
@@ -18,170 +18,102 @@
       "keywords": [
         {
           "word": "인상",
-          "count": 45
-        },
-        {
-          "word": "연준",
-          "count": 33
+          "count": 28
         },
         {
           "word": "트럼프",
+          "count": 26
+        },
+        {
+          "word": "연준",
           "count": 25
         },
         {
-          "word": "기준금리",
-          "count": 23
-        },
-        {
-          "word": "추가",
-          "count": 14
-        },
-        {
           "word": "한국",
+          "count": 16
+        },
+        {
+          "word": "기준금리",
           "count": 11
         },
         {
-          "word": "긴축",
-          "count": 8
+          "word": "추가",
+          "count": 11
         },
         {
-          "word": "상승",
+          "word": "급락",
+          "count": 10
+        },
+        {
+          "word": "무역대표",
           "count": 7
         }
       ],
       "items": [
         {
-          "title": "美연준, 기준금리 0.25%p 인상…내년 2차례 추가 인상 시사",
+          "title": "미 무역대표, \"한국이 중국산 부품 세탁‥미국에 해 끼쳐\"",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "미 연준, 기준금리 0.25%P 올려…내년 추가 인상 가능성 시사",
-              "source": "VOA 한국어 홈페이지"
+              "title": "美무역대표 \"한국이 중국 부품 세탁해 판매\"…트럼프 관세 정당성 주장",
+              "source": "한국일보"
             },
             {
-              "title": "미국 연준 기준금리 4.00~4.25%로 0.25%p 올려, 내년 추가 인상 시사",
-              "source": "비즈니스포스트"
+              "title": "미국 무역대표 \"한국 기업이 중국산 부품 ‘세탁’해 수출”",
+              "source": "JTBC"
             },
             {
-              "title": "미국 금리 4.00~4.25%로 인상…한미 금리 차 확대",
-              "source": "뉴시스"
+              "title": "\"한국, 중국산 부품 세탁\"…美무역대표, 韓 자동차 기업 '비판'",
+              "source": "한국경제"
             }
           ],
-          "span": "12.10",
+          "span": "12.11",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 12,
-          "articleCount": 12,
+          "sourceCount": 7,
+          "articleCount": 7,
           "articles": [
             {
-              "title": "미 연준, 기준금리 0.25%P 올려…내년 추가 인상 가능성 시사",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBOTzkwRTB5cVdiaDNOY0ljUmtxaTQ0QVhwNUFrNUdTekc2QkdnTzlLNnpVOUFMdEJ4R2ZidkxpT2xJQmFxU0tncEVuZ3FhUG5JY1pNSTN2OElGQ3A3eGU4UE9SQXVHU2dfZEJNUWJB0gFuQVVfeXFMUE5POTBFMHlxV2JoM05jSWNSa3FpNDRBWHA1QWs1R1N6RzZCR2dPOUs2elU5QUx0QnhHZmJ2TGlPbElCYXFTS2dwRW5ncWFQbkljWk1JM3Y4SUZDcDd4ZThQT1JBdUdTZ19kQk1RYkE?oc=5",
-              "source": "VOA 한국어 홈페이지",
-              "publishedAt": "2026-12-10T13:00:07.000Z",
+              "title": "美무역대표 \"한국이 중국 부품 세탁해 판매\"…트럼프 관세 정당성 주장",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBoYWlNS191cXhlbTVNdy1TY0RmY1FjajR1OU40ZlhfbDhmcFd6QkZ6bDNycEEtNWI3VXBNTTRpWmRQTzRZNGpuMTAzRWhkMC1ya2R0bF9sS0RobWxGYmd3WWo3Qk5mbk9CZXN0cFN3SzdNTm_SAXNBVV95cUxQaGFpTUtfdXF4ZW01TXctU2NEZmNRY2o0dTlONGZYX2w4ZnBXekJGemwzcnBBLTViN1VwTU00aVpkUE80WTRqbjEwM0VoZDAtcmtkdGxfbEtEaG1sRmJnd1lqN0JOZm5PQmVzdHBTd0s3TU5v?oc=5",
+              "source": "한국일보",
+              "publishedAt": "2026-12-11T13:59:00.000Z",
               "kind": "news"
             },
             {
-              "title": "미국 연준 기준금리 4.00~4.25%로 0.25%p 올려, 내년 추가 인상 시사",
-              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE50YkQ0VS14S2hhMlQxR0E2MEtLdXp3UXVlb1BTU055dTNnSjV6dkRKV3IwM2x5MjJoaTQ4blpMaWpTYk5PeG1NUkR1bUNVYTJ4WjNwZHVXZ2tTTzRJaTVUOHlfTFNFUXJ5Q3V0MkFLYTZRVDQ?oc=5",
-              "source": "비즈니스포스트",
-              "publishedAt": "2026-12-10T00:58:46.000Z",
+              "title": "미국 무역대표 \"한국 기업이 중국산 부품 ‘세탁’해 수출”",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE43UC1GRk9RNkU5NDVCMm8tcDJoRER6VDdZN3RGTzN4U3ZfZDlmSWtmeDRHUDJqTk1mdEtYa0ZfSXhRaDZQVjBZeEZ2a2ZLbHZaMWVaUw?oc=5",
+              "source": "JTBC",
+              "publishedAt": "2026-12-11T13:39:00.000Z",
               "kind": "news"
             },
             {
-              "title": "미국 금리 4.00~4.25%로 인상…한미 금리 차 확대",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE92MlZpRjYwOFZONDVDMUFPWHhsY1ZfcHhxY3prakRGc0RnVUVReHZsZXJVZjcwM3NwSzRrMnpnaEZaOVRlR0RpQms1LUhBSEV4cWxCSUp1TXloUTl5VkpKQw?oc=5",
-              "source": "뉴시스",
-              "publishedAt": "2026-12-10T00:51:57.000Z",
+              "title": "\"한국, 중국산 부품 세탁\"…美무역대표, 韓 자동차 기업 '비판'",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xUkxNWEZRUmxOVkx2NENSakU2SmRocVFGeTdDbC1odTJjQnZMQ0I2MkoxOFZLdFhIR2pKUUZpSVhkRWJ5UWV6YWZjNGViNEJlc2t6WWY0cldBZw?oc=5",
+              "source": "한국경제",
+              "publishedAt": "2026-12-11T12:39:17.000Z",
               "kind": "news"
             },
             {
-              "title": "미 연준, 기준금리 0.25%p 인상…고물가 압력 지속",
-              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fZ3J5UjA5TE9MbzZrcElDemc5SlVGV2ROMjN3d2x4Z3Y5cjR5MF9lcFM3aURqTnE2SE1Wa1lJT0QtUkh5QmtXWExiQ1dyelFTZ0ZFSURfZl80YVJvVzhiOWhkVy0?oc=5",
-              "source": "매일일보",
-              "publishedAt": "2026-12-09T23:24:14.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "美 연준, 만장일치로 금리 0.25%p 인상…내년 두 차례 추가 인상 시사",
-              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAwOU0tbWFKWEdBQXNXTnhWMGVTYUdIbG1VVWQ1dUI3enNzUDhHcHV3blhNdFhBRlZDZkhocldQWEUtYk9nS3RXT243UWJRaUhlcWZXQlVXV1Y2Ml92cXhEWFJpeHFqSHdKVkF3?oc=5",
-              "source": "주간조선",
-              "publishedAt": "2026-12-09T22:27:25.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "미 연준, 기준금리 0.25%P 인상…내년 두차례 추가 인상 전망",
-              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAxTWltdmp1Nm5TYmZpOVFhblQwVm54WjlCcjZWN2ZfcTdpSng0LXBvQ09NdHJRSGczZ1NIcVNWX3BQVV90eU03TkU3a05lR1l1bE5IX3AtazFYSUpmRzVIUDJDX2ZVNDA0QkdxZktzMzRkNHMzYXAySw?oc=5",
-              "source": "부산일보",
-              "publishedAt": "2026-12-09T21:49:43.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "트럼프 “연준이 미국 경제 죽이려 해” 금리 인상에 맹폭",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "연준, 금리 0.25%포인트 인상…트럼프 “연준이 미국 경제 죽여” 강력 반발",
-              "source": "세계일보"
-            },
-            {
-              "title": "트럼프, 연준 금리 인상에 격노…\"미국 경제 죽이려 한다\"",
-              "source": "KBC광주방송"
-            },
-            {
-              "title": "트럼프 “연준이 ‘최강’ 미국 경제 죽이려 해” 금리 인상 맹비난",
-              "source": "KBS 뉴스"
-            }
-          ],
-          "span": "12.10",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 6,
-          "articleCount": 6,
-          "articles": [
-            {
-              "title": "트럼프 “연준이 미국 경제 죽이려 해” 금리 인상에 맹폭",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44RnR2ZTBaOTAtSGRVdnpQVkJGYS1iRzB3MzN5RHZaYVVuMUc2NEljYVJlRWFsOW1JWVhWd0VGQlBhODh1dWdhYnZ4ZklHd0tsLWxXcWp4R3l1QQ?oc=5",
+              "title": "그리어 미 무역대표 “한국이 중국산 부품 세탁해 미국에 해 끼쳐···트럼프 ‘과잉생산 관세’ 정당”",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4VDhBaThwVC1tdnVyM2NFRWliS2lQZEJIdFNoTjR0eDdYbUdQeTU0U2h0TTByd25NSVNOelN5alNGODVBOWh1V3l0bzhGdmpnbFRUX05YazA1QQ?oc=5",
               "source": "경향신문",
-              "publishedAt": "2026-12-10T03:42:00.000Z",
+              "publishedAt": "2026-12-11T12:36:00.000Z",
               "kind": "news"
             },
             {
-              "title": "연준, 금리 0.25%포인트 인상…트럼프 “연준이 미국 경제 죽여” 강력 반발",
-              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE45TEFhc3VIVWctNHhmR1V1aFdkV1g0c2Z3MHh3Y2JsYndwaHphVEZSUVpVNzA1SmtQSEJza2t4VDBTYXVBTFFvdlQ1b1dncVlmai1zOGROZkXSAVRBVV95cUxOaHNiR1RvTWZTQUctWWdsWlF0a3RTZGdNMmtLV2JoZlJrd0c0YUtqd29EVHlVUzFwZWlkUTZTTHhIdWkwdEhKanVNVkVkdmdvcDdqbXo?oc=5",
-              "source": "세계일보",
-              "publishedAt": "2026-12-09T23:35:41.000Z",
+              "title": "미국 무역대표 \"한국, 중국산 부품 세탁…미국에 해 끼쳐\"",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8tN2hQVmFnQ2Jxd20wRXVlbFAtaHl5WmY1Z21KNVdSVGp0SmJmN3FjWGNEWUV6WFBPVU1rSE9NdEhZSlFlS3ZVbVZiNlAwN3BIODdRYlJTNE8wTzEwWFp3NVYwQmk3b0E?oc=5",
+              "source": "연합뉴스TV",
+              "publishedAt": "2026-12-11T12:06:00.000Z",
               "kind": "news"
             },
             {
-              "title": "트럼프, 연준 금리 인상에 격노…\"미국 경제 죽이려 한다\"",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9aYlJjdE1UM2V3TGNEZk5zcXZvemdUMURLdnppNVp1Tl80d0NEM0FuNE4yZFVLSm9LbzdHX3lZU21wNnptMUJQLVhxdW1jTHo3M1haV2FjOXhnZEs3WFBzdw?oc=5",
-              "source": "KBC광주방송",
-              "publishedAt": "2026-12-09T23:10:01.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "트럼프 “연준이 ‘최강’ 미국 경제 죽이려 해” 금리 인상 맹비난",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmTUJ5bTdEZDZWTVMtbjVjMll5X3FWZjBBMGtvU3JWZ3VhRnVhVWNhcWZ6ellyMzIwUy03bExWUm5ETVhXWDY4TXFCLWI5MFhuSHBRWl9PYk9OOWc?oc=5",
-              "source": "KBS 뉴스",
-              "publishedAt": "2026-12-09T22:38:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "美 연준, 트럼프 압박에도 만장일치 금리인상⋯트럼프 “미국 경제 죽이나” 비난",
-              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9OZVdnRGxjWF9ibDlzOV9oSlhMazJPVUNCaGVKaktodEJRaDkzS2dWTFpadUJiNGhOajhyWDhwRUd3Z1VnbXZHRWxBNjFGeGdMNEl6akNnNVY?oc=5",
-              "source": "국민일보",
-              "publishedAt": "2026-12-09T22:31:59.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "美연준, 기준금리 0.25%p 인상…트럼프 “미국 경제 죽이려 한다”",
-              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UZDRUWVpGX2o2WERHQS1SRFRNQnN1Vno2Mlc1bms0dTVXT0xlZ1h2Ukp0eDk2WUczeW9XUzJabllaWksybDVFR2lMSktkUWdZVzlCR1NB?oc=5",
-              "source": "중앙일보",
-              "publishedAt": "2026-12-09T21:41:10.000Z",
+              "title": "미 무역대표, \"한국이 중국산 부품 세탁‥미국에 해 끼쳐\"",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1CbWpzd2l4ZWZIQXVkc294YkRXRFFFcC1kSjFXcUNvalRDbVFxUXZPREVNVU1RTmctWC1OMFJuWlpfMTdTcGlqZnloVlVjMUluVXN0ZlJUS1hGS1VSbEo1eWgtdV9GcDh0WjRGLVZKZG5ldXZX0gF0QVVfeXFMTlV5eXZTRDZaRE5mcmpCYV9fQUtTdUFNN3cyZk0wVXYyZUlaT20yR2FvWHFRY2dvUHFXRjUxQ1FmU0o2QktZQkhEOThuTUh4M0JhNXRnUklGek5VYnVlYWk3WGN0SkJyZHlUZmxkT1cxUHFsV2E?oc=5",
+              "source": "MBC 뉴스",
+              "publishedAt": "2026-12-11T12:03:25.000Z",
               "kind": "news"
             }
           ]
@@ -255,17 +187,139 @@
           ]
         },
         {
-          "title": "캐나다, 기준금리 2.5%→2.75%로 올려… 2회 연속 인상",
+          "title": "트럼프 “연준이 미국 경제 죽이려 해” 금리 인상에 맹폭",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "캐나다 중앙은행, 금리 25bp 인상…2회 연속으로 2.75%(상보)",
-              "source": "연합인포맥스"
+              "title": "트럼프, 연준 금리인상 맹비난… “강한 미국 경제 죽이려 해” 워시 의장까지 직격",
+              "source": "이로운넷"
             },
             {
-              "title": "캐나다, 기준금리 연 2.75%로 올려…고물가에 2회 연속 인상",
+              "title": "연준, 금리 0.25%포인트 인상…트럼프 “연준이 미국 경제 죽여” 강력 반발",
+              "source": "세계일보"
+            },
+            {
+              "title": "트럼프, 연준 금리 인상에 격노…\"미국 경제 죽이려 한다\"",
+              "source": "KBC광주방송"
+            }
+          ],
+          "span": "12.10~12.11",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 5,
+          "articleCount": 5,
+          "articles": [
+            {
+              "title": "트럼프, 연준 금리인상 맹비난… “강한 미국 경제 죽이려 해” 워시 의장까지 직격",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE44SjA4UFRqOWdGTEJKS3E2ellzTmVFWDZUOS1kRkJ2NGs1VXE4eEJfeG9iNWd5WEhFZTlaLVRKT1oyVmVwTzl2R1JHQ2k5d3hLMXh3RzRFQlpiLWI1SEdfYzJnekxxUQ?oc=5",
+              "source": "이로운넷",
+              "publishedAt": "2026-12-11T03:07:54.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프 “연준이 미국 경제 죽이려 해” 금리 인상에 맹폭",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44RnR2ZTBaOTAtSGRVdnpQVkJGYS1iRzB3MzN5RHZaYVVuMUc2NEljYVJlRWFsOW1JWVhWd0VGQlBhODh1dWdhYnZ4ZklHd0tsLWxXcWp4R3l1QQ?oc=5",
+              "source": "경향신문",
+              "publishedAt": "2026-12-10T03:42:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "연준, 금리 0.25%포인트 인상…트럼프 “연준이 미국 경제 죽여” 강력 반발",
+              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE45TEFhc3VIVWctNHhmR1V1aFdkV1g0c2Z3MHh3Y2JsYndwaHphVEZSUVpVNzA1SmtQSEJza2t4VDBTYXVBTFFvdlQ1b1dncVlmai1zOGROZkXSAVRBVV95cUxOaHNiR1RvTWZTQUctWWdsWlF0a3RTZGdNMmtLV2JoZlJrd0c0YUtqd29EVHlVUzFwZWlkUTZTTHhIdWkwdEhKanVNVkVkdmdvcDdqbXo?oc=5",
+              "source": "세계일보",
+              "publishedAt": "2026-12-09T23:35:41.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프, 연준 금리 인상에 격노…\"미국 경제 죽이려 한다\"",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9aYlJjdE1UM2V3TGNEZk5zcXZvemdUMURLdnppNVp1Tl80d0NEM0FuNE4yZFVLSm9LbzdHX3lZU21wNnptMUJQLVhxdW1jTHo3M1haV2FjOXhnZEs3WFBzdw?oc=5",
+              "source": "KBC광주방송",
+              "publishedAt": "2026-12-09T23:10:01.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프 “연준이 ‘최강’ 미국 경제 죽이려 해” 금리 인상 맹비난",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmTUJ5bTdEZDZWTVMtbjVjMll5X3FWZjBBMGtvU3JWZ3VhRnVhVWNhcWZ6ellyMzIwUy03bExWUm5ETVhXWDY4TXFCLWI5MFhuSHBRWl9PYk9OOWc?oc=5",
+              "source": "KBS 뉴스",
+              "publishedAt": "2026-12-09T22:38:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "美연준, 기준금리 0.25%p 인상…내년 2차례 추가 인상 시사",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "미국 연준 기준금리 0.25%p 인상, 내년에도 두 차례 더? 금리 인상 배경과 한국 경제 영향 📈",
+              "source": "뉴닉"
+            },
+            {
+              "title": "美 연준, 만장일치로 금리 0.25%p 인상… 내년에도 두 차례 추가 인상 시사",
+              "source": "조선일보"
+            },
+            {
+              "title": "美연준, 기준금리 0.25%p 인상…내년 2차례 추가 인상 시사(종합)",
               "source": "연합뉴스"
+            }
+          ],
+          "span": "12.10",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 5,
+          "articleCount": 5,
+          "articles": [
+            {
+              "title": "미국 연준 기준금리 0.25%p 인상, 내년에도 두 차례 더? 금리 인상 배경과 한국 경제 영향 📈",
+              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE85MXZLUm9CYXNSTVlvcTF3TVFmQkMxSFlNZlR0cE1RZnRTMUcwTDQ2RW5Cbl95T045MjdheEFYSlRrdVFsZmFlSFdBcmhieTlzNFE4?oc=5",
+              "source": "뉴닉",
+              "publishedAt": "2026-12-10T01:20:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "美 연준, 만장일치로 금리 0.25%p 인상… 내년에도 두 차례 추가 인상 시사",
+              "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUDd0OXdTYl9lNFFONXYtOUZFaFRGVlNfaHhjdjJQRDl6SkdqaFluQ0Z6UkpUXzZPVlllUEJxZ29zT1lxdEVDV1BPd1FQaTViWFZFdXNOQ3VoNnBZNHVfckNDYUNadXplTFZ6bHFHeXRpS0dRLWlib0pSU0hkaC16YzNNUFpqMldy?oc=5",
+              "source": "조선일보",
+              "publishedAt": "2026-12-09T20:17:44.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "美연준, 기준금리 0.25%p 인상…내년 2차례 추가 인상 시사",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41WG9DZFpJSkh6cjhhS0EtR3NuM2ZjTXJFWEdSbnZKY1FCUDc3ejhELUxHbTVicnM3a1pfbVJfZ29DcG5hVm9TbFhEYzlyaW9UNlBYQ0tR?oc=5",
+              "source": "중앙일보",
+              "publishedAt": "2026-12-09T19:53:32.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "美연준, 기준금리 0.25%p 인상…내년 2차례 추가 인상 시사(종합)",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFByS0VwZW1pVkpkWGlTTjZUVktLamJsNmRHYW9ESm82Wm9mOGdBQjExajFDRmxzV0oxaG9aTUNERllRNWdTV1JULUYxaGlRZF9venNISTdsN1l5UlnSAWBBVV95cUxNRnVyV3lsczh3OTc4ZHo2TVZkeGQ5WTZXN0RTYmtLajBkQUZYSWtnbjFORHdLSmt4eXB3dEVEWjl2ajZ1MHNKSUttU0NlYWNRZ0J6Nmk0QWFCZjlHelJCYnI?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-09T19:38:03.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "미국 연준, 기준금리 0.25%p 인상‥내년 2차례 추가 인상 시사",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBkWDdwcGpHQ0lMWmhyWnc0S0VPQVctZkJVendrMk02Qkk5RFBUUjJuZXNnZFZrQW5FZzRBbkphbUpHYkZrTnNuSnVrLTFPd3dveXQxMUF6WmVReFdPbnVHa014clJoMkRveWNSS2ltM0prVnpu0gF0QVVfeXFMUHl1TEZVWUxuTWRkMFl3ajVaTWpXUDdrVlVpR0wtaGdtY0hNbC10MUVDakxFUXlZaGYwdFRVV2lUbmhwanBMakRkQURHeExCUlEyWmljUDJndFpUVkhJUElMZnRoSHJVWjlIamhoU3BBRW9ZMUw?oc=5",
+              "source": "MBC 뉴스",
+              "publishedAt": "2026-12-09T19:09:24.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "미국 연준 기준금리 4.00~4.25%로 0.25%p 올려, 내년 추가 인상 시사",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "미 연준, 기준금리 0.25%P 올려…내년 추가 인상 가능성 시사",
+              "source": "VOA 한국어 홈페이지"
+            },
+            {
+              "title": "미국 금리 4.00~4.25%로 인상…한미 금리 차 확대",
+              "source": "뉴시스"
             }
           ],
           "span": "12.10",
@@ -275,102 +329,56 @@
           "articleCount": 3,
           "articles": [
             {
-              "title": "캐나다 중앙은행, 금리 25bp 인상…2회 연속으로 2.75%(상보)",
-              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9TSElyeXI1b2xsLWtyV1BNbTVwbWFJVGhWbmVrN0xOQjc2ZGp0a1prb2RWZHMwSkRkWldiVFFhQlkxUm91QjM4b2pBTTY5amxpdk5xMFJDRXFvZFBmY3BVeUptaHkzYl9LdDNacXRNbUI?oc=5",
-              "source": "연합인포맥스",
-              "publishedAt": "2026-12-09T16:59:45.000Z",
+              "title": "미 연준, 기준금리 0.25%P 올려…내년 추가 인상 가능성 시사",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5PNmdYd1doeEF6WkMwejNEMHU0blZxQXdYaFZxbFZSdkptZEIxRzk0cEVWMThwZTZyWW5YZngwVmVhMzRBWGsxUzNSQkFQQnViT1YyRzF3UmFYRm1hUnlOVGlDUlYwdnRadmNR0gFuQVVfeXFMUE5POTBFMHlxV2JoM05jSWNSa3FpNDRBWHA1QWs1R1N6RzZCR2dPOUs2elU5QUx0QnhHZmJ2TGlPbElCYXFTS2dwRW5ncWFQbkljWk1JM3Y4SUZDcDd4ZThQT1JBdUdTZ19kQk1RYkE?oc=5",
+              "source": "VOA 한국어 홈페이지",
+              "publishedAt": "2026-12-10T13:00:07.000Z",
               "kind": "news"
             },
             {
-              "title": "캐나다, 기준금리 2.5%→2.75%로 올려… 2회 연속 인상",
-              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdVhjeEVoNS1UMy1DeDdodWtXanhpME9ZUlFPZl90bjcwR1RnamF6M1NaZUZ6RlNlMWFvMTJMY0dyOG1aN2hOLUxXcC1ORVp1RnVxdmRSMktZaERmTURkcFRjM1lsOHA1WnluSi1MWnloMFZsc2U3dFFfSnlNSjNZTnE5UVRHczZVUmJsRHd0SzhSYmRXeV9pLXBaNGJ0QdIBsgFBVV95cUxOTG1lb3lid2xDMWdMM3FzcXluYVBWeDVHUnRlUmRkWFV1WlBFNVRvNTNGRllPdUtydzMtcHg3NHJGakNDNHZlWlBzdGFSQVNHenFPcEVGN05NVUp2el9kUk1ZWXNxSEtsVTloWFQ3N3hSVVZBaVdmTFJnSEtmeGlZWU9oS0UtWXBhQmJIRnlja2FnN3o1NGRGdTBzRm9OMzJiWHZHNkQzaVlQQnVDUzNRUHRB?oc=5",
-              "source": "Chosunbiz",
-              "publishedAt": "2026-12-09T16:44:00.000Z",
+              "title": "미국 연준 기준금리 4.00~4.25%로 0.25%p 올려, 내년 추가 인상 시사",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE50YkQ0VS14S2hhMlQxR0E2MEtLdXp3UXVlb1BTU055dTNnSjV6dkRKV3IwM2x5MjJoaTQ4blpMaWpTYk5PeG1NUkR1bUNVYTJ4WjNwZHVXZ2tTTzRJaTVUOHlfTFNFUXJ5Q3V0MkFLYTZRVDQ?oc=5",
+              "source": "비즈니스포스트",
+              "publishedAt": "2026-12-10T00:58:46.000Z",
               "kind": "news"
             },
             {
-              "title": "캐나다, 기준금리 연 2.75%로 올려…고물가에 2회 연속 인상",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93b0EteXdNQ2hRdURnYTQyWFFmRnFHV0dKaldQRTYxZmdjOFVYelkyZkFSS2lKR01FLVhRa09kbDEzbGxPTHBPV1BSc1lkdE41RTBOVFljaHRSNDjSAWBBVV95cUxPcDZYLUJvaV9lMkZvLVRLaVU2SFNtMHBhQWNlN2dLM2h0aUo3SjJPWUlmSlRMSlUyZ0k2MV9vdjFlMkdheS1WeXZYemh3aDh2dmsxN2xTTk1XbWhFazd5NmY?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-09T16:25:41.000Z",
+              "title": "미국 금리 4.00~4.25%로 인상…한미 금리 차 확대",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE92MlZpRjYwOFZONDVDMUFPWHhsY1ZfcHhxY3prakRGc0RnVUVReHZsZXJVZjcwM3NwSzRrMnpnaEZaOVRlR0RpQms1LUhBSEV4cWxCSUp1TXloUTl5VkpKQw?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-12-10T00:51:57.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "미국 기준금리 인상에도 반등...코스피 1.7% 상승",
+          "title": "트럼프, 금리 인상 앞둔 연준 겨냥…\"미국, 세계 최저 금리 돼야\"",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "코스피, 예견된 미국 기준금리 인상에 '선방'‥1.7% 상승 5,300선서 마감",
-              "source": "MBC 뉴스"
+              "title": "트럼프, 금리 결정 앞둔 연준 압박…\"美금리, 세계 최저여야\"",
+              "source": "연합뉴스"
             }
           ],
-          "span": "12.10",
+          "span": "12.09",
           "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 4,
-          "articles": [
-            {
-              "title": "코스피, 예견된 미국 기준금리 인상에 '선방'‥1.7% 상승 5,300선서 마감",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5YTkZVVXNMZzBvTktMTzRhbVhlbTJvWlFoVXZDNXZfclNfMlBiYXJ0dHJSaVhJTmZHTG9GY2tPODJxOFp2c29JMTZMeDh5cjZ1ekI4YXVJLTJKckRfOHBYak5kcVo2MmxBZXBOQzdyeGlNV0lU0gF0QVVfeXFMUHJOclhwTnJtS01RaEREZUlrdE42MTBXQ0E2VmRRLXZ3Y1BBNE1ySlpxdmVGM0ZwZW9EU2dfbTZibmNzc1NPdGVELUswY1dqc3hyZ0xiNTBqZ3l4MkZXT0hnTlVPQWhQVW1GcnprQmR6VVBKelo?oc=5",
-              "source": "MBC 뉴스",
-              "publishedAt": "2026-12-10T06:55:50.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "미국 기준금리 인상에도 반등...코스피 1.7% 상승",
-              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9OdEY4OXV4V3hpQmRLdTZDeFBFa2E4SGtyXzRtNS1POTlHTno0bGhoemstY3l5elpHalVVaUR0Z2ZDT0ZDejNjWHNQcnRVMk1oek9BZGJEYS1NczllYzBzbDY0ZjJsckpncE4weVRUTQ?oc=5",
-              "source": "YTN",
-              "publishedAt": "2026-12-10T06:40:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "속보 미국 기준금리 인상에도 반등...코스피 1.7% 상승",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBYd3Q4REkzbFVJX1p2NEk3WXJTZkF4RTlXWV9uVjVBLWVNa3RjX2xYRHdJV2dqYnFaRUdrSXc3NkQ3TldlRzFpTC00a29ScTUtQ3hCV1JDdE44RmtfWUE?oc=5",
-              "source": "YTN",
-              "publishedAt": "2026-12-10T06:40:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "미 기준금리 인상에도 강세 출발...코스피 3%대 개장",
-              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvQVdpam1xV1VZckdSN211Q1QzaTBodFhPNmtLQ2VvWDZoY0VvdEowdWZEcUZodklWUWdXOGRZemlxS2JkRlFOSXNURmlzd2otdDJEWUJUeHpyTnFrWXg0SDFsbmU0TUE1UmFWRTZ2TlBNWHpqU1E?oc=5",
-              "source": "YTN",
-              "publishedAt": "2026-12-10T00:41:00.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "트럼프, 연준 이사들에 직접 이메일 보내…\"미국 금리 가장 낮아야\"",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "트럼프, 연준 이사들에게 직접 메일···“미국이 세계에서 가장 낮은 금리 적용돼야”",
-              "source": "경향신문"
-            }
-          ],
-          "span": "12.09~12.10",
-          "days": 2,
           "hasPress": false,
           "sourceCount": 2,
           "articleCount": 2,
           "articles": [
             {
-              "title": "트럼프, 연준 이사들에 직접 이메일 보내…\"미국 금리 가장 낮아야\"",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5fNFlTVnhOdGN0RllNTUFKb2dZVndLcE5zS3JDTFdDVjEyVEp2QkZ1aEtrb1poMlFDT09vSWw0YUFJY3JTRm5ITUR5Z2ZJSUNFd1hmRG9pQjktcl9kSGxiMW5UVVJIM1VvNmVHSFdB?oc=5",
-              "source": "알파경제",
-              "publishedAt": "2026-12-09T22:36:16.000Z",
+              "title": "트럼프, 금리 인상 앞둔 연준 겨냥…\"미국, 세계 최저 금리 돼야\"",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1UUXFpaC1DZEVULVZwb01rTnBRbFVmd09fd1JLMEh2bnJUZjFpWWdLUTJmYWVtZHE3MGo1ZVhXV2p3LVdaSjhIZVhtUzJUV2Zxa1hGMU1WQVpBMDNjUnJNNmFUQkdtQUd60gFuQVVfeXFMT1AxejlqNEFzMVB6OV8zVy1hamxQUUNlZ0lnWmI4TVZYZUxIZjZ1aTFhcXdQcnc0U1c0Z0N4OXIxSEN3MHB2eUF5QThuM2QyMGZKQmZIQlo0cjJFcVYxREc0VTVRM2QzM2Z5Z1B2aEE?oc=5",
+              "source": "머니투데이",
+              "publishedAt": "2026-12-09T02:20:25.000Z",
               "kind": "news"
             },
             {
-              "title": "트럼프, 연준 이사들에게 직접 메일···“미국이 세계에서 가장 낮은 금리 적용돼야”",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1OM0RmWGs1bnZTaU1EeFNCb0w4ZFE1SzBBX05wemc0Mnd5Smc2STZ3N3I4UnhmcV9uNXlPbEhpNF9rbW1XYklpMGxKYTJDSk1lLW1TRFFDWTZUQQ?oc=5",
-              "source": "경향신문",
-              "publishedAt": "2026-12-09T12:47:00.000Z",
+              "title": "트럼프, 금리 결정 앞둔 연준 압박…\"美금리, 세계 최저여야\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LUl9oY3BEcTRaYktmQVlXczIxbzZsZDVLTzIwUXhSM2pHTXRON0d1STZQenlpOFFTOG1raFZ3NU9NZU5uNUhyN290NlIwbnFMb1g5eVV1NTMzVzjSAWBBVV95cUxQd1lDNUtEWnZPdkdGd3IxbEt4Tmc5SDNaVkZyWGh6NjE0OW1mX3JzMmo0N3doLUNObFgzclJFb2NaMjJtOUFYb2pWeWNIcHlXYTZjNERoM3FZSE1PQjhrZFE?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-09T01:44:06.000Z",
               "kind": "news"
             }
           ]
@@ -382,6 +390,10 @@
       "summary": "",
       "keywords": [
         {
+          "word": "트럼프",
+          "count": 21
+        },
+        {
           "word": "이란",
           "count": 18
         },
@@ -390,28 +402,24 @@
           "count": 17
         },
         {
-          "word": "트럼프",
-          "count": 15
-        },
-        {
           "word": "비핵화",
           "count": 14
         },
         {
           "word": "목표",
-          "count": 9
+          "count": 12
+        },
+        {
+          "word": "무역",
+          "count": 11
         },
         {
           "word": "중국",
-          "count": 8
+          "count": 10
         },
         {
-          "word": "공동",
-          "count": 8
-        },
-        {
-          "word": "북한",
-          "count": 7
+          "word": "발사",
+          "count": 9
         }
       ],
       "items": [
@@ -462,7 +470,7 @@
             },
             {
               "title": "한미, 핵협의그룹 회의…\"북한 비핵화가 변함없는 공동 목표\"(종합)",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfc1ZydE5sbEpudmpJR2lic0NDQTVQSUVITEJ1dHhHWlc5Nm9nSXB3ZzBFc0YyOWF5THdKWXB0ZF9WUU5iaTd0cW5lQU54c2NnZ0dpc0FYUjd3LTDSAWBBVV95cUxQNmFhZzhleU91Vk5vNzlaR0lSNnAtZUJUZ0RYVzRtdEQ2ellrbUJsbDcxSWlnb3RKcjBmbUM3RVBSWnFDWURfUmozekFDZ2xTeVR3SUNrMGNPclA3YWZPcFY?oc=5",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA2YWFnOGV5T3VWTm83OVpHSVI2cC1lQlRnRFhXNG10RDZ6WWttQmxsNzFJaWdvdEpyMGZtQzdFUFJacUNZRF9SajN6QUNnbFN5VHdJQ2swY09yUDdhZk9wVtIBYEFVX3lxTFA2YWFnOGV5T3VWTm83OVpHSVI2cC1lQlRnRFhXNG10RDZ6WWttQmxsNzFJaWdvdEpyMGZtQzdFUFJacUNZRF9SajN6QUNnbFN5VHdJQ2swY09yUDdhZk9wVg?oc=5",
               "source": "연합뉴스",
               "publishedAt": "2026-12-10T01:01:27.000Z",
               "kind": "news"
@@ -484,163 +492,18 @@
           ]
         },
         {
-          "title": "北, 이틀 연속 탄도미사일 발사…평양서 동해상으로 수 발",
+          "title": "트럼프, 시진핑 회담 앞두고 “미ㆍ중 무역휴전 연장할 것”",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "북한이 이틀 연속으로 탄도미사일을 발사했다.",
-              "source": "Vietnam.vn"
+              "title": "트럼프 시진핑과 회담 앞두고 \"중국과 무역 휴전 연장할 것\" : 양국 간 무역 갈등 불씨 여전",
+              "source": "허프포스트코리아"
             },
             {
-              "title": "북한, 39일만에 동해상으로 탄도미사일 발사",
-              "source": "뉴스앤포스트"
-            }
-          ],
-          "span": "12.09~12.10",
-          "days": 2,
-          "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
-          "articles": [
-            {
-              "title": "북한이 이틀 연속으로 탄도미사일을 발사했다.",
-              "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWEJBZDNydkFVYzRBXzlFeURqNGZaQ2xZY184d2FrV05rZjk2WXpOOGJ4V05nY1p3SThENUM5a2h4OHNzRnJVdnRHNWctZWFOUlkwVWhzYld5NEw2WXNaQWpwQlozUmtYX0taTFI2RTZSZnkzcEJ4eFUtNjhiUFFEdVJrdWEyeDk0N3A0aWJ2SDRXZTM0ZXc?oc=5",
-              "source": "Vietnam.vn",
-              "publishedAt": "2026-12-10T10:17:01.000Z",
-              "kind": "news"
+              "title": "트럼프 \"중국과 무역 휴전 연장\"…내주 시진핑과 회담",
+              "source": "뉴스1"
             },
-            {
-              "title": "北, 이틀 연속 탄도미사일 발사…평양서 동해상으로 수 발",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDeWVYZGdUdGw4Vm54cDFYUGk1cXhQYW5kZmhUWl9sQkE4MFRuY2hOZGdodDR6ZWhGbTVTU2ZXYW5XaDljLUhpYlNqbmkyQ0gycjc3RDZZekxQd9IBWEFVX3lxTE9CeEktMGx0b0dMY3JmRnR2T2xOVHUtVElqYkN2eTNyUGJwZE1lc1l4ZlQtcUprSEpXUG9hV0lIdWplb3F4TW5ELTdfMXN5amlBZmxtMlhjRXc?oc=5",
-              "source": "아주경제",
-              "publishedAt": "2026-12-10T08:23:04.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "북한, 39일만에 동해상으로 탄도미사일 발사",
-              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBxU0VUV1VGekVpYlNsNkxUTXJnQmhzazhRd1V4V1QzUzF0Y3Nra2VuVVNFdUhITThHN1hMWV84UDdQRzJ0SGYyWFhKSmZVam14ME10bVVObm9IVnVKNVpQemJxdHE5VHc2ZWVLZFhQQQ?oc=5",
-              "source": "뉴스앤포스트",
-              "publishedAt": "2026-12-09T08:43:01.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "미국은 국방 예산안에서 이스라엘과의 군사 협력 확대 계획을 삭제했다.",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "미국 국방 법안에서 이스라엘과의 군사·정보 협력 확대 조항 제외",
-              "source": "All Israel News"
-            }
-          ],
-          "span": "12.10",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 3,
-          "articles": [
-            {
-              "title": "미국은 국방 예산안에서 이스라엘과의 군사 협력 확대 계획을 삭제했다.",
-              "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVktSZlYxZjNSeTRFbnNwVTBnWWJzeTBkOUFSREZsUFV2dkxnb0dRb3lJTmtoa2Fqbm5GM1VfUGNDMElvRGdrTTR2S1JXcjR1Zm5fd2FpTmZ0WnpxR0U2N01UNDZGekszNEM0Z0hvNk9qMk1QTFlGMWxUSDIwampfYzRuRjZTbDdrVTRVN085WlBfUDdNNjZ0RERFaFVDYmJaZmRR?oc=5",
-              "source": "Vietnam.vn",
-              "publishedAt": "2026-12-10T12:04:20.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "미국 국방 법안에서 이스라엘과의 군사·정보 협력 확대 조항 제외",
-              "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPc3MyNTRtRkZySE42N0dLaHAwQUFRS1RRMFNNSUNXWXRzWVQydEc5aEVxRlNjdEpHdmItSFBfV3ktTVdHZS1oM2xnaVpyaU1hRVFQRnRaU0tSZHpPcGxZNkxmM2VSVXBMQWtBVEhEQ0YxbVZrbkJlNnNEWkpzQ2ZjS0lJNUVENlVFR0FTYmRfSHJnYlFnQ1VXd0w4WC1CdzRzOE9UdnJycVdIWENKNTBZV1dmU3RXM0ZxbGlaU0ZB?oc=5",
-              "source": "All Israel News",
-              "publishedAt": "2026-12-09T22:27:21.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "미국 의회는 이스라엘과의 군사 협력을 강화하려는 계획을 포기했다.",
-              "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNenFobEZTbF9KdDZKUjMycDdkRnJCS1VUV1VxUXFfTE5zZXVNekxyVUItOEh2ZXVFUHRwd1lqekQtcTZ2dXNpV2lBb0QwczliWkU3RjlFUW13WXYxRGFnWVV4dDJBeTJwU2ZQRkFDZ0toNEdPbEVsdnhmczB6dVBNTjVYVUlsemZpdzU3LTB4MUg1eEtHOVE?oc=5",
-              "source": "Vietnam.vn",
-              "publishedAt": "2026-12-10T07:57:08.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "미국, 내년 우주서 미사일 요격 시험…중국 견제 나서나",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "중국에 질세라…美공군장관 \"내년 우주기반 미사일 요격 시험\"",
-              "source": "연합뉴스"
-            }
-          ],
-          "span": "12.09~12.10",
-          "days": 2,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 3,
-          "articles": [
-            {
-              "title": "미국, 내년 우주서 미사일 요격 시험…중국 견제 나서나",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ZRDZVMGQza0RfUUtLemgxWG9RRkJ3eWNSUF9EREZZV0tQWG9SVFUtU3VhY25ENzR0clJ0R2NtNHlHUXI0SkpsLUJGTQ?oc=5",
-              "source": "재경일보",
-              "publishedAt": "2026-12-09T20:33:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "중국에 질세라…美공군장관 \"내년 우주기반 미사일 요격 시험\"",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE93OE80OU9BRDZXZjhXZWg2ZUp0bmpFQ0RiR3dCNFRMcFVlS3UyRTQ3UjhGR2RoWGhFcERsTGhqcmZCV3BfemFhNlJxczlCV2FkLWZPdFRvdTVyVWRQX01ISNIBYEFVX3lxTE93OE80OU9BRDZXZjhXZWg2ZUp0bmpFQ0RiR3dCNFRMcFVlS3UyRTQ3UjhGR2RoWGhFcERsTGhqcmZCV3BfemFhNlJxczlCV2FkLWZPdFRvdTVyVWRQX01ISA?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-09T19:57:03.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "중국, 위성서 미사일 요격 시험…미국도 추격 나섰다",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1kRHZUeWJ1TjVaM2tBZ2szSnh1SnpDODJEbXhTc3VScDBxdTV3OFNYS2lRM0l0NmZpY001SElTbWVqbEx1RUFOSUh2NA?oc=5",
-              "source": "재경일보",
-              "publishedAt": "2026-12-09T06:58:00.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "트럼프 “미·중 무역휴전 연장할 것”…中 대두 구매 확대 약속",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "트럼프 “미중 무역휴전 연장할 것”",
-              "source": "에너지경제신문"
-            }
-          ],
-          "span": "12.11",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "트럼프 “미·중 무역휴전 연장할 것”…中 대두 구매 확대 약속",
-              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdmFFaV8wYkJmZ3dOc3pvUm54dmNSMTMtQkZVUnR4WUtWNkFHVGtlVFc2TENpa1g1N2J6WFJKNGRoREpQckp5Y1NGZmh5aHEyeWlUaTNvQzVmLU1rTl9xRjd2NVR1Njc0dXdCWTQ3eGNUZzZIZXIwUEZqRkVfdnMtdTNR?oc=5",
-              "source": "글로벌이코노믹",
-              "publishedAt": "2026-12-10T21:00:18.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "트럼프 “미중 무역휴전 연장할 것”",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1seU5HcGkzTjExbG9UMVFsaVJYZk92emt4VW1mUW1qWXNIRXVlSEl5alA5MW11YVNYSEFlUUFZaEVDY2dGZDhOam9EZFhzZTYwTTIyNFl6cW9tRFE?oc=5",
-              "source": "에너지경제신문",
-              "publishedAt": "2026-12-10T15:10:34.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "트럼프 \"중국과 무역 휴전 연장\"…내주 시진핑과 회담",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
             {
               "title": "트럼프, 시진핑 만남 앞두고 \"미중 무역휴전 연장될것\"",
               "source": "뉴시스"
@@ -649,9 +512,23 @@
           "span": "12.11",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
+          "sourceCount": 6,
+          "articleCount": 6,
           "articles": [
+            {
+              "title": "트럼프 시진핑과 회담 앞두고 \"중국과 무역 휴전 연장할 것\" : 양국 간 무역 갈등 불씨 여전",
+              "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5aaGNfdFV6b19EYnVkMVVHNnRGTlFCSXFydnVubE1RaVA5c19hUW5qejFLMXZCSmxGTElwMHhtbHpNaW9KZzBYc3JUNHJNUXFDLVdERTF1VQ?oc=5",
+              "source": "허프포스트코리아",
+              "publishedAt": "2026-12-11T04:13:31.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프, 시진핑 회담 앞두고 “미ㆍ중 무역휴전 연장할 것”",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5BSFdTTVR0WU5teFNBRW1ReVQ3QlhKU1FNMGxZNE5kQlZQb29LV055dkJ4dHBSVTN2OGJzS1Zjc1ZpWXVMU05oREQtY3o4MXJMaEM0Mw?oc=5",
+              "source": "이투데이",
+              "publishedAt": "2026-12-10T23:05:00.000Z",
+              "kind": "news"
+            },
             {
               "title": "트럼프 \"중국과 무역 휴전 연장\"…내주 시진핑과 회담",
               "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9WMXc5Mi1uSUc4YmhSblJQMDVxeEYtZnd6Y0FXZmttQVhRZnlNTXFtYXk5Y2pfUkxuS0NOS0FzT1ZuMGtGT0pQTERSSTZMUlVUWlJFXzZaZDE?oc=5",
@@ -665,6 +542,182 @@
               "source": "뉴시스",
               "publishedAt": "2026-12-10T15:27:18.000Z",
               "kind": "news"
+            },
+            {
+              "title": "트럼프 “미중 무역휴전 연장할 것”",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1seU5HcGkzTjExbG9UMVFsaVJYZk92emt4VW1mUW1qWXNIRXVlSEl5alA5MW11YVNYSEFlUUFZaEVDY2dGZDhOam9EZFhzZTYwTTIyNFl6cW9tRFE?oc=5",
+              "source": "에너지경제신문",
+              "publishedAt": "2026-12-10T15:10:34.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프 “미·중 무역휴전 연장할 것”…中 대두 구매 확대 약속",
+              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdmFFaV8wYkJmZ3dOc3pvUm54dmNSMTMtQkZVUnR4WUtWNkFHVGtlVFc2TENpa1g1N2J6WFJKNGRoREpQckp5Y1NGZmh5aHEyeWlUaTNvQzVmLU1rTl9xRjd2NVR1Njc0dXdCWTQ3eGNUZzZIZXIwUEZqRkVfdnMtdTNR?oc=5",
+              "source": "글로벌이코노믹",
+              "publishedAt": "2026-12-10T15:09:56.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "도널드 트럼프 미국 대통령은 중국과의 무역 휴전을 연장하겠다고 밝혔습니다.",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "도널드 트럼프 미국 대통령, 중국과의 무역 휴전 연장 방침 밝혀",
+              "source": "www.tmgm.com"
+            }
+          ],
+          "span": "12.11",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 6,
+          "articles": [
+            {
+              "title": "도널드 트럼프 미국 대통령은 중국과의 무역 휴전을 연장하겠다고 밝혔습니다.",
+              "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZVNjdjRURE5tRzlnRXQ4MUw3N0J2WFBQQjBWTHp1QTZIcEUtWTR3WExMbFEyMmUzUVVXQ1B6OVI0MkFGMVROaW9fMkhYdW56d2R1TndtQXU1YlhlRWwwVExEbnAySk9qY3M3bHJtZWJSUkJOSXlUeHI3WHNzandXMEtVQUZmVXp0ZUw0Zm44RVEyZmtwOHJLajExd0RTS2oybTlnTkVObw?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-11T06:24:03.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "도널드 트럼프 미국 대통령, 중국과의 무역 휴전 연장 방침 밝혀",
+              "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWUQzeVp2Yi1NVDBoNlZKbzFHV3ZuQkI1aTFlVG1MVVVxWGtYYTdWd1RYUkx0T2RrSFJEVGhEdWk1LVBLS3RXdkVEM2pySWYxc0Jobkp4SlZHdlU5MTZPTFczWU83Q2lrdVR0akRrYTNhMFNGcDR2UGlGeU5OOUlnTk1SelNpdWpia2M0S1JwdXlCS2dlbFJENWprUU9UbDdQdHJBNFo2LXoyVExidGppM2VSRE84TTNqSVpaV2VxdVlaak5kaWJzX3NNUk5UbmZCX1l2aw?oc=5",
+              "source": "www.tmgm.com",
+              "publishedAt": "2026-12-10T23:37:05.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "미국은 중국과의 무역 휴전을 연장할 것이다.",
+              "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUFM5a1Y2ZlZxaUJJMFU0Z1JzQzVGbE1HTWU4b0tXMEpVd19yRVBxY3N2T29pbjZiN3JvS1gxQzZrNllNRF9oeE9NZmdrOHdOZ3BjVzlERUZFU0xLcW9KY1h6emlBUEczTUh2SHp2QnptZktLLUtaOXRvSzNWRS1OWEVjQ2twS0h3cTRJbGNmb2c?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-11T04:45:08.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프 대통령은 중국과의 무역 휴전을 연장하겠다고 밝혔습니다.",
+              "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb3gySkF5UmZESzBJbENacUtILVUxUmJTVTREMTltY1ZrbE5pRTM3NkNMdXFWSUZrTzloUUVwNXZjTlo2ekZFc3UydFNnOUZFczFCR0NMc1RMbm9zV1VoVU80VW9qTnhiMWhMSmtOR296U3lQYWFvYjczcFREaV9ONXYzeVNJS0VuQlhFY05RRnBhMzlBeUd2SWxB?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-11T02:58:17.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "미국 대통령은 중국과의 무역 휴전을 연장하겠다고 발표했습니다.",
+              "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSTQ3YU9uZ1dzNkJabnlBaTBTcGRrTjM5cGw2aTNEdHpSSzV6dTB3RWU4c0VOb0RzTWo1cTRERVEtNkFNanpkZ1ZHNWV4dkFzTXFaTTNpVnByVE91ZGt1QmIzbjdDT29nd1NWendiRmhob0x5bWttbWI5SW5DVm1sMzBudUJPRWtnZU5CSEU5MGFMeF8wZHZaVTlkeXM?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-11T01:35:59.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "미국은 중국과의 무역 휴전 협정을 연장할 것이라고 발표했습니다.",
+              "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaldzNGFOQTl2YnBmTTlnSElJWGplRWFPd0N2VF9Rem1TSlZPc0k0WF92cHdSSGxvbFUxTi1OYjI4V3pOLUpNZEJkeDVzRkJHZ25FSnhIRnRtOHhLS0IwUWlRTTFFR1lTdzgxU0VORlZSRkd3ODNzQXlkbXFWU0hYR2lfZEpmZjViUmR0TEpBbHlDeTBnT194V2JjYWs?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-10T23:21:51.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "北, 이틀 연속 탄도미사일 발사…평양서 동해상으로 수 발",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "北, 이틀 연속 탄도미사일 발사…\"평양서 동해상으로 수 발\"",
+              "source": "m.ajuabc.co.kr"
+            },
+            {
+              "title": "북한, 39일만에 동해상으로 탄도미사일 발사",
+              "source": "뉴스앤포스트"
+            }
+          ],
+          "span": "12.09~12.10",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "北, 이틀 연속 탄도미사일 발사…평양서 동해상으로 수 발",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDeWVYZGdUdGw4Vm54cDFYUGk1cXhQYW5kZmhUWl9sQkE4MFRuY2hOZGdodDR6ZWhGbTVTU2ZXYW5XaDljLUhpYlNqbmkyQ0gycjc3RDZZekxQd9IBWEFVX3lxTE9CeEktMGx0b0dMY3JmRnR2T2xOVHUtVElqYkN2eTNyUGJwZE1lc1l4ZlQtcUprSEpXUG9hV0lIdWplb3F4TW5ELTdfMXN5amlBZmxtMlhjRXc?oc=5",
+              "source": "아주경제",
+              "publishedAt": "2026-12-10T08:23:04.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "北, 이틀 연속 탄도미사일 발사…\"평양서 동해상으로 수 발\"",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1JMDV0MVhOUndLT0V4c254SXF2X3JPLVBuM1k1eHlmbGZRYWJkamp2MTkwOUxjdl9OOG91b253UGdhX0FjYm9QOVJNU2Q4SkFDYmFOQlB4dVdTZkRnal9weUdPVzR0SGRhODhoRFRENA?oc=5",
+              "source": "m.ajuabc.co.kr",
+              "publishedAt": "2026-12-10T08:23:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "북한, 39일만에 동해상으로 탄도미사일 발사",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBxU0VUV1VGekVpYlNsNkxUTXJnQmhzazhRd1V4V1QzUzF0Y3Nra2VuVVNFdUhITThHN1hMWV84UDdQRzJ0SGYyWFhKSmZVam14ME10bVVObm9IVnVKNVpQemJxdHE5VHc2ZWVLZFhQQQ?oc=5",
+              "source": "뉴스앤포스트",
+              "publishedAt": "2026-12-09T08:43:01.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "美 하원, 이란 전쟁 중단 결의안 가결...셧다운 임박",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "美 하원, 연방정부 셧다운 임박 속 이란 전쟁 중단 결의안 전격 통과",
+              "source": "글로벌이코노믹"
+            }
+          ],
+          "span": "12.11",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "美 하원, 이란 전쟁 중단 결의안 가결...셧다운 임박",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1VRmZ2RUJxX2tjY2xxZXBRZXg3bjMtUktIcFM0c0NGS00wWEU5ZjQ4RDhjTDRlQWw2NGRjRXd4Y2Q5WkI1dHJqeS12cERfdDVMeFJielJWLURNWm5QNWpTRjY4RkJTaUhDM0E?oc=5",
+              "source": "OBC 뉴스",
+              "publishedAt": "2026-12-11T08:07:30.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "美 하원, 연방정부 셧다운 임박 속 이란 전쟁 중단 결의안 전격 통과",
+              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZW42NnRWWHRIYUNsTzJaMnd2S1JlbG12cjg0dWczLUY3azF0YTZGczF5M3ZVMlFZSWJiLXNSMmFiRTdRZnRsMFA1MVQ5NXg0RFJTenpERW4ySkdUcnZFRXNOMThBT1NKZUowRmJDMHNPTjFhMFRQNGJOc254dk5IdHhn?oc=5",
+              "source": "글로벌이코노믹",
+              "publishedAt": "2026-12-11T06:06:23.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "미국 의회는 사상 최대 규모인 1조 1500억 달러의 국방 예산안을 제안했습니다.",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "12.09~12.11",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "미국 의회는 사상 최대 규모인 1조 1500억 달러의 국방 예산안을 제안했습니다.",
+              "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRkVpM0VCTUtEU0VkOEZxT0RXTEtndXMwU3JzLXloRjRQUVNHU3c5M3I2NHFOeUlnOVBzT282YkltOFFMU2tvUmFqQVFGd2stWlJnaDllWUFPUV9YN0UyemhkN0ZpZGlud3hjZnZIOFp1UGl1dFNUdWc5emVTRG9TLVdJVVVLeUE1bEhBczhZSQ?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-11T11:47:13.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "미국 의회는 사상 최대 규모인 1조 1500억 달러의 국방 예산안을 발표했습니다.",
+              "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQa1hENmhvVDdJeUZ0SDVGT2VLNUlibVRyRFU5cW1CWVhTTU1BUzdiZFRRYlF3V2F5UHdfSUNqVmtYZ2lXRW91U21KS2hpSEpYV2ljSGp0a0tyWnBocjY0eUliRXFQb2pTSVZtR0tfbHo4WTBHaFh4bkU1NEdSc1hZc1p6NVlPNUtxaUNOLQ?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-09T08:00:00.000Z",
+              "kind": "news"
             }
           ]
         }
@@ -676,81 +729,142 @@
       "keywords": [
         {
           "word": "트럼프",
-          "count": 33
+          "count": 39
         },
         {
-          "word": "순방",
+          "word": "이스라엘",
           "count": 13
         },
         {
+          "word": "순방",
+          "count": 11
+        },
+        {
           "word": "페루",
-          "count": 12
+          "count": 11
         },
         {
-          "word": "한국",
-          "count": 10
-        },
-        {
-          "word": "전작권",
-          "count": 10
-        },
-        {
-          "word": "전환",
+          "word": "아이젠코트",
           "count": 9
+        },
+        {
+          "word": "초청",
+          "count": 7
         },
         {
           "word": "참석",
-          "count": 9
+          "count": 7
         },
         {
-          "word": "견제",
-          "count": 6
+          "word": "미군",
+          "count": 7
         }
       ],
       "items": [
         {
-          "title": "속보 이 대통령, 13~19일 미국 마이애미 G20 참석·페루 순방",
+          "title": "트럼프, 아이젠코트 이스라엘 총리와 통화…\"백악관으로 초청\"",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
+            {
+              "title": "아이젠코트 총리 체제의 새 이스라엘 정부 출범",
+              "source": "VOA 한국어 홈페이지"
+            },
+            {
+              "title": "트럼프, 아이젠코트 새 이스라엘 총리 백악관 초청",
+              "source": "뉴시스"
+            },
+            {
+              "title": "트럼프, 이스라엘 신임 총리와 통화…백악관 초청",
+              "source": "데일리굿뉴스"
+            }
+          ],
+          "span": "12.11~12.12",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 10,
+          "articleCount": 10,
+          "articles": [
+            {
+              "title": "아이젠코트 총리 체제의 새 이스라엘 정부 출범",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE82cjFvNkI3MkJtbWhVTkZkM1FreE9QZkpNUDJKTV9DS2ltX0hUU0V6cXVzQ2owbmNxTXp5TklhZWpQV3R2VlhVaEE0d2VBODkxbTlTLTBMb2JkLWt6bWxFV2RvaE9mSklq0gFoQVVfeXFMTzZyMW82QjcyQm1taFVORmQzUWt4T1BmSk1QMkpNX0NLaW1fSFRTRXpxdXNDajBuY3FNenlOSWFlalBXdHZWWFVoQTR3ZUE4OTFtOVMtMExvYmQta3ptbEVXZG9oT2ZKSWo?oc=5",
+              "source": "VOA 한국어 홈페이지",
+              "publishedAt": "2026-12-11T17:26:27.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프, 아이젠코트 새 이스라엘 총리 백악관 초청",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfYmxLMjBva1JnYlUyRjg2WElvdUVwSFVqeDRBN3NvYkxlT0NZb3FNWGR5ZWVKOG9LTUxEMnhNX25JZVU4c0dSSkFvVFJqdE51Zm0tOV9PVXFISlE3RUt0adIBeEFVX3lxTE41d2xHLWJKUG1mY3Nxd1NsT0k3b29DRFVOYVJaUTRYdzgwQWdlcTJ5M2RXTkhTVnhBSXMxNmdmRUx0WkhtUEhZS1NkRE1vVUxtZzBUUlFCaTRhaUl3QW0taXF4Nk42WHhnQ0FjdmJPR3Q1Y0NJdm1Caw?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-12-11T16:33:27.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프, 이스라엘 신임 총리와 통화…백악관 초청",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9iRXM3dFdCOU1waXkzNkNfbDdORzZ0QURFZmxRaXJoRDFKaUcyb0lkTF9LNXNoMXZxbl9nOU42dkVkQ2F1WTEtYVBaMGJLT1dfMzVoeWdXVlhJWFVLam50bDFZRjdLek5DUjYwZNIBcEFVX3lxTE91b25LOVhOZ1A3V2pQMkpXdjJLOEZIaWV0Mm5CTnd4RmtDU0lCRW1fbXF0RkNOcmJsRGhfUTJWcVRBQzBwUER2S29jYzByZUpxWnpzVm1ER1B1emtrUWtzZjhHYi1iekZYRHNqX0lYYzU?oc=5",
+              "source": "데일리굿뉴스",
+              "publishedAt": "2026-12-11T08:40:59.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프, 아이젠코트 이스라엘 총리와 통화…\"백악관으로 초청\"",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA4MkZtdEhBTjFhRURMRnh1SDVsSmdCWTlNbmt6QWN4MndHTDREak5hYm93Uy1waTVTLVExbV9fdWpDWTJZdF8xdnE2a3hhZjBIeHVJV2hyRjhXVXh4ZEVDZWlsRG5mcWs?oc=5",
+              "source": "연합뉴스TV",
+              "publishedAt": "2026-12-11T05:34:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프, 이스라엘 새 총리에 축하전화…“백악관 초청”",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9vdDhrci1MR2s2MVVyRHRiV203YUNaUVlpd29oRmpoS0g5VEdIY21DYXhpaWxtdVhvSnFrRjF6Zl9LLUdQUnFLNTlpVzBoNUVjU2hvS2dKbGhDNFZxZnNJbkRjTlhNQ0hDSThyN3JReU5iVnfSAWZBVV95cUxQUER1Tm1HNDQ0cDRCQ0U5N0Z5blZiT05UTkJlSjh2TFNYX25iTmpXQUgxV0dib0lUNUNZRjJsZy1FUUJLTUFIWWdpRXFGQ0dnZEwtT2VkVy1BYzFudXk0d0RYQTBUWFE?oc=5",
+              "source": "동아일보",
+              "publishedAt": "2026-12-11T05:24:07.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프, 이스라엘 아이젠코트에 축하 전화…“백악관 초청”",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1JUkdaU05VUno2ams2cW5XTldNWGFPRG13LWdpQmp0TzVfRkNySWtjeEpSRVp5eDJqRDFXWlFubFhmN0o0LW83QV9TSEFRWHpSd0dMcE1MUEx5Q0E?oc=5",
+              "source": "KBS 뉴스",
+              "publishedAt": "2026-12-11T02:36:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "이 대통령, 13-19일 미국·페루 순방…G20 참석·한미회담 추진",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "李대통령, 13~19일 G20 계기 미국·페루 등 방문…트럼프 회담도 '추진'",
+              "source": "머니투데이"
+            },
             {
               "title": "이 대통령, 13~19일 미국·페루 순방…트럼프와 골프 회동은 미정",
               "source": "경향신문"
             },
             {
-              "title": "이재명 대통령, 13~19일 미국·페루 순방…G20 참석, 공급망·방산 협력",
-              "source": "www.hidomin.com"
-            },
-            {
-              "title": "李대통령, 13~19일 G20 계기 미국·페루 등 방문…트럼프 회담도 '추진'",
-              "source": "머니투데이"
+              "title": "李대통령, 13~19일 미국·페루 순방…G20 참석·페루와 방산·광물 협력 논의",
+              "source": "경기일보"
             }
           ],
-          "span": "12.10",
-          "days": 1,
+          "span": "12.10~12.11",
+          "days": 2,
           "hasPress": false,
-          "sourceCount": 6,
-          "articleCount": 8,
+          "sourceCount": 5,
+          "articleCount": 6,
           "articles": [
+            {
+              "title": "李대통령, 13~19일 G20 계기 미국·페루 등 방문…트럼프 회담도 '추진'",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLZXRObXh5RlkwZmQ1djNaTzg4NGhmWWFpd2lHcXJyOV9ZME11eHRHLWtxazk0c3VmanljajRLZlctOG9iOXdnRGFvaVBISndYVEcxaEdLZUJiTlJhRXMyYWRiLTRiYTRXNGdsUtIBckFVX3lxTFAxVlZfR1hRdlg1T2lJczZKNnA3cWFUWjVBWVFaWjlZNVgyeTF2VXNKTF84VWRGdV9BNUxqQmpvR1JLcXB4NGFneTA4N3JMTlJYUWg5U1B3RG1FMHJSc1JMX1pjQmduQWt0UWdKMklIQ1hXQQ?oc=5",
+              "source": "머니투데이",
+              "publishedAt": "2026-12-11T13:33:11.000Z",
+              "kind": "news"
+            },
             {
               "title": "이 대통령, 13~19일 미국·페루 순방…트럼프와 골프 회동은 미정",
               "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HYUg4UmtUUmpWdEdKRFRJbkU2SnJQazNZRFFxbFBnV001bExTa0I3anJta3NFMVMwekxHYWp5dGVNR05ZTmlvNGxxT3VmYWRZajFhMEx2NWpsSlBUNm5B?oc=5",
               "source": "경향신문",
               "publishedAt": "2026-12-10T08:11:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "이재명 대통령, 13~19일 미국·페루 순방…G20 참석, 공급망·방산 협력",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9vN01CdzAxQTc2SHhyNHIwc05ZQ2pMTlJObG5HWnU3elNYdWlIZU4yd21aeFJRTjZicFp3YVM4MnctckR4cjRrYi1sWHFCWmhjR2dORDJGeWlYRVliZEdBdkg2RDlvM0FYbHc?oc=5",
-              "source": "www.hidomin.com",
-              "publishedAt": "2026-12-10T07:22:16.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "李대통령, 13~19일 G20 계기 미국·페루 등 방문…트럼프 회담도 '추진'",
-              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLZXRObXh5RlkwZmQ1djNaTzg4NGhmWWFpd2lHcXJyOV9ZME11eHRHLWtxazk0c3VmanljajRLZlctOG9iOXdnRGFvaVBISndYVEcxaEdLZUJiTlJhRXMyYWRiLTRiYTRXNGdsUtIBckFVX3lxTFAxVlZfR1hRdlg1T2lJczZKNnA3cWFUWjVBWVFaWjlZNVgyeTF2VXNKTF84VWRGdV9BNUxqQmpvR1JLcXB4NGFneTA4N3JMTlJYUWg5U1B3RG1FMHJSc1JMX1pjQmduQWt0UWdKMklIQ1hXQQ?oc=5",
-              "source": "머니투데이",
-              "publishedAt": "2026-12-10T07:07:56.000Z",
               "kind": "news"
             },
             {
@@ -762,7 +876,7 @@
             },
             {
               "title": "이 대통령, 13일부터 미국·페루 순방...G20 정상회의 참석",
-              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8zQUxyQ3JCWjIwdEc1SF9PSHVkVFVDZ1U2Xzk0LUVrSms2cEtKbjRqMG9sMUw4VERhZl9WN1lEWTM4WFhkNmVYMkE4eHpVWnVJSzlKVVMyMVFaa0Z6clJMU2M1UmFBLXlPb1c1SUhrRQ?oc=5",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBka01QNVFzWmI1ajhCeUVqc0ZDMjdqNXB3RGh3QVMyRkQtNkhRUmd6UEVjNjd2cnI0Z3pBUkUwb0VDb3dvTDloRW9oQlV3RUQxMEZLRl9MZVZLbVplUnc?oc=5",
               "source": "YTN",
               "publishedAt": "2026-12-10T06:58:00.000Z",
               "kind": "news"
@@ -773,11 +887,18 @@
               "source": "대전일보",
               "publishedAt": "2026-12-10T06:51:00.000Z",
               "kind": "news"
+            },
+            {
+              "title": "이 대통령, 13~19일 미주 순방…미 G20 정상회의 참석, 페루·캐나다 방문",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6YmhuSU5qQVNDZkFwdlp1Nlg1MTBpN0dKYzJkVU8xUUY4SzNUcWlwQVo1c014eUR3TjhVS0ZaaEpzTWRySnVOUDFseEh3cVZCRWllMlpJel9QZw?oc=5",
+              "source": "경향신문",
+              "publishedAt": "2026-12-10T06:33:00.000Z",
+              "kind": "news"
             }
           ]
         },
         {
-          "title": "이 대통령, G20 참석 13∼19일 미국 등 순방",
+          "title": "이 대통령, G20 참석 13∼19일 미국 등 순방‥\"트럼프 만찬 참석\"",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
@@ -788,17 +909,13 @@
             {
               "title": "李대통령, 美 G20참석차 13∼19일 순방길…트럼프 주최 만찬참석(종합)",
               "source": "연합뉴스"
-            },
-            {
-              "title": "​이 대통령, 13~19일 순방…미국 G20 정상회의 참석·페루 공식 방문",
-              "source": "KBS 뉴스"
             }
           ],
           "span": "12.10",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 4,
-          "articleCount": 5,
+          "sourceCount": 3,
+          "articleCount": 4,
           "articles": [
             {
               "title": "이 대통령, G20 참석차 13~19일 순방...페루 공식 방문도",
@@ -822,13 +939,6 @@
               "kind": "news"
             },
             {
-              "title": "​이 대통령, 13~19일 순방…미국 G20 정상회의 참석·페루 공식 방문",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1UlpVUU4zZF9KRjc4RURCMXczaHhQZzVtT2pabGNTZlVHZ3dxMTJlWjljY1NZRGVxdHp0WVQyZjlITDNSYVNyUEdvSU9KTUs0WlV1enBlWnR0ZlU?oc=5",
-              "source": "KBS 뉴스",
-              "publishedAt": "2026-12-10T06:26:00.000Z",
-              "kind": "news"
-            },
-            {
               "title": "이 대통령, G20 참석 13∼19일 미국 등 순방‥\"트럼프 만찬 참석\"",
               "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBJbVBHWlJXeTdFRHlBYXFXQi1UR1pyMXRtdF9DTE5LNzBZNXFENHJGTkhBa1dvY25FVW9tZFRZQTYtMnZHME03Wk5WQmtzV2JtcGFtUWtOT3ozZzVjYlFfTTdORWZOOTUzd2hGWnBXSTN4SDJ3V0lDbdIBeEFVX3lxTE5hTmhPYWZyekN4NnlIZWlKNmh4a2M1RzRtNjRxVHNZVDQ1Y2R1N2s2TDNGNVVhbVc0d2ZZTlZ3dmZ1bkplSy1TT21Md0lsNXhXV0M0eEQwZTIyWDFMcTZxLXNqYXhCaFpfNC1lclJEcE4yYXdlRkRZbw?oc=5",
               "source": "MBC 뉴스",
@@ -838,68 +948,10 @@
           ]
         },
         {
-          "title": "미 의회, 전작권 전환 견제...주한미군 감축도 제한",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "미국 의회, 한국 전작권 전환 견제…주한미군 감축도 제한",
-              "source": "연합뉴스TV"
-            },
-            {
-              "title": "미 의회 국방수권법 합의안 공개…'주한미군 감축''전작권 전환' 문턱 높여",
-              "source": "VOA 한국어 홈페이지"
-            },
-            {
-              "title": "미 의회, 주한미군 감축·전작권 전환 감독권 강화한다",
-              "source": "연합뉴스"
-            }
-          ],
-          "span": "12.09~12.10",
-          "days": 2,
-          "hasPress": false,
-          "sourceCount": 4,
-          "articleCount": 4,
-          "articles": [
-            {
-              "title": "미국 의회, 한국 전작권 전환 견제…주한미군 감축도 제한",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ZTFZ1ZTAwelpJZGtHV202WDJoQk9IcDdqTHZieDlCMDV3bnFra2JsLUVxUmV1Z2JNSWVMdWt1UF9UU21yNjZUSmQxeGlpWkZFNlFVZUFkZExZVnRGSGsxRXNOajM0Mm8?oc=5",
-              "source": "연합뉴스TV",
-              "publishedAt": "2026-12-09T20:11:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "미 의회, 전작권 전환 견제...주한미군 감축도 제한",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE55UmhGTkM0R25maFU3TTZnaTIyNmlKR3lxS0FMTGVQdVpkQ0tXa1duRUhHYS1PMjFRYjVDWF9zTjMwM3RSTXRPNjl2X1BjNWRYZ2R0ZTR5X2Q3aUF0RHc?oc=5",
-              "source": "YTN",
-              "publishedAt": "2026-12-09T17:18:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "미 의회 국방수권법 합의안 공개…'주한미군 감축''전작권 전환' 문턱 높여",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ZckF0THJKT2VEZjk4bGNtMEZNaUt6SDhwVGNSeXZXVldQNUIxXzh5UmpjbnQ3Y045MFpnSUJ4b245ODFXZFRlZmdYRlhoRXVkV2MyMjduaXdrdUxyZWFPNy1IelFVZm5aeF9VemlnbWdMemlo0gF3QVVfeXFMTkV1cWwtaGJjSHR6SDhLZkYxVVNyLVhsdlV5ZEZXbVpkZlJubkkwZG12NVpyandpZHp1M2NUZ0Jmc1pjNjE3ZG1KSkRxWlVvNldvXzVRX2VNVnl4TUhVMWZBWl83SURjRXZnUFNEaTNaUXgwUXc2MGc?oc=5",
-              "source": "VOA 한국어 홈페이지",
-              "publishedAt": "2026-12-09T15:32:44.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "미 의회, 주한미군 감축·전작권 전환 감독권 강화한다",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44Y095b3VhUTg0YlRzNmRBRWxTYkpqcmwtaVp3ZGpTUmR4NzVJSXN5c0RqdVhrN3hZM2lYa3FjSTZURmM4eFJCUmVtVFJVSmttQzhvamF0VWM5UVnSAWBBVV95cUxOQkZjLVFOVzItOUc4dHhFNk5zOEdGQU9kaTB6X1RPS3RIanJQenlNbjR1dDZwWG12ZjRKNDRlQ09mbW5UYjI3N1RnZWg2R29DVFBabWdCVmVkb2ctc291V2o?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-09T08:03:09.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
           "title": "트럼프 \"각국 관세에 미국 타격‥미국에 공장 안 지으면 300% 관세\"",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
-            {
-              "title": "\"미국 공장 안 지으면 300% 관세\"…한국도 거론한 트럼프",
-              "source": "한국경제"
-            },
             {
               "title": "트럼프 “미국에 공장 안 지으면 최대 300% 관세”…한국도 콕 집어 거론",
               "source": "경향신문"
@@ -912,21 +964,14 @@
           "span": "12.05",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 4,
-          "articleCount": 4,
+          "sourceCount": 3,
+          "articleCount": 3,
           "articles": [
             {
               "title": "트럼프 \"각국 관세에 미국 타격‥미국에 공장 안 지으면 300% 관세\"",
               "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5zVXVvSFVYZk1wenUwVHNvRXpJd0lCb0h1YUNaUVBVRnZTMmw5Ukl1TVU5bnk5VGtfNFBuQnRWZ1pnT3Z5ellCUWNOS3E0bzVKYlQ1cWpGVmtXeks2ZVp3aGdIQ1QzNV9BNlBkSjlKSDBGS0N00gF0QVVfeXFMT0hLUnZVYnBzNXhub2M4VTJaVU1YY0hRQ1pWYVFtU1BRMUVwQ3oyRTZQdGdMTHAwbVFnMGJYeUFWQVRjX01tX085RWJIempUaUtMWWRsUy1MdElSZm82NmtxZTBQUUFPSVh5NUxINEMtUzNlYTQ?oc=5",
               "source": "MBC 뉴스",
               "publishedAt": "2026-12-05T04:42:03.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "\"미국 공장 안 지으면 300% 관세\"…한국도 거론한 트럼프",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFcmtHdkRWQ1pack5JWUxZaTNzQnFkZWphVGJ4UkEwQmc1ZWY0TGVyZVZwejQxRmhBVmZ4UWprZ2FYTS1rWklKSU9mNDZBbGdpWEs3QnNiOXAzQQ?oc=5",
-              "source": "한국경제",
-              "publishedAt": "2026-12-05T04:18:49.000Z",
               "kind": "news"
             },
             {
@@ -946,56 +991,45 @@
           ]
         },
         {
-          "title": "美의회, 전작권전환 견제…한미 합의해도 '예산동결' 깐깐한 통제(종합)",
+          "title": "\"라울 카스트로, 튀르키예로 망명해라‥미 정부 쿠바에 통보\"",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "미 의회 '전작권 전환' 견제...한미 합의해도 '브레이크'",
-              "source": "YTN"
-            },
-            {
-              "title": "미국 의회, 전작권 전환 견제‥한미 합의해도 '예산동결' 깐깐한 통제",
-              "source": "MBC 뉴스"
+              "title": "\"라울 카스트로, 튀르키예로 망명해라…美정부 쿠바에 통보\"",
+              "source": "연합뉴스"
             }
           ],
-          "span": "12.10",
+          "span": "12.12",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
+          "sourceCount": 2,
+          "articleCount": 2,
           "articles": [
             {
-              "title": "미 의회 '전작권 전환' 견제...한미 합의해도 '브레이크'",
-              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBtQ094Q2hYNl9uaDF1WnJUS1hyQVpxY1ZxN1hoS3ZMd3hkYldvQU1MNV9BYTR1enZHbFpOVnhJYXhYQXoyTWsyV0V4MHZVTEowTVdLTGM2cVpNZ1dVRkpib252MGZDZEpLbjZraDMwSy16NU81WkE?oc=5",
-              "source": "YTN",
-              "publishedAt": "2026-12-10T12:19:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "미국 의회, 전작권 전환 견제‥한미 합의해도 '예산동결' 깐깐한 통제",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15U0NRZWZIVjNDR29JcHVIMFZrVndJX3RPTHlHOFloT2t4eGg1REFUWjhEMjlUeTFsTVAweWREenhCSldTZENvREI5eHB5LTNhdmJTVUZTXzQwRWpRRG1oMm9jT2lmbjBpSTJfOHl4SGtoWXFT0gF0QVVfeXFMTVF2Z3h4VFd3eUFXX3ZhclF4VFJvb3J5OEJQRkZfY1FENXVEZDh4akZvNVhoVTdNVmRpNThOemRxRlZGcl93ZXVSWmZkd2M5M0xEcXN6WG1rbW9fMF84MGZiY2tORlVjYkFsc3NfXzhzc3U5cE4?oc=5",
+              "title": "\"라울 카스트로, 튀르키예로 망명해라‥미 정부 쿠바에 통보\"",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wTTA2QkVfNW5Dc1BYb0tqRGtXM0VLUU9pZjloRVh4YXBZVUUyN1h3clpzQXktMXo3dUVqUUpBbW0yVGNKcHhsSER1aF9qZVB4SHhFOFV0S181Y1JCdzUwelNVQUFDdnpDV2R4eEt5eGJ4bGw5OHfSAXZBVV95cUxPUTFTbEE1R0R4UEp1eUZJN2tSM2NBUXRCZ0ZSV3VDSnFlU3hma2laTmVGT0RYbVVCMnVJc1dnTklZbEhSR1pYaHp2UW9xNHpYdFR0MHlZV29QYlk2cl96RzZMUEpVTDBwR3AwSmdpazBHamZuNTdR?oc=5",
               "source": "MBC 뉴스",
-              "publishedAt": "2026-12-09T21:49:00.000Z",
+              "publishedAt": "2026-12-11T20:45:52.000Z",
               "kind": "news"
             },
             {
-              "title": "美의회, 전작권전환 견제…한미 합의해도 '예산동결' 깐깐한 통제(종합)",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MdU5EeHNQVTJ6eG5yUWRuX3ZHbHU2RkF0cm00SFBsY0xCWGNwNUNaU3Q2YlhaSktnLWZsXzJkd3d0bDUwUmtsRWFvaDk2R1FNams1dDhScXNMdXPSAWBBVV95cUxOQzE2a2Zrb19CLUpUcDFxMml5QjY2Vk51WWN6ZEI5ay1TcFR6Mkl2NFVzbDBYMVNqUlRYaDF2RDNsa2VTWnBscTdzLU5NeHFiREVlc1E5TFJhdEs3bmdTMWk?oc=5",
+              "title": "\"라울 카스트로, 튀르키예로 망명해라…美정부 쿠바에 통보\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHRGhrb0pscnlOZEhHNG9jRU5la1NWRlFfNHR1bGJac1oxRkNfQTlIWHR5TllYRHhIYUtUQkRvVGlCOVhzaTBDdVViRkZybUx5ZDNMZDVtZTY3eE3SAWBBVV95cUxNRWhWeUFSaFRBX2pMUlZqd21Zd3JBRThJSGdVb3RVbUt2SDM4OUprNHl5b05ocnVOQnJzaV9ZQjlrWlN3UHRxWHlVWEZGUW5nSy1kUFV0TmZlN1dKRXJtbVc?oc=5",
               "source": "연합뉴스",
-              "publishedAt": "2026-12-09T16:15:33.000Z",
+              "publishedAt": "2026-12-11T20:04:09.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "트럼프, 해외주둔 미군 철수 가능성에 \"미국 더 안전하게 할 수도\"",
+          "title": "트럼프 “해외 주둔 미군 철수, 미국 더 안전하게 할 수도”",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "트럼프, 셧다운시 해외미군 철수 가능성에 \"美 더 안전해질수도\"",
-              "source": "연합뉴스"
+              "title": "트럼프, 해외주둔 미군 철수 가능성에 \"미국 더 안전하게 할 수도\"",
+              "source": "YTN"
             }
           ],
           "span": "12.11",
@@ -1005,17 +1039,17 @@
           "articleCount": 2,
           "articles": [
             {
+              "title": "트럼프 “해외 주둔 미군 철수, 미국 더 안전하게 할 수도”",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE11VF9sQnJ0eEJnemtIVGVhamltQ1poRm1leFlNMmhDekVOY0l5dVRVekpIWkhuS2RuU25UdXZaaWZOSGdTcXVWVGJkNXFiVXhRVTd6TkJZVjc5Y0RqQjIzVE1XZ2QtMjlDSDB3?oc=5",
+              "source": "SPN 서울평양뉴스",
+              "publishedAt": "2026-12-10T22:42:13.000Z",
+              "kind": "news"
+            },
+            {
               "title": "트럼프, 해외주둔 미군 철수 가능성에 \"미국 더 안전하게 할 수도\"",
               "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JMmY2bjBvdXNOOEJacDA2TkctZVpVQ2V5VS1nazBETFVrX0EydFNPSnNuZWNIdms2TUdqQjJHTlB4N2RiWVRCLTIxSkI2VVh6Q3k3cWtFb0lSSF9mZFE?oc=5",
               "source": "YTN",
               "publishedAt": "2026-12-10T15:27:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "트럼프, 셧다운시 해외미군 철수 가능성에 \"美 더 안전해질수도\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFByMGtqbUQzY0hObGNobVNWNG9jNE12NkNwMG5CdDQzSmRXbHNjVzg1QmxHYkZueUczejhRUFM4bkdWdnhWRmIwYzNrVHRBTDZqMXkwT3M5c25qLWvSAWBBVV95cUxQYk5hcWM1N2R2Z0NtekVOaGhNZFJPYTJBbmhBcHNfMVpzZGEyQ1hFQTB4ajEtNVhBYjZCR3Z0bU5XbjJvdFFsYUhDazJlZTh5NG80cHBrSVBkdEczTjNMM2E?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-10T15:19:39.000Z",
               "kind": "news"
             }
           ]

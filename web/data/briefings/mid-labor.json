@@ -11,7 +11,7 @@
     "monthsAvailable": 6,
     "monthsTotal": 6
   },
-  "updatedAt": "2026-12-10T21:43:35.498Z",
+  "updatedAt": "2026-12-11T21:30:56.625Z",
   "trends": {
     "months": [
       "2026-07",
@@ -24,17 +24,6 @@
     "unit": "기사 100건당 언급",
     "series": [
       {
-        "word": "총파업",
-        "values": [
-          0,
-          0,
-          2.5,
-          2.5,
-          17.1,
-          16.7
-        ]
-      },
-      {
         "word": "노동자",
         "values": [
           8.7,
@@ -42,7 +31,18 @@
           7.4,
           9.2,
           6,
-          0
+          2.1
+        ]
+      },
+      {
+        "word": "총파업",
+        "values": [
+          0,
+          0,
+          2.5,
+          2.5,
+          17.1,
+          16
         ]
       },
       {
@@ -53,7 +53,7 @@
           0,
           0,
           22.6,
-          9.9
+          8.7
         ]
       },
       {
@@ -64,7 +64,7 @@
           4.9,
           3.7,
           3.2,
-          7.8
+          7.6
         ]
       },
       {
@@ -79,17 +79,6 @@
         ]
       },
       {
-        "word": "준법투쟁",
-        "values": [
-          0,
-          0,
-          0,
-          0,
-          16.1,
-          1.7
-        ]
-      },
-      {
         "word": "학교",
         "values": [
           0,
@@ -101,14 +90,25 @@
         ]
       },
       {
-        "word": "대통령",
+        "word": "준법투쟁",
         "values": [
-          2.4,
           0,
           0,
-          12.9,
           0,
+          0,
+          16.1,
           0
+        ]
+      },
+      {
+        "word": "타결",
+        "values": [
+          2.1,
+          1.8,
+          0,
+          3.7,
+          5.1,
+          2.8
         ]
       }
     ],
@@ -122,11 +122,11 @@
         "change": null
       },
       {
-        "word": "준법투쟁",
+        "word": "학교",
         "change": null
       },
       {
-        "word": "학교",
+        "word": "준법투쟁",
         "change": null
       },
       {
@@ -152,17 +152,17 @@
         "change": -73
       },
       {
-        "word": "노동자",
-        "change": -55
+        "word": "기업",
+        "change": -100
       }
     ]
   },
   "stats": {
-    "articles": 1366
+    "articles": 1360
   },
   "ai": false,
   "headline": "최근 6개월 노동: 「2027년 최저임금 1만700원 확정」",
-  "overview": "2026.07부터 2026.12까지 6개월치 노동 기사 1,366건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「2027년 최저임금 1만700원 확정」(2개월), 「1년간 3명 이상 산재 사망 기업에 영업이익 5% 과징금」(2개월), 「김영훈 \"'노동자 끼임사망' HL만도 대표 중대재해법 입건\"」(2개월)입니다. 기간 후반으로 갈수록 총파업, 철도노조, 준법투쟁, 학교 언급은 늘고, 현대차, 포스코, 사망 언급은 줄었습니다.",
+  "overview": "2026.07부터 2026.12까지 6개월치 노동 기사 1,360건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「2027년 최저임금 1만700원 확정」(2개월), 「1년간 3명 이상 산재 사망 기업에 영업이익 5% 과징금」(2개월), 「김영훈 \"'노동자 끼임사망' HL만도 대표 중대재해법 입건\"」(2개월)입니다. 기간 후반으로 갈수록 총파업, 철도노조, 학교, 준법투쟁 언급은 늘고, 현대차, 포스코, 사망 언급은 줄었습니다.",
   "keyPoints": [],
   "issues": [
     {
@@ -293,7 +293,7 @@
       "title": "철도노사 교섭 잠정 합의…열차 정상 운행",
       "span": "2026.12",
       "monthCount": 1,
-      "articleCount": 30,
+      "articleCount": 34,
       "summary": "",
       "headlines": [
         {
@@ -307,10 +307,10 @@
       ],
       "articles": [
         {
-          "title": "철도 노사, 쟁점합의…오늘 열차 정상운행",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIU1ViV3kySWNJd2ZvRjF2cHMxV2dYdzhZblBoQ0ZtQ3V2UTNXY3V3Tmx2dHN5TFdGNWJvTHFqUmVhZkJkRDFNLWJxUW9UUjhtS1VaOHFCT0pWY3fSAWBBVV95cUxOLTIyTGFlTDgxWklLVHE4cFUtTFduTnpFMjhrZE1hZHVRcVBFM2kzY2ZzMl8xUFZtNS1VYkhLbWZTQjRjZ2J6YjBLVFZJcU01TkJ4dUloNTd1V3dTcDl1UWE?oc=5",
-          "source": "연합뉴스",
-          "publishedAt": "2026-12-10T01:49:51.000Z",
+          "title": "철도노사, 총파업 피하고 막판 합의… 열차 정상 운행",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBUOGVaUjJhVC05QVJNWWFjSFM1Sm9Td3JMNGdoRE9OS1VDdzA0VUlvbE0zNmJobjFNWGRBWkpRQzVsRDZ0WDVTRXRaQTAtZ0hQWU5RSERFRGdFQ2VhYXpoQlF6YmZJcU9EREHSAW9BVV95cUxQT1ZWczBpT0RKdmFnVkZzMVZfaVVGeWx5NmMzSENKVC1SaUhMRkJLaXNmb3M0MjRWMU1nYnQ3dV9YcjY0bUczV0dZb01idjdXbFpfazY2ZnlLU3lTUDBOTU43Ym9ZV3RnVlNQVVAzSDQ?oc=5",
+          "source": "머니투데이",
+          "publishedAt": "2026-12-11T13:45:39.000Z",
           "kind": "news"
         },
         {

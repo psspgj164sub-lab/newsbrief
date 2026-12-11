@@ -11,7 +11,7 @@
     "monthsAvailable": 6,
     "monthsTotal": 6
   },
-  "updatedAt": "2026-12-10T21:43:35.502Z",
+  "updatedAt": "2026-12-11T21:30:56.629Z",
   "trends": {
     "months": [
       "2026-07",
@@ -31,7 +31,7 @@
           0,
           8.1,
           16.7,
-          29.2
+          32.2
         ]
       },
       {
@@ -42,7 +42,7 @@
           5.9,
           7,
           8.3,
-          2.1
+          0
         ]
       },
       {
@@ -53,7 +53,7 @@
           0,
           2.2,
           4.2,
-          21.7
+          21.6
         ]
       },
       {
@@ -64,7 +64,18 @@
           0,
           0,
           4.2,
-          9.3
+          6.7
+        ]
+      },
+      {
+        "word": "반대",
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          10.9,
+          8.1
         ]
       },
       {
@@ -79,14 +90,14 @@
         ]
       },
       {
-        "word": "반대",
+        "word": "국힘",
         "values": [
-          0,
-          0,
-          0,
-          0,
-          10.9,
-          6.8
+          6.1,
+          3.5,
+          3,
+          2.2,
+          2.6,
+          0
         ]
       },
       {
@@ -97,18 +108,7 @@
           0,
           5.2,
           3.1,
-          3.6
-        ]
-      },
-      {
-        "word": "국힘",
-        "values": [
-          6.1,
-          3.5,
-          3,
-          2.2,
-          2.6,
-          0
+          2.5
         ]
       }
     ],
@@ -134,7 +134,7 @@
         "change": null
       },
       {
-        "word": "김정",
+        "word": "사법부",
         "change": null
       }
     ],
@@ -145,7 +145,7 @@
       },
       {
         "word": "대통령",
-        "change": -56
+        "change": -65
       },
       {
         "word": "의혹",
@@ -158,42 +158,53 @@
     ]
   },
   "stats": {
-    "articles": 1241
+    "articles": 1243
   },
   "ai": false,
   "headline": "최근 6개월 정치: 「조희대 대법원장 탄핵소추안 국회 본회의 통과」",
-  "overview": "2026.07부터 2026.12까지 6개월치 정치 기사 1,241건을 월별로 묶어 이었습니다. 기간 후반으로 갈수록 조희대, 대법원장, 반대, 탄핵안 언급은 늘고, 종합특검, 대통령, 의혹 언급은 줄었습니다.",
+  "overview": "2026.07부터 2026.12까지 6개월치 정치 기사 1,243건을 월별로 묶어 이었습니다. 기간 후반으로 갈수록 조희대, 대법원장, 반대, 탄핵안 언급은 늘고, 종합특검, 대통령, 의혹 언급은 줄었습니다.",
   "keyPoints": [],
   "issues": [
     {
       "title": "조희대 대법원장 탄핵소추안 국회 본회의 통과",
       "span": "2026.12",
       "monthCount": 1,
-      "articleCount": 26,
+      "articleCount": 40,
       "summary": "",
       "headlines": [
+        {
+          "title": "조희대 탄핵안 국회 통과…헌정사상 첫 대법원장 탄핵심판 개시(종합)",
+          "source": "2026.12"
+        },
         {
           "title": "조희대 대법원장 탄핵소추안 국회 본회의 통과",
           "source": "2026.12"
         },
         {
-          "title": "’조희대 탄핵안’ 국회 통과…사상 초유 대법원장 탄핵심판 절차 개시",
+          "title": "조희대 탄핵안, 국회 본회의 보고…이르면 내일 표결 처리",
           "source": "2026.12"
         }
       ],
       "articles": [
         {
-          "title": "헌정사상 처음으로 대법원장 탄핵소추안 국회 통과",
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5VOHloSnhpZnp1ZEtpeVgwRTF0cGFhdFFiYkt2X3lfS0FrQkpUeVYyRFozUTFud1loWFpOUEszbkVpeWsxdEx1Y084REw?oc=5",
-          "source": "대구MBC",
-          "publishedAt": "2026-12-10T10:16:44.000Z",
+          "title": "헌정사 첫 ‘대법원장 탄핵심판’ 돌입…국힘 \"사법부 숨통 끊어\"",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA2dG9ZNXVwWlREVkc1bE1iei0zYVRTY05aSDRtYXNrQWVpNGVONEtXZE9SSnJ2MlRrQ3RSUnUzamZ1c1hxRHFYMUUta3dCSXJqSWVuVA?oc=5",
+          "source": "JTBC",
+          "publishedAt": "2026-12-10T22:48:00.000Z",
           "kind": "news"
         },
         {
-          "title": "조희대 탄핵안 국회 통과…78년 헌정사 첫 대법원장 직무정지",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5GekxaWlRuUGNJS2JlQTR2UHp3c1lVdUtmeGdkc0dvbUhtNGpUNEVLWlk1VHpvVXlHVWowYi1yd0ZHLTFad3dfN3ZYZWNBTmg3LTJSQ1pR?oc=5",
-          "source": "중앙일보",
-          "publishedAt": "2026-12-10T10:46:32.000Z",
+          "title": "민변 “曺 대법원장 탄핵소추 의결 우려”",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ORzNacDJNaWFScmlKd3NHeHNGLUNlRjV5ZjJfUVNqay1nWm9rM2liNXE4LWlsUW9aQXFsZzVhc3YyMy1QUFZGN0w3LXF0cG9PaFRNcDB1OTNpdnF3UG45OWJ5VGJLR3AxOE1YdWFn0gFyQVVfeXFMTlNTbjFLQmZpWFU3ZkZTOGRnaUtBaTUxWGZzbzdHMlQ2YXFpMlQ3SS1NcjZ0RjBnX3FPUHJQamFmZFI2TWl5cTVLaEljbUVfY3JXMmZ1amhoOUZsSjcySnNESWlnZGpONUVoRS1oRmJhbXVB?oc=5",
+          "source": "법률신문",
+          "publishedAt": "2026-12-11T09:06:33.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "'조희대 탄핵안' 국회 보고‥민주, 오늘 표결 추진",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBVMGRRT0VlR0h4ZWJTNUpTOE9LOGJkX3I3RU9scGRuWF82NkpfUnVhc2Z6U2hIcmVCTzNTbnItN2NOSFNaX0VPVjJtRnhoM1hQeTJYa3p2MXhYWEc0U29kdElucnU1enJDbTZpV1d2M0cxZjNWajdDYtIBeEFVX3lxTE41VWI2MWpKMGdrWG5XOGtvQVBUZ2RjaFVNWnFpZWg0VzVCZ21WWk82T2NiSUZEaDFvRWg5ZGZuaTJhWmpKaENiV3MzMDhDbGxLOUJaRC1sN2V0UGxoNFJZVjVQcEx2ZnJ4ci0xWjR0RzRmekZnSVpEaQ?oc=5",
+          "source": "MBC 뉴스",
+          "publishedAt": "2026-12-09T15:00:00.000Z",
           "kind": "news"
         }
       ],
@@ -228,29 +239,6 @@
           "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9veUEySUdFeWtiUXRmamQ1czU1eTBuRnVnLTZOZlpISUdNVHNqN0xZQ2xNYm1LdmUyRWVQT3FhMjZwNFZOOEtRWVhwVDVCdXk4NGVmVUZiSGhqalk?oc=5",
           "source": "KBS 뉴스",
           "publishedAt": "2026-11-30T21:17:00.000Z",
-          "kind": "news"
-        }
-      ],
-      "whyItMatters": ""
-    },
-    {
-      "title": "\"조희대 탄핵 반대\"...50대 남성, 국회 앞 분신",
-      "span": "2026.12",
-      "monthCount": 1,
-      "articleCount": 8,
-      "summary": "",
-      "headlines": [
-        {
-          "title": "\"조희대 탄핵 반대\"...50대 남성, 국회 앞 분신",
-          "source": "2026.12"
-        }
-      ],
-      "articles": [
-        {
-          "title": "50대 남성, 국회 앞서 차 몰고 분신 시도",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xcDNvRFVtY3BJLWRmSUI0Y3d4cmNLbnptZm1PVGdwQjRGQ25tRnRodUNvWmhLcHdIYzRlSzhTNEFSQjdVOU5udTctYTk5Vl9oUzdvRlJHVjVJdw?oc=5",
-          "source": "경향신문",
-          "publishedAt": "2026-12-10T12:14:00.000Z",
           "kind": "news"
         }
       ],
@@ -343,6 +331,29 @@
           "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE96SVFIc3JfOXdPdnBpaTJKS3o0Z05fc3dULUhoam5FVmFYUUtJUFA3MjhuVUg2dUNFVEh3c1hMLUdnRkd1VTIxVHRzZElIWTlwRThFMFZCQ2UwU2J4WWItcFd2dklLdw?oc=5",
           "source": "KBS 뉴스",
           "publishedAt": "2026-10-30T07:00:00.000Z",
+          "kind": "news"
+        }
+      ],
+      "whyItMatters": ""
+    },
+    {
+      "title": "외신, 조희대 탄핵 가결 주목…“한국 여당-사법부 갈등 심화”",
+      "span": "2026.12",
+      "monthCount": 1,
+      "articleCount": 5,
+      "summary": "",
+      "headlines": [
+        {
+          "title": "외신, 조희대 탄핵 가결 주목…“한국 여당-사법부 갈등 심화”",
+          "source": "2026.12"
+        }
+      ],
+      "articles": [
+        {
+          "title": "외신도 조희대 탄핵 주목…\"한국 여당·사법부 갈등 심화\"",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5pNjJfZEtNU2NuOWhvNHR2Q3h4RkpCMTdJcTI0UENjVkVISjRjS3dvY3VZaHYxbEluZXcySkZ3MUpDQ1FOXzQzX05JMlNsUy1mNmFOSA?oc=5",
+          "source": "JTBC",
+          "publishedAt": "2026-12-10T13:52:00.000Z",
           "kind": "news"
         }
       ],
