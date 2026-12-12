@@ -2,14 +2,14 @@
   "region": "africa",
   "label": "아프리카",
   "range": {
-    "from": "2026-12-06",
-    "to": "2026-12-12"
+    "from": "2026-12-07",
+    "to": "2026-12-13"
   },
-  "updatedAt": "2026-12-11T21:31:01.950Z",
+  "updatedAt": "2026-12-12T21:32:46.487Z",
   "ai": false,
-  "overview": "최근 1주 아프리카 관련 국내 언론 기사 177건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 정치 분야의 「파키스탄 광산 인질극 24시간 만에 진압...인질 8명·군인 1명 사망」(기사 4건)입니다.",
+  "overview": "최근 1주 아프리카 관련 국내 언론 기사 184건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 전쟁·안보 분야의 「강금실 “北, 위협이자 대화 대상…북핵은 체제 생존 보장 수단”」(기사 4건)입니다.",
   "stats": {
-    "articles": 177
+    "articles": 184
   },
   "themes": {
     "economy": {
@@ -17,23 +17,15 @@
       "summary": "",
       "keywords": [
         {
+          "word": "EU",
+          "count": 7
+        },
+        {
           "word": "수출",
           "count": 7
         },
         {
-          "word": "EU",
-          "count": 6
-        },
-        {
           "word": "진출",
-          "count": 5
-        },
-        {
-          "word": "트럼프",
-          "count": 4
-        },
-        {
-          "word": "세계",
           "count": 4
         },
         {
@@ -45,93 +37,47 @@
           "count": 4
         },
         {
-          "word": "보복",
+          "word": "생산",
+          "count": 3
+        },
+        {
+          "word": "시장",
+          "count": 3
+        },
+        {
+          "word": "증가",
           "count": 3
         }
       ],
       "items": [
         {
-          "title": "해수부, 아프리카 4개국과 간담회…부산 해양총회 협력",
+          "title": "스타벅스, 네이버페이 QR 결제 도입···매장 결제수단 확대",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "2028년 부산 유엔해양총회…아프리카 4개국과 협력 확대",
-              "source": "헤럴드경제"
-            },
-            {
-              "title": "해수부, UN해양총회 위해 주한 아프리카 4개국과 머리 맞대",
-              "source": "아주경제"
+              "title": "스타벅스, 간편결제 수단 다변화···네이버페이 QR 결제 도입",
+              "source": "CNB뉴스"
             }
           ],
-          "span": "12.09",
+          "span": "12.11",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
+          "sourceCount": 2,
+          "articleCount": 2,
           "articles": [
             {
-              "title": "해수부, 아프리카 4개국과 간담회…부산 해양총회 협력",
-              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1NcVRWTXlWLWJONTljUHQ4ZDcwSW5PX05aUXZHVzhjOUpza2VLRGE4amlESEcyTzhtUW92MDUweWFzbnRtWS1NWlVvaEFEQ3dRRFdUaTI0YmhhTG9FZmxJV1ozZmFlNWQ1V3U3bnhsb9IBc0FVX3lxTFBmeENLemFUSnRBOE5DVTJzTG51TTdQU0VxUWZxdjVqeUpLWkZ5b1drVnJRZm95bmxDS1NIdHYyQllFd3pCcS1ZTGlqRDJVNURmZTlLRmlkQTRjU2JldGNPVnpzdmVpVFRXOExnemhZLXA2SVE?oc=5",
-              "source": "뉴스웍스",
-              "publishedAt": "2026-12-09T03:46:16.000Z",
+              "title": "스타벅스, 네이버페이 QR 결제 도입···매장 결제수단 확대",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8yUEhKMV9IcC04dWZuZzNCS3ZmbXdJOWJJRTd6SjBXTzFoVVRkRXVKVVJfMjdoOFdTMTM3TVpqMVVKd3Nya3VoVVRwLUJuUDY3U2FNR2Y4d3NoaUI2N01Cc25jLWhQbWZoNE11NmVScE3SAXNBVV95cUxQcElaS2Qwb3NnbE1aeXpVOFlhT1ZWaUNlWFI4WWwwLTlRdlV0Y3hsa1pZbFdySmVQMG9NOWNfQVE3ZmlKaDE3a1F1V1lNR05lVUUwalRSNWpWNnRCOW9TWTlPQ1NzWDNXaHJIZC1ubzd4dnF3?oc=5",
+              "source": "화이트페이퍼",
+              "publishedAt": "2026-12-11T02:55:36.000Z",
               "kind": "news"
             },
             {
-              "title": "2028년 부산 유엔해양총회…아프리카 4개국과 협력 확대",
-              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5uYTNfR0dLRDkxOXh6dVNxRzJmWmpmZ2VHTWJLMElhejN4SUtDQ184Tk9pNUdJOHZtb3NTMTRSSGJ0YXhWZG9qbDc5NFdXZjJlQ1JLM0h3?oc=5",
-              "source": "헤럴드경제",
-              "publishedAt": "2026-12-09T02:00:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "해수부, UN해양총회 위해 주한 아프리카 4개국과 머리 맞대",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA0YXJwSUdyazN4Mm5lUjRwRGw3ZV84RkREMUtEejJDVklQN25rRHRlRWxDakNkanJETGZjWXo3dDBtWjZtYmp0dGxvdkNrYjAzb2tyTHVWZnFUZw?oc=5",
-              "source": "아주경제",
-              "publishedAt": "2026-12-09T02:00:00.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "아프리카 영토 넓히는 BBQ…에티오피아 등 4개국 진출 추진",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "BBQ, 동아프리카 4개국 진출…내년 에티오피아 첫 매장",
-              "source": "서울경제"
-            },
-            {
-              "title": "BBQ, 아프리카 영토 넓힌다…동아프리카 4개국 진출",
-              "source": "더팩트"
-            }
-          ],
-          "span": "12.07",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
-          "articles": [
-            {
-              "title": "BBQ, 동아프리카 4개국 진출…내년 에티오피아 첫 매장",
-              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5RS1N3SlhNYU9nb19DdE5XS0lMZTlzSTFUZDlUcHFoTVpUWUpZazVFTzV2X1pRMVdITkotWlU2dWNVc19IQUFWc0JEYmxjLVcxRVHSAVNBVV95cUxPNkdJeUFFUWdZSHpSSTJKdV85VHgwZ0M3QWtTUWJyQ3U4bjA2N0xLQjV6b1Z1cGoyOWVBOE1aUlZteDlwOXNUcUFINkNtSDBnRm1tNA?oc=5",
-              "source": "서울경제",
-              "publishedAt": "2026-12-07T00:48:54.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "아프리카 영토 넓히는 BBQ…에티오피아 등 4개국 진출 추진",
-              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YY19nUkg3Yk5wbG40UFB3endBM1NEREFWcnhfNWlPRDZvLUpXRFJFZnVXaFhoaGJLc3I4YTctUHNUYVVpLTVsQ3BEV19FX0YyYXpFNzd1QW8ybXd2c1lBaXZIZmE?oc=5",
-              "source": "디지털데일리",
-              "publishedAt": "2026-12-07T00:41:22.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "BBQ, 아프리카 영토 넓힌다…동아프리카 4개국 진출",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43d3BCZkMxQmEyZUFFcG0wcERWalBMUnpmcjhFenlNWjVUaG1PbGZ2WGVaR19sNUdtU0VfdHIzLTBEX0FGbkhMMzVUZWhEeDRKU01KZlYxVHRUd9IBVEFVX3lxTE92UWJ4Mk5kN1QxZG1oQURFSkJnWTdPeU8xQV9sVTU1UDZuYjBTa2lZeENwTzhLOTYzUUItZ1VxTExqMXAtSVZFNS02MncyZ2Vrak85Rg?oc=5",
-              "source": "더팩트",
-              "publishedAt": "2026-12-07T00:10:13.000Z",
+              "title": "스타벅스, 간편결제 수단 다변화···네이버페이 QR 결제 도입",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYV3hUbzE2b3duUGc5TEZvZWg3Nk5CZk1KSUFMTENlNFNST1BMZzFzb01HajJJdlVrRTlvYkt4YlBKd2FmczU2bXFZUmF6NFVtZjF6WU90a20ya0tVNG8yYWdveVJtTThYMkh3?oc=5",
+              "source": "CNB뉴스",
+              "publishedAt": "2026-12-11T01:24:32.000Z",
               "kind": "news"
             }
           ]
@@ -169,34 +115,66 @@
           ]
         },
         {
-          "title": "남아공 포스치니그룹, 2.34% 하락 마감",
+          "title": "BBQ, 동아프리카 4개국 진출…내년 에티오피아 첫 매장",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "BBQ, 아프리카 영토 넓힌다…동아프리카 4개국 진출",
+              "source": "더팩트"
+            }
+          ],
+          "span": "12.07",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "BBQ, 동아프리카 4개국 진출…내년 에티오피아 첫 매장",
+              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5RS1N3SlhNYU9nb19DdE5XS0lMZTlzSTFUZDlUcHFoTVpUWUpZazVFTzV2X1pRMVdITkotWlU2dWNVc19IQUFWc0JEYmxjLVcxRVHSAVNBVV95cUxPNkdJeUFFUWdZSHpSSTJKdV85VHgwZ0M3QWtTUWJyQ3U4bjA2N0xLQjV6b1Z1cGoyOWVBOE1aUlZteDlwOXNUcUFINkNtSDBnRm1tNA?oc=5",
+              "source": "서울경제",
+              "publishedAt": "2026-12-07T00:48:54.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "BBQ, 아프리카 영토 넓힌다…동아프리카 4개국 진출",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43d3BCZkMxQmEyZUFFcG0wcERWalBMUnpmcjhFenlNWjVUaG1PbGZ2WGVaR19sNUdtU0VfdHIzLTBEX0FGbkhMMzVUZWhEeDRKU01KZlYxVHRUd9IBVEFVX3lxTE92UWJ4Mk5kN1QxZG1oQURFSkJnWTdPeU8xQV9sVTU1UDZuYjBTa2lZeENwTzhLOTYzUUItZ1VxTExqMXAtSVZFNS02MncyZ2Vrak85Rg?oc=5",
+              "source": "더팩트",
+              "publishedAt": "2026-12-07T00:10:13.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "앵글로아메리칸, 남아공 증시서 3.33% 하락 마감",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
-          "span": "12.08~12.11",
+          "span": "12.11~12.12",
           "days": 2,
           "hasPress": false,
           "sourceCount": 1,
           "articleCount": 2,
           "articles": [
             {
-              "title": "남아공 포스치니그룹, 2.34% 하락 마감",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBzNFRQSVRFWWYzQnZqbnFOcTk1SmY2MmF2X3hTVFdfUHNsQkhtU0NPVjB0b01LeHd4b0o5VV84NTEyUzNZazAxMEQtVQ?oc=5",
+              "title": "앵글로아메리칸, 남아공 증시서 3.33% 하락 마감",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9rUFhZYXZxMXRzenZEQ1puZGxfdmszU1h1a0UwRWlVZEVQWjc4dTVCd3l3NTFMbFNJel9TaGsxVjBmTVQyZFBFSnpsNA?oc=5",
               "source": "재경일보",
-              "publishedAt": "2026-12-11T04:28:05.000Z",
+              "publishedAt": "2026-12-12T04:15:05.000Z",
               "kind": "news"
             },
             {
-              "title": "포스치니그룹 남아공 증시서 2.73% 하락 마감",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE54b3pYbzFQdnhpX2dEY3NFejFpeXlobEpyRGYwdWttREJMTzFvVW0wOVNNWi1VdTAxaVJLTTFfc0hMR0dqc2ZOdURHdw?oc=5",
+              "title": "앵글로골드아샨티 남아공 증시서 3%대 하락 마감",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ZU2VaTGM3dmYyTlRCRkFHZ2x6UGdnRXFGNjl2Y3ZsenlsR09TLWQzcGJqTnFYXzJIeGhaUlhSWkRXRm9XYmtLUlhLcw?oc=5",
               "source": "재경일보",
-              "publishedAt": "2026-12-08T03:53:04.000Z",
+              "publishedAt": "2026-12-11T04:21:06.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "중국, 희토류 앞세워 경제 보복 확대…미국식 제재 수단도 도입",
+          "title": "월드 투어리즘 필름 어워즈, 아프리카대륙 첫 개최..모로코 다클라",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
@@ -207,16 +185,16 @@
           "articleCount": 1,
           "articles": [
             {
-              "title": "중국, 희토류 앞세워 경제 보복 확대…미국식 제재 수단도 도입",
-              "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0tb1hRR0diSnNaVmFna0xFSVFTZVRFYnRjS1pZZWx1LU1pVjlEeEljVHl6NGhvMEJuajN4bzg0VHFHek5RVnRPVG9ka2NmMlhKWUJ6ZlFZRdIBXEFVX3lxTE00bkFCTGtCaXdXV0lMaUFOeUZOQTVRVUdVWEV0dkNlX2ctWHFLY1BDMEdZV2ZDRE5ZY0hpWGpsZzR2MnBZTkJYOHZtYUg2cW9NclQtZDZaRTZCRzFU?oc=5",
-              "source": "토큰포스트",
-              "publishedAt": "2026-12-11T19:21:51.000Z",
+              "title": "월드 투어리즘 필름 어워즈, 아프리카대륙 첫 개최..모로코 다클라",
+              "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8ta0R6aUhrcUMtUnB4S2VSOVpyMnM0WllzejN6TjFhWHNFdmhsczlkeWU4MnVEUlNybDFXREhITTB2N3ZlT2MzTTlxX2liLUt3VmRPU1R5TQ?oc=5",
+              "source": "헤럴드경제",
+              "publishedAt": "2026-12-12T08:09:55.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "나이지리아 10월 원유 판매 증가, 생산은 보합 | NNPC 자료 - 뉴스 및 통계",
+          "title": "사솔 남아공 증시서 10%대 급락 마감",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
@@ -227,10 +205,10 @@
           "articleCount": 1,
           "articles": [
             {
-              "title": "나이지리아 10월 원유 판매 증가, 생산은 보합 | NNPC 자료 - 뉴스 및 통계",
-              "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMk9fbFY3NDRfSkpxNURYaFBtMFkxWlo1ZTBrcUR1N0IxQ0p5NWc4d1cwZE1MSHZRaS1TWV9YaUt1WWp0al9NQWtuNUUxSjAxUmxGdkdyc1BKVEI4SjBCUEVzRkh4V1NickVscFB4NzJsUzVHTXZ1OTBkYUw5YkhPa2xkMHNoaThhU1RYQlRmT3BMYW5xdnpseQ?oc=5",
-              "source": "IndexBox",
-              "publishedAt": "2026-12-11T15:50:50.000Z",
+              "title": "사솔 남아공 증시서 10%대 급락 마감",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBwM29oT0cyQy1sZGNJeEVTcjB0SlJlcERRVnNKOFFNTDMtX2RtOTc0RmZtX3ktYjZabzdwZTRmdHhtSVctdXhYUzZfVQ?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-12-12T04:10:06.000Z",
               "kind": "news"
             }
           ]
@@ -242,11 +220,19 @@
       "summary": "",
       "keywords": [
         {
-          "word": "트럼프",
-          "count": 9
+          "word": "강금실",
+          "count": 8
         },
         {
-          "word": "강금실",
+          "word": "트럼프",
+          "count": 7
+        },
+        {
+          "word": "체제",
+          "count": 6
+        },
+        {
+          "word": "생존",
           "count": 6
         },
         {
@@ -254,52 +240,62 @@
           "count": 6
         },
         {
-          "word": "셧다운",
-          "count": 6
-        },
-        {
-          "word": "미군",
-          "count": 6
-        },
-        {
           "word": "경고",
-          "count": 6
-        },
-        {
-          "word": "생존",
           "count": 5
         },
         {
-          "word": "지원",
+          "word": "북핵",
           "count": 5
+        },
+        {
+          "word": "대화",
+          "count": 4
         }
       ],
       "items": [
         {
-          "title": "강금실 \"北, 생존 위해 핵·미사일 개발한다\"",
+          "title": "강금실 “北, 위협이자 대화 대상…북핵은 체제 생존 보장 수단”",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "강금실 \"北, 체제 생존 수단으로 핵·미사일 개발…대화·협력 대상\"",
-              "source": "뉴시스"
+              "title": "강금실 \"北 위협이자 대화·협력 대상…북핵은 체제 생존 수단\"",
+              "source": "뉴스핌"
             },
             {
-              "title": "강금실 국정원장 후보자 “북한, 생존 위해 핵·미사일 개발'",
-              "source": "위키트리"
+              "title": "강금실 \"北, 위협이자 대화 대상…북핵은 체제 생존 보장 수단\"(종합2보)",
+              "source": "연합뉴스 한민족센터"
+            },
+            {
+              "title": "강금실 \"北, 체제 생존 수단으로 핵·미사일 개발…대화·협력 대상\"",
+              "source": "뉴시스"
             }
           ],
           "span": "12.09",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
+          "sourceCount": 4,
+          "articleCount": 4,
           "articles": [
             {
-              "title": "강금실 \"北, 생존 위해 핵·미사일 개발한다\"",
-              "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcEh3OUhjWDRXbnpmaE83ZndzaTdUR0g5Mmd5Q0lZREVPV3VWNXZxb0ZROGJmeHM0R0UyeXVsQzVwYVpOZGJwdkQwNW1XSWJyYnJrN3BpSUxNekZ0SkZBeXI5RWtYWml4LVphbFpvaVlVWUlkTVNsS0FCMWJ1b3VWUlFYclRodw?oc=5",
-              "source": "조선일보",
-              "publishedAt": "2026-12-09T10:03:11.000Z",
+              "title": "강금실 \"北 위협이자 대화·협력 대상…북핵은 체제 생존 수단\"",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wZmhNNHNZdVpNdFlLTHRTaFVZWnN4RWlkVVdhUEw4X2tpNXJZTDZWbWxxcmR0cG44ejZ1YUFRRUZ0endzWkVoZlRxN2lRSm9PZ2F0Y0k0LTI0TGZz?oc=5",
+              "source": "뉴스핌",
+              "publishedAt": "2026-12-09T11:10:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "강금실 “北, 위협이자 대화 대상…북핵은 체제 생존 보장 수단”",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5XbHVnMWhMUHkzODhYNG5NcVJBcVRtSEg1S2pRSWw0RWtsblliV3ZoSlJndHF1cDk0OGw2RHJkTjZXUVl6eHY4Vzg5R2hFRmtZam5tQ3B1T2xGRDYxVzdEcExmbkpxbHlVN0pN0gFvQVVfeXFMT3BpVVRXUm9IZ0RxUktQMUFfWHNfVktQSVcweWl1cDBPWjJxengyYW5hZEcza3U2bmM3ajVKRWdYT0xEUmtpc2pPa1RXeW9wVWliOFJ0RGdfYXBrQWFaZnFCQWhnSGtNTkpBS2ozM18w?oc=5",
+              "source": "한스경제",
+              "publishedAt": "2026-12-09T10:07:35.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "강금실 \"北, 위협이자 대화 대상…북핵은 체제 생존 보장 수단\"(종합2보)",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1iWlVqZjlFN0JueHEzZFVqZDEwZ0s5WUVBZ0NlRk5zNXFSOWFBTHU0eVhlUEFScl9FSEE1M3poVTNWVEpBbmNXS05aaDF1aWtLc3B6c0hwTW8xT3lMcWg3UnFxMGdHNm5ja1lnbW9rbGlBNjl0?oc=5",
+              "source": "연합뉴스 한민족센터",
+              "publishedAt": "2026-12-09T09:06:41.000Z",
               "kind": "news"
             },
             {
@@ -308,12 +304,37 @@
               "source": "뉴시스",
               "publishedAt": "2026-12-09T09:00:56.000Z",
               "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "강금실 국정원장 후보자 북핵은 체제 보장 수단",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "북핵이 ‘체제 생존용’이라는 강금실 국정원장 후보자",
+              "source": "미주중앙일보"
+            }
+          ],
+          "span": "12.10~12.12",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "강금실 국정원장 후보자 북핵은 체제 보장 수단",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBlcUFub3hDWTB0dG1pQkFmS3g4bml0VFJON3FlZ3BhUV9fdzJxdzdOY1dQcmN0TUVpYzJUR0hCa21DLTdNNzhxclc1OA?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-12-12T06:50:07.000Z",
+              "kind": "news"
             },
             {
-              "title": "강금실 국정원장 후보자 “북한, 생존 위해 핵·미사일 개발'",
-              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3dzNjZXRCSTI1SFktQUQzSlBLdGJyTXBweEcwblZIb2VGYklrS0RLSkxYcVZnUkNPWFdkMENDX0k4cGVfSGE2UDBEVzA1aE1oUXIxOUln?oc=5",
-              "source": "위키트리",
-              "publishedAt": "2026-12-09T08:44:00.000Z",
+              "title": "북핵이 ‘체제 생존용’이라는 강금실 국정원장 후보자",
+              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9rOEprNHpQa2pRNlBxMkVNelpVZlpQcnhVZ3R2VUt3NVFXRU51eC1NTmFwYUFNbm9IS1NHSW1LOGdqZVZWMk9KVkR4MEpZVWlfQlNWUXlNdVFCdzh5S0lrUlpn?oc=5",
+              "source": "미주중앙일보",
+              "publishedAt": "2026-12-09T22:15:00.000Z",
               "kind": "news"
             }
           ]
@@ -351,13 +372,13 @@
           ]
         },
         {
-          "title": "강금실 “北, 위협이자 대화 대상…북핵은 체제 생존 보장 수단”",
+          "title": "강금실 \"北, 생존 위해 핵·미사일 개발한다\"",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "강금실 \"北, 위협이자 대화 대상…북핵은 체제 생존 보장 수단\"(종합2보)",
-              "source": "연합뉴스 한민족센터"
+              "title": "강금실 국정원장 후보자 “북한, 생존 위해 핵·미사일 개발'",
+              "source": "위키트리"
             }
           ],
           "span": "12.09",
@@ -367,17 +388,17 @@
           "articleCount": 2,
           "articles": [
             {
-              "title": "강금실 “北, 위협이자 대화 대상…북핵은 체제 생존 보장 수단”",
-              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5XbHVnMWhMUHkzODhYNG5NcVJBcVRtSEg1S2pRSWw0RWtsblliV3ZoSlJndHF1cDk0OGw2RHJkTjZXUVl6eHY4Vzg5R2hFRmtZam5tQ3B1T2xGRDYxVzdEcExmbkpxbHlVN0pN0gFvQVVfeXFMT3BpVVRXUm9IZ0RxUktQMUFfWHNfVktQSVcweWl1cDBPWjJxengyYW5hZEcza3U2bmM3ajVKRWdYT0xEUmtpc2pPa1RXeW9wVWliOFJ0RGdfYXBrQWFaZnFCQWhnSGtNTkpBS2ozM18w?oc=5",
-              "source": "한스경제",
-              "publishedAt": "2026-12-09T10:07:35.000Z",
+              "title": "강금실 \"北, 생존 위해 핵·미사일 개발한다\"",
+              "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcEh3OUhjWDRXbnpmaE83ZndzaTdUR0g5Mmd5Q0lZREVPV3VWNXZxb0ZROGJmeHM0R0UyeXVsQzVwYVpOZGJwdkQwNW1XSWJyYnJrN3BpSUxNekZ0SkZBeXI5RWtYWml4LVphbFpvaVlVWUlkTVNsS0FCMWJ1b3VWUlFYclRodw?oc=5",
+              "source": "조선일보",
+              "publishedAt": "2026-12-09T10:03:11.000Z",
               "kind": "news"
             },
             {
-              "title": "강금실 \"北, 위협이자 대화 대상…북핵은 체제 생존 보장 수단\"(종합2보)",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1iWlVqZjlFN0JueHEzZFVqZDEwZ0s5WUVBZ0NlRk5zNXFSOWFBTHU0eVhlUEFScl9FSEE1M3poVTNWVEpBbmNXS05aaDF1aWtLc3B6c0hwTW8xT3lMcWg3UnFxMGdHNm5ja1lnbW9rbGlBNjl0?oc=5",
-              "source": "연합뉴스 한민족센터",
-              "publishedAt": "2026-12-09T09:06:41.000Z",
+              "title": "강금실 국정원장 후보자 “북한, 생존 위해 핵·미사일 개발'",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3dzNjZXRCSTI1SFktQUQzSlBLdGJyTXBweEcwblZIb2VGYklrS0RLSkxYcVZnUkNPWFdkMENDX0k4cGVfSGE2UDBEVzA1aE1oUXIxOUln?oc=5",
+              "source": "위키트리",
+              "publishedAt": "2026-12-09T08:44:00.000Z",
               "kind": "news"
             }
           ]
@@ -415,53 +436,28 @@
           ]
         },
         {
-          "title": "트럼프 “셧다운 땐 해외 주둔 미군 철수”…우크라 지원 중단도 경고",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "트럼프 \"셧다운 땐 해외 미군 철수\"…한국·일본도 지목",
-              "source": "법치뉴스"
-            }
-          ],
-          "span": "12.08~12.09",
-          "days": 2,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "트럼프 “셧다운 땐 해외 주둔 미군 철수”…우크라 지원 중단도 경고",
-              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0wUXRpNmRXZXRaVXJHT2JXcHVWN09fYnluMU1YQnVkOGlPLVBJN1o1WFZRaWxfM0lGTWVnLXNiaHVHcDZFSVk3Q1ZHWmJzdmhkalhrc1lNZVhVOW1nUmZUcE9CbkJlOVZtcnBrdjhObFBOZ9IBckFVX3lxTE0wUXRpNmRXZXRaVXJHT2JXcHVWN09fYnluMU1YQnVkOGlPLVBJN1o1WFZRaWxfM0lGTWVnLXNiaHVHcDZFSVk3Q1ZHWmJzdmhkalhrc1lNZVhVOW1nUmZUcE9CbkJlOVZtcnBrdjhObFBOZw?oc=5",
-              "source": "뉴스아이이에스",
-              "publishedAt": "2026-12-09T06:20:03.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "트럼프 \"셧다운 땐 해외 미군 철수\"…한국·일본도 지목",
-              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WM3RZVUNJYUZpM0tkdmZyTnRZLTVwblg2MUowQVlocEk0djM4UWFiRk81SjNXRWdqQ3Q5VEpnaU51M1dyQmJpN2Zrelo3UUdfZG5aREUtWnVKR1lnM0FoZ0R4bzE?oc=5",
-              "source": "법치뉴스",
-              "publishedAt": "2026-12-08T11:18:07.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "사우디·후티 충돌 격화…빈살만, G20 참석 취소",
+          "title": "북, G20 앞두고 탄도미사일 도발…핵탄두 탑재용 가능성",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
-          "span": "12.12",
-          "days": 1,
+          "span": "12.09~12.10",
+          "days": 2,
           "hasPress": false,
           "sourceCount": 1,
-          "articleCount": 1,
+          "articleCount": 2,
           "articles": [
             {
-              "title": "사우디·후티 충돌 격화…빈살만, G20 참석 취소",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0zY2l5c1FfYWFyVmxTUkN0cy16RG9rUGJlNmJ0N1FNYnJnLUYySTU2YnhEUTR3VGFNMHJOOExXal95QXBWMk5vUVgyZ19fVU5zVTdKWjMtdVA0eVJoNy1IR2lhSEdYbEdtb2YwSnhqaFhJTHI4?oc=5",
-              "source": "연합뉴스 한민족센터",
-              "publishedAt": "2026-12-11T18:12:28.000Z",
+              "title": "북, G20 앞두고 탄도미사일 도발…핵탄두 탑재용 가능성",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBUTVVnYy1GWkhnZWVFYUJGRFp0MWV1V0hhZ1BwZ2xDSElIYnVDeDQwdzNMMXVfZTdMUk9WYWtRb3BmZ3Jkc0hnWDMzZ3ZqaWE5YnVLRGFR?oc=5",
+              "source": "중앙일보",
+              "publishedAt": "2026-12-09T15:12:52.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "G20 앞두고 판 흔들기 나선 北…핵탄두 탑재용 단거리 미사일 쐈나",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5uaVBIYWM3OWpHcUVNZENrY1o2WXBOcDlDRnJlbEpIOVd2LUNGOHV0Y0ViY21hNHlFNDI3MEQxN2hZbEVyRzBnZ3NRTlFROXBtM0lsR1h3?oc=5",
+              "source": "중앙일보",
+              "publishedAt": "2026-12-09T10:25:11.000Z",
               "kind": "news"
             }
           ]
@@ -473,12 +469,12 @@
       "summary": "",
       "keywords": [
         {
-          "word": "트럼프",
-          "count": 7
+          "word": "이스라엘",
+          "count": 8
         },
         {
-          "word": "이스라엘",
-          "count": 5
+          "word": "트럼프",
+          "count": 7
         },
         {
           "word": "파키스탄",
@@ -493,15 +489,15 @@
           "count": 5
         },
         {
-          "word": "네타냐후",
-          "count": 4
-        },
-        {
-          "word": "선언",
-          "count": 4
-        },
-        {
           "word": "사망",
+          "count": 5
+        },
+        {
+          "word": "여권",
+          "count": 5
+        },
+        {
+          "word": "네타냐후",
           "count": 4
         }
       ],
@@ -600,6 +596,38 @@
           ]
         },
         {
+          "title": "아이젠코트, 이스라엘 총리 취임...최장수 총리 네타냐후 실각",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "이스라엘 아이젠코트, 정권교체 성공…네타냐후 실각",
+              "source": "연합뉴스 한민족센터"
+            }
+          ],
+          "span": "12.11",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "아이젠코트, 이스라엘 총리 취임...최장수 총리 네타냐후 실각",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9uYnBfVGZOTWFDbk4tQTVrUGJseF9sUlUyM0JHSF84TEVsVkdGUW81R2R1Z1JpSHZRaVVzZjgzUWc0UDVobm1Rczg1bEN6Vk11Vko4ZGdsclpjUkw3UWhBX1pXZDVWcEE4LVotUE9LZ9IBc0FVX3lxTE1OQnFIV09YcEZTZXk4NGZnY1JqV2ZNRzZkUnBoOXdrc19hMGRSZG9kbjlpMUZJVGY1V0s0U09vcG40UzBwVThpNGp6RjFGQy1ZeE0yWElmc1BzWlhhVlpTaHFsS0lSMF90ZjhWVXFjeXc4RFk?oc=5",
+              "source": "여성신문",
+              "publishedAt": "2026-12-10T21:33:13.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "이스라엘 아이젠코트, 정권교체 성공…네타냐후 실각",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9sOXVmbGNRcGhsNkZ3RFVyYmZaekljQl83MVJJVElmWkFvNEZEcm52VWJSQXRTUWtsMkNac1MwbzdNWjN4ZFpUb3JLR19YUVNmcmRTNHA1NUFjSTFKR29JLWxJNjhGb2p0dUpfdHhXeGNtYUFu?oc=5",
+              "source": "연합뉴스 한민족센터",
+              "publishedAt": "2026-12-10T20:25:19.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
           "title": "금리 인상에 급발진한 트럼프 “연준, 경제 죽이려 온갖 수단 동원”[이태규의 워싱턴 플레이북]",
           "summary": "",
           "whyItMatters": "",
@@ -632,66 +660,27 @@
           ]
         },
         {
-          "title": "나이지리아, 에볼라 종식 선언…42일간 추가 확진 없어",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "나이지리아, 에볼라 종식 선언…진원지 민주콩고는 계속 확산",
-              "source": "연합뉴스"
-            }
-          ],
-          "span": "12.08",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "나이지리아, 에볼라 종식 선언…42일간 추가 확진 없어",
-              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1KQklTWkg4Y2xyemd5cnRzMlhsSUdoQnhMSU1VYmpVdVVNbHJfNFpzZmZwMGtibWJhQlFtOUJLcXRyVHc3Q1NMRTlJbEkyYXU0djhhQTRJLXloa0FGa3lJTUJ2NDhSTGlpeWhPMmVPQjfSAXBBVV95cUxNSkJJU1pIOGNscnpneXJ0czJYbElHaEJ4TElNVWJqVXVVTWxyXzRac2ZmcDBrYm1iYUJRbTlCS3F0clR3N0NTTEU5SWxJMmF1NHY4YUE0SS15aGtBRmt5SU1CdjQ4UkxpaXloTzJlT0I3?oc=5",
-              "source": "데일리굿뉴스",
-              "publishedAt": "2026-12-07T21:32:21.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "나이지리아, 에볼라 종식 선언…진원지 민주콩고는 계속 확산",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85UmVTN0tHQUh3ckZydkJRS2pLVGlJcDhScWZkdGZfMEpzZ1psMkdmcllFbGhfMVQwRVRVbUdLdkh2Y3hlYnNfYmU4azhtRXlLaDgxazJQVFZ2UkXSAWBBVV95cUxNN1lmMG1pT1ZNc2JkejFULTB3ZGY1ajhsZHRtcVM4V1hPWWZMaE03ZEZ1ejZOWFBialRzNk9ma0hpQTJjUy1UUlJHY2YycDQtM2pQWFY0OGE1RGgzRWFTT0w?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-07T19:15:37.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "이스라엘 아이젠코트, 정권교체 성공…네타냐후 실각",
+          "title": "이스라엘 새정부 출범 이틀만에 가자지구 공격",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
-          "span": "12.07~12.11",
-          "days": 2,
+          "span": "12.13",
+          "days": 1,
           "hasPress": false,
           "sourceCount": 1,
-          "articleCount": 2,
+          "articleCount": 1,
           "articles": [
             {
-              "title": "이스라엘 아이젠코트, 정권교체 성공…네타냐후 실각",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9sOXVmbGNRcGhsNkZ3RFVyYmZaekljQl83MVJJVElmWkFvNEZEcm52VWJSQXRTUWtsMkNac1MwbzdNWjN4ZFpUb3JLR19YUVNmcmRTNHA1NUFjSTFKR29JLWxJNjhGb2p0dUpfdHhXeGNtYUFu?oc=5",
+              "title": "이스라엘 새정부 출범 이틀만에 가자지구 공격",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE05c082Q3BRX2piOXBZbzVyUTl1TmpIM0RrMjlqaGZveXdDa2J4Q0U4MTdLVXg2T1NfUlJyejNObW1WOHhYQzNTWkJUUlcxQWd0bzNjWFhSV1drODdDUHFWZzd5MUxvQWMzUTUzRW1YZmYzQXJL?oc=5",
               "source": "연합뉴스 한민족센터",
-              "publishedAt": "2026-12-10T20:25:19.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "이스라엘 아이젠코트, 새 정부 구성 선언…네타냐후 실각 가시화",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9VOWRvNHNReWx4eU1BLTZ6SHI3d2ZEdlE5MXBTVlQ0MzV0dXVvb0ZTVU5EdzN3VjlKTElVMmdWc0ptQTZsc3RfTEhUTXJfdHhoU1plZmE0U3k4YVZDX2QxUzliYS1sd1ZNS2V6WXM3b0ZBemlJ?oc=5",
-              "source": "연합뉴스 한민족센터",
-              "publishedAt": "2026-12-06T19:36:16.000Z",
+              "publishedAt": "2026-12-12T15:09:43.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "마크롱·해리왕자·올트먼·게이츠 등 여권 정보 털려",
+          "title": "푸토시: 아프리카 달팽이 사건 이후 외래 침입종 조사.",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
@@ -702,10 +691,10 @@
           "articleCount": 1,
           "articles": [
             {
-              "title": "마크롱·해리왕자·올트먼·게이츠 등 여권 정보 털려",
-              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAyQTNSN0FfMkhIbHJ6WUJlbnBMUVBpV3gtcFBLd3hjbEY5c2tFQVlPUldnSlZNQS1VMmhpNkhtZ3hFeklDNkZlaDBBVWNMbXVmUjlxYmVEZEdhbkJjSEgzYUl5ZWt2WnhuZHI4ZUxNZ1lOXzM4OExHetIBeEFVX3lxTFAyQTNSN0FfMkhIbHJ6WUJlbnBMUVBpV3gtcFBLd3hjbEY5c2tFQVlPUldnSlZNQS1VMmhpNkhtZ3hFeklDNkZlaDBBVWNMbXVmUjlxYmVEZEdhbkJjSEgzYUl5ZWt2WnhuZHI4ZUxNZ1lOXzM4OExHeg?oc=5",
-              "source": "뉴시스",
-              "publishedAt": "2026-12-11T15:27:34.000Z",
+              "title": "푸토시: 아프리카 달팽이 사건 이후 외래 침입종 조사.",
+              "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNDJYNk9KNUkzdkVIOFFVUjJoRTMtWFBlWXBuSTA1NWZyYl9PTGdIUTRoR2RuMDdDd2VsVU9YUVlkbkdxaWt5bXlTSjFJM0tFZkhxRktEZy1RZ1ZEbFRsTE1XQVNuYkxhSHphWVlTZnRsSmQ2eldWbE1XazBWX3BDVVVqRlI2NWNQOW1IMVRXZE9rUQ?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-12T07:00:17.000Z",
               "kind": "news"
             }
           ]

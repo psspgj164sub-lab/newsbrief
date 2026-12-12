@@ -11,7 +11,7 @@
     "monthsAvailable": 6,
     "monthsTotal": 6
   },
-  "updatedAt": "2026-12-11T21:30:56.635Z",
+  "updatedAt": "2026-12-12T21:32:40.742Z",
   "trends": {
     "months": [
       "2026-07",
@@ -31,18 +31,7 @@
           12.9,
           6.6,
           9.5,
-          5.9
-        ]
-      },
-      {
-        "word": "급락",
-        "values": [
-          8.1,
-          3.7,
-          0,
-          11.2,
-          6,
-          12.8
+          6.1
         ]
       },
       {
@@ -53,7 +42,18 @@
           10.9,
           8.6,
           4,
-          3.8
+          5.4
+        ]
+      },
+      {
+        "word": "급락",
+        "values": [
+          8.1,
+          3.7,
+          0,
+          11.2,
+          6,
+          13.5
         ]
       },
       {
@@ -64,7 +64,7 @@
           0,
           3.6,
           6,
-          10.4
+          10.5
         ]
       },
       {
@@ -75,7 +75,7 @@
           4.5,
           8.6,
           3.5,
-          9.7
+          9.5
         ]
       },
       {
@@ -86,7 +86,7 @@
           5.9,
           7.1,
           4,
-          3.1
+          3.4
         ]
       },
       {
@@ -97,29 +97,29 @@
           9.9,
           3.6,
           8,
-          4.5
+          5.7
         ]
       },
       {
-        "word": "상승",
+        "word": "역대",
         "values": [
           0,
-          4.5,
-          6.4,
-          7.1,
-          4.5,
-          4.8
+          6,
+          10.9,
+          0,
+          7,
+          4.4
         ]
       }
     ],
     "rising": [
       {
-        "word": "급락",
-        "change": 59
+        "word": "최대",
+        "change": 146
       },
       {
-        "word": "최대",
-        "change": 124
+        "word": "급락",
+        "change": 65
       },
       {
         "word": "증안펀드",
@@ -127,15 +127,15 @@
       },
       {
         "word": "AI",
-        "change": 87
+        "change": 84
       },
       {
-        "word": "수상",
-        "change": null
+        "word": "역대",
+        "change": 90
       },
       {
-        "word": "트럼프",
-        "change": null
+        "word": "연준",
+        "change": 235
       }
     ],
     "falling": [
@@ -144,40 +144,36 @@
         "change": -100
       },
       {
-        "word": "기준금리",
-        "change": -57
-      },
-      {
         "word": "한은",
-        "change": -57
+        "change": -71
       },
       {
-        "word": "하락",
-        "change": -45
+        "word": "기준금리",
+        "change": -55
+      },
+      {
+        "word": "코스닥",
+        "change": -42
       }
     ]
   },
   "stats": {
-    "articles": 1293
+    "articles": 1300
   },
   "ai": false,
   "headline": "최근 6개월 경제: 「코스피 장초반 4%대 급락에 매도 사이드카 발동」",
-  "overview": "2026.07부터 2026.12까지 6개월치 경제 기사 1,293건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「코스피 장초반 4%대 급락에 매도 사이드카 발동」(5개월), 「한은, 기준금리 연 3%로 인상...2회 연속 인상」(2개월), 「8월 수출 983억달러로 역대 3위…반도체 사상 최대」(2개월)입니다. 기간 후반으로 갈수록 급락, 최대, 증안펀드, AI 언급은 늘고, 연속, 기준금리, 한은 언급은 줄었습니다.",
+  "overview": "2026.07부터 2026.12까지 6개월치 경제 기사 1,300건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「코스피 장초반 4%대 급락에 매도 사이드카 발동」(5개월), 「한은, 기준금리 연 3%로 인상...2회 연속 인상」(2개월), 「8월 수출 983억달러로 역대 3위…반도체 사상 최대」(2개월)입니다. 기간 후반으로 갈수록 최대, 급락, 증안펀드, AI 언급은 늘고, 연속, 한은, 기준금리 언급은 줄었습니다.",
   "keyPoints": [],
   "issues": [
     {
       "title": "코스피 장초반 4%대 급락에 매도 사이드카 발동",
       "span": "2026.07~2026.12",
       "monthCount": 5,
-      "articleCount": 28,
+      "articleCount": 21,
       "summary": "",
       "headlines": [
         {
           "title": "코스피 장초반 4%대 급락에 매도 사이드카 발동",
-          "source": "2026.12"
-        },
-        {
-          "title": "AI 자금난 · 미 긴축 우려에 코스피 급락...매도 사이드카 발동",
           "source": "2026.12"
         },
         {
@@ -187,21 +183,18 @@
         {
           "title": "코스피 4%대 급락‥11거래일 만에 '매도 사이드카' 발동",
           "source": "2026.10"
+        },
+        {
+          "title": "코스피, 6,300선 회복…코스닥 매수 사이드카",
+          "source": "2026.08"
         }
       ],
       "articles": [
         {
-          "title": "코스피, 5.4% 급락에 5,100선 붕괴...외인 대규모 매도",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1yeURMVktyRlQ3ODAtVlF3Tk5KNV9nM3k4Q2ZYVTh3WENCLU5LT2J6TjdZbGFJblZBZDE0Q3FaUW85MGYzOTlLWFZDaTNYNUc4UW5HcVM5bXo3ZUtCVEE?oc=5",
-          "source": "YTN",
-          "publishedAt": "2026-12-11T07:33:00.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "AI 자금난 · 미 긴축 우려에 코스피 급락...매도 사이드카 발동",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBGbGVMOEI2aEt5SVhGTlg5bkUtSlZDTDg1SjNEQ25lX2JMTV9sMy1YaXFJVmxidDRLR3FSLVdlU2RTd1dfUC0wN1NIbEsxdGhKem5xeDBOQXNUWmdmR1E?oc=5",
-          "source": "YTN",
-          "publishedAt": "2026-12-11T09:37:00.000Z",
+          "title": "코스피, 미국發 AI쇼크에 장중 4%대 급락…매도 사이드카 발동",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1uM0FsQl9QdXkyNTU4bnBFYVRhVy1JTEVyM0EwNWNxNk9Fcnl6R1pLT3BBamdBUzNQWU1Gck5mSW1EekVKTEtlQnd2V05lVVZfRXJOX0owVEZ6SU5W?oc=5",
+          "source": "티제이비",
+          "publishedAt": "2026-12-11T00:35:31.000Z",
           "kind": "news"
         },
         {
@@ -360,29 +353,6 @@
       "whyItMatters": ""
     },
     {
-      "title": "엠오티, 제63회 무역의 날 ‘1000만불 수출의 탑’ 수상",
-      "span": "2026.12",
-      "monthCount": 1,
-      "articleCount": 12,
-      "summary": "",
-      "headlines": [
-        {
-          "title": "엠오티, 제63회 무역의 날 ‘1000만불 수출의 탑’ 수상",
-          "source": "2026.12"
-        }
-      ],
-      "articles": [
-        {
-          "title": "조이포라이프, 제63회 무역의 날 ‘2천만불 수출의 탑’ 수상",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBpX1NNdDIwTnc4MUd6Vk9ITWVZUFFNNzFoR1l1Z0EtWmJWZVIyRkpkYkNLMV91WlI5NVFNUHFrSjAyN1FnTWhvRWFQQ1pTdVliUmp6akR3SUxoeEtabWdHcTZDYXo?oc=5",
-          "source": "서울경제TV",
-          "publishedAt": "2026-12-11T06:48:27.000Z",
-          "kind": "news"
-        }
-      ],
-      "whyItMatters": ""
-    },
-    {
       "title": "코스피, 증안펀드 기대감에 6.2% 급등…'5천피' 탈환(종합)",
       "span": "2026.11",
       "monthCount": 1,
@@ -417,23 +387,46 @@
       "whyItMatters": ""
     },
     {
-      "title": "12월 초순 수출 377억달러 '역대 최대'…반도체 243.8% 급증하며 견인",
+      "title": "12월 1~10일 수출 377억 달러…역대 최대",
       "span": "2026.12",
       "monthCount": 1,
       "articleCount": 6,
       "summary": "",
       "headlines": [
         {
-          "title": "12월 초순 수출 377억달러 '역대 최대'…반도체 243.8% 급증하며 견인",
+          "title": "12월 1~10일 수출 377억 달러…역대 최대",
           "source": "2026.12"
         }
       ],
       "articles": [
         {
-          "title": "12월 초 수출 377억달러 '역대 최대'…반도체 비중 48.1%",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA4eG5DaG1RRXRCU21Da0NUSmQxU0NkNFBlU2FGeFR3enVQcHdGOHFfNmVnY19IZlFVQ2tTRU5wRTJzYXRMTXZaeENTTzk1WGFvUGlZYUwweFd1b1JyejlybW9CNEhwODBpUmc?oc=5",
-          "source": "한국면세뉴스",
-          "publishedAt": "2026-12-11T05:16:56.000Z",
+          "title": "12월 1~10일 한국 수출 377억 달러 역대 최대… 연간 누적 수출 1조 894억 달러 돌파",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wNmNDSG9uQUVVWjZxbXVacTRNNk9ZTm5uTE1pWU5QMjV2MEtsSmR1b1ZjWVNhRE4tNFJOdFNQZmltTjd0Q1N1RUVtZ2pfaDh0aTdhaE5IeFEwcVVtTzR6TDFIaERlSkRDelM5cGlONmE?oc=5",
+          "source": "굿모닝베트남미디어",
+          "publishedAt": "2026-12-12T11:05:31.000Z",
+          "kind": "news"
+        }
+      ],
+      "whyItMatters": ""
+    },
+    {
+      "title": "알에프메디컬, 제63회 무역의 날 '1천만불 수출의 탑' 수상",
+      "span": "2026.12",
+      "monthCount": 1,
+      "articleCount": 6,
+      "summary": "",
+      "headlines": [
+        {
+          "title": "알에프메디컬, 제63회 무역의 날 '1천만불 수출의 탑' 수상",
+          "source": "2026.12"
+        }
+      ],
+      "articles": [
+        {
+          "title": "조이포라이프, 제63회 무역의 날 ‘2천만불 수출의 탑’ 수상",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBpX1NNdDIwTnc4MUd6Vk9ITWVZUFFNNzFoR1l1Z0EtWmJWZVIyRkpkYkNLMV91WlI5NVFNUHFrSjAyN1FnTWhvRWFQQ1pTdVliUmp6akR3SUxoeEtabWdHcTZDYXo?oc=5",
+          "source": "서울경제TV",
+          "publishedAt": "2026-12-11T06:48:27.000Z",
           "kind": "news"
         }
       ],
@@ -463,7 +456,7 @@
     },
     {
       "date": "2026.12",
-      "event": "엠오티, 제63회 무역의 날 ‘1000만불 수출의 탑’ 수상"
+      "event": "코스피 장초반 4%대 급락에 매도 사이드카 발동"
     }
   ],
   "outlook": ""
