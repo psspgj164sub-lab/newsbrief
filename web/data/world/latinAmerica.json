@@ -2,14 +2,14 @@
   "region": "latinAmerica",
   "label": "중남미",
   "range": {
-    "from": "2026-12-07",
-    "to": "2026-12-13"
+    "from": "2026-12-08",
+    "to": "2026-12-14"
   },
-  "updatedAt": "2026-12-12T21:32:46.248Z",
+  "updatedAt": "2026-12-13T21:25:57.974Z",
   "ai": false,
-  "overview": "최근 1주 중남미 관련 국내 언론 기사 242건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 경제 분야의 「정부, 중남미 핵심광물에 최대 5억달러 금융지원…韓기업 참여 추진」(기사 6건)입니다.",
+  "overview": "최근 1주 중남미 관련 국내 언론 기사 233건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 전쟁·안보 분야의 「무장갱단 “마약왕 구하라”… 볼리비아 병원서 총격전」(기사 6건)입니다.",
   "stats": {
-    "articles": 242
+    "articles": 233
   },
   "themes": {
     "economy": {
@@ -18,30 +18,30 @@
       "keywords": [
         {
           "word": "하락",
-          "count": 15
+          "count": 13
         },
         {
           "word": "마감",
-          "count": 15
+          "count": 11
         },
         {
-          "word": "AI",
-          "count": 10
+          "word": "동결",
+          "count": 6
         },
         {
-          "word": "핵심광물",
-          "count": 9
+          "word": "중앙은행",
+          "count": 6
         },
         {
-          "word": "증시서",
-          "count": 9
+          "word": "미국",
+          "count": 6
+        },
+        {
+          "word": "상승",
+          "count": 6
         },
         {
           "word": "협력",
-          "count": 7
-        },
-        {
-          "word": "최대",
           "count": 6
         },
         {
@@ -51,69 +51,55 @@
       ],
       "items": [
         {
-          "title": "정부, 중남미 핵심광물에 최대 5억달러 금융지원…韓기업 참여 추진",
+          "title": "美, G20 앞두고 멕시코에 301조 카드…\"구조적 과잉생산\"",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "수은, 미주투자공사와 5억달러 금융협력…중남미 핵심광물 확보 지원",
-              "source": "뉴시스"
+              "title": "미국, G20 앞두고 멕시코에 301조 카드…\"구조적 과잉생산\"",
+              "source": "news.sbs.co.kr"
             },
             {
-              "title": "정부, 중남미 핵심광물 공급망에 최대 5억 달러 금융지원 및 AI 협력 확대",
-              "source": "https://www.2news.co.kr/"
+              "title": "美, G20 앞두고 멕시코에 ’301조' 압박… 추가 관세 가능성",
+              "source": "Chosunbiz"
             },
             {
-              "title": "정부, 중남미 핵심광물 5억달러 금융지원…AI 협력 확대",
-              "source": "더팩트"
+              "title": "美, 멕시코 정책에 301조로 제동…추가 관세 가능성",
+              "source": "아주경제"
             }
           ],
-          "span": "12.06~12.07",
-          "days": 2,
+          "span": "12.13",
+          "days": 1,
           "hasPress": false,
-          "sourceCount": 5,
-          "articleCount": 6,
+          "sourceCount": 4,
+          "articleCount": 4,
           "articles": [
             {
-              "title": "수은, 미주투자공사와 5억달러 금융협력…중남미 핵심광물 확보 지원",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9mczd1eE9NWkM0V216eWRHZFlfdVNrcTlra2FNLUxKN2RJSW53N2EwTHQ5ZnpkZFR5ZkVPQkNuMnJiMGJTY1dXSEVGLUdZQjdjTjNBdUpEMmFkYm96NTM0N9IBeEFVX3lxTFBGUVBnTU0xamhoWC02bDkzVXExcG9lamdfMkFmT2xHSkFrQzduWHNkcHVaaVlxazRWMG1HbF82V0tzUTE3TEYzLWVvME5KVUdpaTJtT1hoZ1dpRlMwR0ZwUlRXV2NoZzNNLXR6c0UzaHdTRWl4Mng2YQ?oc=5",
-              "source": "뉴시스",
-              "publishedAt": "2026-12-07T01:23:06.000Z",
+              "title": "미국, G20 앞두고 멕시코에 301조 카드…\"구조적 과잉생산\"",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Ibk5ISXgta1BreDQ5Q3NCdWMtbTA1LWZWbFdHdzd6QnJ0Z0x6ZFp2Z2dGZ1dKa1FjRVRRUHFJUW1XeGE4cHFnaC02QWZ4ZWliRmsxYjZSNmQ0WUVqcmR1ZG9HdzV4dw?oc=5",
+              "source": "news.sbs.co.kr",
+              "publishedAt": "2026-12-13T13:11:00.000Z",
               "kind": "news"
             },
             {
-              "title": "정부, 중남미 핵심광물 공급망에 최대 5억 달러 금융지원 및 AI 협력 확대",
-              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTRkY1VXJ0c1ZHMktRNEZrU25EVGNRdVpPbWMwSWlhMkJRaF9NNFBudHJ6WEptVVpuRFZaVFkwc190YmtDaGVCZVg5LVVIYTYtanNPUHd2dnlrU09TYUxXM1lpNEpTLVB2?oc=5",
-              "source": "https://www.2news.co.kr/",
-              "publishedAt": "2026-12-06T08:44:00.000Z",
+              "title": "美, G20 앞두고 멕시코에 ’301조' 압박… 추가 관세 가능성",
+              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxONjIyOE5mU3o3QW51TXc4cE1EN3djaE1kcUlraUxwZGRNaTd2alpwUERkbEhKU3h1Q1JVcmRxNDNFNTVxd1dKQ0RiX3JfUXFoZzl0a1FRVlhsUkFZdl8zZ2JfaXM4Y0k0SlpjR044ckJXNldkNDJsOEtBT093NTN4a0Nac1lmVEtyMGZKLS1UOV8zSHpqbEhRaU1mSWZ5d9IBsgFBVV95cUxQc2RpaXBiVS1nSERWOEdIMmdGSDhoXzlRbS1mOXVCQWFIa1dYVFVEWEVOVU5iMU5qQWFTV3ZzN1RDalpHdGo5YktJOVR3QnRaczdYYmtiS1p1VU52VDMyU2U5ejNVUG5yVzZHSGw1TldNWVNEXy16NG45XzdNblBHRWpCZUJTbk1Sc2hfODBBamtpZmo2RHFVU0xpb053emdwN25oMFg1TFlZc0YtLU51Ykhn?oc=5",
+              "source": "Chosunbiz",
+              "publishedAt": "2026-12-13T12:18:00.000Z",
               "kind": "news"
             },
             {
-              "title": "정부, 중남미 핵심광물 5억달러 금융지원…AI 협력 확대",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5od1BLeFBTb21GdDNjV3Z4Q1hpbVNzR0piaGhTVUs0dHRqSktLVTE5aF93cnVmY2dGXzFoTVBLN1lNMHgyTDVtY25ZRHo3VTJuS1pQU3hnUzlsZ9IBVEFVX3lxTFBaLTBOOE1HdXNjdV85ZUVRQ0t2YUItQXIwMkluMkFoeDBKVS1mYVBDR3YtS1pZNlBXcU94N0ZPTGpzQ3ZYYWZxX1BVRkJkcjZfUFFTSA?oc=5",
-              "source": "더팩트",
-              "publishedAt": "2026-12-06T07:44:37.000Z",
+              "title": "美, 멕시코 정책에 301조로 제동…추가 관세 가능성",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wSkhJX1FSU05hSkZ6ZFVPR2RRNlRZRHlYM3pMZ1A2TEZydUZ4SW83YWdrWWh6VFYwVTBpUkZvRDBxWHAzRjE4NC1VaU14bXMzTjNvQmdRcThOZ9IBWEFVX3lxTE9jUWp5WXZnbDEtWnZGUU9qcTE0b2tIYXk4Uk91WEMzRGlZZThZT19MTzBIdlcyVG8wV29PN2RMQ25oQ3NySWZIaXFyeGw4WTFsdy1iRk4zOHg?oc=5",
+              "source": "아주경제",
+              "publishedAt": "2026-12-13T11:26:41.000Z",
               "kind": "news"
             },
             {
-              "title": "정부, 중남미 핵심광물에 최대 5억달러 금융지원…韓기업 참여 추진",
-              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ITjdsUG9CV3dLV3FmclNoaTYyNWluVHVyUWtRREJTUUdSb2lnbXVWb1dGRkEwMFhtRURtNG8tbUJ0Z3NLRHBWdS1QYzkyeGFZVEp1UW02emFya1BmN29vaHpQVmFsaVJ2YVl30gFwQVVfeXFMUHM0TVhPOWs3N2RuWE5QVjRob3lLUW4yU0U0aS1uUnZ5ZXhSVGJENFBiZXVPWUl5SlAtcUhOTEhpVFozX2pONnkzTXhkYXk1RkVKVGdxdHpLclRFUGt2YzAwaG9RMDZUY3J5bkNKajhjeQ?oc=5",
-              "source": "머니투데이",
-              "publishedAt": "2026-12-06T07:11:13.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "중남미 핵심광물에 최대 5억 달러 금융지원…AI 사업·투자 추진",
-              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4xY1JrLWloNHcwRmRkYlJ3QWwwYUVvTDhLNlloMVNjb1YxQUJtS04tM2xpQ3ppb0RrMDVqQXlZU09NZXFkeF8zMkpzUldKRkF5X2dzWA?oc=5",
-              "source": "뉴스1",
-              "publishedAt": "2026-12-06T07:00:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "정부, 중남미 핵심광물에 최대 5억弗 금융지원…韓기업 참여 추진",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YUXM3TnlQeGg3MTU2N0xIV1BsR01VM0x0Zlc5bWVtWDM5YTFOTHJPSEpocW96M2gyeXVpdElhOG1HZHA1Uy1ra1NsLVZoX0lmUFhwYmJMZEdyc3Y4MmQ4cdIBeEFVX3lxTE5xWFBZMjZvTmRqeWU3cUdfWEZuemprTG56UDV0MUhoNHFGc1QzQkw5bGhvN2xWMHRHQzNNVm0wSVhCLUJGYlVJcjZpbEZOemEzWnVMZVA2bFRmV0NNdUtfV0t0V0hPOW9LMFpJdUd1ZFRxdUNyUy05Qg?oc=5",
-              "source": "뉴시스",
-              "publishedAt": "2026-12-06T07:00:00.000Z",
+              "title": "美, G20 앞두고 멕시코에 301조 카드…\"구조적 과잉생산\"",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5jaGlBY0F5cXdFbVFINGJkRmFSUlRLd3Q3OHpXT05WUnJ4cFItcU9ldGl4NG81LW14YnBHU3JTM2toRmprYWZzRlJCUkFDa1BKTWZBVUxEeTE2YURib19SMtIBYEFVX3lxTE5jaGlBY0F5cXdFbVFINGJkRmFSUlRLd3Q3OHpXT05WUnJ4cFItcU9ldGl4NG81LW14YnBHU3JTM2toRmprYWZzRlJCUkFDa1BKTWZBVUxEeTE2YURib19SMg?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-13T11:11:43.000Z",
               "kind": "news"
             }
           ]
@@ -211,7 +197,7 @@
           "articles": [
             {
               "title": "브라질, 기준금리 13.75% 동결…\"인플레 압력에 긴축 기조 유지\"",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBiVkZKZ3J0d20wMWUyUWRueGVueno3NEl5VTVpWjQzbFhJbTdjSWI1WUZYUFB2bl9SVWFXYTZfT0ZieGZRdFM5R3JTUDRRdFVwa0dwLXB6Q3lYaG9kSFdhWdIBeEFVX3lxTE1lekdXejVCOElZV3NmZV9MdHhHWi16TkhVNzAyM2xIc0gzeGI2aVNKQXVhZ2JiTDMwX25HSWVIamFka3g2cTZWYmNCQXk0dWRwdUdlVWVyX2JNYWQtX1dDa1gwZE9UaEQzYjdwck0zWWhzdjUyQ2E5WA?oc=5",
+              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1lekdXejVCOElZV3NmZV9MdHhHWi16TkhVNzAyM2xIc0gzeGI2aVNKQXVhZ2JiTDMwX25HSWVIamFka3g2cTZWYmNCQXk0dWRwdUdlVWVyX2JNYWQtX1dDa1gwZE9UaEQzYjdwck0zWWhzdjUyQ2E5WNIBeEFVX3lxTE1lekdXejVCOElZV3NmZV9MdHhHWi16TkhVNzAyM2xIc0gzeGI2aVNKQXVhZ2JiTDMwX25HSWVIamFka3g2cTZWYmNCQXk0dWRwdUdlVWVyX2JNYWQtX1dDa1gwZE9UaEQzYjdwck0zWWhzdjUyQ2E5WA?oc=5",
               "source": "뉴시스",
               "publishedAt": "2026-12-10T05:44:47.000Z",
               "kind": "news"
@@ -296,11 +282,19 @@
       "summary": "",
       "keywords": [
         {
-          "word": "세계",
-          "count": 5
+          "word": "미국",
+          "count": 6
         },
         {
           "word": "트럼프",
+          "count": 6
+        },
+        {
+          "word": "체포",
+          "count": 5
+        },
+        {
+          "word": "마약왕",
           "count": 5
         },
         {
@@ -312,15 +306,7 @@
           "count": 5
         },
         {
-          "word": "마약왕",
-          "count": 5
-        },
-        {
-          "word": "체포",
-          "count": 4
-        },
-        {
-          "word": "미국",
+          "word": "세계",
           "count": 4
         },
         {
@@ -398,7 +384,87 @@
           ]
         },
         {
-          "title": "[뉴시스 선정 2026 국제 10대뉴스⑨] 美, 마두로 체포·축출…돈로주의 논란",
+          "title": "시진핑, G20 참석차 미국 도착…반도체 갈등 속 미·중 무역 휴전 연장 주목",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "12.14",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 1,
+          "articles": [
+            {
+              "title": "시진핑, G20 참석차 미국 도착…반도체 갈등 속 미·중 무역 휴전 연장 주목",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBvUjB6UDY2RnVDaGtQNEpSeFk4SnhKUlplUWRTWGRPOUFGbUR2cU1RdkFudGRZbjZKR1NFMXpfMWlwcmJ4WkhoSU9RT1pIWk1uck9meTFJYnFzb0wxUmF0SzJ0cGlRZ3VTNFlJMUNHTQ?oc=5",
+              "source": "한겨레",
+              "publishedAt": "2026-12-13T21:15:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "세계 짓누른 이란전쟁…트럼프는 대가로 의회 잃었다[뉴스1 선정 국제 10대뉴스]",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "12.14",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 1,
+          "articles": [
+            {
+              "title": "세계 짓누른 이란전쟁…트럼프는 대가로 의회 잃었다[뉴스1 선정 국제 10대뉴스]",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1jSW5vQlBIblJ1VVNwV2FRekFidDhuckRxWHJPclZORHYtNkJsakQ1MjMtOWRNeHBZR1lZVVBKZDJHQlQ3TWIyM0NEZVNGdnN5bnBlNV9GcXBDcVk5?oc=5",
+              "source": "뉴스1",
+              "publishedAt": "2026-12-13T21:00:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "포클랜드 전쟁의 교훈…중국에 미국의 자제 지속 기대 말아야",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "12.14",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 1,
+          "articles": [
+            {
+              "title": "포클랜드 전쟁의 교훈…중국에 미국의 자제 지속 기대 말아야",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9fRkdsT2d4R3k0RzVDT0tOZTZTaFBWSndpUXQ2V3Z6Z0dyNmFQZ0FlRjQ3aGl6aE8zS01OT3k0dTNsMXVLa0h0YkF6bC1GMTZwQkpUdmdleW8wamg10gFcQVVfeXFMT19GR2xPZ3hHeTRHNUNPS05lNlNoUFZKd2lRdDZXdnpnR3I2YVBnQWVGNDdoaXpoTzNLTU5PeTR1M2wxdUtrSHRiQXpsLUYxNnBCSlR2Z2V5bzBqaDU?oc=5",
+              "source": "토큰포스트",
+              "publishedAt": "2026-12-13T17:20:48.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "\"카스트로 망명하라\"… 트럼프, 쿠바 정권교체 작전 카운트다운",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "12.14",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 1,
+          "articles": [
+            {
+              "title": "\"카스트로 망명하라\"… 트럼프, 쿠바 정권교체 작전 카운트다운",
+              "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTGVaS25XQm1LVUpkZ1pYRllSM1h3LWhfNjh4M0hyS09iU2hCWWE0QllHeXJtaUd0d245ZE1JT1BTWl9BTTlzVUZoWTBuTFllcVJfcnVETklVOWhKRkFIYVpmdE8yT09WWG9ydGQ2cV9ZVG84V1JSaG5acXFGWWM1a3l2cDJlTEJOSnR6UmZuU01iMkVDSFFNRW9IV1I?oc=5",
+              "source": "조선일보",
+              "publishedAt": "2026-12-13T15:44:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "베네수엘라 다음은 쿠바인가… 美 망명 압박에 쿠바 “침공 땐 피바다”",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
@@ -409,90 +475,10 @@
           "articleCount": 1,
           "articles": [
             {
-              "title": "[뉴시스 선정 2026 국제 10대뉴스⑨] 美, 마두로 체포·축출…돈로주의 논란",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxa3o1SFBRUjNVNDlOcENjNE5WREpid1VPVDc5aVpLNGdBZi1rVkF1SHRROVlWd1lVc3dOS1BjYzV0SlpYN3V0OXBTbkU2LTA1d0ZfMlVUSHhiSzlNNl94c9IBeEFVX3lxTE9hNUwzNm9hN3Bmbm1HVGRKWmo0ME5STHRfU3FFRnlrQ05LV3lrX3p0NXdhckhxNS1STW13OGlxUDkxUjdMQWVHc252R3dJcmRxM09sRHRLNDVpZHQwMjdmVWVYMnhMUmV1bjlVeFF6TGRMUGpOZTRESQ?oc=5",
-              "source": "뉴시스",
-              "publishedAt": "2026-12-12T21:08:00.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "2026년 세계 10대 뉴스…이란 전쟁·미중 무역전쟁·트럼프 중간선거 패배",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "12.12",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 1,
-          "articles": [
-            {
-              "title": "2026년 세계 10대 뉴스…이란 전쟁·미중 무역전쟁·트럼프 중간선거 패배",
-              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8tSENJeXN0akE2a1ZvQThoT3VmeFBERmFZQjVLU1ZnUzNSQzFIRWljSW1ubnR4a0xuakxHanpZbHd6RVlVbGp3dThnWWJOaTRfVzNxTnI2Tjgta2dMcVFPWWNMaDd0NG1uQUtMa0NXbw?oc=5",
-              "source": "강릉뉴스",
-              "publishedAt": "2026-12-12T10:49:45.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "미국은 베네수엘라에 5억 달러 이상의 현금을 송금했습니다.",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "12.12",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 1,
-          "articles": [
-            {
-              "title": "미국은 베네수엘라에 5억 달러 이상의 현금을 송금했습니다.",
-              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOM29Gak9MMzA2N0ZnbWNpOEFHYkNOTkFvbDJYRFAwS0paWDJmMjBKMzhuV0Q1UUdzMUY5MVJ3bGZwRjVBWVRGMk5yanVteFpwUndGRDF2TXIzb1VSaTFlWjF0YmxNSkJRb1JRNlQ1b0RjNEJFbWlRaWVPeTlnX3dFaVBB?oc=5",
-              "source": "Vietnam.vn",
-              "publishedAt": "2026-12-12T09:19:42.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "멕시코 ‘마약과의 전쟁은 이제 그만’ 20년 추모 집회",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "12.12",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 1,
-          "articles": [
-            {
-              "title": "멕시코 ‘마약과의 전쟁은 이제 그만’ 20년 추모 집회",
-              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBHMHFyaWhwT0pPbzY1N3h0Q3RKZmNETUk0bzZsODJtR3pOalpiZ01OU290UkM4b01zYUo2ZldoSEJRUlotMTlFa0pvQm0xWGNvaVVNZ05GMDRoeWN1YWttUExtcmdWSVJJclh6VzRXalY5LTlGc3N0Nw?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-12T07:11:47.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "네타냐후에 지친 트럼프 \"아이젠코트 신임 이스라엘 총리에 기대감\" CNN",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "12.12",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 1,
-          "articles": [
-            {
-              "title": "네타냐후에 지친 트럼프 \"아이젠코트 신임 이스라엘 총리에 기대감\" CNN",
-              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5SeWpsNlRpc1RrcllaeHRjeTRlaFdNSmJsRzIxUmhMZENOR0ZKVF8zTUo3QVgxeXpDcE5SQW5zaUNLUGRzMFJFamt2VzFzbFVKQkF3OHF1bzVObzJnMThvcGJnQy1YcVE4S2Y0R200QQ?oc=5",
-              "source": "여성신문",
-              "publishedAt": "2026-12-12T02:02:09.000Z",
+              "title": "베네수엘라 다음은 쿠바인가… 美 망명 압박에 쿠바 “침공 땐 피바다”",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16cHROSXNmbWFIMk9HdEJiYmJIWDBuekh1d2FjUWpXTGg4b2ROSDNJOS1wVUhyREpGZ3NGeGg5aWdJU3QzNk9HU3RnWDNqdy1zdmtXeUhqM01MU1VSNVN3NEJZNFZiM0Jvb1E?oc=5",
+              "source": "천지일보",
+              "publishedAt": "2026-12-13T12:25:00.000Z",
               "kind": "news"
             }
           ]
@@ -504,11 +490,23 @@
       "summary": "",
       "keywords": [
         {
+          "word": "미국",
+          "count": 10
+        },
+        {
+          "word": "협력",
+          "count": 8
+        },
+        {
+          "word": "압박",
+          "count": 7
+        },
+        {
           "word": "발행",
           "count": 7
         },
         {
-          "word": "미국",
+          "word": "관세",
           "count": 7
         },
         {
@@ -516,27 +514,76 @@
           "count": 6
         },
         {
-          "word": "룰라",
+          "word": "체포",
           "count": 6
         },
         {
-          "word": "베네수",
-          "count": 6
-        },
-        {
-          "word": "달러",
-          "count": 6
-        },
-        {
-          "word": "AI",
-          "count": 6
-        },
-        {
-          "word": "협력",
-          "count": 6
+          "word": "마두",
+          "count": 5
         }
       ],
       "items": [
+        {
+          "title": "미국, G20 앞두고 멕시코에 301조 카드…\"구조적 과잉생산\"",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "美, G20 앞두고 멕시코에 ’301조' 압박… 추가 관세 가능성",
+              "source": "Chosunbiz"
+            },
+            {
+              "title": "美, 멕시코 정책에 301조로 제동…추가 관세 가능성",
+              "source": "아주경제"
+            },
+            {
+              "title": "미국, G20 앞두고 멕시코에 301조 압박…“구조적 과잉생산”",
+              "source": "KBS 뉴스"
+            }
+          ],
+          "span": "12.13",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 5,
+          "articleCount": 5,
+          "articles": [
+            {
+              "title": "미국, G20 앞두고 멕시코에 301조 카드…\"구조적 과잉생산\"",
+              "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeEZMenhTTERuYkxjNUppU2lCTHlWZ3RzdEpsRlBVMnc1aktIczU4UVRlcC1jbmlpWTFxVjYtdmR3aDBWejJKampQc3ROZnhQNmpDbzNabkZWalp5TlVTcDBpQ01FQ0NVQUlyaWlhVG5wRy00S2p4blJjd2lkN0l5cGJxTTVWYTQ?oc=5",
+              "source": "news.sbs.co.kr",
+              "publishedAt": "2026-12-13T13:11:45.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "美, G20 앞두고 멕시코에 ’301조' 압박… 추가 관세 가능성",
+              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxONjIyOE5mU3o3QW51TXc4cE1EN3djaE1kcUlraUxwZGRNaTd2alpwUERkbEhKU3h1Q1JVcmRxNDNFNTVxd1dKQ0RiX3JfUXFoZzl0a1FRVlhsUkFZdl8zZ2JfaXM4Y0k0SlpjR044ckJXNldkNDJsOEtBT093NTN4a0Nac1lmVEtyMGZKLS1UOV8zSHpqbEhRaU1mSWZ5d9IBsgFBVV95cUxQc2RpaXBiVS1nSERWOEdIMmdGSDhoXzlRbS1mOXVCQWFIa1dYVFVEWEVOVU5iMU5qQWFTV3ZzN1RDalpHdGo5YktJOVR3QnRaczdYYmtiS1p1VU52VDMyU2U5ejNVUG5yVzZHSGw1TldNWVNEXy16NG45XzdNblBHRWpCZUJTbk1Sc2hfODBBamtpZmo2RHFVU0xpb053emdwN25oMFg1TFlZc0YtLU51Ykhn?oc=5",
+              "source": "Chosunbiz",
+              "publishedAt": "2026-12-13T12:18:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "美, 멕시코 정책에 301조로 제동…추가 관세 가능성",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wSkhJX1FSU05hSkZ6ZFVPR2RRNlRZRHlYM3pMZ1A2TEZydUZ4SW83YWdrWWh6VFYwVTBpUkZvRDBxWHAzRjE4NC1VaU14bXMzTjNvQmdRcThOZ9IBWEFVX3lxTE9jUWp5WXZnbDEtWnZGUU9qcTE0b2tIYXk4Uk91WEMzRGlZZThZT19MTzBIdlcyVG8wV29PN2RMQ25oQ3NySWZIaXFyeGw4WTFsdy1iRk4zOHg?oc=5",
+              "source": "아주경제",
+              "publishedAt": "2026-12-13T11:26:41.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "미국, G20 앞두고 멕시코에 301조 압박…“구조적 과잉생산”",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51WllXdGV0bkhVbDdwazZOUndsZEpSeUZLTngxTjRWczRtVnM3a0JMOXpOYzBVMlZ0RllISlBpQ0IwdngweldNVjMwOFRiREhwV1UxLTlPdVk1anM?oc=5",
+              "source": "KBS 뉴스",
+              "publishedAt": "2026-12-13T11:20:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "美, G20 앞두고 멕시코에 301조 카드…\"구조적 과잉생산\"",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5jaGlBY0F5cXdFbVFINGJkRmFSUlRLd3Q3OHpXT05WUnJ4cFItcU9ldGl4NG81LW14YnBHU3JTM2toRmprYWZzRlJCUkFDa1BKTWZBVUxEeTE2YURib19SMtIBYEFVX3lxTE5jaGlBY0F5cXdFbVFINGJkRmFSUlRLd3Q3OHpXT05WUnJ4cFItcU9ldGl4NG81LW14YnBHU3JTM2toRmprYWZzRlJCUkFDa1BKTWZBVUxEeTE2YURib19SMg?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-13T11:11:43.000Z",
+              "kind": "news"
+            }
+          ]
+        },
         {
           "title": "루비오, 베네수엘라 야권에 경고…“집권해도 美 석유계약 파기 안 돼”",
           "summary": "",
@@ -599,94 +646,55 @@
           ]
         },
         {
-          "title": "정부, 중남미 핵심광물에 최대 5억달러 금융지원…韓기업 참여 추진",
+          "title": "정부, 중남미 4개국에 AI·공공행정 협력사절단 순차 파견",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "정부, 중남미 핵심광물 공급망에 최대 5억 달러 금융지원 및 AI 협력 확대",
-              "source": "https://www.2news.co.kr/"
+              "title": "정부, 중남미 4개국에 협력사절단 파견…AI·디지털정부 협력 확대",
+              "source": "코리아포스트 한글판"
             },
             {
-              "title": "정부, 중남미 핵심광물 5억달러 금융지원…AI 협력 확대",
-              "source": "더팩트"
+              "title": "정부 중남미 4개국 파견…AI·공공행정 협력 확대",
+              "source": "재경일보"
             },
             {
-              "title": "정부, 중남미 핵심광물에 최대 5억弗 금융지원…韓기업 참여 추진",
-              "source": "뉴시스"
+              "title": "중남미 4개국에 협력사절단…AI정부·공공행정 혁신 성과 소개",
+              "source": "매일경제 마켓"
             }
           ],
-          "span": "12.06",
-          "days": 1,
+          "span": "12.12~12.13",
+          "days": 2,
           "hasPress": false,
-          "sourceCount": 5,
-          "articleCount": 5,
+          "sourceCount": 4,
+          "articleCount": 4,
           "articles": [
             {
-              "title": "정부, 중남미 핵심광물 공급망에 최대 5억 달러 금융지원 및 AI 협력 확대",
-              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTRkY1VXJ0c1ZHMktRNEZrU25EVGNRdVpPbWMwSWlhMkJRaF9NNFBudHJ6WEptVVpuRFZaVFkwc190YmtDaGVCZVg5LVVIYTYtanNPUHd2dnlrU09TYUxXM1lpNEpTLVB2?oc=5",
-              "source": "https://www.2news.co.kr/",
-              "publishedAt": "2026-12-06T08:44:00.000Z",
+              "title": "정부, 중남미 4개국에 협력사절단 파견…AI·디지털정부 협력 확대",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE85aHl4MXhveFkxa1pUTEozS280R3FjTFZIcDR2bGFlWlRGNUdqVlFNUXcwSkVzLTRtNlVyWjhDaWhVTUxScTVnMURueGJUcjJ4VTlTbVBpUV8zek9nNHVnbURlYzBrUDg3bGxLSFZR?oc=5",
+              "source": "코리아포스트 한글판",
+              "publishedAt": "2026-12-13T04:10:15.000Z",
               "kind": "news"
             },
             {
-              "title": "정부, 중남미 핵심광물 5억달러 금융지원…AI 협력 확대",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5od1BLeFBTb21GdDNjV3Z4Q1hpbVNzR0piaGhTVUs0dHRqSktLVTE5aF93cnVmY2dGXzFoTVBLN1lNMHgyTDVtY25ZRHo3VTJuS1pQU3hnUzlsZ9IBVEFVX3lxTFBaLTBOOE1HdXNjdV85ZUVRQ0t2YUItQXIwMkluMkFoeDBKVS1mYVBDR3YtS1pZNlBXcU94N0ZPTGpzQ3ZYYWZxX1BVRkJkcjZfUFFTSA?oc=5",
-              "source": "더팩트",
-              "publishedAt": "2026-12-06T07:44:37.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "정부, 중남미 핵심광물에 최대 5억달러 금융지원…韓기업 참여 추진",
-              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ITjdsUG9CV3dLV3FmclNoaTYyNWluVHVyUWtRREJTUUdSb2lnbXVWb1dGRkEwMFhtRURtNG8tbUJ0Z3NLRHBWdS1QYzkyeGFZVEp1UW02emFya1BmN29vaHpQVmFsaVJ2YVl30gFwQVVfeXFMUHM0TVhPOWs3N2RuWE5QVjRob3lLUW4yU0U0aS1uUnZ5ZXhSVGJENFBiZXVPWUl5SlAtcUhOTEhpVFozX2pONnkzTXhkYXk1RkVKVGdxdHpLclRFUGt2YzAwaG9RMDZUY3J5bkNKajhjeQ?oc=5",
-              "source": "머니투데이",
-              "publishedAt": "2026-12-06T07:11:13.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "정부, 중남미 핵심광물에 최대 5억弗 금융지원…韓기업 참여 추진",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YUXM3TnlQeGg3MTU2N0xIV1BsR01VM0x0Zlc5bWVtWDM5YTFOTHJPSEpocW96M2gyeXVpdElhOG1HZHA1Uy1ra1NsLVZoX0lmUFhwYmJMZEdyc3Y4MmQ4cdIBeEFVX3lxTE5xWFBZMjZvTmRqeWU3cUdfWEZuemprTG56UDV0MUhoNHFGc1QzQkw5bGhvN2xWMHRHQzNNVm0wSVhCLUJGYlVJcjZpbEZOemEzWnVMZVA2bFRmV0NNdUtfV0t0V0hPOW9LMFpJdUd1ZFRxdUNyUy05Qg?oc=5",
-              "source": "뉴시스",
-              "publishedAt": "2026-12-06T07:00:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "중남미 핵심광물에 최대 5억 달러 금융지원…AI 사업·투자 추진",
-              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4xY1JrLWloNHcwRmRkYlJ3QWwwYUVvTDhLNlloMVNjb1YxQUJtS04tM2xpQ3ppb0RrMDVqQXlZU09NZXFkeF8zMkpzUldKRkF5X2dzWA?oc=5",
-              "source": "뉴스1",
-              "publishedAt": "2026-12-06T07:00:00.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "아르헨티나, 포클랜드 항로 재개에 칠레와 외교 마찰",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "아르헨티나, '포클랜드 제도행 항로 재개' 칠레와 외교 마찰",
-              "source": "연합뉴스"
-            }
-          ],
-          "span": "12.13",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "아르헨티나, 포클랜드 항로 재개에 칠레와 외교 마찰",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Rb0VKbWU5WURYUlRiTmNPc2h5S0NSNjVTQmtETmhYUC05R0lUd3pKSzM1Z21KNmZVTFVVVTBVQUZDU1FneU4tTkRyYw?oc=5",
+              "title": "정부 중남미 4개국 파견…AI·공공행정 협력 확대",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB5ZlJjRU1QRk5na1FqWjNNVFJKVGdqZ3dKeEc4ODU1ZTdfYVRWMktwQllvQ3plYm9WR3psMjQ5d2F5ZjlVekJLS3oyVQ?oc=5",
               "source": "재경일보",
-              "publishedAt": "2026-12-12T19:00:00.000Z",
+              "publishedAt": "2026-12-13T03:25:39.000Z",
               "kind": "news"
             },
             {
-              "title": "아르헨티나, '포클랜드 제도행 항로 재개' 칠레와 외교 마찰",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MMTN6aXVILWVibVlFQnpOV1BXWnZ2Y3N6Y2tvZE40aG05d2wwS296Y2xhRzl5bXg4SWxpY2FlYzdJZFVPdFJVM2pXRnQyWEptcVpDRHNpMjV5S2fSAWBBVV95cUxNYTNneUlYaDJjb1FTdE9kMVRSWlRFcy1UaGVjMm5TaUVWY1psZ25SdHpxYnU0NFVVTUdWWWhPU2NsZ2ZJd1lFUzhnaGdRYXFyVzRpVG5lNU5aWWoxcmM2VHA?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-12T18:53:34.000Z",
+              "title": "중남미 4개국에 협력사절단…AI정부·공공행정 혁신 성과 소개",
+              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDOWVYZklrNnBUV1J1UFFiR0FEeXNSbV9uQjVDLWV6S09JMXdibS1XUUxmdEI5UkVBaThGRVRHYjdDVDhneW12WmJ0bUJubGxJRmc?oc=5",
+              "source": "매일경제 마켓",
+              "publishedAt": "2026-12-13T03:00:10.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "정부, 중남미 4개국에 AI·공공행정 협력사절단 순차 파견",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FWW1KRWdvVHhQN2Jrc2RHbUJZM3RYaTh4Y2VzTDMwekJlTWcxNEJSNG1GeWxaeHllaGVINkxTVEo5V2dPOTlqaFZMdDlrb1gyaTFSYloydjBpaF8zSW5XckdURHgybjA?oc=5",
+              "source": "Dosya Haber",
+              "publishedAt": "2026-12-12T13:04:00.000Z",
               "kind": "news"
             }
           ]

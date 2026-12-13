@@ -11,7 +11,7 @@
     "monthsAvailable": 36,
     "monthsTotal": 36
   },
-  "updatedAt": "2026-12-12T21:32:40.861Z",
+  "updatedAt": "2026-12-13T21:25:52.544Z",
   "trends": {
     "months": [
       "2024-01",
@@ -54,47 +54,6 @@
     "unit": "기사 100건당 언급",
     "series": [
       {
-        "word": "최대",
-        "values": [
-          0,
-          2.4,
-          2.6,
-          4.1,
-          4.8,
-          2,
-          2.9,
-          5,
-          0,
-          3.7,
-          4.3,
-          2.2,
-          16.3,
-          3.7,
-          0,
-          0,
-          2.5,
-          0,
-          5.3,
-          2.8,
-          2.7,
-          6,
-          13.1,
-          7.1,
-          4.1,
-          6.4,
-          11.4,
-          3.1,
-          0,
-          5.4,
-          2.2,
-          3.4,
-          9.9,
-          3.6,
-          8,
-          5.7
-        ]
-      },
-      {
         "word": "달러",
         "values": [
           9.5,
@@ -132,7 +91,48 @@
           12.9,
           6.6,
           9.5,
-          6.1
+          6.4
+        ]
+      },
+      {
+        "word": "최대",
+        "values": [
+          0,
+          2.4,
+          2.6,
+          4.1,
+          4.8,
+          2,
+          2.9,
+          5,
+          0,
+          3.7,
+          4.3,
+          2.2,
+          16.3,
+          3.7,
+          0,
+          0,
+          2.5,
+          0,
+          5.3,
+          2.8,
+          2.7,
+          6,
+          13.1,
+          7.1,
+          4.1,
+          6.4,
+          11.4,
+          3.1,
+          0,
+          5.4,
+          2.2,
+          3.4,
+          9.9,
+          3.6,
+          8,
+          3.7
         ]
       },
       {
@@ -173,7 +173,7 @@
           10.9,
           0,
           7,
-          4.4
+          3.4
         ]
       },
       {
@@ -214,7 +214,7 @@
           6.4,
           7.1,
           4.5,
-          5.1
+          3.7
         ]
       },
       {
@@ -255,7 +255,7 @@
           3,
           2.5,
           0,
-          4.4
+          3.7
         ]
       },
       {
@@ -337,7 +337,7 @@
           10.9,
           8.6,
           4,
-          5.4
+          4.4
         ]
       },
       {
@@ -385,15 +385,15 @@
     "rising": [
       {
         "word": "급락",
-        "change": 1460
+        "change": 1383
       },
       {
         "word": "하락",
-        "change": 493
+        "change": 484
       },
       {
         "word": "달러",
-        "change": 138
+        "change": 139
       },
       {
         "word": "돌파",
@@ -405,13 +405,13 @@
       },
       {
         "word": "역대",
-        "change": 227
+        "change": 222
       }
     ],
     "falling": [
       {
         "word": "인하",
-        "change": -84
+        "change": -90
       },
       {
         "word": "일본",
@@ -419,7 +419,7 @@
       },
       {
         "word": "한국",
-        "change": -44
+        "change": -46
       },
       {
         "word": "시장",
@@ -428,11 +428,11 @@
     ]
   },
   "stats": {
-    "articles": 6035
+    "articles": 6034
   },
   "ai": false,
   "headline": "최근 3년 경제: 「삼성전자, 2025년 3분기 잠정실적 발표 – 삼성전자 뉴스룸」",
-  "overview": "2024.01부터 2026.12까지 36개월치 경제 기사 6,035건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「삼성전자, 2025년 3분기 잠정실적 발표 – 삼성전자 뉴스룸」(7개월), 「코스피 장초반 4%대 급락에 매도 사이드카 발동」(6개월), 「한은, 기준금리 연 3%로 인상...2회 연속 인상」(5개월)입니다. 기간 후반으로 갈수록 급락, 하락, 달러, 돌파 언급은 늘고, 인하, 일본, 한국 언급은 줄었습니다.",
+  "overview": "2024.01부터 2026.12까지 36개월치 경제 기사 6,034건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「삼성전자, 2025년 3분기 잠정실적 발표 – 삼성전자 뉴스룸」(7개월), 「코스피 장초반 4%대 급락에 매도 사이드카 발동」(6개월), 「한은, 기준금리 연 3%로 인상...2회 연속 인상」(5개월)입니다. 기간 후반으로 갈수록 급락, 하락, 달러, 돌파 언급은 늘고, 인하, 일본, 한국 언급은 줄었습니다.",
   "keyPoints": [],
   "issues": [
     {
@@ -509,7 +509,7 @@
       "title": "코스피 장초반 4%대 급락에 매도 사이드카 발동",
       "span": "2026.03~2026.12",
       "monthCount": 6,
-      "articleCount": 24,
+      "articleCount": 27,
       "summary": "",
       "headlines": [
         {
@@ -531,10 +531,10 @@
       ],
       "articles": [
         {
-          "title": "코스피, 미국發 AI쇼크에 장중 4%대 급락…매도 사이드카 발동",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1uM0FsQl9QdXkyNTU4bnBFYVRhVy1JTEVyM0EwNWNxNk9Fcnl6R1pLT3BBamdBUzNQWU1Gck5mSW1EekVKTEtlQnd2V05lVVZfRXJOX0owVEZ6SU5W?oc=5",
-          "source": "티제이비",
-          "publishedAt": "2026-12-11T00:35:31.000Z",
+          "title": "코스피 장초반 4% 대 급락하면서 매도 사이드카",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QaFVlT1BWY0QwYm5PcHMwMVdnbVotdkVIRUVwWk9FSm1hMkJLRHJBRWhYRVhBRncyVk9aX2U4ZDN5YlZqdlNOX0VHOGxpSWR3Mmx4RTJRaU1UcjhCRDVBX0hsQVMzd2ot0gFuQVVfeXFMTThjeHY4c0FjcC14cmtwWEN0SDI2eVhZUE1XTVJaa0V0M2ZndXRRNTEybDZ2WkZlcnNXZTFYbDh5SElPTEk3RGhRSkEyeFNfc1hHVWdnLWlKTWkwZlNIbVRtUEhEbnBEbmdxblY3WlE?oc=5",
+          "source": "머니투데이",
+          "publishedAt": "2026-12-12T06:11:19.000Z",
           "kind": "news"
         },
         {

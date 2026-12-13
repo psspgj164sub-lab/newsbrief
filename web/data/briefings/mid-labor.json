@@ -11,7 +11,7 @@
     "monthsAvailable": 6,
     "monthsTotal": 6
   },
-  "updatedAt": "2026-12-12T21:32:40.730Z",
+  "updatedAt": "2026-12-13T21:25:52.404Z",
   "trends": {
     "months": [
       "2026-07",
@@ -31,7 +31,7 @@
           2.5,
           2.5,
           17.1,
-          16.6
+          16
         ]
       },
       {
@@ -53,18 +53,7 @@
           0,
           0,
           22.6,
-          8.6
-        ]
-      },
-      {
-        "word": "교섭",
-        "values": [
-          2.8,
-          3.2,
-          4.9,
-          3.7,
-          3.2,
-          7.2
+          11.2
         ]
       },
       {
@@ -75,7 +64,29 @@
           6.6,
           4.3,
           2.8,
-          0
+          1.7
+        ]
+      },
+      {
+        "word": "교섭",
+        "values": [
+          2.8,
+          3.2,
+          4.9,
+          3.7,
+          3.2,
+          6.8
+        ]
+      },
+      {
+        "word": "하청노동자",
+        "values": [
+          3.5,
+          4.6,
+          4.1,
+          0,
+          2.8,
+          2
         ]
       },
       {
@@ -99,26 +110,15 @@
           16.1,
           0
         ]
-      },
-      {
-        "word": "타결",
-        "values": [
-          2.1,
-          1.8,
-          0,
-          3.7,
-          5.1,
-          3.1
-        ]
       }
     ],
     "rising": [
       {
-        "word": "총파업",
+        "word": "철도노조",
         "change": null
       },
       {
-        "word": "철도노조",
+        "word": "총파업",
         "change": null
       },
       {
@@ -148,21 +148,21 @@
         "change": -100
       },
       {
-        "word": "사망",
-        "change": -73
-      },
-      {
         "word": "노동자",
         "change": -55
+      },
+      {
+        "word": "기업",
+        "change": -100
       }
     ]
   },
   "stats": {
-    "articles": 1362
+    "articles": 1366
   },
   "ai": false,
   "headline": "최근 6개월 노동: 「2027년 최저임금 1만700원 확정」",
-  "overview": "2026.07부터 2026.12까지 6개월치 노동 기사 1,362건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「2027년 최저임금 1만700원 확정」(2개월), 「1년간 3명 이상 산재 사망 기업에 영업이익 5% 과징금」(2개월), 「김영훈 \"'노동자 끼임사망' HL만도 대표 중대재해법 입건\"」(2개월)입니다. 기간 후반으로 갈수록 총파업, 철도노조, 학교, 준법투쟁 언급은 늘고, 현대차, 포스코, 사망 언급은 줄었습니다.",
+  "overview": "2026.07부터 2026.12까지 6개월치 노동 기사 1,366건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「2027년 최저임금 1만700원 확정」(2개월), 「1년간 3명 이상 산재 사망 기업에 영업이익 5% 과징금」(2개월), 「김영훈 \"'노동자 끼임사망' HL만도 대표 중대재해법 입건\"」(2개월)입니다. 기간 후반으로 갈수록 철도노조, 총파업, 학교, 준법투쟁 언급은 늘고, 현대차, 포스코, 노동자 언급은 줄었습니다.",
   "keyPoints": [],
   "issues": [
     {
@@ -290,27 +290,38 @@
       "whyItMatters": ""
     },
     {
-      "title": "철도 노사, 잠정 합의…총파업 유보·열차 정상 운행",
+      "title": "철도 노사, 총파업 9시간 전 극적 합의...열차 정상운행",
       "span": "2026.12",
       "monthCount": 1,
-      "articleCount": 38,
+      "articleCount": 30,
       "summary": "",
       "headlines": [
         {
-          "title": "철도 노사, 잠정 합의…총파업 유보·열차 정상 운행",
+          "title": "철도 노사, 총파업 9시간 전 극적 합의...열차 정상운행",
           "source": "2026.12"
         },
         {
-          "title": "철도노사 교섭 잠정 합의…\"총파업 유보\"",
+          "title": "철도노조 총파업 유보…열차 정상 운행",
+          "source": "2026.12"
+        },
+        {
+          "title": "철도노조, 10일 총파업 유보…노사 교섭 잠정합의",
           "source": "2026.12"
         }
       ],
       "articles": [
         {
-          "title": "철도 노사, 쟁점합의…오늘 열차 정상운행",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIU1ViV3kySWNJd2ZvRjF2cHMxV2dYdzhZblBoQ0ZtQ3V2UTNXY3V3Tmx2dHN5TFdGNWJvTHFqUmVhZkJkRDFNLWJxUW9UUjhtS1VaOHFCT0pWY3fSAWBBVV95cUxOLTIyTGFlTDgxWklLVHE4cFUtTFduTnpFMjhrZE1hZHVRcVBFM2kzY2ZzMl8xUFZtNS1VYkhLbWZTQjRjZ2J6YjBLVFZJcU01TkJ4dUloNTd1V3dTcDl1UWE?oc=5",
-          "source": "연합뉴스",
-          "publishedAt": "2026-12-10T01:49:51.000Z",
+          "title": "철도 노사, 극적 쟁점 합의…모든 열차 정상 운행",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKekUweDc1bnIyWGhBOGZWaHlFZlc1OXhxdlR4VEhVeFNoNC1rUlhORVIxc0docnJEdGhMRDlvM1NTZ1RQSUljQkFhWnN2UjZMSmc?oc=5",
+          "source": "JTBC",
+          "publishedAt": "2026-12-12T14:43:06.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "철도노조 총파업 유보에 한숨 돌린 열차 이용객들",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5jODhkaVQyVk9KSlBpbkIwLWZxbXhlQ1ZFb3p6Zk10VHYwRW90VzBUbWVrdDJFamxydTdIRXVUWVNPbThnb3Nac1lfTTIxWnpJWVRTadIBWEFVX3lxTE9laFlRRXhEa1A3NGNCU184cXctUVZYVktyejJjcjBQRWdyMTVhZXdEQ05lUmRhbE1ZRC03RVg4bFZTcklobWNBWWVveDFQVlJ0WlZ2LXZCTTY?oc=5",
+          "source": "전북일보 인터넷신문",
+          "publishedAt": "2026-12-10T08:05:15.000Z",
           "kind": "news"
         },
         {
@@ -460,7 +471,7 @@
     },
     {
       "date": "2026.12",
-      "event": "철도 노사, 잠정 합의…총파업 유보·열차 정상 운행"
+      "event": "철도 노사, 총파업 9시간 전 극적 합의...열차 정상운행"
     }
   ],
   "outlook": ""
