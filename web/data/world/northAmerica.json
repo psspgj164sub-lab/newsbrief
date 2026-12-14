@@ -2,14 +2,14 @@
   "region": "northAmerica",
   "label": "북미",
   "range": {
-    "from": "2026-12-08",
-    "to": "2026-12-14"
+    "from": "2026-12-09",
+    "to": "2026-12-15"
   },
-  "updatedAt": "2026-12-13T21:25:54.044Z",
+  "updatedAt": "2026-12-14T21:29:25.497Z",
   "ai": false,
-  "overview": "최근 1주 북미 관련 국내 언론 기사 278건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 정치 분야의 「이 대통령, G20 참석차 미국으로 출국...한미정상회담 성사 주목」(기사 17건)입니다.",
+  "overview": "최근 1주 북미 관련 국내 언론 기사 271건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 정치 분야의 「트럼프 \"이재명 대통령 만날 것…우리는 좋은 관계\"(종합)」(기사 9건)입니다.",
   "stats": {
-    "articles": 278
+    "articles": 271
   },
   "themes": {
     "economy": {
@@ -17,155 +17,66 @@
       "summary": "",
       "keywords": [
         {
-          "word": "인상",
-          "count": 17
-        },
-        {
-          "word": "한국",
-          "count": 17
-        },
-        {
           "word": "트럼프",
-          "count": 16
-        },
-        {
-          "word": "부품",
-          "count": 16
-        },
-        {
-          "word": "무역대표",
-          "count": 15
+          "count": 20
         },
         {
           "word": "연준",
-          "count": 13
+          "count": 17
         },
         {
-          "word": "중국산",
-          "count": 13
+          "word": "인상",
+          "count": 16
         },
         {
-          "word": "급락",
-          "count": 13
+          "word": "한국",
+          "count": 10
+        },
+        {
+          "word": "부품",
+          "count": 9
+        },
+        {
+          "word": "무역대표",
+          "count": 8
+        },
+        {
+          "word": "AI",
+          "count": 7
+        },
+        {
+          "word": "투자",
+          "count": 7
         }
       ],
       "items": [
         {
-          "title": "미 무역대표, \"한국이 중국산 부품 세탁…미국에 해 끼쳐\"",
+          "title": "캐나다·인도, 교역 95% 이상 관세 인하·철폐…관계복원 본격화",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "미 무역대표, 한국 자동차 기업 정조준…“중국 부품 세탁”",
-              "source": "KBS 뉴스"
+              "title": "캐나다·인도 무역협정 타결, 교역 95% 관세 인하·철폐",
+              "source": "글로벌이코노믹"
             },
             {
-              "title": "美무역대표 \"한국, 중국산 부품 세탁…美에 피해\"",
-              "source": "연합뉴스TV"
-            },
-            {
-              "title": "美무역대표 \"한국이 중국 부품 세탁해 판매\"…트럼프 관세 정당성 주장",
+              "title": "트럼프가 맺어준 관계… 캐나다·인도, 관세 95% 인하·철폐",
               "source": "한국일보"
             }
           ],
-          "span": "12.11~12.12",
+          "span": "12.13~12.14",
           "days": 2,
           "hasPress": false,
-          "sourceCount": 9,
-          "articleCount": 12,
+          "sourceCount": 3,
+          "articleCount": 3,
           "articles": [
             {
-              "title": "미 무역대표, 한국 자동차 기업 정조준…“중국 부품 세탁”",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iREg0WEtGamNiTElFM1pIaUJpSmxZRVVBdlRwQkxwNFpLcXBCaDF1empIRmFEbEJ5cVJnSDBkOU5obzUtTHhXR1hycVd5WDFhYkFHSzNRNGlVMDA?oc=5",
-              "source": "KBS 뉴스",
-              "publishedAt": "2026-12-12T12:07:00.000Z",
+              "title": "캐나다·인도 무역협정 타결, 교역 95% 관세 인하·철폐",
+              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONGF6X2UyN18ta1dnRHctaWsxeERXaFRDNVJCdDREampfRDNyQVQwYUpCam9PNEk2WHFnY3FKN01qSjVjc3M4TnBGOTY5WTAwUThKLVo4VzNya2RfZVNfeGtUdkZ5cnA4NDFSRVJfdHZHcDV1a2RwdUdMTExtM1ozZTFn?oc=5",
+              "source": "글로벌이코노믹",
+              "publishedAt": "2026-12-13T21:56:30.000Z",
               "kind": "news"
             },
-            {
-              "title": "美무역대표 \"한국, 중국산 부품 세탁…美에 피해\"",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8yLVMzZEo3Wk00TGhYX3VVQXQtdzVYNzZqcTUzZTVRU09PQkk5N08tcUxwa252MXdfclIxWjJ2SEw2X0RqenhPZG9BaFRfMXhzb2Z6ckEwSUVxWFdzN1JCWWV0eEh6Rlk?oc=5",
-              "source": "연합뉴스TV",
-              "publishedAt": "2026-12-12T06:29:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "美무역대표 \"한국이 중국 부품 세탁해 판매\"…트럼프 관세 정당성 주장",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5RNEhFMkVxLTIyUTRXZU1IREpuXzlJQ002Y3I1a2dMYjkwa084ZHc1N1g5VVBSX3NPTWpTT0taWWdEQ0p1WG8wNHZETlJsU3FqVlJER2xGOWljNlVjQTd6bmd2SUxzVV83TTF2WVpB0gFzQVVfeXFMUGhhaU1LX3VxeGVtNU13LVNjRGZjUWNqNHU5TjRmWF9sOGZwV3pCRnpsM3JwQS01YjdVcE1NNGlaZFBPNFk0am4xMDNFaGQwLXJrZHRsX2xLRGhtbEZiZ3dZajdCTmZuT0Jlc3RwU3dLN01Obw?oc=5",
-              "source": "한국일보",
-              "publishedAt": "2026-12-11T13:59:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "미국 무역대표 \"한국 기업이 중국산 부품 ‘세탁’해 수출”",
-              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE43UC1GRk9RNkU5NDVCMm8tcDJoRER6VDdZN3RGTzN4U3ZfZDlmSWtmeDRHUDJqTk1mdEtYa0ZfSXhRaDZQVjBZeEZ2a2ZLbHZaMWVaUw?oc=5",
-              "source": "JTBC",
-              "publishedAt": "2026-12-11T13:39:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "\"한국, 중국산 부품 세탁\"…美무역대표, 韓 자동차 기업 '비판'",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xUkxNWEZRUmxOVkx2NENSakU2SmRocVFGeTdDbC1odTJjQnZMQ0I2MkoxOFZLdFhIR2pKUUZpSVhkRWJ5UWV6YWZjNGViNEJlc2t6WWY0cldBZw?oc=5",
-              "source": "한국경제",
-              "publishedAt": "2026-12-11T12:39:17.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "그리어 미 무역대표 “한국이 중국산 부품 세탁해 미국에 해 끼쳐···트럼프 ‘과잉생산 관세’ 정당”",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4VDhBaThwVC1tdnVyM2NFRWliS2lQZEJIdFNoTjR0eDdYbUdQeTU0U2h0TTByd25NSVNOelN5alNGODVBOWh1V3l0bzhGdmpnbFRUX05YazA1QQ?oc=5",
-              "source": "경향신문",
-              "publishedAt": "2026-12-11T12:36:00.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "미국 무역대표 “바이든 정부, 중국서 한국 기업의 칩생산 확충 방치”",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "美무역대표 \"바이든 정부, 중국서 韓기업의 칩생산 확충 방치\"",
-              "source": "연합뉴스"
-            }
-          ],
-          "span": "12.14",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "미국 무역대표 “바이든 정부, 중국서 한국 기업의 칩생산 확충 방치”",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlRmZ5SWZaSXc3OXJTQS1aRC1zUldjSy1aRV9kU0NXUkpKeGpwZjhxcHdwRUFITEpCcklLQS1uMlQtQTgxSTZLSm9qSlgzVkdOX1U3clFDekR0TDg?oc=5",
-              "source": "KBS 뉴스",
-              "publishedAt": "2026-12-13T17:08:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "美무역대표 \"바이든 정부, 중국서 韓기업의 칩생산 확충 방치\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44S0RwdHAxRlNsalBvRm56WjZreGt1Y25GUXdkM3BDRXI1S09oMEctYVp4dVRnYWhFSjZzM1ZtQTZ0eVAteDd2aC1oUWxoQzlLZGxLU291SThFZFHSAWBBVV95cUxPVUpQY29yZG1XaW5iQ05hQUFqczB4a1ZpMWFTZTlUQWFOQi1CRmpqeFRITm9XcEhpWXJVUDlKV0otTEZBZEVRbEhnUDlTazBiRjMwXzVNdVpMbkdPVFdfSG0?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-13T15:56:21.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "트럼프가 맺어준 관계… 캐나다·인도, 관세 95% 인하·철폐",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "캐나다·인도, 교역 95% 이상 관세 인하·철폐…관계복원 본격화",
-              "source": "연합뉴스"
-            }
-          ],
-          "span": "12.13",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
             {
               "title": "트럼프가 맺어준 관계… 캐나다·인도, 관세 95% 인하·철폐",
               "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1qdkhQa0cxZlEwaE15MkNtSEN6akhZVUNLXzdUcERCbFRXQUsyTmlMQXBjMmNLaVlybFFxSGZmZTNvR1FQMkp5TTBhUl9ZTi1Od0N1NmE0RTQ4anlDSk54d2FEX2VaWjkzOFNPRVJn0gFzQVVfeXFMT2t1MVVsUnVjQVJmNjA2OFIzMnNNeXVoTkw2TVdRT0pCOXNYNldfajdtR1l0RnlJZGt2OFh2UVZBLUNQT0pqOTl2WFNTT2E1SGdyeEhZaEViZTc3Y1lEakJUUVlKWUduay00NkhuaVBmTzhlRQ?oc=5",
@@ -183,97 +94,172 @@
           ]
         },
         {
-          "title": "美 증시 야간거래 첫 주 53조원…반도체 ETF에 집중",
+          "title": "美 무역대표 \"한국이 중국산 부품 세탁해 미국에 해 끼쳐\", 표적 관세 예고 🚨",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "미국 야간증시 첫 주 53조원 거래…반도체 레버리지 ETF에 뭉칫돈",
-              "source": "전남일보|진일보"
+              "title": "“한국이 중국 부품 세탁해 판매”…미 무역대표, ‘표적 관세’ 정조준",
+              "source": "KBS 뉴스"
+            },
+            {
+              "title": "그리어 미 무역대표 “한국이 중국산 부품 세탁해 미국에 해 끼쳐···트럼프 ‘과잉생산 관세’ 정당”",
+              "source": "경향신문"
             }
           ],
-          "span": "12.12",
+          "span": "12.11~12.12",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "美 무역대표 \"한국이 중국산 부품 세탁해 미국에 해 끼쳐\", 표적 관세 예고 🚨",
+              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Sa0pmQTF5TXFHYS1EcHcxTkM3YUhsN1UtblpvNzBKMU9SaEJZWHFVNE5WcHVTaWttSEpvak40NTBrTGVUQ3U4TVVvbGJiLTBPRFhR?oc=5",
+              "source": "뉴닉",
+              "publishedAt": "2026-12-12T04:26:03.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "“한국이 중국 부품 세탁해 판매”…미 무역대표, ‘표적 관세’ 정조준",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPa2hncExQNlFrSjdZU2pRdFhYd2RUVHowallCd0ZBY2gtSzVLeDZuSXRTR3h4OTFiMFJ2RXpTc3d5aFQtOF9SZHFCaUZhRGwtWjRid2NpMkhYM1k?oc=5",
+              "source": "KBS 뉴스",
+              "publishedAt": "2026-12-12T03:21:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "그리어 미 무역대표 “한국이 중국산 부품 세탁해 미국에 해 끼쳐···트럼프 ‘과잉생산 관세’ 정당”",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4VDhBaThwVC1tdnVyM2NFRWliS2lQZEJIdFNoTjR0eDdYbUdQeTU0U2h0TTByd25NSVNOelN5alNGODVBOWh1V3l0bzhGdmpnbFRUX05YazA1QQ?oc=5",
+              "source": "경향신문",
+              "publishedAt": "2026-12-11T12:36:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "트럼프 \"관세로 호황\"…시진핑 \"보호주의 안 돼\"",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "트럼프 \"관세로 호황\" 시진핑 \"보호주의 안돼\"…G20 첫날 신경전",
+              "source": "연합뉴스"
+            }
+          ],
+          "span": "12.15",
           "days": 1,
           "hasPress": false,
           "sourceCount": 2,
           "articleCount": 2,
           "articles": [
             {
-              "title": "美 증시 야간거래 첫 주 53조원…반도체 ETF에 집중",
-              "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaXVlRkxSU29yTS13Z1R6Qm5UWlgwUTVRWVFyVHhWTzl4c1Z3ZWRWc1RhTm9FZlU2U2k2ZWlWYkZ1cXVHMnl0bUhsNnVCb3JiY1JVSEpBengyT012amY5TVkyYUppSU00eHFNOHN4aFVFcXo2Wkh0THFNSEVXYmhFZmFWbkphalp3STM3S01B?oc=5",
-              "source": "조선일보",
-              "publishedAt": "2026-12-12T02:15:10.000Z",
+              "title": "트럼프 \"관세로 호황\"…시진핑 \"보호주의 안 돼\"",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1waTFPZE5FYjg4aGpqeHFUcG1BV1lNVjRramdhN1FaSU5DTVFESlZ1eVRyYVlkTHlqQnEwb3pYOXNOaGpUVHY5T1hDM0UyWmNQUHdMM1JFbjFHYVAxb2dlTldvdk8wRTg?oc=5",
+              "source": "연합뉴스TV",
+              "publishedAt": "2026-12-14T19:31:00.000Z",
               "kind": "news"
             },
             {
-              "title": "미국 야간증시 첫 주 53조원 거래…반도체 레버리지 ETF에 뭉칫돈",
-              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1QSEZHVjE0Z3VxdmtDQmdZT3BxMi1YcERsNHJjeG81Nm5FQ1hSbmZod21YNFUxcTI4NnlwcGZmS2NYeE1KRVZKRjZpMVVsTngwTFNoNXlqUUd1cFlRZHZoYVdEQU9teWhRZ0RDRmw0VQ?oc=5",
-              "source": "전남일보|진일보",
-              "publishedAt": "2026-12-12T00:52:52.000Z",
+              "title": "트럼프 \"관세로 호황\" 시진핑 \"보호주의 안돼\"…G20 첫날 신경전",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmVi1hUEdGYlB6WXhGa3RiTXdlb0NGaTVGVk95SmtFLS1hR01kVWhCVmx0Wi1VN2QwMlI0b2h4bG81d0lhVzZVR3lzenBRQlhteVJrdXM0RENiZlHSAWBBVV95cUxPUlluaWFJa2tYbjZCQWJvNVBNSXp4LUFUQXFIdkdzY0E0UElGakoxQ09jNG1xWmxTZ2ptQ01JbTlOb2UtUFFiWGpndElSNnNyUUF1RUVmWmVOVWJHZkR0NWc?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-14T19:10:51.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "트럼프, 연준 금리인상 맹비난… “강한 미국 경제 죽이려 해” 워시 의장까지 직격",
+          "title": "트럼프 G20서 \"연준, 제대로 된 일 하지 않아…금리 인하해야\"(상보) |",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "트럼프 “연준이 미국 경제 죽이려 해” 금리 인상에 맹폭",
-              "source": "경향신문"
+              "title": "트럼프 G20서 \"연준, 제대로 된 일 하지 않아…금리 인하해야\"(상보)",
+              "source": "KB Think"
             }
           ],
-          "span": "12.10~12.11",
+          "span": "12.15",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "트럼프 G20서 \"연준, 제대로 된 일 하지 않아…금리 인하해야\"(상보) |",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1FMlE5M3B6em9ENE9zYkZjeXJkYTFNcjM2ZzBnaFE2Q1FHSUotQ05tMHJPOUFxUUxEX0J5a2V1LVhGaWl5M0kxYVE4UERQNDVyczFqdDRjM1BGQWo3SHV0WTRlYWZfU21LQ2JseTkweHp3NEJi?oc=5",
+              "source": "연합인포맥스",
+              "publishedAt": "2026-12-14T18:34:51.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프 G20서 \"연준, 제대로 된 일 하지 않아…금리 인하해야\"(상보)",
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE40NlJ4MnBkOFBFcjFHYTlYeHFRY2JkeHRCc0JNdXJ3UjdyVmhJcGNhb3cyZGcyNmhVZF9SNExXVVAzTHd3Nm4xTXMyd09TMVlqRnFwQ3NkSHdTT3IyckI2dXBsQ1VnR1BEdmNMRktDZ2FBQQ?oc=5",
+              "source": "KB Think",
+              "publishedAt": "2026-12-14T16:29:39.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "악재 해소에도 반등 못한 미국 증시…연말 산타랠리 기대감 약화",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "줄줄이 빗나간 악재 해소…美증시에 산타랠리 기대감 약화",
+              "source": "연합뉴스"
+            }
+          ],
+          "span": "12.14",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "악재 해소에도 반등 못한 미국 증시…연말 산타랠리 기대감 약화",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9DSFZFTm83XzNUWGJVNU8wcWVxekt3NXhFanFtSzZFeGs5clRuX3FvQ0t4aXpKTFhuZGtpVEdnU2FZdTJMWFhWWC0yb2R3WDIxdlg0aWpBa045Z0piSVJueUVGelpFTnJOd0R5VzBsVQ?oc=5",
+              "source": "전남일보|진일보",
+              "publishedAt": "2026-12-14T07:03:46.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "줄줄이 빗나간 악재 해소…美증시에 산타랠리 기대감 약화",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkelI0d2x6SlpoaTBDZmFFcy1Fci1pTkxYU2tVZ2pXNWV5dUE2VE5wRll0b1RCaFYwNURLR0ZUanI5YnRyZ3QtUmNaWTRGWXBVekhkWS1BMnIxeDTSAWBBVV95cUxQZ3g4aGhyLWx0UEMwRU9rYkxGR0txRFVOTl83bEx3b05BX3k5N2NYaWNwRnhKTnd3Zks4OVB3V3pVUWtjRnM3TENuaFZid1ZoZ19yZDBOVzZTYjJxRV9XalA?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-14T03:49:11.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "연준, 기준금리 0.25P↑…내년에도 두 차례 인상 시사",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "美 연준, 만장일치로 금리 0.25%p 인상… 내년에도 두 차례 추가 인상 시사",
+              "source": "조선일보"
+            }
+          ],
+          "span": "12.10~12.14",
           "days": 2,
           "hasPress": false,
           "sourceCount": 2,
           "articleCount": 2,
           "articles": [
             {
-              "title": "트럼프, 연준 금리인상 맹비난… “강한 미국 경제 죽이려 해” 워시 의장까지 직격",
-              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE44SjA4UFRqOWdGTEJKS3E2ellzTmVFWDZUOS1kRkJ2NGs1VXE4eEJfeG9iNWd5WEhFZTlaLVRKT1oyVmVwTzl2R1JHQ2k5d3hLMXh3RzRFQlpiLWI1SEdfYzJnekxxUQ?oc=5",
-              "source": "이로운넷",
-              "publishedAt": "2026-12-11T03:07:54.000Z",
+              "title": "연준, 기준금리 0.25P↑…내년에도 두 차례 인상 시사",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZbFRiRHBPclVkeDd3Q0p4ZFBiZVczM2VBOS1JVWNrMXZzbUtUYzN0OWYwREJ1d3JRNjdwX0V3SEtiQ0ZfODgza0VSZnZpb0owR1g3ajJWREdXMWhtOUZWRlpQdUF2czhqRTFPUWtB?oc=5",
+              "source": "중소기업뉴스",
+              "publishedAt": "2026-12-14T01:41:43.000Z",
               "kind": "news"
             },
-            {
-              "title": "트럼프 “연준이 미국 경제 죽이려 해” 금리 인상에 맹폭",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44RnR2ZTBaOTAtSGRVdnpQVkJGYS1iRzB3MzN5RHZaYVVuMUc2NEljYVJlRWFsOW1JWVhWd0VGQlBhODh1dWdhYnZ4ZklHd0tsLWxXcWp4R3l1QQ?oc=5",
-              "source": "경향신문",
-              "publishedAt": "2026-12-10T03:42:00.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "美 연준, 만장일치로 금리 0.25%p 인상… 내년에도 두 차례 추가 인상 시사",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "美연준, 기준금리 0.25%p 인상…내년 2차례 추가 인상 시사",
-              "source": "중앙일보"
-            }
-          ],
-          "span": "12.10",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
             {
               "title": "美 연준, 만장일치로 금리 0.25%p 인상… 내년에도 두 차례 추가 인상 시사",
               "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUDd0OXdTYl9lNFFONXYtOUZFaFRGVlNfaHhjdjJQRDl6SkdqaFluQ0Z6UkpUXzZPVlllUEJxZ29zT1lxdEVDV1BPd1FQaTViWFZFdXNOQ3VoNnBZNHVfckNDYUNadXplTFZ6bHFHeXRpS0dRLWlib0pSU0hkaC16YzNNUFpqMldy?oc=5",
               "source": "조선일보",
               "publishedAt": "2026-12-09T20:17:44.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "美연준, 기준금리 0.25%p 인상…내년 2차례 추가 인상 시사",
-              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41WG9DZFpJSkh6cjhhS0EtR3NuM2ZjTXJFWEdSbnZKY1FCUDc3ejhELUxHbTVicnM3a1pfbVJfZ29DcG5hVm9TbFhEYzlyaW9UNlBYQ0tR?oc=5",
-              "source": "중앙일보",
-              "publishedAt": "2026-12-09T19:53:32.000Z",
               "kind": "news"
             }
           ]
@@ -286,67 +272,74 @@
       "keywords": [
         {
           "word": "트럼프",
-          "count": 25
-        },
-        {
-          "word": "무역",
-          "count": 14
-        },
-        {
-          "word": "이란",
-          "count": 11
-        },
-        {
-          "word": "중국",
-          "count": 10
+          "count": 21
         },
         {
           "word": "연장",
-          "count": 9
+          "count": 11
         },
         {
-          "word": "대통령",
-          "count": 9
+          "word": "우크라이나",
+          "count": 8
+        },
+        {
+          "word": "젤렌스키",
+          "count": 8
+        },
+        {
+          "word": "무역",
+          "count": 8
+        },
+        {
+          "word": "러시아",
+          "count": 7
         },
         {
           "word": "시진핑",
           "count": 7
         },
         {
-          "word": "우크라이나",
-          "count": 7
+          "word": "푸틴",
+          "count": 6
         }
       ],
       "items": [
         {
-          "title": "HD현대중공업, 국내 조선업계 최초 美 CMMC 레벨2 인증 획득",
+          "title": "HD현대중공업, 국내 조선업계 첫 미 방산보안 인증",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "국내 최초 'CMMC 레벨2' 뚫은 HD현대중공업…美 함정 공급망 진입 발판",
-              "source": "파이낸셜포스트"
+              "title": "HD현대중공업 '국내 조선업 1호' 미 전쟁부 사이버보안 인증",
+              "source": "세이프타임즈"
+            },
+            {
+              "title": "HD현대중공업, 국내 조선업계 최초 美 CMMC 레벨2 인증 획득",
+              "source": "핀포인트뉴스"
             },
             {
               "title": "HD현대중공업, 국내 조선업계 최초 미국 CMMC 레벨2 인증 획득",
               "source": "해사신문"
-            },
-            {
-              "title": "HD현대중공업, 美 방산 보안 인증 획득…국내 조선 최초",
-              "source": "뉴스투데이"
             }
           ],
-          "span": "12.11~12.13",
-          "days": 2,
+          "span": "12.11~12.14",
+          "days": 3,
           "hasPress": false,
           "sourceCount": 6,
           "articleCount": 6,
           "articles": [
             {
-              "title": "국내 최초 'CMMC 레벨2' 뚫은 HD현대중공업…美 함정 공급망 진입 발판",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE96Z1JGdUZ4cElzeU5rSU9aOERNbkh5TXBkWjFMbE9hSk1mdGRzU1lGMElPdU5Vc1pvRGt3ZVBseUcwXy0xbmZLYkV5aEMtTGZoR3RoWnlOc3VVQkJyYXZ5YVIwUWNpZFdRRDBXVm01MjdySlhw?oc=5",
-              "source": "파이낸셜포스트",
-              "publishedAt": "2026-12-13T11:05:07.000Z",
+              "title": "HD현대중공업, 국내 조선업계 첫 미 방산보안 인증",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE96WUlRSjlBQnFmTHVTMERNVndhY0oybWRxNVRhcGUzeEFwRU4zY25qQnE0MVl4c1ZlWGJLRGJhNmxtS3J3b0VBOGxnVm5qREpWNnF2Qk5Zb2EtTERBTkU3d0pGWjREVFc4cDFpNXNn?oc=5",
+              "source": "세이프머니",
+              "publishedAt": "2026-12-14T05:07:10.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "HD현대중공업 '국내 조선업 1호' 미 전쟁부 사이버보안 인증",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9jWTV2TjVyWkRwVElwUDdfbXBIWmpjTWxFcUxweFIxcXZLcmlqcDExQnktMnp3bXJHbjlHRVF6TUFQQjI4bWtIbUdad1ozeDZNX3ZDYkhFcWlEa2lGNzVveHU1aWFPM2RJVVNYeTRuUGVHc2_SAXNBVV95cUxPY1k1dk41clpEcFRJcFA3X21wSFpqY01sRXFMcHhSMXF2S3JpanAxMUJ5LTJ6d21yR245R0VRek1BUEIyOG1rSG1HWndaM3g2TV92Q2JIRXFpRGtpRjc1b3h1NWlhTzNkSVVTWHk0blBlR3Nv?oc=5",
+              "source": "세이프타임즈",
+              "publishedAt": "2026-12-14T00:44:44.000Z",
               "kind": "news"
             },
             {
@@ -361,13 +354,6 @@
               "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0tTG1LdzFEMFg5c0ItekVZZHhJeW04MG1EV0o0UVIwVFYzaFRKR0ZKNzdIdU5DSmpwUWVsUlNwLUw1Z2gtb24wTWVPMnpFQ3BDd3V2anMwOEt4dzZRNGYtTHFWeDhzNGpZOWxv?oc=5",
               "source": "해사신문",
               "publishedAt": "2026-12-13T08:52:31.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "HD현대중공업, 美 방산 보안 인증 획득…국내 조선 최초",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBkdlZQVE5fcEtISGFZNjlFR3NoRl8ydUlQWGZhZFgwVHp0YmFsRlB6T0RGdFBqX2hveUZ3YTJSZkViU2FZYmQ2bklJZjJfSFJSUkxRVjAyV3ZMbmg1R0E?oc=5",
-              "source": "뉴스투데이",
-              "publishedAt": "2026-12-13T06:59:00.000Z",
               "kind": "news"
             },
             {
@@ -387,86 +373,55 @@
           ]
         },
         {
-          "title": "도널드 트럼프 미국 대통령은 중국과의 무역 휴전을 연장하겠다고 밝혔습니다.",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "도널드 트럼프 미국 대통령, 중국과의 무역 휴전 연장 방침 밝혀",
-              "source": "www.tmgm.com"
-            }
-          ],
-          "span": "12.11",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 6,
-          "articles": [
-            {
-              "title": "도널드 트럼프 미국 대통령은 중국과의 무역 휴전을 연장하겠다고 밝혔습니다.",
-              "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZVNjdjRURE5tRzlnRXQ4MUw3N0J2WFBQQjBWTHp1QTZIcEUtWTR3WExMbFEyMmUzUVVXQ1B6OVI0MkFGMVROaW9fMkhYdW56d2R1TndtQXU1YlhlRWwwVExEbnAySk9qY3M3bHJtZWJSUkJOSXlUeHI3WHNzandXMEtVQUZmVXp0ZUw0Zm44RVEyZmtwOHJLajExd0RTS2oybTlnTkVObw?oc=5",
-              "source": "Vietnam.vn",
-              "publishedAt": "2026-12-11T06:24:03.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "도널드 트럼프 미국 대통령, 중국과의 무역 휴전 연장 방침 밝혀",
-              "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWUQzeVp2Yi1NVDBoNlZKbzFHV3ZuQkI1aTFlVG1MVVVxWGtYYTdWd1RYUkx0T2RrSFJEVGhEdWk1LVBLS3RXdkVEM2pySWYxc0Jobkp4SlZHdlU5MTZPTFczWU83Q2lrdVR0akRrYTNhMFNGcDR2UGlGeU5OOUlnTk1SelNpdWpia2M0S1JwdXlCS2dlbFJENWprUU9UbDdQdHJBNFo2LXoyVExidGppM2VSRE84TTNqSVpaV2VxdVlaak5kaWJzX3NNUk5UbmZCX1l2aw?oc=5",
-              "source": "www.tmgm.com",
-              "publishedAt": "2026-12-10T23:37:05.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "미국은 중국과의 무역 휴전을 연장할 것이다.",
-              "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUFM5a1Y2ZlZxaUJJMFU0Z1JzQzVGbE1HTWU4b0tXMEpVd19yRVBxY3N2T29pbjZiN3JvS1gxQzZrNllNRF9oeE9NZmdrOHdOZ3BjVzlERUZFU0xLcW9KY1h6emlBUEczTUh2SHp2QnptZktLLUtaOXRvSzNWRS1OWEVjQ2twS0h3cTRJbGNmb2c?oc=5",
-              "source": "Vietnam.vn",
-              "publishedAt": "2026-12-11T04:45:08.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "트럼프 대통령은 중국과의 무역 휴전을 연장하겠다고 밝혔습니다.",
-              "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb3gySkF5UmZESzBJbENacUtILVUxUmJTVTREMTltY1ZrbE5pRTM3NkNMdXFWSUZrTzloUUVwNXZjTlo2ekZFc3UydFNnOUZFczFCR0NMc1RMbm9zV1VoVU80VW9qTnhiMWhMSmtOR296U3lQYWFvYjczcFREaV9ONXYzeVNJS0VuQlhFY05RRnBhMzlBeUd2SWxB?oc=5",
-              "source": "Vietnam.vn",
-              "publishedAt": "2026-12-11T02:58:17.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "미국 대통령은 중국과의 무역 휴전을 연장하겠다고 발표했습니다.",
-              "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSTQ3YU9uZ1dzNkJabnlBaTBTcGRrTjM5cGw2aTNEdHpSSzV6dTB3RWU4c0VOb0RzTWo1cTRERVEtNkFNanpkZ1ZHNWV4dkFzTXFaTTNpVnByVE91ZGt1QmIzbjdDT29nd1NWendiRmhob0x5bWttbWI5SW5DVm1sMzBudUJPRWtnZU5CSEU5MGFMeF8wZHZaVTlkeXM?oc=5",
-              "source": "Vietnam.vn",
-              "publishedAt": "2026-12-11T01:35:59.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "미국은 중국과의 무역 휴전 협정을 연장할 것이라고 발표했습니다.",
-              "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaldzNGFOQTl2YnBmTTlnSElJWGplRWFPd0N2VF9Rem1TSlZPc0k0WF92cHdSSGxvbFUxTi1OYjI4V3pOLUpNZEJkeDVzRkJHZ25FSnhIRnRtOHhLS0IwUWlRTTFFR1lTdzgxU0VORlZSRkd3ODNzQXlkbXFWU0hYR2lfZEpmZjViUmR0TEpBbHlDeTBnT194V2JjYWs?oc=5",
-              "source": "Vietnam.vn",
-              "publishedAt": "2026-12-10T23:21:51.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
           "title": "시진핑, G20 참석차 미국 도착…반도체 갈등 속 미·중 무역 휴전 연장 주목",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "시진핑, G20 참석차 미국으로…‘무역 휴전’ 연장 주목",
-              "source": "쿠키뉴스"
+              "title": "시진핑도 미국 도착…'무역 휴전' 연장할까",
+              "source": "SBS 뉴스"
+            },
+            {
+              "title": "시진핑, G20 정상회의 참석차 미국 도착…미중 무역휴전 연장 여부 주목",
+              "source": "뉴스21 통신"
+            },
+            {
+              "title": "'G20 참석' 시진핑 도착‥무역휴전 연장하나",
+              "source": "MBC 뉴스"
             }
           ],
           "span": "12.13~12.14",
           "days": 2,
           "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
+          "sourceCount": 5,
+          "articleCount": 5,
           "articles": [
+            {
+              "title": "시진핑도 미국 도착…'무역 휴전' 연장할까",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBtem5DTC1HYmVCdFliUms4c1R1YWxTRVhCOWFIRnlNbHpCMUpOUXRzbzFiR0hTT19FTC00N2xFeWxVTHhNYTdhNDFjZXBPMGFPQnlKV1huR0x6aFBYaUlDay1fNS1VVkI5LXfSAWZBVV95cUxOZ2wxMzI4NmxHelpJSVNhdGlCSGpNZW5SUWM4OExPbG9qTkt1WnlqbzJHeDA5aUpaT1ZyenNvalR3UXJaOEJJeENzWUh1dzZodlFHUkdDWXlqT0lHNWU2R01VcUVHWnc?oc=5",
+              "source": "SBS 뉴스",
+              "publishedAt": "2026-12-14T11:50:58.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "시진핑, G20 정상회의 참석차 미국 도착…미중 무역휴전 연장 여부 주목",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE12XzBWVFVyVUM5OHhWcVBGQ0RPTVg0XzRfRUhIQm9jNDVBVzRZMTE4Nl9Sdkt2UnlnR3J6azByekNFZ25OU3UtM1F6djhLVDQ0M2F0T0ZB?oc=5",
+              "source": "뉴스21 통신",
+              "publishedAt": "2026-12-14T01:47:08.000Z",
+              "kind": "news"
+            },
             {
               "title": "시진핑, G20 참석차 미국 도착…반도체 갈등 속 미·중 무역 휴전 연장 주목",
               "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBvUjB6UDY2RnVDaGtQNEpSeFk4SnhKUlplUWRTWGRPOUFGbUR2cU1RdkFudGRZbjZKR1NFMXpfMWlwcmJ4WkhoSU9RT1pIWk1uck9meTFJYnFzb0wxUmF0SzJ0cGlRZ3VTNFlJMUNHTQ?oc=5",
               "source": "한겨레",
               "publishedAt": "2026-12-13T21:15:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "'G20 참석' 시진핑 도착‥무역휴전 연장하나",
+              "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Rd2gzeUxkbzZjZ3hUbDRGdkZoaDVSMFlHLVZxcWhhd3RFclRRU0VnaG5RZUxiWUVoZzhaYVFCdGptc0xIcHZMRGtjSi1XeGdwTnBQSkp6OXo1cms1Ri1mTXBXZ01UenVITE4xOVlCODZvSzBYVFZkVkowTdIBe0FVX3lxTE9qQmk1OG5hN2gyNzItc2x5TG1CZDhIbVFOSkc3N3VWdlk3NkVqVm9rNjdVdVNDc2VSOEhtcWZhSU9yYUNyTEZ0OW5OMkE0dGpIbUVwOTE0Vl9pTDI0OWtHcWdFNk1KbGMyYmpQR2xQMklyb3h2MFdfMXlhNA?oc=5",
+              "source": "MBC 뉴스",
+              "publishedAt": "2026-12-13T21:10:47.000Z",
               "kind": "news"
             },
             {
@@ -485,7 +440,7 @@
           "headlines": [
             {
               "title": "트럼프 호화 리조트 모이는 G20 정상…미중 무역휴전 연장 주목",
-              "source": "연합뉴스"
+              "source": "연합뉴스 한민족센터"
             }
           ],
           "span": "12.13",
@@ -503,73 +458,83 @@
             },
             {
               "title": "트럼프 호화 리조트 모이는 G20 정상…미중 무역휴전 연장 주목",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GM2djRW83eU4wamFkY1M0emFrUW9IYWwyMUFOVkhjVy0xUFpWTTRCb3J3UTltUGhyVzJBSDV4aWJ0MlRIeXJvWWFWZGpmRmRuSTNQZTlqb3FoVTjSAWBBVV95cUxPNERxeFN5aFNDSUppLTNmLWpDdmZ2blJrWS1FdllMMVp4TmFnR09rS0J4NWczUlpmQmR3STV1NXVaMFNoVms2cFFydlpKUlA3Z19YczVlX1FiNFROcUk0bDY?oc=5",
-              "source": "연합뉴스",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1nYl9oWWJRaGoxeURRa2ZzcWVjeEt3OXZCejdwdnpRSlNPbGY2OHdPQVdhcnQtRTB1V3JIRWhwc3VXaXB3cW9wMk14NFIzZ3pndG5SeUZLdXNhaHdiVjFlaW53LWEyVUlLRkM5UW9FcHhyWTd3?oc=5",
+              "source": "연합뉴스 한민족센터",
               "publishedAt": "2026-12-12T21:00:06.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "젤렌스키 연말연초 휴전 동의…미국 제안 지지",
+          "title": "미국 대통령은 러시아가 우크라이나 휴일 기간 동안 휴전에 동의했다고 발표했습니다.",
           "summary": "",
           "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "젤렌스키, 미국 중재 연말연초 휴전 동의",
-              "source": "BBS"
-            }
-          ],
+          "headlines": [],
           "span": "12.12",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
+          "sourceCount": 1,
+          "articleCount": 3,
           "articles": [
             {
-              "title": "젤렌스키 연말연초 휴전 동의…미국 제안 지지",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1uUDJSbktpMGFtVkg5bERVUXRlV0NLNm9yNGE2SUp3UWRMRWVVM3kxMnZ3TXpFQ29QTWNRV2FmQ2ZuN1c0T0pqc0ZUZw?oc=5",
-              "source": "재경일보",
-              "publishedAt": "2026-12-12T03:16:10.000Z",
+              "title": "러시아와 미국 대통령은 우크라이나 분쟁에 대해 전화 통화를 하고 휴일 기간 동안 휴전에 합의했습니다.",
+              "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTVVicmx6YTVZVmRFZzRUZ1lXZDRHZUZtLUJfRlhNeUI1MzRNUEs3VmxVR1dTa0pZcmxvd0ZPY0xlU3Ziem5mcDJUQXZlWjR3bnVnV2xHcG5UclRQTVdnblV1VzF5M095RzAtQi1odmRfbm1jTEhzWnRmUG9SWTJBYjhteFl4MWdETTRzbGxSQzVXOW9rbXgxR1l1VW0tbjg?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-12T08:06:02.000Z",
               "kind": "news"
             },
             {
-              "title": "젤렌스키, 미국 중재 연말연초 휴전 동의",
-              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1oM19NMEhLNExNOG5ITGJHajg4cmZUSnlnbmlZa3dCOG01VnBuVndSNWdRWVpMck5OTExERlR3aTg0NnMwc3JIeVZ3alc0SGRrVnBoc3BGNmN4eUhudVFOYnBKdTVxQUFib3BN?oc=5",
-              "source": "BBS",
-              "publishedAt": "2026-12-12T01:24:57.000Z",
+              "title": "미국 대통령은 러시아가 우크라이나 휴일 기간 동안 휴전에 동의했다고 발표했습니다.",
+              "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWlc3UEd0WW5YZ2dDQ3RrWEJOVFpqRWFZaU5tWUhZVzRqdTAzUVhYWUNkQ3NDRUZwZGloWGFSRThDZk9CcVA3RXNyaFpJbC1EcXByVmNjWUV5RllGS0kyQXRfd01fNGpvYmEzS2x0Ui1sM2Zkak1SOWRJZDctZDdJNV9idjlfX1lsUEMtM2ZiR21ReFk?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-12T03:57:04.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "러시아와 미국 대통령이 전화 통화를 통해 우크라이나 휴전을 제안했습니다.",
+              "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPazhOU0xCVl9ka0xacS1ZUGRQZWZfdFFMaHBJbHFxSUxUcV9RVUxsYmNvdnFuS21RNENURXExUlZROWRrVWRWRXN6cGxHeUF0bDFGZUJKSTBNWnkwSzE1RmFURDBEU2dFaTZTd0FnZVpjYklOYzVtWnVlN05FSXBrNWxZT2hpcVY2MzFnclZB?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-12T03:15:46.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "美 하원, 이란 전쟁 중단 결의안 가결...셧다운 임박",
+          "title": "미한 국방장관, 15일 워싱턴서 회담…전작권 전환 조율 주목",
           "summary": "",
           "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "美 하원, 연방정부 셧다운 임박 속 이란 전쟁 중단 결의안 전격 통과",
-              "source": "글로벌이코노믹"
-            }
-          ],
-          "span": "12.11",
+          "headlines": [],
+          "span": "12.15",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
+          "sourceCount": 1,
+          "articleCount": 1,
           "articles": [
             {
-              "title": "美 하원, 이란 전쟁 중단 결의안 가결...셧다운 임박",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1VRmZ2RUJxX2tjY2xxZXBRZXg3bjMtUktIcFM0c0NGS00wWEU5ZjQ4RDhjTDRlQWw2NGRjRXd4Y2Q5WkI1dHJqeS12cERfdDVMeFJielJWLURNWm5QNWpTRjY4RkJTaUhDM0E?oc=5",
-              "source": "OBC 뉴스",
-              "publishedAt": "2026-12-11T08:07:30.000Z",
+              "title": "미한 국방장관, 15일 워싱턴서 회담…전작권 전환 조율 주목",
+              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1JOWE5ZjJseWhTbU9MWVhDeWFhT0w2V0wzYTN5aUVYeFNNTTR4RlB1Q0lOeEhrcDFCZGRVNF80cmttQnYwOTVyMFBuSHhLaE9G0gFTQVVfeXFMTUt5NFl0RlZKU0VHdjU1cl9JV3hjcG5JdlFIQktVT2h2N2E0MjRYYkU5X3lKa29QdDhHc3FqZUg4YnVWVU45azVxVFBqU2hIZDJYRlE?oc=5",
+              "source": "VOA 한국어 홈페이지",
+              "publishedAt": "2026-12-14T18:55:32.000Z",
               "kind": "news"
-            },
+            }
+          ]
+        },
+        {
+          "title": "17년 만의 미국 G20 개최, 전쟁과 관세 폭풍 속 실질 해법 나올까",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "12.15",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 1,
+          "articles": [
             {
-              "title": "美 하원, 연방정부 셧다운 임박 속 이란 전쟁 중단 결의안 전격 통과",
-              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZW42NnRWWHRIYUNsTzJaMnd2S1JlbG12cjg0dWczLUY3azF0YTZGczF5M3ZVMlFZSWJiLXNSMmFiRTdRZnRsMFA1MVQ5NXg0RFJTenpERW4ySkdUcnZFRXNOMThBT1NKZUowRmJDMHNPTjFhMFRQNGJOc254dk5IdHhn?oc=5",
-              "source": "글로벌이코노믹",
-              "publishedAt": "2026-12-11T06:06:23.000Z",
+              "title": "17년 만의 미국 G20 개최, 전쟁과 관세 폭풍 속 실질 해법 나올까",
+              "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA2R3BZaml1ejhkVEFfNjNfRWM2OGdNWWFDbkZxWWdWU2FJbVR1UndYeTh5SzFsUXRubTdlOTV1X01obWhFamJkNzZ3?oc=5",
+              "source": "뉴스N연합",
+              "publishedAt": "2026-12-14T18:41:06.000Z",
               "kind": "news"
             }
           ]
@@ -582,81 +547,156 @@
       "keywords": [
         {
           "word": "트럼프",
-          "count": 47
+          "count": 53
         },
         {
-          "word": "출국",
-          "count": 13
+          "word": "만날",
+          "count": 16
         },
         {
-          "word": "참석차",
-          "count": 12
-        },
-        {
-          "word": "페루",
+          "word": "도착",
           "count": 11
         },
         {
-          "word": "셧다운",
+          "word": "이재명",
+          "count": 11
+        },
+        {
+          "word": "이스라엘",
           "count": 10
         },
         {
-          "word": "정상회의",
+          "word": "마이애미",
+          "count": 10
+        },
+        {
+          "word": "회동",
           "count": 9
         },
         {
-          "word": "성사",
-          "count": 9
-        },
-        {
-          "word": "참석",
+          "word": "좋은",
           "count": 8
         }
       ],
       "items": [
         {
-          "title": "이 대통령, G20 참석차 미국으로 출국...한미정상회담 성사 주목",
+          "title": "트럼프 \"이재명 대통령 만날 것…우리는 좋은 관계\"(종합)",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "이 대통령, G20 참석차 미국 순방…한미정상회담 성사 주목",
-              "source": "JTBC"
-            },
-            {
-              "title": "이 대통령, 미국 G20 정상회의 참석차 출국",
+              "title": "트럼프 \"이 대통령과 좋은 관계…만날 것\"",
               "source": "연합뉴스TV"
             },
             {
-              "title": "이 대통령, G20 참석차 미국 출국‥한미정상회담 성사 주목",
-              "source": "MBC 뉴스"
+              "title": "트럼프 대통령, G20 앞두고 “이재명 대통령 만날 것…우리는 좋은 관계”",
+              "source": "VOA 한국어 홈페이지"
+            },
+            {
+              "title": "G20, 한미 정상회담 열리나…트럼프 \"이 대통령 만날 것…우린 좋은 관계\"",
+              "source": "KBC광주방송"
             }
           ],
-          "span": "12.12~12.13",
+          "span": "12.13~12.14",
           "days": 2,
           "hasPress": false,
-          "sourceCount": 11,
-          "articleCount": 17,
+          "sourceCount": 8,
+          "articleCount": 9,
           "articles": [
             {
-              "title": "이 대통령, G20 참석차 미국 출국...페루도 공식 방문",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE55VjI2ZWF2TTFRMXgyNy01YXNPWldZaEdMVkNYeUV0YktZZ21zOHZoR1duY2hvREpYWm5CMWppa2NnSXBtaW5ydlZoT1Z3X0tYeWlvc05BdnhaMU9UdGc?oc=5",
-              "source": "YTN",
-              "publishedAt": "2026-12-13T14:22:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "이 대통령, G20 참석차 미국 순방…한미정상회담 성사 주목",
-              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPWDh0OW5MZ0ZTTDR3Y2NUTU5xZTFGZmpVMDEtYzNUdGZoOVBoaG9tY3BQRXJNNERldFFjUWE2bWx6X0xWQnR4Y19EMEZyOUhETU5GVw?oc=5",
-              "source": "JTBC",
-              "publishedAt": "2026-12-13T09:41:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "이 대통령, 미국 G20 정상회의 참석차 출국",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1BNlBocXhaQXpIX1JoeXloeTNxY0Q2YWdvY1VQdXQzZmFzcHE1VnZjUDFpZWRzSXJiYzF0UnJfaWZRWFNEMlhTNW9vN3dkMk9JQnd1V0RRanhuSkcyMFlmM0s2YmMzMU0?oc=5",
+              "title": "트럼프 \"이 대통령과 좋은 관계…만날 것\"",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBNR2V2R2VtUUJ1RFg0LUpvWm5lSi1xVEtNX0hLYUNKT0M5d1BGZmVqaGFjVHBSYmZNNHBLcmV6RS1ZZG5XNVFEZjBUME8teUdTZHpSWHhSaVc3WE5oWVFkZUhYbFdQVkU?oc=5",
               "source": "연합뉴스TV",
-              "publishedAt": "2026-12-13T08:56:00.000Z",
+              "publishedAt": "2026-12-14T02:13:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프 대통령, G20 앞두고 “이재명 대통령 만날 것…우리는 좋은 관계”",
+              "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1pYUhoV3lRZEt1YnJvWXZkQVpJaE9MUFhzMXVIWDZweWEtSGx5U2RfeHVsb2xFVHRJYjZLbDFrYzBEX2h2enVDQXdWcnhDRXFvV0piTU5yT2FDVHY4Z2VNZi1ueFI4RUx4VTlVUGh3U2dfRktDLU9Ja3JR0gF6QVVfeXFMTWlhSGhXeVFkS3Vicm9ZdmRBWkloT0xQWHMxdUhYNnB5YS1IbHlTZF94dWxvbEVUdEliNktsMWtjMERfaHZ6dUNBd1ZyeENFcW9XSmJNTnJPYUNUdjhnZU1mLW54UjhFTHhVOVVQaHdTZ19GS0MtT0lrclE?oc=5",
+              "source": "VOA 한국어 홈페이지",
+              "publishedAt": "2026-12-13T23:48:06.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "G20, 한미 정상회담 열리나…트럼프 \"이 대통령 만날 것…우린 좋은 관계\"",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB2QnBUUlYtc1JBdXlRb0lvT19aNEtQaW1FcGxuTnRKTnhRUXZuVThNZkgzb3pLem5MMk4zNXZ5OGsxQ2h4R0I0dnZtbVJ3aXdwR1FXejFyV184dTU5NlJLbQ?oc=5",
+              "source": "KBC광주방송",
+              "publishedAt": "2026-12-13T23:13:33.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프 \"이재명 대통령 만날 것‥좋은 관계\"",
+              "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA0bGdnRWE4a3pQNDZqSXZSRk5xVERTVnBmLVhQc1pjR21Ccy1mWU9nV1A1ZE5LV0Z4WjVrTy1iemREd3J6cmlsZnNKdFlEc29mU1hHM2pqM0tRWG8zMzlUcElXanVMcWNnTDdtbWhpSS11MS00b2ttMmI5a9IBe0FVX3lxTE1wcTRod3FPWjROcU5HLURwMHkyWF9YZDNwZmxOWERVemI3N24wMjNGdDZ4RFRZaXhyd2g4N1ptaXdYNnpHV0dXSE5SSkRYaUZzYXZTMjRPSmp1bDRhV0tob3A4RkpuekhDVkc4aUdVU29ZbDBrYzZEc1pjTQ?oc=5",
+              "source": "MBC 뉴스",
+              "publishedAt": "2026-12-13T21:12:42.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프 “이재명 대통령과 만날 것, 우리는 좋은 관계”…G20 회동 공식화",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHX05Pa2gzNG5UWEE1Zk1CUGlLYXNDZVVfaVMtbUFoakhZOE1yVC1sdF9jWC1KUVhXQ1M4VjROUTNic0xHTWpWNnd5X0tOMFpqMlFkaHpWcW1OUkd4S0JpaTA2ME9XVXQ5LVBvLXZyMA?oc=5",
+              "source": "전남일보|진일보",
+              "publishedAt": "2026-12-13T21:08:06.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프 \"이재명 대통령 만날 것…우리는 좋은 관계\"(종합)",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aQ0tnbnFSRVVaNHBYcmhhZHMydzB3RUw4Y0V1VWlLOHpZOWptTEhJWU9fV1hwaC1HVzV2WVRoSXRGSGVtTXhubEhHM3NsT00yaEFkQ0ZkMzJHcHPSAWBBVV95cUxOZnpJbGhlejF5QzFvQVgxZV90T3M1ak5mZ01rby04VHF6NUQyam1lcW94VV9BdGwwUG1JTHVIUnhRSHZBejVfTTl1bEFSZVpUeEFpX2RSS2d2T3JpcGZGaW0?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-13T20:22:52.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "이 대통령, 미국 마이애미 도착…G20 정상회의 참석",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "李대통령, 미국 마이애미 도착…G20 정상회의 일정 돌입",
+              "source": "뉴스핌"
+            },
+            {
+              "title": "이 대통령 美 마이애미 도착…G20 정상회의 참석",
+              "source": "연합뉴스TV"
+            },
+            {
+              "title": "이 대통령, G20 참석차 미국 마이애미 도착",
+              "source": "부산일보"
+            }
+          ],
+          "span": "12.13~12.14",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 7,
+          "articleCount": 10,
+          "articles": [
+            {
+              "title": "李대통령, 미국 마이애미 도착…G20 정상회의 일정 돌입",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1SdjI2dExQRkwteWRETUEzQTdWSVhyclJ0ODVydmRCcUg3NUJOWGRjR3lyaE50emRmMEN4Y0JKOGZkRHNhbHN3b3BCTDJaVDBHNkhoeE84M0RMeDBh?oc=5",
+              "source": "뉴스핌",
+              "publishedAt": "2026-12-13T23:00:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "이 대통령 美 마이애미 도착…G20 정상회의 참석",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94RURDdHJEa0g0SGlDckFPVENBQlhxUm9TcXdKNWp2eU9wc1FGY2xRYVhsMkZsSUt0WUhHclZBdDEwZ3VENFBGcGNDWFN2U0ZvWHRQY3NVNmlJU05tUllZZ3NwVzJGaG8?oc=5",
+              "source": "연합뉴스TV",
+              "publishedAt": "2026-12-13T22:36:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "이 대통령, 미국 마이애미 도착…G20 정상회의 참석",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4tRlRXZnVXeUxpMm5sWUxXVVNCdm5GelRoUEF2R2kzZ0NJalBsYUp4VkJHMFZFa00wakhnaW5vU3dxcFd4ZjV0aEVJdjRYTTNiVnRTdE42a0M5LWpOT2dIStIBeEFVX3lxTE5KRnhuZUJTN3UtczNSZGFhaFZKMldleFI3OHloUTZZeGJkTEVvdExwNXZvTkpwUTI0VVBZRUd0OUpGcDFpRFVZOW41N0lLNENTd0h2VTdSaFp4anlOVS1STmVNOExPOUpFZ0lHSE9FS3dDbl90NU1zWA?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-12-13T22:33:33.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "이 대통령, G20 참석차 미국 마이애미 도착",
+              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1MbzlncnpOWHNWNVNwRzZidl9OenpabmtKVmpOejhMMmNSMHBOQzF1dXdhMjg2Y0lEZEFvMGFqaktZT2F5U3N5YUtJRzZ4alNNUHlPMF9kVUYwTTI0bGNMaVZXT2dkWFFBYlRRdWlsU0Q0cGxkMHlqWQ?oc=5",
+              "source": "부산일보",
+              "publishedAt": "2026-12-13T22:32:04.000Z",
               "kind": "news"
             },
             {
@@ -667,196 +707,132 @@
               "kind": "news"
             },
             {
-              "title": "이 대통령, G20 참석차 미국·페루 순방길…트럼프와 정상회담 열릴까?",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5feVBtRXZwNWg2Q1JvaHcyNy0zSldRMllaSjFzQ3VvRm5ZcmJldlpYdEk5MTc5Ym9iSUNBTjlGaEhsc2lrRnFjRTNmN1pBSGdzZXVqMy1ZMlZ6QQ?oc=5",
-              "source": "경향신문",
-              "publishedAt": "2026-12-13T08:10:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "이 대통령, 미국 G20 참석차 출국…한미 정상회담 성사 주목",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8yOGRRMnZUb1c5RlpBc2pvLXRxTFcxbnhpcmpjZ0NmRmFycTQ0aEpXVkJ2bUpwS2ZpNk9qTThBR2VhcU9kc25ZTUdhTHo0Skp0QnhxM0V0eERPWmM?oc=5",
-              "source": "KBS 뉴스",
-              "publishedAt": "2026-12-13T08:04:00.000Z",
+              "title": "李대통령, G20 참석차 미국으로 출국…한미정상회담 성사 주목",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BdDU4NTBSZE1aT0puUW13czFpbDRxZzJvUlpEUlRuUFBFNTd4RTBZQlVjZ05NSVROcTI3N3VORjZPd3ozcGY5OTVvMUIyMEkwa2RhVDlYZVN5ZG_SAWBBVV95cUxOU2FLWHFOdkJoQ2hjNkNkbmNWVll6LU1zSFVJREJudUhOZUZVTnA4UnVLN1pJUTZvUG5QOHo1QkF4cmRVVTRhMXhjNnpSdll2MFZ4YWFZQ2pORHMwOU1TX00?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-13T07:40:00.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "미국 정부 셧다운 위기 모면…임시 예산안 막판 통과",
+          "title": "李대통령, 미국 마이애미 도착…트럼프 \"이재명 대통령 만날 것\"",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "미국 정부 셧다운 막을 임시예산안, 마감 시한 직전 상원 통과",
-              "source": "한국일보"
+              "title": "李대통령, 마이애미 도착…트럼프와 별도 회동 성사 주목 |",
+              "source": "연합인포맥스"
             },
             {
-              "title": "미국 정부 셧다운 위기 피했다…상원 임시예산안 가결",
-              "source": "뉴스포스트"
+              "title": "트럼프 \"이재명 대통령 만날 것\"…美무역대표, 또 한국 거론",
+              "source": "연합뉴스TV"
             },
             {
-              "title": "美 정부 셧다운 위기 모면…임시 예산안 통과",
-              "source": "부산일보"
+              "title": "트럼프 \"이재명 대통령 만날 것\"…핵잠·전작권 등 논의 가능성",
+              "source": "한국경제"
             }
           ],
-          "span": "12.12",
+          "span": "12.14",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 4,
-          "articleCount": 4,
+          "sourceCount": 6,
+          "articleCount": 6,
           "articles": [
             {
-              "title": "미국 정부 셧다운 막을 임시예산안, 마감 시한 직전 상원 통과",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9TSWNFdXQ4VjF6N2dfdm1NWml2X2ljOTk1dFVQb2hEbUVwQWJWNnk0akR6OUpiSWVkN3lUVDM2UFFNUDNfSk82T3o5Y0hxcWlLNFFLSTRKcjZ3aGFIWHd0Rkd2OU5KNHBkcXZHaXRR0gFzQVVfeXFMTU8wdFdpaFRVbXZrekd6WDdHVkU5cFNCRTZKUGhCOTlfOHhPS1dpaFlUVDV2M3Bhb1RvaTlQdDljb2tRSE9IN0x3UXRvanZyZ2dDWGZvNWpLb1Y2Wk4yTTZKTjhfRlpqWmhzME9QTGJhNU5NUQ?oc=5",
-              "source": "한국일보",
-              "publishedAt": "2026-12-12T06:21:00.000Z",
+              "title": "李대통령, 마이애미 도착…트럼프와 별도 회동 성사 주목 |",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE55S05IOEhNZGRGeXpPUnkxSGwxcGFDZFVtTFRVY0NTdkZNYlI3cF9Sei1QZjFBS25mZzV1U0NmcU9xR25vREtKZDE3R1EzclVtVUZqb0RfRWQ4bGFmdmROaVZTV2NGVzZod3pINmtnck96Tjh0?oc=5",
+              "source": "연합인포맥스",
+              "publishedAt": "2026-12-13T22:45:05.000Z",
               "kind": "news"
             },
             {
-              "title": "미국 정부 셧다운 위기 피했다…상원 임시예산안 가결",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ybnlKX2R2NlBNNUNNc1QySXNmcTVZcVJXN19aS1lBTVhsMV9Da3Q0VnhnSGRjdzI1ZW5qNDd2X3VHZDZvZUF4YXhWMWhrekhZdm84dmRneTR5c1hUQXludHB1LUliSEFmWlE?oc=5",
-              "source": "뉴스포스트",
-              "publishedAt": "2026-12-12T06:07:58.000Z",
+              "title": "李대통령, 미국 마이애미 도착…트럼프 \"이재명 대통령 만날 것\"",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9NZ0FYWUdWc1FIaGNxdmdoUmNGX18zY1ByZWthX0xlZVZEdVRuUFNwR2JGU0FJemFwV3ZFeXVzM1B0Z01POVlvTVpvMlJBYmNneVdabjVJNWdiQQ?oc=5",
+              "source": "파이낸셜뉴스",
+              "publishedAt": "2026-12-13T22:37:33.000Z",
               "kind": "news"
             },
             {
-              "title": "미국 정부 셧다운 위기 모면…임시 예산안 막판 통과",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBRVF9TeW95SmMyX2lkdk53QUxGOHBuSHh0UmszdC1BVXZwaFJYc2xjRlJDcTNRSEtnc29pUHE1NmVRZHZRTWZPV0lka2Q4WUJPMm9oV2ZVaWI1Tnc?oc=5",
-              "source": "KBS 뉴스",
-              "publishedAt": "2026-12-12T04:56:00.000Z",
+              "title": "트럼프 \"이재명 대통령 만날 것\"…美무역대표, 또 한국 거론",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IVEZxUTJMVmcwTi1KREhpZ2F2eG9WV3lhdHlJX1I0MDFqRUJQaDRjU1NhSWlYcm1FZl9yVzZJNzJMVWYxcWxLc19DTWdZQTRjRVJLSW83YW8yejFUMTc5WlBzejhKUjQ?oc=5",
+              "source": "연합뉴스TV",
+              "publishedAt": "2026-12-13T22:27:00.000Z",
               "kind": "news"
             },
             {
-              "title": "美 정부 셧다운 위기 모면…임시 예산안 통과",
-              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB3MW9uTXg3dExnYU5zUWdUY3ZzbzJqU1BhanRxc1ZHUERHQ2k5QjhhaDA1aWJ2ZU9mMUN4bXJ1ZG8yWGdnUlNpdXVpZkdQeHFMUkdUWW9mY3plME1CZTlZSG9aZm5NQUFQUXl2Qi1vRHdEM0JfR3VIdw?oc=5",
-              "source": "부산일보",
-              "publishedAt": "2026-12-12T04:19:31.000Z",
+              "title": "트럼프 \"이재명 대통령 만날 것\"…핵잠·전작권 등 논의 가능성",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JUUl2WWIxcURXaEVUdGRKM242R1JiSHNrUDAzMXBWeTVSZi11N3RhS29ESWZVNVhIN2JWTWJlRF80MXNIcVRjN0ppaC0xMUhHMlNuSmFrdjRaUQ?oc=5",
+              "source": "한국경제",
+              "publishedAt": "2026-12-13T21:55:29.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프 \"이재명 대통령 만날 것, 많이 좋아한다\"…정상회담 성사되나",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB4YW1UaWxMSURFaHQ4X2hMdTd1dG1jaHFJWVREY2JtcmZRNU5uRzZNc3UweXNZZ2dHY2s5STQ0RjA5R1AzckczdUVBUDdYcm96dEhRYw?oc=5",
+              "source": "JTBC",
+              "publishedAt": "2026-12-13T21:51:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프 “이 대통령 만날 것···나는 그를 좋아한다”",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44aGdnN3BNMWo3ZkNlMjk5U2M0aHp0d3I0NVFhTnVIWG9WMkh6cDRhQm8tOWxfUmIwVWczWFRsV0M2MEZ5UGxjNndUcTc3a0hadjZCdkQzY0tqUQ?oc=5",
+              "source": "경향신문",
+              "publishedAt": "2026-12-13T21:14:00.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "트럼프 \"이재명 대통령 만날 것…우리는 좋은 관계\"(종합)",
+          "title": "트럼프, 아이젠코트 이스라엘 총리와 첫 회동…이란戰 분수령(종합)",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "트럼프 “이재명 대통령 만날 것…우리는 좋은 관계”",
+              "title": "트럼프, 아이젠코트 이스라엘 총리와 첫 회동‥이란전 분수령 되나",
+              "source": "MBC 뉴스"
+            },
+            {
+              "title": "트럼프, 다음주 신임 이스라엘 총리와 첫 회동…이란전 분수령",
               "source": "KBS 뉴스"
             },
             {
-              "title": "트럼프 \"이재명 대통령 만날 것\"...G20 계기 미중 정상 만찬도",
-              "source": "YTN"
+              "title": "트럼프, 아이젠코트 새 이스라엘 총리 백악관 초청",
+              "source": "동아일보"
             }
           ],
-          "span": "12.13~12.14",
-          "days": 2,
+          "span": "12.11~12.14",
+          "days": 3,
           "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 4,
+          "sourceCount": 5,
+          "articleCount": 6,
           "articles": [
             {
-              "title": "트럼프 \"이재명 대통령 만날 것…우리는 좋은 관계\"(종합)",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aQ0tnbnFSRVVaNHBYcmhhZHMydzB3RUw4Y0V1VWlLOHpZOWptTEhJWU9fV1hwaC1HVzV2WVRoSXRGSGVtTXhubEhHM3NsT00yaEFkQ0ZkMzJHcHPSAWBBVV95cUxOZnpJbGhlejF5QzFvQVgxZV90T3M1ak5mZ01rby04VHF6NUQyam1lcW94VV9BdGwwUG1JTHVIUnhRSHZBejVfTTl1bEFSZVpUeEFpX2RSS2d2T3JpcGZGaW0?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-13T20:22:52.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "트럼프 “이재명 대통령 만날 것…우리는 좋은 관계”",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44a2ZWUW12eWRJS09SU3BvYUt2SV9BTHpfYXJMaDN0bWxES2k1Zm80NXNsNm9ORmszYmpwdlhiRDUtYWttb1FQM2JYMDJpQ3VxSGlYWWQxS2VKQ0U?oc=5",
-              "source": "KBS 뉴스",
-              "publishedAt": "2026-12-13T20:07:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "트럼프 \"이재명 대통령 만날 것\"...G20 계기 미중 정상 만찬도",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9WbzIyOWVZNTBqTk9ZZHktSzVPR0hiMGh4SHZNVmRJRUpKTHAxcFlnQ3JWUTVmSDc2bVdoUGJGb0pXR2JwMTY4NzN2d0tYSUVJcUhEX0tvOUE3WHByaXc?oc=5",
-              "source": "YTN",
-              "publishedAt": "2026-12-13T00:14:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "트럼프 \"이재명 대통령 만날 것…우리는 좋은 관계\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkODE3SjQxMG5nSXQ2d2t4dE1LOXpObjRUZGZzV25TYXFBNW5tYmVrV2Y5VFpOUEQydUFNQ2FVS2xaY2Q2WXdCVGozelF3TWowOUQ5bWZCenVGZ1XSAWBBVV95cUxOZVFLOURFTDJTM2dwOF9rbEtCczMwNzl0NEN6a3lRN3BqMi1LcHJaNFM2U2Q0emptYkVMS0pEQmdVWEdMNTR2NDdIUzZvVDhDRElMcFZfdzA1cHdFNlVLT2U?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-13T20:00:43.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "트럼프 \"푸틴, 美 G20 정상회의에 화상으로 참석\"",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "트럼프 \"푸틴, 미국 G20 정상회의 화상 참석…젤렌스키는 G20 회원 아냐\"",
-              "source": "KBC광주방송"
-            },
-            {
-              "title": "트럼프 \"푸틴, 美 G20 정상회의에 화상으로 참석\"(종합)",
-              "source": "연합뉴스"
-            }
-          ],
-          "span": "12.13",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 4,
-          "articles": [
-            {
-              "title": "트럼프 \"푸틴, 미국 G20 정상회의 화상 참석…젤렌스키는 G20 회원 아냐\"",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE01Z3JPa1RtUllFakZzT3VHeVNBd2VRWUQzbEl2bFRlOVUtVjMtRWdOVmMyWGotVk1hc3Q2VDlPQUVyRnhKVEhHcXlrYkJtR0hWWmlLNEpVRzgxQ0R2cE45dA?oc=5",
-              "source": "KBC광주방송",
-              "publishedAt": "2026-12-13T04:04:20.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "트럼프 \"푸틴, 美 G20 정상회의에 화상으로 참석\"",
-              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1iWjliRFFRYnRKLTM0X2Q3cXpwMU9rNTRnOFRnZ2RtMTNndXZYUEhrcndJX2RlMTluNUY3N1lsWmNsVFBpQkExeGtQcGNIdTY0VVk4TWFuS3RaR0xReVBwaTl6aTVFalVMYjRNaXpFR0F2bE1oVVHSAXZBVV95cUxPd21lNkk0Y2dTcDlkQ3VCc1JHa253YVd6d09UU3IzQ21OcGh2NjRkeFA5anJaZ2h5bnNGc2R6elZyZGNJbVNGTU05eUJtejhZUHlYRVFEeWhUcmROTF9EaEkzd2dNOGd2SUl5eEo1T1lLU3NJdTJR?oc=5",
+              "title": "트럼프, 아이젠코트 이스라엘 총리와 첫 회동‥이란전 분수령 되나",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10SWdDaFU5YmRMRGU5WEU4V1I2RmtybUtJanpTLWRURTNpTWRtZzJVMHlCYVRfbHFlbm93bXM1dmlFVWwxdktTYUhGUWlKS2ZWa0VVRm53U1MwR2paaDRvMkZKTExWMFBDOE5zcVVTQjhyY3BLamfSAXZBVV95cUxQWmtpVUFQS1FpWWlDNWk1b1djUExrSnNXaFd0RUZQN0ZYRlphTnp2VjNjbmtRZ3JkUy1LNVg0UTAtLWcwMF9KRTJLdTZ2TUo4SDhfbVY3VFI0TWZiN09haW5EWm1CWTVJUnAyY3FxalU0S1AtdFln?oc=5",
               "source": "MBC 뉴스",
-              "publishedAt": "2026-12-13T04:02:53.000Z",
+              "publishedAt": "2026-12-14T09:31:03.000Z",
               "kind": "news"
             },
             {
-              "title": "트럼프 \"푸틴, 美 G20 정상회의에 화상으로 참석\"(종합)",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBX1A5ZzZWdW9ad0tZU0xBb0JFemt0QnRFYm1aTTJOenNLVUp2YWo4VWRCS1lkUWNaTmx6dmtudVd4RmlieG5VVXVSZklvb1VaMTlPYkdpZHB1djTSAWBBVV95cUxOWHV5NDhjQ3c1VjVLNXV0SE93elRndVFjUnpyWVNXTkJ6b0RHaEJQU0VmWHVYNmVWQ1N4R0R1Tl9sRzYxdFIwTXNtTzlvRjhDZ0VUUDhpaEpBQnpyS2ZrSlQ?oc=5",
+              "title": "트럼프, 아이젠코트 이스라엘 총리와 첫 회동…이란戰 분수령(종합)",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90SXA4SS1wNVFsWEJ5WEJSaGxHVFRBZUJyaUJ0Y2tuZDRPOVRjWWIybmhlb0V3akw0cmV3RE51UVo3Mk40Zl8zUlEwUjNfbUdNaWdRLTJxb3hSbkXSAWBBVV95cUxPZGh5LWRybDEtS3lUWlhTU1J0UEtDUmZLaURnWWpITnpHNHR3a1dQV0xYTVZ4S2NUZzVTYU9nWGZSYXhJc0tSOEV0MmtjaEtBdHZ2U3RISmZiTmtDOTRUbUs?oc=5",
               "source": "연합뉴스",
-              "publishedAt": "2026-12-13T03:34:47.000Z",
+              "publishedAt": "2026-12-14T08:36:00.000Z",
               "kind": "news"
             },
             {
-              "title": "트럼프 \"푸틴, G20 정상회의에 화상으로 참석\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ocld0cDdGTW1OWFlkY0E4cndyUzJfb3l5UjUzVXl5Q0pLS1gzaS1PZDJBdWhiVG1iSDRGYThBMjdGSFpZcEFyNHNIa09CbGFKQmxuUGVDV0ZRaXPSAWBBVV95cUxNdnFjOGMxXzVQSG9jaV9XYXoya0FqcnNhYzhtXzhZaDUyRUdsdWs3UXoybEFmdDc0NGJzbWh3dzU3QnhaSDhLSWs4Z2VHVUtFbXFWamR2bGlRdEkwQVVRRVE?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-13T02:17:00.000Z",
+              "title": "트럼프, 다음주 신임 이스라엘 총리와 첫 회동…이란전 분수령",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoOWpSaHlxLWR1NVRCd2JRMnM0Q2FfcVFaVWF5SGtXSjZaU0t3QlFLZGZuTmdLb3hOWVdqb1JWdzEwY2dOcGpjelotV3VZWUdILVdTQVNtc1ZKd2c?oc=5",
+              "source": "KBS 뉴스",
+              "publishedAt": "2026-12-13T19:42:00.000Z",
               "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "트럼프, 이스라엘 아이젠코트에 축하 전화…\"탁월한 총리될 것\"(종합)",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
+            },
             {
-              "title": "트럼프, 아이젠코트 이스라엘 새 총리에 전화 “취임 축하·백악관 초청”",
-              "source": "한겨레"
-            }
-          ],
-          "span": "12.11",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 4,
-          "articles": [
-            {
-              "title": "트럼프, 아이젠코트 이스라엘 총리와 통화…\"백악관으로 초청\"(종합2보)",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Sb1hBWWt3Q2tBR3hUSUNVWGJyWGlVZ0pJOVllbnVkaE1DUEV4ZlExaV9TNUVEQUUxR3JZd016YUxRQ3VaeDljWW53TmwwUXlxYm9nbTBxZVl3azTSAWBBVV95cUxNdTFFNlg5YmdiRlBCM1JGelFVN1RwQW8yLXdBRUZjTVd4cWtBT1ZGQmxvdzZ3OV9naGJNS2d2WnZLdGVuUkRvS3hRNlA0V1hZWC01Q1lhbmhLMEctT3o2U24?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-11T02:26:38.000Z",
+              "title": "트럼프, 아이젠코트 새 이스라엘 총리 백악관 초청",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9MeXpDVVduMUN1SmF4a29hdzNVNEd0U291SGVYMEJ3RFNGNnVYb0xKUkdrZzRzZE0tQ0loT2VhdkIxVDR4bjRYdHdScjdvTnZUcTh1YklubU5zUW1YLWxSMGlRQnptQlpoZHFPTXp6UVF2ZEHSAWZBVV95cUxOd3FCZEFqczZzQnFmZXNiN0pOUjZlRXpYbkpaUkJwU0s0cUJQUUZtVGVEQkVPS3MyZnhlbWMteXJYWTVrMXJMNUhHRXF4RF9LTnBjNWJRczRtRlhrc1hMZXRVLXlfdXc?oc=5",
+              "source": "동아일보",
+              "publishedAt": "2026-12-11T17:05:03.000Z",
               "kind": "news"
             },
             {
@@ -867,56 +843,118 @@
               "kind": "news"
             },
             {
-              "title": "트럼프, 이스라엘 아이젠코트에 축하 전화…\"탁월한 총리될 것\"(종합)",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mS3BHcjNnbFN1cW5ldUgyZmVGTUd5TE9RTUxfVkJhUzE1cGtfdjNjbldyRFdPdTVHSmZoNjFWcmRwSVk4MVRBYUE0OEFqYmdoYWxicjM1WEJZa2_SAWBBVV95cUxPdXBRUlFrU0F4c1B4bnBCNDJFdm56VHc2cWg5S2Z4UUYyX1ZuSHFjcFM5UnAyMGZ3ME9pelQteFdXOTVaZzRFa3VLbWJ5SDVSSHVBdkp5OENEVWlZRFEzdF8?oc=5",
+              "title": "트럼프, 내주 신임 이스라엘 총리와 첫 회동…이란戰 분수령",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jLURobG5iMG11U2MzcVVWNHlGWUJtRDJwSmlSVlhZZmxHY0lZcWtaT09YcXNlZlhBVUpfRDBmTEFYQzBGOFF2X2w3VzU2M2FkdFlnSE0wZFgwX1nSAWBBVV95cUxNUXFzOGxXcjduSDZvOW5EdUp0a2FoVVotYUpyQzRfQjB4Y0NuQlowdjU4LVJIamtib1VHRHo5R3hDMnNfbnh0SURIV1l3VzdtRm1rZkFZTjVTNWlPNlZ2b0c?oc=5",
               "source": "연합뉴스",
-              "publishedAt": "2026-12-10T23:21:32.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "트럼프, 이스라엘 아이젠코트에 \"탁월한 총리 될 것\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CQXEyYWk5eFoxRTNGRnVsVi1lRXFwWkZlVXBiZHB3T0dEVXFXaHpKZWNqOW5OYWVZZ3NBRWdNdDN1Nzc1STZFSUZkZDdNUzFfaUtmdU94TWhqaTjSAWBBVV95cUxNczM0S0plMzE3V0V0enlIMUd1Q0RESWctNWZ3MHBPU28zaWxXQ19pTHB2eEZTaEMwUWdlc0Z4YXFTQ2pmLTZZTkl2ZDdVRl9NUUJxYm1WN1p2WFJYSUV5ck4?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-10T16:34:15.000Z",
+              "publishedAt": "2026-12-13T19:35:41.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "이 대통령, 미국·페루 순방길 올라...한미 정상회담·방산 협력 주목",
+          "title": "‘G20의 아버지’ 폴 마틴 전 캐나다 총리 별세…향년 88세",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "트럼프 만남 성사될까…이재명 대통령, 미국·페루 순방길 올라",
-              "source": "전남일보|진일보"
+              "title": "부고｜‘G20의 아버지’ 폴 마틴 전 캐나다 총리 별세",
+              "source": "OBC 뉴스"
+            },
+            {
+              "title": "’G20의 아버지’ 폴 마틴 전 캐나다 총리 별세…향년 88세",
+              "source": "연합뉴스TV"
+            },
+            {
+              "title": "'G20 창설 주역' 폴 마틴 전 캐나다 총리 별세…향년 88세",
+              "source": "연합뉴스"
             }
           ],
-          "span": "12.13",
+          "span": "12.14",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 3,
+          "sourceCount": 4,
+          "articleCount": 4,
           "articles": [
             {
-              "title": "이 대통령, 미국·페루 순방길 올라...한미 정상회담·방산 협력 주목",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5peTRSanN6TUYtcUhnTVI3ZzFwcVRyMFp5NkZueVc3cmd3X1ZxeEs2NEtiVjlpNWRnVV9Qc2Y1TmRrM1pELXNrcldpWUpqeHFVRlBNa182R2l4S2x4X2c?oc=5",
-              "source": "YTN",
-              "publishedAt": "2026-12-13T13:33:00.000Z",
+              "title": "‘G20의 아버지’ 폴 마틴 전 캐나다 총리 별세…향년 88세",
+              "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9IRHp5WnJHTEphNHB5a3JCUUt1YXNoM29mZWRmR3E3X3p0LVhmaVBXOTJXWXpWZjRrZXN2S09aUEs2LXk2RVNCRVRSZmFDNUU1TThLRjZudXY2V0xmM0VMaUU0a9IBY0FVX3lxTE9IRHp5WnJHTEphNHB5a3JCUUt1YXNoM29mZWRmR3E3X3p0LVhmaVBXOTJXWXpWZjRrZXN2S09aUEs2LXk2RVNCRVRSZmFDNUU1TThLRjZudXY2V0xmM0VMaUU0aw?oc=5",
+              "source": "채널A",
+              "publishedAt": "2026-12-14T04:18:00.000Z",
               "kind": "news"
             },
             {
-              "title": "트럼프 만남 성사될까…이재명 대통령, 미국·페루 순방길 올라",
-              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1CX1Rmemxlc2tVUjFWRDY2NXZiYlNlNE1MdjMxWUZqQjI3TlBmQkl1dUhyMHBaQXpoODl3d2g3LWcyem1rdFJZWmhEZURyR3hUMzhnOVZVQnFmaExmV0ZqcThQWExPcmxQMFFXYS04TQ?oc=5",
-              "source": "전남일보|진일보",
-              "publishedAt": "2026-12-13T10:58:00.000Z",
+              "title": "부고｜‘G20의 아버지’ 폴 마틴 전 캐나다 총리 별세",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBCOWlsSU1TdjQ4WHBZUFMyMGZ3NTVEczVMc3czUUNwVERCcnhSNkh6bzFvWnBHWllCUndmUUhOaTlGZVZpemotV1k1akdQRXUyZkR0TWw3VkQtM3RMeFJaSDRNZ25nWm9RcVE?oc=5",
+              "source": "OBC 뉴스",
+              "publishedAt": "2026-12-14T03:23:45.000Z",
               "kind": "news"
             },
             {
-              "title": "이 대통령, 오늘 미국·페루 순방길 올라...한미정상회담 성사 주목",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE41dk9mZktpMG50ay16eG1qcDJPQlFWWmxMdVZOVk05RmdFbHZWb0VpWGRwVkFwdFh4UGdLWXlYV2ZWV1QxVUhXU0tTVEl0eEF0MU13Ni1xNGttai1YRGc?oc=5",
+              "title": "’G20의 아버지’ 폴 마틴 전 캐나다 총리 별세…향년 88세",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0xak8xY0xoNllKVWY3WEdjdHN1V0dmbEVVY0JwR0p2VnRFN1daUDRMbkFmejQtaEZpSXNQVU5uejNoVVFOOFVaZ0RqYnFHY0VPclhUc2JQVmV0b3pCUnF6YnBiZVBzSzg?oc=5",
+              "source": "연합뉴스TV",
+              "publishedAt": "2026-12-14T01:18:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "'G20 창설 주역' 폴 마틴 전 캐나다 총리 별세…향년 88세",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ObkszNF9LOTZHMkdzZ293N2pQZ01fdlJKUy1JekxSUnhKTlpySFZSS05xbDE3RDByNFowT3Jia0phbFJkYWlHZTNxOU5YbkFkVlV4WDlRR3F4Q2PSAWBBVV95cUxQLURFd3hzUVhnM2YtZDBLSXJCRjNrR3ZxR2liaHhTSmRKZGNGYktuVGZSMXpNRDBjcmxOZHktT0ppRVhfYW0wZV9veUl1aExCYnBHMG1YR2lFTUkwVnZoLWc?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-14T00:52:24.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "이 대통령, G20 참석차 美마이애미 도착‥첫 일정 동포간담회",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "이 대통령, G20 참석 마이애미 도착…동포 간담회로 일정 시작",
+              "source": "KBS 뉴스"
+            },
+            {
+              "title": "이 대통령, 미 마이애미 도착...동포간담회 진행 중",
+              "source": "YTN"
+            },
+            {
+              "title": "李대통령, G20참석차 美마이애미 도착…첫일정 동포간담회 주재",
+              "source": "연합뉴스"
+            }
+          ],
+          "span": "12.14",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 4,
+          "articleCount": 4,
+          "articles": [
+            {
+              "title": "이 대통령, G20 참석 마이애미 도착…동포 간담회로 일정 시작",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBrTWp5U1NteGFTbVNlVHFQajhLb211RVpDamJEVklKYV9xalplbmxvOEN4SEFhVVJxbFFUbUZwbC1tdTRpS3I1dnpzRklEdWxzLU9LMmlNMEFnajVyTHZtSTEyOG1pdw?oc=5",
+              "source": "KBS 뉴스",
+              "publishedAt": "2026-12-14T03:09:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "이 대통령, 미 마이애미 도착...동포간담회 진행 중",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tLTkwUWhEdzdOM2gxdTZMbzBGQ2k2SWFYSWtBdkJ2RXZQZUdvaUhXVE1xS0l1SGRzRVk5VVVLbkg4cmFBVElnakx4bEhOVGtLYXZzN1Qxd29UZ0lENGxUT1lZTEp0RGFGZ0tGMlJTSGtFNUtkN0E?oc=5",
               "source": "YTN",
-              "publishedAt": "2026-12-13T03:06:00.000Z",
+              "publishedAt": "2026-12-14T01:53:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "이 대통령, G20 참석차 美마이애미 도착‥첫 일정 동포간담회",
+              "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9kdldRY3ZOSUQ5bndCc1BfUnlmOWJFTTNIbF9PNjhaV29aTVZpc3luNmhMTmEyNFJMWF96c1FuQXlYMXNVa1VhS3lFaWNvQnItVTZkUWVmZjVQS19CRmtib0JWZDhpYk9DcUNESk5DV2lQSVN6bm9oUzlR0gF6QVVfeXFMT3BsVEJONWVXc2Y5ZVcwaUF0SUtMb0dXM1ZTWHFCT05hRXlHM1laOUdiU21hVGtQTFBhOVRzbWh6UERfdVF5YThjZGdWTURGeHBMS1BieDVqVlZUM3VfcTkzeUEya2p3cmJHR1FJTGU5VXJpendyS1BJd0E?oc=5",
+              "source": "MBC 뉴스",
+              "publishedAt": "2026-12-13T23:39:59.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "李대통령, G20참석차 美마이애미 도착…첫일정 동포간담회 주재",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kX2RKeVlYeVJybDJiam1GRFBoZ2syc2NNTWpuazVDbk1Hbi1ia01HZ3JVcHRDWU9PUnU2bm9tT0xKRU5yZkwyWjN5VWtoM2phUUdHUkNPRFp0VWPSAWBBVV95cUxNcS1nLWprUkZQSTVGYmcweW5IZFd1UzJyV2RjZzFoWU1FN3JDWXBMZkhQRXFmbHltU3VYdGVfa0hraVRXLVplUjBZTm5zSUpJUGItQWRGa0RiNzRkMWV0UmU?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-13T22:22:04.000Z",
               "kind": "news"
             }
           ]

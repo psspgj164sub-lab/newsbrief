@@ -2,14 +2,14 @@
   "region": "europe",
   "label": "유럽",
   "range": {
-    "from": "2026-12-08",
-    "to": "2026-12-14"
+    "from": "2026-12-09",
+    "to": "2026-12-15"
   },
-  "updatedAt": "2026-12-13T21:25:53.979Z",
+  "updatedAt": "2026-12-14T21:29:25.625Z",
   "ai": false,
-  "overview": "최근 1주 유럽 관련 국내 언론 기사 257건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 정치 분야의 「\"마크롱·올트먼·해리왕자·졸리…유명 인사 여권정보 유출\"(종합)」(기사 6건)입니다.",
+  "overview": "최근 1주 유럽 관련 국내 언론 기사 252건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 전쟁·안보 분야의 「프랑스 사거리 2500km 탄도미사일 개발…2035년 인도 목표」(기사 6건)입니다.",
   "stats": {
-    "articles": 257
+    "articles": 252
   },
   "themes": {
     "economy": {
@@ -17,39 +17,154 @@
       "summary": "",
       "keywords": [
         {
+          "word": "시진핑",
+          "count": 21
+        },
+        {
+          "word": "대화",
+          "count": 16
+        },
+        {
           "word": "인상",
           "count": 13
         },
         {
-          "word": "연준",
-          "count": 9
-        },
-        {
-          "word": "중국산",
-          "count": 8
-        },
-        {
-          "word": "하락",
-          "count": 8
+          "word": "무역마찰",
+          "count": 11
         },
         {
           "word": "중국",
           "count": 8
         },
         {
-          "word": "뉴욕증시",
-          "count": 8
+          "word": "해결",
+          "count": 7
         },
         {
           "word": "AI",
           "count": 7
         },
         {
-          "word": "조치",
-          "count": 7
+          "word": "회담",
+          "count": 6
         }
       ],
       "items": [
+        {
+          "title": "시진핑, EU에 \"경쟁보다 협력 많아…무역마찰 대화로 해결해야\"",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "EU \"우크라 종전 지원을\"…시진핑 \"무역마찰 대화로 해결\"(종합)",
+              "source": "뉴시스"
+            },
+            {
+              "title": "시진핑, EU 지도부 만나 “무역마찰 대화로 해결해야”",
+              "source": "Chosunbiz"
+            },
+            {
+              "title": "중국 시진핑, EU에 \"경쟁보다 협력‥무역 마찰 대화로 해결해야\"",
+              "source": "MBC 뉴스"
+            }
+          ],
+          "span": "12.14",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 4,
+          "articleCount": 5,
+          "articles": [
+            {
+              "title": "EU \"우크라 종전 지원을\"…시진핑 \"무역마찰 대화로 해결\"(종합)",
+              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE82RDhkR0pxR1JFOEItWV9iN25adzFEQXJteGtfXzdvYkJiZjlZTk9uOU1UNTlSWDBGYUJUcHZTblNyTmNoSHdIUnZiekNfYjhkYWZpTkxmZHlUdjNPX2Rzc1Rjb0IydlJJZWJTN2pFTWhwYXhyMHg2UNIBeEFVX3lxTE82RDhkR0pxR1JFOEItWV9iN25adzFEQXJteGtfXzdvYkJiZjlZTk9uOU1UNTlSWDBGYUJUcHZTblNyTmNoSHdIUnZiekNfYjhkYWZpTkxmZHlUdjNPX2Rzc1Rjb0IydlJJZWJTN2pFTWhwYXhyMHg2UA?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-12-14T08:25:26.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "시진핑, EU 지도부 만나 “무역마찰 대화로 해결해야”",
+              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSk1MRmYwVXNzZkhWUHZfM29NajhZdllGcFlNMEc0Z1NnTENBU29XbXZyM0RUUk1HeVJrZEQ2dW1GQ2syWGVsSDFwN3RkNG9zYlJDcmFDVWRBYzBINDJOYkxMVWtqNzk3OE9hVWtfbVEyVHpCMHpoNU9LTkc5TmgzbUFqV0lGY09xS2JJLVRYbE5mQXJINFhvN1c0NlJTQdIBsgFBVV95cUxPWUhic2ptWE01ZDk3VDZERF9QaHQyMnktNXBXdnRBaFROdnBKMHdrWGsxMUN4UnNZREoxeW5fR1JVTWdkMEZTMHV6VXB1djh4WXUxNUhuS2s5aWwxWjZMYVJMb0NXN0NjV0JhbGJoTGlZc1d2ZWRUbUw1LWhvNUVXc2lGNFNUbnFRcm5SbnZRbVRob2N4THZUczlIWHNzSUJnTHlzRHBhY2hQSURrU19SYjVR?oc=5",
+              "source": "Chosunbiz",
+              "publishedAt": "2026-12-14T02:28:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "중국 시진핑, EU에 \"경쟁보다 협력‥무역 마찰 대화로 해결해야\"",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15VzY1R2poYzQxN1dvNEw4YmdSbmhSazNmbXl6SjQ1Ul9IbU1UQzBqU2paT1ZLMkhLcm81aUJMVmRpZnZVMnZVU3c1dl94WE52eUtuSm85ZHczZUZ4WGJWeUotMFhYZEt0WmZKU0tmNHdlYkZydnfSAXZBVV95cUxNRUtKSTU5d3o1NDhRRVpKRE9mdDdvSy1hMDhWT21NYXE0endxR1dtcG55VGp3S0VraGJTc01qX1Q0cVBzYS1PODBTeTRGcnM4Y05qbllGek91MVhXcE90M1pmQU9qaHg0VVdGV2pISlRjOGgzdXZB?oc=5",
+              "source": "MBC 뉴스",
+              "publishedAt": "2026-12-14T02:16:59.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "시진핑, EU에 \"경쟁보다 협력 많아…무역마찰 대화로 해결해야\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hNGJUZ210SjRVdTZvWGdab3YzYlZWU0V1Uzg2eklrNEZ6Mk5rYlFLOXRfZWs4STZEbWFsbDM2SDkxeDdmVTRWMlpXa0ZmYmRZZmlsN1N3Y2l3ZUnSAWBBVV95cUxOYUJjNFZaVnBkUGxBc3ZtaXBsM3hZQVNEcW5fSjNNOVpMNmpzLW5DWDNENHlKdlV4bWI4NzRGR3pmc3o5Uk9LTjBrdGQzajZ2WllXbnY1LUFuaHUycDh6ak0?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-14T02:02:29.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "시진핑 \"EU는 동반자…무역마찰 대화로 해결해야\"",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBneDlIZm9MRHhfRGJlbl95bVVWbFgyMjRUeGlneVplTGlfZE9vUGhXOHQybG5JbC1rTm4zWnNKUFhsX0Y1WHNnNnBBQjF2WnNvbEtkX2lYczVNaFhfXzlMM9IBeEFVX3lxTE5UOHVfbFNtaE85QWRBeEVaTmRicGZkQlp0VVY5NWZ5a3h6TkNjdHNRcmpMTDMzd015WEhpTTFnTkpwUXpWS3ZiYUVxYmJhRkVHSWZIancxdDFSUnB4aFBJcG5aZVZYZGtGSjFOeWxpbVFBdWlDcl9HUQ?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-12-14T02:59:22.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "시진핑, 메르츠에 中·EU 무역마찰 대화로... 독일 역할 기대",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "시진핑, 메르츠에 中·EU 무역마찰 대화 해결 강조...독일 역할 당부",
+              "source": "www.ppss.kr"
+            },
+            {
+              "title": "시진핑, 獨메르츠와 회담…\"中·EU 무역마찰 대화로 해결\"",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "G20 개막 전 獨메르츠 만난 習 “中·EU 무역마찰 대화로 해결 가능…獨이 역할 해주길”",
+              "source": "헤럴드경제 미주판"
+            }
+          ],
+          "span": "12.13~12.15",
+          "days": 3,
+          "hasPress": false,
+          "sourceCount": 4,
+          "articleCount": 4,
+          "articles": [
+            {
+              "title": "시진핑, 메르츠에 中·EU 무역마찰 대화 해결 강조...독일 역할 당부",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5tVE4yYmFRa3NBM0FENVVIOFc5Y2o3cmowTGM5djBodmFkRVkzRGY0TER4X21KV01sM2VuOUpTSHNGejhDZmIxMDdHaDB0LXJGVG1BWjQ3dnBkUnUxdWgyUjV2SDc?oc=5",
+              "source": "www.ppss.kr",
+              "publishedAt": "2026-12-14T16:15:05.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "시진핑, 메르츠에 中·EU 무역마찰 대화로... 독일 역할 기대",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBlQlBVNHBPYy1ZWVBPbTlXVndkLUpGT2YzWXlwQmw1dGZSWTlzV05WS0pRY2ctT3FVeVdpbTJvZWRFNnMyMmJEVTV2YTFYU0s0NHhQeEtMdUFDSUFW?oc=5",
+              "source": "뉴스핌",
+              "publishedAt": "2026-12-14T06:01:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "시진핑, 獨메르츠와 회담…\"中·EU 무역마찰 대화로 해결\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wMElpWTI5SXJVS0dDczNoMjB1WW1aWHp4Z2g4QWN6TnVHUTdkRTNYSExnR3RXM2pQVGtqTy1HYlYxX2RhWVV5dkR6WUJiZVZ2bS1jTTVPbF94YWfSAWBBVV95cUxOQlRZVjZFcTJJbmxIMXNqMU5LbldZOTRaY1E5a1JOMFlJTVFfY2o3NnlMczNQZjNkRnVLOU10Tm1HMFNvbk04elA3TDRDV21zX0w4Z2lLbUNacklIMGw5d3I?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-14T02:22:14.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "G20 개막 전 獨메르츠 만난 習 “中·EU 무역마찰 대화로 해결 가능…獨이 역할 해주길”",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52SlZzN2NOUDU1UnVFSDlIaFlyd01uOWhLTEJoQ042RnhsWVVpeU9HYVhNZzRpX1ZlQ3FoNDBGLXRfTVpwSER4UFpueDlrekhFelp6SWNNdGN4QQ?oc=5",
+              "source": "헤럴드경제 미주판",
+              "publishedAt": "2026-12-13T12:08:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
         {
           "title": "\"영국, 중국산 전기차 관세 인상으로 가닥\"…EU와 발맞추나",
           "summary": "",
@@ -105,44 +220,44 @@
           ]
         },
         {
-          "title": "유럽증시, 연준 매파 기조와 유가 급락에 일제히 하락",
+          "title": "시진핑 \"중·EU, 대화·협상 통해 무역마찰 상생 해법 찾아야\"",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "유럽증시, 미 연준 매파적 기조와 유가 급락 영향으로 일제히 내려… 에너지 4.3%↓, 은행 2.1%↓",
-              "source": "뉴스핌"
+              "title": "시진핑 \"중국·EU, 대화·협상 통해 무역마찰 상생 해법 찾아야\"",
+              "source": "한국경제"
             },
             {
-              "title": "유럽증시, 미 연준 매파 기조에 일제히 하락 마감",
-              "source": "데일리바이트"
+              "title": "시진핑 \"中·EU, 대화·협상 통해 무역마찰 상생 해법 찾아야\"",
+              "source": "전남일보|진일보"
             }
           ],
-          "span": "12.11~12.12",
-          "days": 2,
+          "span": "12.14",
+          "days": 1,
           "hasPress": false,
           "sourceCount": 3,
           "articleCount": 3,
           "articles": [
             {
-              "title": "유럽증시, 연준 매파 기조와 유가 급락에 일제히 하락",
-              "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbHV2SHgza3ZBVW1IQnVGSWRzRy1GanZRN0Y1LXE0SkZ2c2FMOEFQblF3LUVIZXctZTRhaTJqOGp2ZTVfUWZmQlBoeFllV0trak43azF0X3BNTFNvZzVsYXdfaFpWdDM3dS02d2VRaTZrcFBBM0VMOGJSaTJ1TlNXd050WnQzdkxFbUJjVXZtVkFycU1XYTgycg?oc=5",
-              "source": "데일리바이트(DAILY BYTE)",
-              "publishedAt": "2026-12-11T18:11:29.000Z",
+              "title": "시진핑 \"중국·EU, 대화·협상 통해 무역마찰 상생 해법 찾아야\"",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YZXJSNHJ6ejliT0p6ZjBRbEowS25SZGV2TlA4dGlpRTZsU1lDMVdXMlctdnZlaGVvcUVLQkV0RnozbkFRd3dpMkpiaG1pRFZCNkdPX0xhd0UtQQ?oc=5",
+              "source": "한국경제",
+              "publishedAt": "2026-12-14T01:55:03.000Z",
               "kind": "news"
             },
             {
-              "title": "유럽증시, 미 연준 매파적 기조와 유가 급락 영향으로 일제히 내려… 에너지 4.3%↓, 은행 2.1%↓",
-              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE03TmFQeWxmZFg5eVdPZEJOenpjM1BpM2E5Yk0zT2RDTS1GNkpQYlNGcTNnSnJwV1NGTjJqS0tqUWpYQTVYNjIwNVhYb3VOTWtLS3laNVBmWGwwZk1s?oc=5",
-              "source": "뉴스핌",
-              "publishedAt": "2026-12-11T18:11:00.000Z",
+              "title": "시진핑 \"중·EU, 대화·협상 통해 무역마찰 상생 해법 찾아야\"",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3akhuSlRaM0RtaTlwT2YwMEF1ekZFcmt1UTgxaUJ2ZXB1X0YzaWlVZDRMdnlScXJ6LVlQWDk1cWZvTnpRbDlLS0QtQy13YXRXdndEZ05lV1AwdnFkYzg1bldOUGFsR0ljVlE?oc=5",
+              "source": "SBS 뉴스",
+              "publishedAt": "2026-12-14T01:50:09.000Z",
               "kind": "news"
             },
             {
-              "title": "유럽증시, 미 연준 매파 기조에 일제히 하락 마감",
-              "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdGtKU0w1OGpBWDBtVDV4THZQUDk4Q09FWkpENjZQVHZFSXZ5S2V6ZkZVdmgwMEYweEx5dzJTdlNvZ3ZtRld5Zi1SSFR6RHpiSkhNajctMDVUamRiRFkxQnFKcjhIeG1TVVd6RWgtS3h2RE1GdlE5RWd5YW1MeDNtRXk5eDE3TGlPSGVIdjYwRHRBRTUwMDdjMQ?oc=5",
-              "source": "데일리바이트",
-              "publishedAt": "2026-12-10T17:52:32.000Z",
+              "title": "시진핑 \"中·EU, 대화·협상 통해 무역마찰 상생 해법 찾아야\"",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBrQVhjR2hwNmRzZldnbmwzZVdSNG01dEYtTWdybzVRNUZiUWtjcXQ2VEF5MDNyV3d6aGJCUTBwR1ZHUWtjcXR4UFl5MHFKckowQUQtNmx5UEhjNTFTakktdzJEa2xGSTlySVRKOGdlRQ?oc=5",
+              "source": "전남일보|진일보",
+              "publishedAt": "2026-12-14T01:47:54.000Z",
               "kind": "news"
             }
           ]
@@ -153,12 +268,12 @@
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "중국 ·프랑스 외교장관 회담…중국·유럽 무역 갈등·우크라전 논의",
-              "source": "SBS 뉴스"
-            },
-            {
               "title": "中-프랑스 외교장관 회담‥中-유럽 무역갈등·우크라전 논의",
               "source": "MBC 뉴스"
+            },
+            {
+              "title": "中-프랑스 외교장관, 中-유럽 무역갈등 논의",
+              "source": "SBS Biz"
             }
           ],
           "span": "12.11",
@@ -168,17 +283,17 @@
           "articleCount": 3,
           "articles": [
             {
-              "title": "중국 ·프랑스 외교장관 회담…중국·유럽 무역 갈등·우크라전 논의",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tRnhyRG1sMUJtSHoxRDJVcjJfVGdlT21TSkFqdXhieV9fbDF5M2hZRGdiVGt2b1dsc2t4ZnZ5UWdEWENvUVk5bktjWmdyMVNXVGhHR1lJVlJrYlAyTWZzbGtPN0ljdVFBUGc?oc=5",
-              "source": "SBS 뉴스",
-              "publishedAt": "2026-12-11T06:25:21.000Z",
-              "kind": "news"
-            },
-            {
               "title": "中-프랑스 외교장관 회담‥中-유럽 무역갈등·우크라전 논의",
               "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13ZW5pWHR4ZVd6QnRUcl9MbjFFRXBBUWxKNUlRZ0tUZFlHREZEalNoZ1NVRDh3Q3VHOEU2Skd6UHZjYl9aQTdDcENjbHd6RTVuZDYyVHRCSWttMS1VbUpBT3hyTnc4aWNZREJBaGZSR0Y1aHZQ0gF0QVVfeXFMUHh1Mm83RHVrMGhTSldPUnNTZlNkTEsyYnpaMXJfaGlwRnloWEE5djlzSkR0X0JvZTVPR0JfQXU0TVJIN2ZBSjhXVTBLQW82cU1hZkcxb3lsOUtLXzZqVXB3NG1UWnVPdDZwZU5sRURzd1pMMzc?oc=5",
               "source": "MBC 뉴스",
               "publishedAt": "2026-12-11T05:51:20.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "中-프랑스 외교장관, 中-유럽 무역갈등 논의",
+              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wQm9EejZoVXBGRU00alIzSzFEOFhuNDJBcUNRVE5PVHpUOHBJNzhMek51MUgwLUNoVlZpYXRGZm81bkxoU2t0Nnk0akR0aGJJeld30gFYQVVfeXFMTmFHenh4MXNSbUcxY2J3aFRxNmYyMXI2Tlg1aVUxaTU4cksxZVVhUGxkSU9VaWs1NzZKa1otQ2lfek1NWEVrR3M4SVE2R1lpMTR3TzlmYTNWVg?oc=5",
+              "source": "SBS Biz",
+              "publishedAt": "2026-12-11T04:07:00.000Z",
               "kind": "news"
             },
             {
@@ -191,97 +306,33 @@
           ]
         },
         {
-          "title": "美 이어 유럽·영국·일본도 금리 인상 예고…세계경제 다시 긴축의 시대로",
+          "title": "유럽증시, 광산·방산주 약세 속 혼조…스톡스600 0.23%↓",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "美 이어 유럽·영국·일본도 금리 인상 전망…한은 고민 깊어져",
-              "source": "뉴스핌"
+              "title": "유럽 증시, 스톡스600 하루 1.3% 하락",
+              "source": "토큰포스트"
             }
           ],
-          "span": "12.13~12.14",
+          "span": "12.11~12.15",
           "days": 2,
           "hasPress": false,
           "sourceCount": 2,
           "articleCount": 2,
           "articles": [
             {
-              "title": "美 이어 유럽·영국·일본도 금리 인상 예고…세계경제 다시 긴축의 시대로",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBUTVZaeXVTd3hsSnVEZ1RWMzhhTF9OU1prUFAxX1ZjZWxuQmVOdmR3ZGY0U1Q0Qk9zdEs3RjRtRGdGdFVtYWIwS296MHppS0JLLVRVWXF2OW51TmtnLWM1TEtBMkJUcWM?oc=5",
-              "source": "지이코노미",
-              "publishedAt": "2026-12-13T21:11:13.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "美 이어 유럽·영국·일본도 금리 인상 전망…한은 고민 깊어져",
-              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBjUHF3VG1rZ0NyeGt5WkdoWkI1OWNRUDhiQkZvczEzQ3NrVDRZam94bDJQdW53TW5UdThBS1hzYWkyOXdJRUQ3RG5YMjJULXp5MUFuanY2cFA1T0ty?oc=5",
+              "title": "유럽증시, 광산·방산주 약세 속 혼조…스톡스600 0.23%↓",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1lajdpUWhyckpsVjZCQ0NQMmxLZjRGNnRPN1RDVHNpb0pqNG1KcGlPaUg3SndhbkVwaWVCcXBQVWZ5UE1MZFFseUIxQnNUUU1uYkpJcjFvOWM5WG1s?oc=5",
               "source": "뉴스핌",
-              "publishedAt": "2026-12-12T22:00:00.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "’무역 갈등’ EU·중국 정상, 13일 마이애미서 만남",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "EU·중국 정상, 무역 갈등 고조 속 13일 마이애미서 만난다",
-              "source": "연합뉴스"
-            }
-          ],
-          "span": "12.11",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "’무역 갈등’ EU·중국 정상, 13일 마이애미서 만남",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DOExtRE5kWGpiZXdBQWNLek53ekM5NU8yd1RPaGlsZUswVFV1Y3pxT1Q0Z2k0UnFXTXhJWWhSdjZzNjQtZXZPb0h3aHcxYjN1VnZ1UjlEM2F6U1JPazRYT0VqQjdEZEk?oc=5",
-              "source": "연합뉴스TV",
-              "publishedAt": "2026-12-11T14:55:00.000Z",
+              "publishedAt": "2026-12-14T19:20:00.000Z",
               "kind": "news"
             },
             {
-              "title": "EU·중국 정상, 무역 갈등 고조 속 13일 마이애미서 만난다",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95NE8tdERNdTVtSTRWN1dSV09TcnlKOVN1N1MxU1UtcEg0bDFEOGZXLURSNHNnVkxrX2kzd1FhZjl4ZGs1Y2tWeUlQM3VDVkctczcyamFnZDJZWUHSAWBBVV95cUxPSEJ2Q3pzdlluS25IdmpQTzBTeWhIS1VDU0xrMHlGUWxpNV9VdjFja09ITDZObGpCNFBqTnNmcjJxeDRjNmV0TzdEdVpSOG1QZWh2Nk1qcDVFMHFCbU14M2o?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-11T14:27:42.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "영국 경제 10월 제자리걸음",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "영국 경제, 10월 성장 정체..전망치 하회",
-              "source": "TradingView"
-            }
-          ],
-          "span": "12.11",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "영국 경제 10월 제자리걸음",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBPZmg4ZUtoXzdicU9vNkpyNEI4eTUzUzFTVzZRVkZBYXZnbkl3SDE1b1E5Yl9ndGR3Q3BSa2VERDhFV2QxaldZMnhvVm92Y3l6Ymgxc3h4NDdNczNWOXlOeWxQNXM3amNxR1E?oc=5",
-              "source": "OBC 뉴스",
-              "publishedAt": "2026-12-11T14:24:59.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "영국 경제, 10월 성장 정체..전망치 하회",
-              "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5uUFZLQnREbmhidkpoZC1KUVBrTWI1eTJ1eVY3cTB2V3JJV0RhbDZTa2NXekNsNWJCeTQ2dmZmZkVaOW1aNXVEZklOak53NHEzd2wyTUNQOW5XeTdKVnZEZkhIVU5aUWZocDhXUVNmRXhRdzJXSGRv?oc=5",
-              "source": "TradingView",
-              "publishedAt": "2026-12-11T07:27:45.000Z",
+              "title": "유럽 증시, 스톡스600 하루 1.3% 하락",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EVUZsbGNIc1FENWJ2UmtBU2dqNWJ3d3BSX1c0RzBDSW9JeUtvRkJkZ2lfXzQ0QkdCSlIydlN4bHloZGowNTEtS3ZDVmJDTGVDeXZqUWFrWXRQOEnSAVtBVV95cUxPRFVGbGxjSHNRRDVidlJrQVNnajVid3dwUl9XNEcwQ0lvSXlLb0ZCZGdpX180NEJHQkpSMnZTeGx5aGRqMDUxLUt2Q1ZiQ0xlQ3l2alFha1l0UDhJ?oc=5",
+              "source": "토큰포스트",
+              "publishedAt": "2026-12-11T09:30:16.000Z",
               "kind": "news"
             }
           ]
@@ -293,15 +344,19 @@
       "summary": "",
       "keywords": [
         {
-          "word": "이동",
-          "count": 10
+          "word": "탄도미사일",
+          "count": 8
         },
         {
-          "word": "합의",
+          "word": "개발",
+          "count": 7
+        },
+        {
+          "word": "이동",
           "count": 6
         },
         {
-          "word": "러시아",
+          "word": "합의",
           "count": 6
         },
         {
@@ -317,15 +372,79 @@
           "count": 5
         },
         {
-          "word": "모스크바",
-          "count": 5
-        },
-        {
-          "word": "개발",
+          "word": "러시아",
           "count": 5
         }
       ],
       "items": [
+        {
+          "title": "프랑스 사거리 2500km 탄도미사일 개발…2035년 인도 목표",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "프랑스, 2500㎞급 재래식 탄도미사일 개발 준비 착수…2035년 전력화 목표",
+              "source": "시큐리티팩트"
+            },
+            {
+              "title": "프랑스, 사거리 2500㎞급 재래식 지상발사 탄도미사일 개발 검토 [최현호의 무기인사이드]",
+              "source": "서울신문"
+            },
+            {
+              "title": "프랑스, 사거리 2500km 탄도미사일 개발…모스크바 사정권",
+              "source": "Dosya Haber"
+            }
+          ],
+          "span": "12.10~12.14",
+          "days": 3,
+          "hasPress": false,
+          "sourceCount": 6,
+          "articleCount": 6,
+          "articles": [
+            {
+              "title": "프랑스, 2500㎞급 재래식 탄도미사일 개발 준비 착수…2035년 전력화 목표",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1raUQwLUtibFVZbXAzN1NxNFdJN0V3NTVvX0VHSHdqazlYdjkwU29ySzBGSU5oa3VleGgtSGl4QWowbzVCMklFOFRDSTQ0cmVSRnhBUWZROXBfcmlLUGtWNw?oc=5",
+              "source": "시큐리티팩트",
+              "publishedAt": "2026-12-14T07:48:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "프랑스, 사거리 2500㎞급 재래식 지상발사 탄도미사일 개발 검토 [최현호의 무기인사이드]",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wTUkySExuMDdPVzBsRXd5UUlwLWxKdGpWcFB5NHN0c2UycFdGNkZ4R1hCTEh1UGhObFFwMDFNWkNrOXI0WlBnWUlEdTRVWmlZa2xqTjFlaVRpQQ?oc=5",
+              "source": "서울신문",
+              "publishedAt": "2026-12-14T06:14:04.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "프랑스 사거리 2500km 탄도미사일 개발…2035년 인도 목표",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5GZzhTSzlMeGc2RjVtVWtVTGtFZjdVVGJkSkJBTmN4d29VZ3ZLbHlsQWNUdUpXUUdHN2h4U0JSUm9hN1BQRnpNUHY4QQ?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-12-10T16:12:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "프랑스, 사거리 2500km 탄도미사일 개발…모스크바 사정권",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9oTXk2S2tPTlZaNmhDOVJQR1haanp4ZnFPMTJzLWgwN0E2enhZdzk5SEZ2Vk81dmRXQmpwWnZ2cmZFUGdjeXZJazl5cTU1bzA2YmxablJXQ0dDSm4xdWdYOU1peFllUC1QZmc?oc=5",
+              "source": "Dosya Haber",
+              "publishedAt": "2026-12-10T15:54:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "모스크바도 사정권…프랑스, 러 위협 속 신형 탄도미사일 개발",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtX3A4YkNLcjVXa19CVU9EQk15US1rQTJLNnFxbUloWDEzNFN2WDl1ckhFNE9wWUNqclpUUS11VE1Ta3FsZnc5aHM0UGdxc2VhS1h5d1RnX21rakHSAWBBVV95cUxPT2l4aTEtQlp4VE90bFVTeFF4eWd5T2xfdVRIb2N5MV9RbVVsX0I3aFRSNndNUk85cDFvM0h3OTlMdzN3UUxpZW5WRkVfQmU0bWdFUjl6eFlyMDMtRjFibDc?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-10T15:31:20.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "프랑스, 사거리 2,500km 탄도미사일 추진…2035년 전력화로 러시아 위협 대응할 수 있나",
+              "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZ0V6NkkybXNvVEZiRDdsZ2ZaQVVXdnd0cE9Sa3BPU3NDcnhkU3JrYkVuSlU1ellIZDlFU1h6UER6Q3pLLWJXbDZIaWR4dl83Vk9jdGgxdFlvQnBMbnExMGV6YzdJNWlQNWRNS2syUk5GQTQ0RHE0RXhXcUZIYTR6elNfbw?oc=5",
+              "source": "Meta-Defense",
+              "publishedAt": "2026-12-10T14:20:02.000Z",
+              "kind": "news"
+            }
+          ]
+        },
         {
           "title": "獨극우정당 대표 \"2차대전 연합군의 독일 공습은 반인도적 범죄\"",
           "summary": "",
@@ -381,104 +500,71 @@
           ]
         },
         {
-          "title": "프랑스, 사거리 2500km 탄도미사일 개발…모스크바 사정권",
+          "title": "독일, 폴란드·루마니아에 장거리 미사일 탐지 레이더 배치 추진…나토 동부 방공망 강화",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "프랑스 사거리 2500km 탄도미사일 개발…2035년 인도 목표",
-              "source": "재경일보"
-            },
-            {
-              "title": "모스크바도 사정권…프랑스, 러 위협 속 신형 탄도미사일 개발",
+              "title": "\"독일, 폴란드·루마니아에 탄도미사일 방어용 레이더 배치 추진\"",
               "source": "연합뉴스"
-            },
-            {
-              "title": "프랑스, 사거리 2,500km 탄도미사일 추진…2035년 전력화로 러시아 위협 대응할 수 있나",
-              "source": "Meta-Defense"
             }
           ],
-          "span": "12.10~12.11",
+          "span": "12.12~12.14",
           "days": 2,
           "hasPress": false,
-          "sourceCount": 4,
-          "articleCount": 4,
+          "sourceCount": 2,
+          "articleCount": 2,
           "articles": [
             {
-              "title": "프랑스 사거리 2500km 탄도미사일 개발…2035년 인도 목표",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5GZzhTSzlMeGc2RjVtVWtVTGtFZjdVVGJkSkJBTmN4d29VZ3ZLbHlsQWNUdUpXUUdHN2h4U0JSUm9hN1BQRnpNUHY4QQ?oc=5",
-              "source": "재경일보",
-              "publishedAt": "2026-12-10T16:12:00.000Z",
+              "title": "독일, 폴란드·루마니아에 장거리 미사일 탐지 레이더 배치 추진…나토 동부 방공망 강화",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5PTHhSZ1YzdzQxMXM4X3JLM190d0ppVTVEajdtZWxoamppREdQdjRtUzFFWWlrek1pT3VIb0xodUQyd3JsWWlxWHZPUy1Nb0tQYmpHNjA5RGdiZ0Y2SW5NWXhjN3U?oc=5",
+              "source": "드론매거진 뉴스",
+              "publishedAt": "2026-12-14T00:38:57.000Z",
               "kind": "news"
             },
             {
-              "title": "프랑스, 사거리 2500km 탄도미사일 개발…모스크바 사정권",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9oTXk2S2tPTlZaNmhDOVJQR1haanp4ZnFPMTJzLWgwN0E2enhZdzk5SEZ2Vk81dmRXQmpwWnZ2cmZFUGdjeXZJazl5cTU1bzA2YmxablJXQ0dDSm4xdWdYOU1peFllUC1QZmc?oc=5",
-              "source": "Dosya Haber",
-              "publishedAt": "2026-12-10T15:54:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "모스크바도 사정권…프랑스, 러 위협 속 신형 탄도미사일 개발",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtX3A4YkNLcjVXa19CVU9EQk15US1rQTJLNnFxbUloWDEzNFN2WDl1ckhFNE9wWUNqclpUUS11VE1Ta3FsZnc5aHM0UGdxc2VhS1h5d1RnX21rakHSAWBBVV95cUxPT2l4aTEtQlp4VE90bFVTeFF4eWd5T2xfdVRIb2N5MV9RbVVsX0I3aFRSNndNUk85cDFvM0h3OTlMdzN3UUxpZW5WRkVfQmU0bWdFUjl6eFlyMDMtRjFibDc?oc=5",
+              "title": "\"독일, 폴란드·루마니아에 탄도미사일 방어용 레이더 배치 추진\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA5M1NVYVEyVkNhZ2hEdGZ0R3hKb2ozTmFwSVJjMTFrYWgyMUl0X2dzcl9TbmFzNVBIcGtGVm5zTEVBSHpFcXR5UXI3NGFsc1psQWJ4S0FqLUdGb3PSAWBBVV95cUxQRkIzbHpacHJKSkZ1cmNZa2VuZHduQlA0WjlMT2ZsZlR4WWFrMWlqRldnNVpxOEJBbHl0a2VHS25VMjE4azJ4cm9OVi1PazE4TW5nZk9KcmZRZng1V3F4TS0?oc=5",
               "source": "연합뉴스",
-              "publishedAt": "2026-12-10T15:31:20.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "프랑스, 사거리 2,500km 탄도미사일 추진…2035년 전력화로 러시아 위협 대응할 수 있나",
-              "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZ0V6NkkybXNvVEZiRDdsZ2ZaQVVXdnd0cE9Sa3BPU3NDcnhkU3JrYkVuSlU1ellIZDlFU1h6UER6Q3pLLWJXbDZIaWR4dl83Vk9jdGgxdFlvQnBMbnExMGV6YzdJNWlQNWRNS2syUk5GQTQ0RHE0RXhXcUZIYTR6elNfbw?oc=5",
-              "source": "Meta-Defense",
-              "publishedAt": "2026-12-10T14:20:02.000Z",
+              "publishedAt": "2026-12-11T15:51:59.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "푸틴 “유럽 공격할 계획 없어”…우크라 전쟁 자신감 강조",
+          "title": "美 장거리미사일 전력, 유럽서 태평양으로 재배치…대중국 억제 강화하나",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "푸틴 우크라 전쟁 전략적 주도권 우리 손에…유럽 공격 계획 없어",
-              "source": "아주경제"
-            },
-            {
-              "title": "푸틴 “유럽 공격할 의도 전혀 없다”…우크라 전쟁은 계속",
-              "source": "KNEWSLA"
+              "title": "美 장거리미사일 전력, 유럽서 태평양으로…독일 주둔 병력 한국 이동설도",
+              "source": "코리아이글뉴스"
             }
           ],
-          "span": "12.10",
-          "days": 1,
+          "span": "12.11~12.14",
+          "days": 2,
           "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
+          "sourceCount": 2,
+          "articleCount": 2,
           "articles": [
             {
-              "title": "푸틴 우크라 전쟁 전략적 주도권 우리 손에…유럽 공격 계획 없어",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GOUlQUXp0bmtjdUxaMUJLSV85azhtWEVzMmQ2SVBRaEVWZXoyZW1STWs2MlFTU3RIUXZnVVRDcm5zRm9TNGdFVExqalJFNFpRVjQ0anFQZy1VQdIBWEFVX3lxTE8zWWROOEFNaW5Bd1pPck5XckNDZnZWLWMtNTgtVE52dFVHRUVqWVNTemkzQjFkWlJCSnI4dW1hQlEwVklqTjVaVWtiWXVpT1l6LXVEdUpLZUQ?oc=5",
-              "source": "아주경제",
-              "publishedAt": "2026-12-10T11:32:17.000Z",
+              "title": "美 장거리미사일 전력, 유럽서 태평양으로 재배치…대중국 억제 강화하나",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00ZkR6eFBHNWU3bmpkZzRoci01ZjFrbFk3QUFLd1hOM0Ewd0NTbEtfWXVVbVVBUjY3NEN6UkFiaVhmSm5uWE1DVkxBUkhVbTIweURVMkk4RFZNWkhZcE1EMmZSb3ZMR05BRWhZ?oc=5",
+              "source": "독립신문",
+              "publishedAt": "2026-12-14T00:07:42.000Z",
               "kind": "news"
             },
             {
-              "title": "푸틴 “유럽 공격할 계획 없어”…우크라 전쟁 자신감 강조",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBTSGZmdktMMEJQMm1OeEdrOXNjenh4RTFreXhFSXhFdE50ODZsbnlxenh0SlFpQllpck9UbkdGMFphLWNnSVVxblRNYw?oc=5",
-              "source": "재경일보",
-              "publishedAt": "2026-12-10T11:31:17.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "푸틴 “유럽 공격할 의도 전혀 없다”…우크라 전쟁은 계속",
-              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9UdmZYQUR3Q0U4UDZxUng4WGZKSVpobVl0VWFQdktFQjVqX1NVTWVRNVFSbVA2dzI5Z2s5UUFZX2FSMUZ1NUN0dDlVVHk3c1d1Nmdj?oc=5",
-              "source": "KNEWSLA",
-              "publishedAt": "2026-12-10T11:11:58.000Z",
+              "title": "美 장거리미사일 전력, 유럽서 태평양으로…독일 주둔 병력 한국 이동설도",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBoOVpReHY5OFJGM1RCd0xYMUZTeEpleFBRb1ZFRHhiM3BxS1U3YjQ4cWdxYkRidkFrSzA4Qjl5cTU3Qkd2ZEs1aUJPYXBjSTdfbU5IdEhEdk40UFZtU3JUOXhhMU82eVRPRFdWTUdRYUN1QVE?oc=5",
+              "source": "코리아이글뉴스",
+              "publishedAt": "2026-12-11T05:43:18.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "EU, 국경을 넘는 군사 이동에 관한 합의 도출.",
+          "title": "EU, 국경을 넘는 군사 이동에 관한 새로운 규칙에 합의.",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
@@ -486,7 +572,7 @@
           "days": 2,
           "hasPress": false,
           "sourceCount": 1,
-          "articleCount": 3,
+          "articleCount": 2,
           "articles": [
             {
               "title": "EU, 국경을 넘는 군사 이동에 관한 새로운 규칙에 합의.",
@@ -501,52 +587,25 @@
               "source": "Vietnam.vn",
               "publishedAt": "2026-12-10T14:00:03.000Z",
               "kind": "news"
-            },
-            {
-              "title": "EU, 국경을 넘는 군사 이동에 관한 합의 도출.",
-              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONDBDV2xlc2dIWldqaThSNTdXSnU5b1RJc3d5MXd3TzNFQ09LR2lHS2RwOVo0TERnMUgzOElHbUs5eTFFZ3VPSGJ1UmdKY0xLX3NFd3pjaEVVN3hQZUNSVlZSRjFoeEZUM2RDZFpJczcydzZFek1ZY2JnTloySHlHMg?oc=5",
-              "source": "Vietnam.vn",
-              "publishedAt": "2026-12-10T11:46:10.000Z",
-              "kind": "news"
             }
           ]
         },
         {
-          "title": "유럽 초점 美장거리 타격부대, 태평양 다영역작전 지원 재배치",
+          "title": "[방산 위클리(Defence Weekly) GLOBAL] 세계 방산 매출 7,660억 달러 사상 최대…AI 기업의 부상과 유럽 재무장",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
-          "span": "12.13",
+          "span": "12.14",
           "days": 1,
           "hasPress": false,
           "sourceCount": 1,
           "articleCount": 1,
           "articles": [
             {
-              "title": "유럽 초점 美장거리 타격부대, 태평양 다영역작전 지원 재배치",
-              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNellWcllNSE9PaHhTWXNPZmJoN2o4RjFlcVJudjBVanBVbnVKMWI4M21VZ2MxOENTMmFrYmEtVjlEaXduY01VQlZ1eXVYVnRYZ2xKaXVqVS1CSm5ZWDQ4eXplcmZMMmhEbDBFWDA2UWZaazVzWGhEekstMWU3bHlsM1BCZnFMR2F2ZlJVYUJwRGVkWW42V0c5X0NRNDR2QQ?oc=5",
-              "source": "조선일보",
-              "publishedAt": "2026-12-13T11:08:16.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "유럽 군사 핫스팟 65km를 상업 회랑으로 전환 제안",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "12.13",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 1,
-          "articles": [
-            {
-              "title": "유럽 군사 핫스팟 65km를 상업 회랑으로 전환 제안",
-              "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeG84MlBSdk56dFItdkg4LUsxQThvVGFRUUVzTTRWSk0wWDZiY1J6ajNOU2VnU1U2bU9wNmhaV2VpczdHU0dVY1hPRGJ5TUdGQklPalh2TFRMNG9fMlJaSS1ZalJ2a2xURml5c0JGRkFwdXRpYnY2OENCWGVIVVFQb18tSGxXRlRGNm9CVTFmYjVJVmpnSk9PVmxfeVQ4YWgyYnBUYWJDanduSGhxdnpaeno1SQ?oc=5",
-              "source": "Laodong.vn",
-              "publishedAt": "2026-12-13T08:31:52.000Z",
+              "title": "[방산 위클리(Defence Weekly) GLOBAL] 세계 방산 매출 7,660억 달러 사상 최대…AI 기업의 부상과 유럽 재무장",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ILUNmUHhIRWVFbURFdWFTUjdSeU4yYVR3NE1oZDY4VkctX3JzQXRLenplMTZEeXJaeFYyMHRIeTYyaFNvaDhOZEYzNHVIdEY0Zlg3UWhuWVBwblo5a1J5T19aNDZxaHc2TzJwcw?oc=5",
+              "source": "https://www.climatepol.com/",
+              "publishedAt": "2026-12-14T10:12:49.000Z",
               "kind": "news"
             }
           ]
@@ -559,35 +618,35 @@
       "keywords": [
         {
           "word": "극우",
-          "count": 16
+          "count": 11
         },
         {
-          "word": "르펜",
-          "count": 9
+          "word": "푸틴",
+          "count": 10
+        },
+        {
+          "word": "트럼프",
+          "count": 10
         },
         {
           "word": "마크롱",
           "count": 9
         },
         {
-          "word": "올트먼",
+          "word": "시진핑",
           "count": 9
         },
         {
-          "word": "유출",
+          "word": "올트먼",
           "count": 8
         },
         {
-          "word": "졸리",
-          "count": 7
+          "word": "르펜",
+          "count": 8
         },
         {
-          "word": "AI",
-          "count": 7
-        },
-        {
-          "word": "트럼프",
-          "count": 7
+          "word": "버넘",
+          "count": 8
         }
       ],
       "items": [
@@ -601,19 +660,15 @@
               "source": "여성신문"
             },
             {
-              "title": "마크롱·올트먼·해리 왕자·졸리…세계 유명 인사 여권 정보 유출 정황",
-              "source": "KBC광주방송"
-            },
-            {
-              "title": "\"마크롱·올트먼·해리 왕자 등 유명 인사 여권 정보 유출\"",
-              "source": "YTN"
+              "title": "마크롱·샘 올트먼·해리 왕자 부부·블레어 전 총리까지···유명 인사 여권 정보 유출 가능성",
+              "source": "경향신문"
             }
           ],
           "span": "12.11~12.12",
           "days": 2,
           "hasPress": false,
-          "sourceCount": 5,
-          "articleCount": 6,
+          "sourceCount": 3,
+          "articleCount": 4,
           "articles": [
             {
               "title": "\"마크롱·올트먼·해리 왕자·졸리 등 유명 인사 여권정보 유출\"...영국 정부 조사",
@@ -630,22 +685,8 @@
               "kind": "news"
             },
             {
-              "title": "마크롱·올트먼·해리 왕자·졸리…세계 유명 인사 여권 정보 유출 정황",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBVVTlOcFQ2QXF5WUdXcjZxUjR4YUx2NWZOcWN6YnZ1TGhuVlhldU1LM2YzMm5vZXl6RWVycUo1YzB1aU5yR1ZMRWI2ZVh4c0FNYVhlS3h5d1QxWDY4eUFSUw?oc=5",
-              "source": "KBC광주방송",
-              "publishedAt": "2026-12-11T14:18:01.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "\"마크롱·올트먼·해리 왕자 등 유명 인사 여권 정보 유출\"",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ZcUd3Rmg4OTdidGd1S05admh1eVd0NFJ3OE9Eal9YUHJyYVkySkJ3d3ZyVTJWZ0RDb2JwLWhOX3pDSXBTNFhQY2JaR3hwM3huRWZUQU1rRTVsVXBFSGc?oc=5",
-              "source": "YTN",
-              "publishedAt": "2026-12-11T11:54:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "해리 왕자 부부, 토니 블레어 전 총리까지···유명 인사 여권 정보 유출 가능성",
-              "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vdEh3Xzk2dHF4dkQ0Q1FpVm5IZGYtWXdGbk9NdnlXNWROU3ZKWThEaFlSc1Jmc0x3WnJFZDZzNUJIZTVuZHFyQnNPUWgxdFJrQlFjVTlwaENsRjh5X1ZV?oc=5",
+              "title": "마크롱·샘 올트먼·해리 왕자 부부·블레어 전 총리까지···유명 인사 여권 정보 유출 가능성",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DeHA2Q0pBNnowaTdra1JCWllwVzgza1ZoaXhFLTFQUTNvSTRCMElvTTA0bFppNlNLYVIwOVNNYktUcG9KNTVMb1VjbzFnQ1lOUW1ubjBlN2ZfQQ?oc=5",
               "source": "경향신문",
               "publishedAt": "2026-12-11T07:02:00.000Z",
               "kind": "news"
@@ -660,55 +701,97 @@
           ]
         },
         {
-          "title": "네타냐후 실각에…팔레스타인 \"협력 기대\" 하마스 \"저항\" 고수",
+          "title": "유럽의회 내 최대 정치그룹, 기독교 박해 국가 제재 촉구 : 국제",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "네타냐후 실각에 온도차…팔 자치정부 \"협력 기대\"·하마스 \"계속 저항\"",
-              "source": "연합뉴스TV"
+              "title": "유럽의회 최대 정치그룹, 반기독교 박해 국가 제재 촉구",
+              "source": "기독일보"
+            }
+          ],
+          "span": "12.12~12.14",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "유럽의회 내 최대 정치그룹, 기독교 박해 국가 제재 촉구 : 국제",
+              "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9uZkxONk9UeFpQSkdsQWlhbTdCZmhyLUdvOXdoeVRTYVRHSVlLY2ZqOTNrUHVpOXV0QlZ2SEtzekwwYS1QcW0xWXVOd2JyVmhiNWlqOGoxMA?oc=5",
+              "source": "크리스천투데이",
+              "publishedAt": "2026-12-14T09:26:02.000Z",
+              "kind": "news"
             },
             {
-              "title": "네타냐후 실각...팔레스타인 \"협력 기대\"·하마스 \"저항 계속\"",
-              "source": "YTN"
+              "title": "유럽의회 최대 정치그룹, 반기독교 박해 국가 제재 촉구",
+              "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9VYWQzblNqWlZnR2xYckJZMXFwMzZDdGsyeU5Md3dOOVNIemU4cldXbUJwVDZpTElXVnU2Uk1MMTlkRkp3TU1RUWI5eWliVW10LW5BbkFiQdIBXEFVX3lxTFBhYVJ5Y0ZQMnhPRkZHMjFJZWtHNnRHam1BOHZIU3FsYVNsaDh6WGEwZVNlQ0pOQ3AzZVhwUW4zaTV2WE5GSFlyclRrclN5aTZVcWYtN3FIdzc3ZzRm?oc=5",
+              "source": "기독일보",
+              "publishedAt": "2026-12-12T09:55:33.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "시진핑 주석, 메르츠 독일 총리와 회견",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "메르츠 독일 총리와 회담하는 시진핑 주석",
+              "source": "뉴시스"
+            }
+          ],
+          "span": "12.14",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "시진핑 주석, 메르츠 독일 총리와 회견",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5udTdLUE9SXzNHN3pXbm52YTFDQW5NUVc1T3h0NUNodkREUGFRNGhic21MSkdTN19mR3lMempHTlVTQVJaTm1QNF9OYU1RSzNoVlBidi1va0o2QTZ2V040ankyNkZQcS0tVVEw?oc=5",
+              "source": "인민망 한국어판",
+              "publishedAt": "2026-12-14T04:19:00.000Z",
+              "kind": "news"
             },
             {
-              "title": "네타냐후 실각에 팔레스타인 \"협력 기대\"…하마스 \"저항\" 고수",
+              "title": "메르츠 독일 총리와 회담하는 시진핑 주석",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9paU90TzJqWG5BY1BPMlBPODV4cExrcXJDazhPUWJ5Q2RBVC15TjV2VTBpUTBnbWJoeUlBbGsyNDlFalJhWkVwSDZRS082bGhLUnZIeXd6ZWFFc1BDOS1ITQ?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-12-14T03:18:07.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "英총리, G20서 푸틴과 정면충돌 예고… “면전서 우크라 침공 규탄할 것”",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "英총리 \"푸틴 G20 화상참석시 면전서 우크라 침공 규탄할 것\"",
               "source": "연합뉴스"
             }
           ],
-          "span": "12.11",
+          "span": "12.14",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 4,
-          "articleCount": 4,
+          "sourceCount": 2,
+          "articleCount": 2,
           "articles": [
             {
-              "title": "네타냐후 실각에 온도차…팔 자치정부 \"협력 기대\"·하마스 \"계속 저항\"",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5PWGJpaVRjd1RwTHdKVGxxdzBKWE9aekw3cWc2dDZfcEZLaG9LR2tjUHNhbDNQNnIybFhCWUR6UnAwWF84ZFhJSGNmQ2trX1FPbnRhRE9CSnhEbWtUNWdhVFVLX1lvSms?oc=5",
-              "source": "연합뉴스TV",
-              "publishedAt": "2026-12-11T07:33:00.000Z",
+              "title": "英총리, G20서 푸틴과 정면충돌 예고… “면전서 우크라 침공 규탄할 것”",
+              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAzb2JvZm1MZ1VlNFFDdG4zelNleHZzcDZCc1ZQY1p3RmF5MW1XRk0xY0d1TnplMlAyOW5tZ0RkZVF3QmU1bi1nbTVYSkx1T1BM?oc=5",
+              "source": "문화일보",
+              "publishedAt": "2026-12-14T01:50:16.000Z",
               "kind": "news"
             },
             {
-              "title": "네타냐후 실각...팔레스타인 \"협력 기대\"·하마스 \"저항 계속\"",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4wSU5tRHA3WDE2TGFrVlJtZW9TaExuNFJvSldtcnk2bG9WS21USWh3OWwyX0R2ODNzM1N6WFZvTDM4cVo0dXA3dk4zXzlLTzdBd3Y1N3FZRUNXUnBMVkE?oc=5",
-              "source": "YTN",
-              "publishedAt": "2026-12-11T00:41:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "네타냐후 실각에…팔레스타인 \"협력 기대\" 하마스 \"저항\" 고수",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjSmZObTNqYkpFUlBTbHZfYWtKemFQZ3lWdzVjS0VwOXFJTG0wWi00eGwzd0JCcWhXTmNNWUJzRlVkTXNoQ0ZsQW9CcVZhYUd2LXlfOXdyOElnZw?oc=5",
-              "source": "한국경제",
-              "publishedAt": "2026-12-11T00:27:11.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "네타냐후 실각에 팔레스타인 \"협력 기대\"…하마스 \"저항\" 고수",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92WVptTS1CSXhpV2w0dnp4NURJY0ZaeFBSYVMtUkdmVVBpNzd5Mjd4cmFjM2J0ckVqMmJHYl9aRHBZZS14SXp3MTNEdDRjYmRSaWZtQXZLd0lpc2PSAWBBVV95cUxNRTQ2S0xPOWZYY0RFRDB1bUktenJOMlVtQ0tGcXVKZTBRTGRoOEptQ200TG5Od0ZMU2NNT2VuMzB5dnlNcDduNHVBRm81alczVXlyWUItem1FZVFxdEhOYjY?oc=5",
+              "title": "英총리 \"푸틴 G20 화상참석시 면전서 우크라 침공 규탄할 것\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GUmxSeHhtTHNwWHhRYTBWY0MzWl9sSllRMGRBZDBZckE3UEtYVEZpMVhvYUx1eHd5eHJCeUo5RDVCdzNNS01QaEkyaE03VkRjVzFCdmcwejVtYnfSAWBBVV95cUxPZkRwX3pRblF5UkY5VTRkSFRKWFN5QXVKaTF5am0wNENUbHZ5NXFpaXRSOUVzb0EzNVhHZ2wzMklDNFhtaXJzMUNIblZVeEpSeGh3bExHTXNBSnlqR2UyLTc?oc=5",
               "source": "연합뉴스",
-              "publishedAt": "2026-12-11T00:18:34.000Z",
+              "publishedAt": "2026-12-14T00:39:22.000Z",
               "kind": "news"
             }
           ]
@@ -773,70 +856,6 @@
               "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8yUkQtRGsxcjRWN21TQ0pkT3lFSjE0T0hGQnE1Z2RENmt2Smk2REN6VUZtMjFRT3lVWnU2TEprWk1Rbk1zbUVYektvUHRNNGxkUXJ5b1FDQkVxay14VzBPOUloM3VEWmRYX0E?oc=5",
               "source": "Investing.com 한국어",
               "publishedAt": "2026-12-13T02:08:00.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "영국 버넘, 10년 국가 발전 계획 세워…“국민 생활에 실질적 혜택 줄 것”",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "10년 계획 내놓는 英버넘 \"국민 생활에 실질적 혜택 줄 것\"",
-              "source": "연합뉴스"
-            }
-          ],
-          "span": "12.12",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "영국 버넘, 10년 국가 발전 계획 세워…“국민 생활에 실질적 혜택 줄 것”",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ySmxyTVdZb2l3X1JlZEdmaDZYOFFpN0xELXZNZTZIcXNnM3RvYkozbXdzM0NtZ3ViVVU5cldhTEd5UXNFTG5oVTFESHRVaExkUE54blhEb0c2Uk0?oc=5",
-              "source": "KBS 뉴스",
-              "publishedAt": "2026-12-12T11:19:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "10년 계획 내놓는 英버넘 \"국민 생활에 실질적 혜택 줄 것\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4yN0J6bkVzckJna2RXOF9ud3JEZ1FSamdpZWozdkxEZGZHdHpOM1gzRHVkbFFHdVhpaEgydjdCd1dwRmFKVmQ4b3REZlA1TXo5U1M2Z2cza3ZCekHSAWBBVV95cUxQTVJfTktxRm94alYySHVzUy1WamdWQmRwbXhQMHlxT0M0dXlDTVh4U25IbDFWcE8xQkFVYXI0TE5rZDRtbHFFQzVtejUyQ1Z5Vl82V1lnTFlTRWg3Tm5FUDQ?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-12T10:50:50.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "게이츠·올트먼·졸리 여권 정보 뚫렸다…해외 6개국 출입국 시스템 결함 |",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "게이츠·올트먼·졸리 여권 정보 뚫렸다…해외 6개국 출입국 시스템 결함",
-              "source": "KB Think"
-            }
-          ],
-          "span": "12.12",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "게이츠·올트먼·졸리 여권 정보 뚫렸다…해외 6개국 출입국 시스템 결함 |",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA1aVZJLWpUUVFqZVUwcFFtR1J2bnE3RTlFclJHd0ZFRUlJVHY4NDBWdUdZNHd1NGV0alJyTGdrckV3XzluZHpJZXgzZk1Gd2dNSnY4X1N4eDNhRG9yb05SVkY1ZmxRZFU1T3NBMUwyVGxoWFho?oc=5",
-              "source": "연합인포맥스",
-              "publishedAt": "2026-12-11T20:47:17.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "게이츠·올트먼·졸리 여권 정보 뚫렸다…해외 6개국 출입국 시스템 결함",
-              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBpSm9mSlBpZXlvN3c4a1Bfd2hiVVZ6QTBsaUxqalhuc2xVeHNzVnUxYU5VT0hGczVJNFlad2VLS1VSeGRpdjZzNEpvOG5LUW4zalk3bmxDR2dRazg4ZE5NbWNiakNSNXpHVUhoUExIRFAwQQ?oc=5",
-              "source": "KB Think",
-              "publishedAt": "2026-12-11T18:42:57.000Z",
               "kind": "news"
             }
           ]

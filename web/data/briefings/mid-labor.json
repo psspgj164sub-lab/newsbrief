@@ -11,7 +11,7 @@
     "monthsAvailable": 6,
     "monthsTotal": 6
   },
-  "updatedAt": "2026-12-13T21:25:52.404Z",
+  "updatedAt": "2026-12-14T21:29:23.955Z",
   "trends": {
     "months": [
       "2026-07",
@@ -24,17 +24,6 @@
     "unit": "기사 100건당 언급",
     "series": [
       {
-        "word": "총파업",
-        "values": [
-          0,
-          0,
-          2.5,
-          2.5,
-          17.1,
-          16
-        ]
-      },
-      {
         "word": "노동자",
         "values": [
           8.7,
@@ -46,6 +35,17 @@
         ]
       },
       {
+        "word": "총파업",
+        "values": [
+          0,
+          0,
+          2.5,
+          2.5,
+          17.1,
+          9.3
+        ]
+      },
+      {
         "word": "철도노조",
         "values": [
           0,
@@ -53,7 +53,7 @@
           0,
           0,
           22.6,
-          11.2
+          7.6
         ]
       },
       {
@@ -64,7 +64,7 @@
           6.6,
           4.3,
           2.8,
-          1.7
+          2.1
         ]
       },
       {
@@ -75,18 +75,7 @@
           4.9,
           3.7,
           3.2,
-          6.8
-        ]
-      },
-      {
-        "word": "하청노동자",
-        "values": [
-          3.5,
-          4.6,
-          4.1,
-          0,
-          2.8,
-          2
+          4.5
         ]
       },
       {
@@ -110,6 +99,17 @@
           16.1,
           0
         ]
+      },
+      {
+        "word": "대통령",
+        "values": [
+          2.4,
+          0,
+          0,
+          12.9,
+          0,
+          0
+        ]
       }
     ],
     "rising": [
@@ -130,11 +130,11 @@
         "change": null
       },
       {
-        "word": "열차",
+        "word": "급식",
         "change": null
       },
       {
-        "word": "급식",
+        "word": "지연",
         "change": null
       }
     ],
@@ -158,11 +158,11 @@
     ]
   },
   "stats": {
-    "articles": 1366
+    "articles": 1363
   },
   "ai": false,
   "headline": "최근 6개월 노동: 「2027년 최저임금 1만700원 확정」",
-  "overview": "2026.07부터 2026.12까지 6개월치 노동 기사 1,366건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「2027년 최저임금 1만700원 확정」(2개월), 「1년간 3명 이상 산재 사망 기업에 영업이익 5% 과징금」(2개월), 「김영훈 \"'노동자 끼임사망' HL만도 대표 중대재해법 입건\"」(2개월)입니다. 기간 후반으로 갈수록 철도노조, 총파업, 학교, 준법투쟁 언급은 늘고, 현대차, 포스코, 노동자 언급은 줄었습니다.",
+  "overview": "2026.07부터 2026.12까지 6개월치 노동 기사 1,363건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「2027년 최저임금 1만700원 확정」(2개월), 「1년간 3명 이상 산재 사망 기업에 영업이익 5% 과징금」(2개월), 「김영훈 \"'노동자 끼임사망' HL만도 대표 중대재해법 입건\"」(2개월)입니다. 기간 후반으로 갈수록 철도노조, 총파업, 학교, 준법투쟁 언급은 늘고, 현대차, 포스코, 노동자 언급은 줄었습니다.",
   "keyPoints": [],
   "issues": [
     {
@@ -290,51 +290,6 @@
       "whyItMatters": ""
     },
     {
-      "title": "철도 노사, 총파업 9시간 전 극적 합의...열차 정상운행",
-      "span": "2026.12",
-      "monthCount": 1,
-      "articleCount": 30,
-      "summary": "",
-      "headlines": [
-        {
-          "title": "철도 노사, 총파업 9시간 전 극적 합의...열차 정상운행",
-          "source": "2026.12"
-        },
-        {
-          "title": "철도노조 총파업 유보…열차 정상 운행",
-          "source": "2026.12"
-        },
-        {
-          "title": "철도노조, 10일 총파업 유보…노사 교섭 잠정합의",
-          "source": "2026.12"
-        }
-      ],
-      "articles": [
-        {
-          "title": "철도 노사, 극적 쟁점 합의…모든 열차 정상 운행",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKekUweDc1bnIyWGhBOGZWaHlFZlc1OXhxdlR4VEhVeFNoNC1rUlhORVIxc0docnJEdGhMRDlvM1NTZ1RQSUljQkFhWnN2UjZMSmc?oc=5",
-          "source": "JTBC",
-          "publishedAt": "2026-12-12T14:43:06.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "철도노조 총파업 유보에 한숨 돌린 열차 이용객들",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5jODhkaVQyVk9KSlBpbkIwLWZxbXhlQ1ZFb3p6Zk10VHYwRW90VzBUbWVrdDJFamxydTdIRXVUWVNPbThnb3Nac1lfTTIxWnpJWVRTadIBWEFVX3lxTE9laFlRRXhEa1A3NGNCU184cXctUVZYVktyejJjcjBQRWdyMTVhZXdEQ05lUmRhbE1ZRC03RVg4bFZTcklobWNBWWVveDFQVlJ0WlZ2LXZCTTY?oc=5",
-          "source": "전북일보 인터넷신문",
-          "publishedAt": "2026-12-10T08:05:15.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "철도 노사, 총파업 앞두고 교섭 잠정 타결…파업 유보",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuUjBMSXdwYkU3T1M1YlQwcVduZlR6dlJyTmU4dE5SOGtUMk92RThrOVBhT1o1emh3YVpFc0lCR2l0aTJpYW1ZajUxcFNpakw1VDZsOC1TWnltcG8?oc=5",
-          "source": "KBS 뉴스",
-          "publishedAt": "2026-12-09T16:01:00.000Z",
-          "kind": "news"
-        }
-      ],
-      "whyItMatters": ""
-    },
-    {
       "title": "학교 비정규직 총파업…급식·돌봄 차질",
       "span": "2026.11",
       "monthCount": 1,
@@ -446,6 +401,29 @@
         }
       ],
       "whyItMatters": ""
+    },
+    {
+      "title": "청년 고용보험 가입자 51개월 연속 감소",
+      "span": "2026.12",
+      "monthCount": 1,
+      "articleCount": 9,
+      "summary": "",
+      "headlines": [
+        {
+          "title": "청년 고용보험 가입자 51개월 연속 감소",
+          "source": "2026.12"
+        }
+      ],
+      "articles": [
+        {
+          "title": "청년 고용보험 가입자 51개월 연속 감소, 역대 최장 기록 경신한 이유는? 📉",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE00N2FxSTNkTEtBcDYxQnh0OS1VQWJIQjR2MFFHQUZhSG1lNkZkRUNFc1hjRXBxWnduVDJBLWVUeG1LWXEzWFBTTnJnQV95cnlseHVJ?oc=5",
+          "source": "뉴닉",
+          "publishedAt": "2026-12-14T08:40:57.000Z",
+          "kind": "news"
+        }
+      ],
+      "whyItMatters": ""
     }
   ],
   "timeline": [
@@ -471,7 +449,7 @@
     },
     {
       "date": "2026.12",
-      "event": "철도 노사, 총파업 9시간 전 극적 합의...열차 정상운행"
+      "event": "청년 고용보험 가입자 51개월 연속 감소"
     }
   ],
   "outlook": ""

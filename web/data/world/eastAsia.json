@@ -2,14 +2,14 @@
   "region": "eastAsia",
   "label": "동아시아",
   "range": {
-    "from": "2026-12-08",
-    "to": "2026-12-14"
+    "from": "2026-12-09",
+    "to": "2026-12-15"
   },
-  "updatedAt": "2026-12-13T21:25:56.699Z",
+  "updatedAt": "2026-12-14T21:29:28.363Z",
   "ai": false,
-  "overview": "최근 1주 동아시아 관련 국내 언론 기사 292건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 전쟁·안보 분야의 「트럼프 “미중 무역휴전 연장할 것”」(기사 12건)입니다.",
+  "overview": "최근 1주 동아시아 관련 국내 언론 기사 289건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 전쟁·안보 분야의 「日, 홋카이도에 첫 장거리 미사일 배치…北 “중요 표적 삼겠다”」(기사 12건)입니다.",
   "stats": {
-    "articles": 292
+    "articles": 289
   },
   "themes": {
     "economy": {
@@ -17,116 +17,227 @@
       "summary": "",
       "keywords": [
         {
-          "word": "급락",
-          "count": 13
+          "word": "시진핑",
+          "count": 17
         },
         {
           "word": "AI",
-          "count": 13
+          "count": 16
         },
         {
           "word": "한국",
-          "count": 9
-        },
-        {
-          "word": "트럼프",
-          "count": 9
-        },
-        {
-          "word": "시진핑",
-          "count": 7
-        },
-        {
-          "word": "부품",
-          "count": 7
+          "count": 14
         },
         {
           "word": "무역대표",
-          "count": 7
+          "count": 9
         },
         {
-          "word": "하락",
-          "count": 7
+          "word": "유럽",
+          "count": 8
+        },
+        {
+          "word": "거품",
+          "count": 8
+        },
+        {
+          "word": "기업",
+          "count": 8
+        },
+        {
+          "word": "세계",
+          "count": 8
         }
       ],
       "items": [
         {
-          "title": "美 무역대표 “한국차, 중국 부품 세탁”",
+          "title": "美무역대표 \"바이든 정부, 한국기업의 중국 내 칩생산 확충 방치\"",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "미 무역대표, 한국 자동차 기업 정조준…“중국 부품 세탁”",
-              "source": "KBS 뉴스"
+              "title": "“바이든, 한국 기업 중국생산 확충 방치”…미 무역대표, 삼성·SK 정조준",
+              "source": "한겨레"
             },
             {
-              "title": "美무역대표 \"한국이 중국 부품 세탁해 판매\"…트럼프 관세 정당성 주장",
-              "source": "한국일보"
+              "title": "美 무역대표 \"바이든 정부, 韓기업 중국 내 생산능력 확충 방치\"",
+              "source": "오피니언뉴스"
             },
             {
-              "title": "美무역대표 “중국車 부품, 한국서 원산지 세탁”",
+              "title": "美무역대표 “바이든 정부, 韓기업의 중국 내 칩 생산능력 확대 방치”",
               "source": "Chosunbiz"
             }
           ],
-          "span": "12.11~12.12",
-          "days": 2,
+          "span": "12.14",
+          "days": 1,
           "hasPress": false,
-          "sourceCount": 4,
-          "articleCount": 5,
+          "sourceCount": 6,
+          "articleCount": 6,
           "articles": [
             {
-              "title": "미 무역대표, 한국 자동차 기업 정조준…“중국 부품 세탁”",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iREg0WEtGamNiTElFM1pIaUJpSmxZRVVBdlRwQkxwNFpLcXBCaDF1empIRmFEbEJ5cVJnSDBkOU5obzUtTHhXR1hycVd5WDFhYkFHSzNRNGlVMDA?oc=5",
-              "source": "KBS 뉴스",
-              "publishedAt": "2026-12-12T12:07:00.000Z",
+              "title": "“바이든, 한국 기업 중국생산 확충 방치”…미 무역대표, 삼성·SK 정조준",
+              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSy1ZTlRnbGV3bm1VTUFBNUMwcUhQd1dvcDJvb05oU2VELXRHemdfOGh1am11TkdyOWtRR3hTNFpub09KdXVFaDJISVZaUjZabjVoNDJDNGU4RXNscG51b0daSTZ6S1V2bVliU200REVpWExQUi1PTl9FbF9PN1VKbWNn?oc=5",
+              "source": "한겨레",
+              "publishedAt": "2026-12-14T05:57:00.000Z",
               "kind": "news"
             },
             {
-              "title": "美 무역대표 “한국차, 중국 부품 세탁”",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EcmpyUzVBUjRDakNVVURNYVY4V2NsVGhiMWRUUFlwdk1Hdk5MWGw3WUc2d0F0NThKRjZfSDY0ZFlKdzJ3NXJmcHNnbk9uZnd3LVMtMS1JMzg1NGlWcVg0TWxNWTZrLXREQ1E?oc=5",
-              "source": "OBC 뉴스",
-              "publishedAt": "2026-12-11T14:34:27.000Z",
+              "title": "美무역대표 \"바이든 정부, 한국기업의 중국 내 칩생산 확충 방치\"",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE01SGpYZnZBN0NKN0VOcVlIYXpqVkthbEZwb3ZSN3poMnl5a2ZnVEhyblhENldEd1pmUGNudFNSdUMySFFsb0RhME1qR3BFZVNvLWJaYWZUZ3NydncyOXpPRm9IaTZLY3FFSzlDREZn?oc=5",
+              "source": "서울이코노미뉴스",
+              "publishedAt": "2026-12-14T02:07:47.000Z",
               "kind": "news"
             },
             {
-              "title": "美무역대표 \"한국이 중국 부품 세탁해 판매\"…트럼프 관세 정당성 주장",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5RNEhFMkVxLTIyUTRXZU1IREpuXzlJQ002Y3I1a2dMYjkwa084ZHc1N1g5VVBSX3NPTWpTT0taWWdEQ0p1WG8wNHZETlJsU3FqVlJER2xGOWljNlVjQTd6bmd2SUxzVV83TTF2WVpB0gFzQVVfeXFMUGhhaU1LX3VxeGVtNU13LVNjRGZjUWNqNHU5TjRmWF9sOGZwV3pCRnpsM3JwQS01YjdVcE1NNGlaZFBPNFk0am4xMDNFaGQwLXJrZHRsX2xLRGhtbEZiZ3dZajdCTmZuT0Jlc3RwU3dLN01Obw?oc=5",
-              "source": "한국일보",
-              "publishedAt": "2026-12-11T13:59:00.000Z",
+              "title": "美 무역대표 \"바이든 정부, 韓기업 중국 내 생산능력 확충 방치\"",
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1pM1AtWU5NOHZ2RVZWXzVpU3Rnam92RERtNUdDR3ZzSEpkZE9EaENOWE4xX1ZyZGtsT1Z2bzNRUzZxcnBmdmVjZGlVVDRPMGwwVnhXdlBzaHJxQWtjTkpSRExTNVZpcWNjNEY5VG40eDBiQQ?oc=5",
+              "source": "오피니언뉴스",
+              "publishedAt": "2026-12-13T22:47:07.000Z",
               "kind": "news"
             },
             {
-              "title": "美무역대표 “중국車 부품, 한국서 원산지 세탁”",
-              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUFRsN2p0Zk1OOC1rT3FSTGFfNHJhT0ZDWHoxdXRaaWIxSWpEUXRYdUhBbTI2QW5oN01uNEFpYi1HNHJHVHQzbnBWUWRnUVJqS2syQkRiamkwbGxFX1Z1N2xjNGNiRVMyYkZXT2hsdy1rV0t0U0ZiLWJlNjBuYU13SFhNZ2hlZTJtelNXVUpsYlRBWk83VGNZZDUxb182d9IBsgFBVV95cUxQRVhadEk3ZG1wdHBDS29ham1yWU9JNGhRV0NyLXUyUVRlU3oxVjJ2OHZZeGc1UllEc1Q2N1V5YmR2UzZERmVMNnBoZGJkWFFpOTVWdWtrX2thdm0xUVcteU9DTmJDTm54MURWOWp4U3BTWExOS0Y1MXpUdXVOMTBaTmUwM2VxSXI0QzVNY3VybWVjOUNMcGZTN2JwR01KRFBDVUJXNXd3MFVHbVRqY0VKcmhB?oc=5",
+              "title": "美무역대표 “바이든 정부, 韓기업의 중국 내 칩 생산능력 확대 방치”",
+              "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOb2diRGxBaW1iaWE4cm5Qb2xyS0FBUXFSRHpGUWF6OHVjOXFPZTFCQmNvYThHbWNLaUtfU3N1SDR4R0Q3SWtuSXVXZlMzWTVsZnJLZEVjcEZnMnJWZEZYZzF6NzdqMC1mTXFxT2ktSm1TN2hXUDVuYUpqQXhBbDBPMVBSb3U1aURxTkhwMU95RUh6VGt4a1hjdVQ1WllhajFBZFhONjkyaGJBOXljdGNEWnln0gGyAUFVX3lxTE5vZ2JEbEFpbWJpYThyblBvbHJLQUFRcVJEekZRYXo4dWM5cU9lMUJCY29hOEdtY0tpS19Tc3VINHhHRDdJa25JdVdmUzNZNWxmcktkRWNwRmcyclZkRlhnMXo3N2owLWZNcXFPaS1KbVM3aFdQNW5hSmpBeEFsME8xUFJvdTVpRHFOSHAxT3lFSHpUa3hrWGN1VDVaWWFqMUFkWE42OTJoYkE5eWN0Y0RaeWc?oc=5",
               "source": "Chosunbiz",
-              "publishedAt": "2026-12-11T12:18:00.000Z",
+              "publishedAt": "2026-12-13T18:19:00.000Z",
               "kind": "news"
             },
             {
-              "title": "“한국이 중국 부품 세탁해 판매”…미 무역대표, ‘표적 관세’ 정조준",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPa2hncExQNlFrSjdZU2pRdFhYd2RUVHowallCd0ZBY2gtSzVLeDZuSXRTR3h4OTFiMFJ2RXpTc3d5aFQtOF9SZHFCaUZhRGwtWjRid2NpMkhYM1k?oc=5",
+              "title": "미국 무역대표 “바이든 정부, 중국서 한국 기업의 칩생산 확충 방치”",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xZzZhWi0zZ0ktYlVmWlZaendGX2p6ZUlVbDlWdjJ4LUE1ejBDYUVLTENkdmwzdXV3VVhxa3hhZ1FuazJnZGpiaFpLZjl2X0VrMjlBMjcyNll3S0djVTdwVktVUWlrdw?oc=5",
               "source": "KBS 뉴스",
-              "publishedAt": "2026-12-12T03:21:00.000Z",
+              "publishedAt": "2026-12-13T17:08:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "美무역대표 \"바이든 정부, 중국서 韓기업의 칩생산 확충 방치\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44S0RwdHAxRlNsalBvRm56WjZreGt1Y25GUXdkM3BDRXI1S09oMEctYVp4dVRnYWhFSjZzM1ZtQTZ0eVAteDd2aC1oUWxoQzlLZGxLU291SThFZFHSAWBBVV95cUxPVUpQY29yZG1XaW5iQ05hQUFqczB4a1ZpMWFTZTlUQWFOQi1CRmpqeFRITm9XcEhpWXJVUDlKV0otTEZBZEVRbEhnUDlTazBiRjMwXzVNdVpMbkdPVFdfSG0?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-13T15:56:21.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "美 이어 유럽·영국·일본도 금리 인상 예고…세계경제 다시 긴축의 시대로",
+          "title": "시진핑, EU에 \"경쟁보다 협력 많아…무역마찰 대화로 해결해야\"",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "美 이어 유럽·영국·일본도 금리 인상 전망…한은 고민 깊어져",
+              "title": "시진핑, 메르츠에 中·EU 무역마찰 대화로... 독일 역할 기대",
               "source": "뉴스핌"
+            },
+            {
+              "title": "중국 시진핑, EU에 \"경쟁보다 협력‥무역 마찰 대화로 해결해야\"",
+              "source": "MBC 뉴스"
+            }
+          ],
+          "span": "12.14",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 4,
+          "articles": [
+            {
+              "title": "시진핑, 메르츠에 中·EU 무역마찰 대화로... 독일 역할 기대",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBlQlBVNHBPYy1ZWVBPbTlXVndkLUpGT2YzWXlwQmw1dGZSWTlzV05WS0pRY2ctT3FVeVdpbTJvZWRFNnMyMmJEVTV2YTFYU0s0NHhQeEtMdUFDSUFW?oc=5",
+              "source": "뉴스핌",
+              "publishedAt": "2026-12-14T06:01:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "시진핑, 獨메르츠와 회담…\"中·EU 무역마찰 대화로 해결\"",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5CVFlWNkVxMklubEgxc2oxTktuV1k5NFpjUTlrUk4wWUlNUV9jajc2eUxzM1BmM2RGdUs5TXRObUcwU29uTTh6UDdMNENXbXNfTDhnaUttQ1pySUgwbDl3ctIBYEFVX3lxTE5CVFlWNkVxMklubEgxc2oxTktuV1k5NFpjUTlrUk4wWUlNUV9jajc2eUxzM1BmM2RGdUs5TXRObUcwU29uTTh6UDdMNENXbXNfTDhnaUttQ1pySUgwbDl3cg?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-14T02:22:14.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "중국 시진핑, EU에 \"경쟁보다 협력‥무역 마찰 대화로 해결해야\"",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15VzY1R2poYzQxN1dvNEw4YmdSbmhSazNmbXl6SjQ1Ul9IbU1UQzBqU2paT1ZLMkhLcm81aUJMVmRpZnZVMnZVU3c1dl94WE52eUtuSm85ZHczZUZ4WGJWeUotMFhYZEt0WmZKU0tmNHdlYkZydnfSAXZBVV95cUxNRUtKSTU5d3o1NDhRRVpKRE9mdDdvSy1hMDhWT21NYXE0endxR1dtcG55VGp3S0VraGJTc01qX1Q0cVBzYS1PODBTeTRGcnM4Y05qbllGek91MVhXcE90M1pmQU9qaHg0VVdGV2pISlRjOGgzdXZB?oc=5",
+              "source": "MBC 뉴스",
+              "publishedAt": "2026-12-14T02:16:59.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "시진핑, EU에 \"경쟁보다 협력 많아…무역마찰 대화로 해결해야\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hNGJUZ210SjRVdTZvWGdab3YzYlZWU0V1Uzg2eklrNEZ6Mk5rYlFLOXRfZWs4STZEbWFsbDM2SDkxeDdmVTRWMlpXa0ZmYmRZZmlsN1N3Y2l3ZUnSAWBBVV95cUxOYUJjNFZaVnBkUGxBc3ZtaXBsM3hZQVNEcW5fSjNNOVpMNmpzLW5DWDNENHlKdlV4bWI4NzRGR3pmc3o5Uk9LTjBrdGQzajZ2WllXbnY1LUFuaHUycDh6ak0?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-14T02:02:29.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "블룸버그 \"AI 거품 터지면 1.7조 달러 손실‥한국·대만 최대 피해\"",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "블룸버그 “AI 거품 꺼지면 한국·대만이 최대 피해국”…내년 세계 경제 8대 리스크는?",
+              "source": "KBS 뉴스"
+            },
+            {
+              "title": "\"AI 거품 터지면 1.7조달러 손실…한국·대만 최대 피해\"",
+              "source": "연합뉴스TV"
+            }
+          ],
+          "span": "12.14",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "블룸버그 \"AI 거품 터지면 1.7조 달러 손실‥한국·대만 최대 피해\"",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9NLWVaYXZzR3NwWktqYzFuQm12c1Z1aC1wY0JKQnhQTkU5bkpYOW9sLXNRN2hIaVFqN3pSY2lkTzI1OV8wano5QzlXM0sxVENPOGNIZHIzNzNNamJkY0gzYnU4RXRMd0VNTFZScVBGblphUDA2SkHSAXZBVV95cUxQWl9OYlYzYzMtcWlSV3FsZ0tzWFJldFh0aWl4ZnVUajJPTXFQQnY0SFJtRG9GdmV1STZ6UExQdXRMMkV0cnMzUklteC1tNzVRMVg0UzJFZHpWTDBHQzY0akV6eTJITTJfR0k5QkVXUjl3Q3RidTBR?oc=5",
+              "source": "MBC 뉴스",
+              "publishedAt": "2026-12-14T07:41:54.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "블룸버그 “AI 거품 꺼지면 한국·대만이 최대 피해국”…내년 세계 경제 8대 리스크는?",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1FRzVTWEFmcE05N2ExTHVPemc3dndFbVJIS2w2R3hBai1LcmFEMEgwcHVFX1gwWVZvdURheWx3eEdnTFBHRTJSbFF1WWdPdmpidXFxU0xHVllud2s?oc=5",
+              "source": "KBS 뉴스",
+              "publishedAt": "2026-12-14T07:40:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "\"AI 거품 터지면 1.7조달러 손실…한국·대만 최대 피해\"",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5lVjJkYVdFUlpKTnBmamx6SnpuOWFaa2RucWtHM0dsc2ZFZFNCY3JTZ1VkV0hBX21GMVdoLU83MU9kTzVKSFFXQ3EySHFReThTeTRiU1BhNzBXMFN4WkRCdUh1bnllRWc?oc=5",
+              "source": "연합뉴스TV",
+              "publishedAt": "2026-12-14T07:21:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "美 이어 유럽·영국·일본도 금리 인상 전망…한은 고민 깊어져",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "미국 이어 유럽·영국·일본도 금리 올리나",
+              "source": "세이프머니"
+            },
+            {
+              "title": "美 이어 유럽·영국·일본도 금리 인상 예고…세계경제 다시 긴축의 시대로",
+              "source": "지이코노미"
             }
           ],
           "span": "12.13~12.14",
           "days": 2,
           "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
+          "sourceCount": 3,
+          "articleCount": 3,
           "articles": [
+            {
+              "title": "미국 이어 유럽·영국·일본도 금리 올리나",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE92MTBFVGVzcTZtS1lBMzBmTS04RDhOSUphV2g4SkExOFpKc0EzTEVRaDNvbVctVk9GaVFTbENmWWR0ZlFPVUduczJjTU0tTXBZU3dWemF4UjFrYmFzNEVqbHJyUGVES0RSUjBDMWFn?oc=5",
+              "source": "세이프머니",
+              "publishedAt": "2026-12-14T07:17:03.000Z",
+              "kind": "news"
+            },
             {
               "title": "美 이어 유럽·영국·일본도 금리 인상 예고…세계경제 다시 긴축의 시대로",
               "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBUTVZaeXVTd3hsSnVEZ1RWMzhhTF9OU1prUFAxX1ZjZWxuQmVOdmR3ZGY0U1Q0Qk9zdEs3RjRtRGdGdFVtYWIwS296MHppS0JLLVRVWXF2OW51TmtnLWM1TEtBMkJUcWM?oc=5",
@@ -144,129 +255,65 @@
           ]
         },
         {
-          "title": "미국 무역대표 “바이든 정부, 중국서 한국 기업의 칩생산 확충 방치”",
+          "title": "\"세계 경제 225조 증발, 한국·대만 최대 타격\"…AI 거품 충격 시나리오",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "美무역대표 \"바이든 정부, 중국서 韓기업의 칩생산 확충 방치\"",
-              "source": "연합뉴스"
+              "title": "AI 거품 붕괴 땐 2500조원 증발…한국·대만 경제에 최대 충격",
+              "source": "전남일보|진일보"
             }
           ],
-          "span": "12.14",
-          "days": 1,
+          "span": "12.14~12.15",
+          "days": 2,
           "hasPress": false,
           "sourceCount": 2,
           "articleCount": 2,
           "articles": [
             {
-              "title": "미국 무역대표 “바이든 정부, 중국서 한국 기업의 칩생산 확충 방치”",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlRmZ5SWZaSXc3OXJTQS1aRC1zUldjSy1aRV9kU0NXUkpKeGpwZjhxcHdwRUFITEpCcklLQS1uMlQtQTgxSTZLSm9qSlgzVkdOX1U3clFDekR0TDg?oc=5",
-              "source": "KBS 뉴스",
-              "publishedAt": "2026-12-13T17:08:00.000Z",
+              "title": "\"세계 경제 225조 증발, 한국·대만 최대 타격\"…AI 거품 충격 시나리오",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBNcVZYdEl4V2hHMkRNNFpia3FPWkJsZ1VpT2ZIak9IZFl0dHVFRlNTb19TSXF1dFFHQ1dGcHhnZjByMkpSZVo3eTZQLWNYRnhLc2JtbDczUzQtc1hzeVZNMjJLYWdxRlF10gFuQVVfeXFMTjZIUTEzZUxYazlkWUlXZEoyS0FyUVVobzJMbXBtNHNjWkc3Zko3aWtqLTNkQ1pBcGZXbjh3QTZweWpTQVJaUVY3QzNsN0dKQmM0WjVUUXd6dTlZa1RESW9XNlY5UVJaZ0F6bkhHUVE?oc=5",
+              "source": "머니투데이",
+              "publishedAt": "2026-12-14T19:47:03.000Z",
               "kind": "news"
             },
             {
-              "title": "美무역대표 \"바이든 정부, 중국서 韓기업의 칩생산 확충 방치\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44S0RwdHAxRlNsalBvRm56WjZreGt1Y25GUXdkM3BDRXI1S09oMEctYVp4dVRnYWhFSjZzM1ZtQTZ0eVAteDd2aC1oUWxoQzlLZGxLU291SThFZFHSAWBBVV95cUxPVUpQY29yZG1XaW5iQ05hQUFqczB4a1ZpMWFTZTlUQWFOQi1CRmpqeFRITm9XcEhpWXJVUDlKV0otTEZBZEVRbEhnUDlTazBiRjMwXzVNdVpMbkdPVFdfSG0?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-13T15:56:21.000Z",
+              "title": "AI 거품 붕괴 땐 2500조원 증발…한국·대만 경제에 최대 충격",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE82eFo3YnAzQUhLYV9KUHBFal9xS3dhaTFkOWIzUElDSk1WdDlXdFRYZk9HcHpHU3FGTGd6SldQNnFtb3UtejBlVUtIVjd2S0ZxZGF3LVdPMHNnZC1pVWtBbS1rRkR5OFkzdmdGTXljNA?oc=5",
+              "source": "전남일보|진일보",
+              "publishedAt": "2026-12-14T07:52:53.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "중국, 미국 자동차업체들에 경고…“미중 경제관계 훼손 말라”",
+          "title": "시진핑 \"무역불균형 해법은 인위적 통제 아닌 협력 확대\"",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "中, G20 앞두고 美자동차업체 면담…\"미중 경제관계 훼손 말라\"",
+              "title": "시진핑, G20서 \"무역불균형 해법은 인위적 제한 아닌 협력 확대\"",
               "source": "연합뉴스"
             }
           ],
-          "span": "12.13",
+          "span": "12.15",
           "days": 1,
           "hasPress": false,
           "sourceCount": 2,
           "articleCount": 2,
           "articles": [
             {
-              "title": "중국, 미국 자동차업체들에 경고…“미중 경제관계 훼손 말라”",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1VdUlpejJEUHk0SURtT1RZbE01S2xFMnIzdXpvLXVuVVpMOHdvSl9qS1dpOEFTTzcxVU5fczNMY2VsRzNLVmd0N1FzRlowbXE0S1lEODdWOGF2U2s?oc=5",
-              "source": "KBS 뉴스",
-              "publishedAt": "2026-12-13T01:17:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "中, G20 앞두고 美자동차업체 면담…\"미중 경제관계 훼손 말라\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wNWdyQ2syb21kd0RSUFVDb2txVGxOWEJmUTRzSkZhVmhsa0Z3Qm9MQmtmSlNBdzZETllMTVprdm8zV1Z3VVJxbEhjalR6azhIZFZCM3ZNWU9UclXSAWBBVV95cUxOZzJwQXducXpEcEJTYU1iWUhtVWZzbDctTkNtbE0zcGVCaWctNU1yWkl5bkRhZGVsRVNuOGExdVRvQ21JNDFlZG9TeUZyWkNCU1czSE5IM0ZVWGFTTGVHOFk?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-13T01:02:37.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "미국, 수입배터리 등 국가안보 조사 착수…대중국 추가관세 포석",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "美, 수입배터리 등 국가안보 조사 착수…對중국 추가관세 포석",
-              "source": "연합뉴스"
-            }
-          ],
-          "span": "12.12",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "미국, 수입배터리 등 국가안보 조사 착수…대중국 추가관세 포석",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xajBZVkRiQWpOUWdXeDVHcDZuaXNzTEtOMTFkczBpMEdxVm1Bd1paYWFGVV9uYTFudVVEbGZERERObk5Kc1ZrTDlkMUlyOU5lSGxNZDliMmwxV2M?oc=5",
-              "source": "KBS 뉴스",
-              "publishedAt": "2026-12-12T02:14:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "美, 수입배터리 등 국가안보 조사 착수…對중국 추가관세 포석",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xNFhwNXBRVFcwbHdJM29mYU9fWHYzWFFjTDlSazlvQVFmS2t5SUNPY0pIWWJIeGFTVlNGbUZ1NEw2YXdNS25yNTVCRXcwRnZlSjBFbHQ5bzkxUkHSAWBBVV95cUxORmJxNnZIblY1MnhqRWcxZllMRDdmaFJrMzM3a29BT1hsNmNYUGh6UVU3b2x6NWVpR3l3cTBFLWNKd1I5cVZYRi1kUnlYNjhlZGtBMWVRdjBmRG5PWkt6OUw?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-12T02:09:05.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "’무역 갈등’ EU·중국 정상, 13일 마이애미서 만남",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "EU·중국 정상, 무역 갈등 고조 속 13일 마이애미서 만난다",
-              "source": "연합뉴스"
-            }
-          ],
-          "span": "12.11",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "’무역 갈등’ EU·중국 정상, 13일 마이애미서 만남",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DOExtRE5kWGpiZXdBQWNLek53ekM5NU8yd1RPaGlsZUswVFV1Y3pxT1Q0Z2k0UnFXTXhJWWhSdjZzNjQtZXZPb0h3aHcxYjN1VnZ1UjlEM2F6U1JPazRYT0VqQjdEZEk?oc=5",
+              "title": "시진핑 \"무역불균형 해법은 인위적 통제 아닌 협력 확대\"",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80ZGFDNzM0bVNzdWdVY19qZXFoUG9KYnI4X01CSzJkMmhlU3otYmJEVjVKRzRKb0pxLVJqYU0zYkFmUnNPWVJDem9vNmlraWx5WnlVWlJfODViSGFBRGd0eTZESDE4aGs?oc=5",
               "source": "연합뉴스TV",
-              "publishedAt": "2026-12-11T14:55:00.000Z",
+              "publishedAt": "2026-12-14T18:33:00.000Z",
               "kind": "news"
             },
             {
-              "title": "EU·중국 정상, 무역 갈등 고조 속 13일 마이애미서 만난다",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95NE8tdERNdTVtSTRWN1dSV09TcnlKOVN1N1MxU1UtcEg0bDFEOGZXLURSNHNnVkxrX2kzd1FhZjl4ZGs1Y2tWeUlQM3VDVkctczcyamFnZDJZWUHSAWBBVV95cUxPSEJ2Q3pzdlluS25IdmpQTzBTeWhIS1VDU0xrMHlGUWxpNV9VdjFja09ITDZObGpCNFBqTnNmcjJxeDRjNmV0TzdEdVpSOG1QZWh2Nk1qcDVFMHFCbU14M2o?oc=5",
+              "title": "시진핑, G20서 \"무역불균형 해법은 인위적 제한 아닌 협력 확대\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jVF9vYjFDLWN6YXNyMW9rV1BFVlZkUlpYOE1OMFA3Wk4xRjJpZGllNDlRRC1adzk2d0tDV2Z4Wlg3T0lvUDVuaDhmSmw4OW9yaEtmOE42NnJUMU3SAWBBVV95cUxObUVDLVJsRDM3SmJQQ3owQmxKRnk3cjBRUllibTVjTVpMbkgwdEJFR21ubmJ6VHhiMVRtWVlROFRwU05vZmcxN0VmRl9tVDV3Zkg0aGlxWGF4WDJIa1JGenE?oc=5",
               "source": "연합뉴스",
-              "publishedAt": "2026-12-11T14:27:42.000Z",
+              "publishedAt": "2026-12-14T17:50:10.000Z",
               "kind": "news"
             }
           ]
@@ -278,131 +325,77 @@
       "summary": "",
       "keywords": [
         {
-          "word": "트럼프",
-          "count": 29
-        },
-        {
-          "word": "무역",
-          "count": 20
-        },
-        {
-          "word": "북한",
-          "count": 18
-        },
-        {
           "word": "배치",
-          "count": 17
+          "count": 24
         },
         {
-          "word": "연장",
-          "count": 15
-        },
-        {
-          "word": "발사",
-          "count": 12
+          "word": "트럼프",
+          "count": 19
         },
         {
           "word": "경고",
+          "count": 14
+        },
+        {
+          "word": "북한",
+          "count": 13
+        },
+        {
+          "word": "무역",
+          "count": 12
+        },
+        {
+          "word": "홋카이",
           "count": 11
         },
         {
-          "word": "연장할",
+          "word": "연장",
           "count": 11
+        },
+        {
+          "word": "표적",
+          "count": 10
         }
       ],
       "items": [
         {
-          "title": "트럼프 “미중 무역휴전 연장할 것”",
+          "title": "日, 홋카이도에 첫 장거리 미사일 배치…北 “중요 표적 삼겠다”",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "트럼프, 미중 무역 휴전 연장 의사…중국은 확답 피해",
-              "source": "인터내셔널포커스"
+              "title": "북한, 일본 홋카이도 장거리 미사일 배치에 반발…군사시설 ‘중요 표적’ 경고",
+              "source": "뉴스21일간"
             },
             {
-              "title": "트럼프 “미·중 무역휴전 연장할 것”…내주 시진핑과 정상회담 예정",
-              "source": "한겨레"
+              "title": "북한 \"일본 장거리 미사일 배치지, 주요 표적 삼을 수밖에\"",
+              "source": "시애틀코리안데일리"
             },
             {
-              "title": "트럼프, 시진핑 만남 앞두고 \"中과 무역 휴전 연장할 것\"",
-              "source": "머니투데이"
+              "title": "日, 홋카이도 장거리 미사일 배치…북·중·러 반발",
+              "source": "OBC 뉴스"
             }
           ],
-          "span": "12.10~12.12",
-          "days": 3,
+          "span": "12.11~12.14",
+          "days": 4,
           "hasPress": false,
           "sourceCount": 12,
           "articleCount": 12,
           "articles": [
             {
-              "title": "트럼프, 미중 무역 휴전 연장 의사…중국은 확답 피해",
-              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VTWVLTkdjRnd2Q3JiZUlteTJvVEo2ZWRFMHRxQ1lOT3UtUFI4dV9hb3I3ODVZZ0Myc0VWTzFPY3dBQ21aTDM2U0JMWkg3MzdLTjdyYjdB?oc=5",
-              "source": "인터내셔널포커스",
-              "publishedAt": "2026-12-12T10:40:33.000Z",
+              "title": "북한, 일본 홋카이도 장거리 미사일 배치에 반발…군사시설 ‘중요 표적’ 경고",
+              "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9FZlFiYWdqa3I1WGNfZlRzNEVRRmVFS01zX012NUVsM1oxQ0VRUzFIbzloV3U3RlItY2FXTGYzaWlkTVlJakhzQ1NhVkNsUQ?oc=5",
+              "source": "뉴스21일간",
+              "publishedAt": "2026-12-14T08:20:10.000Z",
               "kind": "news"
             },
             {
-              "title": "트럼프 “미·중 무역휴전 연장할 것”…내주 시진핑과 정상회담 예정",
-              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9RbzBiNks2UjVHS0ZXRDlJUkxwb0tfSDFWb0gxZmhaekZ2OVd3aWlENnV5RHlHczZqYkg0cGJ3ZHJ4V1R2bHQ1OTJIbTQ2dlpaQmIxQ2tXZW9MTnl2R3pQQU5tNzZ1MFVVdDVmNFh1OA?oc=5",
-              "source": "한겨레",
-              "publishedAt": "2026-12-11T08:31:00.000Z",
+              "title": "북한 \"일본 장거리 미사일 배치지, 주요 표적 삼을 수밖에\"",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xeVR4bFU3Tzk4WXFIWXozbktkbzhMbUZZRW1hV1hRX2dwZXZpaC0ybjdyOXFSTHJ1VGd6TFdNN21RaWpzQW15V0pMQ24zNEQyTXBhdzJjWmx6U0hxQ3ZTcWs3RFh3ZzhlZGp3NGZFcGw?oc=5",
+              "source": "시애틀코리안데일리",
+              "publishedAt": "2026-12-13T12:19:59.000Z",
               "kind": "news"
             },
-            {
-              "title": "트럼프, 시진핑 만남 앞두고 \"中과 무역 휴전 연장할 것\"",
-              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9nalhoMjVYOXlDQXV0RzBweFhpbnFQbWhUcGpRb0pyM0pBU0NJMDB1b0F1RXc3VWhpRDI3c2wzSE1zYlVOekNMTmFSZFBHYlVYVkxISFBnWkRPdTZtVXFXalNUN0Q0alZt0gFuQVVfeXFMTWl5WFNfa3NsWmpLOF9FNncwS0Y3Z2lLV3lzWXpmal9YdGI3WXo4TTFsQlYxQWJYdXdKSXNEN2pLTGVYTml3aFZKY2NjMkRMd1o2bFN0YnZJTTZrTHV6M25Kbnh1bUl3amdLdXNoNWc?oc=5",
-              "source": "머니투데이",
-              "publishedAt": "2026-12-11T05:16:47.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "트럼프 시진핑과 회담 앞두고 \"중국과 무역 휴전 연장할 것\" : 양국 간 무역 갈등 불씨 여전",
-              "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5aaGNfdFV6b19EYnVkMVVHNnRGTlFCSXFydnVubE1RaVA5c19hUW5qejFLMXZCSmxGTElwMHhtbHpNaW9KZzBYc3JUNHJNUXFDLVdERTF1VQ?oc=5",
-              "source": "허프포스트코리아",
-              "publishedAt": "2026-12-11T04:13:31.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "'내년 1월 만료' 미중 무역휴전에 트럼프 \"연장할 것\"",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JTUVrcW9ubUh5dEhOM2VybHdxVTUtbE03OFJsdy1iN0ZIbERxRTVrY2trUHlQYVA3NHZvcm9XWWJGdnJSZEFFZVFXYWdOMllYVy1NWVRLN2N1Y2Y2b2I0NjdWcUF5TU1fUWc?oc=5",
-              "source": "SBS 뉴스",
-              "publishedAt": "2026-12-10T19:34:18.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "트럼프 \"中과 무역 휴전 연장\"…G20 정상회담 앞두고 유화책",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMQ0pLWS11REVrSk50QVRZb2E1TGVSbUtHOEN3ZzRSbUpkVkloaHBRbkhiSUNfNEpSSGp5Zk9ua0lQd3dhZ0RibnZ3S2ZqM2o4Q2h6Vl84aWdOUQ?oc=5",
-              "source": "파이낸셜뉴스",
-              "publishedAt": "2026-12-10T16:45:29.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "일본, 러시아 경고에도 홋카이도에 장사정 미사일 배치",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "日, 홋카이도 장거리 미사일 배치…북·중·러 반발",
-              "source": "OBC 뉴스"
-            },
-            {
-              "title": "日, 홋카이도에 첫 장거리 미사일 배치…北 “중요 표적 삼겠다”",
-              "source": "중앙일보"
-            },
-            {
-              "title": "北, 日 홋카이도 장사정 미사일 배치에 “중요 표적 삼겠다” 위협",
-              "source": "Chosunbiz"
-            }
-          ],
-          "span": "12.11~12.13",
-          "days": 3,
-          "hasPress": false,
-          "sourceCount": 10,
-          "articleCount": 11,
-          "articles": [
             {
               "title": "日, 홋카이도 장거리 미사일 배치…북·중·러 반발",
               "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01QjZrcElWblVmck5hX2xXWF9hbjhjNGI4T0ZOMTN5OGxMajlPeGZ6ZWhpOXdYVUw4eWp3b2R4WnZpSWh6bFRtekhmSUlGLVByS0RWN0pocjdjYm4wTWZCZ00xcGJUSjVGSXc?oc=5",
@@ -418,24 +411,50 @@
               "kind": "news"
             },
             {
-              "title": "北, 日 홋카이도 장사정 미사일 배치에 “중요 표적 삼겠다” 위협",
-              "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNajVWajRleVRlSUFzLUQ2RVpya2tBOWJMR0U5NG9vSVUwYV9OX3JZYVhLRnBPQkY4X1ZjdG1fMm41QTZNT2tQNGhDYUFROUFDckJBa3RLV1ZnU0htR3dQYkQxZzVIanNoNWxEQU1BZjgxS3c2SUhVOGx5WF93UHlvWnhIONIBlwFBVV95cUxOYnJrT2M2UFRfZlRjd2h0czI1emp0Q2xTenZ2U1NlRXgtR3J0R09ibHNBMzltLThwVm9qQk5jN2xiSkp0dEgxMTA2QWdJVWR0WTdpLWdGMTcyc09GQjJsVXo2VWFScHBnWUR0bGRDV2ZhV2pMZ3VRQ2Y0b1FCOXNHUjBNcUZqWFR4Q19kWG12Z1VSU0NvWl9Z?oc=5",
-              "source": "Chosunbiz",
-              "publishedAt": "2026-12-12T14:14:00.000Z",
+              "title": "북한, 일본 홋카이도 미사일 배치에 강력 반발…“배치 지역 중요 표적으로 지정”",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB0Q1VmUjI2dEtIekJPZk1yVHpjNzVMTTdKU1hWUXJpX1RhcnpXSHU4ZElmSkV1STZSOXp2bWlIeUpLdS1OTHhtN1RHbHQ4NmJNMmhacTlrdzZyVlptVXJveGdyd2hMV1RuOE8wUkt1SQ?oc=5",
+              "source": "프리진뉴스",
+              "publishedAt": "2026-12-13T05:49:40.000Z",
               "kind": "news"
             },
             {
-              "title": "北, 日 홋카이도 장사정 미사일 배치에 \"중요표적 삼겠다\" 경고",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qQWhoQjVUOU0tZ1U4a3RKWUk5S1ZUTWx2UURfQ2szZWFqcTlmT2d4N3BqR0F4NjZibmZTZVJDZk82WmNKcGdHeGtKanV4TVI5Qk15NFpRb2xXeXF1cVZhX2o1bDduVFU?oc=5",
-              "source": "뉴스1",
-              "publishedAt": "2026-12-12T13:56:53.000Z",
+              "title": "북한, 일본 장거리 미사일 배치에 강력 반발…전략무기 대응 조치 예고",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE43NU1vamxYWkp6MkF2MVJTSDU3NS0tSUg2allpakZuSDNmUVYxLURrdmdLZnpyYlNvOVozOHpibDRITDNXbW9XN194YXk4OGhHUUM1dVFOb0tkMjdmVHpPMkRKbkZDaVU?oc=5",
+              "source": "제민일보",
+              "publishedAt": "2026-12-13T04:53:11.000Z",
               "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "일본, 러시아 경고에도 홋카이도에 장사정 미사일 배치",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "홋카이도에 장사정 미사일 배치…러시아·북한 반발",
+              "source": "재경일보"
             },
             {
-              "title": "北, 日 홋카이도 장사정미사일 배치에 \"무력 목표 추가\" 위협",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YZTB1cWpBbG54cldjUGVVakVxZVp1LTBSUDBpZVdIQzB2RFAtZEhsQ2VJeXNaN21vNkZxMS1tSGtiWnkxMF8zZGFqck1JQWdiWDVYSzJNVEdQMVnSAWBBVV95cUxPeFp5c1dwMzR1UnpBYlZxZ2hoQW05MG1fcFBBLXp6SEswNnNvUzQ4TnQ5UWY5Q08zbUk4aDFKcXBiUHFmQkoyYTZ1WFRhb1dhdEJCNWxMVHY1dnRid19KSFc?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-12T13:22:12.000Z",
+              "title": "러 \"대응조치\" 경고에도…日, 홋카이도에 장사정 미사일 배치",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "러 '상응 조치' 경고에도…日, 홋카이도 극초음속 미사일 첫 배치",
+              "source": "뉴스1"
+            }
+          ],
+          "span": "12.11~12.14",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 6,
+          "articleCount": 6,
+          "articles": [
+            {
+              "title": "홋카이도에 장사정 미사일 배치…러시아·북한 반발",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBndmxhS1lubHZuZnRDQWd2UzNHTk5OOEl3bS10UnJtT05OSmM3ZmVhQU9iZWhYRFVWbWlaRjJqWEhEMUpMR1VpQ2ZOOA?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-12-13T20:48:00.000Z",
               "kind": "news"
             },
             {
@@ -443,6 +462,88 @@
               "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5mXzNEWGlYWWhiWENPYWdlSm1LbGVkc2dRbmVoSWcyXzR6SEYwLTJjNzcwMEtQWEQxalIwN0F5RkxHMVRBMkFpY21XUWRfYXc5bEdxUGp3dFk5bnZCRnJna3QwUWUzZkE?oc=5",
               "source": "연합뉴스TV",
               "publishedAt": "2026-12-11T10:00:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "러 \"대응조치\" 경고에도…日, 홋카이도에 장사정 미사일 배치",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RV2dSZjVYSWx4N3ZqVllRTjY4WGRNOUxUQ2RnWG5FekFPeEVTNGdNeHlSOTB1eFJ5SWl0NllvQWVOd2Nsd2M2aDFPY2w2M3hYRkk2LURuZ3ZQNHPSAWBBVV95cUxQQ1NIRW9fdEpoaFpmbFd3a0xBZ3JRZVM3MG9VY1E1eEFsSWJ2RkhNS3ZCQjNkOHpzeVhWeGNRb09waXNsLU1DZ0Fobk9RcWJlWVFhdU51aUl6Wm5Xb1MtREU?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-11T09:04:43.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "러 '상응 조치' 경고에도…日, 홋카이도 극초음속 미사일 첫 배치",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB0Y3U2emlYT2s4WGpMZlZnRHVMQ004WFZFSlRpQnFtY3JBcHd3SlFlcVhZTnVhQzdwY3VJZ2R5a2MwRzc3YkxkenFqNjlhNEpkXzV0S1hBOWNhdWZjYmc?oc=5",
+              "source": "뉴스1",
+              "publishedAt": "2026-12-11T04:11:24.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "러시아 경고에도... 일본, 홋카이도에 오늘부터 장사정 미사일 배치 시작",
+              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qWHlUbmxGNW9wTHNUR0dncnE2TjNldmZCVlppYVJjM2RWazI3alpINDhmcGVDaVpMZmdyX2RWaE0zbFloOUhVQUxSeHJ0QTVo?oc=5",
+              "source": "문화일보",
+              "publishedAt": "2026-12-11T04:04:49.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "러 경고에도…日, 오늘 홋카이도에 미사일 배치 시작",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBpYmpXZXpQT2o1VHN0TnVCdlZ5NWRpOUtVQXJLYnRzU2ZvcldkUU9VX3gxbGRVMjNIbUZGWkxUOXpHMmtqeXozVmpxMlVfZGRQRzlyWHZsaVR4cmZHTko3M9IBeEFVX3lxTFBNeHJFa2dYdGdpVEEwSmxpSTktb2xaRUhBbTJSOGFlRFVtT0dtWTRmT0JsZFRDeDNrZlVCNUp1ckxoRzJwSjFTSnZydGJJeWt1LXZUYjdHRHBiUHRYSklfY2hHQ3ViR0lpQ2MyMFU0RkRlRjlNX3RmTA?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-12-11T01:22:24.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "트럼프 “미·중 무역휴전 연장할 것”…내주 시진핑과 정상회담 예정",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "\"시진핑과 좋은 관계\"... 트럼프, 미중 무역휴전 연장 질문에 '낙관' 태도",
+              "source": "글로벌경제신문"
+            },
+            {
+              "title": "트럼프, 시진핑 만남 앞두고 \"中과 무역 휴전 연장할 것\"",
+              "source": "머니투데이"
+            },
+            {
+              "title": "트럼프 시진핑과 회담 앞두고 \"중국과 무역 휴전 연장할 것\" : 양국 간 무역 갈등 불씨 여전",
+              "source": "허프포스트코리아"
+            }
+          ],
+          "span": "12.11~12.14",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 4,
+          "articleCount": 4,
+          "articles": [
+            {
+              "title": "\"시진핑과 좋은 관계\"... 트럼프, 미중 무역휴전 연장 질문에 '낙관' 태도",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96MjJEZnJkdC03Zm1pVmp1T3JEc3lQRkVKYUZocmhKeXRBcGRpVlNXUi1Kc25McGlHVFpOUG1fWWtValRjRFU4aXEyXzlSamtrZXFlVnlwRVJ6emxOOTVwckp5aUpEMTNQankxeNIBcEFVX3lxTE5UMm5vWS0xR0VoSkZVbS1JRWRqcXg5VWt2VTVncEpiMjBTWXZnWllGRjRVb3RPN3dheEdlQXdFbHYwd2tOdWFUMWdRLVdfYVRiakdObUlkaW1YSTRwTzVHZlJCc0lfZUxGUE40Ql96UWI?oc=5",
+              "source": "글로벌경제신문",
+              "publishedAt": "2026-12-14T01:08:04.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프 “미·중 무역휴전 연장할 것”…내주 시진핑과 정상회담 예정",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9RbzBiNks2UjVHS0ZXRDlJUkxwb0tfSDFWb0gxZmhaekZ2OVd3aWlENnV5RHlHczZqYkg0cGJ3ZHJ4V1R2bHQ1OTJIbTQ2dlpaQmIxQ2tXZW9MTnl2R3pQQU5tNzZ1MFVVdDVmNFh1OA?oc=5",
+              "source": "한겨레",
+              "publishedAt": "2026-12-11T08:31:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프, 시진핑 만남 앞두고 \"中과 무역 휴전 연장할 것\"",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9nalhoMjVYOXlDQXV0RzBweFhpbnFQbWhUcGpRb0pyM0pBU0NJMDB1b0F1RXc3VWhpRDI3c2wzSE1zYlVOekNMTmFSZFBHYlVYVkxISFBnWkRPdTZtVXFXalNUN0Q0alZt?oc=5",
+              "source": "머니투데이",
+              "publishedAt": "2026-12-11T05:16:47.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프 시진핑과 회담 앞두고 \"중국과 무역 휴전 연장할 것\" : 양국 간 무역 갈등 불씨 여전",
+              "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5aaGNfdFV6b19EYnVkMVVHNnRGTlFCSXFydnVubE1RaVA5c19hUW5qejFLMXZCSmxGTElwMHhtbHpNaW9KZzBYc3JUNHJNUXFDLVdERTF1VQ?oc=5",
+              "source": "허프포스트코리아",
+              "publishedAt": "2026-12-11T04:13:31.000Z",
               "kind": "news"
             }
           ]
@@ -480,7 +581,7 @@
             },
             {
               "title": "\"대동아전쟁, 백인 침략 막기 위한 것\"… 자위대 고위직 출신 망언",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBmTndRXzVWbjE0UXA4SnJPWFJCVWFkSi10emphUXFpQi1SbXR1a180MWh2cGhnSUtpZWlxUVJVUGZxZnhEdmZlRS1EOXhXUXZUSnlPWThTajNaZEVzQkJMY2FiTHBaUmJMVFoyUEFR?oc=5",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBmTndRXzVWbjE0UXA4SnJPWFJCVWFkSi10emphUXFpQi1SbXR1a180MWh2cGhnSUtpZWlxUVJVUGZxZnhEdmZlRS1EOXhXUXZUSnlPWThTajNaZEVzQkJMY2FiTHBaUmJMVFoyUEFR0gFzQVVfeXFMUDJrNUFEQzRmSGRnM1p0U0dqcGhLZmp1cGxiMkdfY0MydEEycWtIUmhGamlqYW9pTUdsSkI3eFlJZkxwR0VLeWVTSlhtNXgwQjhvbWRjZkhPdkR2dDlYUElOVnZlRkM0MlRmUEdYSkd5ZEFJTQ?oc=5",
               "source": "한국일보",
               "publishedAt": "2026-12-13T05:52:00.000Z",
               "kind": "news"
@@ -502,136 +603,65 @@
           ]
         },
         {
-          "title": "도널드 트럼프 미국 대통령은 중국과의 무역 휴전을 연장하겠다고 밝혔습니다.",
+          "title": "트럼프 “이란·우크라 전쟁 끝내고 싶다…중국과 원유 정제 합의 희망”",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "도널드 트럼프 미국 대통령, 중국과의 무역 휴전 연장 방침 밝혀",
-              "source": "www.tmgm.com"
+              "title": "트럼프 \"이란·우크라 전쟁 끝내고 싶다…중국과 원유 정제 합의 희망\"",
+              "source": "m.news.sbs.co.kr"
             }
           ],
-          "span": "12.11",
+          "span": "12.15",
           "days": 1,
           "hasPress": false,
           "sourceCount": 2,
-          "articleCount": 5,
+          "articleCount": 2,
           "articles": [
             {
-              "title": "도널드 트럼프 미국 대통령은 중국과의 무역 휴전을 연장하겠다고 밝혔습니다.",
-              "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZVNjdjRURE5tRzlnRXQ4MUw3N0J2WFBQQjBWTHp1QTZIcEUtWTR3WExMbFEyMmUzUVVXQ1B6OVI0MkFGMVROaW9fMkhYdW56d2R1TndtQXU1YlhlRWwwVExEbnAySk9qY3M3bHJtZWJSUkJOSXlUeHI3WHNzandXMEtVQUZmVXp0ZUw0Zm44RVEyZmtwOHJLajExd0RTS2oybTlnTkVObw?oc=5",
-              "source": "Vietnam.vn",
-              "publishedAt": "2026-12-11T06:24:03.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "도널드 트럼프 미국 대통령, 중국과의 무역 휴전 연장 방침 밝혀",
-              "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWUQzeVp2Yi1NVDBoNlZKbzFHV3ZuQkI1aTFlVG1MVVVxWGtYYTdWd1RYUkx0T2RrSFJEVGhEdWk1LVBLS3RXdkVEM2pySWYxc0Jobkp4SlZHdlU5MTZPTFczWU83Q2lrdVR0akRrYTNhMFNGcDR2UGlGeU5OOUlnTk1SelNpdWpia2M0S1JwdXlCS2dlbFJENWprUU9UbDdQdHJBNFo2LXoyVExidGppM2VSRE84TTNqSVpaV2VxdVlaak5kaWJzX3NNUk5UbmZCX1l2aw?oc=5",
-              "source": "www.tmgm.com",
-              "publishedAt": "2026-12-10T23:37:05.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "미국 대통령은 중국과의 무역 휴전을 연장하겠다고 발표했습니다.",
-              "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSTQ3YU9uZ1dzNkJabnlBaTBTcGRrTjM5cGw2aTNEdHpSSzV6dTB3RWU4c0VOb0RzTWo1cTRERVEtNkFNanpkZ1ZHNWV4dkFzTXFaTTNpVnByVE91ZGt1QmIzbjdDT29nd1NWendiRmhob0x5bWttbWI5SW5DVm1sMzBudUJPRWtnZU5CSEU5MGFMeF8wZHZaVTlkeXM?oc=5",
-              "source": "Vietnam.vn",
-              "publishedAt": "2026-12-11T01:35:59.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "미국은 중국과의 무역 휴전 협정을 연장할 것이라고 발표했습니다.",
-              "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaldzNGFOQTl2YnBmTTlnSElJWGplRWFPd0N2VF9Rem1TSlZPc0k0WF92cHdSSGxvbFUxTi1OYjI4V3pOLUpNZEJkeDVzRkJHZ25FSnhIRnRtOHhLS0IwUWlRTTFFR1lTdzgxU0VORlZSRkd3ODNzQXlkbXFWU0hYR2lfZEpmZjViUmR0TEpBbHlDeTBnT194V2JjYWs?oc=5",
-              "source": "Vietnam.vn",
-              "publishedAt": "2026-12-10T23:21:51.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "트럼프 대통령은 중국과의 무역 휴전을 연장하겠다고 밝혔습니다.",
-              "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUG1TbkR1M2ozamE1alFPNUx6bWJHNzlOU0tkcXY5U1RldXc0akxnTmFHQjFXUXNFWklYYnUwZHE3eF9LTGRCSFBkQUFmZ3RLX0p6UWlkVHZZbHp3MUs3NXlOb0lvNk96RGJmTVdZRlVSVWpfWjl4UjUteHVsb2RqLTlwcXFvN1N4LU1kVktzcF9HWG00OVczSFAtbUs3c05YTk04MkxiV3g?oc=5",
-              "source": "Vietnam.vn",
-              "publishedAt": "2026-12-10T20:22:07.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "일본 방위성 \"북한, 탄도미사일 가능성 물체 발사\"",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "일본 방위성 \"북한, 탄도미사일 가능성 물체 발사 후 낙하\"",
-              "source": "스페셜타임스"
-            },
-            {
-              "title": "일본 방위성 “북한, 탄도미사일 가능성 물체 발사…이미 낙하한 듯”",
-              "source": "KBS 뉴스"
-            }
-          ],
-          "span": "12.10",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
-          "articles": [
-            {
-              "title": "일본 방위성 \"북한, 탄도미사일 가능성 물체 발사 후 낙하\"",
-              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9JaGw3Sllwa2xsSmdaZlpxQ2N6aGY3dFkwTjVOR09TdFJIMkQ0eW9Yb1NnZnFZNHlNa2VVdWpGb0pfdW51d2tHYll6MEQtaTZSLXVJQ0pheWctcHQ3U1dLUVozTFhUdVB0S0ZmaXN1LUxnQWs?oc=5",
-              "source": "스페셜타임스",
-              "publishedAt": "2026-12-10T08:19:38.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "일본 방위성 “북한, 탄도미사일 가능성 물체 발사…이미 낙하한 듯”",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Pb3ZLcllrWkRZcS1BdDhabHJsWUItM1A4ekNpN3o1UE51RER6bkx0OFloczBUTDJhSnNyQ3FjT0ljSmY4ckNpRVhVOFhCQ0d5S3o5aE9MUExsR0E?oc=5",
+              "title": "트럼프 “이란·우크라 전쟁 끝내고 싶다…중국과 원유 정제 합의 희망”",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16WFcxUzdOeDIwQlB3eWF3T20tTHNjSVBqdldFVE1ES05wbTVJc3ZMR1h2RGpRTnRpQUthLW8yS0lGQ2psRl9IX09DRlN5WDE4NHdrbFZYUXZjYTQ?oc=5",
               "source": "KBS 뉴스",
-              "publishedAt": "2026-12-10T08:12:00.000Z",
+              "publishedAt": "2026-12-14T18:58:00.000Z",
               "kind": "news"
             },
             {
-              "title": "일본 방위성 \"북한, 탄도미사일 가능성 물체 발사\"",
-              "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVTBiN19BTjljR21Zd1RUVVBjeDR6dXNSbmQ2WUtKaDZ4WDFyYjBFTVV6aGEtajUxMHlhb2FrTVRidW5PdHpZZ0VJWnBtdm5fTjhYc05MekVncTZ2SzE5Y1VhN1ZuVVZnRmNNcS02cThOSDZkUFd2Ym15YkZ0UkNkeHNsLWFDTDVwaVhYRXMxUQ?oc=5",
-              "source": "news.sbs.co.kr",
-              "publishedAt": "2026-12-10T07:36:19.000Z",
+              "title": "트럼프 \"이란·우크라 전쟁 끝내고 싶다…중국과 원유 정제 합의 희망\"",
+              "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTGxBUkR2dGthYVd1a05JY3hPOGdxQ2dYd1Zpd25qT0tMUU96YWpCS3ZDTnZFd0Q5QjZDMU12R0U1NGh2eDlMSjNfcVNEZWsxdlBqQ2d6TVQ3aVlPdDA0NnVRTmFFQUlycHN4dmlhR2x2RVQ2Q3A4aHlENXc0MmpoaENXT3F5U1VuSTBqVUJ2UUVDaXFRZy1jUGEtaElYeXBTdVFNUkRPdV9ra2NqeWc?oc=5",
+              "source": "m.news.sbs.co.kr",
+              "publishedAt": "2026-12-14T17:37:20.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "북한, 탄도미사일 최소 2발 발사…동해 일본 EEZ 밖 낙하",
+          "title": "北, 일본 장사정 미사일 반발…\"무력 목표 추가\"",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "日 \"北, 탄도미사일 최소 2발 발사…日EEZ 밖 낙하\"(종합2보)",
+              "title": "北, 日 홋카이도 장사정미사일 배치에 \"무력 목표 추가\" 위협",
               "source": "연합뉴스"
             }
           ],
-          "span": "12.10",
-          "days": 1,
+          "span": "12.12~12.13",
+          "days": 2,
           "hasPress": false,
           "sourceCount": 2,
-          "articleCount": 3,
+          "articleCount": 2,
           "articles": [
             {
-              "title": "日 \"北, 탄도미사일 최소 2발 발사…日EEZ 밖 낙하\"(종합2보)",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwb01RU0ExQlpGY3R5eFpYcHV1dDk5X0d6MFBySWlRX3hxSHdjQ3hqa0ZYemRxbU9qaDczcUxKcWplZk5iaEVLa0JNVmVubkhyYnpXS2loVzBjMzjSAWBBVV95cUxQbG04NV8zNzhHUkxZd0pva0RDbW9PYWVpQkdGWFJEaFdSaERmdEtaTlpvQzFhdzRkQkFSUkFTbkZvOXZLUkVacXUzWTBTZjROQWc2dVktNkNLTVBPT2tyNm0?oc=5",
+              "title": "北, 일본 장사정 미사일 반발…\"무력 목표 추가\"",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5LWk14WkF2LXQyZmpCWkJYMEZibWNJb0toX21fb3phWnBGYnVqYVhwTHZ4dE5oc2w1LVJEVkJGN0lnWDVuTjJTc3VQME5UNDdNdGt1b05IaDc1REpxekFSY2ZYYVEwbkE?oc=5",
+              "source": "연합뉴스TV",
+              "publishedAt": "2026-12-13T01:04:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "北, 日 홋카이도 장사정미사일 배치에 \"무력 목표 추가\" 위협",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YZTB1cWpBbG54cldjUGVVakVxZVp1LTBSUDBpZVdIQzB2RFAtZEhsQ2VJeXNaN21vNkZxMS1tSGtiWnkxMF8zZGFqck1JQWdiWDVYSzJNVEdQMVnSAWBBVV95cUxPeFp5c1dwMzR1UnpBYlZxZ2hoQW05MG1fcFBBLXp6SEswNnNvUzQ4TnQ5UWY5Q08zbUk4aDFKcXBiUHFmQkoyYTZ1WFRhb1dhdEJCNWxMVHY1dnRid19KSFc?oc=5",
               "source": "연합뉴스",
-              "publishedAt": "2026-12-10T11:26:31.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "북한, 탄도미사일 최소 2발 발사…동해 일본 EEZ 밖 낙하",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ST3R5X0RRYUxGLWRPUUM3Wkc3NEd0ckwtY2dIZ1dDTnFVZy1hT05CRzg5Y2c0azc0STZFU2JLN1NGYjRRbVk4Qk5fcw?oc=5",
-              "source": "재경일보",
-              "publishedAt": "2026-12-10T08:24:37.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "북한, 탄도미사일 최소 2발 발사…일본해 낙하 추정",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9veUtWbUJVUFN6TkVoQzJ0WVlTT00tN1Rua0g1OUJEM1RBWWdaM3lDV1NJV3lWVjBMVWJmR3lXcEl5SFBRMmZWeUpNdw?oc=5",
-              "source": "재경일보",
-              "publishedAt": "2026-12-10T07:39:05.000Z",
+              "publishedAt": "2026-12-12T13:22:12.000Z",
               "kind": "news"
             }
           ]
@@ -644,88 +674,163 @@
       "keywords": [
         {
           "word": "트럼프",
-          "count": 12
-        },
-        {
-          "word": "방위비",
-          "count": 12
-        },
-        {
-          "word": "한국",
-          "count": 9
+          "count": 13
         },
         {
           "word": "다카이치",
-          "count": 8
+          "count": 13
         },
         {
-          "word": "하토야마",
-          "count": 7
+          "word": "방위비",
+          "count": 11
+        },
+        {
+          "word": "한국",
+          "count": 10
         },
         {
           "word": "미국",
-          "count": 6
-        },
-        {
-          "word": "GDP",
-          "count": 5
+          "count": 9
         },
         {
           "word": "비핵",
-          "count": 5
+          "count": 9
+        },
+        {
+          "word": "AI",
+          "count": 8
+        },
+        {
+          "word": "무역대표",
+          "count": 7
         }
       ],
       "items": [
         {
-          "title": "美의회, 韓 등 전세계 미군기지서 중국車 출입금지 추진",
+          "title": "美무역대표 \"바이든 정부, 韓기업의 중국 내 칩 생산능력 확대 방치\"",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "미 의회, 전 세계 미군기지서 중국車 출입금지 추진",
-              "source": "연합뉴스TV"
+              "title": "美무역대표 \"바이든 정부, 한국기업의 중국 내 칩생산 확충 방치\"",
+              "source": "서울이코노미뉴스"
             },
             {
-              "title": "미국 의회, 한국 등 전세계 미군기지서 중국車 출입금지 추진",
-              "source": "KBS 뉴스"
+              "title": "美 무역대표 \"바이든 정부, 韓기업 중국 내 생산능력 확충 방치\"",
+              "source": "오피니언뉴스"
             },
             {
-              "title": "美의회, 중국車 19개 업체 전세계 미군기지 출입 금지 추진",
-              "source": "중앙일보"
+              "title": "미 무역대표 \"바이든 정부, 중국서 한국 칩 확충 방치\"",
+              "source": "SBS 뉴스"
             }
           ],
-          "span": "12.11",
+          "span": "12.14",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 4,
-          "articleCount": 4,
+          "sourceCount": 7,
+          "articleCount": 7,
           "articles": [
             {
-              "title": "미 의회, 전 세계 미군기지서 중국車 출입금지 추진",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2ZkFab2xOZ3EtVzQwMDRvUDRYZW1qS3lxX0lYUldqNmI2WUZVMDM5YWYyMEx0MVVFLWk0THM5OEtKcGVMeTMtM3VMSjR4UTdiY3Y5VFpIZEdTMmVKUXU5LWxGeGtORDg?oc=5",
-              "source": "연합뉴스TV",
-              "publishedAt": "2026-12-11T05:24:00.000Z",
+              "title": "美무역대표 \"바이든 정부, 한국기업의 중국 내 칩생산 확충 방치\"",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE01SGpYZnZBN0NKN0VOcVlIYXpqVkthbEZwb3ZSN3poMnl5a2ZnVEhyblhENldEd1pmUGNudFNSdUMySFFsb0RhME1qR3BFZVNvLWJaYWZUZ3NydncyOXpPRm9IaTZLY3FFSzlDREZn?oc=5",
+              "source": "서울이코노미뉴스",
+              "publishedAt": "2026-12-14T02:07:47.000Z",
               "kind": "news"
             },
             {
-              "title": "미국 의회, 한국 등 전세계 미군기지서 중국車 출입금지 추진",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1acTcwRk14dEZoSDRYWk4wMnNuaF9DVFpWSVNMSnlKbWh1bTNfeWMxbDQ2aDBTby1zR0VkRktTSUpJbVlDQzJ1NkdvMk9IR1ZmLXo1cGlmY29Dckk?oc=5",
+              "title": "美 무역대표 \"바이든 정부, 韓기업 중국 내 생산능력 확충 방치\"",
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1pM1AtWU5NOHZ2RVZWXzVpU3Rnam92RERtNUdDR3ZzSEpkZE9EaENOWE4xX1ZyZGtsT1Z2bzNRUzZxcnBmdmVjZGlVVDRPMGwwVnhXdlBzaHJxQWtjTkpSRExTNVZpcWNjNEY5VG40eDBiQQ?oc=5",
+              "source": "오피니언뉴스",
+              "publishedAt": "2026-12-13T22:47:07.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "美무역대표 \"바이든 정부, 韓기업의 중국 내 칩 생산능력 확대 방치\"",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8yaXI2X3dHVzhEWDZFNmstX2h2WUlOMlZTR21wQ096dTFkUWFnX2ZKTFJSeW5LSnZnbmtLTUdKaFJlVEk0T3Y1STNQZjgxZnVFWmZmMHIwVlhyRW42SHF6UF9HTzdDOWhsb2NUcUFxZ09XVWvSAXNBVV95cUxPMmlyNl93R1c4RFg2RTZrLV9odllJTjJWU0dtcENPenUxZFFhZ19mSkxSUnluS0p2Z25rS01HSmhSZVRJNE92NUkzUGY4MWZ1RVpmZjByMFZYckVuNkhxelBfR083QzlobG9jVHFBcWdPV1Vr?oc=5",
+              "source": "한국일보",
+              "publishedAt": "2026-12-13T22:32:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "미 무역대표 \"바이든 정부, 중국서 한국 칩 확충 방치\"",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9DTXBGSEJ6Yk85b1NvUi1DdWVENlJFbHlFLTFFejZjaEpTSWd2eE1vYzVYck5ZaVQ1SzluUXBlZ0RxalhPVDlyZUVuMmJJUGpxZkZqMXlwTXRNOVpkWDBETVJSejJPdmNzZXfSAWZBVV95cUxPN3ljN0QzTlFyS2FSaUZsM1dkU3lEb196U1JDcEM4TzNvSHc1bmtabnN3RWhZTHA0THdKSWNManlQejZJTnNVT2tKUE1IWlNqbHBoV1hYbThFeXZxSW43dWlua3lXbUE?oc=5",
+              "source": "SBS 뉴스",
+              "publishedAt": "2026-12-13T21:25:45.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "美무역대표 “바이든 정부, 韓기업의 중국 내 칩 생산능력 확대 방치”",
+              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPa1lFN3h5QVVNUFVqY09UQTJnLTl3UGFza3J3N280T29WdmdiUWxjckJRMW50Q1ZpVUkwbmhtbkdtOXVaZGlUVFdVM2Jwc1pERTZyQnhtRkRMX1NwYl9zaTlXck9kT2pGS2sza1lUeUVDaTBvcnJRTGVUeUlMcC15QlR4YmNYOTIwWFBheVVtdkJMYkRNS1BkSms2eVpaZ9IBsgFBVV95cUxOb2diRGxBaW1iaWE4cm5Qb2xyS0FBUXFSRHpGUWF6OHVjOXFPZTFCQmNvYThHbWNLaUtfU3N1SDR4R0Q3SWtuSXVXZlMzWTVsZnJLZEVjcEZnMnJWZEZYZzF6NzdqMC1mTXFxT2ktSm1TN2hXUDVuYUpqQXhBbDBPMVBSb3U1aURxTkhwMU95RUh6VGt4a1hjdVQ1WllhajFBZFhONjkyaGJBOXljdGNEWnln?oc=5",
+              "source": "Chosunbiz",
+              "publishedAt": "2026-12-13T18:19:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "미국 무역대표 “바이든 정부, 중국서 한국 기업의 칩생산 확충 방치”",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xZzZhWi0zZ0ktYlVmWlZaendGX2p6ZUlVbDlWdjJ4LUE1ejBDYUVLTENkdmwzdXV3VVhxa3hhZ1FuazJnZGpiaFpLZjl2X0VrMjlBMjcyNll3S0djVTdwVktVUWlrdw?oc=5",
               "source": "KBS 뉴스",
-              "publishedAt": "2026-12-10T22:14:00.000Z",
+              "publishedAt": "2026-12-13T17:08:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "\"日정부, 안보 문서에 '비핵 3원칙' 예외 명기 보류\"",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "日정부, 안보 문서에 ‘비핵 3원칙 예외’ 명기 보류할 듯",
+              "source": "세계일보"
+            },
+            {
+              "title": "日 ‘비핵 3원칙’ 예외 명기 보류 가닥…유신회 반발이 변수",
+              "source": "문화일보"
+            },
+            {
+              "title": "日정부, 비핵 3원칙 '핵 반입 예외' 명기 보류",
+              "source": "뉴스핌"
+            }
+          ],
+          "span": "12.14",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 5,
+          "articleCount": 5,
+          "articles": [
+            {
+              "title": "日정부, 안보 문서에 ‘비핵 3원칙 예외’ 명기 보류할 듯",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5BRHBzbzF1dWhHNFZmeHVuX3k4ckNRLVotX05kTGxRSk9HU0wtVXBBUTNqdjR5RlNxWk5wQm1Uc05wSlB2RVNEcVdOak1PRExMZ2RCTU1jQWpJVnFjLTdYT2xhdGI4Mm1tc1NJ?oc=5",
+              "source": "세계일보",
+              "publishedAt": "2026-12-14T06:28:38.000Z",
               "kind": "news"
             },
             {
-              "title": "美의회, 중국車 19개 업체 전세계 미군기지 출입 금지 추진",
-              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBOQnVFaWtFWHB6a3dnYlFRT3N0ZEs4OHNpU2cxX052Mjh0TzAwWHNlbGMyVTFjRm5sMldVUWFOSEJWS1ZCZzV1Wi1HSktCZGJNM2hITlFR?oc=5",
-              "source": "중앙일보",
-              "publishedAt": "2026-12-10T22:08:41.000Z",
+              "title": "日 ‘비핵 3원칙’ 예외 명기 보류 가닥…유신회 반발이 변수",
+              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5YZFNwXzJZRHE4Wm42bkhnRTFVSU11YUdJblMwZ3Nsc0VtODl3LVRxRFNpQUZJR2ZLVEVxVEl0OHMtM1pMSjJ4aklEalBjallV?oc=5",
+              "source": "문화일보",
+              "publishedAt": "2026-12-14T06:01:38.000Z",
               "kind": "news"
             },
             {
-              "title": "美의회, 韓 등 전세계 미군기지서 중국車 출입금지 추진",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE10WkFWTnpJWTZtYUdHV2hUMVZHRkNjVTkxV0JNSmlOSXJKV3FKckk5YkN0cWN2aVNFTUNQRlpzUDM2NzUtMm9SWF8yTFc2TUp4WHhpWTVmLUZhdXPSAWBBVV95cUxNVlN0bWl0cV9jQ2lOOWlDTzFOVlQtZmRITUlvQllxcVEyMDlxMkRlMWtmVlcwenVZT1U2UFA2d20xTHlwUFdXcGE3MGEwMlhkcXZaZVNmOFB6UkJicTE5Umg?oc=5",
+              "title": "日정부, 비핵 3원칙 '핵 반입 예외' 명기 보류",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qY0V2anM1alhYejVCcUtxN0lMUXg1RUhpZE01TFZKV1ZpNVNDY0JZWDdZRW9NejRXMFhDaE9jNkVKSWU2Nm9xejhIOE1tU1NoV2VQQ01TWFR3djZk?oc=5",
+              "source": "뉴스핌",
+              "publishedAt": "2026-12-14T05:33:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "교도 “日 정부, 안보문서에 ’비핵 3원칙’ 예외 명기 보류“",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9uQWRMbnNMQVVqZHVnVWlaQktENFUtSXNRdFpJaEhiRi1KSXQtVXVpRDlfTXcyZXFkMlJNdmVNSlpycmhSVDRNMVZWeElTQnhVX3J4LXlhcTY4Z0pkRjBZMzlSTzR4dG8?oc=5",
+              "source": "연합뉴스TV",
+              "publishedAt": "2026-12-14T04:34:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "\"日정부, 안보 문서에 '비핵 3원칙' 예외 명기 보류\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GaVFxRlR4TmdWbkNwY2U1QkRJallldUxaSnI0OXdzWXMxUkJ6Z1FUVGNGbi1uVU1YN2NNLTU4aXJMMTlpcW1OTUk4aGkwVEdTZTJfQ3B6V1dYc2c?oc=5",
               "source": "연합뉴스",
-              "publishedAt": "2026-12-10T21:34:19.000Z",
+              "publishedAt": "2026-12-14T03:31:06.000Z",
               "kind": "news"
             }
           ]
@@ -785,55 +890,55 @@
           ]
         },
         {
-          "title": "日 다카이치, 美 마이애미 G20 참석…\"미일 정상회담은 미정\"",
+          "title": "다카이치, G20서 EU·伊 정상에 '日전기차 우대' 호소 방침",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "日 다카이치, 美 마이애미 G20 참석…\"미일 회담은 미정\"",
-              "source": "연합뉴스TV"
+              "title": "다카이치, G20서 EU에 일본 전기차 우대 호소 방침",
+              "source": "YTN"
             },
             {
-              "title": "日 다카이치, 美 마이애미 G20 참석‥\"미일 정상회담은 미정\"",
-              "source": "MBC 뉴스"
+              "title": "다카이치, G20서 EU에 '日 전기차 혜택 유지' 요청 방침",
+              "source": "서울경제TV"
             }
           ],
-          "span": "12.11",
+          "span": "12.13",
           "days": 1,
           "hasPress": false,
           "sourceCount": 3,
           "articleCount": 3,
           "articles": [
             {
-              "title": "日 다카이치, 美 마이애미 G20 참석…\"미일 회담은 미정\"",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hQ1RMVjJSb0NLU28zUHphNnFiOGVUTjNHNVYyU3BrMjh4MHlpSGROR3I0bXpJVUJyWjJjX1R2X1lVdmI3V0hWS1puQVh2Ulc0MEJGeGFQQkJjQ2J4WG9rY01nYnNtdmc?oc=5",
-              "source": "연합뉴스TV",
-              "publishedAt": "2026-12-11T09:03:00.000Z",
+              "title": "다카이치, G20서 EU에 일본 전기차 우대 호소 방침",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsdXpqUmh3Z1BXNmhhVGluaWNjV29DOUxmY3NQaDBOT3IzTnZvOW5MVGtZMDdYa2VDVGxRUHltNF90aFg1TWpEdEVxdW80Tkt5dWduSVhuUTNNWERtYXc?oc=5",
+              "source": "YTN",
+              "publishedAt": "2026-12-13T02:46:00.000Z",
               "kind": "news"
             },
             {
-              "title": "日 다카이치, 美 마이애미 G20 참석‥\"미일 정상회담은 미정\"",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9aV1doZTY5VW1jcGMtQjlDRG15VUJicE81RmFLNTNzQzNuNTlCSjF2V3o0RzQxOEU1LXU2bTc5bEJkeVNnQ1VhVlZ4MUg3UVJXYzJSZmtiY1k4cVp0VjJNeVVtMGxkaHJKaWlrUlJoclFDaHFG0gF0QVVfeXFMTnh1akc5WGUwbTEzVFZ2eUp2TTd2aDlvQXVvdHhXc2pXb3ZCSHg0Ymp1Z1ppdUs4bE91QnBORUNtVDllMXJPNk9SeXktSUpyVWNUYXVUaUlqQUx5a2h0aU1PUTFQemZ2dW9xcElndUUwNF8wems?oc=5",
-              "source": "MBC 뉴스",
-              "publishedAt": "2026-12-11T09:02:19.000Z",
+              "title": "다카이치, G20서 EU에 '日 전기차 혜택 유지' 요청 방침",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4bmdSbW1SWWFsekM0TDZDWWFwcUdRQWNEX0REWVhLMm9UU19MQVJEOF94N3huN1d6eXRHOEtzY3hxU3RZSDE2V2pkRXJtOXFNc094RW1WQVVZaFhLUFItdk9CZEo?oc=5",
+              "source": "서울경제TV",
+              "publishedAt": "2026-12-13T01:09:50.000Z",
               "kind": "news"
             },
             {
-              "title": "日 다카이치, 美 마이애미 G20 참석…\"미일 정상회담은 미정\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95Q0h2b0FxUjlVVTZXeGllanNUaWRiQVFvaTBtalhQRGJTdzc5ZTVJdGVJaE8xNTA2eG1NU0JMWkYyYmdEVi1CM2VCSDFHTDVtcnJ5ZF9BR3dGNkHSAWBBVV95cUxQZzlfek1HWlRiNjBIWjF2S010LVBsekZPVDJuTGZUWEVIUldUWXQ5eHo1bVNiMHJwaWJLWDhpQUt3LXV1YjNyZU00QUlxbFJBTlRBaEVNb2FQU2k2UXVPeVM?oc=5",
+              "title": "다카이치, G20서 EU·伊 정상에 '日전기차 우대' 호소 방침",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VdVpFanN0WXJiR01jYlRTbjZPOEZ2M1dHUHk5c1plZk9PaWFnVG1GaUJlbk93Q3RaamFFcElRR3BDS19WZi01UHVqSlFqQXBJaTJmbjdSOUUyeEnSAWBBVV95cUxOTHI1Rm1OY2ZvTFpiUEpVWnlDTTF4MDEzdWFQMXFIeThydllZdFdWN2otOGRrSk5pVF95Vzg2OFprbS1IV2Z4dEZYMENhZi1xOW83bGhlT093bENpc0JlQi0?oc=5",
               "source": "연합뉴스",
-              "publishedAt": "2026-12-11T08:33:55.000Z",
+              "publishedAt": "2026-12-13T00:58:21.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "美무역대표 “바이든 정부, 韓기업의 중국 내 칩 생산능력 확대 방치”",
+          "title": "'다카이치 숙원' 日 식료품 소비세율 8→1%로 2년간 감면‥본회의 통과",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "美무역대표 \"바이든 정부, 중국서 韓기업의 칩생산 확충 방치\"",
+              "title": "'다카이치 숙원' 日식료품 소비세율 8%→1%…2년 한시 인하",
               "source": "연합뉴스"
             }
           ],
@@ -844,81 +949,49 @@
           "articleCount": 2,
           "articles": [
             {
-              "title": "美무역대표 “바이든 정부, 韓기업의 중국 내 칩 생산능력 확대 방치”",
-              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPa1lFN3h5QVVNUFVqY09UQTJnLTl3UGFza3J3N280T29WdmdiUWxjckJRMW50Q1ZpVUkwbmhtbkdtOXVaZGlUVFdVM2Jwc1pERTZyQnhtRkRMX1NwYl9zaTlXck9kT2pGS2sza1lUeUVDaTBvcnJRTGVUeUlMcC15QlR4YmNYOTIwWFBheVVtdkJMYkRNS1BkSms2eVpaZ9IBsgFBVV95cUxOb2diRGxBaW1iaWE4cm5Qb2xyS0FBUXFSRHpGUWF6OHVjOXFPZTFCQmNvYThHbWNLaUtfU3N1SDR4R0Q3SWtuSXVXZlMzWTVsZnJLZEVjcEZnMnJWZEZYZzF6NzdqMC1mTXFxT2ktSm1TN2hXUDVuYUpqQXhBbDBPMVBSb3U1aURxTkhwMU95RUh6VGt4a1hjdVQ1WllhajFBZFhONjkyaGJBOXljdGNEWnln?oc=5",
-              "source": "Chosunbiz",
-              "publishedAt": "2026-12-13T18:19:00.000Z",
+              "title": "'다카이치 숙원' 日 식료품 소비세율 8→1%로 2년간 감면‥본회의 통과",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04U1UyaHlRTDlNN2dLS1JVM3V3RnlVQUNTWGpORTdCcjBMb3lLYUhtM1o0cGUtd0IxbW55b000c3FaRVJVOHlNTEFBVnctbHRlWmZidTRlSFYzRS00UkJ3dkNydkpyeGd5Q0tNYnpqN0RXVlZKX0HSAXZBVV95cUxQbXNYVVdXTDdPSGlYaFlDdEpnTG5YN2xybVZnUzZxbXRBU0o2MHhBTkdnVUpDWVRMYTFXS3N2VmxNY3VIWVVkbUczQzFzTlhwMTFBbGo4RVpRSmhwc1cwMm9CdEhfR2NwU1lJdEh5cGNpdnNmc3J3?oc=5",
+              "source": "MBC 뉴스",
+              "publishedAt": "2026-12-14T08:24:33.000Z",
               "kind": "news"
             },
             {
-              "title": "美무역대표 \"바이든 정부, 중국서 韓기업의 칩생산 확충 방치\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44S0RwdHAxRlNsalBvRm56WjZreGt1Y25GUXdkM3BDRXI1S09oMEctYVp4dVRnYWhFSjZzM1ZtQTZ0eVAteDd2aC1oUWxoQzlLZGxLU291SThFZFHSAWBBVV95cUxPVUpQY29yZG1XaW5iQ05hQUFqczB4a1ZpMWFTZTlUQWFOQi1CRmpqeFRITm9XcEhpWXJVUDlKV0otTEZBZEVRbEhnUDlTazBiRjMwXzVNdVpMbkdPVFdfSG0?oc=5",
+              "title": "'다카이치 숙원' 日식료품 소비세율 8%→1%…2년 한시 인하",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tUlJ1WHhHZFhJd09tLU9BdDRtd3JNc2dWaXRoUHN5dzQ2aEhOUnM3WWhxWTd4LWhyczdEdWY4MUNMR1NxaEdZSW5NZGJucThTcU5GalpTLUhEeDlKNDh2StIBYEFVX3lxTE1tUlJ1WHhHZFhJd09tLU9BdDRtd3JNc2dWaXRoUHN5dzQ2aEhOUnM3WWhxWTd4LWhyczdEdWY4MUNMR1NxaEdZSW5NZGJucThTcU5GalpTLUhEeDlKNDh2Sg?oc=5",
               "source": "연합뉴스",
-              "publishedAt": "2026-12-13T15:56:21.000Z",
+              "publishedAt": "2026-12-14T06:49:32.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "핵무기 반입 명시하는 일본",
+          "title": "모건스탠리 \"내년 AI 패권 경쟁에 미·중 무역전쟁 재점화할 수도\" |",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "유사시 ‘핵무기 반입’ 허용하는 일본",
-              "source": "경향신문"
+              "title": "모건스탠리 \"내년 AI 패권 경쟁에 미·중 무역전쟁 재점화할 수도\"",
+              "source": "KB Think"
             }
           ],
-          "span": "12.10~12.13",
-          "days": 2,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "핵무기 반입 명시하는 일본",
-              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5lQ2xZRWRJVzduNmk1U25PaFpGalNYZElKMS1hYnJwanhaV0tybzVyeHFmWno1LVVZUndJckF2THJaTnZTZXhFNFV6VVFoSXh2ZHc?oc=5",
-              "source": "경인일보",
-              "publishedAt": "2026-12-13T11:29:02.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "유사시 ‘핵무기 반입’ 허용하는 일본",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBhYkFTcmxYVDdRZlhWbm5KMkZiZXBNLWFDZVVsemZtY0tUcjU1ZzQ5bXFzMFAydzNxUVF1Rm9ER1J3UUN0Q19jbjhWTE1KQmg0aHFScU80bVUxZw?oc=5",
-              "source": "경향신문",
-              "publishedAt": "2026-12-10T11:51:00.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "중국, 미국 자동차업체들에 경고…“미중 경제관계 훼손 말라”",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "中, G20 앞두고 美자동차업체 면담…\"미중 경제관계 훼손 말라\"",
-              "source": "연합뉴스"
-            }
-          ],
-          "span": "12.13",
+          "span": "12.14",
           "days": 1,
           "hasPress": false,
           "sourceCount": 2,
           "articleCount": 2,
           "articles": [
             {
-              "title": "중국, 미국 자동차업체들에 경고…“미중 경제관계 훼손 말라”",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1VdUlpejJEUHk0SURtT1RZbE01S2xFMnIzdXpvLXVuVVpMOHdvSl9qS1dpOEFTTzcxVU5fczNMY2VsRzNLVmd0N1FzRlowbXE0S1lEODdWOGF2U2s?oc=5",
-              "source": "KBS 뉴스",
-              "publishedAt": "2026-12-13T01:17:00.000Z",
+              "title": "모건스탠리 \"내년 AI 패권 경쟁에 미·중 무역전쟁 재점화할 수도\" |",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9nVS01Y2VrVWpFUVI5Z3ZZcHlpOEJEcjNQWUZ2WEtybzBGd1hxa29ZdmtpMlE0NFFsTWxjN1V6TTdpdFJHY1F2aVB0b2VHNF91YW94TVAtaEZ5b0Q3OXpEY0ZuakNLejZPZU5HNThDaHppTVhH?oc=5",
+              "source": "연합인포맥스",
+              "publishedAt": "2026-12-14T00:40:43.000Z",
               "kind": "news"
             },
             {
-              "title": "中, G20 앞두고 美자동차업체 면담…\"미중 경제관계 훼손 말라\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wNWdyQ2syb21kd0RSUFVDb2txVGxOWEJmUTRzSkZhVmhsa0Z3Qm9MQmtmSlNBdzZETllMTVprdm8zV1Z3VVJxbEhjalR6azhIZFZCM3ZNWU9UclXSAWBBVV95cUxOZzJwQXducXpEcEJTYU1iWUhtVWZzbDctTkNtbE0zcGVCaWctNU1yWkl5bkRhZGVsRVNuOGExdVRvQ21JNDFlZG9TeUZyWkNCU1czSE5IM0ZVWGFTTGVHOFk?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-13T01:02:37.000Z",
+              "title": "모건스탠리 \"내년 AI 패권 경쟁에 미·중 무역전쟁 재점화할 수도\"",
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBsTi1sMTZxWENNcC1aTnZtY1ktT3dNUGNSZmFkQVhndnNGQ3FjbEdVT2F5SC1hLTNkUVBiRlBUUlJwV0pWcW94dXBnMnU5ckdQXzJxTGNOZzRkUGcxbjlGdlhmQ3Bfd1hPZ3hHM21PQWhaUQ?oc=5",
+              "source": "KB Think",
+              "publishedAt": "2026-12-13T22:34:17.000Z",
               "kind": "news"
             }
           ]
