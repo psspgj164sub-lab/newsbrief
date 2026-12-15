@@ -11,7 +11,7 @@
     "monthsAvailable": 6,
     "monthsTotal": 6
   },
-  "updatedAt": "2026-12-14T21:29:24.004Z",
+  "updatedAt": "2026-12-15T21:35:51.905Z",
   "trends": {
     "months": [
       "2026-07",
@@ -31,7 +31,7 @@
           2.4,
           7.7,
           5.3,
-          2.6
+          4.9
         ]
       },
       {
@@ -42,7 +42,7 @@
           0,
           4.2,
           1.8,
-          4.8
+          4.9
         ]
       },
       {
@@ -79,17 +79,6 @@
         ]
       },
       {
-        "word": "의혹",
-        "values": [
-          0,
-          2,
-          3.5,
-          0,
-          1.8,
-          1.9
-        ]
-      },
-      {
         "word": "아파트",
         "values": [
           2.2,
@@ -110,12 +99,31 @@
           3,
           0
         ]
+      },
+      {
+        "word": "최태원",
+        "values": [
+          8.2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
       }
     ],
     "rising": [
       {
+        "word": "겨울철",
+        "change": null
+      },
+      {
         "word": "개최",
         "change": null
+      },
+      {
+        "word": "사망",
+        "change": 88
       },
       {
         "word": "리트",
@@ -126,16 +134,8 @@
         "change": null
       },
       {
-        "word": "숨져",
-        "change": 200
-      },
-      {
-        "word": "서울",
-        "change": 81
-      },
-      {
-        "word": "의혹",
-        "change": 81
+        "word": "복지부",
+        "change": 106
       }
     ],
     "falling": [
@@ -158,11 +158,11 @@
     ]
   },
   "stats": {
-    "articles": 1109
+    "articles": 1106
   },
   "ai": false,
   "headline": "최근 6개월 사회: 「법원 \"최태원, 노소영에 재산 분할 9440억 원 지급\"」",
-  "overview": "2026.07부터 2026.12까지 6개월치 사회 기사 1,109건을 월별로 묶어 이었습니다. 기간 후반으로 갈수록 개최, 리트, 만점자, 숨져 언급은 늘고, 최태원, 노소영, 필수의료 언급은 줄었습니다.",
+  "overview": "2026.07부터 2026.12까지 6개월치 사회 기사 1,106건을 월별로 묶어 이었습니다. 기간 후반으로 갈수록 겨울철, 개최, 사망, 리트 언급은 늘고, 최태원, 노소영, 필수의료 언급은 줄었습니다.",
   "keyPoints": [],
   "issues": [
     {
@@ -223,23 +223,57 @@
       "whyItMatters": ""
     },
     {
-      "title": "2026 장애인 인권 디딤돌・걸림돌 판결 선정 보고회 개최",
+      "title": "전남대병원, 공공보건의료계획 평가 2년 연속 최우수",
+      "span": "2026.12",
+      "monthCount": 1,
+      "articleCount": 5,
+      "summary": "",
+      "headlines": [
+        {
+          "title": "전남대병원, 공공보건의료계획 평가 2년 연속 최우수",
+          "source": "2026.12"
+        },
+        {
+          "title": "오경재 원광대병원 공공보건의료실장, 복지부 장관상",
+          "source": "2026.12"
+        }
+      ],
+      "articles": [
+        {
+          "title": "전남대병원, 공공보건의료계획 평가 2년 연속 최우수",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwY1pySkxPZHZDeGxBMWFFVlBoVlhIZmg1emtkQldvQVNmVFA2V0JyZG5XODVmazc1cFJrbVNvSUJaQWZTdWhSa2E0NW40VEcxVVpkRWpiQV9adkI3dW1QNUtiVXI?oc=5",
+          "source": "메디포뉴스",
+          "publishedAt": "2026-12-15T08:45:04.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "오경재 원광대병원 공공보건의료실장, 복지부 장관상",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5uTEFGSF9aM2tONzdncEpIOHZlcm1EYWlPOXhTNnYzNDB4SnR2TFFYVERPSW54TENuZHFQWTRSbnN3RnNiUHNkMW1WYnRJNmpPS3pOejM1TzljbUZsN05EX2ZlWE8?oc=5",
+          "source": "메디포뉴스",
+          "publishedAt": "2026-12-15T14:40:04.000Z",
+          "kind": "news"
+        }
+      ],
+      "whyItMatters": ""
+    },
+    {
+      "title": "국회 정문서 차량 화재…분신추정 50대 운전자 심정지(종합)",
       "span": "2026.12",
       "monthCount": 1,
       "articleCount": 4,
       "summary": "",
       "headlines": [
         {
-          "title": "2026 장애인 인권 디딤돌・걸림돌 판결 선정 보고회 개최",
+          "title": "국회 정문서 차량 화재…분신추정 50대 운전자 심정지(종합)",
           "source": "2026.12"
         }
       ],
       "articles": [
         {
-          "title": "2026 장애인 인권 디딤돌・걸림돌 판결 선정 보고회 개최",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9LaTFiaDd4d0s0ZXRkWXdMaERJV3JObExmVVFzSmRJYnlHWGdyaWNTaDd6blpmWUt3ejlVVktYbFpjUmY5VDl6TmpwUGVyY1hKUEZCTTlkVTQ1SWg3ZUs0TjdiMXBHQ0NTeTNaMFNB?oc=5",
-          "source": "웰페어이슈",
-          "publishedAt": "2026-12-14T03:08:29.000Z",
+          "title": "국회 정문 앞 차량 화재…분신 추정",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBxWHA5T183TWRFaUxVaGpVNVlZVXNiSlJmRkpYQ2JIX0Y3a2c3WlFRU2c4dU5aSEN4ZHVYcmFOZU1pZHBXMHluRWFzbVkzdEZL?oc=5",
+          "source": "문화일보",
+          "publishedAt": "2026-12-10T04:53:04.000Z",
           "kind": "news"
         }
       ],
@@ -313,29 +347,6 @@
         }
       ],
       "whyItMatters": ""
-    },
-    {
-      "title": "경찰, '3명 사상' 약수역 돌진사고 운전자 구속영장 신청",
-      "span": "2026.12",
-      "monthCount": 1,
-      "articleCount": 3,
-      "summary": "",
-      "headlines": [
-        {
-          "title": "경찰, '3명 사상' 약수역 돌진사고 운전자 구속영장 신청",
-          "source": "2026.12"
-        }
-      ],
-      "articles": [
-        {
-          "title": "‘3명 사상’ 서울 약수역 돌진사고 운전자 구속영장 신청",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5OY3ZCQnFSbGpmbE5BMUMyY3dXNFFjTEZNNG8wVjBETkI3dnVCX0l4SzNPaXprLUw5aTNlSUxfMi1wYlJZeklUc3luS0xrcTlEa3luZTNHVVBFQ2gyMUNzSnVzYXJhZw?oc=5",
-          "source": "KBS 뉴스",
-          "publishedAt": "2026-12-12T09:47:00.000Z",
-          "kind": "news"
-        }
-      ],
-      "whyItMatters": ""
     }
   ],
   "timeline": [
@@ -361,7 +372,7 @@
     },
     {
       "date": "2026.12",
-      "event": "2026 장애인 인권 디딤돌・걸림돌 판결 선정 보고회 개최"
+      "event": "국회 정문서 차량 화재…분신추정 50대 운전자 심정지(종합)"
     }
   ],
   "outlook": ""

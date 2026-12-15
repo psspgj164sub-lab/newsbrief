@@ -11,7 +11,7 @@
     "monthsAvailable": 6,
     "monthsTotal": 6
   },
-  "updatedAt": "2026-12-14T21:29:24.007Z",
+  "updatedAt": "2026-12-15T21:35:51.908Z",
   "trends": {
     "months": [
       "2026-07",
@@ -42,7 +42,7 @@
           10.9,
           8.6,
           4,
-          4.1
+          9.5
         ]
       },
       {
@@ -53,7 +53,7 @@
           0,
           11.2,
           6,
-          7.5
+          6.5
         ]
       },
       {
@@ -75,7 +75,7 @@
           4.5,
           8.6,
           3.5,
-          11
+          8.8
         ]
       },
       {
@@ -86,7 +86,7 @@
           9.9,
           3.6,
           8,
-          5.1
+          4.4
         ]
       },
       {
@@ -97,33 +97,29 @@
           0,
           3.6,
           6,
-          4.1
+          4.4
         ]
       },
       {
-        "word": "역대",
+        "word": "상승",
         "values": [
           0,
-          6,
-          10.9,
-          0,
-          7,
-          4.8
+          4.5,
+          6.4,
+          7.1,
+          4.5,
+          6.5
         ]
       }
     ],
     "rising": [
       {
         "word": "반등",
-        "change": 263
+        "change": 234
       },
       {
         "word": "최대",
-        "change": 135
-      },
-      {
-        "word": "AI",
-        "change": 105
+        "change": 123
       },
       {
         "word": "증안펀드",
@@ -131,38 +127,42 @@
       },
       {
         "word": "상승",
-        "change": 130
+        "change": 144
       },
       {
-        "word": "역대",
-        "change": 97
+        "word": "마이크론",
+        "change": null
+      },
+      {
+        "word": "목표",
+        "change": null
       }
     ],
     "falling": [
+      {
+        "word": "연속",
+        "change": -100
+      },
       {
         "word": "기준금리",
         "change": -80
       },
       {
-        "word": "연속",
-        "change": -86
+        "word": "인상",
+        "change": -39
       },
       {
         "word": "한은",
-        "change": -68
-      },
-      {
-        "word": "인상",
-        "change": -41
+        "change": -38
       }
     ]
   },
   "stats": {
-    "articles": 1296
+    "articles": 1298
   },
   "ai": false,
   "headline": "최근 6개월 경제: 「코스피, 4%대 급등…매수 사이드카 발동」",
-  "overview": "2026.07부터 2026.12까지 6개월치 경제 기사 1,296건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「코스피, 4%대 급등…매수 사이드카 발동」(4개월), 「한은, 기준금리 연 3%로 인상...2회 연속 인상」(2개월), 「8월 수출 983억달러로 역대 3위…반도체 사상 최대」(2개월)입니다. 기간 후반으로 갈수록 반등, 최대, AI, 증안펀드 언급은 늘고, 기준금리, 연속, 한은 언급은 줄었습니다.",
+  "overview": "2026.07부터 2026.12까지 6개월치 경제 기사 1,298건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「코스피, 4%대 급등…매수 사이드카 발동」(4개월), 「한은, 기준금리 연 3%로 인상...2회 연속 인상」(2개월), 「8월 수출 983억달러로 역대 3위…반도체 사상 최대」(2개월)입니다. 기간 후반으로 갈수록 반등, 최대, 증안펀드, 상승 언급은 늘고, 연속, 기준금리, 인상 언급은 줄었습니다.",
   "keyPoints": [],
   "issues": [
     {
@@ -315,7 +315,7 @@
       "title": "11월 ICT 수출 778.9억 달러, 역대 최고 실적 경신",
       "span": "2026.11~2026.12",
       "monthCount": 2,
-      "articleCount": 9,
+      "articleCount": 14,
       "summary": "",
       "headlines": [
         {
@@ -329,10 +329,10 @@
       ],
       "articles": [
         {
-          "title": "2026년 11월 ICT 수출 778억 달러…역대 최대 실적 경신",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XY0VUX2FSY3R2SmExVFd3bTJ1SkN2NDRwOVpvb2hfM2RMTlhzOV9oOHJ4M0JLSTFqQmdPZlVscTVaTnNuTm1zUUR0bFhzUi1qN3RUakJlZmtQMXJpUUVmbWJaYlBrM3FIVVE?oc=5",
-          "source": "경북구미신문",
-          "publishedAt": "2026-12-14T09:39:25.000Z",
+          "title": "11월 수출 1,217억 달러…역대 최대 실적 경신",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9HdE5sYngxenBYRmIwWnZ4LXNydzV6ZHVDT0Z3TlFCZ05RSFJGNXQzZHVJd1ZPbDRlTHl5WklaenBZNG44OG1lcW1GVld0dUJTS055bFpHZzNzNXdySHJFNkpzaWdZUjJpcHg00gFrQVVfeXFMT0d0TmxieDF6cFhGYjBadngtc3J3NXpkdUNPRndOUUJnTlFIUkY1dDNkdUl3Vk9sNGVMeXlaSVp6cFk0bjg4bWVxbUZWV3R1QlNLTnlsWkdnM3M1d3JIckU2SnNpZ1lSMmlweDQ?oc=5",
+          "source": "한국관세신문",
+          "publishedAt": "2026-12-15T12:27:24.000Z",
           "kind": "news"
         },
         {
@@ -340,40 +340,6 @@
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wNEtOc3F1eWk0em1HZU5IS04zYlVEbHpjVFBPNENQRUxaMS1paTB6cXRhOXNNdW5ZVHhPa0t5d1V2bVdiLWF6WGlxY3NHS3YwTTFpV3hpM2lZZw?oc=5",
           "source": "농민신문",
           "publishedAt": "2026-11-21T08:00:00.000Z",
-          "kind": "news"
-        }
-      ],
-      "whyItMatters": ""
-    },
-    {
-      "title": "코스피, 급락 딛고 1%대 반등…5,100선 회복",
-      "span": "2026.10~2026.12",
-      "monthCount": 2,
-      "articleCount": 7,
-      "summary": "",
-      "headlines": [
-        {
-          "title": "코스피, 급락 딛고 1%대 반등…5,100선 회복",
-          "source": "2026.12"
-        },
-        {
-          "title": "앤트로픽발 훈풍에 코스피 반등…5,600선 회복",
-          "source": "2026.10"
-        }
-      ],
-      "articles": [
-        {
-          "title": "지난주 급락 딛고 반등한 코스피…5,100선 회복",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBHRWEwUmRFLXZyUUwtenAySFFJcDAya3ZLTzFVaXRLaGRWOFRaRVg1bFBRYWRqZWt2QmlHNjlMc0MtRDB2cy1acm5rcFdYV0FJYk1nZnJiMjF2czNjM0xXazNCcm9WTFE?oc=5",
-          "source": "연합뉴스TV",
-          "publishedAt": "2026-12-14T13:50:00.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "앤트로픽발 훈풍에 코스피 반등…5,600선 회복",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xbHhtZzB2bHJCelZ2LUI0TEh6OUw0RnJkaUZSLXBTeHZld3BqT2ItVUYwUmg2S2wtWmFsRVZLbWo1UVNVMzJSVWhlaG5EUGdHbDJia0k4T29wSXgyc1V1M3JPUU9faVk?oc=5",
-          "source": "연합뉴스TV",
-          "publishedAt": "2026-10-27T07:00:00.000Z",
           "kind": "news"
         }
       ],
@@ -446,6 +412,29 @@
         }
       ],
       "whyItMatters": ""
+    },
+    {
+      "title": "원/달러 환율 1,310원대 근접…명목실효환율 2년만에 최고",
+      "span": "2026.10",
+      "monthCount": 1,
+      "articleCount": 6,
+      "summary": "",
+      "headlines": [
+        {
+          "title": "원/달러 환율 1,310원대 근접…명목실효환율 2년만에 최고",
+          "source": "2026.10"
+        }
+      ],
+      "articles": [
+        {
+          "title": "’1,310원대 근접’ 원·달러 환율…명목실효환율 2년 만에 최고",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE93M1h6SUhDYnRsN0dpNFRkQU5hOEI1Zzc2MXVwbnlWQkdpS0dPTTJiQTlBU3pJQXRXWGlqQjFVMk1tM2RJR0NWc2U1S1VtZVJhalBKMUlZSEJoR2pkOUg4eDdkS2JMdHM?oc=5",
+          "source": "연합뉴스TV",
+          "publishedAt": "2026-10-26T07:00:00.000Z",
+          "kind": "news"
+        }
+      ],
+      "whyItMatters": ""
     }
   ],
   "timeline": [
@@ -471,7 +460,7 @@
     },
     {
       "date": "2026.12",
-      "event": "코스피, 1.3% 반등하며 5,130선 마감…코스닥은 3.7%↑"
+      "event": "11월 ICT 수출 778.9억 달러, 역대 최고 실적 경신"
     }
   ],
   "outlook": ""

@@ -2,14 +2,14 @@
   "region": "russiaUkraine",
   "label": "러시아·우크라이나",
   "range": {
-    "from": "2026-12-09",
-    "to": "2026-12-15"
+    "from": "2026-12-10",
+    "to": "2026-12-16"
   },
-  "updatedAt": "2026-12-14T21:29:26.953Z",
+  "updatedAt": "2026-12-15T21:35:54.691Z",
   "ai": false,
-  "overview": "최근 1주 러시아·우크라이나 관련 국내 언론 기사 282건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 정치 분야의 「트럼프 \"푸틴 공세 중단할 것…젤렌스키 통화 분위기 좋았다\"(종합)」(기사 5건)입니다.",
+  "overview": "최근 1주 러시아·우크라이나 관련 국내 언론 기사 296건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 전쟁·안보 분야의 「트럼프 \"이란·우크라 전쟁 끝내고 싶다…中과 원유정제 합의 원해\"」(기사 10건)입니다.",
   "stats": {
-    "articles": 282
+    "articles": 296
   },
   "themes": {
     "economy": {
@@ -18,35 +18,35 @@
       "keywords": [
         {
           "word": "푸틴",
-          "count": 26
-        },
-        {
-          "word": "베트남",
-          "count": 22
-        },
-        {
-          "word": "협력",
-          "count": 19
-        },
-        {
-          "word": "연방",
-          "count": 12
+          "count": 35
         },
         {
           "word": "우크라",
-          "count": 11
+          "count": 20
+        },
+        {
+          "word": "트럼프",
+          "count": 17
         },
         {
           "word": "전쟁",
-          "count": 7
-        },
-        {
-          "word": "있다",
-          "count": 7
+          "count": 13
         },
         {
           "word": "대통령",
-          "count": 7
+          "count": 13
+        },
+        {
+          "word": "정상들",
+          "count": 10
+        },
+        {
+          "word": "협력",
+          "count": 10
+        },
+        {
+          "word": "베트남",
+          "count": 9
         }
       ],
       "items": [
@@ -55,6 +55,10 @@
           "summary": "",
           "whyItMatters": "",
           "headlines": [
+            {
+              "title": "푸틴, G20 화상연설서 서방 제재 비판… “경제전쟁에는 승자 없어”",
+              "source": "Chosunbiz"
+            },
             {
               "title": "화상으로 G20 나선 푸틴 “대러 경제전쟁 승자 없다”",
               "source": "재경일보"
@@ -67,9 +71,16 @@
           "span": "12.15",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
+          "sourceCount": 4,
+          "articleCount": 4,
           "articles": [
+            {
+              "title": "푸틴, G20 화상연설서 서방 제재 비판… “경제전쟁에는 승자 없어”",
+              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxORnVQSlc2MkRvQ1dRTkdKc1kwN0hrR0pfUHZ4N3lNak1TZGg0aDRCNDZyejliOUdCeEVCWTcteERmZ2RBNWMwQXdBdE53M3hoXzJUdjNBRi1SVVNPVGdiSV9EMkdBOGRBbmNrQ2ZEeFRxSzd5YUpSTkotSHFNY0o5d0tETy1oLUxia3BIZGI3MW5rNHhqUmV6U0NCVkxad9IBsgFBVV95cUxNLTNrVlM5STFBX2VlRXVQakpnYTdkbTlEbmJRcFk3X0VIbHZycnJGTF95b3h2WThrSEpZcGpCTnpudWZvOUFnVWs5QVJnSTFpblNqNGpBZVdvaUdfenVvWWZqay14NWNFRWZQNUZCNF94MGVHWUJ1Znk0ZlZiRE85b1N0WE5UZ2VtLXlCSTN1U2VhczFwVHU4RGtKLVc5NXIzb3lJVWQ4alRhREU3REoyd2VR?oc=5",
+              "source": "Chosunbiz",
+              "publishedAt": "2026-12-14T21:54:00.000Z",
+              "kind": "news"
+            },
             {
               "title": "푸틴, G20 화상연설서 '대러 제재' 비난…경제전쟁 승자 없어",
               "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ybjRGbFhTakVZOVVKYlhRU1Z2eFdqU2tLZzRrNTNUZ21Qc0g2NENwSE15QUVGcGJ6cUU0QVpKaDB3cUdwaVlMbTJmNUNDaEpsU01n0gFYQVVfeXFMTnQyV2g3Mlc1OExGc0JjbzZYSDYxU0l4Z01QeXNaaXU3MnFpdmx3TG5pLVhUYU9XeF9xZUF5R3VRcWxQaEF5LXd4WkxZeUxhVkxkdXNTVTRJbQ?oc=5",
@@ -94,141 +105,160 @@
           ]
         },
         {
-          "title": "푸틴 '러 핵무기 보유량, 나토 비축량보다 훨씬 많아' 강조(종합2보)",
+          "title": "‘세계의 분열’ 고스란히 생중계…G20 정상들, 관세·우크라 전쟁 놓고 설전",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "푸틴 \"러 핵무기 보유량, 나토 비축량보다 훨씬 많아\" 강조(종합2보)",
-              "source": "뉴시스"
+              "title": "G20 첫날부터 정상들 충돌…우크라 전쟁·관세 놓고 설전",
+              "source": "서울신문"
             }
           ],
-          "span": "12.10~12.11",
-          "days": 2,
+          "span": "12.15",
+          "days": 1,
           "hasPress": false,
           "sourceCount": 2,
           "articleCount": 2,
           "articles": [
             {
-              "title": "푸틴 '러 핵무기 보유량, 나토 비축량보다 훨씬 많아' 강조(종합2보)",
-              "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWTVyY051ZGxLVjJVd191a2RoaEVGaTk2dkI4eDhYTjRzRXVmdXdyeWpuaThQc1RlSWtRVERrVUYxRl9ET0ZCS3BwZC1rdlBYU2xyVUxpMWlPbzRIemVKVnYwZi10MGV5RHhkVTFVRUl1Sk5EaVJ6YklWV0xxSkVJb3U0QlRfSXlyaUs3dTF0RXI1ZDlTUlNQRnl5OGdFbm9iN2JHcF9yZzZGLWNzWHc5RnNJTmlFdjlzSXJZdnNzQ1c?oc=5",
-              "source": "뉴스통",
-              "publishedAt": "2026-12-11T01:22:29.000Z",
+              "title": "‘세계의 분열’ 고스란히 생중계…G20 정상들, 관세·우크라 전쟁 놓고 설전",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54bHJqc00wYVd3azVIWlZtaV94ZFlJVktfY25oOGFUUkNjdXVLdVdlWHBhamtUbEdIczBzaC1oUXExYndrMG56ZjBxVUFQZ0tBUnNqc2ZGV1EtLTg3czAyeGVDNDNpLVAzOTBYbmhWdw?oc=5",
+              "source": "한겨레",
+              "publishedAt": "2026-12-15T10:51:00.000Z",
               "kind": "news"
             },
             {
-              "title": "푸틴 \"러 핵무기 보유량, 나토 비축량보다 훨씬 많아\" 강조(종합2보)",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tNnhuRkRzV3BGMVBpLV9YWEJjYU8xWTRkcWdvZnZ3U1JmUVBNaHl3dWRSUDZOTWFZa3U4cXpHN3R6a3YzTFBKaTJyOWRJbnhpdXUwOUw5cnlTdGhSYVRkdNIBeEFVX3lxTE5xY1hIXy16OV9DeVJXczVDcHZYb2JqR1RDY0FUSmNTeXBvbzJPLTBSY005c3NIVVNUVzg5RWVkT2ZZc2JfeVdvQlM3LUhKQnM0QloyYnowTkRsTDUwLW5lSXRSazNCMi16bEpQQ2RLQ3Q1NU1LVmx3bQ?oc=5",
-              "source": "뉴시스",
-              "publishedAt": "2026-12-10T11:34:44.000Z",
+              "title": "G20 첫날부터 정상들 충돌…우크라 전쟁·관세 놓고 설전",
+              "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ERzFxZUFydGNWZnNEM0FhY0EyOXFEMW5SanNGSE85dkwtcjFEa2VZN0t5OHZOalpWclJFdGl4RWRaT2o3Qy12eUZaYk9jRUNzLVJ0NHlPNDlzMHVOQ295elpUbkY0SXBNUUJCWWpNRDJDYjA3VjNv?oc=5",
+              "source": "서울신문",
+              "publishedAt": "2026-12-14T20:40:10.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "러시아는 자국의 경제력과 외교 정책 우선순위를 강조하고 있다.",
+          "title": "푸틴의 \"우크라 공격, 침공 아니다\" 주장에, G20 참석 유럽 정상들 발끈",
           "summary": "",
           "whyItMatters": "",
-          "headlines": [],
-          "span": "12.11",
+          "headlines": [
+            {
+              "title": "G20서 우크라이나 침공 아니다 주장한 푸틴",
+              "source": "아주경제"
+            }
+          ],
+          "span": "12.15",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 1,
+          "sourceCount": 2,
           "articleCount": 2,
           "articles": [
             {
-              "title": "러시아는 자국의 경제력과 외교 정책 우선순위를 강조하고 있다.",
-              "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbUFjeWRXOWFUejY2eUE3VXRld3I0ajhqQlIxWUtwMGhjNE9qSDZRTXlUQTJwUXN2bGZuUXdjcXZYWFgxRDdGRDY1NDNNYkJ3OFJPd3M5Smp2XzEtdHE0aS1YRUhSNUdHaEstbFc0SHJ1UHNRb2VOQU5aV0hXS1A5UVdKNA?oc=5",
-              "source": "Vietnam.vn",
-              "publishedAt": "2026-12-11T07:48:54.000Z",
+              "title": "푸틴의 \"우크라 공격, 침공 아니다\" 주장에, G20 참석 유럽 정상들 발끈",
+              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVHMwR25GaTVkMUVTYW5UNC1jdXV2Y1Rac2tuWnZJOWNENlVGRHFMQ2RWUG9MemthQUJuMVZqc3dVdWV0ZEF1NWItemZoYWN5LXdtdHVyUDJxNXhJM21vMnV0TXJaLUUyVzlTeTg2dWl2OFpDcGhQNS0tT0R6M0ZjRjdjby1HdjVYd3dxU3E5ZDBOVUtDcmJZTkhPYlhDQQ?oc=5",
+              "source": "조선일보",
+              "publishedAt": "2026-12-15T06:14:50.000Z",
               "kind": "news"
             },
             {
-              "title": "푸틴 대통령은 러시아의 경제 전망과 외교 정책 우선순위를 강조했습니다.",
-              "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNWJkcEpHWnY0bGNZNjA4Sm9BTVJORkdBNkVZNW80VHdnS29hZ0ZscnNzZ3RuOGcxbWdaUVEzbERFcm5NZm9EM3p3aHZhR3lxdW91aTBnazlSc0RHUHRxdnV6NG9pWE13TDc1RzFudE9HaTQ3Um5QY2djYVIxMHhlc2YyVjJSUDVkMTdtaFUwTzBhVEpsTDBQZzNuRWRWYjRPcFF6Qg?oc=5",
-              "source": "Vietnam.vn",
-              "publishedAt": "2026-12-10T20:02:51.000Z",
+              "title": "G20서 우크라이나 침공 아니다 주장한 푸틴",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZeUhHYlRRajd4dGlrZVp6RUZBblVGZjdwSUIwUFBuMUQwY0czR0pQUDhvRHlrVW9BUjNoM3E2b01KeGRSeDFYZW54VnhWSE94SmNtNTRTekFaQdIBWEFVX3lxTE1vcjBvaG1pVlZ5cUJRaTJxLWh6X0hRcHV4VW5iVnNmV0dqNFlrM0VRNHNDSVJoNkd5RnJ5MjRoU3hjekdOX2xpUnAxWWItaDlxb0xGYkpmRHA?oc=5",
+              "source": "아주경제",
+              "publishedAt": "2026-12-14T20:00:00.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "베트남-러시아 주요 협력 사업을 가속화합니다.",
+          "title": "유럽연합(EU)이 러시아에 대한 22번째 제재안을 승인했다.",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
-          "span": "12.11",
-          "days": 1,
+          "span": "12.12~12.15",
+          "days": 2,
           "hasPress": false,
           "sourceCount": 1,
-          "articleCount": 2,
+          "articleCount": 3,
           "articles": [
             {
-              "title": "베트남-러시아 주요 협력 사업을 가속화합니다.",
-              "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNmE4eXhTSnBxZXpzcDRneGZKWFhvOGJINGNJMUlKSkNjVVhuNGlEZkdLUlhtaXMyRlROc2M0WXpWWXh1MEZQbHJxRnljQTlFSW14dkJrT1kzeEkxa2lvSWVaOXRYSVRSNm8xZHhncWF0WnpUa0hvUWowMzh6Qk0zamFtQQ?oc=5",
+              "title": "EU, 러시아에 대한 22차 제재안 합의 도출",
+              "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZi1DVlJmUUFtclVBMjJPOWlpQzJVMWFKcTNRTGlpaVk5UUsyb2lNMWt3Xzhnb0ZpYmN2WVZKU1p2Sms0NndVeGhNQ2o1VTBWVlpocVdsMjNPbzRqMkg1OWhibmxCeHAtUTlBbGlndDFXekZ3UGdtb0NpdlVnVGh0OFFVMmt2QUdy?oc=5",
               "source": "Vietnam.vn",
-              "publishedAt": "2026-12-11T07:46:34.000Z",
+              "publishedAt": "2026-12-15T13:05:14.000Z",
               "kind": "news"
             },
             {
-              "title": "베트남-러시아 협력: 새로운 경제 사이클 가속화",
-              "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ITHB5QmlEbnBPVlRLUzNxemZ3QzAtdHBDR0FabkdaUHhkcW52d0Q5MnVqVDBRcV9aQUNRN2RJY3B5Zk5vby1KYm45V0VIWUgzcWFjNjg3bkdvV0NKdUV5bTRlbWVCbmQxYnhKSEJlcjNEcXJsQjR0bWZNXzdqcVk?oc=5",
+              "title": "유럽연합(EU)이 러시아에 대한 22번째 제재안을 승인했다.",
+              "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ROUdPd2xQQ1RwYWtfM2VnZTN6SmNPUl9TU2JFcVkyUXZzbklQMlY4UUV4OFVZQTZ2clF6RHJxTXJPLWkxOHB4aFpZRmZjX1VGcnBVTnowcEVFY0x5WDJCMWZyZ0VHSHZxTTFqQVh5dUZDSGpXZWFmM09zbTM?oc=5",
               "source": "Vietnam.vn",
-              "publishedAt": "2026-12-11T02:30:07.000Z",
+              "publishedAt": "2026-12-15T07:37:35.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "유럽연합(EU)은 '목표가 달성될 때까지' 압력을 유지하기 위해 러시아에 대한 22번째 제재 패키지에 합의했다.",
+              "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSE9YT1luNUdScmxBNzNQNXJVTmNmVHJYVmpOUEkxUDBoMkRPandvd1A4VkhITGUzWkdzemprMWMxZ0dBcktqUmZGZmJtTU1zR1IyTHRwVzhSUzVhd2tNakh2b09yR1g1cEF1cHBqVzZfZlBJd0NIS3dQcXNxZ29OTjZTOC00U3RwZGNWbVQteFZNZHRndVNSZ0dvWU5KZEd3S2RNeXNvT2ZBVTRTTXhMUmU5Z2J6TXVzcHhITERySEN5UQ?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-12T07:30:08.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "러시아 연방 국가두마 의장인 뱌체슬라프 볼로딘이 환영식을 주재하고 쩐 탄 만 국회 의장과 회담을 가졌다.",
+          "title": "푸틴 대통령이 G20 정상회의에서 \"마이애미 신호\"를 보냈다.",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
-          "span": "12.11",
-          "days": 1,
+          "span": "12.14~12.15",
+          "days": 2,
           "hasPress": false,
           "sourceCount": 1,
-          "articleCount": 2,
+          "articleCount": 3,
           "articles": [
             {
-              "title": "러시아 연방 국가두마 의장인 뱌체슬라프 볼로딘이 환영식을 주재하고 쩐 탄 만 국회 의장과 회담을 가졌다.",
-              "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRGx1OV9PcHpjMnFVSW1KVHBsVE9GbnVETFhITGVnZ3B5N3U4V3o2eU95d0R5MTRjMzB6aUd5cXk0Wk5JajRJRkNHd3p1TjQ1Uk9YanZlM3NURERrNFI3VFU3QThWT1R3bjgtOGlwNm1BZFYzaExBX25WYlhPOTU0OHctT1lwSlI1RWdVY056THFVV09WRnZGTV9DWnlxOUVzVVByY1hST2pRcFNXMlRpdDNVaVBBbF9KbUEwenhQODg0N3F6ZGMzMmFhblRrc25WV0RpLUdKQkVkWDQ?oc=5",
+              "title": "푸틴 대통령은 G20에 \"마이애미 신호\"를 보내라고 촉구했습니다.",
+              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTDctaGE3V3JWN2k5dnloRHNSZUlER0lIREFDYmQ0TUFTeG5nTXlyZlVuYUxvNDFrd3N2Z1FPbjFUTE1Wbi1NdFZJM2x3SmhfMWc2ME14cWFmbms3dXBMQ0d0dm5TVjBMeGUtajFNZ1FFZzRzSmo4aHNneUhlN21OcVd3?oc=5",
               "source": "Vietnam.vn",
-              "publishedAt": "2026-12-11T03:19:15.000Z",
+              "publishedAt": "2026-12-15T06:01:57.000Z",
               "kind": "news"
             },
             {
-              "title": "쩐 탄 만 국회 의장은 러시아 국가두마 의장과 회담을 가졌다.",
-              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVThSZU5qajM4blRFRmlxSE5GX1BiUU5wMnY4NEZ2VTdxZVFNY3FWZl9HbWI3di1wWGdkNTRsT3kwajl1d1gzc25pR1NOTjVYMDJPdVQ2LTgxWFl3SFBuLUd2Uzd2TnZBT01yakgyOE9td0o5OElrVHJxaDgwaDFNSi1LajJQdmtMRWY0ZmdKdi10ZFdTQzFwOGZqSlk2Zw?oc=5",
+              "title": "푸틴 대통령이 G20 정상회의에서 \"마이애미 신호\"를 보냈다.",
+              "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYkcwbW5qSVRvWUo3MTlfdHlFVjkyTU1lbFZHTC10a2hXODdNczhSQlJmcGdRS2NpTVNkM2NZeEJxeHlsaEotQTFRYlgtOHdiSTVCMmtVQS00WUxEaFhpOGhycTI4aEdMekljM0ZNMWxIRHBzTC1rdUlFQzJDTkU0SDZlLWQ?oc=5",
               "source": "Vietnam.vn",
-              "publishedAt": "2026-12-11T02:36:04.000Z",
+              "publishedAt": "2026-12-15T01:55:39.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "크렘린궁은 푸틴 대통령이 G20 정상회의에서 온라인으로 연설할 예정임을 확인했다.",
+              "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbVJmdF9zOElyaElObllXR0o0cWRHdTZWM0RUelZyLU9GQXNUZGsyaUhLU01uM0U5SEpNX2tob2NGT3dXaW5wcTFVSnd1Yi0waUpMWDFJN2U3N1J5eTRtVUhCak16SXlaRi12UzNJbWhoN3RPbTdkMnJ6VWhVWDdEamxFNWlnUUU2RF9KZlNaNzZONGd5eEtLNGVVSmsyOHZnWTdTVENock4?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-14T02:40:18.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "사무총장 겸 회장: 러시아는 여러 분야에서 베트남의 핵심 파트너입니다.",
+          "title": "노릴스크니켈, 러시아 증시서 1%대 상승 마감",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
-          "span": "12.11",
-          "days": 1,
+          "span": "12.12~12.15",
+          "days": 2,
           "hasPress": false,
           "sourceCount": 1,
           "articleCount": 2,
           "articles": [
             {
-              "title": "사무총장 겸 회장: 러시아는 여러 분야에서 베트남의 핵심 파트너입니다.",
-              "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQR3FLOGhaV0duY3YtZW9qYmhQTGNJR1BfQ1hBVFlYRnFweVN5WjFuZjVUZmtWN09zMGhBeEpqcUR3VkZSR2JGZGtRYUlNOVE0dm9LMU5zYnV3WW1DVzhOUkVNY2JUdjRXdFNJNk5EZXF3M3lrZUhEdmpFTlJOQmVzcWtZOURNQkxsQWRJd1FlMTE4UUFxZThxRFVxbUV1LWI1dWpVbnpWS3dmQ28?oc=5",
-              "source": "Vietnam.vn",
-              "publishedAt": "2026-12-11T01:39:58.000Z",
+              "title": "노릴스크니켈, 러시아 증시서 1%대 상승 마감",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE81NW9XSlZZaEZfSVpfWHpRTVNSckJXQXRHMEN4OWZTa1NiRVRfV0tJTFF0Y3U5MWFlRnBkd09CWV9iMEIzSkFVdXdoSQ?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-12-15T03:41:05.000Z",
               "kind": "news"
             },
             {
-              "title": "러시아는 여러 분야에서 베트남의 핵심 파트너입니다.",
-              "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTVJBbDBlM2ROTXRSZVdwUnl3Y2FiS25zTWtHWkk1ZTVLMWMxZ2swYmdBVFdiWTBDdUdiUGtSdW03dlFaWFJEdlFpZW91bXVxSHNLTU52VGlaaFNwdVVldXpTWFZmcXNraVZDVFdiVGFpWWl6UTY5aXRmOUQ5d01ydXV2YmNzZ3hB?oc=5",
-              "source": "Vietnam.vn",
-              "publishedAt": "2026-12-10T16:19:20.000Z",
+              "title": "폴류스 러시아 증시서 1.84% 상승 마감",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBOUDFFcEVDNGE5WTQ5ZzgzTlJWQlI4U0o3dFFzM3JBdmxsazlSdzBYNlVwdldLNmNVWEh1SWlOc0s5WlduSVZoUzgySQ?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-12-12T03:45:06.000Z",
               "kind": "news"
             }
           ]
@@ -241,43 +271,115 @@
       "keywords": [
         {
           "word": "트럼프",
+          "count": 31
+        },
+        {
+          "word": "우크라",
           "count": 27
         },
         {
           "word": "푸틴",
-          "count": 25
-        },
-        {
-          "word": "우크라",
-          "count": 21
-        },
-        {
-          "word": "젤렌스키",
-          "count": 16
+          "count": 24
         },
         {
           "word": "성탄절",
-          "count": 14
+          "count": 18
+        },
+        {
+          "word": "젤렌스키",
+          "count": 17
+        },
+        {
+          "word": "이란",
+          "count": 13
+        },
+        {
+          "word": "새해",
+          "count": 13
         },
         {
           "word": "합의",
           "count": 12
-        },
-        {
-          "word": "공격",
-          "count": 8
-        },
-        {
-          "word": "새해",
-          "count": 7
         }
       ],
       "items": [
         {
-          "title": "러 국방부, 성탄절·새해 '6일 휴전' 발표…12월25일 포함",
+          "title": "트럼프 \"이란·우크라 전쟁 끝내고 싶다…中과 원유정제 합의 원해\"",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
+            {
+              "title": "트럼프 \"이란·우크라 전쟁 끝내고 싶다\"…미중 석유 정제 협력도 제안",
+              "source": "머니투데이"
+            },
+            {
+              "title": "트럼프 \"이란·우크라이나 전쟁 끝내고 싶다\"···G20서 종전 의지 강조",
+              "source": "스마트비즈"
+            },
+            {
+              "title": "트럼프 “이란·우크라 전쟁 끝내고 싶다”···중국엔 석유 정제 협력 제안",
+              "source": "경향신문"
+            }
+          ],
+          "span": "12.15~12.16",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 9,
+          "articleCount": 10,
+          "articles": [
+            {
+              "title": "트럼프 \"이란·우크라 전쟁 끝내고 싶다\"…미중 석유 정제 협력도 제안",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jUzdKc0thRGRsRzUtRG8teWhGS093aTgtcmdHUWhlVm5vaEgwVk01dTVuNnpTUGRGRGY0RVlvVVVDOERybDlyUFJ6SElIaEdhTmIyWmRxMC15UXQtTlpqMlpfRGk3cTNM0gFuQVVfeXFMTmhCVDdnMjAwZnJCTko5alZUU29XeDdmazlxT1hWbnpRcEpRVmJ5VVQzX04wSXpxbm5rd1FsbHlXMHkybXE0TWlaSmFKMk1yYWktLVlwQl8zaUFDRFlQM3MzMjZsRWk4NVNhVjZzTEE?oc=5",
+              "source": "머니투데이",
+              "publishedAt": "2026-12-15T18:04:40.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프 \"이란·우크라이나 전쟁 끝내고 싶다\"···G20서 종전 의지 강조",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUSWlTSkRoWXplWHRHYWFDeTJfS3RhTEZSM2g4NFJiWWZTS0htYUJ6X1pHdHc5bkxHUHhIOHJ1YXA4NFpkaFY0aTNhcWpIaldWc0pXZUtmZUZnelFzSVBrMGlhN21OaVJKU0JRQQ?oc=5",
+              "source": "스마트비즈",
+              "publishedAt": "2026-12-15T00:37:08.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프 “이란·우크라 전쟁 끝내고 싶다”···중국엔 석유 정제 협력 제안",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wLUVsaml4SzBhem1yLWRCbGFaa0E1WGdGZHF3akFZQUpQc2R2cHJsZFd1amRkVnRVUEFnVElQUmFGSGpRM0dvZGRfU2xDSXo0aFNJWFFfRG53UdIBX0FVX3lxTE1qVXJDczZzWks1UE01WTgta3VyNkxkNUluN2RtTEN5aHZTbll1TTFzUktGYkEtS255YWxUWGNqX0kwel9rZ3piUEdNWUZGNGlneUk2aEd1R29lRjJiSzFN?oc=5",
+              "source": "경향신문",
+              "publishedAt": "2026-12-14T22:52:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프 “이란·우크라이나 전쟁 끝내고 싶다”…종전 합의 의지 밝혀",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5sSXN0anZlY3k2b05TNWNnaGZFbEx5SDZ6Z2RYemN6VnNxaXlsRWFzM0NqWUt6MHU2eWRzM2dBYVExTWd1djhENmh1aEpaMlVQT3RvU3RVa2tQOUVRUDRvcHVsR1pDZm5O?oc=5",
+              "source": "한국NGO신문",
+              "publishedAt": "2026-12-14T22:50:10.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프 “이란·우크라이나 전쟁 끝내야…미중 에너지·SI 분야 협력 가능성”",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9JS1drbjh1NHRMREg1aHdiNktMU09nZmhKTDdndGdub0J1bVdWcldCc2RGaWRZTzhPckUxS25nU2VTaEUzd1lDMnZ4UTdlYXBrcGUxcXpkakhFeFZtbzktVm1mMXlLbjBjOWJz?oc=5",
+              "source": "SPN 서울평양뉴스",
+              "publishedAt": "2026-12-14T22:22:29.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프 \"이란·우크라 전쟁 끝내고 싶다…中과 원유정제 합의 원해\"",
+              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1oOFdlSl91d3htdzZVWF9IYldZVEZ4eXJHR3dXdTM3NUxZbk9sWFE3aG00dk5lQ2F6RUxGNTVwazJzY05KMGN4Z3NRZzF1eTloTkFuZ3ByMVhCang3UTR0WVVIQU1ValNRSGg3MVYtV2FCR2JmU2VfNg?oc=5",
+              "source": "부산일보",
+              "publishedAt": "2026-12-14T22:18:29.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "러시아 국방부, 성탄절·새해 '6일 휴전' 발표",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "러 국방부, 성탄절·새해 '6일 휴전' 발표",
+              "source": "연합뉴스 한민족센터"
+            },
             {
               "title": "러 국방부, 성탄절·새해 '6일 휴전' 발표‥12월25일 포함",
               "source": "MBC 뉴스"
@@ -285,18 +387,21 @@
             {
               "title": "러시아, 12월 25일 성탄절 포함 총 6일 한시 휴전 발표…\"위반 시 대응\"",
               "source": "파이낸셜뉴스"
-            },
-            {
-              "title": "러시아, 성탄절·새해 3차례 총 6일 한시 휴전 선언…\"위반 시 대응\"",
-              "source": "뉴스1"
             }
           ],
           "span": "12.14~12.15",
           "days": 2,
           "hasPress": false,
-          "sourceCount": 4,
-          "articleCount": 4,
+          "sourceCount": 8,
+          "articleCount": 8,
           "articles": [
+            {
+              "title": "러 국방부, 성탄절·새해 '6일 휴전' 발표",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE82aGdhRnRKQjZoNzBKVFUxcDdGd3JVQ3VnT3JjY3EwbnFIc3pvZTVKbzdQOF9Cb0tJeFVmdmdEYXZJQm5lVG41MkVkOVZEUjZUdWt6eXB0ZndrWlNFM3hub3hGT2lBYjIyTXUyUmhMaHE3ZGU1?oc=5",
+              "source": "연합뉴스 한민족센터",
+              "publishedAt": "2026-12-14T20:36:07.000Z",
+              "kind": "news"
+            },
             {
               "title": "러 국방부, 성탄절·새해 '6일 휴전' 발표‥12월25일 포함",
               "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmWnNRUzlMczBIb2tJWWVxZVhmR2xJQ2I4YndILVBURF9uSDZVYzdISWM5RXYwV0xGaFFab2JCUVFaMldjUDh6d2tyOXZBeXFUOExIVEgwMXpKTGcyQXJtRW1qVENuUkd6ZUFaS243WmNOVVZnMWfSAXZBVV95cUxQa3J5TFBscklmMmFOMFJNckZEelRCWGNXeWxxV1hEQzVXX1ZmTUVuNFRNMFlXZUplZl9TZWlnVENTUXN3bFMyT1ZPaFcwc0YzZXAxa0thVlpGUUdHU1ZFOVRRZTBsZlowcUkyVjdYaVg5b3J1b0JR?oc=5",
@@ -312,97 +417,78 @@
               "kind": "news"
             },
             {
+              "title": "러시아 국방부 “성탄절과 새해 첫날 포함해 6일간 휴전”",
+              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVWo4VmZLaEdHWUVoR2tyZ1JTN2pRNGJBSUtid084U0pqWUVGUVRIUTY4UENvc2xJMzJ2bF8xV3dGbnh6TFJ5NUFLMUZPZHFkdkE3TjhDazBfYzRldTEwUm9zQnZrd3V2aWdHMTdHbFRCZGR2VTdzdzRockhaX1oya2pSQzE4QUJwVGE4cy1jZ0VjTzBxT2Qzd3BCbVJ6QdIBsgFBVV95cUxOZHMwZnRycnZ1b1RJZnlDREs1WkZ0bVlhMy03UGJzQmdWLVktOG5oS0pubVNodVgwZV9XNHJWdnREWGhsOGtjbnJJT0JGTFBkdEpXQVBMQWFUdE1kaV9uYUM4djVRRzNWWTRheTlrbXV0amlUc1FwZDZBOEZSUUhhRHk4OEZRckliWGo0bXE4SDZOdkt5ZGotNEF3bnFxZVYyYXBpejNYbHExZ3hOeWhVZWZR?oc=5",
+              "source": "Chosunbiz",
+              "publishedAt": "2026-12-14T16:09:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "러시아 국방부, 성탄절·새해 '6일 휴전' 발표",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRTzlKQXNKNFpBQ3ZOX2ZnUHNyR3pQSEQ1NG9XOXdpTnlsS2QzdGx0NkowQmhWOG5IUXlGanRSNUlTdzBzQmZGcTBIMmRQUGFBU1MxWEluM2FtemRYNFQ4bEdHeXFkUE9pRUE?oc=5",
+              "source": "SBS 뉴스",
+              "publishedAt": "2026-12-14T15:08:58.000Z",
+              "kind": "news"
+            },
+            {
               "title": "러 국방부, 성탄절·새해 '6일 휴전' 발표…12월25일 포함",
               "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yaXVjN3dGd3AwQmtBQm1qY1BBcXY0UWpQTTNOZ1E1Ukcya1ZxR05yZlR1c0dGTTJ4QTJnSmpTZWlrT2RKQ3FNenpzMS1NZl9lVXQ3MXFYSlQ4MHfSAWBBVV95cUxNcEp0RGN0aHVaTWNmWnY0d3RwYThOekFTdFFKSXB4a0FCZmVkQnAzQjByRDZMX2F1SXVuZFEyRms0QTg2Unh6RHVuY0pYQTd1Sjhfc3oyZEdDZ01uVTluUUc?oc=5",
               "source": "연합뉴스",
               "publishedAt": "2026-12-14T14:53:11.000Z",
               "kind": "news"
-            },
-            {
-              "title": "러시아, 성탄절·새해 3차례 총 6일 한시 휴전 선언…\"위반 시 대응\"",
-              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBfN0ozaHlIMG1DR0JVeGZHWXI0RlZTX0VHWTJtZHdxNk9SWkR4RFpTTm1wNEtzNHhieGFLY1paZkpnR0JfVUM2TGg4bHRtYjJ0eHhn?oc=5",
-              "source": "뉴스1",
-              "publishedAt": "2026-12-14T14:15:52.000Z",
-              "kind": "news"
             }
           ]
         },
         {
-          "title": "트럼프 \"이란·우크라戰 끝내고 싶다…中과 원유정제 합의 희망\"(종합)",
+          "title": "트럼프 “우크라 전쟁 끝내려면 푸틴·젤렌스키 모두 노력해야”",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "트럼프 \"이란·우크라 전쟁 끝내고 싶다\"…미중 석유 정제 협력도 제안",
-              "source": "머니투데이"
+              "title": "트럼프 “종전은 푸틴·젤렌스키 모두 노력해야”...젤렌스키 “美 압박 필요”",
+              "source": "M이코노미뉴스"
+            },
+            {
+              "title": "트럼프 전쟁 끝내려면 푸틴·젤렌스키 모두 노력해야",
+              "source": "SBS Biz"
+            },
+            {
+              "title": "트럼프 \"우크라戰 끝내려면 푸틴·젤렌스키 모두 노력해야\"",
+              "source": "연합뉴스"
             }
           ],
           "span": "12.15",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 3,
-          "articles": [
-            {
-              "title": "트럼프 \"이란·우크라 전쟁 끝내고 싶다\"…미중 석유 정제 협력도 제안",
-              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jUzdKc0thRGRsRzUtRG8teWhGS093aTgtcmdHUWhlVm5vaEgwVk01dTVuNnpTUGRGRGY0RVlvVVVDOERybDlyUFJ6SElIaEdhTmIyWmRxMC15UXQtTlpqMlpfRGk3cTNM0gFuQVVfeXFMTmhCVDdnMjAwZnJCTko5alZUU29XeDdmazlxT1hWbnpRcEpRVmJ5VVQzX04wSXpxbm5rd1FsbHlXMHkybXE0TWlaSmFKMk1yYWktLVlwQl8zaUFDRFlQM3MzMjZsRWk4NVNhVjZzTEE?oc=5",
-              "source": "머니투데이",
-              "publishedAt": "2026-12-14T18:54:51.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "트럼프 \"이란·우크라戰 끝내고 싶다…中과 원유정제 합의 희망\"(종합)",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yOWQ4dTNSTmdtTmhoOUlCRVRuM3lmS0JOVlllU1pYdWRsSG1FUm5iQ2o4MHdQZWlrQzUwdGFuTDBmaHNWSFN4c3FyNGRqaWo0TGxEVExfa3pieW_SAWBBVV95cUxOMUsyNW1ITHFZa1ZBYnMyTmF2cEhSOUVjVUtzanhfRi1ESE9jdmRYTEZCQ3ltZEtGTzZWQmx0cVlENnB2ZmtqckVsY1pqNFI5UVNHcDlSZHhrdWhFRmVDcU0?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-14T18:30:58.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "트럼프 \"이란·우크라戰 끝내고 싶다…中과 원유정제 합의 희망\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5udVMzSDRzUDV5SHo4Q2ExT1VxRDdHMzNDanMzMlowRzNvQTUyQVdiZHl3eDU3V25FMVA4N1lKS2VUQjFGa2ZmTmlRUkVFOV8wZXo3TU5hRnB4OEXSAWBBVV95cUxOTHZ3bXhNRkgyUDYwb0ZDX2xNVG5MUDB2alVYQkI2LUR1V0VfVEtfX3ZwdzRSTHNPT0g0SWRVREVQcHgzZEJrRHFfU1lrZ2JlYkNHcVRQRFlJaTRDV085Tlc?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-14T17:03:58.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "트럼프 \"푸틴, 연말연초 두차례 휴전 동의\"",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "12.12",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 1,
+          "sourceCount": 4,
           "articleCount": 4,
           "articles": [
             {
-              "title": "트럼프 \"푸틴, 연말연초 두차례 휴전 동의\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zOUhRSXJFVXJmZk5iXy03M0RvRVBuMWNVOEwzXzBMeFRUZnZaSzFhZEVPTWU4YW1rbC1BUTBQdWFOLWlCTGJQUHZoMExoRy1EWU5jTXp3ZnhfX3PSAWBBVV95cUxNandseTBvN1h4ZTBPRDRqQ2FQTHQtQVZCdnJGS0djN2t6Ym5uNlR0NHV4N3BTdS1WYUJrYkNzOUxmZmtSLXFrdVlpYVJXWDdIRElPUzFOU2ZSZzB3bTlOZHc?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-11T23:40:58.000Z",
+              "title": "트럼프 “종전은 푸틴·젤렌스키 모두 노력해야”...젤렌스키 “美 압박 필요”",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9lVHVUQ1JQNGIxN2l1UlB1eFFOeExqeGI0NldteG5fOHJMZ2hFWDJpdUw1S19qQWg4R3pxRXZfQ1A2WmllTHg2Zm5jMkNfeEpZeWxsZ0JNTmpaTTFXNmo0S2xaOVM2UUU?oc=5",
+              "source": "M이코노미뉴스",
+              "publishedAt": "2026-12-14T23:30:32.000Z",
               "kind": "news"
             },
             {
-              "title": "트럼프 \"푸틴, 연말연초 두차례 휴전 동의\"…크렘린궁 \"푸틴 제안\"(종합2보)",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TLU90MUNIMXVxRENaYlUxS1Y5WGNBeEREVlVxRVkxb25naVlPUFdOUmtsd3VrWGFvVDFKa01CQ2xYQl9CNVlMR3kzWTFrT3JIM210YVBTWnQ1VUHSAWBBVV95cUxOUlVBZU5OSk8xcnpjTkozX3BuUHpQRnhWUUtsOTMwUkIzMGllaHBhajlpaWd5NTlnY2s1VFdUUEppeUhXUndWR2tTUDh1SG9MSnVod1FZbnpyRjh4R0JVV2w?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-11T18:42:33.000Z",
+              "title": "트럼프 전쟁 끝내려면 푸틴·젤렌스키 모두 노력해야",
+              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB0Yy1XUlgtNWlSenFuX3BsUThfYi1VOUVNYmZ4NEpqSTZyREVKa2VoMl9NNktiV2NoTldodC11ZmJZWXpYeTBwQW5vM21kd1Z6cWlLOE5lMmvSAVhBVV95cUxQdGMtV1JYLTVpUnpxbl9wbFE4X2ItVTlFTWJmeDRKakk2ckRFSmtlaDJfTTZLYldjaE5XaHQtdWZiWVl6WHkwcEFubzNtZHdWenFpSzhOZTJr?oc=5",
+              "source": "SBS Biz",
+              "publishedAt": "2026-12-14T22:52:00.000Z",
               "kind": "news"
             },
             {
-              "title": "트럼프 \"푸틴, 연말 연초 두차례 우크라전 휴전에 동의\"(종합)",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BUFBvblVqMll2c3c3U25ha2lDcjFSemFzSDV5NlU2YVF4QzRycHh5Z2lDLVFWQmxOcl9qSDJoUFZTcGh6OS1wYWRVWWlSekowVlh3dVdsNEdLOE3SAWBBVV95cUxOOW5ja0RRdlFFRFZXLW84TFYwWEZMSkwtQjNvT01UbVhLVFVHc1ROeVlCbVl5MVYzZXIxWUJXaDFhMFVTSEFXSVZjWVNDTkM0UXYwaUNlaEpMTGgtYTdobWI?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-11T17:42:32.000Z",
+              "title": "트럼프 “우크라 전쟁 끝내려면 푸틴·젤렌스키 모두 노력해야”",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ja2NOTWpfdVNHYUU4WjFtRElzVHNTdk1seDBiWW1DbFBPZlQzN1BJNFVCY3BCWHJBaFczYUpST2g1RG15cmFYZEpDMnBRTGIzSWJPWXI5VVJfSFE?oc=5",
+              "source": "KBS 뉴스",
+              "publishedAt": "2026-12-14T22:14:00.000Z",
               "kind": "news"
             },
             {
-              "title": "트럼프 \"푸틴과 연말연초 두 차례 우크라전 휴전 합의\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zc1V6dVg1eHF0cmtlXzJwUXFxWkVtQndUTXBLYjFpSGQxSWdRNFRhRVo0a2JyaXR2Q2NqRFJ5TFNxb3VOYndlVTRuWm8wa2JyU0tEZnpPblhQTm_SAWBBVV95cUxQSHd6UGhWaUpkaENmSWdyN1Rfd0ZlMUpkWWl4elVVUERWMXl2Ym5NN0xPT3ZiT1JCRnZDcmdwVG5jZXpheUF5TEdOak8wQ1g2eDMyMHFkbmc1bXJfc0M2SVY?oc=5",
+              "title": "트럼프 \"우크라戰 끝내려면 푸틴·젤렌스키 모두 노력해야\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WdkYzOGZWWlN3OEdVVmdCTXhSN0dnUTRCZFI4MXdfbXRmQlBGY3BLV1poZ0dzcTVqazFnaDVYZG92TE52UFo3bDhrTVR6azIwU0R1TmdUYnIxS0XSAWBBVV95cUxNbENFdVN0U2RCMHQyb19FeTdpQXMtVGp6QXJsd1BVWUhHblVyYmR1dGRta2M3alctTkRLOVcybzk4N3BSY3owTzl5RVBUTGdWUlNvbWFxSTNsSGVDajFTVXk?oc=5",
               "source": "연합뉴스",
-              "publishedAt": "2026-12-11T17:15:43.000Z",
+              "publishedAt": "2026-12-14T22:06:18.000Z",
               "kind": "news"
             }
           ]
@@ -413,6 +499,10 @@
           "whyItMatters": "",
           "headlines": [
             {
+              "title": "젤렌스키 “패트리엇 이어 나삼스 미사일 공급도 중단”",
+              "source": "이데일리"
+            },
+            {
               "title": "젤렌스키 \"美 패트리엇 이어 나삼스도 공급 지연…수용 어려워\"",
               "source": "연합뉴스"
             }
@@ -420,9 +510,16 @@
           "span": "12.14",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
+          "sourceCount": 3,
+          "articleCount": 3,
           "articles": [
+            {
+              "title": "젤렌스키 “패트리엇 이어 나삼스 미사일 공급도 중단”",
+              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPN1M2dFBWWmxQMVFDVzRmemFHQmdxZVEzS0dpUVpqYTNIaE5ZUi1qXzZxRXZieVY0ZEhER05OWVJucWdpcW4tTkRnblVtUWVaZHlfWEZ3cTc2blNyY0xqZ05ELVJGdDJ3RE10anZpQWYyYXZDTUR4MWZlSjZHMVRHeQ?oc=5",
+              "source": "이데일리",
+              "publishedAt": "2026-12-14T13:18:54.000Z",
+              "kind": "news"
+            },
             {
               "title": "젤렌스키 “패트리엇 이어 나삼스도 공급 지연”···방공 지원 호소",
               "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9oT1NTTTJMX2JfcEFua0lwWG8tTFNXVDZBZDZ3UHBLQnBPNzhVT040ZEQ3YkhvdmUwRkppYmw5b3ZUMlZRWDFzbmFPckl2cFppSi16anNxcER3QzdfN0dV?oc=5",
@@ -432,7 +529,7 @@
             },
             {
               "title": "젤렌스키 \"美 패트리엇 이어 나삼스도 공급 지연…수용 어려워\"",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LdHBFTC1HdVhMODhsT19ycm5iQm9zeW11UG11UmRhWDhWa3ZmUlFCaWdBRzY1anVLYUx6UHNaZDdUTDNWNHdCRVY3V1BIczIyUWpiREcxWWxHQUZTYlJladIBYEFVX3lxTE5LdHBFTC1HdVhMODhsT19ycm5iQm9zeW11UG11UmRhWDhWa3ZmUlFCaWdBRzY1anVLYUx6UHNaZDdUTDNWNHdCRVY3V1BIczIyUWpiREcxWWxHQUZTYlJlaQ?oc=5",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96R0ZaNlJzNmJWVXVRV3lXaE4zQTY5bVRJUGljTzVLVHU5djlaWHRQUWpHcXFRNFlWcFJEUG9TeWtDTVk1dWtjdUpDX01pOVlGT2hybElaTlNKeUnSAWBBVV95cUxOS3RwRUwtR3VYTDg4bE9fcnJuYkJvc3ltdVBtdVJkYVg4Vmt2ZlJRQmlnQUc2NWp1S2FMelBzWmQ3VEwzVjR3QkVWN1dQSHMyMlFqYkRHMVlsR0FGU2JSZWk?oc=5",
               "source": "연합뉴스",
               "publishedAt": "2026-12-14T12:52:23.000Z",
               "kind": "news"
@@ -440,65 +537,65 @@
           ]
         },
         {
-          "title": "1914년 크리스마스의 기적과 러시아·우크라이나 성탄절 휴전",
+          "title": "젤렌스키, 성탄·새해 휴전 합의 확인… “전면 휴전도 기대”",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "러시아·우크라이나, 성탄절 휴전 발표에도 날짜 '엇갈려'…긴장 여전",
-              "source": "KBC광주방송"
+              "title": "젤렌스키, 성탄·새해 휴전 합의 확인…\"완전한 휴전 기대\"",
+              "source": "연합뉴스"
             }
           ],
-          "span": "12.12~12.14",
-          "days": 2,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "1914년 크리스마스의 기적과 러시아·우크라이나 성탄절 휴전",
-              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5MOTNhWE9HanF3Rkl2QTlnVkJZbWt5RjdlUi1Ld2N5N3F2RVZvSVUwWl9fZ3AwNGdLQnpVNDkxS0Z2aUptQWRNcXEtcWR4VU5jR1hxQWhlRVlYWDhDZkc5V0FiTTBWenZyQWtVYWtQeTJzZw?oc=5",
-              "source": "뉴스임팩트",
-              "publishedAt": "2026-12-13T21:00:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "러시아·우크라이나, 성탄절 휴전 발표에도 날짜 '엇갈려'…긴장 여전",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9CUmtPOXhVbHAtNzhmUVJHV3c5WHpuTEU4b0hIdHg3S3hPYVRFZFBEVktSZWo3N1ZsYXMtTGtTbWhRWERWN0J5XzNuOTJrSVpQclZIbXEyeWlBVUVpTlNVNw?oc=5",
-              "source": "KBC광주방송",
-              "publishedAt": "2026-12-12T13:35:01.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "미-러 정상, 우크라이나의 연말 연시 등 일시 휴전 합의 우크라이나 대통령도 지지",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "우크라이나-러시아, 연말연시 휴전에 합의",
-              "source": "OBS경인TV"
-            }
-          ],
-          "span": "12.12",
+          "span": "12.15",
           "days": 1,
           "hasPress": false,
           "sourceCount": 2,
           "articleCount": 2,
           "articles": [
             {
-              "title": "미-러 정상, 우크라이나의 연말 연시 등 일시 휴전 합의 우크라이나 대통령도 지지",
-              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBDZnFTSktXVmxyZFhRcGFkRHlsZDJEZk8wa0l0a3E0UWhLQlFYQ1hna0dqNS1qd0JWSFIwdENDZ2tVVWZ5ZEtjV1VzTEJnSjV3bXQwZGF1NnhIbFZfOTVsVjdjRmE?oc=5",
-              "source": "NHKニュース",
-              "publishedAt": "2026-12-12T13:09:37.000Z",
+              "title": "젤렌스키, 성탄·새해 휴전 합의 확인… “전면 휴전도 기대”",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5aNGtfcTdLRS1qbm1lbGJCY2ZOUW1wNGtnMnhHZFJ0Y3hjQTRqLWhOUWJEZWwyZ1hvSi1jYUxpX0k2a0hMaVRlcXdBVUdVdlBfdEM5RndiODJaUlpIOFdtMGE4QkxmcDA4bWc?oc=5",
+              "source": "천지일보",
+              "publishedAt": "2026-12-15T12:32:54.000Z",
               "kind": "news"
             },
             {
-              "title": "우크라이나-러시아, 연말연시 휴전에 합의",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PN0VqcmpiYXVMS3B3OHdhRU8yNnlDNXNkZ2ZyTWFnMDdsM1k3azdoalRMT2ZWRHVya0hPREQ3LWpWenpaenRhLVNBR3RZYUh1ZHlGOFJQZFdBbHZZc04yakpKaTJPOE45OWlqcm1B?oc=5",
-              "source": "OBS경인TV",
-              "publishedAt": "2026-12-12T10:56:15.000Z",
+              "title": "젤렌스키, 성탄·새해 휴전 합의 확인…\"완전한 휴전 기대\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vaXZ5OTh3SFE4c1hBSDZfX0tISE9VVzBJdFVCbWdzR3BBNTdBbUZqVVN2cTEzYl9WSHZ2YVFscHAwQl9kUWtqVlRzenhqbGJta1VmZV9GQ3Z2c2PSAWBBVV95cUxPY05qMkhRTlp6cXFxUWJnUVVRdzNVSmNNd0puZjI3bGVjd2ZuVkQ5RnBWNUlqU2RPTFJLNWZRWjhLazFoaHRtYTVsOE1DQWVmNThRdEVRdFF3dnBaZFM4ZGQ?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-15T09:21:11.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "젤렌스키 \"성탄·새해 일시 휴전…전쟁 재개 바라지 않아\"",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "젤렌스키 \"성탄·새해 휴전 합의‥전쟁 바라지 않아\"",
+              "source": "MBC 뉴스"
+            }
+          ],
+          "span": "12.15",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "젤렌스키 \"성탄·새해 일시 휴전…전쟁 재개 바라지 않아\"",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBTa1JVUFZMV09LVFk2djZnMWxNbDltZXB5S3VlVC1oNGwyU3N1b1pBbUNXbEM1bjhKZjJWRnpmVUp1NENTQmM4WVF1cFA0OW14WEJVdQ?oc=5",
+              "source": "JTBC",
+              "publishedAt": "2026-12-15T11:00:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "젤렌스키 \"성탄·새해 휴전 합의‥전쟁 바라지 않아\"",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WeEFQWVgtTE1SY0JKZG92V1J0T3U5LWNCYnhjSU1wS1RwOWNoNUhXVWlRUUpTUktzcnBFVzdRNUNGbF9jS0I5eGl4cjRPYXFpSDhIREhpU285MmFibDNWa2laTUV4M3RiZUZTWE1ZNDJvdVNSdHfSAXZBVV95cUxPeWQ0X3JBaU1GZHVadnNZUkNVUXh5U0N6T0dzNVNRMjNCY2FNbHdrRHROd2t2Y2o1MEFYNUE2Vm9NMWRjOHBBa29jSGtpd1dNakdob1l5c3FPZ3dNMVpnTjZZUWstLURVOUdZbEczaE1KR182dlVR?oc=5",
+              "source": "MBC 뉴스",
+              "publishedAt": "2026-12-15T09:49:14.000Z",
               "kind": "news"
             }
           ]
@@ -511,47 +608,86 @@
       "keywords": [
         {
           "word": "푸틴",
-          "count": 48
+          "count": 46
         },
         {
           "word": "트럼프",
-          "count": 38
-        },
-        {
-          "word": "젤렌스키",
-          "count": 29
-        },
-        {
-          "word": "휴전",
-          "count": 18
-        },
-        {
-          "word": "화상",
-          "count": 17
+          "count": 35
         },
         {
           "word": "우크라",
-          "count": 16
+          "count": 26
         },
         {
-          "word": "참석",
+          "word": "젤렌스키",
+          "count": 17
+        },
+        {
+          "word": "휴전",
+          "count": 15
+        },
+        {
+          "word": "전쟁",
+          "count": 11
+        },
+        {
+          "word": "침공",
           "count": 10
         },
         {
-          "word": "성탄절",
+          "word": "화상",
           "count": 9
         }
       ],
       "items": [
         {
-          "title": "트럼프 \"푸틴 공세 중단할 것…젤렌스키 통화 분위기 좋았다\"(종합)",
+          "title": "푸틴, G20서 대러 제재 비판…트럼프 치켜세워",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "젤렌스키에 \"종전 방해 말라\" 고함치고도… 트럼프 \"통화 분위기 좋았다\"",
-              "source": "한국일보"
+              "title": "푸틴, G20서 서방 제재 비판···트럼프엔 “종전 노력 기여”",
+              "source": "경향신문"
             },
+            {
+              "title": "푸틴, G20 화상연설서 대러 제재 비난…트럼프 띄우며 밀착 과시",
+              "source": "연합뉴스"
+            }
+          ],
+          "span": "12.15",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "푸틴, G20서 서방 제재 비판···트럼프엔 “종전 노력 기여”",
+              "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mYWNVWVIyTVNGYlFQSDEwcm5CaHFrX1RIeENrTXZ4c3lpZVRMQWYwSkZiek03NjRZUXA4b2R3YmQ2V2pGWkY4WjVuQ2d6YktySF9rZ2lmNlFTdjBpNGo0?oc=5",
+              "source": "경향신문",
+              "publishedAt": "2026-12-14T23:18:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "푸틴, G20서 대러 제재 비판…트럼프 치켜세워",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ORDVRTWVwNFAzeTl0M0N0T1VUaVVtc29xUDZydDMteFBSSWxzTERpVGdKZ1dnQmVlNlZ0eG0xUk43SlFELWRKd2l5OVRndkwxNlcxM2VWd1lnVVVIbEF4T1FMdVNrNnc?oc=5",
+              "source": "연합뉴스TV",
+              "publishedAt": "2026-12-14T18:28:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "푸틴, G20 화상연설서 대러 제재 비난…트럼프 띄우며 밀착 과시",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52V1ZNQTJXUlp5Nnd5Ym15N0lSRFdxZjVJWDdaOGs1OUJWekZ3QWxMVE5tTzBza3JmcFBZai1pZGRIWEwxOGZtamd1MlN4UDlxMUs1U21Hd1ZHbWvSAWBBVV95cUxOUGsyWmstSHF6QzB3SWo0NGRJLXAxVUJDOGRyZTYxZFBpbER3bmZiVWxtUUJ2UjJETWQzekRGWHNDdjQ4RFkwSk1Bemk4aHpjVDMzYnRQZ09NWEEtbFA2bUQ?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-14T18:09:51.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "트럼프 \"푸틴 공세 중단할 것…젤렌스키 통화 분위기 좋았다\"(종합)",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
             {
               "title": "\"트럼프, 젤렌스키 통화서 언성 높여\"‥트럼프 \"분위기 좋았다\"",
               "source": "MBC 뉴스"
@@ -560,16 +696,9 @@
           "span": "12.13",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 5,
+          "sourceCount": 2,
+          "articleCount": 4,
           "articles": [
-            {
-              "title": "젤렌스키에 \"종전 방해 말라\" 고함치고도… 트럼프 \"통화 분위기 좋았다\"",
-              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qT2dsVmd1VC0tU1BuUnFFTlBmXzBib2dFTjk5d0F0SnBIdUtvNkZERVFkbHc4cTBoME9SSFREb1YzUzZ6aEtEcHU3N3lHWjVQN0hid2RjVERuNmw2QXpzZDMweUpMeDhJVmpGM0R6LW5ibFXSAXNBVV95cUxPak9nbFZndVQtLVNQblJxRU5QZl8wYm9nRU45OXdBdEpwSHVLbzZGREVRZGx3OHEwaDBPUkhURG9WM1M2emhLRHB1Nzd5R1o1UDdIYndkY1REbjZsNkF6c2QzMHlKTHg4SVZqRjNEei1uYmxV?oc=5",
-              "source": "한국일보",
-              "publishedAt": "2026-12-13T00:38:00.000Z",
-              "kind": "news"
-            },
             {
               "title": "트럼프 \"푸틴 공세 중단할 것…젤렌스키 통화 분위기 좋았다\"(종합)",
               "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16Sl9wSW54MFY2QmJXcVhFTFVXU0VqWW4tX0YwMG1lSUtwdlRCWVJLTDVhb01PWF9aQ3p3ZDJYQ0x1VUhTQUxFUjg2aUF1Ykg0QUZkbm8wZUpfYjjSAWBBVV95cUxQRmpqUFdJcFRadmxpX0xKUkJ3ZTVvTTBCYnhIMWJHY1VpZmJGVFRDWTRHYno3TmlYWktVcnFTd2VQdlFhQzZWaEktaUJYNE1HNlU4R0pyekZEdFRqQnVkZGc?oc=5",
@@ -586,7 +715,7 @@
             },
             {
               "title": "트럼프 \"푸틴 공세 중단할 것…젤렌스키 통화 분위기 좋았다\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zSU01Q2xISnVvWlRXb0RsYVVUOTczOUJlQUhySWFNMHVhNGtab1o3SnlVckltVm1CMzdRX2VsS2FNR1A1ZWpOazdPeWh5LXZjeHUzdE1JZ0dUM0nSAWBBVV95cUxQMkRtS0ZucHNfS2FOME52aGwtZzltekZ0UkRWa016SVB6VmVqQVpNUFZvVkxlM25qOXZUajdUN3JJR20zYTZFTWZkbzFCeWM0NnN4RjFIT0RfeTVMeW1uUXE?oc=5",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zSU01Q2xISnVvWlRXb0RsYVVUOTczOUJlQUhySWFNMHVhNGtab1o3SnlVckltVm1CMzdRX2VsS2FNR1A1ZWpOazdPeWh5LXZjeHUzdE1JZ0dUM0k?oc=5",
               "source": "연합뉴스",
               "publishedAt": "2026-12-12T20:36:41.000Z",
               "kind": "news"
@@ -601,219 +730,129 @@
           ]
         },
         {
-          "title": "트럼프 \"푸틴, 美 G20 정상회의에 화상으로 참석\"",
+          "title": "러시아·우크라, 성탄절 앞두고 개전 후 최대 규모 포로 교환",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "러시아 \"푸틴, 트럼프 제안으로 G20 정상회의에 화상으로 참석\"...젤렌스키 \"침략 잊지 말아야\"",
-              "source": "YTN"
-            },
-            {
-              "title": "트럼프 \"푸틴, 美 G20 정상회의에 화상으로 참석\"(종합)",
+              "title": "러시아·우크라, 성탄절 앞두고 개전 후 최대 포로 교환",
               "source": "연합뉴스"
             }
           ],
-          "span": "12.13~12.14",
-          "days": 2,
-          "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 4,
-          "articles": [
-            {
-              "title": "러시아 \"푸틴, 트럼프 제안으로 G20 정상회의에 화상으로 참석\"...젤렌스키 \"침략 잊지 말아야\"",
-              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95UTdjeGl6SXB3UV9Cd1ZCQmdhZi1jMjlPQWVSR3RDZkVPWnFkOVRBN0I1akVSTmU0Q3VOdmhJMnVGQkRMenRwYjBNbDJySWNQUzYxZXpDbzNkeDU3dUh6YlNBMDd2UDN4NXZzM2N2YVNDMXl0UEE?oc=5",
-              "source": "YTN",
-              "publishedAt": "2026-12-13T16:23:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "트럼프 \"푸틴, 美 G20 정상회의에 화상으로 참석\"",
-              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1iWjliRFFRYnRKLTM0X2Q3cXpwMU9rNTRnOFRnZ2RtMTNndXZYUEhrcndJX2RlMTluNUY3N1lsWmNsVFBpQkExeGtQcGNIdTY0VVk4TWFuS3RaR0xReVBwaTl6aTVFalVMYjRNaXpFR0F2bE1oVVHSAXZBVV95cUxPd21lNkk0Y2dTcDlkQ3VCc1JHa253YVd6d09UU3IzQ21OcGh2NjRkeFA5anJaZ2h5bnNGc2R6elZyZGNJbVNGTU05eUJtejhZUHlYRVFEeWhUcmROTF9EaEkzd2dNOGd2SUl5eEo1T1lLU3NJdTJR?oc=5",
-              "source": "MBC 뉴스",
-              "publishedAt": "2026-12-13T04:02:53.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "트럼프 \"푸틴, 美 G20 정상회의에 화상으로 참석\"(종합)",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBX1A5ZzZWdW9ad0tZU0xBb0JFemt0QnRFYm1aTTJOenNLVUp2YWo4VWRCS1lkUWNaTmx6dmtudVd4RmlieG5VVXVSZklvb1VaMTlPYkdpZHB1djTSAWBBVV95cUxOWHV5NDhjQ3c1VjVLNXV0SE93elRndVFjUnpyWVNXTkJ6b0RHaEJQU0VmWHVYNmVWQ1N4R0R1Tl9sRzYxdFIwTXNtTzlvRjhDZ0VUUDhpaEpBQnpyS2ZrSlQ?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-13T03:34:47.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "트럼프 \"푸틴, G20 정상회의에 화상으로 참석\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ocld0cDdGTW1OWFlkY0E4cndyUzJfb3l5UjUzVXl5Q0pLS1gzaS1PZDJBdWhiVG1iSDRGYThBMjdGSFpZcEFyNHNIa09CbGFKQmxuUGVDV0ZRaXPSAWBBVV95cUxNdnFjOGMxXzVQSG9jaV9XYXoya0FqcnNhYzhtXzhZaDUyRUdsdWs3UXoybEFmdDc0NGJzbWh3dzU3QnhaSDhLSWs4Z2VHVUtFbXFWamR2bGlRdEkwQVVRRVE?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-13T02:17:00.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "英·美, 푸틴 G20 화상참석 놓고 설전…\"면전서 규탄\"·\"존중하기를\"",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "푸틴 G20 화상 참석 놓고 英·美 신경전… “면전서 침공 규탄” 예고",
-              "source": "Chosunbiz"
-            },
-            {
-              "title": "英·美, 푸틴 G20 화상 참석 놓고 충돌…\"맞설 것\" vs \"존중하길\"",
-              "source": "뉴시스"
-            }
-          ],
-          "span": "12.14",
+          "span": "12.15",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
+          "sourceCount": 2,
+          "articleCount": 2,
           "articles": [
             {
-              "title": "푸틴 G20 화상 참석 놓고 英·美 신경전… “면전서 침공 규탄” 예고",
-              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTGRsMHlEcHZ2NTl4RnFrYTlwcThwZ2xDYmlaVFl6ZUxXeTZ1VmkzX2VZWk8tdl9aTW81VnVVRlBWaUdXMjgycDROV3FOcWw0RzRBRjVOTXcwQ2I5WFBKaTMtb29SakY5ckp3Ykd3Njg5eFNLT2VLVzJ4YnVLMFB2dG9tV2d5c1JFYXVZVU9IMkdfS3ROOUhDRW0tZnh2UdIBsgFBVV95cUxOYS1sX21INlhoZEtLSVVmcXdndVZFQy1kMWhNVVlZWGlxa2FGcEFnUEtlZXhiSFJrdXVMMU85THB2bFRaUGRNdktmOEhweXVVdFNiTmo1X3AzVU5CM0pfc0tRT0tlbE1xVzdZaDdhbmZtNEZLZTJmeXNLNmJGZW9QaGFublhTVmI5TERyc1dDN19KNjRWenNuS0JldlFQRms4Y0p4RVIxakdrTTJQS1A1VEZ3?oc=5",
-              "source": "Chosunbiz",
-              "publishedAt": "2026-12-14T05:28:00.000Z",
+              "title": "러시아·우크라, 성탄절 앞두고 개전 후 최대 규모 포로 교환",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE15dGFFNUVsUWNneEZ1UGRJOXFkdEdpQnk5OEdjMWFkQVZvQkdkM0FibXh2Znc3NGJCMVd4UmlqeUFjbGNiY2J1SFEyOF9BWXdIU2RoOXRB?oc=5",
+              "source": "중앙일보",
+              "publishedAt": "2026-12-15T13:14:08.000Z",
               "kind": "news"
             },
             {
-              "title": "英·美, 푸틴 G20 화상 참석 놓고 충돌…\"맞설 것\" vs \"존중하길\"",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAybUJuOWp2V01VLVpiZTdZLU1wb1ItdzNSSVJwRG0yYjFoaEFxbHhzVzFrZ2cwRzE0cjJoN01GdVpvZnUxdzY1Q2lMaTdCeUxaUUhVaW1uVTNGWWM0ZERNQdIBeEFVX3lxTE1IZlMtVTRBZ2R1bDJyS1JfcWNZUnQtWjhkSi0ySkhNZFNoMkIycC1iM2hGNC1RY0ZBNHJUYmF1U2FEbkc1SFN0cXNNNmxyenBiZUZpYVV3ME9vQTIwN3RVVTgtSHVaSi04djBxaWtscWt3UlBiYzctbQ?oc=5",
-              "source": "뉴시스",
-              "publishedAt": "2026-12-14T04:01:19.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "英·美, 푸틴 G20 화상참석 놓고 설전…\"면전서 규탄\"·\"존중하기를\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NSU1zcm0zNElVdGNCYmlmQXhaSGpMY2Y1ang4bk9PQm00S2Z6SVZ0OENUdlhQR2pKZS1oVnFuQmFBbGd6OXE3emFDRnBXZTVvdGJqcWNYMkg5Sm_SAWBBVV95cUxObG9IQ3JtLTRCVlNqd1FRZFBYbURuOGtDbTRHYlR3cVFDanRXc0wxS1ZOVVQtM1FxSDctUDk0elI3b1NfYU9qb2l3aFVrYnEyd0ZhbEZIYmp3aWM2X2ktQXk?oc=5",
+              "title": "러시아·우크라, 성탄절 앞두고 개전 후 최대 포로 교환",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GeDY0bkdhQUt4bXVwc1R1MDduZkc4bTd3WGJ6cWh3VzZ6Z0Fwd1F1WUlkN3A1OXdQTFJxM0RYZWYwWmEyWnQ5SVlzZWFwMWljUkhNOHJZeWtZVDTSAWBBVV95cUxPYzdfTEk2MmNEOHQwQUlmUzBWWmozWWQwVm1ZNnBhRDM4UzljbC11T1RQNmIxaFBaZFR3VFBJeExIOWhVUHR4ODhoMGwxWkxNRjR1bW9fS2tJMHJwVEdkeGc?oc=5",
               "source": "연합뉴스",
-              "publishedAt": "2026-12-14T02:43:27.000Z",
+              "publishedAt": "2026-12-15T10:31:19.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "푸틴, G20 화상 참석하는데…트럼프가 젤렌스키 안 부른 이유 [핫이슈]",
+          "title": "푸틴의 \"우크라 공격, 침공 아니다\" 주장에, G20 참석 유럽 정상들 발끈",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "G20에 젤렌스키 안부르고 푸틴 부른 트럼프…러 \"푸틴 화상 참석\"(종합2보)",
+              "title": "G20서 우크라이나 침공 아니다 주장한 푸틴",
+              "source": "아주경제"
+            }
+          ],
+          "span": "12.15",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "푸틴의 \"우크라 공격, 침공 아니다\" 주장에, G20 참석 유럽 정상들 발끈",
+              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVHMwR25GaTVkMUVTYW5UNC1jdXV2Y1Rac2tuWnZJOWNENlVGRHFMQ2RWUG9MemthQUJuMVZqc3dVdWV0ZEF1NWItemZoYWN5LXdtdHVyUDJxNXhJM21vMnV0TXJaLUUyVzlTeTg2dWl2OFpDcGhQNS0tT0R6M0ZjRjdjby1HdjVYd3dxU3E5ZDBOVUtDcmJZTkhPYlhDQQ?oc=5",
+              "source": "조선일보",
+              "publishedAt": "2026-12-15T06:14:50.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "G20서 우크라이나 침공 아니다 주장한 푸틴",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZeUhHYlRRajd4dGlrZVp6RUZBblVGZjdwSUIwUFBuMUQwY0czR0pQUDhvRHlrVW9BUjNoM3E2b01KeGRSeDFYZW54VnhWSE94SmNtNTRTekFaQdIBWEFVX3lxTE1vcjBvaG1pVlZ5cUJRaTJxLWh6X0hRcHV4VW5iVnNmV0dqNFlrM0VRNHNDSVJoNkd5RnJ5MjRoU3hjekdOX2xpUnAxWWItaDlxb0xGYkpmRHA?oc=5",
+              "source": "아주경제",
+              "publishedAt": "2026-12-14T20:00:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "美 G20 정상회의 개막…첫날부터 우크라전 충돌",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "美 G20 정상회의 개막…첫날부터 거센 신경전",
+              "source": "연합뉴스 한민족센터"
+            }
+          ],
+          "span": "12.15",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "美 G20 정상회의 개막…첫날부터 우크라전 충돌",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBUVE9OSk5Bci0zSXlGYkxWZmdZWi1BZGpUT01OZ1FOZ3JJMFZhTloxc1dJdHpyTUpINk1ZaERoekJRTHpUVmZrMlBnaHF2TTFuVDUyWVRLUG5adTJnNUJrQ2ZYTmJRU0E?oc=5",
+              "source": "연합뉴스TV",
+              "publishedAt": "2026-12-14T23:30:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "美 G20 정상회의 개막…첫날부터 거센 신경전",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5JMW5wd0MwRFVvUGNHTmlKT2VFcFNjUVhlZy1ZLWdkd0dQOWVFYm5WNmpOUkdPM0dYckRIUTNmYkwxaXhyVkdsYTdjc3dDZU52WnFMRTl4aS1RV3FCQTBBZE9peV9GallTUXBoQWZUY2dNdXJ6?oc=5",
+              "source": "연합뉴스 한민족센터",
+              "publishedAt": "2026-12-14T22:36:13.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "영국 “러시아 정보국, 6월 에너지 부문 사이버 공격 배후”",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "영국, 에너지 부문 사이버공격 배후 러 지목…FSB 제재",
               "source": "연합뉴스"
-            },
-            {
-              "title": "트럼프 \"푸틴 G20 화상 참석\"…젤렌스키는 배제",
-              "source": "마켓인"
             }
           ],
-          "span": "12.13",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
-          "articles": [
-            {
-              "title": "G20에 젤렌스키 안부르고 푸틴 부른 트럼프…러 \"푸틴 화상 참석\"(종합2보)",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1VTlNKaDlVSUxZVHNTbUN2Z04xN2x3V0pNdVU1a1dnTlhBUFJhbVBlUUhDMW5UdzBHMmdZUnRZRWxlQk9PZU81NTU2eHl3SGI2bzMyZERudUMwUTjSAWBBVV95cUxQdnVDaEJ6T3ZnTHNjX29Cak41UEU5R2hXTFU4R3ZJUHNyR2JfVlB0U2lwNXk2dk1uQnJMRTRXOHlWVV9PNzlIaHdnTzl2dUFDcEdjREJGNlJ3Mk9vUTk2NTQ?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-13T11:58:55.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "푸틴, G20 화상 참석하는데…트럼프가 젤렌스키 안 부른 이유 [핫이슈]",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XUXY2ZmFMLWEyYzdnY05PSHVvVG5WRTFMRXN1M3VZMjhiOHNTQ09pd2ZBaU5BYzNoWHl6dzctbVpXa1BaWVFkZUxyZmdtMmc4V0NGTGs1dDhNQQ?oc=5",
-              "source": "서울신문",
-              "publishedAt": "2026-12-13T04:43:11.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "트럼프 \"푸틴 G20 화상 참석\"…젤렌스키는 배제",
-              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBQVXMzSm9uUUdncFZqNmJadmMyUDBScFZlcVN5V3otS0R4SVFVOVV6cDVoOTVWYVJoTlpDbWJib2dacU1kMmk5ekhmVjBsNU1Bd1NGWU9LcFVrVmFHMkd4d29qZ2JERXBZYk8zOV9mY1NhakE?oc=5",
-              "source": "마켓인",
-              "publishedAt": "2026-12-13T03:50:10.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "트럼프 \"푸틴, 우크라이나 공세 중단할 것\"",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "트럼프 \"푸틴, 우크라이나 공격 멈출 것\"…젤렌스키에 종전 합의 압박",
-              "source": "더팩트"
-            },
-            {
-              "title": "트럼프 \"푸틴, 우크라이나 공세 중단할 것\"…휴전 합의는 안갯속",
-              "source": "글로벌이코노믹"
-            }
-          ],
-          "span": "12.13",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
-          "articles": [
-            {
-              "title": "트럼프 \"푸틴, 우크라이나 공격 멈출 것\"…젤렌스키에 종전 합의 압박",
-              "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5LLVQycEJYTWQ1R2Q2MXA0bVh2UGR3TFlNd1Z0Uk5KaEtxZjFtOFhKR1FKYTZkZzQyX2otQXhCSTZEdDlGMU9KT2xoU2ZnOGJFLVRmWDVBc9IBUkFVX3lxTE5fSUpSbWFnNHdkS1BsVzB5VVlzZm5xTmFWRFhkNHJPam9JUVZqbHMzM2paVTZYdXlDQkt1WXZtS09aLWlhVDZUbm43Y2NZQUlleHc?oc=5",
-              "source": "더팩트",
-              "publishedAt": "2026-12-13T01:25:16.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "트럼프 \"푸틴, 우크라이나 공세 중단할 것\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zb1Z4WGdObXFWcEJ0SjRUbGdvRnlDaG9qSHB0ZjR4UlVxVV9JTnBuRm1vcUIxa1RLWWotTXZ6X1JkbjVmV1paMk8wdWJNS0MyRHlhaW9WTHhPZHfSAWBBVV95cUxNcmFfbjJKQTlHeUM1bkFmU3dMOS1FRml5Mk5PSkZLSFd4aXZnNFloR2FKa1Z3RHpwR3BhZExKNVVLQ3FCUUtpakk0cVc1WXUwRThGWlJUc1daRXJ0dXJIS3Q?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-13T01:10:36.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "트럼프 \"푸틴, 우크라이나 공세 중단할 것\"…휴전 합의는 안갯속",
-              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRlV2Q0NJLV9oYnNFV2lJOTk0NzZjZ2JNRUZnOUptUEN2QzVnNTNXSXA2dFNfMm1sNy1HQ0VrTndtY1lrZkxueTRLbWtmVFpxNTNwVFZIZXNmY1laMGpFdVozNHp3RnBLaFdwQzZmMkhMQmF0UFNIeGRINy0xU3U4MjBB?oc=5",
-              "source": "글로벌이코노믹",
-              "publishedAt": "2026-12-13T00:35:28.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "푸틴 \"신형 ICBM 사르마트 실전 배치\" 공개",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "푸틴 “신형 ICBM 사르마트 실전 배치…유럽과 전쟁시 격퇴 준비 돼 있다”",
-              "source": "경향신문"
-            }
-          ],
-          "span": "12.13~12.14",
+          "span": "12.14~12.15",
           "days": 2,
           "hasPress": false,
           "sourceCount": 2,
-          "articleCount": 3,
+          "articleCount": 2,
           "articles": [
             {
-              "title": "푸틴 \"신형 ICBM 사르마트 실전 배치…서방 무기보다 위력 4배\"",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ta1MxQjZnRUR5aDZtLTZ6Vm9hVEdWWDEyUThHLS1pcVpCTk95T2VQV3VlS2ZvT1JkZHQzRHRoMU9admR3ZUI0dWI5SWkxUkVrdHd4V21CWmpKU2F2dF9nLdIBYEFVX3lxTE5ta1MxQjZnRUR5aDZtLTZ6Vm9hVEdWWDEyUThHLS1pcVpCTk95T2VQV3VlS2ZvT1JkZHQzRHRoMU9admR3ZUI0dWI5SWkxUkVrdHd4V21CWmpKU2F2dF9nLQ?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-14T02:22:12.000Z",
+              "title": "영국 “러시아 정보국, 6월 에너지 부문 사이버 공격 배후”",
+              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ZWFdWMy1ORkpLbDNHZGpER1RhYXkwU0pDZ3ZxdXZaeGI0UUQ5Q3pEZHEzejB5dzdaRzJ4UWtlVnFmR05nd2cyTklnVUNyeS1z0gFTQVVfeXFMUHUyU0N4WUR0Q2dQSTJUSFlubU1UaVdBUGxWQk9Gem1GZjBFVHpocFl5TWtjMkVLRkhVQlBGeHdTQTdCWUpoQi1FWTNJNy1tcjc0cWs?oc=5",
+              "source": "VOA 한국어 홈페이지",
+              "publishedAt": "2026-12-14T17:29:39.000Z",
               "kind": "news"
             },
             {
-              "title": "푸틴 “신형 ICBM 사르마트 실전 배치…유럽과 전쟁시 격퇴 준비 돼 있다”",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80cVBVcHFUbG9GNEZjWXV3bFk1M3dxblI1RFdMU1NpT2JOOWszbDdVcFRUQVRWSTV6SnEwY3BZdzZoU01HajBSRTFjVWhvRVhDRkRrQnBkSVppUQ?oc=5",
-              "source": "경향신문",
-              "publishedAt": "2026-12-13T13:26:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "푸틴 \"신형 ICBM 사르마트 실전 배치\" 공개",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HQjdfU3ZvSFIyY19DaTRpZW10YzU0SWxfUUtFRHBxTmVOUjBmNkxkRWVBd1Y4US1OYTc3anMzTUdhNktKQ2NZaFV5U1Vwb1daNTlRQ2puYTNRcTjSAWBBVV95cUxQNGI0ZWlQUlVSaGt1NldOb3k3Q2ptd0UxOXdaVFVVZWNkYTFOeTVlZnBmblQyTzkzcjd1eEJyY04tVnFvd0Z0THZTTEJBYXlEcTY3VG5VclF3ODZ2dDFISU0?oc=5",
+              "title": "영국, 에너지 부문 사이버공격 배후 러 지목…FSB 제재",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1FS0NoREFhcm0tM29zaXdIQWc2ekQtWmZILTRxendib2lPcjNfcGJYYzBIQmlwSzdVMHdJamJqUi1sajlvOFh6eGZ2T0tpdXFLTmhzczRxemZiaknSAWBBVV95cUxQdkFlRkZxUTVhbDlHTGd6MVBBbjJqQnZyNHBJdzlPQ1dNejhRVVlFc3dyZC1zdVNCMHpUS01mdHQyVGhrb3cydkUwVjNXaHF2M3dXR3RIT3BkTFNNNWhWWGk?oc=5",
               "source": "연합뉴스",
-              "publishedAt": "2026-12-13T11:29:13.000Z",
+              "publishedAt": "2026-12-14T09:47:29.000Z",
               "kind": "news"
             }
           ]

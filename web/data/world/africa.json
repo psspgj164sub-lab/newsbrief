@@ -2,14 +2,14 @@
   "region": "africa",
   "label": "아프리카",
   "range": {
-    "from": "2026-12-09",
-    "to": "2026-12-15"
+    "from": "2026-12-10",
+    "to": "2026-12-16"
   },
-  "updatedAt": "2026-12-14T21:29:29.790Z",
+  "updatedAt": "2026-12-15T21:35:57.120Z",
   "ai": false,
-  "overview": "최근 1주 아프리카 관련 국내 언론 기사 184건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 전쟁·안보 분야의 「강금실 \"北, 생존 위해 핵·미사일 개발한다\"」(기사 3건)입니다.",
+  "overview": "최근 1주 아프리카 관련 국내 언론 기사 179건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 전쟁·안보 분야의 「“수단군 드론 공습에 반군 캠프서 160명 사망…내전 격화”」(기사 3건)입니다.",
   "stats": {
-    "articles": 184
+    "articles": 179
   },
   "themes": {
     "economy": {
@@ -17,19 +17,27 @@
       "summary": "",
       "keywords": [
         {
+          "word": "수출",
+          "count": 6
+        },
+        {
           "word": "EU",
           "count": 5
         },
         {
-          "word": "수출",
+          "word": "트럼프",
           "count": 5
         },
         {
-          "word": "협력",
+          "word": "하락",
+          "count": 5
+        },
+        {
+          "word": "마감",
           "count": 4
         },
         {
-          "word": "트럼프",
+          "word": "달러",
           "count": 3
         },
         {
@@ -37,21 +45,40 @@
           "count": 3
         },
         {
-          "word": "생산",
-          "count": 3
-        },
-        {
           "word": "교역",
-          "count": 3
-        },
-        {
-          "word": "하락",
           "count": 3
         }
       ],
       "items": [
         {
-          "title": "트럼프 면전서 관세 때린 시진핑…“우린 아프리카에 무관세”",
+          "title": "앵글로아메리칸 남아공 증시서 하락 마감 7만5815센트 기록",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "12.12~12.15",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "앵글로아메리칸 남아공 증시서 하락 마감 7만5815센트 기록",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0xTjBXdl9SUU9KYnpxY1hMaU9OS0FySlAzS19Rd2EzWkZxbnJJdWl4Q2FOdHptNDhaUkVPSUVfazVPYkpUcFk4djl1NA?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-12-15T04:08:06.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "앵글로아메리칸, 남아공 증시서 3.33% 하락 마감",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9rUFhZYXZxMXRzenZEQ1puZGxfdmszU1h1a0UwRWlVZEVQWjc4dTVCd3l3NTFMbFNJel9TaGsxVjBmTVQyZFBFSnpsNA?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-12-12T04:15:05.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "한권 의원, 민선 9기 경제성장전략 구체화 미흡 지적",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
@@ -62,16 +89,16 @@
           "articleCount": 1,
           "articles": [
             {
-              "title": "트럼프 면전서 관세 때린 시진핑…“우린 아프리카에 무관세”",
-              "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBaakgwRjN0MXBHeFlBUExzRm5kWGJ4S1U3a1NlUlF6WEVaU29zMnVSRmdlalVDOVJISkQ2WFhUR3htTXlQcGc?oc=5",
-              "source": "매일경제",
-              "publishedAt": "2026-12-14T17:33:19.000Z",
+              "title": "한권 의원, 민선 9기 경제성장전략 구체화 미흡 지적",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5NdmdHQjJTWWtYdjFuSlNManFqSWhwOXVJXy1pd05oT3dFWFVxQ0ZUc3hvVjFhUVhFZUJXM2NfbFcyc2hhV01LbGNDWFZiWm1TR0ZKV3dMelFhUkt1TlRwUURwZExIU3BwMmtTU2tR?oc=5",
+              "source": "지금제주",
+              "publishedAt": "2026-12-15T12:52:52.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "ICC·DCO, 아프리카 중소기업 국경 간 무역 지원 협력",
+          "title": "\"아프리카 청년 창업 지원, 한국 기업에 새로운 기회 여는 선순환 창출\"",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
@@ -82,16 +109,16 @@
           "articleCount": 1,
           "articles": [
             {
-              "title": "ICC·DCO, 아프리카 중소기업 국경 간 무역 지원 협력",
-              "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSlJ2bDhFNEk0dkl0VU1xanRWeUg2T19sSHY1ejNTdVdHdldEclA0Zm02Ymx6WFhzbzdISDk1ZlRMc0czeEMwR0dmazRSWEZ4dFl1bHJGVDNudFp2S0YxTHg2YXIxaGpqb0hEbnVlc3lVZGk5UjBHS0VPRE1FU0xzTVZVUlB3ZmMwRk9iVFZLN19adEdzNDNFNjB4U1RpOU0?oc=5",
-              "source": "IndexBox",
-              "publishedAt": "2026-12-14T17:31:25.000Z",
+              "title": "\"아프리카 청년 창업 지원, 한국 기업에 새로운 기회 여는 선순환 창출\"",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9mMDlONmc5MXFsc1ZGSHNYNUlWd1V1c1BJREFPaEdRSGstWWxDUkF4ek9odHduMlFvOUJTWDRndWZnWHFCTHlpYTVpV2puWlBWUC14WFR5TWNfQm5GY1E?oc=5",
+              "source": "뉴스투데이",
+              "publishedAt": "2026-12-15T09:46:00.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "트럼프의 G20…남아공 배제, 유엔·IMF 수장도 초청 안해",
+          "title": "수출 8800만 달러 더 벌고, 수입에 1억3000만 달러 더 썼다…르완다의 10월",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
@@ -102,70 +129,50 @@
           "articleCount": 1,
           "articles": [
             {
-              "title": "트럼프의 G20…남아공 배제, 유엔·IMF 수장도 초청 안해",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBiNWlPbVgyaGdFb0hMLWNDM3ZSTjNudGh2S0N5TFRoUUNtcTdxay1tcTFzdDI2aTBDeXpHcGtfMzFHeEQ4c0R1MEFHX2hBN0tDLS1Jdkh5T2o2dw?oc=5",
-              "source": "파이낸셜뉴스",
-              "publishedAt": "2026-12-14T16:32:25.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "남아공 재무장관, 개혁 가속 땐 3% 성장 가능성",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "12.14",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 1,
-          "articles": [
-            {
-              "title": "남아공 재무장관, 개혁 가속 땐 3% 성장 가능성",
-              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1lZTNHLV94N2dhNF8tY0J0c2ZMaEp1RDBtQktfcEpaMDlLcXlnZ19idXdPd1RkTlpTc3BDWDlRVjNwZkgzZDVZT1Roa2VyZzJ4NXFQTzBWR3YyZFYx0gFcQVVfeXFMTWVlM0ctX3g3Z2E0Xy1jQnRzZkxoSnVEMG1CS19wSlowOUtxeWdnX2J1d093VGROWlNzcENYOVFWM3BmSDNkNVlPVGhrZXJnMng1cVBPMFZHdjJkVjE?oc=5",
-              "source": "토큰포스트",
-              "publishedAt": "2026-12-14T09:18:47.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "인니, EU 교역 3년 내 50% 확대 목표…CEPA 내년 1월 잠정 적용 추진",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "12.14",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 1,
-          "articles": [
-            {
-              "title": "인니, EU 교역 3년 내 50% 확대 목표…CEPA 내년 1월 잠정 적용 추진",
-              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE84THlWMURuS0xwRTc2TXkxY1ZCV1lvME5GTWoyVWprRkxSb1VUWXkxcVljWkNkbXhhYktWSVZHWU5FNHEzd2U5SmRhYXRSTDluQk5JNUp0ZEE4WDhhalpmRDdmRXNLMWRp?oc=5",
+              "title": "수출 8800만 달러 더 벌고, 수입에 1억3000만 달러 더 썼다…르완다의 10월",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5yMG9pZHQ1bUdnZDlxR2lMajFQUXNiMVhqM1NrVWtXamxhdmZIak1CQk0yN2hMdGZGRXN1WEY0cnRwMVh3OWFhRDFfTWRuZjJweVQyQkU3ZmRpVUQ4VkZ4NjRrcFc0SnUx?oc=5",
               "source": "국제통상신문",
-              "publishedAt": "2026-12-14T09:07:40.000Z",
+              "publishedAt": "2026-12-15T08:00:11.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "\"기후재난, 피해 회복에 모든 수단을 ... 의회도 힘 더하겠다\"",
+          "title": "튀니지, 수출 7.5% 늘고도 무역적자 31% 확대…에너지가 절반",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
-          "span": "12.14",
+          "span": "12.15",
           "days": 1,
           "hasPress": false,
           "sourceCount": 1,
           "articleCount": 1,
           "articles": [
             {
-              "title": "\"기후재난, 피해 회복에 모든 수단을 ... 의회도 힘 더하겠다\"",
-              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KYmF2Q1VhNUZRY1puM0tXZk1BRHZZTlRiR3RfeHNtdkVEWWFyM3Y3dzlpQkZkSnBqeTkzeTBlbUxpZEtORmVwOWlqcXNhaG9zRWxGVjdEamJQR1NQUEttME1JQ0xMb3RPTE9rQtIBcEFVX3lxTE41ZW1ZWGluRHFYWU9DTW95NHpaZ2tsbFRwSmJkVmx1b1M1QjJRRElqbWpJNWllR3l1eXJ0WUlaWXhNRnJEUE1JOHhrUWpTa1BBbl9vbHlwaFd3TUZ2dlZrTkJhV3hvWDJvQTdkZzViclY?oc=5",
-              "source": "미디어제주",
-              "publishedAt": "2026-12-14T07:18:37.000Z",
+              "title": "튀니지, 수출 7.5% 늘고도 무역적자 31% 확대…에너지가 절반",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE90SkdMTjBsNGZzVXJEekZua01WSnA2cm53a1FTaUQtc0w1ZDcyTUhTY3Y4QVZlVXJaY0NFS3pBNmZuRXZ2emFDclRGRVlqT1VjNWdVREE5a2FCdWtTNTBHUnQ3LXl4OUxZ?oc=5",
+              "source": "국제통상신문",
+              "publishedAt": "2026-12-15T07:48:58.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "튀르키예 자유무역지대 수출 120억8,000만 달러…1~11월 역대 최대",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "12.15",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 1,
+          "articles": [
+            {
+              "title": "튀르키예 자유무역지대 수출 120억8,000만 달러…1~11월 역대 최대",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE53Nl9MckxKY1FaTVlMQXl2Umlncmp1anBpdnhoZmRhSTQ1clFhS0V1WW52WEJNQm9mSVlPVlQ3TFItdFZEU0FxSGwxRXJ6N1RUNC1TYjVmTWtXbTY1cFJuZndyYnhOc1cw?oc=5",
+              "source": "국제통상신문",
+              "publishedAt": "2026-12-15T07:42:10.000Z",
               "kind": "news"
             }
           ]
@@ -177,39 +184,125 @@
       "summary": "",
       "keywords": [
         {
-          "word": "이스라엘",
-          "count": 6
-        },
-        {
-          "word": "개발",
-          "count": 6
-        },
-        {
-          "word": "트럼프",
-          "count": 5
-        },
-        {
-          "word": "탄도미사일",
-          "count": 5
+          "word": "드론",
+          "count": 7
         },
         {
           "word": "강금실",
+          "count": 5
+        },
+        {
+          "word": "개발",
+          "count": 5
+        },
+        {
+          "word": "다르푸르",
           "count": 4
         },
         {
-          "word": "생존",
-          "count": 3
+          "word": "반군",
+          "count": 4
         },
         {
-          "word": "공격",
-          "count": 3
+          "word": "사망",
+          "count": 4
         },
         {
-          "word": "앞두고",
-          "count": 3
+          "word": "GST",
+          "count": 4
+        },
+        {
+          "word": "참전용사",
+          "count": 4
         }
       ],
       "items": [
+        {
+          "title": "“수단군 드론 공습에 반군 캠프서 160명 사망…내전 격화”",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "\"수단군 드론 공습에 반군 캠프서 160명 사망‥내전 격화\"",
+              "source": "MBC 뉴스"
+            },
+            {
+              "title": "수단군 드론 공습…반군 최소 160명 사망",
+              "source": "재경일보"
+            }
+          ],
+          "span": "12.15",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "\"수단군 드론 공습에 반군 캠프서 160명 사망‥내전 격화\"",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KOTdYM1pBa21GY0I3c1AxM25IZ05xQWZmNVU5Mm03VFhHWHRlc1NmOVNjSzNocTRYQWMwN2dZVFZKQzJOUzAtWWFxLXJBU2lVRnA3WmNpMm1OUUh6c3VSSEhPYlN0Z1I0OXM4c3FhZ1JZNXgxU1HSAXZBVV95cUxPekRfQ041bTRjNXBJbF9USkhibUtrQnJIalFkODY0UE80ZlZ1RzFyOENFWmNkdkY1WENsUGE0MkMzOFlmUEhiQW96dllFWnh5b29ES2tVV2h0dWU2VVhsMzlUcDN2Um1uNURrbVI4Z3hEbkt1ZEVR?oc=5",
+              "source": "MBC 뉴스",
+              "publishedAt": "2026-12-15T14:10:11.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "“수단군 드론 공습에 반군 캠프서 160명 사망…내전 격화”",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE10MjhPdmdlbjZLT0dORWExRHBhOWtZd0Fvd2xGbDg1cXN6QVAxbTY2dUo3aDFxRUxtb0loQ3dKLXF5dUY5WGVEUW9NSW1sYm9OVUlMUmhiVElCVlU?oc=5",
+              "source": "KBS 뉴스",
+              "publishedAt": "2026-12-15T13:47:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "수단군 드론 공습…반군 최소 160명 사망",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE11bVVSNDU5czR5Vm5FczVld054cjk1RUNSaG5zMzc2N0Q2cXhZWGd6WFpnTWd2SDJhZm1nbzRGcFhRY0M2ZDI1WjVxOA?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-12-15T13:43:47.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "GST, 에티오피아 참전용사 후손에 후원금 전달...'자립의 길' 연다",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "GST, 에티오피아 6·25 참전용사 후손 자립에 3,000만 원 후원",
+              "source": "동아일보"
+            },
+            {
+              "title": "GST, 에티오피아 참전용사 후손 자립 지원…국내 생태계 보전 활동도 이어가",
+              "source": "헤럴드경제"
+            }
+          ],
+          "span": "12.15",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "GST, 에티오피아 6·25 참전용사 후손 자립에 3,000만 원 후원",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9MdXJVUElobXpYdC1YR1llNllmVUZJV1p5T1pwOEtTLXRmXzFub0ZQd1ZFLU1rT3JQNmZldXVob3EyLUhtRXFfUlRZUXJmWmZOazN0RGtxcFRoSmVXaExXWTlwak9hQ3l0a2pva1A5UVIxaDNfQ1HSAWZBVV95cUxNSlh6dTE5bzdPc093RE9lZHNnZExGNFFFT0xNU2hJYWdhTHJqZ05zb0pLUGd3ZzVwNzVGbWhVQ1dna053eXB5ODNURGRaUVFUamc4M1VqMTBfNW9rcVNtcmJxOEt4MFE?oc=5",
+              "source": "동아일보",
+              "publishedAt": "2026-12-15T05:58:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "GST, 에티오피아 참전용사 후손 자립 지원…국내 생태계 보전 활동도 이어가",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBFb1RzbkMtcTBWV1djd2NRMFByMml1NVlGdS1PTVhOeXBHWjd6ZTBCQUJKNTBoeTlZMDFuYkw3ZU5oY0w1NWhyWkc0aUgzUmM3MzExQUZR?oc=5",
+              "source": "헤럴드경제",
+              "publishedAt": "2026-12-15T01:00:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "GST, 에티오피아 참전용사 후손에 후원금 전달...'자립의 길' 연다",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5SSUk1cU16UU50aXNMR2g4cllMd1cwLXBmMmlmRHhkMjNMdEd6YV9Odlh4Q19YMTdjME5PbzVjOFJCTHV3SHpkYk9OdEdCbnVKckRVVlNrRmhHTXllTzBpMWZoS0RLQXAzRFFybktR0gFyQVVfeXFMTy03anYyZ2FfdXd0VVE5bUROeGdSWUV2WkVkRjJDaDJLbWVuSURjLVlOQmlUY29fMjB4WUU0cy1CMjlLOUhrVElsZUlhR2I4Nm03REtFM0FnUUNxMTZuZ0NDY2Y1QUVFeVZrYTc5alRkYWRB?oc=5",
+              "source": "시선뉴스",
+              "publishedAt": "2026-12-15T00:58:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
         {
           "title": "강금실 \"北, 생존 위해 핵·미사일 개발한다\"",
           "summary": "",
@@ -254,97 +347,65 @@
           ]
         },
         {
-          "title": "프랑스, 사거리 2500㎞급 재래식 지상발사 탄도미사일 개발 검토 [최현호의 무기인사이드]",
+          "title": "강금실 국정원장 후보자 북핵은 체제 보장 수단",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "프랑스, 사거리 2500km 탄도미사일 개발…모스크바 사정권",
-              "source": "Dosya Haber"
+              "title": "북핵이 ‘체제 생존용’이라는 강금실 국정원장 후보자",
+              "source": "미주중앙일보"
             }
           ],
-          "span": "12.11~12.14",
+          "span": "12.10~12.12",
           "days": 2,
           "hasPress": false,
           "sourceCount": 2,
           "articleCount": 2,
           "articles": [
             {
-              "title": "프랑스, 사거리 2500㎞급 재래식 지상발사 탄도미사일 개발 검토 [최현호의 무기인사이드]",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wTUkySExuMDdPVzBsRXd5UUlwLWxKdGpWcFB5NHN0c2UycFdGNkZ4R1hCTEh1UGhObFFwMDFNWkNrOXI0WlBnWUlEdTRVWmlZa2xqTjFlaVRpQQ?oc=5",
-              "source": "서울신문",
-              "publishedAt": "2026-12-14T06:14:04.000Z",
+              "title": "강금실 국정원장 후보자 북핵은 체제 보장 수단",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBlcUFub3hDWTB0dG1pQkFmS3g4bml0VFJON3FlZ3BhUV9fdzJxdzdOY1dQcmN0TUVpYzJUR0hCa21DLTdNNzhxclc1OA?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-12-12T06:50:07.000Z",
               "kind": "news"
             },
+            {
+              "title": "북핵이 ‘체제 생존용’이라는 강금실 국정원장 후보자",
+              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9rOEprNHpQa2pRNlBxMkVNelpVZlpQcnhVZ3R2VUt3NVFXRU51eC1NTmFwYUFNbm9IS1NHSW1LOGdqZVZWMk9KVkR4MEpZVWlfQlNWUXlNdVFCdzh5S0lrUlpn?oc=5",
+              "source": "미주중앙일보",
+              "publishedAt": "2026-12-09T22:15:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "프랑스, 사거리 2500km 탄도미사일 개발…모스크바 사정권",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "모스크바도 사정권…프랑스, 러 위협 속 신형 탄도미사일 개발",
+              "source": "연합뉴스 한민족센터"
+            }
+          ],
+          "span": "12.11",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
             {
               "title": "프랑스, 사거리 2500km 탄도미사일 개발…모스크바 사정권",
               "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9oTXk2S2tPTlZaNmhDOVJQR1haanp4ZnFPMTJzLWgwN0E2enhZdzk5SEZ2Vk81dmRXQmpwWnZ2cmZFUGdjeXZJazl5cTU1bzA2YmxablJXQ0dDSm4xdWdYOU1peFllUC1QZmc?oc=5",
               "source": "Dosya Haber",
               "publishedAt": "2026-12-10T15:54:00.000Z",
               "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "'반네타냐후' 이스라엘 새 정부도 가자지구 공습… 최소 15명 사망",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "이스라엘 새정부 출범 이틀만에 가자지구 공격",
-              "source": "연합뉴스 한민족센터"
-            }
-          ],
-          "span": "12.13",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "'반네타냐후' 이스라엘 새 정부도 가자지구 공습… 최소 15명 사망",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB1a1I5QVVJSl9oaXVnbm9qejdFVVpKa0VTYWF0WWZpaHFyeFpuU2dZUy1oOG85TDQtbmNVWmwwcGt4STNXek13bTZGMEZwSUp6eU40UUI4cDdRM1E0VEpIc0NFNFhJU25LcmlsbDBn0gFzQVVfeXFMTXhyUEVwX3dkVGxLQkgzWUJtUlU3V2lTQU1oNVU1MFJGYUh0LVpkOXRScjhZcFV3Y29ubndrQ0YwNmpWR1ExbzVBdml2MnBWeWllZWtfejlUc2VjdXczYkd1RFdweUV4X1VGQzQyaWlaTUdmQQ?oc=5",
-              "source": "한국일보",
-              "publishedAt": "2026-12-13T01:39:00.000Z",
-              "kind": "news"
             },
             {
-              "title": "이스라엘 새정부 출범 이틀만에 가자지구 공격",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE05c082Q3BRX2piOXBZbzVyUTl1TmpIM0RrMjlqaGZveXdDa2J4Q0U4MTdLVXg2T1NfUlJyejNObW1WOHhYQzNTWkJUUlcxQWd0bzNjWFhSV1drODdDUHFWZzd5MUxvQWMzUTUzRW1YZmYzQXJL?oc=5",
+              "title": "모스크바도 사정권…프랑스, 러 위협 속 신형 탄도미사일 개발",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0tWlVjYnJ0cjA4eXZFYnpyNFd3YlJlQVZoSlBKSko4dGtCMTM1LVh0alRkZUMzZzNNNHZyV0tYcXBoYTlIMXNZRVJIVld2ZlpYQkRkTG9WZEd6dUdXRXA4bE5faWhfZnVrRGx0cEdOc3Ntdk1P?oc=5",
               "source": "연합뉴스 한민족센터",
-              "publishedAt": "2026-12-12T15:09:43.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "트럼프 리조트 G20 정상회담…美中 무역 휴전 연장 주목",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "트럼프 호화 리조트 모이는 G20 정상…미중 무역휴전 연장 주목",
-              "source": "연합뉴스"
-            }
-          ],
-          "span": "12.13",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "트럼프 리조트 G20 정상회담…美中 무역 휴전 연장 주목",
-              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5FWERJRHR3c21vSXpFWTI4NVBjRndyYWJrcXJJMkRkcVh4cTRlYzFTVVVSa084a053MWc4RmNTTmVLRHhpQVk2VWgyUHlSVHo3UVY00gFYQVVfeXFMTWlfU3RzYVBoZXZtaXdHZmNtWGU3c3FUNk5zNWE3TkVTZTdIM1RJcnFxTWppMzZxU2JyWHp2UklQcFRPZWZjMElwYTdmTnduRzQ4bkxpQnhSdQ?oc=5",
-              "source": "SBS Biz",
-              "publishedAt": "2026-12-12T21:36:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "트럼프 호화 리조트 모이는 G20 정상…미중 무역휴전 연장 주목",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GM2djRW83eU4wamFkY1M0emFrUW9IYWwyMUFOVkhjVy0xUFpWTTRCb3J3UTltUGhyVzJBSDV4aWJ0MlRIeXJvWWFWZGpmRmRuSTNQZTlqb3FoVTjSAWBBVV95cUxPNERxeFN5aFNDSUppLTNmLWpDdmZ2blJrWS1FdllMMVp4TmFnR09rS0J4NWczUlpmQmR3STV1NXVaMFNoVms2cFFydlpKUlA3Z19YczVlX1FiNFROcUk0bDY?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-12T21:00:06.000Z",
+              "publishedAt": "2026-12-10T15:31:20.000Z",
               "kind": "news"
             }
           ]
@@ -375,26 +436,6 @@
               "kind": "news"
             }
           ]
-        },
-        {
-          "title": "수백만원 드론에 '억대' 미사일 못 쏜다…방산업계 화두 '대드론'",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "12.15",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 1,
-          "articles": [
-            {
-              "title": "수백만원 드론에 '억대' 미사일 못 쏜다…방산업계 화두 '대드론'",
-              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zNEFydkxKTFFZUEZrU1hGRDFPelV6cmVvdGxLdkJqN0dreElYcXdJZ3doeUstd09VY3pHR3FQQjNwelB5bjNYcTFsWjBVT29XQWNiVGZXVGJ3MHVkTEFpaHpPZzVUb3NHV2Y1LdIBckFVX3lxTFA1LWZ4ckY0NTcwbjdXRk8tQXlVQ3cyblg4Z2t5ZmIteWVKcER5eGZ5RHlwZkczUERRcEZ4NEEwYVd5UHJvd2FPSm5nQ29FcW1EdG5wWDA5dDRNTTVoeHF6TzdWaVUxeWJ1S3lCVC1XLXQzUQ?oc=5",
-              "source": "머니투데이",
-              "publishedAt": "2026-12-14T20:30:00.000Z",
-              "kind": "news"
-            }
-          ]
         }
       ]
     },
@@ -403,7 +444,15 @@
       "summary": "",
       "keywords": [
         {
+          "word": "트럼프",
+          "count": 12
+        },
+        {
           "word": "모든",
+          "count": 6
+        },
+        {
+          "word": "올트먼",
           "count": 6
         },
         {
@@ -411,28 +460,20 @@
           "count": 6
         },
         {
-          "word": "트럼프",
-          "count": 6
-        },
-        {
-          "word": "올트먼",
-          "count": 5
-        },
-        {
           "word": "이스라엘",
           "count": 5
         },
         {
-          "word": "스패로우",
-          "count": 4
-        },
-        {
-          "word": "중동",
-          "count": 4
-        },
-        {
           "word": "마크롱",
           "count": 4
+        },
+        {
+          "word": "참가국",
+          "count": 3
+        },
+        {
+          "word": "스패로우",
+          "count": 3
         }
       ],
       "items": [
@@ -444,17 +485,13 @@
             {
               "title": "스패로우, 두바이 '자이텍스 2026' 참가…중동·아프리카 시장 공략",
               "source": "전자신문"
-            },
-            {
-              "title": "스패로우, ‘GITEX GLOBAL 2026’ 참가…중동·아프리카 SW 공급망 보안 시장 공략",
-              "source": "데일리시큐"
             }
           ],
           "span": "12.14",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
+          "sourceCount": 2,
+          "articleCount": 2,
           "articles": [
             {
               "title": "스패로우, 'GITEX GLOBAL 2026' 참가…중동·아프리카 사업 확대 박차",
@@ -468,13 +505,6 @@
               "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBma1p5dnlsdFg0UE5DZnA4MGxEaTVyTVFTR1FRZEF5NElxRkhlUXVXWWp2SGtjRmhQV1lrREdneENrVGFOQUtSaHA4VlQyQQ?oc=5",
               "source": "전자신문",
               "publishedAt": "2026-12-14T05:28:59.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "스패로우, ‘GITEX GLOBAL 2026’ 참가…중동·아프리카 SW 공급망 보안 시장 공략",
-              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3dklBMlpNRDgtQm5tZ0JHR1plOW5vaHBIZWxtbHY4dUFKWGFMTWxjd3VFd1p2Y01sNm5xYUJOYzZILXN1OHFGMDNQSGZpYW1VVHlCNHpWbk1NaVV6cmVWRVdNaDN5Rml6ODd6bw?oc=5",
-              "source": "데일리시큐",
-              "publishedAt": "2026-12-14T01:30:42.000Z",
               "kind": "news"
             }
           ]
@@ -544,6 +574,38 @@
           ]
         },
         {
+          "title": "英 해리 왕자 부부·마크롱·샘 올트먼까지 여권 정보 유출 의혹… 6개국 출입국 시스템 뚫렸나",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "해리 왕자 부부·마크롱 대통령·샘 올트먼 여권까지…6개국 국경망 뚫은 '갓 모드'",
+              "source": "뉴스스페이스"
+            }
+          ],
+          "span": "12.12~12.13",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "英 해리 왕자 부부·마크롱·샘 올트먼까지 여권 정보 유출 의혹… 6개국 출입국 시스템 뚫렸나",
+              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQM1A4YURFVm95cXhkS2FSR0JuLTVUY2EyTmFWLUQ1ckRpYkFmc1JRbnptcFNQUEhYSEdxdmVRLWdTa0VlR09nUU9PbTRsU3RDclMxemM2YXBSYW5INGp5djJ0UTNMWDA0dHlTSzlvVkV1WDRUdHRkamd6R1pCVkpNdkVEUzFpWFdsRGtMZkRKVnVGenhjWTQxR2pRYmJTZw?oc=5",
+              "source": "조선일보",
+              "publishedAt": "2026-12-13T03:55:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "해리 왕자 부부·마크롱 대통령·샘 올트먼 여권까지…6개국 국경망 뚫은 '갓 모드'",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yMHA4dU9mTm83d2xpY0paaHVLLWt3QXV4VF9tT3hHQ2dCZ0JNQ1hCRmFFc1NLWkxlWlZ4dk16WnZ0RWE0T0Y3YThLQlFRTVhDVDl4U2xvMzNSdGZzTEhKWQ?oc=5",
+              "source": "뉴스스페이스",
+              "publishedAt": "2026-12-11T21:56:18.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
           "title": "‘트럼프 조롱’ 노벨 평화상 필라이 “ICC 존속할 것”",
           "summary": "",
           "whyItMatters": "",
@@ -576,7 +638,7 @@
           ]
         },
         {
-          "title": "교육부, 정부 초청 외국인 장학생 송년의 밤…나이지리아·미얀마 유학생 3명 장관상",
+          "title": "창설 회원국 남아공 빠져…참가국도 의제도 ‘트럼프 입맛대로’",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
@@ -587,30 +649,10 @@
           "articleCount": 1,
           "articles": [
             {
-              "title": "교육부, 정부 초청 외국인 장학생 송년의 밤…나이지리아·미얀마 유학생 3명 장관상",
-              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBac09VQ19QSnBDd3IxWWs0V01wSlBuenBQTzBaM1pPUTBTZkJ1NzhwbEpoX091WFRJVHJzUkZYUUZQSnpJODRZX2J2RkIwdU1YUmJtZDMyRkNfeE1E?oc=5",
-              "source": "뉴스핌",
-              "publishedAt": "2026-12-14T21:00:00.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "트럼프의 G20…남아공 배제, 유엔·IMF 수장도 초청 안해",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "12.15",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 1,
-          "articles": [
-            {
-              "title": "트럼프의 G20…남아공 배제, 유엔·IMF 수장도 초청 안해",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBiNWlPbVgyaGdFb0hMLWNDM3ZSTjNudGh2S0N5TFRoUUNtcTdxay1tcTFzdDI2aTBDeXpHcGtfMzFHeEQ4c0R1MEFHX2hBN0tDLS1Jdkh5T2o2dw?oc=5",
-              "source": "파이낸셜뉴스",
-              "publishedAt": "2026-12-14T16:32:25.000Z",
+              "title": "창설 회원국 남아공 빠져…참가국도 의제도 ‘트럼프 입맛대로’",
+              "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwZ3ZTSVB0NExUbk91UkN0ZFpKbXRxLTFEdC1Xc0FrMFpOTDZCeVJoSVMxTW9CRHd6ZjRpMVl2REFrMkkyVTZJcHUwNHcybXVsY0VBTEkta05Qc19jOG000gFfQVVfeXFMUDBndlNJUHQ0TFRuT3VSQ3RkWkptdHEtMUR0LVdzQWswWk5MNkJ5UmhJUzFNb0JEd3pmNGkxWXZEQWsySTJVNklwdTA0dzJtdWxjRUFMSS1rTlBzX2M4bTQ?oc=5",
+              "source": "경향신문",
+              "publishedAt": "2026-12-15T11:38:00.000Z",
               "kind": "news"
             }
           ]

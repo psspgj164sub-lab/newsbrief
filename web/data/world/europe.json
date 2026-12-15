@@ -2,14 +2,14 @@
   "region": "europe",
   "label": "유럽",
   "range": {
-    "from": "2026-12-09",
-    "to": "2026-12-15"
+    "from": "2026-12-10",
+    "to": "2026-12-16"
   },
-  "updatedAt": "2026-12-14T21:29:25.625Z",
+  "updatedAt": "2026-12-15T21:35:53.526Z",
   "ai": false,
-  "overview": "최근 1주 유럽 관련 국내 언론 기사 252건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 전쟁·안보 분야의 「프랑스 사거리 2500km 탄도미사일 개발…2035년 인도 목표」(기사 6건)입니다.",
+  "overview": "최근 1주 유럽 관련 국내 언론 기사 251건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 정치 분야의 「李대통령, 멜로니 伊총리 만나 \"韓기업 유럽활동 협력 당부\"」(기사 7건)입니다.",
   "stats": {
-    "articles": 252
+    "articles": 251
   },
   "themes": {
     "economy": {
@@ -18,15 +18,11 @@
       "keywords": [
         {
           "word": "시진핑",
-          "count": 21
+          "count": 26
         },
         {
           "word": "대화",
           "count": 16
-        },
-        {
-          "word": "인상",
-          "count": 13
         },
         {
           "word": "무역마찰",
@@ -34,18 +30,22 @@
         },
         {
           "word": "중국",
-          "count": 8
+          "count": 7
+        },
+        {
+          "word": "미국",
+          "count": 7
+        },
+        {
+          "word": "강세",
+          "count": 7
         },
         {
           "word": "해결",
-          "count": 7
+          "count": 6
         },
         {
-          "word": "AI",
-          "count": 7
-        },
-        {
-          "word": "회담",
+          "word": "인상",
           "count": 6
         }
       ],
@@ -166,60 +166,6 @@
           ]
         },
         {
-          "title": "\"영국, 중국산 전기차 관세 인상으로 가닥\"…EU와 발맞추나",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "\"영국, 중국산 전기차 관세 인상으로 가닥\"…EU와 보조 맞추나",
-              "source": "연합뉴스TV"
-            },
-            {
-              "title": "영국, 중국산 전기차 관세 인상 검토… EU의 '메이드 인 유럽' 참여 위한 포석",
-              "source": "뉴스핌"
-            },
-            {
-              "title": "영국, 중국산 전기차 관세 인상 추진…비야디·체리 가격 인상 초읽기",
-              "source": "글로벌이코노믹"
-            }
-          ],
-          "span": "12.11~12.12",
-          "days": 2,
-          "hasPress": false,
-          "sourceCount": 4,
-          "articleCount": 4,
-          "articles": [
-            {
-              "title": "\"영국, 중국산 전기차 관세 인상으로 가닥\"…EU와 보조 맞추나",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQNkQ4VEExUlgyYUMzYTFsVXd2V2RGLXZkcXZfLUZaS2x6eTRXVFdsTzJFbW1yZ09lTDBoS1g1VTdNUzRHVjZXelFWUWRnV2YtQXNLN0JsTnRMTmVZOTk1SzNlZFdJMnM?oc=5",
-              "source": "연합뉴스TV",
-              "publishedAt": "2026-12-11T20:02:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "\"영국, 중국산 전기차 관세 인상으로 가닥\"…EU와 발맞추나",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fcmYyR1lHTzBwaC1jYWlxX1pWdl9Db0pGTDdCOHJGQTdQdk1XMk1qbDEwWXNHWERaN3N4emo4NEU0aXJGcm1LOWc2YXNhc3NkR21XV3dob25GaGvSAWBBVV95cUxPdWZiRWF4RXZZV1U2Ul9Ud2VGWWVBOEpBNU5fZmx5bmxYbF9ldlR1cjhIU2RpaE9URFJ5VmFZSnMwa29qd2VFWEpxbE9feUJHcEhtbVZ4czlLWjdWendQWGk?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-11T15:23:02.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "영국, 중국산 전기차 관세 인상 검토… EU의 '메이드 인 유럽' 참여 위한 포석",
-              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBHbWt6WDZOalJFaXh1cW9zQndGNzVQZzVwanExUlBqaFhVVV9mYXRQcmt1eW91NWpHV1RiOEVlS29zNFdRdHV6MjhMVmhaTDNtS3N1aVpZQWdwX0NV?oc=5",
-              "source": "뉴스핌",
-              "publishedAt": "2026-12-11T14:39:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "영국, 중국산 전기차 관세 인상 추진…비야디·체리 가격 인상 초읽기",
-              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOLWd1NWZLZ2hEbFRlY3ZPVUhXVmNsLWVxT3gtSVhBVnJGV0RxbzdiQUh5T2tYd1RyemVSV29DYWxxMFlCbnkwMEEyYzlwRlRRWjZHNG80SzJmTXlPem1nOXNwZHVaN3ZadUpkaXp0SkF1N19Oa3RsWDFwaFBGMXMxYVd3?oc=5",
-              "source": "글로벌이코노믹",
-              "publishedAt": "2026-12-11T12:24:26.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
           "title": "시진핑 \"중·EU, 대화·협상 통해 무역마찰 상생 해법 찾아야\"",
           "summary": "",
           "whyItMatters": "",
@@ -263,76 +209,97 @@
           ]
         },
         {
-          "title": "中-프랑스 외교장관 회담…中-유럽 무역갈등·우크라전 논의",
+          "title": "독일, 바스프·홀심 등 13개 산업 탈탄소 사업에 8조원 지원…탄소차액계약 확대",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "中-프랑스 외교장관 회담‥中-유럽 무역갈등·우크라전 논의",
-              "source": "MBC 뉴스"
-            },
-            {
-              "title": "中-프랑스 외교장관, 中-유럽 무역갈등 논의",
-              "source": "SBS Biz"
+              "title": "독일, 산업 탈탄소에 49.2억 유로 지원…탄소차액계약 확대",
+              "source": "ESG경제"
             }
           ],
-          "span": "12.11",
+          "span": "12.15",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
+          "sourceCount": 2,
+          "articleCount": 2,
           "articles": [
             {
-              "title": "中-프랑스 외교장관 회담‥中-유럽 무역갈등·우크라전 논의",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13ZW5pWHR4ZVd6QnRUcl9MbjFFRXBBUWxKNUlRZ0tUZFlHREZEalNoZ1NVRDh3Q3VHOEU2Skd6UHZjYl9aQTdDcENjbHd6RTVuZDYyVHRCSWttMS1VbUpBT3hyTnc4aWNZREJBaGZSR0Y1aHZQ0gF0QVVfeXFMUHh1Mm83RHVrMGhTSldPUnNTZlNkTEsyYnpaMXJfaGlwRnloWEE5djlzSkR0X0JvZTVPR0JfQXU0TVJIN2ZBSjhXVTBLQW82cU1hZkcxb3lsOUtLXzZqVXB3NG1UWnVPdDZwZU5sRURzd1pMMzc?oc=5",
-              "source": "MBC 뉴스",
-              "publishedAt": "2026-12-11T05:51:20.000Z",
+              "title": "독일, 바스프·홀심 등 13개 산업 탈탄소 사업에 8조원 지원…탄소차액계약 확대",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5SaFV4eE11ZE8wb0dDcTl2aVZLeWNXOVg0YndjcnhjYlp3dUlkRmQ4NTNNUnQ1eG1UTm93ZWVKY3FzZkhUMmUzaUw2SmQ3VGFkdDJYbWdhUjdWRkFhR3BwcUdmUjRPVUNPWFE?oc=5",
+              "source": "임팩트온",
+              "publishedAt": "2026-12-15T02:46:47.000Z",
               "kind": "news"
             },
             {
-              "title": "中-프랑스 외교장관, 中-유럽 무역갈등 논의",
-              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wQm9EejZoVXBGRU00alIzSzFEOFhuNDJBcUNRVE5PVHpUOHBJNzhMek51MUgwLUNoVlZpYXRGZm81bkxoU2t0Nnk0akR0aGJJeld30gFYQVVfeXFMTmFHenh4MXNSbUcxY2J3aFRxNmYyMXI2Tlg1aVUxaTU4cksxZVVhUGxkSU9VaWs1NzZKa1otQ2lfek1NWEVrR3M4SVE2R1lpMTR3TzlmYTNWVg?oc=5",
-              "source": "SBS Biz",
-              "publishedAt": "2026-12-11T04:07:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "中-프랑스 외교장관 회담…中-유럽 무역갈등·우크라전 논의",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9QTkdMZXBnZ3g5a1dKd3VreDF1SHZIWHJNakpRbE1OWHhac183ZllCXzdvck9Iay0zS2JvS3J1TU5kejVmYWo2ZFZ3LTFBVDJ0N25hUUFjdzJVdVnSAWBBVV95cUxOU1UxYS1XT3V4ZHByWnpvMzQ0UmVoQ3AzR3JPbnluamwyRFFEXzBSa2VpT2lKXzVUMWlJbjNBYXZSaWc4Nk0wRl9LV0pwSHpCN2JoZlRXZVVLQ05oU0xXM2E?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-11T03:14:56.000Z",
+              "title": "독일, 산업 탈탄소에 49.2억 유로 지원…탄소차액계약 확대",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE15QUZzcDZNbUVaTUphUHQ0R0JJUzdvRHBwdGFpbTUwLWJCWVdNdnpqTU1yUVRkMFduN1pBYXp0NzlGRWFicHVjZmtWcmtqSDNPMDJERVlaNGtRZ0FFbmVuekRHVHBxRlBPYkNhTg?oc=5",
+              "source": "ESG경제",
+              "publishedAt": "2026-12-15T02:20:16.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "유럽증시, 광산·방산주 약세 속 혼조…스톡스600 0.23%↓",
+          "title": "미 국채가, 이벤트 경계+증시 살피며 소폭 강세 |",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "유럽 증시, 스톡스600 하루 1.3% 하락",
-              "source": "토큰포스트"
+              "title": "미 국채가, 이벤트 경계+증시 살피며 소폭 강세",
+              "source": "KB Think"
             }
           ],
-          "span": "12.11~12.15",
+          "span": "12.14~12.15",
           "days": 2,
           "hasPress": false,
           "sourceCount": 2,
           "articleCount": 2,
           "articles": [
             {
-              "title": "유럽증시, 광산·방산주 약세 속 혼조…스톡스600 0.23%↓",
-              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1lajdpUWhyckpsVjZCQ0NQMmxLZjRGNnRPN1RDVHNpb0pqNG1KcGlPaUg3SndhbkVwaWVCcXBQVWZ5UE1MZFFseUIxQnNUUU1uYkpJcjFvOWM5WG1s?oc=5",
-              "source": "뉴스핌",
-              "publishedAt": "2026-12-14T19:20:00.000Z",
+              "title": "미 국채가, 이벤트 경계+증시 살피며 소폭 강세 |",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE10bGctT1pWdkxfRk5OZEdEU01qblAxZDIzVk9ZcUV4OEh2My1mdGs3ZVZ4aDVWVXlUVlM2V3VQRnNaNDdzZ2NiSWxOWjRuVS1LZUprT1N4bjlNWGdpcW1FR2NhdmZoOFB6bXdtNG5Kc2trWlBU?oc=5",
+              "source": "연합인포맥스",
+              "publishedAt": "2026-12-14T15:53:22.000Z",
               "kind": "news"
             },
             {
-              "title": "유럽 증시, 스톡스600 하루 1.3% 하락",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EVUZsbGNIc1FENWJ2UmtBU2dqNWJ3d3BSX1c0RzBDSW9JeUtvRkJkZ2lfXzQ0QkdCSlIydlN4bHloZGowNTEtS3ZDVmJDTGVDeXZqUWFrWXRQOEnSAVtBVV95cUxPRFVGbGxjSHNRRDVidlJrQVNnajVid3dwUl9XNEcwQ0lvSXlLb0ZCZGdpX180NEJHQkpSMnZTeGx5aGRqMDUxLUt2Q1ZiQ0xlQ3l2alFha1l0UDhJ?oc=5",
-              "source": "토큰포스트",
-              "publishedAt": "2026-12-11T09:30:16.000Z",
+              "title": "미 국채가, 이벤트 경계+증시 살피며 소폭 강세",
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9pOW96ME95QnJuMldqWEluTWZHZ212bkZ2MjhLR0FSRjU5MG15U05iMnNCR1ZCdWhSWWdfekZDME5CU1R3U2dQQzBwTE1vMlpnTDVOZ1VDTlplVTVfUWFjWTZaMzhOVHNrdE5NdjM0QURzUQ?oc=5",
+              "source": "KB Think",
+              "publishedAt": "2026-12-14T13:47:30.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "G20 계기 中·EU 지도부 회동…시진핑 \"경쟁보다 협력 많아\"",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "시진핑 \"경쟁보다 협력 많아\"…EU \"中과 관계 우선순위에 둬\"(종합)",
+              "source": "연합뉴스"
+            }
+          ],
+          "span": "12.14",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "G20 계기 中·EU 지도부 회동…시진핑 \"경쟁보다 협력 많아\"",
+              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBGVmJUQ1NtZm1YeTd0V0J4VDctUnZyRzVHVlIzakFOenlYQzMtYXVGRmtNUS03WWVzZl94SVNScGdWT0dSU01ydWVIZGVMQ0NDeWlhN2FZNkNRbHowc2tuZHhn?oc=5",
+              "source": "매일신문",
+              "publishedAt": "2026-12-14T06:02:07.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "시진핑 \"경쟁보다 협력 많아\"…EU \"中과 관계 우선순위에 둬\"(종합)",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oZVBDeXFhYTFsa19NTWZKWDgyRDhOSXVtUG0yUlVFRVkyQWx2bmczcjNuQVFSd3QtVndobnl5VU9VR1hrSU5ZSGpSU1AzVXg3TlhobXl0Y1NTbGPSAWBBVV95cUxNTWZEOFRremw0SnEwbnJwYmRDTUlOQi1yOVdyc2FocmtuVWxXR3BBdWkwZW5XZk9McnAyd0NndG85cG9ka0FoVWFlN3c4SUtVdmlXdjNKQ056WjI2bUFaNUQ?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-14T02:43:21.000Z",
               "kind": "news"
             }
           ]
@@ -344,36 +311,36 @@
       "summary": "",
       "keywords": [
         {
-          "word": "탄도미사일",
+          "word": "개발",
           "count": 8
         },
         {
-          "word": "개발",
+          "word": "푸틴",
           "count": 7
         },
         {
-          "word": "이동",
-          "count": 6
-        },
-        {
-          "word": "합의",
-          "count": 6
-        },
-        {
-          "word": "대표",
-          "count": 5
-        },
-        {
-          "word": "반인도적",
-          "count": 5
-        },
-        {
-          "word": "범죄",
-          "count": 5
+          "word": "탄도미사일",
+          "count": 7
         },
         {
           "word": "러시아",
+          "count": 6
+        },
+        {
+          "word": "나토",
           "count": 5
+        },
+        {
+          "word": "사거리",
+          "count": 5
+        },
+        {
+          "word": "대표",
+          "count": 4
+        },
+        {
+          "word": "연합군",
+          "count": 4
         }
       ],
       "items": [
@@ -446,7 +413,7 @@
           ]
         },
         {
-          "title": "獨극우정당 대표 \"2차대전 연합군의 독일 공습은 반인도적 범죄\"",
+          "title": "獨극우정당 대표 “2차대전 연합군의 독일 공습은 반인도적 범죄”",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
@@ -455,19 +422,15 @@
               "source": "KBS 뉴스"
             },
             {
-              "title": "獨극우정당 대표 “2차대전 연합군의 독일 공습은 반인도적 범죄”",
-              "source": "헤럴드경제"
-            },
-            {
-              "title": "“독일 공습은 반인도적 범죄”…AfD 대표 발언 파장",
-              "source": "재경일보"
+              "title": "獨극우정당 대표 \"2차대전 연합군의 독일 공습은 반인도적 범죄\"",
+              "source": "파이낸셜뉴스"
             }
           ],
           "span": "12.13",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 4,
-          "articleCount": 4,
+          "sourceCount": 3,
+          "articleCount": 3,
           "articles": [
             {
               "title": "독일 극우정당 대표 “2차대전 당시 연합군의 독일 공습은 반인도적 범죄”",
@@ -484,17 +447,42 @@
               "kind": "news"
             },
             {
-              "title": "“독일 공습은 반인도적 범죄”…AfD 대표 발언 파장",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBYVktSXzZCdXltal9nMTNIMUdQTDgwNWpHaTBxOGtpZDZUeHA5ckNVMWJlZmlpbGZ1S2d3dmp0MUtKa01JMnJES2ZLYw?oc=5",
-              "source": "재경일보",
-              "publishedAt": "2026-12-12T23:24:00.000Z",
+              "title": "獨극우정당 대표 \"2차대전 연합군의 독일 공습은 반인도적 범죄\"",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XUTNwcno2eDRsRGlTbVJhRkRqNnlnQzR1Z0JyUW9kVGhyUXZkeXptc1RhUzQ5Y2dweWxrV0dvRHJMek85ZjREMlNjYWZieXlLT3h6MmJTRzg2QQ?oc=5",
+              "source": "파이낸셜뉴스",
+              "publishedAt": "2026-12-12T23:11:48.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "유럽 4개국, 26억 달러 상당의 패트리어트 요격 미사일 주문",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "나토, 4개국 몫 패트리어트 요격탄 26.7억 달러 발주",
+              "source": "데일리방산"
+            }
+          ],
+          "span": "12.15",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "유럽 4개국, 26억 달러 상당의 패트리어트 요격 미사일 주문",
+              "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTlVlVGZZOS1rV2hyeFJ0UG9SRmtBY1lxRHJNY0Y5VldsNnNTbVdwZkRVYTBYVGlCYWpFLTlyU243bEFldlI4TXBkT1I0eExBNWQtUl9RMjRZRTJqZWRLbDBONnY5WjEtdWVaLXk0dUZ3a2lxR3kyZmJxRGc5WmFDQUN2X3lSc29EMVRoN21wR1BXU1daNF91WUVkOVlBT2pDT3BDNTdHUDhxR0RmSl9mWVpkdjA?oc=5",
+              "source": "Laodong.vn",
+              "publishedAt": "2026-12-15T14:34:52.000Z",
               "kind": "news"
             },
             {
-              "title": "獨극우정당 대표 \"2차대전 연합군의 독일 공습은 반인도적 범죄\"",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBhZ3RlZjBOR2FfWC05VktsS1NPYVhpSU82TERBT0pQbVJobGFZQzdXVmJYZE1jUmtadk9QRHNldGNxbDlzeGRRZlk1RV82VUZPaTNuMWFwMUVOZVNCNUs0c9IBYEFVX3lxTFBhZ3RlZjBOR2FfWC05VktsS1NPYVhpSU82TERBT0pQbVJobGFZQzdXVmJYZE1jUmtadk9QRHNldGNxbDlzeGRRZlk1RV82VUZPaTNuMWFwMUVOZVNCNUs0cw?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-12T23:11:03.000Z",
+              "title": "나토, 4개국 몫 패트리어트 요격탄 26.7억 달러 발주",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA3R2Itd25YN1hZeWxIR19faFNEOVpsbU42eU9ldWFtUmMwOWJiRXp5TGlBQkd6dmd1VW1KOVR6V2tJOUFSMG5UMFRnaTZKX2xMcjFDNWtFNVRaM3hiY01rcEJmX3BlLWYwOEUtdC1vZG4?oc=5",
+              "source": "데일리방산",
+              "publishedAt": "2026-12-15T12:36:00.000Z",
               "kind": "news"
             }
           ]
@@ -564,48 +552,21 @@
           ]
         },
         {
-          "title": "EU, 국경을 넘는 군사 이동에 관한 새로운 규칙에 합의.",
+          "title": "1000㎞ 밖 표적 정밀타격, 프랑스 차세대 순항미사일 개발 착수",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
-          "span": "12.10~12.11",
-          "days": 2,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "EU, 국경을 넘는 군사 이동에 관한 새로운 규칙에 합의.",
-              "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNkZQaU9lbjB3ajM0c2NGUWU2NV80cUNVQWkzNG50WjRERWxLWF9HQlZqU0ZJOXhlaFVVbGZRVmZEaHgzWWhrcUNJaHd4d1EtcE5lT1VJYWRJdEZVNmpWREkyaHBYNEhVMF9qeDY2SkdvaERuSTltNWVhaUFDVlBlLTZRd1dkOXZSdldiQ0tkZw?oc=5",
-              "source": "Vietnam.vn",
-              "publishedAt": "2026-12-11T08:49:23.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "EU, 국경을 넘나드는 군사 이동성 강화를 위한 합의 도출.",
-              "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaUNLY0EzOTA2aW5mRWNYQUt6NldOYU9tbFBJMVFuMHNqb1VzR1JTMXpoLU1NQzBVSWZBZzZsRms3dnN4UkFzMlNYdE11TDZyVmJCZkptVzJ1VkdqTEZ2UlNoYm1jTXRONGNuYU5GVURYOUdSZ3lkVVBOakZybS0ySE0wd2JJZmRQS3BzNTFQN1djV2pGc25Ed1dnSQ?oc=5",
-              "source": "Vietnam.vn",
-              "publishedAt": "2026-12-10T14:00:03.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "[방산 위클리(Defence Weekly) GLOBAL] 세계 방산 매출 7,660억 달러 사상 최대…AI 기업의 부상과 유럽 재무장",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "12.14",
+          "span": "12.15",
           "days": 1,
           "hasPress": false,
           "sourceCount": 1,
           "articleCount": 1,
           "articles": [
             {
-              "title": "[방산 위클리(Defence Weekly) GLOBAL] 세계 방산 매출 7,660억 달러 사상 최대…AI 기업의 부상과 유럽 재무장",
-              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ILUNmUHhIRWVFbURFdWFTUjdSeU4yYVR3NE1oZDY4VkctX3JzQXRLenplMTZEeXJaeFYyMHRIeTYyaFNvaDhOZEYzNHVIdEY0Zlg3UWhuWVBwblo5a1J5T19aNDZxaHc2TzJwcw?oc=5",
-              "source": "https://www.climatepol.com/",
-              "publishedAt": "2026-12-14T10:12:49.000Z",
+              "title": "1000㎞ 밖 표적 정밀타격, 프랑스 차세대 순항미사일 개발 착수",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfdUNmY3NfNGJaMmRRT2NuLW9IVWp2bkI2UV9xNDlTbGhsTTRFa1M2S3d5RG5EMkdwR1R1c3FUVk1TRUlFaTJFS1JUZF9UWUJvMDIwTGp3dm9hM0F2RGhZWHE4bnlMQVZVcWQwaEwtX1E?oc=5",
+              "source": "데일리방산",
+              "publishedAt": "2026-12-15T12:00:00.000Z",
               "kind": "news"
             }
           ]
@@ -617,137 +578,216 @@
       "summary": "",
       "keywords": [
         {
-          "word": "극우",
-          "count": 11
+          "word": "시진핑",
+          "count": 16
         },
         {
           "word": "푸틴",
-          "count": 10
+          "count": 14
+        },
+        {
+          "word": "산업가속화법",
+          "count": 11
         },
         {
           "word": "트럼프",
+          "count": 11
+        },
+        {
+          "word": "부품",
           "count": 10
         },
         {
-          "word": "마크롱",
-          "count": 9
+          "word": "기업",
+          "count": 10
         },
         {
-          "word": "시진핑",
-          "count": 9
+          "word": "당부",
+          "count": 10
         },
         {
-          "word": "올트먼",
-          "count": 8
-        },
-        {
-          "word": "르펜",
-          "count": 8
-        },
-        {
-          "word": "버넘",
-          "count": 8
+          "word": "정상",
+          "count": 10
         }
       ],
       "items": [
         {
-          "title": "\"마크롱·올트먼·해리왕자·졸리…유명 인사 여권정보 유출\"(종합)",
+          "title": "李대통령, 멜로니 伊총리 만나 \"韓기업 유럽활동 협력 당부\"",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "\"마크롱·올트먼·해리 왕자·졸리 등 유명 인사 여권정보 유출\"...영국 정부 조사",
-              "source": "여성신문"
+              "title": "이 대통령, 이탈리아·폴란드 정상 만나 \"한국 기업 유럽활동 협력 당부\"",
+              "source": "대전일보"
             },
             {
-              "title": "마크롱·샘 올트먼·해리 왕자 부부·블레어 전 총리까지···유명 인사 여권 정보 유출 가능성",
-              "source": "경향신문"
+              "title": "李대통령, 멜로니 伊총리 만나 \"韓기업 유럽활동 협력 당부\"",
+              "source": "SPN 서울평양뉴스"
+            },
+            {
+              "title": "李대통령, 멜로니 伊총리에 EU 산업가속화법 관련 韓기업 협조 당부",
+              "source": "뉴스웍스"
             }
           ],
-          "span": "12.11~12.12",
-          "days": 2,
+          "span": "12.15",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 7,
+          "articleCount": 7,
+          "articles": [
+            {
+              "title": "이 대통령, 이탈리아·폴란드 정상 만나 \"한국 기업 유럽활동 협력 당부\"",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1rSzBRUVVJbFNOQVJ3bkRqeHR4LWZTenI1VkE0T210ZGZqTEJXY2FEMUJidHNVc2lMQmUtQ01tZV8wZjNsTmxGTnVrenh6b2RwSVdDdThJY3lRQU1xeVAwQW4tRWxkcWVyUXgxUnNSVQ?oc=5",
+              "source": "대전일보",
+              "publishedAt": "2026-12-15T08:53:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "李대통령, 멜로니 伊총리 만나 \"韓기업 유럽활동 협력 당부\"",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9mRTNYendQaEstcGxtLV9xallreGRWTEViWlZ4WWhjQmtxMXo1REtkNUhYc280R05LNktybExKcDRhbDQ5SnlPWjJjYlNyeGhWbG4yb2hZdGNialQ5OThBQ1ExT09uRUNXbjJv?oc=5",
+              "source": "SPN 서울평양뉴스",
+              "publishedAt": "2026-12-15T07:00:27.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "李대통령, 멜로니 伊총리 만나 \"韓기업 유럽활동 협력 당부\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12NGFWNkk1T3N6ZGVvbUNOeUNoOUNNUWhhb3M4WHg4TjJYUzViLXB6bkhuRm1nR21SY1R0RWQtTVFxZ1VJSklmOTlDVXV4elhwNTVjRDZ0S3VzZmfSAWBBVV95cUxNWmY0b1dUWGVsWGl5Wkt4cm9qbHZQZjdVd3VXWEIwWUZVY3EyOC1aZlZvUWVJV0tkQ1JzSEV2dXNZRG9ESlZ4Sk5yOW9PYmYtTXdTVUViZzlDeFZTZW10d2k?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-15T06:49:44.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "李대통령, 멜로니 伊총리에 EU 산업가속화법 관련 韓기업 협조 당부",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5MVHQ1dHhlWXAtX1J5cHAwY3BjVEpxanY2U00yaTZaYUx5UkNWaTQwMXA2dFZ2YUZOZXRrR0RIWVR3STRKOVMyTE80UjJhWUZFQ1hIeUx1dVp5WHQyTi1EM1VTN3lMWmNMcXhWcTdJRdIBc0FVX3lxTE9MR25VY0g4ajVncDlqcGRsYkNDYVpwOW15NlM3R0VFZkZMZDg2c2U4MmxxOFkybnFNYXppdjNSSGRPSE5ObHJkZmVNYXhQMVN6cWdlcXl4OHJmTFhtaHlsOVNNZFgyS0R4VFBJandDWFZySzA?oc=5",
+              "source": "뉴스웍스",
+              "publishedAt": "2026-12-15T06:47:24.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "이 대통령, 이탈리아·폴란드 정상과 회동…EU법 협조 당부",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9nc0c5bnF1ekJKdDNtWEdheE5mN3R4bWo4WWRSMVhYejJLeTRmeHRzcFRDQ2pxYXJyaE1SanRreVRNVnUwbjhOSS1XTl9vQ0RYSThQa3piZHJ2RERrR3NlNmJLZ044MUU?oc=5",
+              "source": "연합뉴스TV",
+              "publishedAt": "2026-12-15T06:47:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "李대통령, 伊·폴란드 정상 만나…\"EU 산업 가속화법, 韓 기업 협조 당부\"",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5VMXpQZkFBVnV1TWNJZTZYTnRheDIwSHFxYlB6MlQ1SHk0V3ZYcUpiVVVSWXZ5TjJWbkcwS1Q5aEg1QjFQRzlCTEc3N0taMlo4M1BVWmRmbzJoN1M2?oc=5",
+              "source": "뉴스핌",
+              "publishedAt": "2026-12-15T06:41:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "EU 산업가속화법 입법 막바지…정부·업계 공동 대응 강화",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "EU 산업가속화법 입법 논의 '막바지'…정부·업계 공동 대응 강화",
+              "source": "페로타임즈"
+            },
+            {
+              "title": "EU 산업가속화법 입법 막바지⋯정부·업계, 3자협의 대비 '원팀' 대응 강화",
+              "source": "이투데이"
+            }
+          ],
+          "span": "12.15",
+          "days": 1,
           "hasPress": false,
           "sourceCount": 3,
-          "articleCount": 4,
+          "articleCount": 3,
           "articles": [
             {
-              "title": "\"마크롱·올트먼·해리 왕자·졸리 등 유명 인사 여권정보 유출\"...영국 정부 조사",
-              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1yMmRLM1AwQ2F0SmNKY2tnVWR2NzdmTzRfOGw4dVVzTjVMeGtiamJqcmljYkpDRXEwdEMxdENMRDhPM01GYXBOMWdzZlFtUzVrNHJHa2JTVHE4ZjhPbzZIMzhsWGJTbW1RR005c1Uzbw?oc=5",
-              "source": "여성신문",
-              "publishedAt": "2026-12-12T00:28:57.000Z",
+              "title": "EU 산업가속화법 입법 막바지…정부·업계 공동 대응 강화",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5mSURuR2ZHUWd4WDZqODh4N3RhSXgxdUM1bklkNWtqcXBacGdnSDdEb0hhUWM5QUhqV2tPRGYyODJlcmVxM3BsUTNsU29XeUIycUtiMEpPN3JyMUFieGFzNkphaDI?oc=5",
+              "source": "매일일보",
+              "publishedAt": "2026-12-15T07:50:41.000Z",
               "kind": "news"
             },
             {
-              "title": "\"마크롱·올트먼·해리왕자·졸리…유명 인사 여권정보 유출\"(종합)",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sRXUyR1ZoNDN0amk5Z0g2WC1tOE81cTdmdjBGU1ZFaW1MX3ZOQUNNQzFjclB6MzZJVkctaWFGaDBiYUtCdFpqQXNXVjBLaDhSaFNXUC1aLWNjR3fSAWBBVV95cUxPZ3hCSUc5d0F0OXdIbUUyeXhDMTN0V1lLaGtjd1BhanBCOE9EMDZtWkJjYkJvVS1UVGhGRmozU0NpdF9oM0E1UF9HdzlBbEZHT3VramJTUVlCWEJaWi1Yc0Q?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-11T16:14:32.000Z",
+              "title": "EU 산업가속화법 입법 논의 '막바지'…정부·업계 공동 대응 강화",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1oT2EydlF1NEI3LWNMQ1ZYQXJPU2ZzVUl5d0NuS1dqRUwyWUExek9XRDNLcW9iUVJHRzFVaHZTTkxNWHNXTmJURmRpVVFOU3ozc0FpeGhZMkpYR3dULXczQkpVYlBfRXBHYk1TSg?oc=5",
+              "source": "페로타임즈",
+              "publishedAt": "2026-12-15T07:39:10.000Z",
               "kind": "news"
             },
             {
-              "title": "마크롱·샘 올트먼·해리 왕자 부부·블레어 전 총리까지···유명 인사 여권 정보 유출 가능성",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DeHA2Q0pBNnowaTdra1JCWllwVzgza1ZoaXhFLTFQUTNvSTRCMElvTTA0bFppNlNLYVIwOVNNYktUcG9KNTVMb1VjbzFnQ1lOUW1ubjBlN2ZfQQ?oc=5",
-              "source": "경향신문",
-              "publishedAt": "2026-12-11T07:02:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "\"마크롱·올트먼·해리왕자·졸리…유명 인사 여권정보 유출\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MS0V2aWwzU0pwSGxqaEpucEdPZnQwaEdTc0NOdFJVcVlRaFJiX3FYNTYxZGdwVlVUaFpQRkZJT1E2dlhBQTJyeEdwZDI2a0dqaDMtRFJFYUk2TzTSAWBBVV95cUxOWXpubThUUDQxTlJ2ZXVHUHRFc0RmaHpQMkZfUXRDYUtYSzZ2eHdfNjZTRHRFVDY2SUJlWVpaYTBHdlNoLThqRnVQMW51eVlEelVDdHRCNzhITDk3SDgwVjU?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-11T11:13:11.000Z",
+              "title": "EU 산업가속화법 입법 막바지⋯정부·업계, 3자협의 대비 '원팀' 대응 강화",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBKMDRiNXc5TnFqMVZhSjFzWVlDc3RjNGlCNDVxc0tYU2VlZzZDaHEzbUs4YXpsOXJUV2FWQzUtUWNCZ3E4dVczUkotc2ItWl9ZcS16TQ?oc=5",
+              "source": "이투데이",
+              "publishedAt": "2026-12-15T06:30:00.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "유럽의회 내 최대 정치그룹, 기독교 박해 국가 제재 촉구 : 국제",
+          "title": "루닛, 英 정부 주도 유방암 AI 임상 참여… 영국 여성 70만명 실증",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "유럽의회 최대 정치그룹, 반기독교 박해 국가 제재 촉구",
-              "source": "기독일보"
+              "title": "루닛, 영국 정부 주도 70만명 유방암 검진 AI 임상 참여",
+              "source": "파이낸셜뉴스"
+            },
+            {
+              "title": "루닛, 英정부 지원 '세계최대 유방암 AI 임상' 참여",
+              "source": "바이오스펙테이터"
             }
           ],
-          "span": "12.12~12.14",
-          "days": 2,
+          "span": "12.15",
+          "days": 1,
           "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
+          "sourceCount": 3,
+          "articleCount": 3,
           "articles": [
             {
-              "title": "유럽의회 내 최대 정치그룹, 기독교 박해 국가 제재 촉구 : 국제",
-              "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9uZkxONk9UeFpQSkdsQWlhbTdCZmhyLUdvOXdoeVRTYVRHSVlLY2ZqOTNrUHVpOXV0QlZ2SEtzekwwYS1QcW0xWXVOd2JyVmhiNWlqOGoxMA?oc=5",
-              "source": "크리스천투데이",
-              "publishedAt": "2026-12-14T09:26:02.000Z",
+              "title": "루닛, 英 정부 주도 유방암 AI 임상 참여… 영국 여성 70만명 실증",
+              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1lakN4OGdkMTVibWxTSFJXcGVGTEJzQmlLY3M0R1BIeWRCaGgyOEJjMzBuSWtiWExtcVRLVWVaVTRPYWVJUlA2OERTVHpyOXVWVDcyaHFWUWxrUEhjYk5lZTNn?oc=5",
+              "source": "이코노미스트",
+              "publishedAt": "2026-12-15T06:35:00.000Z",
               "kind": "news"
             },
             {
-              "title": "유럽의회 최대 정치그룹, 반기독교 박해 국가 제재 촉구",
-              "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9VYWQzblNqWlZnR2xYckJZMXFwMzZDdGsyeU5Md3dOOVNIemU4cldXbUJwVDZpTElXVnU2Uk1MMTlkRkp3TU1RUWI5eWliVW10LW5BbkFiQdIBXEFVX3lxTFBhYVJ5Y0ZQMnhPRkZHMjFJZWtHNnRHam1BOHZIU3FsYVNsaDh6WGEwZVNlQ0pOQ3AzZVhwUW4zaTV2WE5GSFlyclRrclN5aTZVcWYtN3FIdzc3ZzRm?oc=5",
-              "source": "기독일보",
-              "publishedAt": "2026-12-12T09:55:33.000Z",
+              "title": "루닛, 영국 정부 주도 70만명 유방암 검진 AI 임상 참여",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42WV82ZmJNd0UyZDlVRmgyUmR2OFhKRzhhZ2pVM1dPOE4zbEhKby16QVo1T0FreGhLWHVXVWM1dk1GZjA5bHh0eVp4SDNPZ290bVZmZzJONkQtUQ?oc=5",
+              "source": "파이낸셜뉴스",
+              "publishedAt": "2026-12-15T00:18:16.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "루닛, 英정부 지원 '세계최대 유방암 AI 임상' 참여",
+              "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE84U3lSRmdlZ1ExOHo3WXdOZzRWaHU5MW40RjdFdll5aXFUeS1za3I2MWdMRE4yY1BqclNkLUxKZVE1UUN1X2ktQXVBSFBVQUlQdVRYRThySQ?oc=5",
+              "source": "바이오스펙테이터",
+              "publishedAt": "2026-12-15T00:16:00.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "시진핑 주석, 메르츠 독일 총리와 회견",
+          "title": "시진핑 주석, 버넘 영국 총리와 회담",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "메르츠 독일 총리와 회담하는 시진핑 주석",
-              "source": "뉴시스"
+              "title": "시진핑 주석, 메르츠 독일 총리와 회견",
+              "source": "인민망 한국어판"
             }
           ],
           "span": "12.14",
           "days": 1,
           "hasPress": false,
           "sourceCount": 2,
-          "articleCount": 2,
+          "articleCount": 3,
           "articles": [
+            {
+              "title": "시진핑 주석, 버넘 영국 총리와 회담",
+              "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ZM21oUzB0NGlYTXlaNlRjaS1ubzlDSEFaTldlbTRCRzBpMzd1ZU1kTGNfaklsU2QtNFBYd3VONzFlNjZvcFRDd2daeFctM2dWWHlBVHRZdVBqTnhPbGtESjNnOA?oc=5",
+              "source": "国际在线",
+              "publishedAt": "2026-12-14T08:57:43.000Z",
+              "kind": "news"
+            },
             {
               "title": "시진핑 주석, 메르츠 독일 총리와 회견",
               "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5udTdLUE9SXzNHN3pXbm52YTFDQW5NUVc1T3h0NUNodkREUGFRNGhic21MSkdTN19mR3lMempHTlVTQVJaTm1QNF9OYU1RSzNoVlBidi1va0o2QTZ2V040ankyNkZQcS0tVVEw?oc=5",
@@ -756,106 +796,74 @@
               "kind": "news"
             },
             {
-              "title": "메르츠 독일 총리와 회담하는 시진핑 주석",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9paU90TzJqWG5BY1BPMlBPODV4cExrcXJDazhPUWJ5Q2RBVC15TjV2VTBpUTBnbWJoeUlBbGsyNDlFalJhWkVwSDZRS082bGhLUnZIeXd6ZWFFc1BDOS1ITQ?oc=5",
-              "source": "뉴시스",
-              "publishedAt": "2026-12-14T03:18:07.000Z",
+              "title": "시진핑 주석, 앤디 버넘 영국 총리와 회담 예정",
+              "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9IUGJzcG8tYml4dG5wOERZSUFVempFYS1LT3VTVk5ZeHhkZnVMdF9RbU1BUjkxdEY3SEt5NWxLT1ZXUTZzaUs4R0hEZUhqMzFLYnVqTU05QXo1R2ZteFl1V2c0bw?oc=5",
+              "source": "国际在线",
+              "publishedAt": "2026-12-14T05:56:07.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "英총리, G20서 푸틴과 정면충돌 예고… “면전서 우크라 침공 규탄할 것”",
+          "title": "EU 산업가속화법 상임위 통과…정부, 한국산 차량·부품 동등 대우 요구",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "英총리 \"푸틴 G20 화상참석시 면전서 우크라 침공 규탄할 것\"",
-              "source": "연합뉴스"
+              "title": "EU 산업가속화법 막바지…정부, 韓 완성차·부품 동등 대우 요구",
+              "source": "뉴스1"
             }
           ],
-          "span": "12.14",
+          "span": "12.15",
           "days": 1,
           "hasPress": false,
           "sourceCount": 2,
           "articleCount": 2,
           "articles": [
             {
-              "title": "英총리, G20서 푸틴과 정면충돌 예고… “면전서 우크라 침공 규탄할 것”",
-              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAzb2JvZm1MZ1VlNFFDdG4zelNleHZzcDZCc1ZQY1p3RmF5MW1XRk0xY0d1TnplMlAyOW5tZ0RkZVF3QmU1bi1nbTVYSkx1T1BM?oc=5",
-              "source": "문화일보",
-              "publishedAt": "2026-12-14T01:50:16.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "英총리 \"푸틴 G20 화상참석시 면전서 우크라 침공 규탄할 것\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GUmxSeHhtTHNwWHhRYTBWY0MzWl9sSllRMGRBZDBZckE3UEtYVEZpMVhvYUx1eHd5eHJCeUo5RDVCdzNNS01QaEkyaE03VkRjVzFCdmcwejVtYnfSAWBBVV95cUxPZkRwX3pRblF5UkY5VTRkSFRKWFN5QXVKaTF5am0wNENUbHZ5NXFpaXRSOUVzb0EzNVhHZ2wzMklDNFhtaXJzMUNIblZVeEpSeGh3bExHTXNBSnlqR2UyLTc?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-14T00:39:22.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "G20 가는 英·佛 정상, 트럼프 리조트 초청받고도 ’외부 숙소’ 선택",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "G20 가지만 트럼프 리조트는 'No'…영·프 정상 외부 숙소 선택",
-              "source": "연합뉴스"
-            }
-          ],
-          "span": "12.13",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "G20 가는 英·佛 정상, 트럼프 리조트 초청받고도 ’외부 숙소’ 선택",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBweG8wXzVSODV2VTU1Q1FTYnRCY0tJNmVwR2JKdTZQTWpfZmJKaXdvenlVZEM2Q3dQeVRtZkdlQTZ3OUZsbHo2anlTalMxRl93SXhTTmtyN00tX1V1RENld0JfYVNFRFU?oc=5",
-              "source": "연합뉴스TV",
-              "publishedAt": "2026-12-13T05:36:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "G20 가지만 트럼프 리조트는 'No'…영·프 정상 외부 숙소 선택",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1QcGJRVHRQbmlJQ3FqNWtFUzVDNVJNUmt0ZzRBcGNJR2ZjSlluZTJCNlFOWkpPeElfUHdMWGYtWGpDRkdOVVZmbjZHRlJvcVM5ZlBiV2FxTG9JbGfSAWBBVV95cUxQaTI3dGIwUDdBeDAwZzhacW9jdDd6M2V6OVVaQlhiUG50ZHN4UTdsMU1pTFBMQ1MzYWFqeXdScWdoQ3JJaXlDNTc3eWg3Xzk1cGpSUE9QcHJXaUZXSTB2WGk?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-13T01:53:01.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "영국 번햄 총리, G20서 AI 안전 기준 제안…2027년 ‘맨체스터 협약’ 추진",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "영국 버넘 총리, G20서 글로벌 AI 안전 협약 추진",
-              "source": "Investing.com 한국어"
-            }
-          ],
-          "span": "12.13",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "영국 번햄 총리, G20서 AI 안전 기준 제안…2027년 ‘맨체스터 협약’ 추진",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TSmdCbHdwbXk2cDR5bE1KNjAwcDR6V0pSbjBSTXpqSVp6UThPRC1peUctZDFlNFByb2lkRXUyVXMyZTdXZEVlZVBVN1JEZXZiSExhTWQ2QTllNVpFeFo0S0w3VEFQODg?oc=5",
+              "title": "EU 산업가속화법 상임위 통과…정부, 한국산 차량·부품 동등 대우 요구",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5mdV9lRm9SbDV6NkRCUG9nTjVaZEdBTENmVXBZS0wxMDFUVW5sZ2VLR0llUjRqMXhLajdlRXZqN2o1ZkdUMV9ac2M2Q0RaMW1KQkdCSVlFQmNJVFlzR1hSRS0wd1NuMEU?oc=5",
               "source": "제민일보",
-              "publishedAt": "2026-12-13T02:13:34.000Z",
+              "publishedAt": "2026-12-15T10:22:32.000Z",
               "kind": "news"
             },
             {
-              "title": "영국 버넘 총리, G20서 글로벌 AI 안전 협약 추진",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8yUkQtRGsxcjRWN21TQ0pkT3lFSjE0T0hGQnE1Z2RENmt2Smk2REN6VUZtMjFRT3lVWnU2TEprWk1Rbk1zbUVYektvUHRNNGxkUXJ5b1FDQkVxay14VzBPOUloM3VEWmRYX0E?oc=5",
-              "source": "Investing.com 한국어",
-              "publishedAt": "2026-12-13T02:08:00.000Z",
+              "title": "EU 산업가속화법 막바지…정부, 韓 완성차·부품 동등 대우 요구",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9kcHU1RUNGZmQ2LVU5eTVMYmM4UWluRU9iUEhncHViR01Jb0o4dk1QaWVLM29UR01CTVg0VVJXVXlvS1RMX1lwemtmY19fQmNtQV9xRw?oc=5",
+              "source": "뉴스1",
+              "publishedAt": "2026-12-15T07:02:19.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "EU, 한국 車부품 '유럽산' 인정 추진…완성차는 제외",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "EU, 한국산 車부품 유럽산 인정 추진…배터리 원산지는 여권으로 증빙",
+              "source": "임팩트온"
+            }
+          ],
+          "span": "12.15",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "EU, 한국 車부품 '유럽산' 인정 추진…완성차는 제외",
+              "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE04RlRvbFEzREVVa3FnbzItYWhYVEozR3IteHJOS3VCMkZERGRwVVNBVmpiakJtWGprbXdIeE04SHJsaXNjLU9BMC1OUjBMQQ?oc=5",
+              "source": "전자신문",
+              "publishedAt": "2026-12-15T10:10:25.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "EU, 한국산 車부품 유럽산 인정 추진…배터리 원산지는 여권으로 증빙",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ESFpuR0NrdU16RjRlWGIzZGZGSlZLdG1ZTjFlc3VmZEVDMkFpR0pyNkRTRHVwQmU2TFd3MF9peEpJcTdMVXJsb2xDR0VGcHlXUW5sS01qdDEwSjBxVG1odmhWb2NZcnNQcmc?oc=5",
+              "source": "임팩트온",
+              "publishedAt": "2026-12-15T02:42:57.000Z",
               "kind": "news"
             }
           ]
