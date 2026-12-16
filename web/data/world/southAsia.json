@@ -2,14 +2,14 @@
   "region": "southAsia",
   "label": "남·동남아시아",
   "range": {
-    "from": "2026-12-10",
-    "to": "2026-12-16"
+    "from": "2026-12-11",
+    "to": "2026-12-17"
   },
-  "updatedAt": "2026-12-15T21:35:56.020Z",
+  "updatedAt": "2026-12-16T21:00:19.625Z",
   "ai": false,
-  "overview": "최근 1주 남·동남아시아 관련 국내 언론 기사 261건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 경제 분야의 「트럼프 \"인도·베트남과 무역협정 체결할 것\"」(기사 12건)입니다.",
+  "overview": "최근 1주 남·동남아시아 관련 국내 언론 기사 260건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 정치 분야의 「롯데몰 하노이, 베트남 정부 장관 표창 수상」(기사 13건)입니다.",
   "stats": {
-    "articles": 261
+    "articles": 260
   },
   "themes": {
     "economy": {
@@ -22,102 +22,34 @@
         },
         {
           "word": "트럼프",
-          "count": 26
+          "count": 23
         },
         {
           "word": "미국",
-          "count": 24
+          "count": 20
         },
         {
           "word": "체결",
-          "count": 15
-        },
-        {
-          "word": "서명",
-          "count": 14
-        },
-        {
-          "word": "철폐",
-          "count": 14
-        },
-        {
-          "word": "공산품",
           "count": 13
         },
         {
-          "word": "승인",
-          "count": 11
+          "word": "서명",
+          "count": 12
+        },
+        {
+          "word": "철폐",
+          "count": 10
+        },
+        {
+          "word": "미국산",
+          "count": 10
+        },
+        {
+          "word": "타결",
+          "count": 10
         }
       ],
       "items": [
-        {
-          "title": "트럼프 \"인도·베트남과 무역협정 체결할 것\"",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "미국, G20 정상회의 계기로 인도·베트남과 무역 협정 진전",
-              "source": "VOA 한국어 홈페이지"
-            },
-            {
-              "title": "G20 무대서 실리 챙긴 트럼프…인도·베트남과 무역협정 체결",
-              "source": "머니투데이"
-            },
-            {
-              "title": "트럼프, 인도·베트남과 무역협정 체결... \"모디 4선 도전하면 내가 지지\"",
-              "source": "한국일보"
-            }
-          ],
-          "span": "12.14~12.16",
-          "days": 3,
-          "hasPress": false,
-          "sourceCount": 11,
-          "articleCount": 12,
-          "articles": [
-            {
-              "title": "미국, G20 정상회의 계기로 인도·베트남과 무역 협정 진전",
-              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5DX3ZxVVpBd01lZkYyOU5VaTlOeUZ0Z01aU2I1SS00ZnFpbV9XVC1IMVI5WUR3SFRGSmVmR3VuZzFUT2VGZW1lbW53WGFCVW1T0gFTQVVfeXFMTmhkTkxmRXN3aVg5MmQ5NmZVckF0MGozSHA0M21qYUxHeWtWdklKcjA5WVNUa2FLMUkxU2VBa1RaQXFUX1QzMVZEYnhZekp1WmlLT00?oc=5",
-              "source": "VOA 한국어 홈페이지",
-              "publishedAt": "2026-12-15T19:38:44.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "G20 무대서 실리 챙긴 트럼프…인도·베트남과 무역협정 체결",
-              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE92YWMzeXlxUGEzOVpBUGc3OTRuMUV0Vi1KYkNxNW5pczJvUlZzUjlSaDUwT1F6c2oySmdabHhIQmxhZkJHN2FHNWpfeUpoOWJGNDA0Wnd5MTk1OS1wa3hIQmxGbWxxanB00gFuQVVfeXFMT21hSlhHR2tLVi1RbDlEQkRqSGE3QTBYMGQ0TlFfTlFDRWwwaHBQa2ZWcjlaYldGRFFsdGxVOEh6dGNIWmVLUlliUzlWWC1melB1QWNGSmJhdG5WY3RvQ2hkNlFta3djdDZrVkk2UUE?oc=5",
-              "source": "머니투데이",
-              "publishedAt": "2026-12-15T06:36:55.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "트럼프, 인도·베트남과 무역협정 체결... \"모디 4선 도전하면 내가 지지\"",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9WZFhtZHZzVFBCY3hwRjVsWlVTUmdObTFXQWIwZWFxVmFEY0NOeHhhR0ljSnlPOXBqLXBPWUp4Njl6c21hS2x5Q1oyMTAtU0c3YmlMVXdwaXJzY1FNV1pwMUg4UlpmdEVhWm15TTJn0gFzQVVfeXFMTVplUEM2czY5NHJaS1drdm1xOG5mNGlCc3Y5eTliTUd6QmNmcjh3SkhCWjMzWW93X3BQVGE5UU9aZGMtRi1WaEhWNllyMi1YUHNfcFFrZTNaNDNQeEViandzZUtUQXp4Zmk1V3Z0ZjhZUzBiSQ?oc=5",
-              "source": "한국일보",
-              "publishedAt": "2026-12-15T05:32:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "트럼프, G20 정상회의서 인도·베트남과 잠정 무역협정 체결",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1mNzQ0eERKWEw0TFFPUTJUd202QXh2MFVlR2lJWGJUaXFTaUF5V1Q2dGVwci1NSnU5WlE3YUN1ZDZFaHBNckdKQk1UeU1wbnZLM3cwMktZZkJ0QTJ1VmhfUXZ6UE5RZ3FqVmc?oc=5",
-              "source": "Investing.com 한국어",
-              "publishedAt": "2026-12-15T05:11:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "트럼프, G20서 인도·베트남과 무역협정…\"역대 최대 협정\"",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE55V2xIWm1ncHY0MjFpYnU5UmhrSzJUc09udEc1SG9iN2R5X0FWcUFHZWZRVTJEQzN3Q2Q4U3N5UXlGOWlGNWluaTdIcXFjcHpxUTM5U0lVcXdhamZFN1FMUg?oc=5",
-              "source": "아시아경제",
-              "publishedAt": "2026-12-15T01:06:07.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "트럼프, G20서 인도·베트남과 무역협정…\"美항공기·농산물 구매\"",
-              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBZbHlhYUJXRVItOXRtdmg5WWx2Y2pWNlFJUmRLMllIWkdrX25INW9IemFXbGdhWFFaQndJYnZlUkUyeHhvRG1ySVY0VGtkeXFLaFBwTl9pYmQ?oc=5",
-              "source": "뉴스1",
-              "publishedAt": "2026-12-15T00:42:22.000Z",
-              "kind": "news"
-            }
-          ]
-        },
         {
           "title": "美 G20서 잇따라 무역협정…베트남 관세 0%·튀르키예 F-35 승인(종합)",
           "summary": "",
@@ -158,7 +90,7 @@
             },
             {
               "title": "美 G20서 잇따라 무역협정…베트남 관세 0%·튀르키예 F-35 승인(종합)",
-              "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1DZ3BSSFdtakJRUmVsOEJnN2pGZUZDS01wTWxRMlRFQV9qenp4Z1dLM2R2c29mR21MVXQ5RkNQeTZ5VUJwdmgxU29FYkVaQWE3SkZKRDk3NmdRVjdqZlppanRUUDltRjVTU01vTkNIdkl1RFN4aDQ5VG4tQ0hHZw?oc=5",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HR2hvbUJCRlYzTEhpaGNiWkxPajMzTWpVOUhBTVIxX2VfclYzVmhoeVFBTlljcl9XbVMwbW43RjBVbHgxZmhVVTNPRVlCQzdLaTFUZWlKV0FDU3fSAWBBVV95cUxQdDRyVzl4ZVRnZDFwRFA5eklnYW5Jemx6VHZTTEN5R1NFX3hpWTRfWlh3QUdMQlB0ZTZlZkdHU3ZBXzlmRGwtU28tNHlFNDg1SnBoaUFINUViY2x5Nkdwejk?oc=5",
               "source": "연합뉴스",
               "publishedAt": "2026-12-15T13:40:40.000Z",
               "kind": "news"
@@ -187,137 +119,155 @@
           ]
         },
         {
-          "title": "“베트남, 美 공산품 관세 0% 철폐”…G20서 협정 서명",
+          "title": "트럼프 \"인도·베트남과 무역협정 체결할 것\"",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "베트남, 美 공산품·농산물 관세 철폐...G20서 무역협정 서명",
-              "source": "메트로신문"
+              "title": "트럼프, G20서 인도·베트남과 무역협정…시진핑과 무역휴전 연장 추진",
+              "source": "아시아투데이"
             },
             {
-              "title": "美 공산품에 관세 '0%'…베트남, G20서 무역협정 체결 예정",
-              "source": "미래경제"
+              "title": "G20 무대서 실리 챙긴 트럼프…인도·베트남과 무역협정 체결",
+              "source": "머니투데이"
             },
             {
-              "title": "美무역대표 \"베트남, 美공산품 관세 전면 철폐\"…트럼프와 G20서 서명 예정",
-              "source": "조세일보"
+              "title": "트럼프, 인도·베트남과 무역협정 체결... \"모디 4선 도전하면 내가 지지\"",
+              "source": "한국일보"
             }
           ],
-          "span": "12.14",
-          "days": 1,
+          "span": "12.15~12.16",
+          "days": 2,
           "hasPress": false,
           "sourceCount": 6,
-          "articleCount": 6,
+          "articleCount": 7,
           "articles": [
             {
-              "title": "베트남, 美 공산품·농산물 관세 철폐...G20서 무역협정 서명",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE45dU9rWVlBNTZEcnoyb2Nvc3dncnRuNFlTZGhSRTdaVXcydUNYdWZ6OUpsbFBybWpxNmhTYjh0SktrT2VpS09KYTlOVXhTVXBPSTJ2RXlIR001c294Snl1aQ?oc=5",
-              "source": "메트로신문",
-              "publishedAt": "2026-12-14T01:00:26.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "美 공산품에 관세 '0%'…베트남, G20서 무역협정 체결 예정",
-              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAtdC1BQXdiT1Myd1pRckNGTnRtM2V3NXZIdWRONmlCdzUxLUZCeGpLc19WUUhfSjVYZi1MQlAwa3RZdThMTWFTb1BnMXhZTnJEa3p4VW80blZvTjVMSEN4b19BdXpWNktVY0tjZg?oc=5",
-              "source": "미래경제",
-              "publishedAt": "2026-12-14T00:35:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "“베트남, 美 공산품 관세 0% 철폐”…G20서 협정 서명",
-              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5EbV9DYW9MUXVFellIeVRlU0JJQXExZmZ6UXJOMmxSZnhIWV9xcnJSQmk0RVlycEZaVTJMR2hBUThtSXZVNE4tcm5uT3VNZEdMRDBKVmlBOFZvNkdlXzRhMWNjY3dsbU5tVkNBTQ?oc=5",
+              "title": "트럼프, G20서 인도·베트남과 무역협정…시진핑과 무역휴전 연장 추진",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1mZmlxTTVDOXdVQmtKRnpMWHBXTXJMaUtUMDU3aExvVlhJbXRCQzhSNEZzbl9UNnVSUGNnY0U4UHRJRF9BU3d0ZVhCVURhSV9GMXdYeHZya1gyUUZqMF9KdW9VVkluemNmSU5RLU93?oc=5",
               "source": "아시아투데이",
-              "publishedAt": "2026-12-13T23:43:41.000Z",
+              "publishedAt": "2026-12-15T17:04:00.000Z",
               "kind": "news"
             },
             {
-              "title": "美무역대표 \"베트남, 美공산품 관세 전면 철폐\"…트럼프와 G20서 서명 예정",
-              "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DUDVYeXdtZlowUktCemNyd2ZuejR6MjdfdXdDeWhaNlZnSTdTdHZIZmZnTWVFV1Z5SkRlNFZtQWdZeW5yN3RkVFpWWlVzUWQ3YS1Rd2Y5SWhSRjNFOVNN?oc=5",
-              "source": "조세일보",
-              "publishedAt": "2026-12-13T23:06:13.000Z",
+              "title": "G20 무대서 실리 챙긴 트럼프…인도·베트남과 무역협정 체결",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE92YWMzeXlxUGEzOVpBUGc3OTRuMUV0Vi1KYkNxNW5pczJvUlZzUjlSaDUwT1F6c2oySmdabHhIQmxhZkJHN2FHNWpfeUpoOWJGNDA0Wnd5MTk1OS1wa3hIQmxGbWxxanB00gFuQVVfeXFMT21hSlhHR2tLVi1RbDlEQkRqSGE3QTBYMGQ0TlFfTlFDRWwwaHBQa2ZWcjlaYldGRFFsdGxVOEh6dGNIWmVLUlliUzlWWC1melB1QWNGSmJhdG5WY3RvQ2hkNlFta3djdDZrVkk2UUE?oc=5",
+              "source": "머니투데이",
+              "publishedAt": "2026-12-15T06:36:55.000Z",
               "kind": "news"
             },
             {
-              "title": "美무역대표 “베트남, 美공산품 관세 전면 철폐…새 시장 열린다”",
-              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1vd0RDUjJtTS1ibFF6RFU5RE13aTVHcmFGU3ZUNS0yZkdtMGhPUHRXbzFkc1A0SHlfc3R4NFF6WkZBd2FDX09nSl9ESW9rS2JRNzhhRQ?oc=5",
-              "source": "이투데이",
-              "publishedAt": "2026-12-13T22:22:00.000Z",
+              "title": "트럼프, 인도·베트남과 무역협정 체결... \"모디 4선 도전하면 내가 지지\"",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9WZFhtZHZzVFBCY3hwRjVsWlVTUmdObTFXQWIwZWFxVmFEY0NOeHhhR0ljSnlPOXBqLXBPWUp4Njl6c21hS2x5Q1oyMTAtU0c3YmlMVXdwaXJzY1FNV1pwMUg4UlpmdEVhWm15TTJn0gFzQVVfeXFMTVplUEM2czY5NHJaS1drdm1xOG5mNGlCc3Y5eTliTUd6QmNmcjh3SkhCWjMzWW93X3BQVGE5UU9aZGMtRi1WaEhWNllyMi1YUHNfcFFrZTNaNDNQeEViandzZUtUQXp4Zmk1V3Z0ZjhZUzBiSQ?oc=5",
+              "source": "한국일보",
+              "publishedAt": "2026-12-15T05:32:00.000Z",
               "kind": "news"
             },
             {
-              "title": "베트남, 美공산품 관세 0%로 낮춘다…\"G20서 무역협정 서명\"",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE11bmY4ZUh6ODI0OVUwc3Z6Vi1FUEkwaW1sQ0xaa2NrQ1JNTm1TRHVoSFlsSGMwQ2tubGZrUFd4b2hjUzFxY0xCN3RHYzVwWFBxYzRIbEZ2YXR2TEpnWEd1WA?oc=5",
+              "title": "트럼프, G20서 인도·베트남과 무역협정…\"역대 최대 협정\"",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE55V2xIWm1ncHY0MjFpYnU5UmhrSzJUc09udEc1SG9iN2R5X0FWcUFHZWZRVTJEQzN3Q2Q4U3N5UXlGOWlGNWluaTdIcXFjcHpxUTM5U0lVcXdhamZFN1FMUg?oc=5",
               "source": "아시아경제",
-              "publishedAt": "2026-12-13T21:06:03.000Z",
+              "publishedAt": "2026-12-15T01:06:07.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프, G20서 인도·베트남과 무역협정…\"美항공기·농산물 구매\"",
+              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBZbHlhYUJXRVItOXRtdmg5WWx2Y2pWNlFJUmRLMllIWkdrX25INW9IemFXbGdhWFFaQndJYnZlUkUyeHhvRG1ySVY0VGtkeXFLaFBwTl9pYmQ?oc=5",
+              "source": "뉴스1",
+              "publishedAt": "2026-12-15T00:42:22.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프 \"인도·베트남과 무역협정 체결할 것\"",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5VQmVocFJhUG54ZG1NaUdIZjJmOUpxVURhd0VfUEpHaU9uOXZnS2Z0cVIwRTlET2JfUjJONXZqMGFLVHhvYTNaTWRSR3M2cHhnVFYwZDRtYWhoUUt2?oc=5",
+              "source": "뉴스핌",
+              "publishedAt": "2026-12-14T20:03:00.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "캐나다·인도, 교역 95% 이상 관세 인하",
+          "title": "트럼프, 인도·베트남과 잇단 무역협정 서명… 인도 \"5년간 미국산 5000억달러 구매\"",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "캐나다·인도 \"교역 95% 관세 철폐\"…트럼프 관세에 탈미 가속",
-              "source": "이데일리"
+              "title": "미국·인도 무역협정 타결…인도, 향후 5년간 5000억달러 규모 미국산 제품 구매",
+              "source": "뉴스워커"
             },
             {
-              "title": "캐나다·인도 무역협정 타결, 교역 95% 관세 인하·철폐",
-              "source": "글로벌이코노믹"
-            },
-            {
-              "title": "트럼프가 맺어준 관계… 캐나다·인도, 관세 95% 인하·철폐",
-              "source": "한국일보"
+              "title": "트럼프, 인도·베트남과 연이어 무역협정 서명식",
+              "source": "뉴시스"
             }
           ],
-          "span": "12.13~12.14",
+          "span": "12.15~12.16",
           "days": 2,
           "hasPress": false,
-          "sourceCount": 6,
-          "articleCount": 6,
+          "sourceCount": 3,
+          "articleCount": 3,
           "articles": [
             {
-              "title": "캐나다·인도 \"교역 95% 관세 철폐\"…트럼프 관세에 탈미 가속",
-              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNS01xWFJQTTh6bEJZbEdHX0hGMERhZmhjZ0Z4MlN3Q21GaHBxNk9UWlhjbkczS3hzYmR5aXhnM3pvOVNUeGh4QklROEo2VmtKRlFqZ1JxRE1nNFdBN1c4bUwtUGIyTWtob1BrQlJ6d3VacjFNam5nemJCYXZYYnZEcw?oc=5",
-              "source": "이데일리",
-              "publishedAt": "2026-12-13T22:56:21.000Z",
+              "title": "트럼프, 인도·베트남과 잇단 무역협정 서명… 인도 \"5년간 미국산 5000억달러 구매\"",
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB6THUtQUVkU0dleTY5bXUtUDNiYjZPaUZGNldiQUhwMjdjUGNGbVFZcmFzWk1xd0pVMkc0YXRyTFZGLXN2alpJaEh3ZHZBcXVJNTducHF4ZHFiMkFXdGRjRkJFWGFTV25YaEl2cVZmNWwzUQ?oc=5",
+              "source": "https://www.newscenterkorea.com/",
+              "publishedAt": "2026-12-16T00:01:09.000Z",
               "kind": "news"
             },
             {
-              "title": "캐나다·인도 무역협정 타결, 교역 95% 관세 인하·철폐",
-              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONGF6X2UyN18ta1dnRHctaWsxeERXaFRDNVJCdDREampfRDNyQVQwYUpCam9PNEk2WHFnY3FKN01qSjVjc3M4TnBGOTY5WTAwUThKLVo4VzNya2RfZVNfeGtUdkZ5cnA4NDFSRVJfdHZHcDV1a2RwdUdMTExtM1ozZTFn?oc=5",
-              "source": "글로벌이코노믹",
-              "publishedAt": "2026-12-13T21:56:30.000Z",
+              "title": "미국·인도 무역협정 타결…인도, 향후 5년간 5000억달러 규모 미국산 제품 구매",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1SUDZ6SGtXdkFGTWJVWDhnR1BXeHp4bXFCbUx0eHVpdTJObUtWa3BMZkd0YW1FSUZkbS14LWVBWnh5NXp5c2lMeVRTazBLZmxiZHJGV2NPSzZSYW9tektFMkZjUkpfSENYWnIyeGVIMWLSAXRBVV95cUxOUVphczFrMlQ0T3hWbDN3RWx5dGxlTWRtRGJaZHBmN1libldDYkZaQXJmbUp6UTlIeGcwbmx1U3JPcUowOGZFYUFfOGRrSncwN2xMb001U3VsWmFlWWF0QUpPUFdoTzh1QkhjS2xGLXRHeUgtVw?oc=5",
+              "source": "뉴스워커",
+              "publishedAt": "2026-12-15T02:11:17.000Z",
               "kind": "news"
             },
             {
-              "title": "트럼프가 맺어준 관계… 캐나다·인도, 관세 95% 인하·철폐",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1qdkhQa0cxZlEwaE15MkNtSEN6akhZVUNLXzdUcERCbFRXQUsyTmlMQXBjMmNLaVlybFFxSGZmZTNvR1FQMkp5TTBhUl9ZTi1Od0N1NmE0RTQ4anlDSk54d2FEX2VaWjkzOFNPRVJn0gFzQVVfeXFMT2t1MVVsUnVjQVJmNjA2OFIzMnNNeXVoTkw2TVdRT0pCOXNYNldfajdtR1l0RnlJZGt2OFh2UVZBLUNQT0pqOTl2WFNTT2E1SGdyeEhZaEViZTc3Y1lEakJUUVlKWUduay00NkhuaVBmTzhlRQ?oc=5",
-              "source": "한국일보",
-              "publishedAt": "2026-12-13T12:23:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "캐나다·인도, 교역 95% 이상 관세 인하",
-              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE44VU9tNkFNWG5GdVFwdUREZXZKV3dIa3lPZ1BUS1VJZTNTR3AzQzdpaWpyVmI3cThfX1ptZWZkMVB1TlBoc0hEa2x1cE9heXBIMWc?oc=5",
-              "source": "매일경제",
-              "publishedAt": "2026-12-13T08:14:57.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "캐나다·인도, 경제동반자협정 협상 타결…관세 95% 이상 철폐",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE15VFJpaUo1Tk50SzNyMGZiUTU4N0JhdDhHNzRXdjdxRkxodlpEWkQyNmFxNDh3MkZhMEN4a1pPS3hGRnlQQURlQ3pDWWxabFg2Q0pTdnVZaUFCcm5kMnctWtIBeEFVX3lxTE85T183RjBzd1Q1aHlQRGxKY2ladEVzeV9JYk9jYWFiejRJRnlxOWJtZzFIcWVCcEVVZG9iNXIzSU1xc2IwSFFkYUdzRl9RV2lKdDB5WEhrcjNqbzNMM0gzRDU4M0Q1T3FqYVhjbi1MZXZaa0VvZVAyQQ?oc=5",
+              "title": "트럼프, 인도·베트남과 연이어 무역협정 서명식",
+              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBuSW5Mb2ZoZ0J5Sm41UncxeGJNbEU5MGxGbC1wOEdCRkNveTBJSFBxWmlleG5PcXI2WXpxWVR3UHh4Tk9ienAwRVlBeXZZOHFaMTlrYllHMHdTYWxRR3ExWnBFSG9RXzUtaWpFTlVYSDROOW1rSnNhYdIBeEFVX3lxTFBuSW5Mb2ZoZ0J5Sm41UncxeGJNbEU5MGxGbC1wOEdCRkNveTBJSFBxWmlleG5PcXI2WXpxWVR3UHh4Tk9ienAwRVlBeXZZOHFaMTlrYllHMHdTYWxRR3ExWnBFSG9RXzUtaWpFTlVYSDROOW1rSnNhYQ?oc=5",
               "source": "뉴시스",
-              "publishedAt": "2026-12-13T06:39:22.000Z",
+              "publishedAt": "2026-12-14T23:23:31.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "미국, G20 정상회의 계기로 인도·베트남과 무역 협정 진전",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "트럼프, G20 정상회의서 인도·베트남과 잠정 무역협정 체결",
+              "source": "Investing.com 한국어"
+            },
+            {
+              "title": "미국·베트남, G20 정상회의 계기 무역협정 체결 예정…이르면 14일",
+              "source": "인사이드비나"
+            }
+          ],
+          "span": "12.14~12.16",
+          "days": 3,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "미국, G20 정상회의 계기로 인도·베트남과 무역 협정 진전",
+              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5DX3ZxVVpBd01lZkYyOU5VaTlOeUZ0Z01aU2I1SS00ZnFpbV9XVC1IMVI5WUR3SFRGSmVmR3VuZzFUT2VGZW1lbW53WGFCVW1T0gFTQVVfeXFMTmhkTkxmRXN3aVg5MmQ5NmZVckF0MGozSHA0M21qYUxHeWtWdklKcjA5WVNUa2FLMUkxU2VBa1RaQXFUX1QzMVZEYnhZekp1WmlLT00?oc=5",
+              "source": "VOA 한국어 홈페이지",
+              "publishedAt": "2026-12-15T19:38:44.000Z",
               "kind": "news"
             },
             {
-              "title": "캐나다·인도, 교역 95% 이상 관세 인하·철폐…관계복원 본격화",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LQS1wVnhJakZVU1FIdjNINHNLU0JtQUJyX2dVN3dGMWh3cXV3ODBkWUx0bUhLdXNoN0wtTFJpNGJMWGhvTkp0aXpZUkQyNFppTEx5SWFXNm1wcWPSAWBBVV95cUxNV3pqVTdpUTRJUlpPa2RqaHZzUVlrX2k3bjlJc09LOWxDbjA4VWJOQWFQa19GUm1UcFdyX3p6Xy10T0cwSWdtNzlaQXp4QVZzQ2phbFpJbDdhX04tS1lCUTY?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-12T23:40:12.000Z",
+              "title": "트럼프, G20 정상회의서 인도·베트남과 잠정 무역협정 체결",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1mNzQ0eERKWEw0TFFPUTJUd202QXh2MFVlR2lJWGJUaXFTaUF5V1Q2dGVwci1NSnU5WlE3YUN1ZDZFaHBNckdKQk1UeU1wbnZLM3cwMktZZkJ0QTJ1VmhfUXZ6UE5RZ3FqVmc?oc=5",
+              "source": "Investing.com 한국어",
+              "publishedAt": "2026-12-15T05:11:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "미국·베트남, G20 정상회의 계기 무역협정 체결 예정…이르면 14일",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5nOHNsRE9UdnRTZTAwYXFHRG9aZGN0aENMbGNUTjlKQjhsT1NaVHZUaXBna2ttRUtuNFVhWlloS0FUVUw4Zk9QRURWY1ppcy1XaG9jM0ktbkw3Q2ZvQzFDV2FCVGlJWEwxLUR4Yw?oc=5",
+              "source": "인사이드비나",
+              "publishedAt": "2026-12-14T00:00:00.000Z",
               "kind": "news"
             }
           ]
@@ -366,44 +316,44 @@
           ]
         },
         {
-          "title": "美무역대표 \"베트남, 미국산 모든 공산품에 무관세 적용키로\"",
+          "title": "캐나다·인도, 교역 95% 이상 관세 인하·철폐…관계복원 본격화",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "미 무역대표 \"베트남, 모든 미국산 공산품에 무관세 적용 합의\"",
-              "source": "뉴스핌"
+              "title": "캐나다·인도 무역협정 타결, 교역 95% 관세 인하·철폐",
+              "source": "글로벌이코노믹"
             },
             {
-              "title": "美무역대표 \"베트남, 미국산 모든 공산품에 무관세 적용할 것\"",
-              "source": "연합뉴스"
+              "title": "트럼프가 맺어준 관계… 캐나다·인도, 관세 95% 인하·철폐",
+              "source": "한국일보"
             }
           ],
-          "span": "12.14",
-          "days": 1,
+          "span": "12.13~12.14",
+          "days": 2,
           "hasPress": false,
           "sourceCount": 3,
           "articleCount": 3,
           "articles": [
             {
-              "title": "미 무역대표 \"베트남, 모든 미국산 공산품에 무관세 적용 합의\"",
-              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1rZ2poTzhZUkVjM2NHVEdYX29QZ3JfTE9ObktlZzRsd2czRS0xeG1Xd0FrcldtQmhfNEJRcFcxOFNWQTFLdzRha3RnaXVUOEk0NGZZdFJpUWJJSDE0?oc=5",
-              "source": "뉴스핌",
-              "publishedAt": "2026-12-14T00:16:00.000Z",
+              "title": "캐나다·인도 무역협정 타결, 교역 95% 관세 인하·철폐",
+              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONGF6X2UyN18ta1dnRHctaWsxeERXaFRDNVJCdDREampfRDNyQVQwYUpCam9PNEk2WHFnY3FKN01qSjVjc3M4TnBGOTY5WTAwUThKLVo4VzNya2RfZVNfeGtUdkZ5cnA4NDFSRVJfdHZHcDV1a2RwdUdMTExtM1ozZTFn?oc=5",
+              "source": "글로벌이코노믹",
+              "publishedAt": "2026-12-13T21:56:30.000Z",
               "kind": "news"
             },
             {
-              "title": "美무역대표 \"베트남, 미국산 모든 공산품에 무관세 적용키로\"",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9XdVJmdUt1ZU9SdXhxZURFajdZMWxCU1JnVm1QbE9ad3pucWJKM29pLXl1MW5FajJMa2UtLTlTVDd2VzR4SzRqRE5NZ2hiSXY1el80WEhueVpKSXhBalJIbdIBeEFVX3lxTFBFUUxiMmdhc2wyQklsREVXMWpSbTFMaER2UHl2dnVXUjFOX3FneGkzTGhZQVRSWXBKOHg2U2p5aWd3Y1lCSGFYaG9RMVhLRWFqSXdPNmV1bmJyeWNFTmpjRzFHQV9CZW9wOTdCVTc3YmNsQmt6NVNMTw?oc=5",
-              "source": "뉴시스",
-              "publishedAt": "2026-12-13T22:29:24.000Z",
+              "title": "트럼프가 맺어준 관계… 캐나다·인도, 관세 95% 인하·철폐",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1qdkhQa0cxZlEwaE15MkNtSEN6akhZVUNLXzdUcERCbFRXQUsyTmlMQXBjMmNLaVlybFFxSGZmZTNvR1FQMkp5TTBhUl9ZTi1Od0N1NmE0RTQ4anlDSk54d2FEX2VaWjkzOFNPRVJn0gFzQVVfeXFMT2t1MVVsUnVjQVJmNjA2OFIzMnNNeXVoTkw2TVdRT0pCOXNYNldfajdtR1l0RnlJZGt2OFh2UVZBLUNQT0pqOTl2WFNTT2E1SGdyeEhZaEViZTc3Y1lEakJUUVlKWUduay00NkhuaVBmTzhlRQ?oc=5",
+              "source": "한국일보",
+              "publishedAt": "2026-12-13T12:23:00.000Z",
               "kind": "news"
             },
             {
-              "title": "美무역대표 \"베트남, 미국산 모든 공산품에 무관세 적용할 것\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9OSl90bEpadzQ3RVlRdVE4Wm9CNm5icU1xdXBfS19lNWhxbWZzUThiUTFxNzBIb3RKV0E1TWN0NlgzOUM5Rm1xNGlUU216VkpwMXRVYzhXNUNCMmPSAWBBVV95cUxPNUVuckNmcmFiVG01N3dWTEN0YlhQMFUyZ1VDTllPZnFZVG5lVVRUbGNGUUgzZld2OWxYMVBEck10MlY3QW5BTV9zNHBVNV9waEJvNjRPaG9XdC1RYzJoLTI?oc=5",
+              "title": "캐나다·인도, 교역 95% 이상 관세 인하·철폐…관계복원 본격화",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LQS1wVnhJakZVU1FIdjNINHNLU0JtQUJyX2dVN3dGMWh3cXV3ODBkWUx0bUhLdXNoN0wtTFJpNGJMWGhvTkp0aXpZUkQyNFppTEx5SWFXNm1wcWPSAWBBVV95cUxNV3pqVTdpUTRJUlpPa2RqaHZzUVlrX2k3bjlJc09LOWxDbjA4VWJOQWFQa19GUm1UcFdyX3p6Xy10T0cwSWdtNzlaQXp4QVZzQ2phbFpJbDdhX04tS1lCUTY?oc=5",
               "source": "연합뉴스",
-              "publishedAt": "2026-12-13T16:42:57.000Z",
+              "publishedAt": "2026-12-12T23:40:12.000Z",
               "kind": "news"
             }
           ]
@@ -415,116 +365,62 @@
       "summary": "",
       "keywords": [
         {
-          "word": "있다",
-          "count": 6
-        },
-        {
-          "word": "방위산업",
-          "count": 6
-        },
-        {
           "word": "국제",
-          "count": 5
+          "count": 9
         },
         {
           "word": "전시회",
+          "count": 6
+        },
+        {
+          "word": "방산전시회",
+          "count": 6
+        },
+        {
+          "word": "방산",
           "count": 5
         },
         {
-          "word": "아프간",
+          "word": "있다",
+          "count": 5
+        },
+        {
+          "word": "방위산업",
+          "count": 5
+        },
+        {
+          "word": "러시아",
           "count": 4
         },
         {
-          "word": "보복",
-          "count": 4
-        },
-        {
-          "word": "공격",
-          "count": 4
-        },
-        {
-          "word": "군인",
+          "word": "미국",
           "count": 4
         }
       ],
       "items": [
         {
-          "title": "파키스탄 공습받은 아프간, 보복 공격…\"군인 24명 사상\"",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "아프가니스탄, 공격 자행 주장…파키스탄 군인 24명 사망 또는 부상.",
-              "source": "Vietnam.vn"
-            },
-            {
-              "title": "파키스탄 공습받은 아프간, 보복 공격‥\"군인 24명 사상\"",
-              "source": "MBC 뉴스"
-            },
-            {
-              "title": "아프간, 파키스탄 보복 공습…\"정보요원 등 24명 사상\"",
-              "source": "이데일리"
-            }
-          ],
-          "span": "12.09",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 5,
-          "articleCount": 5,
-          "articles": [
-            {
-              "title": "아프가니스탄, 공격 자행 주장…파키스탄 군인 24명 사망 또는 부상.",
-              "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQLVdvcVBrTGVLX2E4T05SaEtQbUxHelpJWVNpSVVuc0JQZXI2Y1pOU1JyUGZMSHRxNmZKUnlMS0Y4TzIwR2ctSFQ5TE1ULXh3UjI1Z2N6MFJjN0VXbnItMVVVcFByeVJudXVTVklQUXlMZkJiaW1xVUNhZ2licHRKLWdKMDVyYXoxX3N2U1I3TDM?oc=5",
-              "source": "Vietnam.vn",
-              "publishedAt": "2026-12-09T08:00:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "파키스탄 공습받은 아프간, 보복 공격‥\"군인 24명 사상\"",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1TM3JWX29hbjdIRS15YU0xQkE4RjRqbUxrSUxicVh0MzRyT2owcFF0cklPR2NOUV9vSlNzeFl4S2pkMng1Wm1LQ19kOTVCVW1qeHZ0OEEyZ19WQnZFWEs5QWVKc3BWWjN6VXlnSGtvYzl6bmc10gF0QVVfeXFMTkNtV0ZjcDhvd1BRa0RtbmNOOVdBYUp3SXRxWUp0aHhmdjJXamd0Qm9YcmszY3VlUVA1QVlaSENwMWM2Z1F2ckpVQjctb3hNNU1CZ3VrV1JsQktWVFpnSG1IS3h1SWU3Qi1HVjRHdFktcVdYVWM?oc=5",
-              "source": "MBC 뉴스",
-              "publishedAt": "2026-12-09T01:46:46.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "아프간, 파키스탄 보복 공습…\"정보요원 등 24명 사상\"",
-              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNS254YndNdU9pdHVubElhYS0yQl9iWkhKN2NTWVU2SmJ0dU1yNHRwVXFSLXRqWXYyaEJ1djdvRV9VTnhRV2ZucFdJVW9veUYyaV94dFVtc25rSHVKUmNUUnpBUFVwVExUN3cydENiX29YaTB6bEFDRVFSSEtCU2ZuZA?oc=5",
-              "source": "이데일리",
-              "publishedAt": "2026-12-09T01:32:51.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "파키스탄 공습받은 아프간, 보복 공격 감행…“군인 24명 사상”",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNTlhuWGMwMGM0c0g3TS1SXzlSWHVPZHhUYkM1XzJtNEJQMkhPcjN3V0s1VW93MkozU1hCeTNnQm1WeVRfMnI2ZHp3MllibHBvY1daMGJkRjdpVjg?oc=5",
-              "source": "KBS 뉴스",
-              "publishedAt": "2026-12-09T01:23:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "파키스탄 공습받은 아프간, 보복 공격…\"군인 24명 사상\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSTDBveVJiQnVIdDlqenYtX1Y5eVJJR0FQMWM4RHR1MFZveDRnQVhrcjYzQ1RseHVteHdzcHVUT0swYUtrZ3lhbFJZSmVDT01xTUJqWTROMFRhMnfSAWBBVV95cUxQYUsyYXZGZXFqTnRUd3pYSy1EbzVHTnlNdm5WWDRPRU02NjljTUNHZDVrZ0lEdFdKWGxtT29kNE1GcXlYZDV0eC1PQ2tFSE16bFozaHBESEdOTEJHbFE5VEQ?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-09T01:01:11.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "2026년 국제방위산업전시회에서 전시된 다양한 '베트남산' 군사 장비들.",
+          "title": "2026년 베트남 국제 방위산업 전시회에서는 다양한 첨단 장비들이 전시될 예정입니다.",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
-          "span": "12.09~12.14",
+          "span": "12.11~12.14",
           "days": 3,
           "hasPress": false,
           "sourceCount": 1,
-          "articleCount": 4,
+          "articleCount": 5,
           "articles": [
             {
               "title": "베트남이 개발한 미사일이 2026년 베트남 국제 방위산업전시회에서 깊은 인상을 남겼다.",
               "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNFktcDdSWm40ekxFTklzNzFraWtONGZYdVc2QlIxa2NXNmREUVpPekItUm9TZHpIcWs3emJ0M2VTSkRURlhnbk9xblc0blQtSUJfdjFIXzduSVQwVmVfQXg0Vy11Vm5qS25KdGRTVGVJSThhYy0wYnI5eUVSeWlOcGdLZDRkQS1IVV9BQ0dZT2NvbnUxa19oUEs4Q3RlbnVhT3ppeEhSZUpocUFaUXdGMGZfVGUtMGs?oc=5",
               "source": "Vietnam.vn",
               "publishedAt": "2026-12-14T06:05:40.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "단-T \"하이브리드\" 무기 체계는 2026년 베트남 국제 방위산업 전시회에서 공개될 예정입니다.",
+              "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUV9FeTF1aDNiZEd1NFhZYV9iUjE1LUNUTGd3a0lkalF2ek5jMG4tOHFIVjlZaDhHd01Xc3Zkc3VxN3lUR2xvazJZQVVnbjRFMFk2ZHBqaHJEejVPT1NZdnprQjROQVlNQml6MURWb05vbDVVNjM4WnV1Q2YtM1hoZ2VqYkNvdWpkNHRJQ3JJTzA4LUZZSFFyaUJGaGRneFE?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-12T08:00:00.000Z",
               "kind": "news"
             },
             {
@@ -542,10 +438,42 @@
               "kind": "news"
             },
             {
-              "title": "베트남이 2026년 국제방위산업전시회 개막에 앞서 공개한 다양한 미사일과 최신 장갑차들.",
-              "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRjhTVG9rVGliRFp2V3FuVUgxeTFVTWc4cExEdDZjWFVsN05Fa1c3dUxwbnRFREVSQ3lrWnFiaVNIcDRkSVFXUFNxbjdKaFZNUEVvUXZieWdBNGYxSHhjbXhsaEw2bVBGbjBUQUxQSWcwNFNpOGNaVDJ2X2ZreXVhdHd2eVdpTnBPREJPUzRxUk1DUDFXbHlQRWNfcXVYNEhnSXF6VzdWV205RzN0NkpraGc3YkxzdmM2UWVIdmpUUkRhQQ?oc=5",
+              "title": "2026년 베트남 국제 방위산업 전시회에서는 다양한 첨단 장비들이 전시될 예정입니다.",
+              "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMFFCM2JQNjlZeFcydTRnaWFFay1uVFNGQVNVM0wyVUFka2F0X2pIU3pESE4zNGR4NjR5MW02eHgwOGs0NGZmTDVpcndZN1k2NDdtRlZ4QW5CdDJ1eDl4MlZWckpjS3NLU0tFMW5ET1k4TEpUcS1BWHV6MVVNaU5XeExqWmNBSm1sb2RmWHF0YnhkUWpsWGR1LS1PTWIzeWtYX2FGbkQ3TFdQQQ?oc=5",
               "source": "Vietnam.vn",
-              "publishedAt": "2026-12-09T08:00:00.000Z",
+              "publishedAt": "2026-12-10T17:04:12.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "트럼프, G20서 인도·베트남과 무역협정…시진핑과 무역휴전 연장 추진",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "트럼프, G20 마이애미서 베트남 무역협정 서명…시진핑과 회동, 미중 휴전 시한 임박",
+              "source": "CEO Economy"
+            }
+          ],
+          "span": "12.13~12.16",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "트럼프, G20서 인도·베트남과 무역협정…시진핑과 무역휴전 연장 추진",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1mZmlxTTVDOXdVQmtKRnpMWHBXTXJMaUtUMDU3aExvVlhJbXRCQzhSNEZzbl9UNnVSUGNnY0U4UHRJRF9BU3d0ZVhCVURhSV9GMXdYeHZya1gyUUZqMF9KdW9VVkluemNmSU5RLU93?oc=5",
+              "source": "아시아투데이",
+              "publishedAt": "2026-12-15T17:04:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프, G20 마이애미서 베트남 무역협정 서명…시진핑과 회동, 미중 휴전 시한 임박",
+              "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQjBYYmdnemF4VG9wY29wWS1XQnlXZWNzeERuU3l2SHplSFdsUUVUaml5QVdvYi1PaGI3NTFUQTZFWlVUcldzaXpwLXpOd3U4Y3ZiZEVaU0lKbW5FaWx1MGxJcDlnSDJkQWxUc1d2QWxEU3RmbFluSUNJVVhOdENrdnF1U3ppTmlsRm1iQXNMNW5RTG5FYk1aZjdEMDQ5ajJ0X1hMT0UzNzZQQ2hj?oc=5",
+              "source": "CEO Economy",
+              "publishedAt": "2026-12-13T10:26:59.000Z",
               "kind": "news"
             }
           ]
@@ -610,48 +538,41 @@
           ]
         },
         {
-          "title": "응우옌 안 퐁 해군 중장은 2026년 베트남 국제 방위산업 전시회에 참가하는 해군 병력을 방문하여 격려했습니다.",
+          "title": "꽝찌 성채의 용사 기념비에 담긴 비극적이고 영웅적인 기억과 메시지.",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
-          "span": "12.09~12.10",
-          "days": 2,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "응우옌 안 퐁 해군 중장은 2026년 베트남 국제 방위산업 전시회에 참가하는 해군 병력을 방문하여 격려했습니다.",
-              "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQY3QydzA3bENjdWwwR3Q4amFPMXRiYzNLQ1NHTl9xdVpTQUN3TUg2YjE5aWtxNVdGYTA0VHhjVzVuZEZLZi02SFJTREtQb2tNYWNvOUpCMGhZaU15aWlYUXc0c2g1aUlLY24wb0xVM2QxOVNwR2FCY3hFNGg3T1g4bG04Sy1QeTMwd0VSSEJLaEczUG52aGVPUlM0MHRSU2xuQVFib0wtNTJtRjMxREhCMjYwYmY1R0M4N2ZjeFM0TDVWdWZORThBSHdsUWZzVTYwOTVNQkgwLUo4Zw?oc=5",
-              "source": "Vietnam.vn",
-              "publishedAt": "2026-12-10T07:57:07.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "군 고위 지도자들이 2026 베트남 국제 방위산업 전시회 개막식에 참석했습니다.",
-              "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQc1RxSHlEWlhEeng0TFlYS01yUDdjWXlaV19CdnA5WGMtMC1ZUDB6MTFTczJoRHFtTTlMMlFCc3J0M3J2UlJnSXQteDREaXhjUkNQekxtb0FGRFJxV3hoaFdFbEhOcVpQNUsxRHpVbFVVNk9sNzRCQ2tJaUFDcGhfeU0yeGZXdUpXZXhQNWlPWlJKZU1TbVFNUkNWZ2pCZUpwVEhTTEI4YWtlbUU2LTBDV09HOA?oc=5",
-              "source": "Vietnam.vn",
-              "publishedAt": "2026-12-09T08:00:00.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "F-35 도입 추진, 튀르키예가 러시아산 S-400 미사일 방어체계를 인도네시아에 매각하나?",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "12.15",
+          "span": "12.16",
           "days": 1,
           "hasPress": false,
           "sourceCount": 1,
           "articleCount": 1,
           "articles": [
             {
-              "title": "F-35 도입 추진, 튀르키예가 러시아산 S-400 미사일 방어체계를 인도네시아에 매각하나?",
-              "link": "https://news.google.com/rss/articles/CBMi4wNBVV95cUxPSWRPcHd5ZHBic25uby1qbXdDTEpmV3dQS3NVMGpoUzA3TEtiOGRUMDc3dGYtWWdZM2loOWRVVjZkQnpnWDFaWkJPMFByX1hrcFR1Y3BQb0hoaC1CNjVsMS1BRlZqVFdlQTJIN09CNUVEWTFnY3ozRXE3WEFFTkhubEFqNi14YjZrSHFVd2JrN1lzVVdGWFJzeGpuc3lnLS1oV0VfODUzM0FPcHJLVnhVZzZ0eHBkNUFFVU91Sm9BQXZsc08tRFlmT2JYX0h1d1BUVmVxbXRPSXlhLXNGWEctNXh4eExxMjBPNFBKSTk0M3JGakw5cE00c2VTdmRYWnp3c1FKYkw0dDV4NXhNT1lZYnF3UmJ5bkRBZWRMMlBmSEVqR0c4XzFBQlBIUVBKTFBkZVBBN3AyYldpTE5wZG0wQjFQczEzLVNjTkY3RHN5bEI5Ukp3SE5nRzU1bThmWk1HUnhnN0lCaHF6Rm9id3Y5eXlKNWJTME5CZVF0YW9wdkFRYkx2b3BZUmx5SVhIQlI4bk45R2pNcTRQMi1oYldoU1YycGZfOWxTd3I2M0lGS0pZVVlsTWpXYldWc2gxQU9nT05qZWxSWGYwZXRJZFIwOHlLX05xOEozS2gyeXRFUFJSQ1U?oc=5",
-              "source": "IDNFinancials",
-              "publishedAt": "2026-12-15T13:00:00.000Z",
+              "title": "꽝찌 성채의 용사 기념비에 담긴 비극적이고 영웅적인 기억과 메시지.",
+              "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaVdTY0Rqc21XWEU4SzN0N0lyOEtCM0VsVFJmY3RuV1BENjF2YWZncFpLM0ZZenh3UGo3U0JRV2xTQ05TNWJRS1F6aUIxcm9kOUk5YUthRUdUVVkxVHI1LW9YVGZFUVBUREs1M2NCQldmTW5jM1pyY2FzRWVJM1pLSy13N3BEbjRWNzJ4Sm1WcmJPNEtvNEVqVzBIZUdSRFJVakE?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-16T14:50:41.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "베트남 청년들은 조국을 강하고 번영하게 만들겠다는 단결된 목표로 조국의 부름에 응답하고 있습니다.",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "12.16",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 1,
+          "articles": [
+            {
+              "title": "베트남 청년들은 조국을 강하고 번영하게 만들겠다는 단결된 목표로 조국의 부름에 응답하고 있습니다.",
+              "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZmloUWhramZvVjVYNlhIOFduRTQ0b3pwSFBTT1l0ZGVSWjk0eFdXeXd4bzFENEtZZVJmWXMxa0NwelkxdUIyM1VFeXo1TVVXSTRZZzBNNEVBOEtCYWgtZlVjaTU2ckZERzFDcFJ6TTJEUU9NVXJXTDJNOUZCTS1oQmxfcVVzWFo5ZUVKNVc2S3djMkhMRTZr?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-16T13:15:30.000Z",
               "kind": "news"
             }
           ]
@@ -664,46 +585,182 @@
       "keywords": [
         {
           "word": "무역협정",
-          "count": 24
+          "count": 23
         },
         {
           "word": "트럼프",
-          "count": 18
+          "count": 19
         },
         {
-          "word": "관세",
+          "word": "하노",
           "count": 14
         },
         {
-          "word": "체결",
+          "word": "표창",
+          "count": 14
+        },
+        {
+          "word": "롯데몰",
           "count": 13
         },
         {
-          "word": "캐나다",
+          "word": "관세",
           "count": 10
         },
         {
-          "word": "미국",
-          "count": 9
+          "word": "체결",
+          "count": 10
         },
         {
-          "word": "철폐",
+          "word": "믹타",
           "count": 9
-        },
-        {
-          "word": "모디",
-          "count": 7
         }
       ],
       "items": [
+        {
+          "title": "롯데몰 하노이, 베트남 정부 장관 표창 수상",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "롯데몰 웨스트레이크 하노이, 베트남 정부 표창…이달 3관왕 달성",
+              "source": "뉴스투데이"
+            },
+            {
+              "title": "롯데몰 하노이, 누적 매출 1조원 돌파···베트남 정부 장관 표창",
+              "source": "뉴스프리존"
+            },
+            {
+              "title": "롯데몰, '웨스트레이크 하노이' 베트남 정부 표창…현지 유통 경쟁력 입증",
+              "source": "데일리한국"
+            }
+          ],
+          "span": "12.16",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 13,
+          "articleCount": 13,
+          "articles": [
+            {
+              "title": "롯데몰 웨스트레이크 하노이, 베트남 정부 표창…이달 3관왕 달성",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE82eVczR2ZCV0JKNUhBNFFoVUxqWGdxbHRENWxSOTdhcXJncXpITndtSmItVUFZSlhtMTk0M1NGdWl1bDNVSkJvamhYc25ncXZjcmFObWVrTDJROGZ4V2c?oc=5",
+              "source": "뉴스투데이",
+              "publishedAt": "2026-12-16T01:12:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "롯데몰 하노이, 베트남 정부 장관 표창 수상",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1FcW9HcWV1RkhmdTlzczFfbnViMUd4TUk5QXNoZXNaWTNUMzA2VmdPeDdoMWpwclpQX1Q4ZUVvTUoyWHFGOUZTM1RLNzF4alFMOTM0SGRJSHYxeWxadnhqQWpsSGwyakpvVUxkSU5BbkJGZWFj?oc=5",
+              "source": "파이낸셜포스트",
+              "publishedAt": "2026-12-16T00:46:51.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "롯데몰 하노이, 누적 매출 1조원 돌파···베트남 정부 장관 표창",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9fWG5sSWh6dktNVGdvNEtiVl92SDVmbVUtamdOazJIWW5PSzVfWUtBZHdERzg5R3hKRFl0WFozWk5EZ3VxUHpsYmtEaWRmVG53YVRVc1FLa0JTaXEtdGdoVFBvZ29pbDN4UDNYaE45RnlKdEXSAXdBVV95cUxPUnFPOE1pQ1BFbDJJTmJkX2xLejFZREtidk9xWHYyWFMtMzEzQ2RoSnFGZnU4YmJ3WVJyU0Z0M0docUVJY3lWdVktLU1nV1E4QWhnc2UzX09yaTFhMXprTlkzSzNzYnZnbGhQaExUbFFIbGpVOGRQdw?oc=5",
+              "source": "뉴스프리존",
+              "publishedAt": "2026-12-16T00:41:11.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "롯데몰, '웨스트레이크 하노이' 베트남 정부 표창…현지 유통 경쟁력 입증",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1sTTFrejJnYTYtdlRsM3RPU19WVU1TZUZpU2dPTlhfTUZSNWx6SjlSa3Y0b1lxMkFGekpwM0hteHBjOVhEZXNEdE45VWQwODlGOWZSRFBDcTk5djNSTWV0c2dfSjZidkdHZGt2ajJMQdIBc0FVX3lxTE0zRk9SU0VfbGJBVlJBNkR0cXg3TEttR1psdURZMDVDSkpwX09jTUprX3M3Sm54N09TcVhITU1ITVoyVHVsS0ZBY2dCZm5Ya0pMdlJHZmc2bEQ0Ukl4cUN3NVB6RXBjeXo1UlBTYzQwQ05EZU0?oc=5",
+              "source": "데일리한국",
+              "publishedAt": "2026-12-16T00:27:33.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "롯데몰 웨스트레이크 하노이, 베트남 정부 표창...현지 유통산업 발전 공로",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xQklHVlI1VHdxTkN5aE1HWlQzWVExbjNTbkZaelR2OGVhUVVJaE9FN2t0Z2gyNFdaeERVUWkzb1pLc3hWWEl5ZzNxc2ZBMHoxdWNDWTFfQk51eVJoMy1xTHJjODF6MUZYR3Vrc216RkHSAXRBVV95cUxPd1FLUlhQMExadTRGVkFfR0hJV3Y0dzdiV1lSNmJTdThJVko2VHhIUEdsalAtd05WTUdZcEZlT0ktU3AzWnBlS1JvaG4xYzNXZUpVeU8xX1ZGemhsTjBOZ1FaVGE2cmRobDJtQUxIRlBfajVRLQ?oc=5",
+              "source": "우먼타임스",
+              "publishedAt": "2026-12-16T00:24:08.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "누적 매출 1조원 돌파한 ‘롯데몰 하노이’…베트남 정부 장관 표창",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBIV0I3eEVUTkJYaUIzaUoxeXRKci04bkFwdHl6V0ItTHpKRUxNcm50Z3FaWlM1NFZoUHFSWWZNSU5TOXY3QWluSU1KRl9fS0d0U3VIVjZ1ZVF4ZkhfYWUwdEx4aFE?oc=5",
+              "source": "디지털데일리",
+              "publishedAt": "2026-12-16T00:10:22.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "李대통령, G20 계기 믹타 정상 회동...“다자주의 강화·AI 격차 해소 협력”",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "이 대통령, 믹타 정상들과 회동…다자주의·AI 격차 해소 등 협력 강화",
+              "source": "한국방송뉴스"
+            },
+            {
+              "title": "이 대통령, 믹타 정상회동…다자주의 강화·국제협력 의지 재확인",
+              "source": "브릿지경제"
+            },
+            {
+              "title": "李대통령, G20서 믹타 공조 강화…AI 격차 해소 합의",
+              "source": "스트레이트뉴스"
+            }
+          ],
+          "span": "12.16",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 7,
+          "articleCount": 7,
+          "articles": [
+            {
+              "title": "이 대통령, 믹타 정상들과 회동…다자주의·AI 격차 해소 등 협력 강화",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9HZU5wTVRuSFZUdjBpM1F4ZHBjREpDZDRSNjB6c0syZG1la1RDTWN2NnQ3bWpWWUxpWUMxeEFrNTRhT2dzbUtsUTJTMzlJWWZOQW1EelJfVGxKZ0F1R0E?oc=5",
+              "source": "한국방송뉴스",
+              "publishedAt": "2026-12-16T02:40:35.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "이 대통령, 믹타 정상회동…다자주의 강화·국제협력 의지 재확인",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9VWHYyU3VqeUtYOXRYZDlzbzRtenNPdkpBRUFUSEt4M2RHNW1meEZNSzlwV2FlOWVZN3BNbmFhOTlFM1ZMWWFXaElzZzRwNEExMk9IYVpMSG5IZw?oc=5",
+              "source": "브릿지경제",
+              "publishedAt": "2026-12-15T22:47:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "李대통령, G20 계기 믹타 정상 회동...“다자주의 강화·AI 격차 해소 협력”",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1sTUZWcHBhajNXN1RXSS1lRWlOYnpUSFJjVHZzUWI1ajZIdVRrcW85ZWRZa2FQSTdwTnh1NGZCX21MX3BjZUwwSTFNdU9pYTBTdFpELTNZNzI5YUZid3o3bTNhdUpoNDg?oc=5",
+              "source": "M이코노미뉴스",
+              "publishedAt": "2026-12-15T22:46:38.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "李대통령, G20서 믹타 공조 강화…AI 격차 해소 합의",
+              "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5GM3ZHTGc4Njc3RTlxRkJaeFk2V3JBN3lrUlptMDN0em8xVTJnaXFQSzFpN0J1UEp1eXRRYU91Qnc0MEpoalNlWUtjSng4UElGMDBCc3g3WWE4OEZWbmNoNHpLdV9yMEt2XzU0WVF0UHcwdTdkUDlZ0gF3QVVfeXFMTkYzdkdMZzg2NzdFOXFGQlp4WTZXckE3eWtSWm0wM3R6bzFVMmdpcVBLMWk3QnVQSnV5dFFhT3VCdzQwSmhqU2VZS2NKeDhQSUYwMEJzeDdZYTg4RlZuY2g0ekt1X3IwS3ZfNTRZUXRQdzB1N2RQOVk?oc=5",
+              "source": "스트레이트뉴스",
+              "publishedAt": "2026-12-15T21:38:27.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "李 대통령, G20 계기 믹타(MIKTA) 정상 회동…다자주의 협력 확인",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE54d255YVRIMG9CODVsc2I1SVg4Q2xZV0NaVWdOSVhzenA4SkdHRzF5d1RITmRzcWlQc2R3Z1BySlVQU1IxVjI5cmtSdHJlVG9nNnFKRTU3MXZuR0tXSjFwUHdZekZneFZjaEk5UdIBcEFVX3lxTFBzcDRTM1duY2hHd1lsTDRtdW5pSld2dlgxMm5sUHBUUjR5TF9EN0lzd25vWW9iU1Y3alViRVFzaTd3RXkyYTZNX2t2OU9YZW52ay0waFVxelRKLWtaUFdETUNwVkJiZ2RrR3Q4NGVYR1Q?oc=5",
+              "source": "데일리굿뉴스",
+              "publishedAt": "2026-12-15T20:27:13.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "李대통령, 믹타 정상회동…\"다자주의 강화 공조 긴밀히\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBneHFMUVBaQWRSclNhTDVCNHQ4WmNDaC1nNUFkR3hfU1U3TEo0S0VTOFlGMXFoOFJQRFFSTExxV1VQNURHcWhzWVFtbHhBTE1LQ1hHS0kzWDQ2ZlHSAWBBVV95cUxQMVFHQW5WN0JfY1BZSnpNeS1RMTV4TlFzLVVLVmFpeWJsRW5TTm5RUTVaSXNlaXpSVUM3VV93YXY5ckM2azAyNFh2LTdHb2FEQlRYdmpCNkduSEZTUHZtMVg?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-15T18:02:32.000Z",
+              "kind": "news"
+            }
+          ]
+        },
         {
           "title": "트럼프 \"인도·베트남과 무역협정 체결할 것\"",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "미국, G20 정상회의 계기로 인도·베트남과 무역 협정 진전",
-              "source": "VOA 한국어 홈페이지"
+              "title": "트럼프, G20서 인도·베트남과 무역협정…시진핑과 무역휴전 연장 추진",
+              "source": "아시아투데이"
             },
             {
               "title": "G20 무대서 실리 챙긴 트럼프…인도·베트남과 무역협정 체결",
@@ -714,17 +771,17 @@
               "source": "한국일보"
             }
           ],
-          "span": "12.14~12.16",
-          "days": 3,
+          "span": "12.15~12.16",
+          "days": 2,
           "hasPress": false,
-          "sourceCount": 8,
-          "articleCount": 8,
+          "sourceCount": 5,
+          "articleCount": 5,
           "articles": [
             {
-              "title": "미국, G20 정상회의 계기로 인도·베트남과 무역 협정 진전",
-              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5DX3ZxVVpBd01lZkYyOU5VaTlOeUZ0Z01aU2I1SS00ZnFpbV9XVC1IMVI5WUR3SFRGSmVmR3VuZzFUT2VGZW1lbW53WGFCVW1T0gFTQVVfeXFMTmhkTkxmRXN3aVg5MmQ5NmZVckF0MGozSHA0M21qYUxHeWtWdklKcjA5WVNUa2FLMUkxU2VBa1RaQXFUX1QzMVZEYnhZekp1WmlLT00?oc=5",
-              "source": "VOA 한국어 홈페이지",
-              "publishedAt": "2026-12-15T19:38:44.000Z",
+              "title": "트럼프, G20서 인도·베트남과 무역협정…시진핑과 무역휴전 연장 추진",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1mZmlxTTVDOXdVQmtKRnpMWHBXTXJMaUtUMDU3aExvVlhJbXRCQzhSNEZzbl9UNnVSUGNnY0U4UHRJRF9BU3d0ZVhCVURhSV9GMXdYeHZya1gyUUZqMF9KdW9VVkluemNmSU5RLU93?oc=5",
+              "source": "아시아투데이",
+              "publishedAt": "2026-12-15T17:04:00.000Z",
               "kind": "news"
             },
             {
@@ -749,189 +806,10 @@
               "kind": "news"
             },
             {
-              "title": "트럼프, 인도·베트남과 연이어 무역협정 서명식",
-              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBuSW5Mb2ZoZ0J5Sm41UncxeGJNbEU5MGxGbC1wOEdCRkNveTBJSFBxWmlleG5PcXI2WXpxWVR3UHh4Tk9ienAwRVlBeXZZOHFaMTlrYllHMHdTYWxRR3ExWnBFSG9RXzUtaWpFTlVYSDROOW1rSnNhYdIBeEFVX3lxTFBuSW5Mb2ZoZ0J5Sm41UncxeGJNbEU5MGxGbC1wOEdCRkNveTBJSFBxWmlleG5PcXI2WXpxWVR3UHh4Tk9ienAwRVlBeXZZOHFaMTlrYllHMHdTYWxRR3ExWnBFSG9RXzUtaWpFTlVYSDROOW1rSnNhYQ?oc=5",
-              "source": "뉴시스",
-              "publishedAt": "2026-12-14T23:23:31.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "트럼프, G20서 인도·베트남과 무역협정…시진핑과 무역휴전 연장 추진",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1mZmlxTTVDOXdVQmtKRnpMWHBXTXJMaUtUMDU3aExvVlhJbXRCQzhSNEZzbl9UNnVSUGNnY0U4UHRJRF9BU3d0ZVhCVURhSV9GMXdYeHZya1gyUUZqMF9KdW9VVkluemNmSU5RLU93?oc=5",
-              "source": "아시아투데이",
-              "publishedAt": "2026-12-14T23:20:16.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "캐나다·인도, 교역 95% 이상 관세 인하",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "캐나다·인도 \"교역 95% 관세 철폐\"…트럼프 관세에 탈미 가속",
-              "source": "이데일리"
-            },
-            {
-              "title": "캐나다·인도 무역협정 타결, 교역 95% 관세 인하·철폐",
-              "source": "글로벌이코노믹"
-            },
-            {
-              "title": "트럼프가 맺어준 관계… 캐나다·인도, 관세 95% 인하·철폐",
-              "source": "한국일보"
-            }
-          ],
-          "span": "12.13~12.14",
-          "days": 2,
-          "hasPress": false,
-          "sourceCount": 7,
-          "articleCount": 7,
-          "articles": [
-            {
-              "title": "캐나다·인도 \"교역 95% 관세 철폐\"…트럼프 관세에 탈미 가속",
-              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNS01xWFJQTTh6bEJZbEdHX0hGMERhZmhjZ0Z4MlN3Q21GaHBxNk9UWlhjbkczS3hzYmR5aXhnM3pvOVNUeGh4QklROEo2VmtKRlFqZ1JxRE1nNFdBN1c4bUwtUGIyTWtob1BrQlJ6d3VacjFNam5nemJCYXZYYnZEcw?oc=5",
-              "source": "이데일리",
-              "publishedAt": "2026-12-13T22:56:21.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "캐나다·인도 무역협정 타결, 교역 95% 관세 인하·철폐",
-              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONGF6X2UyN18ta1dnRHctaWsxeERXaFRDNVJCdDREampfRDNyQVQwYUpCam9PNEk2WHFnY3FKN01qSjVjc3M4TnBGOTY5WTAwUThKLVo4VzNya2RfZVNfeGtUdkZ5cnA4NDFSRVJfdHZHcDV1a2RwdUdMTExtM1ozZTFn?oc=5",
-              "source": "글로벌이코노믹",
-              "publishedAt": "2026-12-13T21:56:30.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "트럼프가 맺어준 관계… 캐나다·인도, 관세 95% 인하·철폐",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1qdkhQa0cxZlEwaE15MkNtSEN6akhZVUNLXzdUcERCbFRXQUsyTmlMQXBjMmNLaVlybFFxSGZmZTNvR1FQMkp5TTBhUl9ZTi1Od0N1NmE0RTQ4anlDSk54d2FEX2VaWjkzOFNPRVJn0gFzQVVfeXFMT2t1MVVsUnVjQVJmNjA2OFIzMnNNeXVoTkw2TVdRT0pCOXNYNldfajdtR1l0RnlJZGt2OFh2UVZBLUNQT0pqOTl2WFNTT2E1SGdyeEhZaEViZTc3Y1lEakJUUVlKWUduay00NkhuaVBmTzhlRQ?oc=5",
-              "source": "한국일보",
-              "publishedAt": "2026-12-13T12:23:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "캐나다·인도, 교역 95% 이상 관세 인하",
-              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE44VU9tNkFNWG5GdVFwdUREZXZKV3dIa3lPZ1BUS1VJZTNTR3AzQzdpaWpyVmI3cThfX1ptZWZkMVB1TlBoc0hEa2x1cE9heXBIMWc?oc=5",
-              "source": "매일경제",
-              "publishedAt": "2026-12-13T08:14:57.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "갈등 딛고 손잡은 캐나다·인도…교역 품목 95% 이상 관세 인하·철폐",
-              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOa1lxOC0zVjRiTHJfWDZ4V0x1TmZESVpLVFlHQTRtcXc3YmV5SlJubU5WRklsSG90UHByMmpDM011b1pWdVpjb09lcy1LUmF6d2k3RC1wV3Jydkh1V1g5Rnh5Sk9mcmxWeDE3bUI3R0xDajFXVGowNGI5a2kyTi1lSjBB?oc=5",
-              "source": "한겨레",
-              "publishedAt": "2026-12-13T08:08:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "캐나다·인도, 경제동반자협정 협상 타결…관세 95% 이상 철폐",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE15VFJpaUo1Tk50SzNyMGZiUTU4N0JhdDhHNzRXdjdxRkxodlpEWkQyNmFxNDh3MkZhMEN4a1pPS3hGRnlQQURlQ3pDWWxabFg2Q0pTdnVZaUFCcm5kMnctWtIBeEFVX3lxTE85T183RjBzd1Q1aHlQRGxKY2ladEVzeV9JYk9jYWFiejRJRnlxOWJtZzFIcWVCcEVVZG9iNXIzSU1xc2IwSFFkYUdzRl9RV2lKdDB5WEhrcjNqbzNMM0gzRDU4M0Q1T3FqYVhjbi1MZXZaa0VvZVAyQQ?oc=5",
-              "source": "뉴시스",
-              "publishedAt": "2026-12-13T06:39:22.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "李대통령, 믹타 정상회동…\"다자주의 강화 공조 긴밀히\"",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "'믹타 정상 회동' 이 대통령 \"지역·역사·문화 달라도 다자주의 동행\"",
-              "source": "OhmyNews"
-            },
-            {
-              "title": "李대통령 믹타 정상회동…“다자주의 공조 긴밀히”",
-              "source": "에너지경제신문"
-            },
-            {
-              "title": "이 대통령, 멕시코 등 '믹타' 정상회동…\"다자주의 강화 공조 긴밀히\"",
-              "source": "news.sbs.co.kr"
-            }
-          ],
-          "span": "12.16",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 5,
-          "articleCount": 5,
-          "articles": [
-            {
-              "title": "'믹타 정상 회동' 이 대통령 \"지역·역사·문화 달라도 다자주의 동행\"",
-              "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CZW1SWjU2allEZXFIMEhqeEpMb09LNlJPT25UVUN4emhhVENKMkR5Yng3RkJ1UVdlYzNUTjUwY0FHVzY0NUhHUFFpQmVNTFd1Y1h6MXFzTzBvUzQ0SVVzU1Z1M19zN0RtanRqNS00NFQza0FkR2Fz0gF0QVVfeXFMTlpnZTFpZnd0M2gzLWVxbF9ydVJiYU8wMmIwSUFlWnMzSGUtNGhpaTRLRjg2R2ZOcDJRR0ZEdnFhRndMcDd5bFdFbFNFbVdQVF9MOXdFSEJpbWRPaXdObEZ6cEM2SlNzVjByUklwVlhKc0tBNGs?oc=5",
-              "source": "OhmyNews",
-              "publishedAt": "2026-12-15T20:54:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "李대통령 믹타 정상회동…“다자주의 공조 긴밀히”",
-              "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ld2h3XzhJWG9OWjdHTy1jUk9iSTdHVVF5UklxckpZSDhaWFJDRWRHT2cxT3JEdmtEb3pjTHpMSS1tZV9lQmRnNXQ0ZVJzRks5WFUzUEdGckhEVWpNSmlta0ZWcw?oc=5",
-              "source": "에너지경제신문",
-              "publishedAt": "2026-12-15T19:39:45.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "이 대통령, 멕시코 등 '믹타' 정상회동…\"다자주의 강화 공조 긴밀히\"",
-              "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbm55eGVtUTVsNk1Ia1RkeXRuVlhHNnp0bnFtbTVpLThzeHFaNVB6MXlDY3NIdzZienFQVGNxSnZoNVl4WjNCZS0tQVRMTi11REpRQkFPQ0gyWmVHdXpYU2NDZDhwYVRNdENUdzFkNFdnbTF1eTNCZnhhYWdabDg1S0lzb0JNU3ZxcFZmQWtSVQ?oc=5",
-              "source": "news.sbs.co.kr",
-              "publishedAt": "2026-12-15T18:18:46.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "李대통령, 믹타 정상회동…\"다자주의 강화 공조 긴밀히\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBneHFMUVBaQWRSclNhTDVCNHQ4WmNDaC1nNUFkR3hfU1U3TEo0S0VTOFlGMXFoOFJQRFFSTExxV1VQNURHcWhzWVFtbHhBTE1LQ1hHS0kzWDQ2ZlHSAWBBVV95cUxQMVFHQW5WN0JfY1BZSnpNeS1RMTV4TlFzLVVLVmFpeWJsRW5TTm5RUTVaSXNlaXpSVUM3VV93YXY5ckM2azAyNFh2LTdHb2FEQlRYdmpCNkduSEZTUHZtMVg?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-15T18:02:32.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "李대통령, 믹타 정상들과 회동…\"다자주의 강화 공조\"",
-              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3Q2QxTGdwaldVTnJxU3lWN3hVRTY1UnlmNEM1em9CcUt1cGZUdnozUWRGU09ZWkljYzR6QS1oakx2R0ppei1qOTVZalZRUEJPd1dDQVhlcmx2aXNRQURSQUlmLXQ3eDBjQnRmaThpRE0?oc=5",
-              "source": "신아일보",
-              "publishedAt": "2026-12-15T17:44:10.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "인도 상공부 장관 \"美제품 5천억달러 구매는 의사 표명일 뿐\"",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "인도 상공부 장관 \"미 제품 5천억 달러 구매는 의사 표명일뿐\"",
-              "source": "news.sbs.co.kr"
-            },
-            {
-              "title": "인도 \"美 제품 5,000억 달러 구매는 의사 표명일 뿐…법적 구속력 없어\"",
-              "source": "데일리굿뉴스"
-            }
-          ],
-          "span": "12.15",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
-          "articles": [
-            {
-              "title": "인도 상공부 장관 \"미 제품 5천억 달러 구매는 의사 표명일뿐\"",
-              "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMldxcEVRWUR6M3VlR2NEQlU0bmpudnZQb3dmWWhfY2RKakgtWTRRYnRadExRSnpUWWYzREo3UUt4d1VxNTVMc0t1ZHg1aEJFeU4xeVFTUG9icGhyVW1qNjZRdU5GcjlUQTJEc0JrT1YwbjZQNGpkTHFVeUNNTmhkdHdiTjlZZw?oc=5",
-              "source": "news.sbs.co.kr",
-              "publishedAt": "2026-12-15T09:17:22.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "인도 \"美 제품 5,000억 달러 구매는 의사 표명일 뿐…법적 구속력 없어\"",
-              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9IWlJXS2xVdnc4amFnVncwTC1qOEFlTnFuRlo5V0VhR2p0dFhsZVNvd0hCVTdTbU55WFVYSkhWbTlCbUFhcWJDbkhqeUVDX1AxdVZnMmtlOUhPMVQ0bnlWZ0VGU2g1ZjhXZXp5Ng?oc=5",
-              "source": "데일리굿뉴스",
-              "publishedAt": "2026-12-15T09:12:58.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "인도 상공부 장관 \"美제품 5천억달러 구매는 의사 표명일 뿐\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBiTlR4aUJ6d3ZpTmFabDMxNnRLVDA1VWVWX3pDMjJTZDZDdlFESlpLcGhEd0wza2dJYXNhZzRCbDA1V0RTSTRmdmEtVE9HanVYVUtrX2dlMHoxWVXSAWBBVV95cUxPSlVwRGUzc01CMzZQbHhBWm9veXNZNUV4eXlMc2ZCUk5uQ05aME9zVGo5UXhlZXpBblBPYUU0dUtZTkJHUXpoN1Via1VuUHliNFlxQUFDcGc5RUNmaHQ3Z00?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-15T08:26:36.000Z",
+              "title": "트럼프 \"인도·베트남과 무역협정 체결할 것\"",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5VQmVocFJhUG54ZG1NaUdIZjJmOUpxVURhd0VfUEpHaU9uOXZnS2Z0cVIwRTlET2JfUjJONXZqMGFLVHhvYTNaTWRSR3M2cHhnVFYwZDRtYWhoUUt2?oc=5",
+              "source": "뉴스핌",
+              "publishedAt": "2026-12-14T20:03:00.000Z",
               "kind": "news"
             }
           ]
@@ -980,44 +858,65 @@
           ]
         },
         {
-          "title": "베트남, 미국산 모든 공산품·대부분 농산물 ‘무관세(0%)’ 적용…마이애미 G20서 공식 체결",
+          "title": "美·인도 5000억달러 무역협정…\"인도만 관세 내린 일방적 합의\" 지적",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "베트남, 美 공산품·대부분 농산물 '무관세' 적용 합의",
-              "source": "데일리굿뉴스"
-            },
-            {
-              "title": "美무역대표 \"베트남, 미국산 모든 공산품에 무관세 적용할 것\"",
-              "source": "연합뉴스"
+              "title": "美·인도, G20서 5000억달러 무역협정 서명… 최종 관세율은 미정",
+              "source": "Chosunbiz"
             }
           ],
-          "span": "12.14",
-          "days": 1,
+          "span": "12.15~12.16",
+          "days": 2,
           "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
+          "sourceCount": 2,
+          "articleCount": 2,
           "articles": [
             {
-              "title": "베트남, 미국산 모든 공산품·대부분 농산물 ‘무관세(0%)’ 적용…마이애미 G20서 공식 체결",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qRWFVSEVhRXBBb29QOXBVTDlfS0FCQ3dsM194RGxBNkpfVEwwUmVodnRvUDN3S2xNdDVNYmZWTFVtajNwZ3ZnRGY0SENFS0Q2SnVGcmNQcjZvalVLVWpPb0x6QjMzTXFlSmc?oc=5",
-              "source": "https://www.sisaworld.kr/",
-              "publishedAt": "2026-12-13T22:09:09.000Z",
+              "title": "美·인도 5000억달러 무역협정…\"인도만 관세 내린 일방적 합의\" 지적",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBaRXlPejlCdWJzZ0dJYndhb3BPeVlGdDBfN0p5UHhUWWJxSlVLR1F1dDB4R2dHZVBFMGgtRWtmOUlpYWZOaWtza20wTlhsX2E1ZTNMZGxCTmdSNkFGT1lQWHVRb09VcURjWDN1c2RoQdIBc0FVX3lxTE9CVkZCYXZ3d1hOaG5ObTVqbnJpemdVREVlQWFVVnBrcTdFWWxsdEdrOWVGWVZHNjRfbzVEeHlSaUNQNTNPN0JtWXNPRjl1cjRpQzNIZExfNC05WVExWmR2N0RRZVdLTjdPTUlfQjY0WWw4ODQ?oc=5",
+              "source": "뉴스웍스",
+              "publishedAt": "2026-12-16T02:10:27.000Z",
               "kind": "news"
             },
             {
-              "title": "베트남, 美 공산품·대부분 농산물 '무관세' 적용 합의",
-              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1zcHZ0dmliSElhX21kWi1lOVJiemJITDJUYVQ2YTJNTVFxOGRiNXBrcklmTDNrTHl5dk9PdjNQYzlqa0c0R2hBY0xHdzRRWUpYZjBIenJ2SXl4VUNxYktZUlpKeTMtZUxmMTdIMtIBcEFVX3lxTFBieGxDNHVPblRVSkJtNmxBZU1lWno1Sm1qY05CVzhiZndVUVBIYzNHbUJNQm1lZ0syVzRhT0cwdGFZSC1WZFI5RXVLZ3gyMk5sQ2l2YnB5aVVNV0ZQbnQyYWpLa1FPenNydy1zbV9Ibk0?oc=5",
-              "source": "데일리굿뉴스",
-              "publishedAt": "2026-12-13T19:34:12.000Z",
+              "title": "美·인도, G20서 5000억달러 무역협정 서명… 최종 관세율은 미정",
+              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQ2VvUjIycGRIbmgyb3VZc3dQc1l2VnlyZGJPX1RaVUFLV0RkdFA0Qms5NnhaSmZoVnlaTXpNY0lCVndLZ05jeTA5c2R3OUlSNVFSYnZuNENTTmZsd0dOc190b3pRMi1rbi1Ud0NhXzgyMWpkaE9feXhYSDQ3b1FQZUc4VmdWcFFnM2FKU3pFM3VSVXp4cXNaa0o2dUs3d9IBsgFBVV95cUxOdV9QbGp3NVhydU5BdENJaWNOd1MwN0tQamxNOHZtWUp6NlhtOEg5cFZaSjNaXzVyMjRYOVlrWDBiRjNSdjFWUHNhWFRDN0cwRHp6VWl6azNhSWZnUEZfWVN1TEYxckhCTTkwNDhPaG9LV0NiODd1dHpjMU1GV202R3RsNy1ESGFnRno5NW0zakZBeWc5UUlwcEhpRHM3RjRkdE1CQ0dkRFBGajBEMkpaTGRR?oc=5",
+              "source": "Chosunbiz",
+              "publishedAt": "2026-12-15T00:44:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "트럼프, 인도·베트남과 잇단 무역협정 서명… 인도 \"5년간 미국산 5000억달러 구매\"",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "트럼프, 인도·베트남과 연이어 무역협정 서명식",
+              "source": "뉴시스"
+            }
+          ],
+          "span": "12.15~12.16",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "트럼프, 인도·베트남과 잇단 무역협정 서명… 인도 \"5년간 미국산 5000억달러 구매\"",
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB6THUtQUVkU0dleTY5bXUtUDNiYjZPaUZGNldiQUhwMjdjUGNGbVFZcmFzWk1xd0pVMkc0YXRyTFZGLXN2alpJaEh3ZHZBcXVJNTducHF4ZHFiMkFXdGRjRkJFWGFTV25YaEl2cVZmNWwzUQ?oc=5",
+              "source": "https://www.newscenterkorea.com/",
+              "publishedAt": "2026-12-16T00:01:09.000Z",
               "kind": "news"
             },
             {
-              "title": "美무역대표 \"베트남, 미국산 모든 공산품에 무관세 적용할 것\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9OSl90bEpadzQ3RVlRdVE4Wm9CNm5icU1xdXBfS19lNWhxbWZzUThiUTFxNzBIb3RKV0E1TWN0NlgzOUM5Rm1xNGlUU216VkpwMXRVYzhXNUNCMmPSAWBBVV95cUxPNUVuckNmcmFiVG01N3dWTEN0YlhQMFUyZ1VDTllPZnFZVG5lVVRUbGNGUUgzZld2OWxYMVBEck10MlY3QW5BTV9zNHBVNV9waEJvNjRPaG9XdC1RYzJoLTI?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-13T16:42:57.000Z",
+              "title": "트럼프, 인도·베트남과 연이어 무역협정 서명식",
+              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBuSW5Mb2ZoZ0J5Sm41UncxeGJNbEU5MGxGbC1wOEdCRkNveTBJSFBxWmlleG5PcXI2WXpxWVR3UHh4Tk9ienAwRVlBeXZZOHFaMTlrYllHMHdTYWxRR3ExWnBFSG9RXzUtaWpFTlVYSDROOW1rSnNhYdIBeEFVX3lxTFBuSW5Mb2ZoZ0J5Sm41UncxeGJNbEU5MGxGbC1wOEdCRkNveTBJSFBxWmlleG5PcXI2WXpxWVR3UHh4Tk9ienAwRVlBeXZZOHFaMTlrYllHMHdTYWxRR3ExWnBFSG9RXzUtaWpFTlVYSDROOW1rSnNhYQ?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-12-14T23:23:31.000Z",
               "kind": "news"
             }
           ]

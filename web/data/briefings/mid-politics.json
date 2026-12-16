@@ -11,7 +11,7 @@
     "monthsAvailable": 6,
     "monthsTotal": 6
   },
-  "updatedAt": "2026-12-15T21:35:51.902Z",
+  "updatedAt": "2026-12-16T21:00:15.614Z",
   "trends": {
     "months": [
       "2026-07",
@@ -31,7 +31,7 @@
           0,
           8.1,
           16.7,
-          24.6
+          29.5
         ]
       },
       {
@@ -42,29 +42,7 @@
           5.9,
           7,
           8.3,
-          0
-        ]
-      },
-      {
-        "word": "대법원장",
-        "values": [
-          0,
-          0,
-          0,
-          2.2,
-          4.2,
-          15.1
-        ]
-      },
-      {
-        "word": "국힘",
-        "values": [
-          6.1,
-          3.5,
-          3,
-          2.2,
-          2.6,
-          3.9
+          4
         ]
       },
       {
@@ -75,18 +53,29 @@
           0,
           0,
           10.9,
-          8.8
+          9
         ]
       },
       {
-        "word": "통과",
+        "word": "대법원장",
         "values": [
-          6.8,
-          4.8,
           0,
           0,
+          0,
+          2.2,
           4.2,
-          3.9
+          13.5
+        ]
+      },
+      {
+        "word": "국힘",
+        "values": [
+          6.1,
+          3.5,
+          3,
+          2.2,
+          2.6,
+          2.5
         ]
       },
       {
@@ -97,6 +86,17 @@
           0,
           0,
           0,
+          0
+        ]
+      },
+      {
+        "word": "통과",
+        "values": [
+          6.8,
+          4.8,
+          0,
+          0,
+          4.2,
           0
         ]
       },
@@ -126,7 +126,7 @@
         "change": null
       },
       {
-        "word": "임명",
+        "word": "탄핵심판",
         "change": null
       },
       {
@@ -134,7 +134,7 @@
         "change": null
       },
       {
-        "word": "한준호",
+        "word": "재판",
         "change": null
       }
     ],
@@ -145,7 +145,7 @@
       },
       {
         "word": "대통령",
-        "change": -65
+        "change": -49
       },
       {
         "word": "의혹",
@@ -158,11 +158,11 @@
     ]
   },
   "stats": {
-    "articles": 1245
+    "articles": 1160
   },
   "ai": false,
   "headline": "최근 6개월 정치: 「법관대표회의 “재판 독립 흔드는 부당한 탄핵 시도 반대”」",
-  "overview": "2026.07부터 2026.12까지 6개월치 정치 기사 1,245건을 월별로 묶어 이었습니다. 기간 후반으로 갈수록 조희대, 반대, 대법원장, 임명 언급은 늘고, 종합특검, 대통령, 의혹 언급은 줄었습니다.",
+  "overview": "2026.07부터 2026.12까지 6개월치 정치 기사 1,160건을 월별로 묶어 이었습니다. 기간 후반으로 갈수록 조희대, 반대, 대법원장, 탄핵심판 언급은 늘고, 종합특검, 대통령, 의혹 언급은 줄었습니다.",
   "keyPoints": [],
   "issues": [
     {
@@ -200,46 +200,23 @@
       "whyItMatters": ""
     },
     {
-      "title": "조희대 탄핵안 국회 통과…헌정사상 첫 대법원장 탄핵심판 개시(종합)",
-      "span": "2026.12",
-      "monthCount": 1,
-      "articleCount": 13,
-      "summary": "",
-      "headlines": [
-        {
-          "title": "조희대 탄핵안 국회 통과…헌정사상 첫 대법원장 탄핵심판 개시(종합)",
-          "source": "2026.12"
-        }
-      ],
-      "articles": [
-        {
-          "title": "헌정사 첫 '대법원장 탄핵안' 국회 통과",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBjdmdRN2VwVEY3cGxBM0pERUIwcUlMQ29TSlQwX0IxbEkxak4xWFlOOWVsVkdSSEJLVExqbURyMXRHRzhveW5LUGFrWVFKdTNrNGh3aXBuVkkwam5ER0l4bjRVQm9vMlB4OGRSRzhhU1N1NEdncXY3YnVn0gF6QVVfeXFMUDcwUUxISkJ4NmFXaTJnM0cwVlFaYU1WVXpjUEtwLTJvUWlHTWJockwtSTFVTjVhS2tMUHJlQWhZQlMzZ0FwbTQxM1Yxdlh5S29VOGh1SGUxeHFGS1FUN2podGNnNjFadmhQQ2RJYTQ2ZndMUHdvNW5zamc?oc=5",
-          "source": "MBC 뉴스",
-          "publishedAt": "2026-12-10T21:04:48.000Z",
-          "kind": "news"
-        }
-      ],
-      "whyItMatters": ""
-    },
-    {
-      "title": "한준호 ‘청문보고서’ 여당 주도 채택…국힘 “사퇴하라” [지금뉴스]",
+      "title": "曺탄핵심판 29일 첫 변론준비기일…수명재판관 정형식·정계선",
       "span": "2026.12",
       "monthCount": 1,
       "articleCount": 7,
       "summary": "",
       "headlines": [
         {
-          "title": "한준호 ‘청문보고서’ 여당 주도 채택…국힘 “사퇴하라” [지금뉴스]",
+          "title": "曺탄핵심판 29일 첫 변론준비기일…수명재판관 정형식·정계선",
           "source": "2026.12"
         }
       ],
       "articles": [
         {
-          "title": "한준호 ‘청문보고서’ 여당 주도 채택…국힘 “사퇴하라” [지금뉴스]",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrNDdRUkotbVM1cGJyTnQ0Wk9lcW83RndUNmNWUjBHMXNMbnE5aU9ZdnBXRnFVbjdyNE9rZkRYenV2QV9PMFd2SElUcGkwMUpCVVUzYzhXM0tGSTQ?oc=5",
-          "source": "KBS 뉴스",
-          "publishedAt": "2026-12-14T11:25:10.000Z",
+          "title": "'조희대 탄핵심판' 시동‥29일 첫 준비기일",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9Ia3dvNjBSUkFPOU9scmgzQzNEaUt6V1p2LWhUN2VacEtibjd1cmpmOFhRYjRfb1ZlVzhxYS0xY0VrbS1tR2R2QmhNaHAwS0RQRl83UWNMSkpDVUxBWmN2YjQ1ZGFOWHBRQ0prTG9FRElfYmxUQlJCNjZrQdIBe0FVX3lxTE1tRXViS1F3WUpEOHBsdnk5UHVrSmQwdUtzSzVIMmVIR0hmOXA1ZGRZZkROVXBiMEZLSE52V1JGUFlnYUR0Z2EyM3VMc3Fhc2dyS09BWUMyMXFQQjFUS0RES1JTd0lQS2dHay1wQXdld3FIeURsYVl3WlRwWQ?oc=5",
+          "source": "MBC 뉴스",
+          "publishedAt": "2026-12-14T21:04:37.000Z",
           "kind": "news"
         }
       ],
@@ -336,6 +313,29 @@
         }
       ],
       "whyItMatters": ""
+    },
+    {
+      "title": "조희대 대법원장 탄핵소추안 가결, 헌정사상 첫 대법원장 탄핵",
+      "span": "2026.12",
+      "monthCount": 1,
+      "articleCount": 5,
+      "summary": "",
+      "headlines": [
+        {
+          "title": "조희대 대법원장 탄핵소추안 가결, 헌정사상 첫 대법원장 탄핵",
+          "source": "2026.12"
+        }
+      ],
+      "articles": [
+        {
+          "title": "헌재, 사상 첫 대법원장 탄핵심판 개시… 2026헌나1",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMUxTTXVuZVhSYkZfSlhhc1hKSk1YdFQ2dnBobEl2M3hELWR2YVVySi1Dbk9ZRlZrbmVRdlN6aFR4M1hvTVJLN29LcklfdFA1M2ZMUFplT3hPc1c2LVRLcDliaXZfRXdHZDB3Z1hNX1JrZXo4R1BiLU0zRDE1d1NXYXJsa09CWW8?oc=5",
+          "source": "조선일보",
+          "publishedAt": "2026-12-10T11:16:00.000Z",
+          "kind": "news"
+        }
+      ],
+      "whyItMatters": ""
     }
   ],
   "timeline": [
@@ -361,7 +361,7 @@
     },
     {
       "date": "2026.12",
-      "event": "조희대 탄핵안 국회 통과…헌정사상 첫 대법원장 탄핵심판 개시(종합)"
+      "event": "曺탄핵심판 29일 첫 변론준비기일…수명재판관 정형식·정계선"
     }
   ],
   "outlook": ""

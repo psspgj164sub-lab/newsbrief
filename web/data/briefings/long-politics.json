@@ -11,7 +11,7 @@
     "monthsAvailable": 36,
     "monthsTotal": 36
   },
-  "updatedAt": "2026-12-15T21:35:51.947Z",
+  "updatedAt": "2026-12-16T21:00:15.658Z",
   "trends": {
     "months": [
       "2024-01",
@@ -91,7 +91,7 @@
           5.9,
           7,
           8.3,
-          0
+          4
         ]
       },
       {
@@ -173,7 +173,7 @@
           0,
           0,
           4.2,
-          3.9
+          0
         ]
       },
       {
@@ -214,7 +214,7 @@
           5.2,
           3,
           0,
-          2.1
+          0
         ]
       },
       {
@@ -296,7 +296,7 @@
           0,
           1.8,
           0,
-          0
+          2
         ]
       },
       {
@@ -378,22 +378,22 @@
           3,
           2.2,
           2.6,
-          3.9
+          2.5
         ]
       }
     ],
     "rising": [
       {
-        "word": "통과",
-        "change": 791
-      },
-      {
         "word": "조희대",
         "change": null
       },
       {
+        "word": "통과",
+        "change": 733
+      },
+      {
         "word": "국힘",
-        "change": 1016
+        "change": 977
       },
       {
         "word": "종합특검",
@@ -415,7 +415,7 @@
       },
       {
         "word": "이재명",
-        "change": -63
+        "change": -57
       },
       {
         "word": "민주",
@@ -424,11 +424,11 @@
     ]
   },
   "stats": {
-    "articles": 6567
+    "articles": 6482
   },
   "ai": false,
   "headline": "최근 3년 정치: 「'대미투자특별법' 국회 본회의 통과」",
-  "overview": "2024.01부터 2026.12까지 36개월치 정치 기사 6,567건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「'대미투자특별법' 국회 본회의 통과」(8개월), 「북한스러운 ‘북한판 이지스함’ – RFA 자유아시아방송」(5개월), 「윤석열 대통령 탄핵소추안 가결」(3개월)입니다. 기간 후반으로 갈수록 통과, 조희대, 국힘, 종합특검 언급은 늘고, 윤석열, 이재명, 민주 언급은 줄었습니다.",
+  "overview": "2024.01부터 2026.12까지 36개월치 정치 기사 6,482건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「'대미투자특별법' 국회 본회의 통과」(8개월), 「북한스러운 ‘북한판 이지스함’ – RFA 자유아시아방송」(5개월), 「윤석열 대통령 탄핵소추안 가결」(3개월)입니다. 기간 후반으로 갈수록 조희대, 통과, 국힘, 종합특검 언급은 늘고, 윤석열, 이재명, 민주 언급은 줄었습니다.",
   "keyPoints": [],
   "issues": [
     {
@@ -635,6 +635,51 @@
       "whyItMatters": ""
     },
     {
+      "title": "북한, 서해상으로 근거리 탄도미사일 등 수 발 발사…엿새 만에 도발",
+      "span": "2024.01~2026.12",
+      "monthCount": 3,
+      "articleCount": 9,
+      "summary": "",
+      "headlines": [
+        {
+          "title": "북한, 서해상으로 근거리 탄도미사일 등 수 발 발사…엿새 만에 도발",
+          "source": "2026.12"
+        },
+        {
+          "title": "북한, 사흘 만에 서해상으로 순항미사일 발사",
+          "source": "2024.02"
+        },
+        {
+          "title": "북한, 동해상으로 중거리 탄도미사일 발사‥신형 IRBM 가능성 주목",
+          "source": "2024.01"
+        }
+      ],
+      "articles": [
+        {
+          "title": "합참 “북한, 서해상으로 근거리 탄도미사일 발사”…동해 쏜 지 엿새 만",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1QWl9VZUFvX3dlSmZuenNQald4VVI1bmZKQm5reERUUFdXRnZRUWtFZWsyWlFIdThFOC16NjJlWkdIcWwxRV9idW5NREQtMUREUFFzWVZPTmhFRUpiMVNrWEdmRlpBUzA?oc=5",
+          "source": "강원도민일보",
+          "publishedAt": "2026-12-16T10:49:06.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "북한, 사흘 만에 서해상으로 순항미사일 발사",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Rbng5anhscWhGemQxYlJlN0cyMXVmVEJxM1NsdFh0UmxYcU0yWHdybDI2OWl6Rk5Gdnd6cVktVGc3TVhQblJIQll3X3pFUXJ0QkhwM0JLNjdSMEpobE4tWHhzSHNuZUU?oc=5",
+          "source": "연합뉴스TV",
+          "publishedAt": "2024-02-02T08:00:00.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "북, 중거리 탄도미사일 발사…고체연료 가능성",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE96SUhDdmhNckRLbFZaRlI0c3h3UnU2WkluNFpUOVkxWjhMQUZRWEJUTzU1VktWVlRlR1oyZHAxanNmT2F5V3RGT3ZpNVZBNXJ4ZzhfaXdac1lfTGttNGEwLUpya3U2UXplU1dkM0MxNEZxdFd5?oc=5",
+          "source": "한겨레",
+          "publishedAt": "2024-01-15T08:00:00.000Z",
+          "kind": "news"
+        }
+      ],
+      "whyItMatters": ""
+    },
+    {
       "title": "2025년 11월 14일",
       "span": "2025.06~2025.12",
       "monthCount": 3,
@@ -674,6 +719,40 @@
           "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5CWHZ5a2thZTI1STB1N3gtc1g0YmlSNEdoc1RZNmRwQmhvQjFmaGtVcUpQQ3puZmY0dm10M3pRRWdORGNPQXc0WGktTkhJaTFjWVdrVW1Jd21jMkQ1dy1ieEd3?oc=5",
           "source": "KDI 한국개발연구원",
           "publishedAt": "2025-06-30T07:00:00.000Z",
+          "kind": "news"
+        }
+      ],
+      "whyItMatters": ""
+    },
+    {
+      "title": "조희대 대법원장 탄핵소추안 가결, 헌정사상 첫 대법원장 탄핵",
+      "span": "2025.10~2026.12",
+      "monthCount": 2,
+      "articleCount": 10,
+      "summary": "",
+      "headlines": [
+        {
+          "title": "조희대 대법원장 탄핵소추안 가결, 헌정사상 첫 대법원장 탄핵",
+          "source": "2026.12"
+        },
+        {
+          "title": "조국혁신당 ‘조희대 대법원장 탄핵소추안’ 공개",
+          "source": "2025.10"
+        }
+      ],
+      "articles": [
+        {
+          "title": "헌재, 사상 첫 대법원장 탄핵심판 개시… 2026헌나1",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMUxTTXVuZVhSYkZfSlhhc1hKSk1YdFQ2dnBobEl2M3hELWR2YVVySi1Dbk9ZRlZrbmVRdlN6aFR4M1hvTVJLN29LcklfdFA1M2ZMUFplT3hPc1c2LVRLcDliaXZfRXdHZDB3Z1hNX1JrZXo4R1BiLU0zRDE1d1NXYXJsa09CWW8?oc=5",
+          "source": "조선일보",
+          "publishedAt": "2026-12-10T11:16:00.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "조국혁신당 ‘조희대 대법원장 탄핵소추안’ 공개",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5GbHMtU3ByRVUxR0p4NHRyUWRHVXhsc3FBaEtFYU0xOVNpdGo2LV9iS3VRaXdMREhKZlp6VUR3MkkwcEFKY3pmT3dLRk1NRE9JcjZzWnhncTNtSmIybDFxTF8xNklVdm5mdXhIU1dJX0Q?oc=5",
+          "source": "매일노동뉴스",
+          "publishedAt": "2025-10-17T07:00:00.000Z",
           "kind": "news"
         }
       ],
@@ -746,74 +825,6 @@
         }
       ],
       "whyItMatters": ""
-    },
-    {
-      "title": "내란특검, 윤석열 전 대통령에 사형 구형",
-      "span": "2025.07~2026.01",
-      "monthCount": 2,
-      "articleCount": 9,
-      "summary": "",
-      "headlines": [
-        {
-          "title": "내란특검, 윤석열 전 대통령에 사형 구형",
-          "source": "2026.01"
-        },
-        {
-          "title": "내란 특검, 윤석열 전 대통령 구속기소",
-          "source": "2025.07"
-        }
-      ],
-      "articles": [
-        {
-          "title": "특검, 윤석열 전 대통령 사형 구형 논고문 - 2",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2TEdjem1qQ19CV0QzMzJ0Rmt0WThkajZIN0NnTHNWMFJMZk5hUmM3c3Yxb1pqemh3Y0NUOVM3VGRlckR0UV9ySmlwSVhWblJYTDlFS0NvQUZGdEptUklFMlNuRVdDRk0?oc=5",
-          "source": "연합뉴스TV",
-          "publishedAt": "2026-01-14T08:00:00.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "내란 특검, 윤석열 전 대통령 구속기소",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Id1NkWVpGbDVfOVB5NWp2ZzctUkhhc2plYnoxR3h0a3hteGVrWkdZY0VZbXNFZlVvYm1ZR183UmdIV2tIUWdZcGloTnp5T21fSkY2R1BONktQNm10dm9keXdoaEhVaDdlYWZqUXdn0gFyQVVfeXFMTkpCNVBJR3pJbDgyOU1pc1dIdFR3ZVd4dHhENUkteGtGc041UU1xLTJrdkkzZGI5alJ0TDZyOE9fc0oyQ2M1VnV1NEp5WXRDdEc2cTdQMjJLV21MSk00RzFBbE00MWZ5U0FPM2hOMnJrNG53?oc=5",
-          "source": "법률신문",
-          "publishedAt": "2025-07-19T07:00:00.000Z",
-          "kind": "news"
-        }
-      ],
-      "whyItMatters": ""
-    },
-    {
-      "title": "조국혁신당 ‘조희대 대법원장 탄핵소추안’ 공개",
-      "span": "2025.10~2026.12",
-      "monthCount": 2,
-      "articleCount": 7,
-      "summary": "",
-      "headlines": [
-        {
-          "title": "전국 총학, 여야 지도부에 ‘대법원장 탄핵 소추’ 공개 질의",
-          "source": "2026.12"
-        },
-        {
-          "title": "조국혁신당 ‘조희대 대법원장 탄핵소추안’ 공개",
-          "source": "2025.10"
-        }
-      ],
-      "articles": [
-        {
-          "title": "전국 총학, 여야 지도부에 ‘대법원장 탄핵 소추’ 공개 질의",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hSzlacGs1cUl6WWpTZWYxUTZoVXRqN0MxYXdhcW1DVmkzME5fQkdseDRMUDJkQlZxcUo3V0ZMOExBZkd6RGw2Q1FSTDFxN3loZ0o5ZEFlNUJUTVk?oc=5",
-          "source": "KBS 뉴스",
-          "publishedAt": "2026-12-15T07:18:00.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "조국혁신당 ‘조희대 대법원장 탄핵소추안’ 공개",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5GbHMtU3ByRVUxR0p4NHRyUWRHVXhsc3FBaEtFYU0xOVNpdGo2LV9iS3VRaXdMREhKZlp6VUR3MkkwcEFKY3pmT3dLRk1NRE9JcjZzWnhncTNtSmIybDFxTF8xNklVdm5mdXhIU1dJX0Q?oc=5",
-          "source": "매일노동뉴스",
-          "publishedAt": "2025-10-17T07:00:00.000Z",
-          "kind": "news"
-        }
-      ],
-      "whyItMatters": ""
     }
   ],
   "timeline": [
@@ -862,8 +873,8 @@
       "event": "청와대 \"국회 권한 강화 4년 중임제, 국민 수용성 높아\""
     },
     {
-      "date": "2026.12",
-      "event": "조희대 탄핵안 국회 통과…헌정사상 첫 대법원장 탄핵심판 개시(종합)"
+      "date": "2026.11",
+      "event": "이 대통령, ‘조작기소 특검’에 민주당 추천 이임성 변호사 임명"
     }
   ],
   "outlook": ""
