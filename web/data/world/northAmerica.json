@@ -2,122 +2,212 @@
   "region": "northAmerica",
   "label": "북미",
   "range": {
-    "from": "2026-12-11",
-    "to": "2026-12-17"
+    "from": "2026-12-12",
+    "to": "2026-12-18"
   },
-  "updatedAt": "2026-12-16T21:00:16.948Z",
+  "updatedAt": "2026-12-17T20:59:41.365Z",
   "ai": false,
-  "overview": "최근 1주 북미 관련 국내 언론 기사 172건을 주제별로 묶었습니다(경제 0개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 정치 분야의 「이 대통령, 19일 트럼프와 정상회담...핵잠·통상 논의 주목」(기사 15건)입니다.",
+  "overview": "최근 1주 북미 관련 국내 언론 기사 282건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 정치 분야의 「李대통령, 19일 마이애미서 트럼프와 정상회담…취임 후 네번째」(기사 10건)입니다.",
   "stats": {
-    "articles": 172
+    "articles": 282
   },
   "themes": {
     "economy": {
       "label": "경제",
       "summary": "",
-      "keywords": [],
-      "items": []
-    },
-    "war": {
-      "label": "전쟁·안보",
-      "summary": "",
       "keywords": [
         {
           "word": "트럼프",
-          "count": 14
+          "count": 12
         },
         {
-          "word": "러시아",
+          "word": "AI",
+          "count": 10
+        },
+        {
+          "word": "상승",
           "count": 9
         },
         {
-          "word": "이란",
+          "word": "하락",
+          "count": 8
+        },
+        {
+          "word": "인상",
+          "count": 8
+        },
+        {
+          "word": "한국",
           "count": 7
         },
         {
-          "word": "회담",
-          "count": 7
-        },
-        {
-          "word": "연장",
-          "count": 7
-        },
-        {
-          "word": "우크라이나",
-          "count": 7
-        },
-        {
-          "word": "우크라",
+          "word": "급등",
           "count": 6
         },
         {
-          "word": "미중",
-          "count": 6
+          "word": "무역대표",
+          "count": 5
         }
       ],
       "items": [
         {
-          "title": "시진핑, G20 참석차 미국 도착…미·중 무역 휴전 연장 주목",
+          "title": "골드만삭스, AI 우려 속 내년 미국 성장률 2.3→2.0%로 하향",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "시진핑도 미국 도착…'무역 휴전' 연장할까",
-              "source": "SBS 뉴스"
+              "title": "골드만삭스 “AI 불안과 고금리, 2027년 미국 성장률 압박”",
+              "source": "Investing.com 한국어"
             },
             {
-              "title": "'G20 참석' 시진핑 도착‥무역휴전 연장하나",
-              "source": "MBC 뉴스"
-            },
-            {
-              "title": "트럼프 호화 리조트 모이는 G20 정상…미중 무역휴전 연장 주목",
+              "title": "골드만삭스, AI 우려 속 내년 美성장률 2.3→2.0%로 하향",
               "source": "연합뉴스"
             }
           ],
-          "span": "12.13~12.14",
-          "days": 2,
+          "span": "12.15",
+          "days": 1,
           "hasPress": false,
-          "sourceCount": 4,
-          "articleCount": 4,
+          "sourceCount": 3,
+          "articleCount": 3,
           "articles": [
             {
-              "title": "시진핑도 미국 도착…'무역 휴전' 연장할까",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBtem5DTC1HYmVCdFliUms4c1R1YWxTRVhCOWFIRnlNbHpCMUpOUXRzbzFiR0hTT19FTC00N2xFeWxVTHhNYTdhNDFjZXBPMGFPQnlKV1huR0x6aFBYaUlDay1fNS1VVkI5LXfSAWZBVV95cUxOZ2wxMzI4NmxHelpJSVNhdGlCSGpNZW5SUWM4OExPbG9qTkt1WnlqbzJHeDA5aUpaT1ZyenNvalR3UXJaOEJJeENzWUh1dzZodlFHUkdDWXlqT0lHNWU2R01VcUVHWnc?oc=5",
-              "source": "SBS 뉴스",
-              "publishedAt": "2026-12-14T11:50:58.000Z",
+              "title": "골드만삭스 “AI 불안과 고금리, 2027년 미국 성장률 압박”",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9veG9xdGFhM0lybGxGVnVabk8xXzNuWlU2RGl1dmNPZFRaejZfdmhXS2lKYk1xbVdoVFFUWGxjbzNRSXZTNTdNX0czN2tUWEo2dWlzdkl6Y3J6UG9kdlU3QkNzUk85ODdDaWc?oc=5",
+              "source": "Investing.com 한국어",
+              "publishedAt": "2026-12-15T12:06:00.000Z",
               "kind": "news"
             },
             {
-              "title": "시진핑, G20 참석차 미국 도착…미·중 무역 휴전 연장 주목",
-              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBvUjB6UDY2RnVDaGtQNEpSeFk4SnhKUlplUWRTWGRPOUFGbUR2cU1RdkFudGRZbjZKR1NFMXpfMWlwcmJ4WkhoSU9RT1pIWk1uck9meTFJYnFzb0wxUmF0SzJ0cGlRZ3VTNFlJMUNHTQ?oc=5",
-              "source": "한겨레",
-              "publishedAt": "2026-12-14T10:53:00.000Z",
+              "title": "골드만삭스, AI 우려 속 내년 미국 성장률 2.3→2.0%로 하향",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWMXNrNjhORnh6Qnk0b1lZRVFSampfempnUDU1RE9NZ2ltaFJGU0haMGhmemZLdXNtSWNTd3I4bEVNdFlpS01wb1pjRHZfWmRrUWJCTHhreWpiSEk?oc=5",
+              "source": "KBS 뉴스",
+              "publishedAt": "2026-12-15T01:06:00.000Z",
               "kind": "news"
             },
             {
-              "title": "'G20 참석' 시진핑 도착‥무역휴전 연장하나",
-              "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Rd2gzeUxkbzZjZ3hUbDRGdkZoaDVSMFlHLVZxcWhhd3RFclRRU0VnaG5RZUxiWUVoZzhaYVFCdGptc0xIcHZMRGtjSi1XeGdwTnBQSkp6OXo1cms1Ri1mTXBXZ01UenVITE4xOVlCODZvSzBYVFZkVkowTdIBe0FVX3lxTE9qQmk1OG5hN2gyNzItc2x5TG1CZDhIbVFOSkc3N3VWdlk3NkVqVm9rNjdVdVNDc2VSOEhtcWZhSU9yYUNyTEZ0OW5OMkE0dGpIbUVwOTE0Vl9pTDI0OWtHcWdFNk1KbGMyYmpQR2xQMklyb3h2MFdfMXlhNA?oc=5",
-              "source": "MBC 뉴스",
-              "publishedAt": "2026-12-13T21:10:47.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "트럼프 호화 리조트 모이는 G20 정상…미중 무역휴전 연장 주목",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GM2djRW83eU4wamFkY1M0emFrUW9IYWwyMUFOVkhjVy0xUFpWTTRCb3J3UTltUGhyVzJBSDV4aWJ0MlRIeXJvWWFWZGpmRmRuSTNQZTlqb3FoVTjSAWBBVV95cUxPNERxeFN5aFNDSUppLTNmLWpDdmZ2blJrWS1FdllMMVp4TmFnR09rS0J4NWczUlpmQmR3STV1NXVaMFNoVms2cFFydlpKUlA3Z19YczVlX1FiNFROcUk0bDY?oc=5",
+              "title": "골드만삭스, AI 우려 속 내년 美성장률 2.3→2.0%로 하향",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13dHdVRkdqakFHTDIydzBPdGktUW1OQ0xCckhSWEZMc1dBQVBkUDFqdXpmREV6bThJd0ZNRWRDcUNxcDM5cHFUaVdUeE56aHVfQTJaelA0dlNlOU3SAWBBVV95cUxOSS1LM3NQcG1zUFhHMG1IMFBGVVg1bzFNYW5PUlVKR1diQzU4VFowMU9wU0pld0Fad0Z3bXZlQVhYaHZNSTEtMWFodTNBN1gyTG5XaUszcWE1ZkotR2k3V3U?oc=5",
               "source": "연합뉴스",
-              "publishedAt": "2026-12-12T21:00:06.000Z",
+              "publishedAt": "2026-12-15T00:24:00.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "美, 관타나모에 병력 보낸다… 트럼프 \"2년 내 쿠바에 좋은 일\"",
+          "title": "美무역대표, \"한국이 중국산 부품 세탁…미국에 해 끼쳐\"",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "美, 관타나모에 병력 수백명 보낸다…트럼프 \"쿠바 2년내 좋은 일\"",
-              "source": "뉴스1"
+              "title": "“한국이 중국 부품 세탁해 판매”…미 무역대표, ‘표적 관세’ 정조준",
+              "source": "KBS 뉴스"
+            },
+            {
+              "title": "그리어 미 무역대표 “한국이 중국산 부품 세탁해 미국에 해 끼쳐···트럼프 ‘과잉생산 관세’ 정당”",
+              "source": "경향신문"
+            }
+          ],
+          "span": "12.11~12.12",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "“한국이 중국 부품 세탁해 판매”…미 무역대표, ‘표적 관세’ 정조준",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPa2hncExQNlFrSjdZU2pRdFhYd2RUVHowallCd0ZBY2gtSzVLeDZuSXRTR3h4OTFiMFJ2RXpTc3d5aFQtOF9SZHFCaUZhRGwtWjRid2NpMkhYM1k?oc=5",
+              "source": "KBS 뉴스",
+              "publishedAt": "2026-12-12T03:21:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "그리어 미 무역대표 “한국이 중국산 부품 세탁해 미국에 해 끼쳐···트럼프 ‘과잉생산 관세’ 정당”",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4VDhBaThwVC1tdnVyM2NFRWliS2lQZEJIdFNoTjR0eDdYbUdQeTU0U2h0TTByd25NSVNOelN5alNGODVBOWh1V3l0bzhGdmpnbFRUX05YazA1QdIBX0FVX3lxTE1zbDRWU1R2VF9UUmVibGJCX0t1R09nelBvOF85bHY4ZlJteVl4QWRIRTJ2X1d1WDZURk1uQ2daSnlwZy1FeE02MmZjaHlkXzNYR2VnMUIzazRDQjhVWHpr?oc=5",
+              "source": "경향신문",
+              "publishedAt": "2026-12-11T12:36:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "美무역대표, \"한국이 중국산 부품 세탁…미국에 해 끼쳐\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nVW51WU85NmNHZkJWUjdHbHdjdEJQQlJ3elh3Wmt5S2NXWlVNQmhjWVJPQncxR3N0eWhpOGg4azAyLThzc1NpbWxQZzFpamllYWpTZW1rSTFIRTjSAWBBVV95cUxPc0J5RnJUaU1xYThTQTB0ai1XaFJ6TWxVUnljYzdMSVVFTXZHUmtwRXdnems2R1JtLWRrdHNGVUNyd2dVd2wwYnpNUlRRRHR6Z05pYndVLUljS2VFTUs5X0g?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-11T11:44:05.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "코트라, 미국 상호관세 환급 지원체계 구축 토론회",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "수출 중소기업 해외 관세 환급 지원체계 구축 추진…국회서 정책토론회",
+              "source": "해사신문"
+            }
+          ],
+          "span": "12.16~12.17",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "코트라, 미국 상호관세 환급 지원체계 구축 토론회",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSa3FtLXF5ek90Ul8xVkQ3czdvQnB2bUdSaDZhdGtnNVpuN0M5TzZ6UW9QellKaW4wR2ZRRktiYkF0UXNnMi1DcE51WG9wdDA0Yzd2NWMweFo5UlnSAWBBVV95cUxNbFhQdmhBRFhDWWRTLV9PbXA3UnRUUm1HVklvMi1kcHBXTVZVbm9YdU1WZFJZcmNQMERCUlBDM2pMVUJwN2gxaUI2TDFpYzh4X2tkZjZvT05zLWlwNW5oZjM?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-17T04:57:05.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "수출 중소기업 해외 관세 환급 지원체계 구축 추진…국회서 정책토론회",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1hSmdWbjZWQkxIOWpCS1pJdkIzOTRQTmV6b3ZUaFVRR3REUVBaY2Uxc1hqakpucWpOSV9FRFE0UEphQjNtTTNuNGhwZ0FiRHpMQVpHUG9IemlFekpsandDSGtGdUl6TENOaFFJ?oc=5",
+              "source": "해사신문",
+              "publishedAt": "2026-12-15T23:39:34.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "뉴욕증시, AI 반도체주 강세에 일제히 상승",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "미국 증시, 기술주·반도체 강세에 일제히 상승 마감",
+              "source": "TWIG"
+            }
+          ],
+          "span": "12.17",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "뉴욕증시, AI 반도체주 강세에 일제히 상승",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8zR2d2TWQxRU5fME1PQ2M0U1BIZnNsWFdId1F2QmRIMm5fd0JqUWxSNVNBVkJ6d2pIYnJWWjQ0NHRWRi1fWVRQdU1sOWVkUXZIeWs1ZkJweExfMmlTUFhvSnEyY215ZEE?oc=5",
+              "source": "연합뉴스TV",
+              "publishedAt": "2026-12-16T23:03:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "미국 증시, 기술주·반도체 강세에 일제히 상승 마감",
+              "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9fT1JVTGVadllCLWpKV29uWmVJcVBCaXI5cEgydTB2anlzM25xWmtuR0FfY3V0UEF6WmRwWlRUcVByTHhiWFJsVnBXdUZfWjdkYXRGN2g4NHZwSUlLaVlGYnF4Zw?oc=5",
+              "source": "TWIG",
+              "publishedAt": "2026-12-16T21:09:37.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "“미국서 ’한국이 미국 기업 차별’ 초당적 우려 커져“",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "\"미국서 한국이 미국 기업 차별한다는 우려 초당적으로 커져\"",
+              "source": "연합뉴스"
             }
           ],
           "span": "12.16",
@@ -127,81 +217,186 @@
           "articleCount": 2,
           "articles": [
             {
-              "title": "美, 관타나모에 병력 보낸다… 트럼프 \"2년 내 쿠바에 좋은 일\"",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6V01jUTZscFIwMFpVdWIzZXVkYzdseTNXRl9lX21Va3FVbUIyVUNjRFpETmRLQlRLY2QyQWdoaXZldG1TYTE5Xzc4WlowNVhmMXJ1b1MtX2tsb045X3p2eHZjYkl3LUpqcldWeTB30gFzQVVfeXFMTVViQ2RfMGEyZ1pBRlI4NFlFRHRvR0ZUaXowNjZaTkdacllsRVFydWNPX0xhR1RNdTloVGZKcktab3lmZjREd25HZmdzRDRKYXd4SXVwUVBLOGRjdTU2Z3Z1TlpCM1NUYmFfRTdsdUhkMHR5VQ?oc=5",
-              "source": "한국일보",
-              "publishedAt": "2026-12-16T11:17:00.000Z",
+              "title": "“미국서 ’한국이 미국 기업 차별’ 초당적 우려 커져“",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wd3BVakRNeDIxeXktX1o3d3FIUGxpZ1MxbUE3T2hfWXNSY1dINWV1enRld0tYU3pqbUpKMVduWjdPNHgtTDlwZC1rdEZUNXJ3Z042dUM5QzRjZC1XTUJKS3VCLVVXdTg?oc=5",
+              "source": "연합뉴스TV",
+              "publishedAt": "2026-12-15T21:25:00.000Z",
               "kind": "news"
             },
             {
-              "title": "美, 관타나모에 병력 수백명 보낸다…트럼프 \"쿠바 2년내 좋은 일\"",
-              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA4aW92bl9HOWw2d0JtVDhiMHhBbHBpaFBiTU9YNmFZRzZTOHpBOXMzN2h6ME50YjdDYm5sZkF1b29YeTRWMjhZeU9ZZnNBN2FKUlRUc1JibUk?oc=5",
-              "source": "뉴스1",
-              "publishedAt": "2026-12-16T07:13:56.000Z",
+              "title": "\"미국서 한국이 미국 기업 차별한다는 우려 초당적으로 커져\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZekcwS1dRUDkxUnVMZ1g4enNrLVNDWXRNcTBzY0J4MnpNbkwzdHhwbjJ4ejRpSXJ4dGNvSjBhRFp2azF3aFp1b3M0VGNvNWhONlRkbzIxWF9Qb1HSAWBBVV95cUxQbmxoN0NOWlo1MzA5THhoa2F0QjRrSTdobktGTGtFSDRHdWtTdFFjNkNmampWa2libWstSDdWQndvX0pzRG52cV9kVmRWRy02eEk5RE1QZEg1aFpkQU8ycEw?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-15T21:13:33.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "트럼프 \"이란·우크라 전쟁 끝내고 싶다\"…미중 석유 정제 협력도 제안",
+          "title": "캐나다·멕시코·브라질, 트럼프 관세 공동 대응 ‘반트럼프 3각연대’ 결성",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "트럼프 \"이란·우크라 전쟁 끝내고 싶다…中과 원유정제 합의 원해\"",
-              "source": "부산일보"
+              "title": "G20 트럼프 안방서 반기…브라질·캐나다·멕시코 '3각연대' 출범",
+              "source": "연합뉴스"
             }
           ],
-          "span": "12.15~12.16",
-          "days": 2,
+          "span": "12.16",
+          "days": 1,
           "hasPress": false,
           "sourceCount": 2,
           "articleCount": 2,
           "articles": [
             {
-              "title": "트럼프 \"이란·우크라 전쟁 끝내고 싶다\"…미중 석유 정제 협력도 제안",
-              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jUzdKc0thRGRsRzUtRG8teWhGS093aTgtcmdHUWhlVm5vaEgwVk01dTVuNnpTUGRGRGY0RVlvVVVDOERybDlyUFJ6SElIaEdhTmIyWmRxMC15UXQtTlpqMlpfRGk3cTNM0gFuQVVfeXFMTmhCVDdnMjAwZnJCTko5alZUU29XeDdmazlxT1hWbnpRcEpRVmJ5VVQzX04wSXpxbm5rd1FsbHlXMHkybXE0TWlaSmFKMk1yYWktLVlwQl8zaUFDRFlQM3MzMjZsRWk4NVNhVjZzTEE?oc=5",
-              "source": "머니투데이",
-              "publishedAt": "2026-12-16T07:45:08.000Z",
+              "title": "캐나다·멕시코·브라질, 트럼프 관세 공동 대응 ‘반트럼프 3각연대’ 결성",
+              "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xUW5iQU5NLUd4dUhmelVhN21IdFFSMVF6QTFFaVdxUlpheU4wWm5ZY1Jwc0RSSVZaQkZMSHM2YVU4NGRNUjhxXzJLSXRrVlg0TUZqS1pjdXJ3dVNaUE9B?oc=5",
+              "source": "포커스온경제",
+              "publishedAt": "2026-12-15T21:06:53.000Z",
               "kind": "news"
             },
             {
-              "title": "트럼프 \"이란·우크라 전쟁 끝내고 싶다…中과 원유정제 합의 원해\"",
-              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1oOFdlSl91d3htdzZVWF9IYldZVEZ4eXJHR3dXdTM3NUxZbk9sWFE3aG00dk5lQ2F6RUxGNTVwazJzY05KMGN4Z3NRZzF1eTloTkFuZ3ByMVhCang3UTR0WVVIQU1ValNRSGg3MVYtV2FCR2JmU2VfNg?oc=5",
-              "source": "부산일보",
-              "publishedAt": "2026-12-14T22:18:29.000Z",
+              "title": "G20 트럼프 안방서 반기…브라질·캐나다·멕시코 '3각연대' 출범",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wSjhRMWd4NFhERjd5VWFCS0o3d040RGkxT2dWWnUtck1INUwzMFlPaS1EajhYZHFXSW91Y05xcTd2Ynp0a0JLR1lvUko0VURERWlVS1kycExhM3fSAWBBVV95cUxORVFIM1VIS2ZVclRwdkhPMGk3UmFtN0lqR3EybDdCT2pkQUZMSWpBUXM1ZFB3LWV0UDFOMDN4Y1BsSUp6Qm41SFpvQ2dyZUstalNtSndYSkR1Z3dQLU5FRmU?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-15T17:54:33.000Z",
+              "kind": "news"
+            }
+          ]
+        }
+      ]
+    },
+    "war": {
+      "label": "전쟁·안보",
+      "summary": "",
+      "keywords": [
+        {
+          "word": "연장",
+          "count": 12
+        },
+        {
+          "word": "트럼프",
+          "count": 10
+        },
+        {
+          "word": "이란",
+          "count": 9
+        },
+        {
+          "word": "러시아",
+          "count": 9
+        },
+        {
+          "word": "회담",
+          "count": 8
+        },
+        {
+          "word": "전작권",
+          "count": 8
+        },
+        {
+          "word": "무역휴전",
+          "count": 8
+        },
+        {
+          "word": "중국",
+          "count": 7
+        }
+      ],
+      "items": [
+        {
+          "title": "한미 국방장관, 내년 초 SCM서 전작권 전환 목표연도 발표 추진",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "미·한 국방수장 “내년 초 SCM서 전작권 전환 목표연도 발표 논의 진전”",
+              "source": "VOA 한국어 홈페이지"
+            },
+            {
+              "title": "한미 국방장관, 펜타곤 회담… \"내년 초 SCM서 전작권 전환 목표연도 발표\"",
+              "source": "뉴스핌"
+            },
+            {
+              "title": "한미 국방장관, 전작권 전환 목표연도 발표 내년 초로 넘겨",
+              "source": "뉴스앤포스트"
+            }
+          ],
+          "span": "12.16~12.17",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 4,
+          "articleCount": 4,
+          "articles": [
+            {
+              "title": "한미 국방장관, 내년 초 SCM서 전작권 전환 목표연도 발표 추진",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZdGZTSi04REhDWWYxY19mdFN5MTF2SzRENktMMUJZT2ZTWXdlS0x1RUwtRzVMSEFHTlF6YkJ6TUNsbkV4NEtKS1R3ZXhuNGhxUnk2WXlYaG5jYVNTdTlaY1FhdEdYOHc1RUdr?oc=5",
+              "source": "SPN 서울평양뉴스",
+              "publishedAt": "2026-12-17T02:44:44.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "미·한 국방수장 “내년 초 SCM서 전작권 전환 목표연도 발표 논의 진전”",
+              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB1c2lhT1R4UUljXzNaZmtqQUZKRmpQWU1lcnBzWXRwdUM2MzlvN3RYNWZXeHBXTHYtUEk5NzB5Tjl4dkhyVmNwWExKTFkyRjh40gFTQVVfeXFMTVdBS3c4Q041WGJzWXB2aTRtSGZETzQ5d2ZFMDJ2WGd6U2tmYlBCdnctSnIzZ19mcERUamxidDRWYldVZHRaYVFXQTVZX3hHNDFoUUE?oc=5",
+              "source": "VOA 한국어 홈페이지",
+              "publishedAt": "2026-12-16T17:54:01.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "한미 국방장관, 펜타곤 회담… \"내년 초 SCM서 전작권 전환 목표연도 발표\"",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1jVWZTNnNTbXZFYk9HaXRPUGhBUU9yZFRpVHVlQnRVM1FTOE1TdG5YSnJJekJqSmtoS0xST3Iyc29UNy1Hek9VUjRTblFEUmE4dERRYnNlZDZwajhx?oc=5",
+              "source": "뉴스핌",
+              "publishedAt": "2026-12-16T15:18:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "한미 국방장관, 전작권 전환 목표연도 발표 내년 초로 넘겨",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBTVDR4Z2Q5WGRuelY3cVJLc3VwUFg2MHVGcXpQNW1YblR0OVFsejUtRTBBaDByT0J4bVhicmozV29MTFEtRkxnRHB3X2I4MG1BRmFlN1NCSVI1ZWs4Zkl5UW9YdnFVdUpEejdxQWNuVlhPX28?oc=5",
+              "source": "뉴스앤포스트",
+              "publishedAt": "2026-12-16T07:15:55.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "젤렌스키, 미국 방공미사일 공급 지연에 반발…우크라이나 방공망 확보 비상",
+          "title": "中, 미·중 '무역전쟁 휴전' 추가 연장 합의",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "우크라 방공미사일 또 지연…젤렌스키 “미국 설명 수용 못해”",
-              "source": "재경일보"
+              "title": "중국, 미중 무역전쟁 휴전 추가 연장 방침…내년 1월10일 만료",
+              "source": "전남일보|진일보"
+            },
+            {
+              "title": "中, 미·중 무역 휴전 추가 연장 발표…기간·조건은 공개 안 해",
+              "source": "조선일보"
             }
           ],
-          "span": "12.14~12.15",
-          "days": 2,
+          "span": "12.17",
+          "days": 1,
           "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
+          "sourceCount": 3,
+          "articleCount": 3,
           "articles": [
             {
-              "title": "젤렌스키, 미국 방공미사일 공급 지연에 반발…우크라이나 방공망 확보 비상",
-              "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1BTnYwV2hoNEtsX3RZTm0tMlVMSWdiUWl2TXhINUw1NDZFS0RDSXZVSWEyZGZhREFDam5MNUpxdWdoSVRhVjd0QXh0d2RFZWc?oc=5",
-              "source": "뉴스21일간",
-              "publishedAt": "2026-12-15T08:15:28.000Z",
+              "title": "中, 미·중 '무역전쟁 휴전' 추가 연장 합의",
+              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNV1E2VWVXN2UxSHVhcFdLVnVjY1J6X1Z6NXhOMG9pdHUxaHN0LTZhdDdoaDJYQng3UGp0SlZOSHdpM0lHWWFuOVpnUENjRGtlcGpveXUycDg1Nk9SMVVMUW1DRnpFSnpTblo4ZmpaLTJwTGFPR29rZkJZcjBVaW9aLQ?oc=5",
+              "source": "이데일리",
+              "publishedAt": "2026-12-17T10:10:07.000Z",
               "kind": "news"
             },
             {
-              "title": "우크라 방공미사일 또 지연…젤렌스키 “미국 설명 수용 못해”",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1hNFVwMEFoTWQtdGpyRHZCMGxKNFJxMzZRTWJPY2diTHF0Zjl3Z01ySzgwbEtHbHhuOE5nQl9SOHpKR090VUp1dTdnTQ?oc=5",
-              "source": "재경일보",
-              "publishedAt": "2026-12-14T13:17:10.000Z",
+              "title": "중국, 미중 무역전쟁 휴전 추가 연장 방침…내년 1월10일 만료",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9DNExCcEptUXZZbTZYXzgwMFBDLXl4Q1RTbURRTmR5YjNpeGVTbTZ2aWhRSDdtcEcxeGNVOW9seV80R1JIVWhWYjF0dmY5ZXV4cEhfVjRYdEVzaFgwUnk4RG1qdHdQVGtxZU1IS0dhcw?oc=5",
+              "source": "전남일보|진일보",
+              "publishedAt": "2026-12-17T08:45:39.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "中, 미·중 무역 휴전 추가 연장 발표…기간·조건은 공개 안 해",
+              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb2pMN2lERDE5elkxTVJfNHgzelV6T2FYYzFjWi1BSWg0VDVtdUJ2ektWd045cm5sMzBORFhEc1dNLUs0TmhqRFRIdnBIdVNNQ0tqcjNZWjl2ekRBVFRXVkxoMHpydC1hckE1ZThlamY3cnkyUkdtdG43THBoRHNPNk1XS1VqQTV2T0NBdkQ3dTRHYW1vY0Y4TlFiWVhnZw?oc=5",
+              "source": "조선일보",
+              "publishedAt": "2026-12-17T08:05:16.000Z",
               "kind": "news"
             }
           ]
@@ -234,6 +429,65 @@
               "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE55YXM3M3diMTV3M3pQOUJtd0ZfVGVUUGpaVnB3SUQ5RlhMNkU5eWJmZjdkTVZSbUQ1LUhfVXNDMVlLUXV1anBKUEstd241WWY0YlZPM1hBTEd6dTDSAWBBVV95cUxQVWJkTjVtY0VGWVhOYjVOeTJkeGhoTHZ1YXhyMzZsbE5MbnBlOWw2aW1TX2JLZlVDZGpxd1pvNEtXbDJYaXVLRGhJVjhZZUpuSzFkdE1SRjB0Rjc2TGFNbkY?oc=5",
               "source": "연합뉴스",
               "publishedAt": "2026-12-11T08:05:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "시진핑, G20 참석차 미국 도착…미·중 무역 휴전 연장 주목",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "트럼프 호화 리조트 모이는 G20 정상…미중 무역휴전 연장 주목",
+              "source": "연합뉴스"
+            }
+          ],
+          "span": "12.13~12.14",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "시진핑, G20 참석차 미국 도착…미·중 무역 휴전 연장 주목",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBvUjB6UDY2RnVDaGtQNEpSeFk4SnhKUlplUWRTWGRPOUFGbUR2cU1RdkFudGRZbjZKR1NFMXpfMWlwcmJ4WkhoSU9RT1pIWk1uck9meTFJYnFzb0wxUmF0SzJ0cGlRZ3VTNFlJMUNHTQ?oc=5",
+              "source": "한겨레",
+              "publishedAt": "2026-12-14T10:53:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프 호화 리조트 모이는 G20 정상…미중 무역휴전 연장 주목",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GM2djRW83eU4wamFkY1M0emFrUW9IYWwyMUFOVkhjVy0xUFpWTTRCb3J3UTltUGhyVzJBSDV4aWJ0MlRIeXJvWWFWZGpmRmRuSTNQZTlqb3FoVTjSAWBBVV95cUxPNERxeFN5aFNDSUppLTNmLWpDdmZ2blJrWS1FdllMMVp4TmFnR09rS0J4NWczUlpmQmR3STV1NXVaMFNoVms2cFFydlpKUlA3Z19YczVlX1FiNFROcUk0bDY?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-12T21:00:06.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "미국은 차세대 핵미사일 개발에 1850억 달러를 투자할 계획입니다.",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "12.17",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "미국은 차세대 핵미사일 개발에 1850억 달러를 투자할 계획입니다.",
+              "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdmstZEpiWUZkZWZvYlkxMXpMVVZYLUlvQzF0U0ktUi13dDEwVW95eUVyWV9ibnRvY2xJcVlPYXFvQTFTV1Q5WFItSnlic3d5WTNmb3dzRUc1NS01a0t0bFNORHJfSlFXdkxBN0c2X0JjNGRadzFkSk8yR0lQa0MzT2lkZ1ZzLTFqT2JSRUhTaVRidmVI?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-17T10:08:54.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "미국은 차세대 핵미사일 프로그램에 약 2400억 달러를 투자할 예정이다.",
+              "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZmVLSGxSZmkxSzhqc0x6UVZMRFRtTEpjR0ViV1pkaDA0V3ZEdXdGUDVGTDJNSFl6bGpKYmVaLXdzZHdwVlM0clRBNkk3Vi14REY1MjI1YnI0SFZ5RzBtbmx0eFNNTFA3OTdnNWl1MW5FdmlST2tyVVNqMDduZDJ1MU82bXFfQXltS01BYVdZMURqZHNEekVvYzVjdw?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-17T05:16:00.000Z",
               "kind": "news"
             }
           ]
@@ -273,40 +527,40 @@
       "keywords": [
         {
           "word": "트럼프",
-          "count": 45
+          "count": 49
         },
         {
           "word": "정상회담",
-          "count": 32
-        },
-        {
-          "word": "AI",
-          "count": 12
+          "count": 18
         },
         {
           "word": "협력",
-          "count": 12
+          "count": 9
         },
         {
-          "word": "카니",
-          "count": 9
+          "word": "삼성",
+          "count": 7
+        },
+        {
+          "word": "지분",
+          "count": 7
         },
         {
           "word": "논의",
-          "count": 9
+          "count": 6
         },
         {
-          "word": "핵심광물",
-          "count": 7
+          "word": "관계",
+          "count": 6
         },
         {
-          "word": "방산",
-          "count": 7
+          "word": "카니",
+          "count": 5
         }
       ],
       "items": [
         {
-          "title": "이 대통령, 19일 트럼프와 정상회담...핵잠·통상 논의 주목",
+          "title": "李대통령, 19일 마이애미서 트럼프와 정상회담…취임 후 네번째",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
@@ -315,19 +569,19 @@
               "source": "YTN"
             },
             {
-              "title": "이 대통령, 19일 트럼프 대통령과 정상회담…경제·안보 협력 논의",
-              "source": "정책브리핑"
+              "title": "이 대통령, 19일 트럼프와 정상회담...핵잠·통상 논의 주목",
+              "source": "전라일보"
             },
             {
-              "title": "李대통령, 19일 트럼프와 마러라고 정상회담⋯靑 “한반도 평화 공조방안 논의”",
-              "source": "강원일보"
+              "title": "이 대통령, 19일 트럼프 대통령과 정상회담…경제·안보 협력 논의",
+              "source": "정책브리핑"
             }
           ],
           "span": "12.16",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 12,
-          "articleCount": 15,
+          "sourceCount": 8,
+          "articleCount": 10,
           "articles": [
             {
               "title": "이 대통령, 19일 마러라고서 트럼프와 정상회담...\"조선 협력 중요 의제\"",
@@ -351,17 +605,10 @@
               "kind": "news"
             },
             {
-              "title": "李대통령, 19일 트럼프와 마러라고 정상회담⋯靑 “한반도 평화 공조방안 논의”",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xTkFUMW04QmxjRjVQcmVOVE4zRnRJQXY1QzgwMDY4TTNlYUlwTDk2QXhYLXRCZ0p6RWF4cDZIOWlxRVBoQUJFbDFweDRUdWJpbUpBMWwzd3lOV1k?oc=5",
+              "title": "李대통령, 19일 마이애미서 트럼프와 정상회담…취임 후 네번째",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XbHRnR3dYZWtBa3poLWpfWVlFeVBqZTBQazBEX3NoS1VueU9IbmRYVHZ6bE5pbFFFQllFWUxodUxXb2JkRnNxVl9BeEhhUG9jR2V3MW1sN2xyYms?oc=5",
               "source": "강원일보",
-              "publishedAt": "2026-12-16T05:28:54.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "李대통령, 18일 트럼프와 정상회담...순방 일정 늘어나",
-              "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUjRrWktxbnFFMFNrT1VyR3FRZXptYnA3akFuZmhvY3dqbXlyMmxtc3VDN0M5c2FSeUJzRUNPRDlCamh3UXZUTWk3UXFZOVBKWGREdUpqS2psbzk3TWxlMTliZUdLanhpVWFaSTBtemp4MnVQaEVWWXI1SDFuUExEOENMSUtFME1jUWE4MVM4MFQ?oc=5",
-              "source": "조선일보",
-              "publishedAt": "2026-12-16T04:10:15.000Z",
+              "publishedAt": "2026-12-16T02:05:27.000Z",
               "kind": "news"
             },
             {
@@ -370,73 +617,80 @@
               "source": "연합뉴스",
               "publishedAt": "2026-12-16T01:56:27.000Z",
               "kind": "news"
+            },
+            {
+              "title": "李대통령, 19일 트럼프와 한미 정상회담…페루 방문 후 다시 미국으로",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kNzc5ck8zVWVtYlczOVBCSzZNemRTWGlETkZqbTNxMWNUNDkyNUdzdlBENlBWMV9wT3QtQmI5QkphUEhuVmZLcEdfRlRhWENrUTdMN0sxZ0VDcTlEcE94NlRDamVWelNLNUxv?oc=5",
+              "source": "주간조선",
+              "publishedAt": "2026-12-16T01:24:09.000Z",
+              "kind": "news"
             }
           ]
         },
         {
-          "title": "이재명 대통령, 카니 캐나다 총리와 정상회담...AI·핵심광물·방산 협력 확대",
+          "title": "“러트닉, 작년 한·미 회담 전 이 대통령에 삼성 지분 15% 요구···이 대통령 격분”",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "이재명 대통령, 카니 캐나다 총리와 정상회담…철강 관세·AI·핵심광물·방산 협력 강화",
-              "source": "뉴뉴스"
+              "title": "\"미 상무, 지난해 삼성 지분 15% 요구...이 대통령 격분\"",
+              "source": "YTN 사이언스"
             },
             {
-              "title": "이재명 대통령, 캐나다 총리와 정상회담…AI·핵심광물 협력 강화",
-              "source": "한국미래일보"
+              "title": "\"美상무, 李 대통령에 삼성 지분 15% 요구\"",
+              "source": "연합뉴스TV"
             },
             {
-              "title": "이 대통령, 카니 캐나다 총리와 정상회담…'AI·핵심광물·국방' 협력 확대",
-              "source": "조세일보"
+              "title": "美, 삼성 지분 15% 요구에 李 대통령 격분했다?…청와대 “사실 아니다”",
+              "source": "경기일보"
             }
           ],
-          "span": "12.16",
-          "days": 1,
+          "span": "12.16~12.17",
+          "days": 2,
           "hasPress": false,
-          "sourceCount": 11,
-          "articleCount": 11,
+          "sourceCount": 6,
+          "articleCount": 7,
           "articles": [
             {
-              "title": "이재명 대통령, 카니 캐나다 총리와 정상회담…철강 관세·AI·핵심광물·방산 협력 강화",
-              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBlYkVZMTlZLUxVd2hxSWozMWhGQmNiVGRPRndwdGMyRmxwb1lreVRiLVZCREZaemd6Q2JXTWxpX1dCbzN6ejNiNmpRQ1dnN1otUm0yYVJ3OURHNlYtbzROR09PeTBfdw?oc=5",
-              "source": "뉴뉴스",
-              "publishedAt": "2026-12-16T09:22:01.000Z",
+              "title": "\"미 상무, 지난해 삼성 지분 15% 요구...이 대통령 격분\"",
+              "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcmtQVENMSEdGbVZHM3lLSkNTQ1pkY1FYZzA4cHloOGh6WGlndUJPSXhvS1VrRjk4U21ESjh2RGttM0I5dFpZbjJoc213UXVLZU9BQW15SC1rNDc1Z0RqaWRQMjRfZ2kzdTJSUl90aVBxRlpzWUJaSEN4YjhzR0lkU051amdOVkRDSW1kZA?oc=5",
+              "source": "YTN 사이언스",
+              "publishedAt": "2026-12-17T02:01:30.000Z",
               "kind": "news"
             },
             {
-              "title": "이재명 대통령, 캐나다 총리와 정상회담…AI·핵심광물 협력 강화",
-              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE84VjBMR0pwREdVejV0bnpyZ2xCcW9ZR1U3TWRNa09qaEsyeERobHpfT0puRVZPRThEU1N4R04yNVJDQllHams2cnRxOFF6RHNzMWZMd3o3cTNnOWJueWxJd25EYk10S2pVbjZjaGlBR2VVUQ?oc=5",
-              "source": "한국미래일보",
-              "publishedAt": "2026-12-16T06:42:11.000Z",
+              "title": "\"美상무, 李 대통령에 삼성 지분 15% 요구\"",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44Z3RvV25NSXJUc1pObGs3M3piVHZWU1lvN1VWSUpVUXUtbXYyYlJNYloxbE4tWkM1NWRyLW15YmdrSC1RNGdjd3ZMNHlFYmlEWTNJd3dfYmxjcHZzTEVCUFRCeFZTVnM?oc=5",
+              "source": "연합뉴스TV",
+              "publishedAt": "2026-12-16T15:02:00.000Z",
               "kind": "news"
             },
             {
-              "title": "이 대통령, 카니 캐나다 총리와 정상회담…'AI·핵심광물·국방' 협력 확대",
-              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzSUdGOFVHNWh3WVZPQXZhRk9Ic2MxV1ZIX1hLOWI0cVNXVEo3dUhGUG1FQ1pJMjNIRmJxc1Rzem96TWNsejF1bzBPX0xHMWxlTkZTaEZlMzluREJXbDVtdXc3SlA4dU1JeE1zNEEwOA?oc=5",
-              "source": "조세일보",
-              "publishedAt": "2026-12-16T01:14:02.000Z",
+              "title": "“러트닉, 작년 한·미 회담 전 이 대통령에 삼성 지분 15% 요구···이 대통령 격분”",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBpZVJqVkdQN1ZiSnc0TEVHVk9jaGNEemdaNnhZSU5oemZFaF9aQ25EVVRjbXR3Rk1lRUlCZVpseXJwdWE2Y3BickVaN0hJWk1OYnFKYUV0bHR4OTA2dUE?oc=5",
+              "source": "주간경향",
+              "publishedAt": "2026-12-16T12:11:00.000Z",
               "kind": "news"
             },
             {
-              "title": "이 대통령, 캐나다 총리와 정상회담…AI·핵심광물·방산 협력 확대",
-              "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPai10WGlQanRFNkh6bnAxOW1ObnhvRm9pX1FYenlkNFVkQWFXbnViR29nREwtNlJjSnVyaUVNYVA0QjY1Z0ozRjYzYVpyc1h5ejBLQXFJRXJlZjFZU1cxd3hZRlR3MElORzlCOG5XeW9veklOSjJjcmJZSzhXVEMwc2luRzJxUEZVNFE?oc=5",
-              "source": "대한민국 정책브리핑",
-              "publishedAt": "2026-12-15T23:24:43.000Z",
+              "title": "美, 삼성 지분 15% 요구에 李 대통령 격분했다?…청와대 “사실 아니다”",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKOHoxZU4yTy1xMENuU3JCc3FKOVliRUM0UGNLSmhKWW9EWEtwa3JQRkdyTWU5dFVZak1nbjlpQnBSeXhfYUdEeEo4bmREWDFwM1FubXFhLVB2TU0?oc=5",
+              "source": "경기일보",
+              "publishedAt": "2026-12-16T11:18:07.000Z",
               "kind": "news"
             },
             {
-              "title": "이재명 대통령, 카니 캐나다 총리와 정상회담...AI·핵심광물·방산 협력 확대",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FUUlEaXMyX0llUGQtbXRmQnU0MG00RjROVHZEcmNMQ3RPX0o0NTEtR0JyY3Vwci05V3F4SmZva3dqLXBMZDYxbmRiNFByMFM3MHROdUp4bThtQjZ3UF9zT01uUEpzNHM?oc=5",
-              "source": "M이코노미뉴스",
-              "publishedAt": "2026-12-15T23:05:23.000Z",
+              "title": "FT \"러트닉, 작년 한미회담 전 이 대통령에 삼성 지분 15% 요구\"(종합)",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5aYjQ4dTV1MHJPTWtNVWpPTlgySDF5RGlXWkhuSWtXN3VTZWs0Zmc0THMwSmVVTUZKVUtKRW5IYjdYcElacTJzcXlIa3g0eTdneFJzcHNtMTE0VUnSAWBBVV95cUxNSU1VaTlyTi1QODl3anlyVks3TGV4Z0dmZjdDT2pQV2dLbzBOTk0yRWdYS1hROWo1b1pONkl1QmdLN0hRbVBONlpHUXZobk92cWNzby0zSlFPYmlBMWNaZkU?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-16T09:54:45.000Z",
               "kind": "news"
             },
             {
-              "title": "李대통령, 카니 캐나다 총리와 정상회담…\"철강 관세 면제 대상 확대해 달라\" 요청",
-              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9TczRXQ1RabnVOenM4YTdxN0VDdENnZnNyTXlKc3JSdVY4aGxqUURxSTE4TlY2a1lxZEV3Y2hqZERkTEJHLUZZTVZNNEVReGt0ZGlGdzNiTE0wT3p1?oc=5",
-              "source": "뉴스핌",
-              "publishedAt": "2026-12-15T21:49:00.000Z",
+              "title": "\"美 러트닉, 작년 정상회담 직전 李대통령에 삼성 지분 15% 요구\"",
+              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTWxxRmtuV3JuLXdPV1VUY0pJRGNUQ285NDVwcGJjQ0tDNjk3aVlEMVp1SHY2bnA4UlRQemUzdnlMTU1jczFWQkpUZU5tbmNmTXJCOFU1Yl90UjNrVDFxMHpFaTg5cjBzSy0ycWlMaUU5MUFEeWlMTlMzOWVDbzYwUmQ5NG1yT244aUZVTGRhRkIzLWsxamFISkc5RnlZUQ?oc=5",
+              "source": "조선일보",
+              "publishedAt": "2026-12-16T09:45:12.000Z",
               "kind": "news"
             }
           ]
@@ -463,7 +717,7 @@
           "days": 1,
           "hasPress": false,
           "sourceCount": 5,
-          "articleCount": 6,
+          "articleCount": 5,
           "articles": [
             {
               "title": "트럼프 \"이 대통령과 좋은 관계…만날 것\"",
@@ -481,7 +735,7 @@
             },
             {
               "title": "트럼프 “이 대통령 만날 것···나는 그를 좋아한다”",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44aGdnN3BNMWo3ZkNlMjk5U2M0aHp0d3I0NVFhTnVIWG9WMkh6cDRhQm8tOWxfUmIwVWczWFRsV0M2MEZ5UGxjNndUcTc3a0hadjZCdkQzY0tqUQ?oc=5",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44aGdnN3BNMWo3ZkNlMjk5U2M0aHp0d3I0NVFhTnVIWG9WMkh6cDRhQm8tOWxfUmIwVWczWFRsV0M2MEZ5UGxjNndUcTc3a0hadjZCdkQzY0tqUdIBX0FVX3lxTE0yTGpaOHVsdk13RXU2Q1htalZuT3JlRS1RY04xYWtFS1VOZk56NFlZeC0zSUU5Q2pyUFBRM3lYYmV6QmJjSjVhWHR4V0pxeUhYWU14anVSYzI5RkJkZDRF?oc=5",
               "source": "경향신문",
               "publishedAt": "2026-12-13T21:14:00.000Z",
               "kind": "news"
@@ -499,135 +753,74 @@
               "source": "연합뉴스",
               "publishedAt": "2026-12-13T20:22:52.000Z",
               "kind": "news"
-            },
-            {
-              "title": "트럼프 \"이재명 대통령 만날 것…우리는 좋은 관계\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkODE3SjQxMG5nSXQ2d2t4dE1LOXpObjRUZGZzV25TYXFBNW5tYmVrV2Y5VFpOUEQydUFNQ2FVS2xaY2Q2WXdCVGozelF3TWowOUQ5bWZCenVGZ1XSAWBBVV95cUxOZVFLOURFTDJTM2dwOF9rbEtCczMwNzl0NEN6a3lRN3BqMi1LcHJaNFM2U2Q0emptYkVMS0pEQmdVWEdMNTR2NDdIUzZvVDhDRElMcFZfdzA1cHdFNlVLT2U?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-13T20:00:43.000Z",
-              "kind": "news"
             }
           ]
         },
         {
-          "title": "FT \"러트닉, 작년 한미회담 전 이 대통령에 삼성 지분 15% 요구\"",
+          "title": "캐나다서 미국까지 걸어왔나…G20서 포착된 캐나다 총리 부인의 구두",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "“러트닉, 작년 한·미 회담 전 이 대통령에 삼성 지분 15% 요구···이 대통령 격분”",
-              "source": "주간경향"
+              "title": "\"걸어서 왔나?\"...G20 오찬장 발칵 뒤집은 캐나다 총리 부인의 '구두'",
+              "source": "파이낸셜뉴스"
             },
             {
-              "title": "FT “러트닉, 작년 한미회담 전 이 대통령에 삼성 지분 15% 요구”… 청와대 부인",
-              "source": "Chosunbiz"
+              "title": "G20 오찬 소박한 선택…캐나다 총리 부인의 '낡은 하이힐'",
+              "source": "뉴시스"
             },
             {
-              "title": "\"美 러트닉, 작년 정상회담 직전 李대통령에 삼성 지분 15% 요구\"",
-              "source": "조선일보"
+              "title": "“마이애미까지 걸어왔나”…G20 참석, 캐나다 총리 부인 낡은 구두 화제",
+              "source": "매일경제"
             }
           ],
-          "span": "12.16",
-          "days": 1,
+          "span": "12.16~12.17",
+          "days": 2,
           "hasPress": false,
           "sourceCount": 4,
           "articleCount": 4,
           "articles": [
             {
-              "title": "“러트닉, 작년 한·미 회담 전 이 대통령에 삼성 지분 15% 요구···이 대통령 격분”",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBpZVJqVkdQN1ZiSnc0TEVHVk9jaGNEemdaNnhZSU5oemZFaF9aQ25EVVRjbXR3Rk1lRUlCZVpseXJwdWE2Y3BickVaN0hJWk1OYnFKYUV0bHR4OTA2dUE?oc=5",
-              "source": "주간경향",
-              "publishedAt": "2026-12-16T12:11:00.000Z",
+              "title": "\"걸어서 왔나?\"...G20 오찬장 발칵 뒤집은 캐나다 총리 부인의 '구두'",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93M1NobnVfR2hOX2RyRm9ScHAwT2FEcWpuYklqNXhKdHhmTFh5VlFJZ19jY0VLZ1lnUzFZWElZbzhYTEp5UDJBbVJtNU5udnJsRXRpVTByS0dPdw?oc=5",
+              "source": "파이낸셜뉴스",
+              "publishedAt": "2026-12-17T07:19:16.000Z",
               "kind": "news"
             },
             {
-              "title": "FT “러트닉, 작년 한미회담 전 이 대통령에 삼성 지분 15% 요구”… 청와대 부인",
-              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOHk1azNkcUtKWC1qaWcwRmFXRElLbXBSakNnZHVwbzRUMHVJRVM2YlpaLWllMTJRcHNoalBIelhaZXppY1JsM18zOElIRGRGbW1OUHNxLVpJd2MwUkMwWU1oWV9rX20zd2VHaS1VWnpJQWYwdXJxSlJfOWdodjhrLUNBWVBVMnRrdlU3ei1yeUEtY0g2cEhhV0R1LTFYZ9IBsgFBVV95cUxQNnJLS0F1a0lQWXZGRGxxc1l2cDlpRTJUX2FWa0dTN052Rk5wOF9WX05ZRnpTT2Q2bmZ1RW51MmZhQ0tta3c0WktOcGNmbkdSLXZwQ0xqb2RrYklUa0hBOExtS0lSUnFFZG56Z3FwbEx1X05HZ2xMVkRTN1lBV0dIbS1ZTmJfS2FuS0VfV0JWWXNtbmQtN2JwYkg1ZEhTQ3BOT2F5RjhhSmk1Z2FBQ2VScEFR?oc=5",
-              "source": "Chosunbiz",
-              "publishedAt": "2026-12-16T11:53:00.000Z",
+              "title": "캐나다서 미국까지 걸어왔나…G20서 포착된 캐나다 총리 부인의 구두",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8wckdXYUJqdEpBUDR2VzBKQmZUY2wyeDVHb3EtNnVVWmxoNzkybkMyY3Y4Vm5WOU52eTRBOVlVRlFLa3dwX2Uyc2YyZWZUWjJXdTFfX01ZWUlMd0MwN0VWVmxtSWJVY2U5YWpr?oc=5",
+              "source": "주간조선",
+              "publishedAt": "2026-12-16T14:30:00.000Z",
               "kind": "news"
             },
             {
-              "title": "\"美 러트닉, 작년 정상회담 직전 李대통령에 삼성 지분 15% 요구\"",
-              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTWxxRmtuV3JuLXdPV1VUY0pJRGNUQ285NDVwcGJjQ0tDNjk3aVlEMVp1SHY2bnA4UlRQemUzdnlMTU1jczFWQkpUZU5tbmNmTXJCOFU1Yl90UjNrVDFxMHpFaTg5cjBzSy0ycWlMaUU5MUFEeWlMTlMzOWVDbzYwUmQ5NG1yT244aUZVTGRhRkIzLWsxamFISkc5RnlZUQ?oc=5",
-              "source": "조선일보",
-              "publishedAt": "2026-12-16T09:45:12.000Z",
+              "title": "G20 오찬 소박한 선택…캐나다 총리 부인의 '낡은 하이힐'",
+              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5CWUxqeXJXVmVNVmluSVNNYmhqTklhNDlVOUZ2TGlqVmtueW1xOWNjWXFoc3ZycC1GRWNXcGlpUEZKZEk3OEdHeU1qZlFzYTRCcTVBQ1JzTHJ0dTFxeEhHaW90WFZFZjdUTE5VLUZMd0dOX2pwT01hYtIBeEFVX3lxTE5CWUxqeXJXVmVNVmluSVNNYmhqTklhNDlVOUZ2TGlqVmtueW1xOWNjWXFoc3ZycC1GRWNXcGlpUEZKZEk3OEdHeU1qZlFzYTRCcTVBQ1JzTHJ0dTFxeEhHaW90WFZFZjdUTE5VLUZMd0dOX2pwT01hYg?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-12-16T11:31:02.000Z",
               "kind": "news"
             },
             {
-              "title": "FT \"러트닉, 작년 한미회담 전 이 대통령에 삼성 지분 15% 요구\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB4TXNDSzhQMnM3eTZuamgtQ2w1SmFnWGZ3QmtBUmxvMDdyb0k5QjMzWm9SNVpuTU9ZMXZaRU9SYWY5QXlVdl9CX2pmdzRrU1J5ZF9DTXhLSGV0NlXSAWBBVV95cUxPNVpCU0pHdE5IYUloS0QwcFhNMzlJRzdaYURmR0o1ODJwSE1ReDVPX01fbWJlNVoxblk3dnNQMnVSSWZqNEJwemhqWEZoWGNlbG1SUGVRa0NnakhuSi1aakE?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-16T08:26:52.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "李 대통령, 캐나다 총리에 철강 관세 면제 확대 요청 … 방산·AI 협력 강화",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "李대통령, 카니 캐나다 총리에 韓철강 관세 면제 확대·TRQ 철회 요청",
-              "source": "뉴스웍스"
-            },
-            {
-              "title": "李 대통령, 캐나다에 철강 TRQ 면제 확대 요청",
-              "source": "철강금속신문"
-            },
-            {
-              "title": "李대통령, 캐나다 총리에 철강관세 면제 확대 요청…AI·핵심광물 협력도 강화",
-              "source": "연합인포맥스"
-            }
-          ],
-          "span": "12.16",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 4,
-          "articleCount": 4,
-          "articles": [
-            {
-              "title": "李대통령, 카니 캐나다 총리에 韓철강 관세 면제 확대·TRQ 철회 요청",
-              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1fUVdvMDJKa1E3Z0lzN2ltRGRsdHVKMXEtQW9SQzNRQ0pXbENfYi1JZmN6TjNwbmVPZmZHd2hUalhramFBMmwxX3BwNlRtUEZLa0VRRHVwWm5MWDEyMF95SV9fNGV3UF9BS2x6aWdQTdIBc0FVX3lxTE5TS1hqREMxZWNsS0RMVHA3ckNCNGxzNDJiN2FhYzVVcDdzUmZQMmlEOUpIZlJtNVI3dmJlN1RJV1NrN3hnY2Myb1RyU08xTVJoMEZFWlBrbVl0TVNMQ0Yya3h2UWJvTVVTcEk5SnlKZ3AwbXc?oc=5",
-              "source": "뉴스웍스",
-              "publishedAt": "2026-12-16T02:26:05.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "李 대통령, 캐나다에 철강 TRQ 면제 확대 요청",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5iOGhjLXdhbkFpaDF6Yk1TdnB2SVRHVUpNSWlwd2lGSExOM1QwbGdaOTNrMEQ3TUVLZE9DUUlLR3NMN2x1NVlnVHI1NlcyM05wZk9KV0VQSlQ5QjZSekUzbGE5aDZYcFlJX1E?oc=5",
-              "source": "철강금속신문",
-              "publishedAt": "2026-12-16T00:25:49.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "李 대통령, 캐나다 총리에 철강 관세 면제 확대 요청 … 방산·AI 협력 강화",
-              "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9LU25pZUViSnZCeFJSWTdMZ0tqX0ZjcDRteV9TajBJaUFDT1JVcWRQT1hmRTNfSnBBWC0zd2RFazJJeHkzSkhEQjA3WlpWdVVNY0E1NlJKZVRxNWh4cXd0MXNrU3FLZnZQWFpza3FoWXpmZUtYWWQ2Vk1qMNIBgAFBVV95cUxNTWlZUU9sUnRBMUVLc0x4cE1OT1VkTG1KNWpKRGFWMUJELUl5d0ExX3Y5Wk0zU3hTTUFiU3h1Z194VG8yTGwxZlUycG5LMWZkaDVkejVJWnVrMlZQS01rTDAxcmF1cXIteUZ4VzNnVEJKWUtnb3pqSzZ5RmxLWGRwaA?oc=5",
-              "source": "뉴데일리",
-              "publishedAt": "2026-12-15T22:49:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "李대통령, 캐나다 총리에 철강관세 면제 확대 요청…AI·핵심광물 협력도 강화",
-              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9tdHA5MnNrZWN1dEtHQzcwcjdiMkhNZzlLY2ZvaEk5NmI3ZXhSajBtc2tqSWlYeE5KVWRmSi1tYzIyVDZ3ZTJwdGRwM3N3REV1LVg4NWR4QVpuNlJPYWhFRjlYR25pNVlsX2hCSkxOMkM?oc=5",
-              "source": "연합인포맥스",
-              "publishedAt": "2026-12-15T20:26:36.000Z",
+              "title": "“마이애미까지 걸어왔나”…G20 참석, 캐나다 총리 부인 낡은 구두 화제",
+              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9iS1F1THhISVdQX0NnTzRCd1hrY05QbWdqeEItWFprZXUxaHF3d1J0RC10eEVSSnJLZGZFNVU0SjBhVzBrQm43OHBOOTd4dU1qcVE?oc=5",
+              "source": "매일경제",
+              "publishedAt": "2026-12-15T23:08:11.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "트럼프, 이 대통령·다카이치 총리 앉혀놓고 ‘알래스카 LNG’ 재차 압박",
+          "title": "이 대통령, 카니 캐나다 총리와 정상회담…'AI·핵심광물·국방' 협력 확대",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "이 대통령 '마러라고' 초청 직전…트럼프, '알래스카 LNG' 압박",
-              "source": "뉴스토마토"
+              "title": "이재명 대통령, 카니 캐나다 총리와 정상회담…철강 관세·AI·핵심광물·방산 협력 강화",
+              "source": "뉴뉴스"
             },
             {
-              "title": "트럼프, 李대통령·다카이치 면전서 '알래스카 LNG' 또 거론",
+              "title": "李대통령, 카니 加총리와 정상회담…AI·방산 등 협력 논의",
               "source": "연합뉴스"
             }
           ],
@@ -638,24 +831,70 @@
           "articleCount": 3,
           "articles": [
             {
-              "title": "이 대통령 '마러라고' 초청 직전…트럼프, '알래스카 LNG' 압박",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9fRVJMdU1uREZXaWdQZzlJTmczclg5TG1MbGlyYVpwT2c2U0lPX0NGcG0xMHV5YWtKNWN3eFdFTlFVTjZKR3lzZDR1TzVJT3RRb08xUVRHUWxOM2p6UXVOYQ?oc=5",
-              "source": "뉴스토마토",
-              "publishedAt": "2026-12-16T07:57:37.000Z",
+              "title": "이재명 대통령, 카니 캐나다 총리와 정상회담…철강 관세·AI·핵심광물·방산 협력 강화",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBlYkVZMTlZLUxVd2hxSWozMWhGQmNiVGRPRndwdGMyRmxwb1lreVRiLVZCREZaemd6Q2JXTWxpX1dCbzN6ejNiNmpRQ1dnN1otUm0yYVJ3OURHNlYtbzROR09PeTBfdw?oc=5",
+              "source": "뉴뉴스",
+              "publishedAt": "2026-12-16T09:22:01.000Z",
               "kind": "news"
             },
             {
-              "title": "트럼프, 이 대통령·다카이치 총리 앉혀놓고 ‘알래스카 LNG’ 재차 압박",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pN0U2X3RFTWUzRFB5LWw0Zm56d3NkcjA1UVlTQ3AtX2NfTTZoSTRvbEFhem1yVkstTExKa3JaYmdDTXFsbUlPUnpkdnpSRDc4V25VNTZHQXMtQdIBX0FVX3lxTE9ZMEpWc0czRGNQMXpqTTlFby1oT2RXX040QWdqdzhoN3ZTRk82a3o2eTU4RGZBQllJN0IxenpjYUNINWRpeWxHTnJwVzdONFlONDRWaUdtUW1jU01qa2ZF?oc=5",
-              "source": "경향신문",
-              "publishedAt": "2026-12-15T22:23:00.000Z",
+              "title": "이 대통령, 카니 캐나다 총리와 정상회담…'AI·핵심광물·국방' 협력 확대",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzSUdGOFVHNWh3WVZPQXZhRk9Ic2MxV1ZIX1hLOWI0cVNXVEo3dUhGUG1FQ1pJMjNIRmJxc1Rzem96TWNsejF1bzBPX0xHMWxlTkZTaEZlMzluREJXbDVtdXc3SlA4dU1JeE1zNEEwOA?oc=5",
+              "source": "조세일보",
+              "publishedAt": "2026-12-16T01:14:02.000Z",
               "kind": "news"
             },
             {
-              "title": "트럼프, 李대통령·다카이치 면전서 '알래스카 LNG' 또 거론",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GS0Rjb1Q1R01jSUJLOG5xQ3RTc2pNRWlReVppMHpLZko3UDhVaDNSVkJNbnd2ZGZ6VnhlQU9hUndOaTdZV01ic2Y2dndrLUEzczN5OVBFY2pWZjDSAWBBVV95cUxPSWZTYzFvT1lIM0dzOTk0aGZObFdWekpnUFVrVm9qM1M1b19GeHlMSHY0dElhTG1fYnBDVEM0bTV5dFVHT2FWa29RSEFaaHBUSGNYUzNMTVFKaXlmOG5DVkw?oc=5",
+              "title": "李대통령, 카니 加총리와 정상회담…AI·방산 등 협력 논의",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9KRldGTnBPUUlwaWRRNk1WZkQ0cENHdU1WRUE5a0ZBVmg1dnRka1ZSSGxJN1dFamVLQTQ4bnVHSTFIc2t4RVRGTGFXdFJwZzhQRWRTTTkzeVdySknSAWBBVV95cUxQV2xkWXczM3dyeUlPUjY5TlNaWW5ieHFvUldVek81VVlNaTFWcU00YVBPb3ozWk00RTFnUDZpMHVpV1V5bHU0ZDNJSjlYbHNFU0wtN1VlYk9rUXRVT2N6RFM?oc=5",
               "source": "연합뉴스",
-              "publishedAt": "2026-12-15T17:40:08.000Z",
+              "publishedAt": "2026-12-15T20:24:58.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "李대통령, 미국 G20 참석차 출국…별도 한미정상회담 성사 주목",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "이 대통령, 미국 G20 출국‥'한준호 거취' 주목",
+              "source": "MBC 뉴스"
+            }
+          ],
+          "span": "12.13",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 4,
+          "articles": [
+            {
+              "title": "이 대통령, 미국 G20 정상회의 참석차 출국",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE56SzJZMHppMURkMjg5SXd1ekRCWTNldmEwVlhEazhYeHFzaEhQSy1YUGFZLWozUlNnQ2ZvbHBvTlFCRlpFb0VvUkVoNURfRmNhMFZOSGt4RjNZSUnSAWBBVV95cUxNdFMyaTNMQWdXeDhvNWZURGRsS1F6NF9XUmhTSjFoMzNFVUhSY1JpODI5LWZTUndjWHdaQzhwOTlNMkUycENXQTJYYkhuX3otZjNoSDYyVTNIZnhkMGtRalI?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-13T08:57:02.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "이 대통령, 미국 G20 출국‥'한준호 거취' 주목",
+              "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBWVnNYT1I4bnJMYk8zbG5SSC04SzFIbDNJNVdHNURpcW45NVVVZmI3bXViR2hRR0pSel9SN1RGeUZ1WW9CMXhibXVhTTlVY250RXBUR1U5bFdSVnlOMlBlaHkwcTd5TVBMTFV6Sng3QUNNdW5HVzBwVTRn0gF6QVVfeXFMUDlxNlZDdm5JVnNNTjBIX05LNFVJbV9YMC1WLWd5OWxId1BiNm1Db00yQXJxb2hOUnBPTE01OEVzVlB4SUExUWx0UjVSaEFiVE1mTjZDRVlkTFhQUVBXc3RMMTZSWXlXYklUS3duODFPUXYwR0RvSU4tc1E?oc=5",
+              "source": "MBC 뉴스",
+              "publishedAt": "2026-12-13T02:57:40.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "李대통령, G20 참석차 미국으로 출국…한미정상회담 성사 주목",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BdDU4NTBSZE1aT0puUW13czFpbDRxZzJvUlpEUlRuUFBFNTd4RTBZQlVjZ05NSVROcTI3N3VORjZPd3ozcGY5OTVvMUIyMEkwa2RhVDlYZVN5ZG_SAWBBVV95cUxOU2FLWHFOdkJoQ2hjNkNkbmNWVll6LU1zSFVJREJudUhOZUZVTnA4UnVLN1pJUTZvUG5QOHo1QkF4cmRVVTRhMXhjNnpSdll2MFZ4YWFZQ2pORHMwOU1TX00?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-13T07:40:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "李대통령, 미국 G20 참석차 출국…별도 한미정상회담 성사 주목",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hTnV0bm91aW5LYm1DZVFhOGlFaEJVV2NDOHJrTG9QZTMtclN4SUdGNkdRVnZUQjZyWWdHRGtGc1Y5SUFFNGlRaHQyUEdTd1NnZnl4M2tnZ19sNEHSAWBBVV95cUxPUWFhanRXT3RoNEtBMUNIRk1zTDRrWFEwVE5TUTg4X1o1dVJPN1VVYWhoZ3Q5WElzVUhLeTdreE8zNjFDd2w3bzhfVkgyMENCQjdPOFhmWUt6WUsxMEZrRkU?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-12T20:00:02.000Z",
               "kind": "news"
             }
           ]

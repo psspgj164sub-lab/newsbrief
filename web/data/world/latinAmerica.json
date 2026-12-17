@@ -2,14 +2,14 @@
   "region": "latinAmerica",
   "label": "중남미",
   "range": {
-    "from": "2026-12-11",
-    "to": "2026-12-17"
+    "from": "2026-12-12",
+    "to": "2026-12-18"
   },
-  "updatedAt": "2026-12-16T21:00:20.767Z",
+  "updatedAt": "2026-12-17T20:59:45.257Z",
   "ai": false,
-  "overview": "최근 1주 중남미 관련 국내 언론 기사 249건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 정치 분야의 「李대통령 멕시코에 韓 화장품 관세면제 요청…흔쾌히 약속받아」(기사 19건)입니다.",
+  "overview": "최근 1주 중남미 관련 국내 언론 기사 255건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 경제 분야의 「李대통령 멕시코에 韓 화장품 관세면제 요청…흔쾌히 약속받아」(기사 18건)입니다.",
   "stats": {
-    "articles": 249
+    "articles": 255
   },
   "themes": {
     "economy": {
@@ -17,36 +17,36 @@
       "summary": "",
       "keywords": [
         {
+          "word": "대통령",
+          "count": 26
+        },
+        {
           "word": "캐나다",
           "count": 22
         },
         {
-          "word": "대통령",
-          "count": 21
-        },
-        {
-          "word": "요청",
-          "count": 19
-        },
-        {
-          "word": "트럼프",
-          "count": 14
+          "word": "화장품",
+          "count": 17
         },
         {
           "word": "면제",
-          "count": 14
+          "count": 17
         },
         {
-          "word": "화장품",
+          "word": "요청",
+          "count": 16
+        },
+        {
+          "word": "트럼프",
           "count": 12
         },
         {
           "word": "흔쾌히",
-          "count": 12
+          "count": 10
         },
         {
-          "word": "약속",
-          "count": 11
+          "word": "미국",
+          "count": 10
         }
       ],
       "items": [
@@ -56,29 +56,36 @@
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "이 대통령, 멕시코 대통령에 ‘화장품 관세 면제’ 요청…“흔쾌히 약속”",
-              "source": "민중의소리"
+              "title": "멕시코, 한국산 화장품 관세 면제 긍정 검토…李대통령 감사하다",
+              "source": "아주경제"
+            },
+            {
+              "title": "이재명 대통령,멕시코에 \"한국산 화장품 관세 철폐\" 요청",
+              "source": "뉴스팟"
             },
             {
               "title": "이재명 대통령, 멕시코 화장품 관세면제 요청에 \"흔쾌히 약속\"",
               "source": "공감신문"
-            },
-            {
-              "title": "이 대통령 “멕시코 대통령, K-뷰티 관세 면제 요청에 흔쾌히 약속”",
-              "source": "한겨레"
             }
           ],
-          "span": "12.16",
-          "days": 1,
+          "span": "12.16~12.17",
+          "days": 2,
           "hasPress": false,
-          "sourceCount": 18,
+          "sourceCount": 17,
           "articleCount": 18,
           "articles": [
             {
-              "title": "이 대통령, 멕시코 대통령에 ‘화장품 관세 면제’ 요청…“흔쾌히 약속”",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBFSXZoeHQ5bWV1VUxJWGxpdTFDd2pJbG9NU01SNy1TY19uQnhDX2dRTHI5YzhxWjJxbjlfX3M1SU1IbWRLY1RiUHNaWQ?oc=5",
-              "source": "민중의소리",
-              "publishedAt": "2026-12-16T01:24:51.000Z",
+              "title": "멕시코, 한국산 화장품 관세 면제 긍정 검토…李대통령 감사하다",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9fWjd0NlV5eFV5cjFiOEg4R0p3TXUzcm1SdGV6NVJOYXdPb1ZqSlBYQmhUVVVhTmZzdy1yanh0VXpQanlBNEYzYV85MnktUEdSMFlGcVBETGRwQdIBWEFVX3lxTE00V2NmYWR3TUVpcE9JNGxWZ041ODZDYk5iT0RrMHNzM29jRm12NUdKZExrbUlOR1h4X0FRbDItMUloVHdCc0JIX3ptbjFmcHZwMVZDN0lmcmE?oc=5",
+              "source": "아주경제",
+              "publishedAt": "2026-12-17T08:24:45.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "이재명 대통령,멕시코에 \"한국산 화장품 관세 철폐\" 요청",
+              "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBRZWF1VlNIQ0k5TEhpdjJ6OUlOWW9RdlZQblJlcW45UWEydVRvalJUYXJLeFhfV2M0cUhWMXo2NExORnM?oc=5",
+              "source": "뉴스팟",
+              "publishedAt": "2026-12-17T07:02:00.000Z",
               "kind": "news"
             },
             {
@@ -103,13 +110,6 @@
               "kind": "news"
             },
             {
-              "title": "이 대통령, 멕시코에 K뷰티 관세 면제 요청…흔쾌히 약속 받아",
-              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9oQ0NBZWxvU240Y2xmUW5jV1AyZ1dNdVFjZzZweUZPM2JaVmM5ajlLSXg4RkU4R1k3Y1hVRG5rc1BDYk9mTVE5UHJ5SmlMai1nRE03cXF5LXBrelhjSUdXbVI4NHFaSHJBeTN6cUJvc1k3MmvSAUxBVV95cUxQTGlyVzMtdWtpbUtOZVRjeElPbFlrU1lMLWZpWkViSk50M2RSNElwNmp4aWdHMFRmUlpsemNNX2JFWWtpVjlvXzBpcEtS?oc=5",
-              "source": "매일경제",
-              "publishedAt": "2026-12-15T23:04:20.000Z",
-              "kind": "news"
-            },
-            {
               "title": "李대통령, 멕시코에 K뷰티 관세 면제 요청...셰인바움 “그렇게 해 보겠다”",
               "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBnRGJCZnA0MzQ3cVM4cnMxRklyZEpBOXJhUjNKSkFMVEVmYllCRjk1RE1wV1BKNkJDVHQ5ZE85aEdYY0F6UEtkVHE1VXhka19XcmNHdkJnejRZcHU2RUVudmxfYzRCeTg?oc=5",
               "source": "M이코노미뉴스",
@@ -119,55 +119,34 @@
           ]
         },
         {
-          "title": "브라질·캐나다·멕시코 3각 연대…트럼프 관세 공동 대응",
+          "title": "브라질·캐나다·멕시코 '3각 연대'…트럼프 관세 압박에 공동 대응",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "브라질·캐나다·멕시코 ‘3각연대’ 출범…트럼프 안방서 미국에 반기",
-              "source": "자유일보"
-            },
-            {
-              "title": "브라질·캐나다·멕시코, G20 마지막 날 ‘반트럼프 3각 협력체’ 출범",
-              "source": "한겨레"
-            },
-            {
               "title": "美 통상 압박에 뭉친 브라질·캐나다·멕시코…3각 협력체 출범",
               "source": "아시아경제"
+            },
+            {
+              "title": "브라질·캐나다·멕시코, 미국 관세 압박에 공동 대응",
+              "source": "데일리바이트"
+            },
+            {
+              "title": "브라질·캐나다·멕시코, 美 관세 압박 속 무역·안보 공조 강화",
+              "source": "뉴스핌"
             }
           ],
-          "span": "12.16",
-          "days": 1,
+          "span": "12.15~12.16",
+          "days": 2,
           "hasPress": false,
-          "sourceCount": 16,
-          "articleCount": 16,
+          "sourceCount": 8,
+          "articleCount": 8,
           "articles": [
-            {
-              "title": "브라질·캐나다·멕시코 ‘3각연대’ 출범…트럼프 안방서 미국에 반기",
-              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9PRHdTaF96OUZicEJ4dXc2M3NsQnpHS0FvTDZlRGNSQ2syR0tQVHZ1djV5OVJnX21URGVncE15eDBBZ0lNNWpjaWk0MTYwVURCMm9nZVEzRFV0akViSFZaWmRrR1lyMlZ3UVBJ0gFvQVVfeXFMT3ItTC04X2diTldUc292b3lhd2FMNjFKU0g3STFyN1lRRTdLZGNMWVRqZklfRkI5N09yUGZhVVFCYm5EX2FjZGM4OHlDTHUtd3p4Z19xRWN3ejFhVmI5UllnWi0yRktyend3eWxhbE9N?oc=5",
-              "source": "자유일보",
-              "publishedAt": "2026-12-16T05:17:47.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "브라질·캐나다·멕시코, G20 마지막 날 ‘반트럼프 3각 협력체’ 출범",
-              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNN2xiNFAtZEsyZFliV0NVdXdkb0RBTmxzZzBZTnlVWVVVN282VG1GLWxnLThieENZNzBTa00xYkJyWVBZSDRESGY0NlZjSlJPREwyTUVTaFppSTM2czQ2cEwxMDh5YXl4X0s1V3lSQ3NzZXdPaVFGeHU5REFnN2FqS053?oc=5",
-              "source": "한겨레",
-              "publishedAt": "2026-12-16T02:58:00.000Z",
-              "kind": "news"
-            },
             {
               "title": "美 통상 압박에 뭉친 브라질·캐나다·멕시코…3각 협력체 출범",
               "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FSE5Mb0s3VnliRFZVODFJVUNRLWFpR1Q3YzJxQ0VhRURQSW5VZ1NQMWlBTzRLeGZ3Y1QzZ1RqTHNtTm1nWjNuUFFSN2RpakprZTRZOHFJak03ZXpyZFdKSw?oc=5",
               "source": "아시아경제",
               "publishedAt": "2026-12-16T02:14:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "브라질·캐나다·멕시코, 美 G20서 뭉쳤다… \"트럼프 자책골\"",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1DcHd5b2pacWQ3S3hJWEhjenBvX0VpV0hZT2FSSGRhdFR2QWFqWXlTdmhPUkZHS0FwSVpjbkhmT3U1VEpPR2tzanhYRnJ4N3UzbHhRS25LTng3M1FPRkJjQ1g1N3JrNVprYTUtOHZB0gFzQVVfeXFMTXItbzRoa1JBQUFNdm9PbkhlMkJNaDItd3RwaEc5U3lJNUh0elpoVDlkMjVZSXpIdlpXVng0X0dlczFqMG8ya1ZDX2JVd01rYjZ0LThnS0IwaTJFdy1ZbmR0MFdrMEJpYmdOMTkxWmtOb09TNA?oc=5",
-              "source": "한국일보",
-              "publishedAt": "2026-12-16T00:05:00.000Z",
               "kind": "news"
             },
             {
@@ -183,6 +162,192 @@
               "source": "뉴스핌",
               "publishedAt": "2026-12-15T23:50:00.000Z",
               "kind": "news"
+            },
+            {
+              "title": "캐나다·브라질·멕시코, G20서 3각 협력 출범",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nTjJ4VVl6QWsyT3I1dEJQZlJVdjNPaVRWR0gySGRwdEt0cHdIcHowaHJCSmJEbWZwYUNoYjdIOEE0Q1N1RGNSZS00cFYzTkFHeVNDMTd6YVlyQQ?oc=5",
+              "source": "경북매일",
+              "publishedAt": "2026-12-15T21:09:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "캐나다·멕시코·브라질, 트럼프 관세 공동 대응 '반트럼프 3각연대' 결성",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96dFhZcGtfU2ptcmtHSXlnLUI3RnlhdDMzX01YNTlCNjJBdkxDZXNXaUR5MkJPYnBjU1J6ZnphdHFFa2l1bFZHTUItNWRHa2J4SS1BUVhiVDMzTDFuenJFWA?oc=5",
+              "source": "포커스온경제",
+              "publishedAt": "2026-12-15T21:06:53.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "브라질·캐나다·멕시코 '3각 연대'…트럼프 관세 압박에 공동 대응",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GX1JZQzROWFVERkc0Y1ZnSHc2RzBlbF8wV2dXUWg5WWFTaHItOElPVHdhRzhibVZneFVjZ3N6ZzFnWE8yVXVtektEY1NnblpRcURUSS1ZXzRQUlJERkxpbmJNNGl2NDN4cE5OOdIBcEFVX3lxTE5ub3d0NnVCLXVoczFDczlPTE1HV2VsUG9rLThLYzNCWEdzQjI3eF9uXzVieDhjQTgwOU80TFlFd1JkRlkyMXBSLVk2QlhQakhOUVFiVkJrR19CM2hYLS1VUkotSlZEV0ctak1BZm9jWWg?oc=5",
+              "source": "데일리굿뉴스",
+              "publishedAt": "2026-12-15T20:04:44.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "이 대통령 \"멕시코, 韓화장품 관세면제 검토 빠른 공식화 감사\"",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "李 대통령 “멕시코, 韓 화장품 관세 면제 검토 공식화 감사”…‘모두의 AI’ 격려도 당부",
+              "source": "https://www.sisaworld.kr/"
+            },
+            {
+              "title": "이 대통령 \"멕시코, 한국 화장품 관세면제 검토 빠른 공식화 감사\"",
+              "source": "MBC 뉴스"
+            },
+            {
+              "title": "李대통령, 멕시코의 한국 화장품 관세 면제 검토에 감사",
+              "source": "M이코노미뉴스"
+            }
+          ],
+          "span": "12.17",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 5,
+          "articleCount": 5,
+          "articles": [
+            {
+              "title": "李 대통령 “멕시코, 韓 화장품 관세 면제 검토 공식화 감사”…‘모두의 AI’ 격려도 당부",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBLTV8tOTBOeFQzUkZMVFVmQjFIamlKemphOUYzN2puRzN4R2ZLNGRGS3AtNzRjWllfRWpUQXZCWWZNcExCNGh4X3E1enl2bmxzRnNDY2ZWN05DSWpLMXlZeVNWUUt5bEhKeFE?oc=5",
+              "source": "https://www.sisaworld.kr/",
+              "publishedAt": "2026-12-17T14:19:47.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "이 대통령 \"멕시코, 韓화장품 관세면제 검토 빠른 공식화 감사\"",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBiVnpSQ2tnUDlpZjh2YjU0cUxNV21jTUhNS2NGZ3NUOFpYakJtV054d29JLUh4U0YzQmxaU0prS1RiUGtxbmFTZ3doV0FVZXJwZS1YNV9iUFJ5MVNycm1rQdIBeEFVX3lxTE5LQ2VlY25mdlRjdHZXWXRCWmFpOVFCYkw4NG9SRzdSclNEZ3FtdUlWWmJLRm03aEstN1o0LVFoejBFQWRzNjktX3N6SF9CUjk2RUtuYjJNWGRLYTYzOHRxX0hHRTE5aDZNaGMta2p2WEVtNnNEa3J3Vg?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-12-17T07:56:35.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "이 대통령 \"멕시코, 한국 화장품 관세면제 검토 빠른 공식화 감사\"",
+              "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE02YUliQWRxdXluRzRoLXpQc1VMSXJaeDZpQ2wyUVRyUTJYaE9KR3M1a3h1UU82VnVDdnlxbGVlb2p3MFVQRVpiaHVUSW1aamhQYy1Gb0liWDBoTnVHekZOc3NPY2FPMkJEbXJhRTVHOEFnZXdMTW1tQ0Jn0gF6QVVfeXFMTTlwYW5ySWxXSHBoc0RReFRGcEZudlh4MFhEWnRfNk5yczRQTjlQR1hraGNIcXp3eDFwN3hiQ3NXdWlBSTRmSTlfWWVMTDk0NkkwV2tGUG1hN0dBWEJBbXIyRmhZRnZpbEoyZV9FV05BQ292Vm13X1NLU2c?oc=5",
+              "source": "MBC 뉴스",
+              "publishedAt": "2026-12-17T07:42:23.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "李대통령, 멕시코의 한국 화장품 관세 면제 검토에 감사",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1hVkZOU0tFVC1kdVNJdEN5SDczNVJkY2JtMmpzTVZzMUZBN2lZcWFCaHQ0elAtaXdXZjVqbERHY2I5UnJodm55cjEwUHM2SDA5Z0NqR0x3ZjFnSUczZThPVGw3eXFYVjA?oc=5",
+              "source": "M이코노미뉴스",
+              "publishedAt": "2026-12-17T07:30:42.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "李대통령 \"멕시코, 韓화장품 관세면제 검토 빠른 공식화 감사\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1JQmNZU2ZCeFdoMG0tbEExSmxpVkRjcmp4blM1TmV6RTlUM1FXS3VjY2dMNDRfQ1h6R3NXbjFXbUlKcUhQWnYzeERfNzNBTzdpaGdnSl9zOTNtWkXSAWBBVV95cUxQc3k3N1dzVXJuMnpWR2RWV0RYSUlYeUNrcWppQWNFUk9VM0hvNmpzLXJTd3ppSEZSTHlLcUV3dHVUVmpxem02ZG44UFdTSEppZnhGOU42UEgzT0VZRFpvOEI?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-17T07:18:53.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "트럼프 안방서 뭉친 브라질·캐나다·멕시코",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "트럼프 안방서 '동병상련' 깃발...브라질·캐나다·멕시코 3각 벨트 출범",
+              "source": "YTN"
+            },
+            {
+              "title": "'트럼프 안방' G20서 뭉친 브라질·캐나다·멕시코…새 협력 틀 출범",
+              "source": "뉴스1"
+            },
+            {
+              "title": "G20 트럼프 안방서 반기…브라질·캐나다·멕시코 '3각연대' 출범",
+              "source": "연합뉴스"
+            }
+          ],
+          "span": "12.16",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 5,
+          "articleCount": 5,
+          "articles": [
+            {
+              "title": "트럼프 안방서 '동병상련' 깃발...브라질·캐나다·멕시코 3각 벨트 출범",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBRRHNTYU5TY3FJaFJFaXM4VHh3R0VmbGFENGVQVDdRWHJJbWNucjlyelkzcUpFMllwRlVvbHk0STZSUEo3WlFKVHBXNlE1T2JRMGhJbzJLWmI0aXAzRjREZlBlcTBKNENEMHJDUlhSYi0tSklCMEE?oc=5",
+              "source": "YTN",
+              "publishedAt": "2026-12-15T22:16:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프 안방서 뭉친 브라질·캐나다·멕시코",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3ZjNVS3V1djhJSjZlNmVRY0Q1eVVYbkRFN3k2RllKZ0ZJcXJsUGFIZEU4NjBRNnZseU5FTDNxb0M0amFIbjA2SlY5WG50QnpkZDgzYVVnczh3Zw?oc=5",
+              "source": "파이낸셜뉴스",
+              "publishedAt": "2026-12-15T20:05:36.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "'트럼프 안방' G20서 뭉친 브라질·캐나다·멕시코…새 협력 틀 출범",
+              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBXWnhTemZHTXptWnB1bFNzZ2FKSDRxRmlXTTJaT3J5dFpERC1FSXk5N0VMZDFhbi1Za0pSenNCLURHYUNIVkZyalEyb0V4VVFLcXpXa0JYamY?oc=5",
+              "source": "뉴스1",
+              "publishedAt": "2026-12-15T19:22:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "G20 트럼프 안방서 반기…브라질·캐나다·멕시코 '3각연대' 출범",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wSjhRMWd4NFhERjd5VWFCS0o3d040RGkxT2dWWnUtck1INUwzMFlPaS1EajhYZHFXSW91Y05xcTd2Ynp0a0JLR1lvUko0VURERWlVS1kycExhM3fSAWBBVV95cUxORVFIM1VIS2ZVclRwdkhPMGk3UmFtN0lqR3EybDdCT2pkQUZMSWpBUXM1ZFB3LWV0UDFOMDN4Y1BsSUp6Qm41SFpvQ2dyZUstalNtSndYSkR1Z3dQLU5FRmU?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-15T17:54:33.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프 안방서 ‘反트럼프 연대’…캐나다·멕시코·브라질 뭉친다",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5WGhVQnQyU3JNVnhiRHBxSWdqNVd5NlBWXzh6Z2E5dVJpRFFKb28yajUxYUZwcl9YMTAwY2gtSDFvT3RwMnAtR09wZjhTV0J5UVpxLTVfZW12dWM?oc=5",
+              "source": "에너지경제신문",
+              "publishedAt": "2026-12-15T15:05:21.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "멕시코 대통령 \"브라질·캐나다와 협력해도 美 대체 못 해\"",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "멕시코 대통령 \"캐나다·브라질과 협력 강화해도 미국 대체 못 해\"",
+              "source": "뉴스핌"
+            },
+            {
+              "title": "멕시코 셰인바움 \"캐나다·브라질과 협력해도 美 대체는 못해\"",
+              "source": "뉴스1"
+            }
+          ],
+          "span": "12.17",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "멕시코 대통령 \"캐나다·브라질과 협력 강화해도 미국 대체 못 해\"",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9lckVSaWZCVTUzLTRpQ2tRTmlhckRRcVFZVl84UEF5aUVGN2loS0ZaTUVRM19oRHNiQ2JZNGVxVnJTT0EzM3ZVbHFpMk5EbU43RHhtdmE3WDhORzNT?oc=5",
+              "source": "뉴스핌",
+              "publishedAt": "2026-12-17T00:39:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "멕시코 셰인바움 \"캐나다·브라질과 협력해도 美 대체는 못해\"",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9qMEQzbTJkOHNkdEtNanVNT0h0TE05Z3hpODBVMGRzVTA5WFBZcG9vNFI1dzVYMlhJVEdudlZqS1pRVFJWdXRoVXhiN3VfRG1qLUFkM0lTd0x2SFNU?oc=5",
+              "source": "뉴스1",
+              "publishedAt": "2026-12-17T00:08:29.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "멕시코 대통령 \"브라질·캐나다와 협력해도 美 대체 못 해\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LYm9zVHphcVZZaGNGR0FHcVJ1OFFSSlVSMzZnTjZ2OHhkWkl4VW1oVXFCVGlweTY1Njd2cEJqeEoyN29McjdLR1Q4cXdYOENIMVZLNjZGaUFzRTDSAWBBVV95cUxNUkxua2dIVWRST1R0b0plajNoTFN0cDJUWnpLUTJsN2NxZXV6LThrUzAtZzJPb2Rrd3QwRTJSbWhHNVMtOEJGQXJJNE1IZ2p3bXpDekFZclc0NnJSeTZacmU?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-16T21:48:41.000Z",
+              "kind": "news"
             }
           ]
         },
@@ -193,28 +358,24 @@
           "headlines": [
             {
               "title": "미국, G20 앞두고 멕시코에 301조 카드…\"구조적 과잉생산\"",
-              "source": "news.sbs.co.kr"
+              "source": "SBS 뉴스"
             },
             {
               "title": "美, G20 앞두고 멕시코에 ’301조' 압박… 추가 관세 가능성",
               "source": "Chosunbiz"
-            },
-            {
-              "title": "美, 멕시코 정책에 301조로 제동…추가 관세 가능성",
-              "source": "아주경제"
             }
           ],
           "span": "12.13",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 4,
-          "articleCount": 4,
+          "sourceCount": 3,
+          "articleCount": 3,
           "articles": [
             {
               "title": "미국, G20 앞두고 멕시코에 301조 카드…\"구조적 과잉생산\"",
-              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Ibk5ISXgta1BreDQ5Q3NCdWMtbTA1LWZWbFdHdzd6QnJ0Z0x6ZFp2Z2dGZ1dKa1FjRVRRUHFJUW1XeGE4cHFnaC02QWZ4ZWliRmsxYjZSNmQ0WUVqcmR1ZG9HdzV4dw?oc=5",
-              "source": "news.sbs.co.kr",
-              "publishedAt": "2026-12-13T13:11:00.000Z",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE84R0xzemt6aU1PUFFTdnBvU2E5RDYwMU55TEs4UjVqd3pXYmNRQXhUMjNsUjkyUGlpSlRET0tiV3hSdFhvRjhkZWw4TW4zclRiTU1pUGdYR3VZdXlzakpUZTZ4OEtQdVhmd3c?oc=5",
+              "source": "SBS 뉴스",
+              "publishedAt": "2026-12-13T13:11:45.000Z",
               "kind": "news"
             },
             {
@@ -225,124 +386,10 @@
               "kind": "news"
             },
             {
-              "title": "美, 멕시코 정책에 301조로 제동…추가 관세 가능성",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wSkhJX1FSU05hSkZ6ZFVPR2RRNlRZRHlYM3pMZ1A2TEZydUZ4SW83YWdrWWh6VFYwVTBpUkZvRDBxWHAzRjE4NC1VaU14bXMzTjNvQmdRcThOZ9IBWEFVX3lxTE9jUWp5WXZnbDEtWnZGUU9qcTE0b2tIYXk4Uk91WEMzRGlZZThZT19MTzBIdlcyVG8wV29PN2RMQ25oQ3NySWZIaXFyeGw4WTFsdy1iRk4zOHg?oc=5",
-              "source": "아주경제",
-              "publishedAt": "2026-12-13T11:26:41.000Z",
-              "kind": "news"
-            },
-            {
               "title": "美, G20 앞두고 멕시코에 301조 카드…\"구조적 과잉생산\"",
               "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4wWndNS2FsYTJNRFVvVjU5eVNHekNOOTlwZm9ybngtNWxlQVg5a1lzUHlhNlA0RUM3SWZWU2I4T0pzNGVRenVCNG41bzJDaHdrejZIaVplb2lScEXSAWBBVV95cUxOY2hpQWNBeXF3RW1RSDRiZEZhUlJUS3d0Nzh6V09OVlJyeHBSLXFPZXRpeDRvNS1teGJwR1NyUzNraEZqa2Fmc0ZSQlJBQ2tQSk1mQVVMRHkxNmFEYm9fUjI?oc=5",
               "source": "연합뉴스",
               "publishedAt": "2026-12-13T11:11:43.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "브라질 중앙은행, 기준금리 13.75% 동결",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "브라질, 기준금리 13.75% 동결…\"인플레 압력에 긴축 기조 유지\"",
-              "source": "뉴시스"
-            },
-            {
-              "title": "브라질, 기준금리 13.75% 동결…고물가에 재정지출 확대까지 부담",
-              "source": "머니투데이"
-            }
-          ],
-          "span": "12.10",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
-          "articles": [
-            {
-              "title": "브라질, 기준금리 13.75% 동결…\"인플레 압력에 긴축 기조 유지\"",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBiVkZKZ3J0d20wMWUyUWRueGVueno3NEl5VTVpWjQzbFhJbTdjSWI1WUZYUFB2bl9SVWFXYTZfT0ZieGZRdFM5R3JTUDRRdFVwa0dwLXB6Q3lYaG9kSFdhWdIBeEFVX3lxTE1lekdXejVCOElZV3NmZV9MdHhHWi16TkhVNzAyM2xIc0gzeGI2aVNKQXVhZ2JiTDMwX25HSWVIamFka3g2cTZWYmNCQXk0dWRwdUdlVWVyX2JNYWQtX1dDa1gwZE9UaEQzYjdwck0zWWhzdjUyQ2E5WA?oc=5",
-              "source": "뉴시스",
-              "publishedAt": "2026-12-10T05:44:47.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "브라질, 기준금리 13.75% 동결…고물가에 재정지출 확대까지 부담",
-              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA5TkVzZzY2UEFKdWhnLXJOSXZnY1hkN01DcnF3YVE0a2k0cGFXMWdXTFpfckpDZnh6czlkQkdyRE8tYzBWQUVUZDhXX0RiTGxpV0FWdHU2aFB0OWZJczZCSE1CN25KZUhG0gFuQVVfeXFMUG1tdDg3OEl3SUdUX0lWemt4OTU2eEdkbU9xVFhLUUlSLTlFanQ5U3NrQlBiSl8ydE96WUo2blRMY1N6emhidHhBUXkyRFVxM194S1VRS05zSFM4WHNGckFsQ2NfMUtFMnFjWW9kVUE?oc=5",
-              "source": "머니투데이",
-              "publishedAt": "2026-12-10T01:55:28.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "브라질 중앙은행, 기준금리 13.75% 동결",
-              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4ybmUyXzBick5IXzZBXzY1ZWRUeFI4RWFyM2xvZ0V5UjFVRURsc3hOM2RKS0R1N2QzTFlGUWhSTlM3ajJndXhTb3YxUnFrUmNpeFlTUFJfTFlmYW5TMFRGSzM1RHRxN0c1NHJ1NXBmcHE?oc=5",
-              "source": "Investing.com 한국어",
-              "publishedAt": "2026-12-09T22:29:00.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "싸이버로지텍, 멕시코 항만 IT 시장 첫 진출…중남미 사업 확대 기대",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "싸이버로지텍, 멕시코 시장 첫 진출",
-              "source": "한국해운신문"
-            }
-          ],
-          "span": "12.14~12.16",
-          "days": 2,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "싸이버로지텍, 멕시코 항만 IT 시장 첫 진출…중남미 사업 확대 기대",
-              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBpYlZIYzdRX3lEVHZkTFhrcXNlSHVQU2dzcEkyWk50RlBFbWlsZ01oVHZGMlRFTWloT0daX29wZjdOMWkzNDFjZnR2ZzlKelZ6NjNORnN6OThhUEtHcXVxTlN1eWRXLTRDSTFj?oc=5",
-              "source": "물류신문",
-              "publishedAt": "2026-12-16T02:06:20.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "싸이버로지텍, 멕시코 시장 첫 진출",
-              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9wNnM0bE01ZGxQR3ZEOVhQWTFZdHU4RGdERVV0bFJTQk4xVXVzU0tYU1pzWlhtVFY1eUVDcmJvQlZ5aUlXbXo0VGxDOF8ySkxmNzV4THB1aGtfbE5KNUp5eU1iVkJwSW1NN1VxNDhkdXlUdUU?oc=5",
-              "source": "한국해운신문",
-              "publishedAt": "2026-12-14T07:23:21.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "G20 공동선언문 무산 위기…중국·브라질, 미국 무역 구상에 반발",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "G20｜공동선언 무산 위기…중국·브라질 美 무역문안 반발",
-              "source": "OBC 뉴스"
-            }
-          ],
-          "span": "12.14~12.15",
-          "days": 2,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "G20 공동선언문 무산 위기…중국·브라질, 미국 무역 구상에 반발",
-              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE84ODc0UTNWRVBKUDgzV21BSl8yNFhic1pDaW81SThVSEx2WW5acHBDd3RYcjduTEN5X0trM3NjMDR0cW93TmE0Z3c2bk1KY05PV1JUeGxR?oc=5",
-              "source": "인터내셔널포커스",
-              "publishedAt": "2026-12-15T10:22:12.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "G20｜공동선언 무산 위기…중국·브라질 美 무역문안 반발",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5qeGlZY082OUpxVUVWYmEwdlQwU0VXb21vcHNwdzZZZ0htT016dW1LdGM0QzBEZXBrWUlKX2NXRklMWVJaXzhiSmR1bFNwQnNFY3JyQkJMX2lZY09OZ21BMHpObGZzcVZmbkE?oc=5",
-              "source": "OBC 뉴스",
-              "publishedAt": "2026-12-14T01:54:19.000Z",
               "kind": "news"
             }
           ]
@@ -362,6 +409,14 @@
           "count": 7
         },
         {
+          "word": "AI",
+          "count": 6
+        },
+        {
+          "word": "이란전쟁",
+          "count": 5
+        },
+        {
           "word": "우크라",
           "count": 5
         },
@@ -370,19 +425,11 @@
           "count": 5
         },
         {
-          "word": "AI",
-          "count": 5
-        },
-        {
           "word": "체포",
           "count": 4
         },
         {
-          "word": "공군",
-          "count": 4
-        },
-        {
-          "word": "도입",
+          "word": "세계",
           "count": 4
         }
       ],
@@ -517,7 +564,7 @@
           ]
         },
         {
-          "title": "엘살바도르군, 아이티갱단과 교전 중 3명 사망…1만명 피란길",
+          "title": "G20 도럴 선언서 기후변화 18년 만에 빠지고, AI 자리엔 ‘초지능’ 들어갔다",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
@@ -528,16 +575,16 @@
           "articleCount": 1,
           "articles": [
             {
-              "title": "엘살바도르군, 아이티갱단과 교전 중 3명 사망…1만명 피란길",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9jMUx2OE45ZWpSUmZKNzdzeEcyTUxTcEh6REFGVFhIRUViYzA3NlplUjM3OW5YbWY2bjBkdjQxSUwxbXF2WUI2dDJQVk1FRlllLVlRTC1ib2NLMmZLeWduRVBsOV9VTFp3QkZVdkdWYmNORkph?oc=5",
-              "source": "연합뉴스 한민족센터",
-              "publishedAt": "2026-12-16T17:51:19.000Z",
+              "title": "G20 도럴 선언서 기후변화 18년 만에 빠지고, AI 자리엔 ‘초지능’ 들어갔다",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42cDRFWmJ1YUcyVVdMUzhUcVJZVGtTbkZITlZ5TGRUNXp6NXhoNl9icWFPZ3cwM0NEdGxzVGE5WUFaOVltRnJ5VGIzU3pkVWxFdWZtUzln?oc=5",
+              "source": "위키트리",
+              "publishedAt": "2026-12-17T01:32:00.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "아르헨티나 1티어 매체, 니코 파스 영입 전쟁 주목...“맨유-리버풀-뮌헨-아스널 관심”",
+          "title": "마두로 체포·이란전쟁·관세 우회로…전 세계 뒤흔든 트럼프 2기 2년 차",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
@@ -548,30 +595,30 @@
           "articleCount": 1,
           "articles": [
             {
-              "title": "아르헨티나 1티어 매체, 니코 파스 영입 전쟁 주목...“맨유-리버풀-뮌헨-아스널 관심”",
-              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5heENXdWhJVElpX3BCM0xVRkUydElyWHA4QWZJSVV6ZXBZdnNfZHM4ejVCZVg2V0RYUHdwYUQ2NUVZSlZmc3NibzlwTGpSYVd5Z01MZU9FaWFCNF9LVkZkSW5EYXBKVzg2OEJiZnB0akM1QQ?oc=5",
-              "source": "포포투",
-              "publishedAt": "2026-12-16T15:57:33.000Z",
+              "title": "마두로 체포·이란전쟁·관세 우회로…전 세계 뒤흔든 트럼프 2기 2년 차",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42M2R5RFBXQ1pzMk9NMkJvTENSQk90N3VOQVdkYmZYNlZpeDcwYUJxTjM0X0haNFdjZFVQVnlWRUZKOU5WQXhERUlBN1JxWVdhQ0dFajhXbHZ3bExIN1NneWNucVIxTTN4T2c?oc=5",
+              "source": "https://www.sisaworld.kr/",
+              "publishedAt": "2026-12-17T01:29:23.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "다자주의 균열 속 ‘도럴 선언문’…기후변화·우크라 전쟁 지웠다",
+          "title": "이란전쟁 장기화에 중간선거 참패…트럼프식 질주 제동",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
-          "span": "12.16",
+          "span": "12.17",
           "days": 1,
           "hasPress": false,
           "sourceCount": 1,
           "articleCount": 1,
           "articles": [
             {
-              "title": "다자주의 균열 속 ‘도럴 선언문’…기후변화·우크라 전쟁 지웠다",
-              "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA1OXVpMzZWcElWQ29xeWpDZXpIczZiM2JfLTV0UDFibklFWDJaVDNhZWxPa1dWS0VqMmZKZmhFQ29aSUp6anV2N3NUS19Ydk4ycEJUbEVkSGFhMGRWYmp30gFfQVVfeXFMUDU5dWkzNlZwSVZDb3F5akNlekhzNmIzYl8tNXRQMWJuSUVYMlpUM2FlbE9rV1ZLRWoyZkpmaEVDb1pJSnpqdXY3c1RLX1h2TjJwQlRsRWRIYWEwZFZianc?oc=5",
-              "source": "경향신문",
-              "publishedAt": "2026-12-16T12:02:00.000Z",
+              "title": "이란전쟁 장기화에 중간선거 참패…트럼프식 질주 제동",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QQnlKR1diQnhsWVVXQVRJNGFqS2xSbHVRbmlJek96aFY0SXZjem52cUk0X29TcFY5bFhSZVVEcUpXNDJBUHFiZkkyVQ?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-12-16T22:31:00.000Z",
               "kind": "news"
             }
           ]
@@ -583,36 +630,36 @@
       "summary": "",
       "keywords": [
         {
-          "word": "트럼프",
-          "count": 25
-        },
-        {
           "word": "관세",
           "count": 20
         },
         {
-          "word": "캐나다",
-          "count": 20
-        },
-        {
-          "word": "요청",
-          "count": 19
+          "word": "트럼프",
+          "count": 18
         },
         {
           "word": "면제",
-          "count": 14
+          "count": 17
         },
         {
           "word": "화장품",
-          "count": 13
+          "count": 16
         },
         {
-          "word": "흔쾌히",
-          "count": 12
+          "word": "요청",
+          "count": 16
+        },
+        {
+          "word": "캐나다",
+          "count": 16
         },
         {
           "word": "셰인바움",
-          "count": 11
+          "count": 9
+        },
+        {
+          "word": "흔쾌히",
+          "count": 9
         }
       ],
       "items": [
@@ -622,45 +669,24 @@
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "이 대통령 \"멕시코, 한국 화장품 무관세 요청 수용\"",
-              "source": "연합뉴스TV"
+              "title": "이 대통령 “멕시코 대통령, K-뷰티 관세 면제 요청에 흔쾌히 약속”",
+              "source": "한겨레"
             },
             {
-              "title": "이 대통령, 멕시코 대통령에 ‘화장품 관세 면제’ 요청…“흔쾌히 약속”",
-              "source": "민중의소리"
+              "title": "李대통령, 멕시코에 K뷰티 관세 면제 요청...셰인바움 “그렇게 해 보겠다”",
+              "source": "M이코노미뉴스"
             },
             {
-              "title": "이재명 대통령, 멕시코 화장품 관세면제 요청에 \"흔쾌히 약속\"",
-              "source": "공감신문"
+              "title": "李대통령, 멕시코 대통령에 韓화장품 관세 면제 요청…\"흔쾌히 약속\"",
+              "source": "파이낸셜뉴스"
             }
           ],
           "span": "12.16",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 19,
-          "articleCount": 19,
+          "sourceCount": 14,
+          "articleCount": 14,
           "articles": [
-            {
-              "title": "이 대통령 \"멕시코, 한국 화장품 무관세 요청 수용\"",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5iQTVHSENQWUNxVjNMVW5sTmNhYjJ3R2ZIYm5nS3d4YkFWZ0l1dW9yNmpCd2xHX2FwNW5DOHFxZFhiLUtHVFBuQ3FWRXZqbHdWenJYOTN0MHZJSTd0eDAzeTdFS1pneEU?oc=5",
-              "source": "연합뉴스TV",
-              "publishedAt": "2026-12-16T09:16:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "이 대통령, 멕시코 대통령에 ‘화장품 관세 면제’ 요청…“흔쾌히 약속”",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBFSXZoeHQ5bWV1VUxJWGxpdTFDd2pJbG9NU01SNy1TY19uQnhDX2dRTHI5YzhxWjJxbjlfX3M1SU1IbWRLY1RiUHNaWQ?oc=5",
-              "source": "민중의소리",
-              "publishedAt": "2026-12-16T01:24:51.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "이재명 대통령, 멕시코 화장품 관세면제 요청에 \"흔쾌히 약속\"",
-              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NSlBsZlJ0WGFmbE5oVmJIRUwtMFlaam5NcmRJWURFM2pKbGRvNXdZazNKdkJxMm1iRVB5dlpMTWg1eTBfN2lETmNJU0NSVERKQ1JneldncUNaM25QdDEyVTRGTE9sZ0Jo?oc=5",
-              "source": "공감신문",
-              "publishedAt": "2026-12-16T00:36:11.000Z",
-              "kind": "news"
-            },
             {
               "title": "이 대통령 “멕시코 대통령, K-뷰티 관세 면제 요청에 흔쾌히 약속”",
               "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9tUkFtdEtCdURyeVJaejJLT2FJQW9GcER0N2QzU1BiZnVyZ3VreEMxS2lJX2RYdTZrcnVNZC1kOG1iZFFUSHB0R3RCUlIzVXAtbXQ2WGx6azFtZmZ6eF9EaGJHamlyTkdseV9z?oc=5",
@@ -669,85 +695,106 @@
               "kind": "news"
             },
             {
-              "title": "李 대통령 \"멕시코에 韓 화장품 관세 면제 요청\"",
-              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE95VVVDRXpsM1lMSHFsNWxzaGVnVlVkcjJpdjlmZ0JBNVpJR2dEa0JIcWhTb1lsanl5bnBVVWFSWTV6SDlzc3FRMTFFdW1XM1BYZm1QaUVvVldldm5jT0JmRmJ6TFc?oc=5",
-              "source": "매일일보",
-              "publishedAt": "2026-12-15T23:30:20.000Z",
+              "title": "李대통령, 멕시코에 K뷰티 관세 면제 요청...셰인바움 “그렇게 해 보겠다”",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBnRGJCZnA0MzQ3cVM4cnMxRklyZEpBOXJhUjNKSkFMVEVmYllCRjk1RE1wV1BKNkJDVHQ5ZE85aEdYY0F6UEtkVHE1VXhka19XcmNHdkJnejRZcHU2RUVudmxfYzRCeTg?oc=5",
+              "source": "M이코노미뉴스",
+              "publishedAt": "2026-12-15T23:01:00.000Z",
               "kind": "news"
             },
             {
-              "title": "이 대통령, 멕시코에 K뷰티 관세 면제 요청…흔쾌히 약속 받아",
-              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9oQ0NBZWxvU240Y2xmUW5jV1AyZ1dNdVFjZzZweUZPM2JaVmM5ajlLSXg4RkU4R1k3Y1hVRG5rc1BDYk9mTVE5UHJ5SmlMai1nRE03cXF5LXBrelhjSUdXbVI4NHFaSHJBeTN6cUJvc1k3MmvSAUxBVV95cUxQTGlyVzMtdWtpbUtOZVRjeElPbFlrU1lMLWZpWkViSk50M2RSNElwNmp4aWdHMFRmUlpsemNNX2JFWWtpVjlvXzBpcEtS?oc=5",
-              "source": "매일경제",
-              "publishedAt": "2026-12-15T23:04:20.000Z",
+              "title": "李대통령, 멕시코 대통령에 韓화장품 관세 면제 요청…\"흔쾌히 약속\"",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1YM29fRmpxLUFCOTg3R2p3TVZxM2Q2R2J4elE5b2wwMjhybGdwY3llMlozaDlSTEYtdnRzTmpNLVpwaVRyUHBMYlV5UEpBOXp4dTZmc0dSU3lqUQ?oc=5",
+              "source": "파이낸셜뉴스",
+              "publishedAt": "2026-12-15T22:37:51.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "李, 멕시코 대통령에 K뷰티 관세 면제 요청…오랜 업계 숙원",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LY1FnanFWYWlxME03cV8yUndyemhuY2lYUjk2QlRlNjVZV2xEZ0M4czk3Qk1zdzdIdFhCVS1FZUFyYW1zS2dPU2Z4YzZLRFhkSFhqYllyUWRMd9IBWEFVX3lxTE80d2tkZmhEWXJrXy11RmFCVjA0bTlIMTdMMWtWYmlXZ1Fmd3dSQmVvMWQyeGV5NWtkbVYtVHJUSnVSYVJXaDJ1eFNfWWlTOXo1cWp6RnZGUC0?oc=5",
+              "source": "아주경제",
+              "publishedAt": "2026-12-15T22:30:36.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "이 대통령 \"멕시코에 한국 화장품 관세 면제 요청…흔쾌히 약속 받아\"",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE42U3lrOUxFdUhOS3VLQ2diVTlnYkRFZTBTdk42akFVS2FrVGc5M2JLdHNNdEdRdzlRV251TGFBbm5ockRKMGk4VzBnamxPMFBvZkhzSDE5SVFCNUVUWTJPbzhhZFF2alhYQVl3?oc=5",
+              "source": "m.news.sbs.co.kr",
+              "publishedAt": "2026-12-15T22:17:30.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "李대통령 “멕시코에 韓 화장품 관세면제 요청”…캐나다엔 저율할당관세 확대 요청",
+              "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdXVpNzRVOWsxSFdQY0YtcVVKU2dMSWJ6Ymo0YWFJWDZFcEFYNXVMQkdNQnpiVkRBUFk2VFRnT3YxWmFpRXEtaUs2bTRMZThidkFPM3pEWVVZNEMyOWl4VE9LeUgzcTFxcy1kYnVLWWx6M3FkYks5b21ZZXNqNGdqVzY5bzR3SWZHZUhhVzRjSHRLanBqb282eXI1SjAzU1FET0YyNWFpSVRLS2xYbFHSAa4BQVVfeXFMT3V1aTc0VTlrMUhXUGNGLXFVSlNnTEliemJqNGFhSVg2RXBBWDV1TEJHTUJ6YlZEQVBZNlRUZ092MVphaUVxLWlLNm00TGU4YnZBTzN6RFlVWTRDMjlpeFRPS3lIM3ExcXMtZGJ1S1lsejNxZGJLOW9tWWVzajRnalc2OW80d0lmR2VIYVc0Y0h0S2pwam9vNnlyNUowM1NRRE9GMjVhaUlUS0tsWGxR?oc=5",
+              "source": "Chosunbiz",
+              "publishedAt": "2026-12-15T21:55:00.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "G20 트럼프 안방서 반기…브라질·캐나다·멕시코 '3각연대' 출범",
+          "title": "이 대통령 \"멕시코, 韓화장품 관세면제 검토 빠른 공식화 감사\"",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "브라질·캐나다·멕시코 ‘3각연대’ 출범…트럼프 안방서 미국에 반기",
-              "source": "자유일보"
+              "title": "李 대통령 “멕시코, 韓 화장품 관세 면제 검토 공식화 감사”…‘모두의 AI’ 격려도 당부",
+              "source": "https://www.sisaworld.kr/"
             },
             {
-              "title": "브라질·캐나다·멕시코, G20 마지막 날 ‘반트럼프 3각 협력체’ 출범",
-              "source": "한겨레"
+              "title": "이 대통령 \"멕시코, 한국 화장품 관세면제 검토 빠른 공식화 감사\"",
+              "source": "MBC 뉴스"
             },
             {
-              "title": "브라질·캐나다·멕시코, 美 G20서 뭉쳤다… \"트럼프 자책골\"",
-              "source": "한국일보"
+              "title": "李대통령, 멕시코의 한국 화장품 관세 면제 검토에 감사",
+              "source": "M이코노미뉴스"
             }
           ],
-          "span": "12.15~12.16",
+          "span": "12.16~12.17",
           "days": 2,
           "hasPress": false,
-          "sourceCount": 14,
-          "articleCount": 15,
+          "sourceCount": 7,
+          "articleCount": 7,
           "articles": [
             {
-              "title": "브라질·캐나다·멕시코 ‘3각연대’ 출범…트럼프 안방서 미국에 반기",
-              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9PRHdTaF96OUZicEJ4dXc2M3NsQnpHS0FvTDZlRGNSQ2syR0tQVHZ1djV5OVJnX21URGVncE15eDBBZ0lNNWpjaWk0MTYwVURCMm9nZVEzRFV0akViSFZaWmRrR1lyMlZ3UVBJ0gFvQVVfeXFMT3ItTC04X2diTldUc292b3lhd2FMNjFKU0g3STFyN1lRRTdLZGNMWVRqZklfRkI5N09yUGZhVVFCYm5EX2FjZGM4OHlDTHUtd3p4Z19xRWN3ejFhVmI5UllnWi0yRktyend3eWxhbE9N?oc=5",
-              "source": "자유일보",
-              "publishedAt": "2026-12-16T05:17:47.000Z",
+              "title": "李 대통령 “멕시코, 韓 화장품 관세 면제 검토 공식화 감사”…‘모두의 AI’ 격려도 당부",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBLTV8tOTBOeFQzUkZMVFVmQjFIamlKemphOUYzN2puRzN4R2ZLNGRGS3AtNzRjWllfRWpUQXZCWWZNcExCNGh4X3E1enl2bmxzRnNDY2ZWN05DSWpLMXlZeVNWUUt5bEhKeFE?oc=5",
+              "source": "https://www.sisaworld.kr/",
+              "publishedAt": "2026-12-17T14:19:47.000Z",
               "kind": "news"
             },
             {
-              "title": "브라질·캐나다·멕시코, G20 마지막 날 ‘반트럼프 3각 협력체’ 출범",
-              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNN2xiNFAtZEsyZFliV0NVdXdkb0RBTmxzZzBZTnlVWVVVN282VG1GLWxnLThieENZNzBTa00xYkJyWVBZSDRESGY0NlZjSlJPREwyTUVTaFppSTM2czQ2cEwxMDh5YXl4X0s1V3lSQ3NzZXdPaVFGeHU5REFnN2FqS053?oc=5",
-              "source": "한겨레",
-              "publishedAt": "2026-12-16T02:58:00.000Z",
+              "title": "이 대통령 \"멕시코, 韓화장품 관세면제 검토 빠른 공식화 감사\"",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBiVnpSQ2tnUDlpZjh2YjU0cUxNV21jTUhNS2NGZ3NUOFpYakJtV054d29JLUh4U0YzQmxaU0prS1RiUGtxbmFTZ3doV0FVZXJwZS1YNV9iUFJ5MVNycm1rQdIBeEFVX3lxTE5LQ2VlY25mdlRjdHZXWXRCWmFpOVFCYkw4NG9SRzdSclNEZ3FtdUlWWmJLRm03aEstN1o0LVFoejBFQWRzNjktX3N6SF9CUjk2RUtuYjJNWGRLYTYzOHRxX0hHRTE5aDZNaGMta2p2WEVtNnNEa3J3Vg?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-12-17T07:56:35.000Z",
               "kind": "news"
             },
             {
-              "title": "브라질·캐나다·멕시코, 美 G20서 뭉쳤다… \"트럼프 자책골\"",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1DcHd5b2pacWQ3S3hJWEhjenBvX0VpV0hZT2FSSGRhdFR2QWFqWXlTdmhPUkZHS0FwSVpjbkhmT3U1VEpPR2tzanhYRnJ4N3UzbHhRS25LTng3M1FPRkJjQ1g1N3JrNVprYTUtOHZB0gFzQVVfeXFMTXItbzRoa1JBQUFNdm9PbkhlMkJNaDItd3RwaEc5U3lJNUh0elpoVDlkMjVZSXpIdlpXVng0X0dlczFqMG8ya1ZDX2JVd01rYjZ0LThnS0IwaTJFdy1ZbmR0MFdrMEJpYmdOMTkxWmtOb09TNA?oc=5",
-              "source": "한국일보",
-              "publishedAt": "2026-12-16T00:05:00.000Z",
+              "title": "이 대통령 \"멕시코, 한국 화장품 관세면제 검토 빠른 공식화 감사\"",
+              "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE02YUliQWRxdXluRzRoLXpQc1VMSXJaeDZpQ2wyUVRyUTJYaE9KR3M1a3h1UU82VnVDdnlxbGVlb2p3MFVQRVpiaHVUSW1aamhQYy1Gb0liWDBoTnVHekZOc3NPY2FPMkJEbXJhRTVHOEFnZXdMTW1tQ0Jn0gF6QVVfeXFMTTlwYW5ySWxXSHBoc0RReFRGcEZudlh4MFhEWnRfNk5yczRQTjlQR1hraGNIcXp3eDFwN3hiQ3NXdWlBSTRmSTlfWWVMTDk0NkkwV2tGUG1hN0dBWEJBbXIyRmhZRnZpbEoyZV9FV05BQ292Vm13X1NLU2c?oc=5",
+              "source": "MBC 뉴스",
+              "publishedAt": "2026-12-17T07:42:23.000Z",
               "kind": "news"
             },
             {
-              "title": "브라질·캐나다·멕시코, 3국 협의체 결성…'반트럼프 연대' 추진",
-              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTlJsZzZYZVJHbWFRQUVUQkh0Z2VVOHYwei0yRlhqOTFZVVNkcUppOHdGWUkxdzRwUXluWGlZSWRnZFNadHZidThNeDVYYmZNVE1kQ1VKMlphSTRSUHBxOFM0NExhb1p6NlZGMUhhUlRUajhsMjdNaGRaMlQ0SUlrTw?oc=5",
-              "source": "이데일리",
-              "publishedAt": "2026-12-15T22:50:45.000Z",
+              "title": "李대통령, 멕시코의 한국 화장품 관세 면제 검토에 감사",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1hVkZOU0tFVC1kdVNJdEN5SDczNVJkY2JtMmpzTVZzMUZBN2lZcWFCaHQ0elAtaXdXZjVqbERHY2I5UnJodm55cjEwUHM2SDA5Z0NqR0x3ZjFnSUczZThPVGw3eXFYVjA?oc=5",
+              "source": "M이코노미뉴스",
+              "publishedAt": "2026-12-17T07:30:42.000Z",
               "kind": "news"
             },
             {
-              "title": "트럼프 안방서 '동병상련' 깃발...브라질·캐나다·멕시코 3각 벨트 출범",
-              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBRRHNTYU5TY3FJaFJFaXM4VHh3R0VmbGFENGVQVDdRWHJJbWNucjlyelkzcUpFMllwRlVvbHk0STZSUEo3WlFKVHBXNlE1T2JRMGhJbzJLWmI0aXAzRjREZlBlcTBKNENEMHJDUlhSYi0tSklCMEE?oc=5",
-              "source": "YTN",
-              "publishedAt": "2026-12-15T22:16:00.000Z",
+              "title": "李대통령 \"멕시코, 韓화장품 관세면제 검토 빠른 공식화 감사\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1JQmNZU2ZCeFdoMG0tbEExSmxpVkRjcmp4blM1TmV6RTlUM1FXS3VjY2dMNDRfQ1h6R3NXbjFXbUlKcUhQWnYzeERfNzNBTzdpaGdnSl9zOTNtWkXSAWBBVV95cUxQc3k3N1dzVXJuMnpWR2RWV0RYSUlYeUNrcWppQWNFUk9VM0hvNmpzLXJTd3ppSEZSTHlLcUV3dHVUVmpxem02ZG44UFdTSEppZnhGOU42UEgzT0VZRFpvOEI?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-17T07:18:53.000Z",
               "kind": "news"
             },
             {
-              "title": "캐나다·브라질·멕시코, G20서 3각 협력 출범",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nTjJ4VVl6QWsyT3I1dEJQZlJVdjNPaVRWR0gySGRwdEt0cHdIcHowaHJCSmJEbWZwYUNoYjdIOEE0Q1N1RGNSZS00cFYzTkFHeVNDMTd6YVlyQQ?oc=5",
-              "source": "경북매일",
-              "publishedAt": "2026-12-15T21:09:00.000Z",
+              "title": "이 대통령 \"멕시코, 한국 화장품 무관세 요청 수용\"",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5iQTVHSENQWUNxVjNMVW5sTmNhYjJ3R2ZIYm5nS3d4YkFWZ0l1dW9yNmpCd2xHX2FwNW5DOHFxZFhiLUtHVFBuQ3FWRXZqbHdWenJYOTN0MHZJSTd0eDAzeTdFS1pneEU?oc=5",
+              "source": "연합뉴스TV",
+              "publishedAt": "2026-12-16T09:16:00.000Z",
               "kind": "news"
             }
           ]
@@ -762,32 +809,25 @@
               "source": "대한민국 정책브리핑"
             },
             {
-              "title": "李대통령, 믹타 정상들과 회동…공급망 안정·AI 격차 해소 협력",
-              "source": "뉴스핌"
-            },
-            {
               "title": "李대통령 믹타 정상회동…“다자주의 공조 긴밀히”",
               "source": "에너지경제신문"
+            },
+            {
+              "title": "이 대통령, 멕시코 등 '믹타' 정상회동…\"다자주의 강화 공조 긴밀히\"",
+              "source": "news.sbs.co.kr"
             }
           ],
           "span": "12.16",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 7,
-          "articleCount": 7,
+          "sourceCount": 5,
+          "articleCount": 5,
           "articles": [
             {
               "title": "이 대통령, 믹타 정상들과 회동…다자주의·AI 격차 해소 등 협력 강화",
               "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOd2l5dG5HaGtTckhYbUptTURyd0txWEVaV0lNQ0tSSFc4enFPNzhGZ2VubUdBRnZJbENVV1J6bXpKLTl6dVNzQng5UkhwZFVETkU0bU40blFPNjZueTFEbFM5ME45cXJuejF6NHAyVGY4MXFZalNhdjFVd19IaVhqNmRPR3RXRV9KOEE?oc=5",
               "source": "대한민국 정책브리핑",
               "publishedAt": "2026-12-15T23:24:43.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "李대통령, 믹타 정상들과 회동…공급망 안정·AI 격차 해소 협력",
-              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSdE5wMWRsbUNOa1dpUUQ2a2dFSHlMM1JMM3pHSmhVTWpuSkYwVTJKbVRKRFViZkNfMXphUjh6YV9HUmxmOGV1bHVjb3MzdzZ5ZXNaNDFwXzVJOExO?oc=5",
-              "source": "뉴스핌",
-              "publishedAt": "2026-12-15T22:03:00.000Z",
               "kind": "news"
             },
             {
@@ -816,6 +856,67 @@
               "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1mMm9KNENRSG1FQTZqOEN2RkowMkt0Q1lLeWZsTnphYjVyZXN2OTJ5Yk8wU3V5NEZrR2FKVnVfdHhnMm1IMzUwVjljUVFJUVlCQ1F3anh4Nm5IZmVFdGJOV2EwOUVIVWZLMjRKWFBtOWR6SE85?oc=5",
               "source": "연합뉴스 한민족센터",
               "publishedAt": "2026-12-15T18:02:32.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "트럼프 안방서 뭉친 브라질·캐나다·멕시코",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "트럼프 안방서 '동병상련' 깃발...브라질·캐나다·멕시코 3각 벨트 출범",
+              "source": "YTN"
+            },
+            {
+              "title": "G20 트럼프 안방서 반기…브라질·캐나다·멕시코 '3각연대' 출범",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "트럼프 안방서 ‘反트럼프 연대’…캐나다·멕시코·브라질 뭉친다",
+              "source": "에너지경제신문"
+            }
+          ],
+          "span": "12.15~12.16",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 5,
+          "articleCount": 5,
+          "articles": [
+            {
+              "title": "트럼프 안방서 '동병상련' 깃발...브라질·캐나다·멕시코 3각 벨트 출범",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBRRHNTYU5TY3FJaFJFaXM4VHh3R0VmbGFENGVQVDdRWHJJbWNucjlyelkzcUpFMllwRlVvbHk0STZSUEo3WlFKVHBXNlE1T2JRMGhJbzJLWmI0aXAzRjREZlBlcTBKNENEMHJDUlhSYi0tSklCMEE?oc=5",
+              "source": "YTN",
+              "publishedAt": "2026-12-15T22:16:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프 안방서 뭉친 브라질·캐나다·멕시코",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3ZjNVS3V1djhJSjZlNmVRY0Q1eVVYbkRFN3k2RllKZ0ZJcXJsUGFIZEU4NjBRNnZseU5FTDNxb0M0amFIbjA2SlY5WG50QnpkZDgzYVVnczh3Zw?oc=5",
+              "source": "파이낸셜뉴스",
+              "publishedAt": "2026-12-15T20:05:36.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "G20 트럼프 안방서 반기…브라질·캐나다·멕시코 '3각연대' 출범",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wSjhRMWd4NFhERjd5VWFCS0o3d040RGkxT2dWWnUtck1INUwzMFlPaS1EajhYZHFXSW91Y05xcTd2Ynp0a0JLR1lvUko0VURERWlVS1kycExhM3fSAWBBVV95cUxORVFIM1VIS2ZVclRwdkhPMGk3UmFtN0lqR3EybDdCT2pkQUZMSWpBUXM1ZFB3LWV0UDFOMDN4Y1BsSUp6Qm41SFpvQ2dyZUstalNtSndYSkR1Z3dQLU5FRmU?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-15T17:54:33.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프 안방서 ‘反트럼프 연대’…캐나다·멕시코·브라질 뭉친다",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5WGhVQnQyU3JNVnhiRHBxSWdqNVd5NlBWXzh6Z2E5dVJpRFFKb28yajUxYUZwcl9YMTAwY2gtSDFvT3RwMnAtR09wZjhTV0J5UVpxLTVfZW12dWM?oc=5",
+              "source": "에너지경제신문",
+              "publishedAt": "2026-12-15T15:05:21.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "브라질·캐나다·멕시코 뭉친다…트럼프 '미주 장악' 견제 3국 협의체",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5qenlEczBXQzVVaG1YTGJxdTdfRXJGaGZJMnRESk1Vd0ZpUy1xZDd1d0k2OHZrRDZ4QTk5bnh6Z1pyNEEtQWtISXpnS2xIV3FHWGE0eTBCVGpZa1NCMzhyaWJyb19CSTNIQTdqOU1QbGJvWjA?oc=5",
+              "source": "마켓인",
+              "publishedAt": "2026-12-15T13:57:23.000Z",
               "kind": "news"
             }
           ]
@@ -882,65 +983,55 @@
           ]
         },
         {
-          "title": "정기선, 대통령 페루 순방 유일 동행…HD현대 중남미 첫 잠수함 수출 기대",
+          "title": "李대통령 페루, 중남미 한류 확산 교두보…동포들이 협력 중심",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "정기선 HD현대 회장, 李 대통령 페루 방문 유일 동행···중남미 첫 잠수함 수출 주목",
-              "source": "서울파이낸스"
+              "title": "이 대통령 “페루, 중남미 한류 확산 교두보…재외국민·동포가 상전”",
+              "source": "브릿지경제"
+            },
+            {
+              "title": "李대통령 \"페루, 중남미 한류 확산 교두보…광물·에너지·방산까지 협력 확대\"",
+              "source": "뉴스웍스"
+            },
+            {
+              "title": "페루 동포 만난 이 대통령 \"중남미 한류 확산, 여러분 덕분\"",
+              "source": "OhmyNews"
             }
           ],
-          "span": "12.16",
+          "span": "12.17",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
+          "sourceCount": 4,
+          "articleCount": 4,
           "articles": [
             {
-              "title": "정기선, 대통령 페루 순방 유일 동행…HD현대 중남미 첫 잠수함 수출 기대",
-              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9kVDVxc1U5a3ZHQURad3hsZnJJTXNodHItWDl0OG9oSnluUldsU1dTa2VrUURfMjNhMkFYOVVYejZ5X01aQ1UwUUZEOGZzdGc5VGdDWWg2UzFqTWxtbmZVb2k3R1pOUmRHalRidF9mTlA?oc=5",
-              "source": "비즈트리뷴",
-              "publishedAt": "2026-12-16T02:12:00.000Z",
+              "title": "이 대통령 “페루, 중남미 한류 확산 교두보…재외국민·동포가 상전”",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9UYk1qVExFaDRwbjhJUE1Fb1JPTjJrdTJEcmtrV2tOekE2ZEEzQzY1OUxWU0MwRG0tZUtSSFZZalJtZC15aXhxUHdERVJXcFZqWkFMb2h6Ym9PZw?oc=5",
+              "source": "브릿지경제",
+              "publishedAt": "2026-12-17T05:52:00.000Z",
               "kind": "news"
             },
             {
-              "title": "정기선 HD현대 회장, 李 대통령 페루 방문 유일 동행···중남미 첫 잠수함 수출 주목",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBPUXRiN3I2TldvU3h4ZmsyaERlRE9Qb2FGTDlzVVdnbVBjS3IxR1Z3b0g3UXVRUngyMEhhRjhZV2EyZlRTblU4R2Ywa0NCZFFEWDlCZHZRTGhsdl9kMDdzNjZFSlFyeXNGd3c?oc=5",
-              "source": "서울파이낸스",
-              "publishedAt": "2026-12-15T23:57:29.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "발레리나 출신 트럼프 말에 멕시코 대통령 '뼈 있는 농담'",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "\"발레리나 출신\" 트럼프 말에 멕시코 대통령 \"틈틈이 박사 따\"",
-              "source": "연합뉴스"
-            }
-          ],
-          "span": "12.16",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "발레리나 출신 트럼프 말에 멕시코 대통령 '뼈 있는 농담'",
-              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9QYVE5b2lOa2VpallFOWN0d1dUREx3YjNWOTA5NkpndlZjYlpLUmdscFVRNW0tdzZHNnR6QjR4NE9qZDRVd0QwbFRYT0htTTI3cjdj0gFYQVVfeXFMTVZKQ1dkcFk3eEdxeU1CNHE3N1ZNeTF3SG55bi1xRVdzdUZkcUF6b01yZW9QRmxFdmloZWVTXzVERUpIYjdhQlRIX0ZpaHl2X1FIMERnRTA5aw?oc=5",
-              "source": "SBS Biz",
-              "publishedAt": "2026-12-16T01:09:00.000Z",
+              "title": "李대통령 \"페루, 중남미 한류 확산 교두보…광물·에너지·방산까지 협력 확대\"",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBuWldKS1UzZ1NwNHNNUG55dGhEMkZaZm8wWG1hMUR6VHpfV1VkejBPdXlNTHB2d216MUxHNE9jVEZrcTdSaHRSd01GdVdFUXg4bk5qRFp4M1kybndOeHRnUndIX1UyMjgtTmJIRUd5QdIBc0FVX3lxTFBtenBFVVlyUVh5eU9Yb01yc1Qyc0x0Z25ybGhIZmFJSnh2S3hoNVFQSDJYc0RtUGVtWUdNQnFvMVFadm1HdjFWTG9BOFg5SDBITlNDZWhLZTYyUFJLbk1zVUpZeE42WGlrRm9fZEROSmdXS1E?oc=5",
+              "source": "뉴스웍스",
+              "publishedAt": "2026-12-17T05:47:53.000Z",
               "kind": "news"
             },
             {
-              "title": "\"발레리나 출신\" 트럼프 말에 멕시코 대통령 \"틈틈이 박사 따\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYeFFiZGd3emNERTIwQTJKeGdhSUJTS1VRQ0tKM29xM040aWpDR3RLOGxHS2lHSzN0OWRWdnNmQWJ5eXpjZS1PdEQ3QmZxVnI5NHVVQ05Dd202N1nSAWBBVV95cUxNS2dRNTNhMDY3amFFV21UWnl0NVpQdmlrc0RoTHZmUXR0eElKeU9WLXh5MDhaUGY5ZF9zX1hnX2Vhel9mbXhXSDJxMHNJTmVvX3lMR2Yzb3RJNXpJQ3JuWGM?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-16T00:25:57.000Z",
+              "title": "페루 동포 만난 이 대통령 \"중남미 한류 확산, 여러분 덕분\"",
+              "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE44d1JTNG5iNHA0aElWSHJ5OS1IbHpkbkd6RGdwU1NvTXVIVG1WWTZNX1U3UnBHcmtGM0NOZzZNZ0FNWGxUTDFPT05BXzZMdmlhZ2t5ZnJWMnNZeVZtSmgxaUppUGlEQzFJbGNET3IzbkthaGdaSlBn0gF0QVVfeXFMTTBUNElKcnRJNGl1Rnp4Y1UxR3JhYTE2U2pMWlRuT0M5SVlpMFR5TU54aERrQmVJSzJ1MEwtV1ByOGFHamVIc3JZeG9HTUdTTTB2eDk5eHczQWtGMUowVFVQMHBZY09PWUxYNy02Z3FjZm1xMlE?oc=5",
+              "source": "OhmyNews",
+              "publishedAt": "2026-12-17T01:05:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "李대통령 페루, 중남미 한류 확산 교두보…동포들이 협력 중심",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pdEJmM2NYY1BNZEFJd3JFaklZdVZPNWVvOWRCOTNPN2J0NFk2Zi1xN19Rc1g1OC12NVIzTVRWcnQtTl9HRVY4QjlvbVFxMlNONUJJNWFONFRxZ9IBWEFVX3lxTE5ZWXhhLUl6U2I4UHJEZm5oNjZUeFhiUjRNTDVHT1NUcmNBbk05M25mZmlfbFJ0U3dlb0NXQlVSREFSWjB1ekNDLVhjblcwX3hlSFBuQ1pTYjc?oc=5",
+              "source": "아주경제",
+              "publishedAt": "2026-12-16T23:50:00.000Z",
               "kind": "news"
             }
           ]

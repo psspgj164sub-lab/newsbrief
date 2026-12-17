@@ -11,7 +11,7 @@
     "monthsAvailable": 6,
     "monthsTotal": 6
   },
-  "updatedAt": "2026-12-16T21:00:15.619Z",
+  "updatedAt": "2026-12-17T20:59:39.803Z",
   "trends": {
     "months": [
       "2026-07",
@@ -31,7 +31,7 @@
           2.4,
           7.7,
           5.3,
-          3.9
+          2.8
         ]
       },
       {
@@ -42,7 +42,7 @@
           0,
           4.2,
           1.8,
-          3.2
+          3.8
         ]
       },
       {
@@ -53,18 +53,7 @@
           10.6,
           0,
           0,
-          1.8
-        ]
-      },
-      {
-        "word": "수사",
-        "values": [
-          3.3,
-          2,
-          2.4,
-          2.4,
-          0,
-          1.4
+          1.7
         ]
       },
       {
@@ -75,7 +64,18 @@
           0,
           3,
           3,
-          2.1
+          1.7
+        ]
+      },
+      {
+        "word": "수사",
+        "values": [
+          3.3,
+          2,
+          2.4,
+          2.4,
+          0,
+          0
         ]
       },
       {
@@ -90,17 +90,6 @@
         ]
       },
       {
-        "word": "지원",
-        "values": [
-          0,
-          2.7,
-          2.9,
-          0,
-          1.8,
-          1.8
-        ]
-      },
-      {
         "word": "아파트",
         "values": [
           2.2,
@@ -110,15 +99,26 @@
           3,
           0
         ]
+      },
+      {
+        "word": "지원",
+        "values": [
+          0,
+          2.7,
+          2.9,
+          0,
+          1.8,
+          1.4
+        ]
       }
     ],
     "rising": [
       {
-        "word": "겨울철",
+        "word": "화재안전",
         "change": null
       },
       {
-        "word": "개최",
+        "word": "안전행보",
         "change": null
       },
       {
@@ -130,12 +130,8 @@
         "change": null
       },
       {
-        "word": "사망",
-        "change": 70
-      },
-      {
         "word": "부상",
-        "change": 85
+        "change": 71
       }
     ],
     "falling": [
@@ -152,17 +148,17 @@
         "change": -100
       },
       {
-        "word": "지급",
+        "word": "수사",
         "change": -100
       }
     ]
   },
   "stats": {
-    "articles": 1122
+    "articles": 1126
   },
   "ai": false,
   "headline": "최근 6개월 사회: 「법원 \"최태원, 노소영에 재산 분할 9440억 원 지급\"」",
-  "overview": "2026.07부터 2026.12까지 6개월치 사회 기사 1,122건을 월별로 묶어 이었습니다. 기간 후반으로 갈수록 겨울철, 개최, 리트, 만점자 언급은 늘고, 최태원, 노소영, 필수의료 언급은 줄었습니다.",
+  "overview": "2026.07부터 2026.12까지 6개월치 사회 기사 1,126건을 월별로 묶어 이었습니다. 기간 후반으로 갈수록 화재안전, 안전행보, 리트, 만점자 언급은 늘고, 최태원, 노소영, 필수의료 언급은 줄었습니다.",
   "keyPoints": [],
   "issues": [
     {
@@ -200,23 +196,46 @@
       "whyItMatters": ""
     },
     {
-      "title": "김해동부소방서장, 화재취약대상 ‘화재안전 현장행보’ 추진",
+      "title": "동작소방서, ‘관서장 화재안전 안전행보’ 추진",
       "span": "2026.12",
       "monthCount": 1,
-      "articleCount": 9,
+      "articleCount": 11,
       "summary": "",
       "headlines": [
         {
-          "title": "김해동부소방서장, 화재취약대상 ‘화재안전 현장행보’ 추진",
+          "title": "동작소방서, ‘관서장 화재안전 안전행보’ 추진",
           "source": "2026.12"
         }
       ],
       "articles": [
         {
-          "title": "검단소방서, 대형 물류창고 대상 ‘화재안전 안전행보’ 추진",
-          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1vdlM2Mlh2TDVOZzZvQjE0bW50TmFRb1NpODlLY3NhdVJ1YUpUeVFVcndyWjYyR191SlJNUlRnRGUzRDZPYmc?oc=5",
+          "title": "유성소방서장, 배터리 연구시설 ‘화재안전 안전행보’ 추진",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBXd1h1dDVvbnBhYWdzaTBTUWxHenpCTWlSU0RERlZMcUF6VThBc2t6ZzM3VVUxWXpTWkFWWVl3cFRNTTZDZXc?oc=5",
           "source": "FPN-소방방재신문",
-          "publishedAt": "2026-12-16T08:30:00.000Z",
+          "publishedAt": "2026-12-17T09:30:00.000Z",
+          "kind": "news"
+        }
+      ],
+      "whyItMatters": ""
+    },
+    {
+      "title": "함평소방서장, 화재취약대상 현장점검",
+      "span": "2026.12",
+      "monthCount": 1,
+      "articleCount": 7,
+      "summary": "",
+      "headlines": [
+        {
+          "title": "함평소방서장, 화재취약대상 현장점검",
+          "source": "2026.12"
+        }
+      ],
+      "articles": [
+        {
+          "title": "영월소방서, 화재취약계층 대상 ‘관서장 현장 화재안전 행보’",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9wdGdLS1pqWlRnM2RUcEIyWkU1MnpDcWJwWjFwMm45dmpVQkxka29nRk93WGtOQzFnbGZGNGZjSjQ2eDI1ZVE?oc=5",
+          "source": "FPN-소방방재신문",
+          "publishedAt": "2026-12-17T08:50:00.000Z",
           "kind": "news"
         }
       ],
@@ -246,23 +265,46 @@
       "whyItMatters": ""
     },
     {
-      "title": "국회 정문서 차량 화재…분신추정 50대 운전자 심정지(종합)",
+      "title": "내년부터 '사회복지시설 종사자 기본급 권고기준' 100% 반영",
       "span": "2026.12",
       "monthCount": 1,
       "articleCount": 4,
       "summary": "",
       "headlines": [
         {
-          "title": "국회 정문서 차량 화재…분신추정 50대 운전자 심정지(종합)",
+          "title": "내년부터 '사회복지시설 종사자 기본급 권고기준' 100% 반영",
           "source": "2026.12"
         }
       ],
       "articles": [
         {
-          "title": "국회 정문 앞 차량 화재…분신 추정",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBxWHA5T183TWRFaUxVaGpVNVlZVXNiSlJmRkpYQ2JIX0Y3a2c3WlFRU2c4dU5aSEN4ZHVYcmFOZU1pZHBXMHluRWFzbVkzdEZL?oc=5",
-          "source": "문화일보",
-          "publishedAt": "2026-12-10T04:53:04.000Z",
+          "title": "내년부터 '사회복지시설 종사자 기본급 권고기준' 100% 반영",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBQRmxwTk05dzkyMnNNbElvX05uRm85aDFTOVRIVmc0Q0lKaTY2cU9UVlRRbDRjdVR3OUhkZXRiZmJXZVlpVDlGVmNRV0VjcU1ESDRxaWlLMGthNC1RbmZxT25MUWdhNnJDdTllRmt30gFyQVVfeXFMUFVTcWRQRUlNX1BSUGgxMDdnOWJUY0RGdnRjVzR6LThKWnYzWVFkLVNROGdrUENuQlhYZDV6TEdTTG5rZ0hDRFU3aVQzXzR6ZUU0dTJJU3dfV2owUno5aVIxVnhFdXZydGlsZ0ZsenozZ0F3?oc=5",
+          "source": "에이블뉴스",
+          "publishedAt": "2026-12-17T09:01:00.000Z",
+          "kind": "news"
+        }
+      ],
+      "whyItMatters": ""
+    },
+    {
+      "title": "경찰, ‘7명 부상’ 서대문구 빌라 화재 ‘중실화 혐의’ 20대 긴급체포",
+      "span": "2026.12",
+      "monthCount": 1,
+      "articleCount": 4,
+      "summary": "",
+      "headlines": [
+        {
+          "title": "경찰, ‘7명 부상’ 서대문구 빌라 화재 ‘중실화 혐의’ 20대 긴급체포",
+          "source": "2026.12"
+        }
+      ],
+      "articles": [
+        {
+          "title": "경찰, 서대문구 빌라 화재 ’중실화 혐의’ 20대 주민 입건",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zeFhqY0N1VlNWNjRaZFo2WEtCRmlZRndtajNZTWpFUE45YWh1ek9sVGRtMWc1VTg5TnRWZXpQd3NYR0duM0dTRlJlZk9XWnlMemZwd0xzYmRHZWQ0eVlnbU9PSnNRN2c?oc=5",
+          "source": "연합뉴스TV",
+          "publishedAt": "2026-12-16T05:27:00.000Z",
           "kind": "news"
         }
       ],
@@ -286,52 +328,6 @@
           "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOU3U2WjlXbDkwM1g1SjhaeDg1MzFwcWN2OHhQVUpTekVlMEVTblNFeXFpc1lQYUdEVHpacG9OcVhQWld1YUhyRm1IZ2phSVVxMkVDQzlHUUtxeWVqU3JGeXE4aFR4NzV5ZVNmNGR1dUs0RkhkdTdEWXRNeTFodkd2Y0owVTMwVktQX0N5M2RhV0Q?oc=5",
           "source": "조선일보",
           "publishedAt": "2026-11-29T07:14:00.000Z",
-          "kind": "news"
-        }
-      ],
-      "whyItMatters": ""
-    },
-    {
-      "title": "법원 \"尹 내란 우두머리 1심 실명 판결문 공개 거부는 위법\"(종합)",
-      "span": "2026.09",
-      "monthCount": 1,
-      "articleCount": 4,
-      "summary": "",
-      "headlines": [
-        {
-          "title": "법원 \"尹 내란 우두머리 1심 실명 판결문 공개 거부는 위법\"(종합)",
-          "source": "2026.09"
-        }
-      ],
-      "articles": [
-        {
-          "title": "법원 \"尹 내란 우두머리 1심 실명 판결문 공개 거부는 위법\"(종합)",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RRUwxVmZpaFlDMFN1emszTzlKcUl5b2VqQl85QUdSUGxGVFg3YVJGaVRfS1RhRUlzc3VwNGY0LS1WTFlua1lTV3lrZXlaYlI4eDJuSi1fWmtJRTTSAWBBVV95cUxPZlFkRXQ5Rml2ZjNFRWFuU19Ca1lDUnBZbEFpTTRxQW9hbk1adzUxbFFEQjlWbFFocUphSEhWRzk5dFltcEUtXzlJZlMzbldXTkhmREttSTQ1S0diSDF0V3E?oc=5",
-          "source": "연합뉴스",
-          "publishedAt": "2026-09-17T07:00:00.000Z",
-          "kind": "news"
-        }
-      ],
-      "whyItMatters": ""
-    },
-    {
-      "title": "건보 일산병원, 공공보건의료계획 평가 4년 연속 최우수",
-      "span": "2026.12",
-      "monthCount": 1,
-      "articleCount": 3,
-      "summary": "",
-      "headlines": [
-        {
-          "title": "건보 일산병원, 공공보건의료계획 평가 4년 연속 최우수",
-          "source": "2026.12"
-        }
-      ],
-      "articles": [
-        {
-          "title": "건보 일산병원, 공공보건의료계획 평가 4년 연속 최우수",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5HLXpJRGk2cHdFTXRSQzRRa0NtTVg2R0t3SUxZVHkwb2Y5U3ZlUm5rb0p4YldJQmhBcGpVc3lCWmFZNndMVWJLb25heGtYUVdkdUxRRW4zcXN1Wkk5LTFxUlZwOGFvTGVqenc?oc=5",
-          "source": "의학신문",
-          "publishedAt": "2026-12-16T12:51:17.000Z",
           "kind": "news"
         }
       ],
@@ -361,7 +357,7 @@
     },
     {
       "date": "2026.12",
-      "event": "김해동부소방서장, 화재취약대상 ‘화재안전 현장행보’ 추진"
+      "event": "동작소방서, ‘관서장 화재안전 안전행보’ 추진"
     }
   ],
   "outlook": ""

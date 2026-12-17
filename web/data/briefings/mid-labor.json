@@ -11,7 +11,7 @@
     "monthsAvailable": 6,
     "monthsTotal": 6
   },
-  "updatedAt": "2026-12-16T21:00:15.609Z",
+  "updatedAt": "2026-12-17T20:59:39.792Z",
   "trends": {
     "months": [
       "2026-07",
@@ -31,29 +31,7 @@
           7.4,
           9.2,
           6,
-          3.1
-        ]
-      },
-      {
-        "word": "철도노조",
-        "values": [
-          0,
-          0,
-          0,
-          0,
-          22.6,
-          5.1
-        ]
-      },
-      {
-        "word": "총파업",
-        "values": [
-          0,
-          0,
-          2.5,
-          2.5,
-          17.1,
-          4.4
+          2.7
         ]
       },
       {
@@ -64,7 +42,29 @@
           6.6,
           4.3,
           2.8,
-          1.7
+          2.1
+        ]
+      },
+      {
+        "word": "철도노조",
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          22.6,
+          3.1
+        ]
+      },
+      {
+        "word": "총파업",
+        "values": [
+          0,
+          0,
+          2.5,
+          2.5,
+          17.1,
+          2.1
         ]
       },
       {
@@ -75,29 +75,7 @@
           4.9,
           3.7,
           3.2,
-          3.1
-        ]
-      },
-      {
-        "word": "하청노동자",
-        "values": [
-          3.5,
-          4.6,
-          4.1,
-          0,
-          2.8,
-          2
-        ]
-      },
-      {
-        "word": "청년",
-        "values": [
-          3.1,
-          3.2,
-          0,
-          0,
-          2.3,
-          8.2
+          1.7
         ]
       },
       {
@@ -108,6 +86,28 @@
           0,
           0,
           16.6,
+          0
+        ]
+      },
+      {
+        "word": "청년",
+        "values": [
+          3.1,
+          3.2,
+          0,
+          0,
+          2.3,
+          7.9
+        ]
+      },
+      {
+        "word": "준법투쟁",
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          16.1,
           0
         ]
       }
@@ -152,26 +152,30 @@
         "change": -100
       },
       {
-        "word": "사망",
-        "change": -56
+        "word": "hl만",
+        "change": -100
       }
     ]
   },
   "stats": {
-    "articles": 1366
+    "articles": 1363
   },
   "ai": false,
   "headline": "최근 6개월 노동: 「2027년 최저임금 1만700원 확정」",
-  "overview": "2026.07부터 2026.12까지 6개월치 노동 기사 1,366건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「2027년 최저임금 1만700원 확정」(2개월), 「1년간 3명 이상 산재 사망 기업에 영업이익 5% 과징금」(2개월), 「김영훈 \"'노동자 끼임사망' HL만도 대표 중대재해법 입건\"」(2개월)입니다. 기간 후반으로 갈수록 철도노조, 총파업, 학교, 준법투쟁 언급은 늘고, 현대차, 포스코, 기업 언급은 줄었습니다.",
+  "overview": "2026.07부터 2026.12까지 6개월치 노동 기사 1,363건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「2027년 최저임금 1만700원 확정」(3개월), 「1년간 3명 이상 산재 사망 기업에 영업이익 5% 과징금」(2개월), 「김영훈 \"'노동자 끼임사망' HL만도 대표 중대재해법 입건\"」(2개월)입니다. 기간 후반으로 갈수록 철도노조, 총파업, 학교, 준법투쟁 언급은 늘고, 현대차, 포스코, 기업 언급은 줄었습니다.",
   "keyPoints": [],
   "issues": [
     {
       "title": "2027년 최저임금 1만700원 확정",
-      "span": "2026.07~2026.08",
-      "monthCount": 2,
-      "articleCount": 45,
+      "span": "2026.07~2026.12",
+      "monthCount": 3,
+      "articleCount": 51,
       "summary": "",
       "headlines": [
+        {
+          "title": "2027년 선원 최저임금 3.7% 인상…월 279만 4,250원",
+          "source": "2026.12"
+        },
         {
           "title": "2027년 최저임금 1만700원 확정",
           "source": "2026.08"
@@ -183,13 +187,16 @@
         {
           "title": "내년 최저임금 1만700원 결정…노사 모두 반발",
           "source": "2026.07"
-        },
-        {
-          "title": "2027년 적용 최저임금 1만700원 의결",
-          "source": "2026.07"
         }
       ],
       "articles": [
+        {
+          "title": "2027년 선원 최저임금 3.7% 인상…월 279만 4,250원",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYeGV4UVJSeHlxT0RuNnlFVktNc3ZjNTdmWGRFTGxpUFIwNU1rYWU3eVV6VndBOVhLMnRzc0drY2pJdXZCVzdpOG5aZlh2M2JMa1gxd1ZCQjZXU2pNZ3BKa2tCYW1vbngyQVJN?oc=5",
+          "source": "물류신문",
+          "publishedAt": "2026-12-16T02:06:20.000Z",
+          "kind": "news"
+        },
         {
           "title": "내년도 최저임금 '1만 700원'…올해보다 3.7%↑",
           "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9pVnRKcXQybjVYRlBZQzEzMWZOSzhWQjNZSGVQVWtfaFVaUXp4WjJfVDMwT1N2ZU1mWk1hYmZnb05iWUxSQVFSTS01SW1YdGR4cFFOdzM4Ujh6NEplUFZhR281Y2lSNkp2Vmc?oc=5",
@@ -403,45 +410,23 @@
       "whyItMatters": ""
     },
     {
-      "title": "경기 버스노사 오늘 최종 조정회의…결렬 시 내일 첫차부터 파업",
-      "span": "2026.10",
+      "title": "‘지방 이전 반대’ 한은 노조 “파업 찬반 총투표 추진”",
+      "span": "2026.12",
       "monthCount": 1,
-      "articleCount": 8,
+      "articleCount": 9,
       "summary": "",
       "headlines": [
         {
-          "title": "경기 버스노사 오늘 최종 조정회의…결렬 시 내일 첫차부터 파업",
-          "source": "2026.10"
-        },
-        {
-          "title": "부산교통공사 노사 단체교섭 결렬…내일 첫차부터 파업",
-          "source": "2026.10"
-        },
-        {
-          "title": "경기 버스 노사 임단협 극적 타결…첫차부터 정상 운행",
-          "source": "2026.10"
+          "title": "‘지방 이전 반대’ 한은 노조 “파업 찬반 총투표 추진”",
+          "source": "2026.12"
         }
       ],
       "articles": [
         {
-          "title": "경기 버스노사 오늘 최종 조정회의…결렬 시 내일 첫차부터 파업",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tVmQ1dmVCNTVVVGVSOWtJLVJCN1psYkN2LTlRSU9kRnp1bzZqNzdadjhjcl9JR0dxaEh1MWsxNXl2RzV5S0xIVDlwdUlGVlh5Z3JCeWU4OHRnZjjSAWBBVV95cUxPNFZTaDlkXzVNNmtkdGl3OXNCOGkyeDdtTVN4WDFrcWpJazJSVG9adUpad3Excmh6bkZhRURIOVVQc0VuSmk2bWhmUkVmUU5MSlVOUk12X0RmaFBqYkdjb2k?oc=5",
-          "source": "연합뉴스",
-          "publishedAt": "2026-10-29T07:00:00.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "부산교통공사 노사 단체교섭 결렬…노조 파업 선언",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBFbVlid200dEp0akR4UFlEVHFwRjR3ZVZMUnJGZmEtS0N2TVRpUU83cFJhOVNTdWVTdzYtSUlNREoyMXMtd2Y1eWdZcVZPTzNtZ19rWGFBa1dxR3BFLWlpMWxhVFdyZE0?oc=5",
-          "source": "연합뉴스TV",
-          "publishedAt": "2026-10-22T07:00:00.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "경기 버스 노사 임단협 극적 타결…첫차부터 정상 운행",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1pQ05OQ1cxc3hiMEM5YkJCNjU2YUcxLW50TDdURmd1YWE0ZHBwLUVRT19BT3ZqRllaRlhmcVpqY0xzUG85MTN5NE5oelRrUWRDaFJvVEZSYmo3ZWNvVzg0SmlLdjZSZw?oc=5",
+          "title": "한국은행 노조, 파업 찬반 투표…지방 이전 반발",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9OS1hWbUxwTWhNQ29uY1ZmYVgxMkVDWlEzeEMzX2FSaEtSTjZSZnh5b0hTT2MwRjlrc2JnZDRzQXZQUFZLUFlQRG51TktmcEx5a0NQNXZ4VTV1ZzltZWpvcEpOUTRqQQ?oc=5",
           "source": "KBS 뉴스",
-          "publishedAt": "2026-10-30T07:00:00.000Z",
+          "publishedAt": "2026-12-17T09:09:00.000Z",
           "kind": "news"
         }
       ],
@@ -471,7 +456,7 @@
     },
     {
       "date": "2026.12",
-      "event": "내년 선원 최저임금 월 279만 4,250원으로 3.7% 인상"
+      "event": "‘지방 이전 반대’ 한은 노조 “파업 찬반 총투표 추진”"
     }
   ],
   "outlook": ""
