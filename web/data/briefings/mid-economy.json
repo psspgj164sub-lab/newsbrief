@@ -11,7 +11,7 @@
     "monthsAvailable": 6,
     "monthsTotal": 6
   },
-  "updatedAt": "2026-12-17T20:59:39.806Z",
+  "updatedAt": "2026-12-18T20:58:23.495Z",
   "trends": {
     "months": [
       "2026-07",
@@ -24,17 +24,6 @@
     "unit": "기사 100건당 언급",
     "series": [
       {
-        "word": "달러",
-        "values": [
-          6.6,
-          5.2,
-          12.9,
-          6.6,
-          9.5,
-          6.4
-        ]
-      },
-      {
         "word": "하락",
         "values": [
           3.7,
@@ -42,7 +31,18 @@
           10.9,
           8.6,
           4,
-          8.1
+          10.2
+        ]
+      },
+      {
+        "word": "달러",
+        "values": [
+          6.6,
+          5.2,
+          12.9,
+          6.6,
+          9.5,
+          6.1
         ]
       },
       {
@@ -53,7 +53,7 @@
           5.9,
           7.1,
           4,
-          6.1
+          8.5
         ]
       },
       {
@@ -64,18 +64,7 @@
           6.4,
           7.1,
           4.5,
-          10.2
-        ]
-      },
-      {
-        "word": "최대",
-        "values": [
-          2.2,
-          3.4,
-          9.9,
-          3.6,
-          8,
-          5.1
+          10.6
         ]
       },
       {
@@ -86,7 +75,18 @@
           0,
           11.2,
           6,
-          3.1
+          3.4
+        ]
+      },
+      {
+        "word": "최대",
+        "values": [
+          2.2,
+          3.4,
+          9.9,
+          3.6,
+          8,
+          4.8
         ]
       },
       {
@@ -97,72 +97,72 @@
           0,
           3.6,
           6,
-          4.1
+          4.4
         ]
       },
       {
-        "word": "AI",
+        "word": "마감",
         "values": [
-          3.7,
-          3.4,
-          4.5,
-          8.6,
-          3.5,
-          6.4
+          4.4,
+          4.9,
+          4,
+          5.1,
+          3,
+          7.5
         ]
       }
     ],
     "rising": [
       {
         "word": "상승",
-        "change": 227
+        "change": 236
+      },
+      {
+        "word": "최고",
+        "change": null
       },
       {
         "word": "최대",
-        "change": 134
-      },
-      {
-        "word": "반등",
-        "change": 197
+        "change": 129
       },
       {
         "word": "증안펀드",
         "change": null
       },
       {
-        "word": "역대",
-        "change": 102
+        "word": "마이크론",
+        "change": null
       },
       {
-        "word": "돌파",
-        "change": 195
+        "word": "반등",
+        "change": 143
       }
     ],
     "falling": [
       {
         "word": "연속",
-        "change": -87
+        "change": -81
       },
       {
         "word": "기준금리",
-        "change": -68
+        "change": -59
       },
       {
         "word": "인상",
-        "change": -41
+        "change": -39
       },
       {
         "word": "한은",
-        "change": -44
+        "change": -41
       }
     ]
   },
   "stats": {
-    "articles": 1299
+    "articles": 1297
   },
   "ai": false,
   "headline": "최근 6개월 경제: 「코스피, 4%대 급등…매수 사이드카 발동」",
-  "overview": "2026.07부터 2026.12까지 6개월치 경제 기사 1,299건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「코스피, 4%대 급등…매수 사이드카 발동」(4개월), 「한은, 기준금리 연 3%로 인상...2회 연속 인상」(2개월), 「8월 수출 983억달러로 역대 3위…반도체 사상 최대」(2개월)입니다. 기간 후반으로 갈수록 상승, 최대, 반등, 증안펀드 언급은 늘고, 연속, 기준금리, 인상 언급은 줄었습니다.",
+  "overview": "2026.07부터 2026.12까지 6개월치 경제 기사 1,297건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「코스피, 4%대 급등…매수 사이드카 발동」(4개월), 「한은, 기준금리 연 3%로 인상...2회 연속 인상」(2개월), 「8월 수출 983억달러로 역대 3위…반도체 사상 최대」(2개월)입니다. 기간 후반으로 갈수록 상승, 최고, 최대, 증안펀드 언급은 늘고, 연속, 기준금리, 인상 언급은 줄었습니다.",
   "keyPoints": [],
   "issues": [
     {
@@ -346,10 +346,44 @@
       "whyItMatters": ""
     },
     {
+      "title": "코스피, 2%대 상승 5,100대 회복…코스닥 1.5%↑(종합)",
+      "span": "2026.11~2026.12",
+      "monthCount": 2,
+      "articleCount": 8,
+      "summary": "",
+      "headlines": [
+        {
+          "title": "코스피, 2%대 상승 5,100대 회복…코스닥 1.5%↑(종합)",
+          "source": "2026.12"
+        },
+        {
+          "title": "코스피, 2%대 상승‥'5천피' 탈환",
+          "source": "2026.11"
+        }
+      ],
+      "articles": [
+        {
+          "title": "코스피 2.26% 올라 5100대 회복…코스닥은 1.5% 상승",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FQi1Ed05ybnJaMW5UdEZ6NWw1Z19ZdjIwSGYwSlpPRGU3OE10eV9KakZoam5aak5mYTN6blNyLTVLZmhkSDItb3JmUVBFeWFNanJEUTRIeThrR00?oc=5",
+          "source": "KBS 뉴스",
+          "publishedAt": "2026-12-17T07:24:00.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "코스피, 장중 '5천피' 탈환",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CYXUxVGl1MThFaGFIdEx3N1ZPWnlJMy11RzNSMnJPWlM2R0d6TTJOSERGRjExMTVja2ZETjY5MHVDekJ4cnAyaHppcDdfM05HNU9rcHdzd0d2N2VYaWkyd9IBYEFVX3lxTE1CYXUxVGl1MThFaGFIdEx3N1ZPWnlJMy11RzNSMnJPWlM2R0d6TTJOSERGRjExMTVja2ZETjY5MHVDekJ4cnAyaHppcDdfM05HNU9rcHdzd0d2N2VYaWkydw?oc=5",
+          "source": "연합뉴스",
+          "publishedAt": "2026-11-30T00:21:31.000Z",
+          "kind": "news"
+        }
+      ],
+      "whyItMatters": ""
+    },
+    {
       "title": "반도체 훈풍에 코스피 상승 마감…5,100선 회복",
       "span": "2026.10~2026.12",
       "monthCount": 2,
-      "articleCount": 11,
+      "articleCount": 7,
       "summary": "",
       "headlines": [
         {
@@ -363,10 +397,10 @@
       ],
       "articles": [
         {
-          "title": "코스피, 美 반도체 훈풍·기관 ‘사자’에 2%대 상승…5100선 회복",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9NXzdBSmpuMlZPQW41NjJyQmdxME9Ib21UdWZJMWtwOTZKY1hPRGxmMDZxWTBqNDJvejZFT1RxUXBRQ3YwVkh2OUhLdmQ2LXd3Q3c?oc=5",
-          "source": "더나은미래",
-          "publishedAt": "2026-12-17T09:00:00.000Z",
+          "title": "반도체 훈풍에 코스피 상승 마감…5,100선 회복",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9UU041S0VpZXlkTzlzS2hla2MyLXRZU3J6Y2E5VVo1RHhLUDU1N1EwRW9uc0lWM3FWU1VHZHItX0c1YkExWEpHdG5taERRZnBGbzkzZHdwUENMXzktMThYeEV4RVlsRFU?oc=5",
+          "source": "연합뉴스TV",
+          "publishedAt": "2026-12-17T07:56:00.000Z",
           "kind": "news"
         },
         {
@@ -412,40 +446,6 @@
         }
       ],
       "whyItMatters": ""
-    },
-    {
-      "title": "코스피, 증안펀드 기대감에 6.2% 급등…'5천피' 탈환(종합)",
-      "span": "2026.11",
-      "monthCount": 1,
-      "articleCount": 9,
-      "summary": "",
-      "headlines": [
-        {
-          "title": "코스피, 증안펀드 기대감에 6.2% 급등…'5천피' 탈환(종합)",
-          "source": "2026.11"
-        },
-        {
-          "title": "코스피, 2%대 상승‥'5천피' 탈환",
-          "source": "2026.11"
-        }
-      ],
-      "articles": [
-        {
-          "title": "코스피 6% 급등 5천 탈환‥증안펀드 기대감",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBVWkJScVBaSjFhVUpjUVN5VVl6TktYcVprbmZ1dDNMNTBRRTM0ZC1CTHhhblNuU254dDVJZnQ0ZHBJMk5fUlNaQjI2UkxhZWhRaThnMGtubE1nV1hDUzdaNk9ucWtOVVRCejNKWllFdDFPMURiSFFvNNIBeEFVX3lxTFA2WmZzczRNaEZMMzV6ZHFaVjFkb3RkazhoaWpvLW1qOFV3aURYbjc4cXJpNFN3YXhvWWs3Z0hGLU8zLVdaZ1h6TWtjVVBLZDlPR1QzQkZFRnBmNjhldElBNWtEOW44ZXVyM3NjOW52UkJXeGVqOC1pWA?oc=5",
-          "source": "MBC 뉴스",
-          "publishedAt": "2026-11-30T15:18:05.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "코스피, 장중 '5천피' 탈환",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CYXUxVGl1MThFaGFIdEx3N1ZPWnlJMy11RzNSMnJPWlM2R0d6TTJOSERGRjExMTVja2ZETjY5MHVDekJ4cnAyaHppcDdfM05HNU9rcHdzd0d2N2VYaWkyd9IBYEFVX3lxTE1CYXUxVGl1MThFaGFIdEx3N1ZPWnlJMy11RzNSMnJPWlM2R0d6TTJOSERGRjExMTVja2ZETjY5MHVDekJ4cnAyaHppcDdfM05HNU9rcHdzd0d2N2VYaWkydw?oc=5",
-          "source": "연합뉴스",
-          "publishedAt": "2026-11-30T00:21:31.000Z",
-          "kind": "news"
-        }
-      ],
-      "whyItMatters": ""
     }
   ],
   "timeline": [
@@ -471,7 +471,7 @@
     },
     {
       "date": "2026.12",
-      "event": "반도체 훈풍에 코스피 상승 마감…5,100선 회복"
+      "event": "11월 수출 1,217억 달러…역대 최대 실적 경신"
     }
   ],
   "outlook": ""

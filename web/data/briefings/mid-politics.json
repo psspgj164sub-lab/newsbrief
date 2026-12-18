@@ -11,7 +11,7 @@
     "monthsAvailable": 6,
     "monthsTotal": 6
   },
-  "updatedAt": "2026-12-17T20:59:39.797Z",
+  "updatedAt": "2026-12-18T20:58:23.490Z",
   "trends": {
     "months": [
       "2026-07",
@@ -31,7 +31,7 @@
           0,
           8.1,
           16.7,
-          24.6
+          24.9
         ]
       },
       {
@@ -42,17 +42,6 @@
           5.9,
           7,
           8.3,
-          3.2
-        ]
-      },
-      {
-        "word": "국힘",
-        "values": [
-          6.1,
-          3.5,
-          3,
-          2.2,
-          2.6,
           4.2
         ]
       },
@@ -64,7 +53,7 @@
           0,
           0,
           10.9,
-          8.4
+          9
         ]
       },
       {
@@ -90,14 +79,14 @@
         ]
       },
       {
-        "word": "대법원장",
+        "word": "국힘",
         "values": [
-          0,
-          0,
-          0,
+          6.1,
+          3.5,
+          3,
           2.2,
-          4.2,
-          10.9
+          2.6,
+          0
         ]
       },
       {
@@ -109,6 +98,17 @@
           5.2,
           3.1,
           2.1
+        ]
+      },
+      {
+        "word": "대법원장",
+        "values": [
+          0,
+          0,
+          0,
+          2.2,
+          4.2,
+          9.3
         ]
       }
     ],
@@ -130,11 +130,11 @@
         "change": null
       },
       {
-        "word": "탄핵심판",
+        "word": "김정",
         "change": null
       },
       {
-        "word": "김정",
+        "word": "조작기소",
         "change": null
       }
     ],
@@ -145,7 +145,7 @@
       },
       {
         "word": "대통령",
-        "change": -52
+        "change": -48
       },
       {
         "word": "의혹",
@@ -158,11 +158,11 @@
     ]
   },
   "stats": {
-    "articles": 1245
+    "articles": 1249
   },
   "ai": false,
   "headline": "최근 6개월 정치: 「법관대표회의 “재판 독립 흔드는 부당한 탄핵 시도 반대”」",
-  "overview": "2026.07부터 2026.12까지 6개월치 정치 기사 1,245건을 월별로 묶어 이었습니다. 기간 후반으로 갈수록 조희대, 반대, 대법원장, 임명 언급은 늘고, 종합특검, 대통령, 의혹 언급은 줄었습니다.",
+  "overview": "2026.07부터 2026.12까지 6개월치 정치 기사 1,249건을 월별로 묶어 이었습니다. 기간 후반으로 갈수록 조희대, 반대, 대법원장, 임명 언급은 늘고, 종합특검, 대통령, 의혹 언급은 줄었습니다.",
   "keyPoints": [],
   "issues": [
     {
@@ -217,29 +217,6 @@
           "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1wTFE1dWxyb0ZSSEgzU1hjckViYTZ0dTFsSFozWlkyM3Y2cl93YmdhNm13R2dpQmc0cXhOZUliX1ROZnZnMjRhZWdaanNfZk91MEV0VjJPY3ZJY0o4Znc?oc=5",
           "source": "YTN",
           "publishedAt": "2026-11-30T19:57:00.000Z",
-          "kind": "news"
-        }
-      ],
-      "whyItMatters": ""
-    },
-    {
-      "title": "조희대 대법원장 탄핵소추안 국회 통과‥헌정사 최초",
-      "span": "2026.12",
-      "monthCount": 1,
-      "articleCount": 6,
-      "summary": "",
-      "headlines": [
-        {
-          "title": "조희대 대법원장 탄핵소추안 국회 통과‥헌정사 최초",
-          "source": "2026.12"
-        }
-      ],
-      "articles": [
-        {
-          "title": "헌정사 첫 '대법원장 탄핵안' 국회 통과",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBjdmdRN2VwVEY3cGxBM0pERUIwcUlMQ29TSlQwX0IxbEkxak4xWFlOOWVsVkdSSEJLVExqbURyMXRHRzhveW5LUGFrWVFKdTNrNGh3aXBuVkkwam5ER0l4bjRVQm9vMlB4OGRSRzhhU1N1NEdncXY3YnVn0gF6QVVfeXFMUDcwUUxISkJ4NmFXaTJnM0cwVlFaYU1WVXpjUEtwLTJvUWlHTWJockwtSTFVTjVhS2tMUHJlQWhZQlMzZ0FwbTQxM1Yxdlh5S29VOGh1SGUxeHFGS1FUN2podGNnNjFadmhQQ2RJYTQ2ZndMUHdvNW5zamc?oc=5",
-          "source": "MBC 뉴스",
-          "publishedAt": "2026-12-10T21:04:48.000Z",
           "kind": "news"
         }
       ],
@@ -315,23 +292,46 @@
       "whyItMatters": ""
     },
     {
-      "title": "트럼프 \"시진핑과 만찬서 북한 문제 간략 논의\"",
+      "title": "대법, ‘국회 위증’ 임성근 전 사단장 무죄 취지 파기환송",
       "span": "2026.12",
       "monthCount": 1,
       "articleCount": 5,
       "summary": "",
       "headlines": [
         {
-          "title": "트럼프 \"시진핑과 만찬서 북한 문제 간략 논의\"",
+          "title": "대법, ‘국회 위증’ 임성근 전 사단장 무죄 취지 파기환송",
           "source": "2026.12"
         }
       ],
       "articles": [
         {
-          "title": "트럼프 \"시진핑과 만찬서 북한 문제 짧게 논의\"...북미 회담 조율했나?",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE80eWktTXEyaC1HckxSbUtDdlNRM3R1dGFpbEZRd2x6aS1sMVNwNUxjd1dJZUZCZzlQMThIY0VQb1lkWS1xMGdfQ01QMFJhZGE1YTI4emFFdW9wem15WkJYNV9sVEsxRUo2b2llblhBNXk2SXREbHc?oc=5",
-          "source": "YTN",
-          "publishedAt": "2026-12-17T00:55:00.000Z",
+          "title": "대법, 임성근 ‘국회 위증’ 무죄 취지 파기환송",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBGcHV4U0oxc1pGWWtQY3F5Sm5sMUF4d3RIM21CQ1hBenREX0JUOWRpX3BVVGJobUJ4Y3ZNS2JrbzBPUzBLUk1BYzVkRHN4Q3AyRG9uQ1dMUkdWekdGZmZwQnhGOS16QjdkcmVUaXd30gFyQVVfeXFMUFAyU19iS2s5RVRkMGlRV0VfenRCR0tnQkdMcTFRZjE0dkZOMlJzd3V0TFRuYWFKSHVRTjZwUDkybVF0RHl0bk80dEJhZ1lRTUVnM2w0U0g0cjhXME9sd2xNemJpWFQ5M2RuRGNiYUFJUE5B?oc=5",
+          "source": "법률신문",
+          "publishedAt": "2026-12-18T05:45:44.000Z",
+          "kind": "news"
+        }
+      ],
+      "whyItMatters": ""
+    },
+    {
+      "title": "특검, 尹 ’내란 우두머리’ 항소심도 사형 구형",
+      "span": "2026.10",
+      "monthCount": 1,
+      "articleCount": 5,
+      "summary": "",
+      "headlines": [
+        {
+          "title": "특검, 尹 ’내란 우두머리’ 항소심도 사형 구형",
+          "source": "2026.10"
+        }
+      ],
+      "articles": [
+        {
+          "title": "특검, 윤석열 ‘내란 우두머리’ 2심도 사형 구형…“국민이 막은 내란, 감형 이유 안돼”",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kdUZNRUdvZXR1RTgzNnhqd0JkTENibXJSSTRCN1RKLVdER3NucHBkdktWeFlRWVh2Z0IyaDQtemVqQnRGX28yeGsxTG43VzVMY0pJeXpManlRZ9IBX0FVX3lxTFBzRkFQcWs1OUZTbG56cFJDaTVFb2VOYklqcXpxLS15T1AyR0JIcXk3b0tzUjg2d3luc294WUFWOUxxU3JSaHdPQXFmaExFdHFyZkVFYlUxU1B0ZEFQTzFz?oc=5",
+          "source": "경향신문",
+          "publishedAt": "2026-10-29T07:00:00.000Z",
           "kind": "news"
         }
       ],
@@ -361,7 +361,7 @@
     },
     {
       "date": "2026.12",
-      "event": "조희대 대법원장 탄핵소추안 국회 통과‥헌정사 최초"
+      "event": "대법, ‘국회 위증’ 임성근 전 사단장 무죄 취지 파기환송"
     }
   ],
   "outlook": ""
