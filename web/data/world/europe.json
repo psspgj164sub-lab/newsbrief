@@ -2,14 +2,14 @@
   "region": "europe",
   "label": "유럽",
   "range": {
-    "from": "2026-12-13",
-    "to": "2026-12-19"
+    "from": "2026-12-14",
+    "to": "2026-12-20"
   },
-  "updatedAt": "2026-12-18T20:58:24.949Z",
+  "updatedAt": "2026-12-19T20:54:23.357Z",
   "ai": false,
-  "overview": "최근 1주 유럽 관련 국내 언론 기사 251건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 경제 분야의 「유럽중앙은행, 기준금리 0.25%p 인상…연 2.75%로」(기사 11건)입니다.",
+  "overview": "최근 1주 유럽 관련 국내 언론 기사 253건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 경제 분야의 「유럽중앙은행, 기준금리 0.25%p 인상…연 2.75%로」(기사 12건)입니다.",
   "stats": {
-    "articles": 251
+    "articles": 253
   },
   "themes": {
     "economy": {
@@ -18,34 +18,34 @@
       "keywords": [
         {
           "word": "인상",
-          "count": 35
+          "count": 38
         },
         {
           "word": "동결",
-          "count": 16
+          "count": 18
         },
         {
           "word": "기준금리",
-          "count": 16
+          "count": 17
         },
         {
           "word": "유럽중앙은행",
-          "count": 11
-        },
-        {
-          "word": "긴축",
-          "count": 10
-        },
-        {
-          "word": "ECB",
-          "count": 9
+          "count": 13
         },
         {
           "word": "상승",
-          "count": 8
+          "count": 10
         },
         {
           "word": "깜짝",
+          "count": 9
+        },
+        {
+          "word": "긴축",
+          "count": 9
+        },
+        {
+          "word": "일본",
           "count": 8
         }
       ],
@@ -71,8 +71,8 @@
           "span": "12.17~12.18",
           "days": 2,
           "hasPress": false,
-          "sourceCount": 10,
-          "articleCount": 11,
+          "sourceCount": 11,
+          "articleCount": 12,
           "articles": [
             {
               "title": "유럽중앙은행, 에너지 물가 압박에 기준금리 0.25%p 전격 인상",
@@ -103,23 +103,23 @@
               "kind": "news"
             },
             {
+              "title": "유럽중앙은행, 올해 세 번째 금리 인상…물가 안정 2029년에나",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5mel9qc3lHOWFCb3FZSE9vYUZHTGg5VDV2MHc5RUd2WHNxRVlWRUN5MWR0emZYbHVEUlRNZVF6cGs0NkV5dnByREpobHZiRW5BUkQ4T1dhTUZoVVFoOHNZWHBHWWFpaXgwdXc?oc=5",
+              "source": "OBC 뉴스",
+              "publishedAt": "2026-12-17T14:21:33.000Z",
+              "kind": "news"
+            },
+            {
               "title": "엇갈린 유럽 중앙은행 금리 판단… ECB 2.75%로 인상, 영국은 4% 동결",
               "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLdW11N05pRFVBNTNKS2tDVUw3RzNGc1NEOFFnTlF2SWhvUXl3ZE9pR1JTQlJnMkNENDE1WFV0NmF1dEJ2S3dHX1A4WWxXakM5cW5JOUM1WElyWjdLMllUX2dSOEhkUm5WS0FKWE9B0gFzQVVfeXFMTjluZm5NZ1NRcnN5dTZCRTBwWE82aEx4azRqQ1ZHTzUtRHU0UkpNMmM0ekxySWNHb0dMRHU1V2xhVGFHZGxWRWdjcEM2ck1SLVNla0xNU2pURDNHVWdFNUVxMlpvaUJPNURXSF85enlFZVlPSQ?oc=5",
               "source": "한국일보",
               "publishedAt": "2026-12-17T14:00:00.000Z",
               "kind": "news"
-            },
-            {
-              "title": "유럽중앙은행(ECB) 예금금리 추이",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YRlNlQVNjNVdwT0hKRmVCZ3V3TF9LREJEb2pEeC1xNVowdEZVSHVUbjNKOW50VDQ3bmpzWkJLdVdSRElBQWZzbWdtVjlndDFUWlhMT2FaYnhwLVHSAWBBVV95cUxOa2RnY0hXcEc5YkVxMkk4VWhPMndRTVlOLS1kN2U4YnZFbmNJTnAwalNldjFkSmQwaHp6TmZ3TlpRVDdkODBLYmFRbGlsS3F1dFYyRElSWmFrLS1CaXpvOXU?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-17T13:41:07.000Z",
-              "kind": "news"
             }
           ]
         },
         {
-          "title": "영국 기준금리 연 4%로 깜짝 동결",
+          "title": "영국 기준금리 연 4%로 깜짝 동결…\"내년 초 인상 가능성\"",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
@@ -139,9 +139,16 @@
           "span": "12.17",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 8,
-          "articleCount": 9,
+          "sourceCount": 10,
+          "articleCount": 10,
           "articles": [
+            {
+              "title": "영국 기준금리 연 4%로 깜짝 동결…\"내년 초 인상 가능성\"",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ycjQ3T1VWOHFCb1V6LW5LLWs3ZGpVTDFxZXpKNDJVR1RoYVJEXzd2TEhuWllqU0x2RWhyTW9ZZVdYSHBHaGRIdEw4Zl92VVZITi1VdVJtZzh5MWN6X1EzOWxXYlczSXNMakE?oc=5",
+              "source": "SBS 뉴스",
+              "publishedAt": "2026-12-17T14:08:24.000Z",
+              "kind": "news"
+            },
             {
               "title": "영국 기준금리 연 4%로 깜짝 동결‥\"내년 초 인상 가능성\"",
               "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56SmF1WmFtdkpxWGlzVGRJNEdfTjJUYllfRWdfWVhUdzhWNDY0Ti1IUG1DN0ZhMjhqdGtsSkFFeGxaRTlUY0p1dWVhMWVud3BjMGJ6TFd3cGQyWGt5a1dFbjZ3QlM3SURCWXpTZ0ZqS0VrN0hLOGfSAXZBVV95cUxNazJSR28yOUd1MVR4bWhNdGl0Q1hNeHp5aU9MMXJNMk9peFhZLVhMY0hYVENWTjNJOURfT3pudDdUWDVZQ2pzYVE2VFFzQm10dl80VWNUdGFfMGtPcmE5dl96b05HNzJ2U3VHUzYxQWozdDRUYjVn?oc=5",
@@ -176,12 +183,48 @@
               "source": "연합뉴스",
               "publishedAt": "2026-12-17T12:56:13.000Z",
               "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "중국, 한·미·EU산 합성고무 반덤핑 관세 5년 연장",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "중국, 한·미·EU산 합성고무 반덤핑 관세 5년 연장···한국산 최고 24.5%",
+              "source": "경향신문"
             },
             {
-              "title": "영국, 기준금리 연 4%로 깜짝 동결⋯인상 안 했다",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0zbkhVcURmdkpkdEtfQ2U5YUNzTnN4WnYyOXFMaDJkZm9ZbUlZemZlWUVLNktkRTJlSVZ2MmlxMFowNy1pcmhSenBaSQ?oc=5",
-              "source": "아이뉴스24",
-              "publishedAt": "2026-12-17T12:29:54.000Z",
+              "title": "中, 한·미·EU산 합성고무 반덤핑 관세 5년 연장",
+              "source": "연합뉴스"
+            }
+          ],
+          "span": "12.19",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "중국, 한·미·EU산 합성고무 반덤핑 관세 5년 연장",
+              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUy1OYkcteVk3QXYzcjYxa0wyZE9SRnFfbjdYSDNYZFdiZEN1MmhhQ2ctVExBdUhNZ2JXbWtVMC0teFdzQnNIX3BsQ3pRRjB0R0NyUmxoNGhpdV9OU2VQU2d6Nnd5bXFZVVN2Rm5jS1R4RW94ZEJWSTJOaFdBUVplOEw2cGpDUnJuUXY0VUVUWlZJSHBWX1VWMFZLME1DZ9IBsgFBVV95cUxPUnd3LV9rVldrY0RmXzcxVUUtU2F5UnRSQVFLTVhFZ05YWHczX1l6MVFVZGhOVnoyVWMtSmt2RFNEdXJMVm5KR1hKSzFmUG1MZFpyVjFNYi1TN0x4ZDRYclVvekxmV25QWHozTFAxV1JLeVJYZkxhY05SMjBRWHlOcVF3dXlqQ2JaYWR3RmFaa01GOXhMbXdXd3IyOHFtQXRpeC12b2RfOU1EOW53V1ZlbmJR?oc=5",
+              "source": "Chosunbiz",
+              "publishedAt": "2026-12-19T10:52:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "중국, 한·미·EU산 합성고무 반덤핑 관세 5년 연장···한국산 최고 24.5%",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIZ1V0MWo2SXg3eTBYWHNVdkViR3NoUTBXdW1kMG1ZSWdrMmRHUGlyOV9xRTYyNWE3MS1QRmpYUnJEOGdjQ0FxcHFuRHN1Xy03Y2xSVEJKZkRvZ9IBX0FVX3lxTE5kUjhfcGc4Wnd1NG15V0R1TldiR1pJcVhRVV9ibDl4aXcyRUJYZG0tS2RSWGY1SnVUT2xXUzdxeTR2THdjc1VDbUtBSE5OMUdVVkhSTE5hS1MwMENuQ2JN?oc=5",
+              "source": "경향신문",
+              "publishedAt": "2026-12-19T09:55:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "中, 한·미·EU산 합성고무 반덤핑 관세 5년 연장",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qZndjWDRRckk4MTFieV9RY21zT1lYMXE5MS1kVW5tNkhkWDFxdHFDaE5oZHlVLVlvT1NUQVdzY09VNFZqQkt5S29rdVRLOWJnVTNJSmNjV3JFaWfSAWBBVV95cUxNVGVTaXU4SXNmQXhZX3gxQ2hvMG0yVks0aWJ2RWFmcmVLajRsWjUxdS1OMEV1OGd6RlI4U3ItZWlIbkc2cUw5WUxtU2RUd1BtU2RuUFRtTkxReGl4MEtqcTU?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-19T09:38:59.000Z",
               "kind": "news"
             }
           ]
@@ -303,15 +346,55 @@
               "kind": "news"
             }
           ]
+        }
+      ]
+    },
+    "war": {
+      "label": "전쟁·안보",
+      "summary": "",
+      "keywords": [
+        {
+          "word": "러시아",
+          "count": 8
         },
         {
-          "title": "美 이어 유럽·日도 금리 인상…'글로벌 긴축' 다시 시작됐다",
+          "word": "우크라",
+          "count": 7
+        },
+        {
+          "word": "우크라이나",
+          "count": 6
+        },
+        {
+          "word": "대표",
+          "count": 5
+        },
+        {
+          "word": "연합군",
+          "count": 5
+        },
+        {
+          "word": "범죄",
+          "count": 5
+        },
+        {
+          "word": "푸틴",
+          "count": 5
+        },
+        {
+          "word": "맞선",
+          "count": 5
+        }
+      ],
+      "items": [
+        {
+          "title": "유럽·중동 등 8개국 외교장관 베를린 회동…이란 전쟁 종식·호르무즈 해협 정상화 논의",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "미국·유럽·일본까지 금리 인상 행렬…글로벌 긴축 다시 시작됐다",
-              "source": "한스경제"
+              "title": "유럽·중동 8개국 외무장관, 독일서 이란전쟁 종식 논의",
+              "source": "뉴스1"
             }
           ],
           "span": "12.18",
@@ -321,61 +404,21 @@
           "articleCount": 2,
           "articles": [
             {
-              "title": "美 이어 유럽·日도 금리 인상…'글로벌 긴축' 다시 시작됐다",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9WaVdzbVlfOW9NNHVFbktwa0JZaHpjR3plM0NHdkV2TEFTSXZSZVFkNU1tb3Q4cEZScy0yZmo1ZGJHMjFNUnJVd3FuM0Yxb3JOenJGaTNhWWYtb0x1YUllctIBeEFVX3lxTE1SeHF6WGRrYmtDUzA1YnNWUlNjMWppUkdLNW9sU29nM2R4cy1xOWlmSVJuczliSFNMbndESDdQNTZQSnRiNE83SGRWbEtGNlozQm84djBZRGNQUU8xSU5HQklVTm5ONzBfb2llSG42VDRtdENNNGotWQ?oc=5",
-              "source": "뉴시스",
-              "publishedAt": "2026-12-18T08:08:42.000Z",
+              "title": "유럽·중동 등 8개국 외교장관 베를린 회동…이란 전쟁 종식·호르무즈 해협 정상화 논의",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5sV1Y5Skl0YldkNTg5bUxfclFJalhfWTRTVUJXcVRwb1VZX3dKWldWZk9tdzVfbDRSUFZOcjU1cUhWX2J1UUd5ZEFDbDhVODVKeGltcy1VNTE3a1g2a3VEbmhpUmU2a05IeElzTy13d1_SAXRBVV95cUxPakxxdW9xU1pLRlVrX1BzRnh2TklIUUczNWd0MEZIYnY4N0V1UnZFN3hleTFNQkZZSXROVml1TDhJMV9hUkg2QnJSTUZQWjdiSEp0MWZrMXcwUTFMcVRhcm1CQjJLaDZJSzRGQW1acUxQdllsVA?oc=5",
+              "source": "뉴스워커",
+              "publishedAt": "2026-12-18T04:58:46.000Z",
               "kind": "news"
             },
             {
-              "title": "미국·유럽·일본까지 금리 인상 행렬…글로벌 긴축 다시 시작됐다",
-              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4wcUVraktWTkpvSXRQV0JoTWsydEQ3Ukg0NDN3WXhWeWE4T2tGVXFlQWJrNGxVNDdVRmNYM0d3NWdLT2ZMQWxIZWhXVW9RWjl0SXdqQ3BRdWM3b0Y1WlV4MVY5Qy1Vd2VNNG1j0gFvQVVfeXFMTVZhNTZhUWZ0ZEI0N0MtWmk1UjdCbnlvUWRxZEZEUmE0bHFvMHpaZFMzRHdnRmRHdlV5TEhGbXhxSERTc21FTFRXbm01M3ZYaEFPRTNDUEhUQV83ZlN6aFRKT0tXanE0QkN5NlFvNHpj?oc=5",
-              "source": "한스경제",
-              "publishedAt": "2026-12-18T07:54:36.000Z",
+              "title": "유럽·중동 8개국 외무장관, 독일서 이란전쟁 종식 논의",
+              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFByWWNqSnhweGYtV21samZLd0wzMnNGQXJfX0tlRGR1SHVVdTRnSG1Zb1M4NERhQmpkSzJaN001bWlzN3ZmNG1pLTRueVZJOFB5aW9V?oc=5",
+              "source": "뉴스1",
+              "publishedAt": "2026-12-18T02:02:26.000Z",
               "kind": "news"
             }
           ]
-        }
-      ]
-    },
-    "war": {
-      "label": "전쟁·안보",
-      "summary": "",
-      "keywords": [
-        {
-          "word": "우크라",
-          "count": 7
         },
-        {
-          "word": "저항",
-          "count": 7
-        },
-        {
-          "word": "맞선",
-          "count": 6
-        },
-        {
-          "word": "개발",
-          "count": 5
-        },
-        {
-          "word": "러시아",
-          "count": 5
-        },
-        {
-          "word": "대표",
-          "count": 4
-        },
-        {
-          "word": "연합군",
-          "count": 4
-        },
-        {
-          "word": "반인도적",
-          "count": 4
-        }
-      ],
-      "items": [
         {
           "title": "마크롱 \"우크라·유럽 공동 개발 미사일방어체계 내년 초 첫 시험\"",
           "summary": "",
@@ -404,38 +447,6 @@
               "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xakVCSnBUYlhWVUd1LXQyZExpa2Z2eEZGSDFwODBfS3N2UG52cTVPQm4zWWR5T0JKd2gzbnNiY1o1QUI0MVNDMXoyMXMyLVlzQXRYU3U1WUZUaTDSAWBBVV95cUxPM1lWbFk2Y1hpVDFVck90ZURoZWtfOVB5eHhrazhCaDN1MEdiSGZ3Tm9GOVBmcDc3OHBoWVdzbjlmS0RxU1NjZlJQLVdhSUVQSnFoeUduekMxaTZyX3lwRmU?oc=5",
               "source": "연합뉴스",
               "publishedAt": "2026-12-16T16:59:07.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "프랑스, 2500㎞급 재래식 탄도미사일 개발 준비 착수…2035년 전력화 목표",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "프랑스, 사거리 2500㎞급 재래식 지상발사 탄도미사일 개발 검토 [최현호의 무기인사이드]",
-              "source": "서울신문"
-            }
-          ],
-          "span": "12.14",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "프랑스, 2500㎞급 재래식 탄도미사일 개발 준비 착수…2035년 전력화 목표",
-              "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAzSXRwUlg2U3pQR3N5YXVxVXBGdTItNzBCT1ZKdy0ycVNvcG1YeWtSOUpEWk94TzcxVWJVSTFCQlpTRWVWNjJ5LXVn?oc=5",
-              "source": "시큐리티팩트",
-              "publishedAt": "2026-12-14T07:48:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "프랑스, 사거리 2500㎞급 재래식 지상발사 탄도미사일 개발 검토 [최현호의 무기인사이드]",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wTUkySExuMDdPVzBsRXd5UUlwLWxKdGpWcFB5NHN0c2UycFdGNkZ4R1hCTEh1UGhObFFwMDFNWkNrOXI0WlBnWUlEdTRVWmlZa2xqTjFlaVRpQQ?oc=5",
-              "source": "서울신문",
-              "publishedAt": "2026-12-14T06:14:04.000Z",
               "kind": "news"
             }
           ]
@@ -530,37 +541,30 @@
               "kind": "news"
             },
             {
-              "title": "투손 동은 프랑스에 맞선 저항 전쟁 당시 \"안전지대\"였습니다.",
-              "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORHptZXZPbVlkSkMtNENLQ0VQcnJJdXp3TTY5M05tSHNsVXVHMU16VHBCZGJiQ0tHNTV4Tk1BUFRQdjlQMWkzR0J4bDRZb0VNcFZ6V3RCa1hhZmkwa3B4ZU0tSTFOZ2Fqdm9yZlJtMkVzenRObzdyd3pOX1o5R1hTTG16T29MMWNvRHpzOW1Ia01vdw?oc=5",
+              "title": "투손 지역은 프랑스에 맞선 저항 전쟁 기간 동안 \"안전지대\"로 선포되었습니다.",
+              "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZW1LeDJHQVdTRWplY3NmRVR5V2VuQVJGNmRGRDhEZXJKX3BkZHBSWmFQZ3RqUXo3NElXdHBxZGwzRU02d3p1MzZ1WkhOWUItb0tkQnNPb0RjeTZKUGk1THQzVng4RFZ2UTZEYm5PTncxa0N2MnFCUFdGQV9CVmUtLXVoa0U3NUFFQ0VHLUE2dGZiLVlGanFzcGpOZEQ?oc=5",
               "source": "Vietnam.vn",
-              "publishedAt": "2026-12-18T12:22:39.000Z",
+              "publishedAt": "2026-12-18T14:33:10.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "프랑스에 맞선 저항 전쟁 중 혁명 기지 지역의 변화.",
+          "title": "장갑차에 대테러부대까지…성탄 앞둔 프랑스 '시위와의 전쟁'",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
-          "span": "12.15~12.18",
-          "days": 2,
+          "span": "12.19",
+          "days": 1,
           "hasPress": false,
           "sourceCount": 1,
-          "articleCount": 2,
+          "articleCount": 1,
           "articles": [
             {
-              "title": "프랑스에 맞선 저항 전쟁 중 혁명 기지 지역의 변화.",
-              "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeld6enJ1MG1jUjg3d0NEVGF6d1FzMkItMkxkczR5VUx3OWlwMHM3R2gwRmVCRTAxOFBfaE9fdHcyWGQxLVBhNmVQbkktZzZmNjZKQTF2cUp0N0NITndMSTZDenRsdmM4VTctMm9tQXBheTVwU05yOUFCNHU3ZHhMZ2tzaHdOSG1CclFhTU5JTGFDSVZ1SzJ3RktjWlZwaEc5eklZeA?oc=5",
-              "source": "Vietnam.vn",
-              "publishedAt": "2026-12-18T06:07:18.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "프랑스에 맞선 저항 전쟁에서 베트남 국민군(VNA)의 표식.",
-              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9UNkpDTEtMaTFzM3J4Sk83WUhIbEhQSWRYd1dWdXBUVW8xSUZnV3U3WXN2TGcyY3NPeTJDUVVxX1M4cjhuMFRjcGMtQml2THpYSjlscmgyUFZwOC1MeDkycmtxbi1wOUFUVGstTUNlMGMzWEl4SVE?oc=5",
-              "source": "Vietnam.vn",
-              "publishedAt": "2026-12-15T10:00:00.000Z",
+              "title": "장갑차에 대테러부대까지…성탄 앞둔 프랑스 '시위와의 전쟁'",
+              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE90UGdnakpIWC12aEtkZldGUjlFOU50a0JxMkhjd1ZLUTRqOGZ5MzVqUmRwYktIbmhXRnluVUx3OGxNRGxMc3RhMUljdVh5VDFXNUNZ?oc=5",
+              "source": "뉴스1",
+              "publishedAt": "2026-12-19T14:54:52.000Z",
               "kind": "news"
             }
           ]
@@ -573,26 +577,18 @@
       "keywords": [
         {
           "word": "버넘",
-          "count": 16
-        },
-        {
-          "word": "FTA",
-          "count": 12
-        },
-        {
-          "word": "정상회담",
-          "count": 10
-        },
-        {
-          "word": "목표",
-          "count": 10
-        },
-        {
-          "word": "발효",
-          "count": 9
+          "count": 13
         },
         {
           "word": "상원",
+          "count": 10
+        },
+        {
+          "word": "부품",
+          "count": 9
+        },
+        {
+          "word": "한국산",
           "count": 8
         },
         {
@@ -600,95 +596,35 @@
           "count": 7
         },
         {
-          "word": "부품",
+          "word": "트럼프",
           "count": 7
+        },
+        {
+          "word": "목표",
+          "count": 6
+        },
+        {
+          "word": "푸틴",
+          "count": 6
         }
       ],
       "items": [
         {
-          "title": "이 대통령, 영국 총리와 첫 정상회담…\"FTA 개선 협정 조속히 발효\"",
+          "title": "이 대통령, 영국 총리와 첫 정상회담…FTA 개선 협정 조속 발효 추진",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "이 대통령, 영국 총리와 정상회담…FTA·첨단기술 협력 확대 논의",
-              "source": "브릿지경제"
-            },
-            {
-              "title": "이 대통령, 버넘 영국 총리와 첫 정상회담…한-영 FTA 조속 발효 공감",
-              "source": "조세일보"
-            },
-            {
-              "title": "이 대통령, 버넘 英 총리와 첫 정상회담…\"FTA 개선 협정 조속한 발효\"",
-              "source": "연합뉴스TV"
-            }
-          ],
-          "span": "12.16",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 10,
-          "articleCount": 10,
-          "articles": [
-            {
-              "title": "이 대통령, 영국 총리와 정상회담…FTA·첨단기술 협력 확대 논의",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBSc0lSZmZVTlJaUk9uZlRha2ZKalZJMjVKSFd5bHo4eDJtQzFJRy03bjktN2M1SF9PM0hIQnQzeXdVZkhwT05zdlBDTHVoTXlDWVVKQ2U5NXVIQQ?oc=5",
-              "source": "브릿지경제",
-              "publishedAt": "2026-12-16T01:49:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "이 대통령, 버넘 영국 총리와 첫 정상회담…한-영 FTA 조속 발효 공감",
-              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9mSEJWTkctTFEwTEpEYmF1ZS1jM2wtbzVIXy11dktpN2lMMG1HUVRJOHUtRW5NTk55aWF6dXZybm1yUlJNMkVOZ1RIODVubWNrbU5lc0JqUWZqR0w1SW5xQ2txRW00Tm81REZUc2xvcw?oc=5",
-              "source": "조세일보",
-              "publishedAt": "2026-12-16T01:44:24.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "이 대통령, 영국 총리와 첫 정상회담…\"FTA 개선 협정 조속히 발효\"",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9NT2hlQW55MUJzQnpoaUdCNmlObUl6YzE4T0RQbjFuMmNObk9WaHdwUEFxR3p3MXFSdllJaEVMdWFmLTNFa0ZfWTZFVnlOQll5RWc4YlMya2R2MkkzNlFRQ3NPQVU4UHFMWUE?oc=5",
-              "source": "SBS 뉴스",
-              "publishedAt": "2026-12-16T00:44:18.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "이 대통령, 버넘 英 총리와 첫 정상회담…\"FTA 개선 협정 조속한 발효\"",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5VcXM2R2lzMURUSVhLZmd6VnlXN0oxM3YxbXM2U1BLNngxRG5naFA5bGV0Q0N1aEpkTXFmSDl5MVFlalQ4X1lySzRYNTJ3VENsQUFVM1ozeHNtakVMcjJtZkRsZ1lpMjQ?oc=5",
-              "source": "연합뉴스TV",
-              "publishedAt": "2026-12-16T00:39:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "李 대통령, 영국 총리와 회담…한영 FTA 조속 발효 추진키로",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5jMFpfRE9ZQ3d1M2NVcTcxazlCNlp0RHgxbWFMa0xHaFdORVNFTmJRSWVaRl9oMHZRRUkxX01Ub0N6VEJpUGhOa00zMldrc2EzMHo0VC1wdXQzdDJOTmxUZ1R3Sl9rTFJfakE?oc=5",
-              "source": "월요신문",
-              "publishedAt": "2026-12-16T00:29:45.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "李대통령, 英총리와 첫 정상회담…\"FTA 개선 협정 조속히 발효\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5uU25kVldPMTRVSGJrU2hJWXYxTWpVUGNnTzAwOGpwT2JVaEZtUkk4RW9rSVl6LXVUQzQ5cGZsVGJiOHp6UzltRW5nblV1SW43SGdDQkw4LW5KWlXSAWBBVV95cUxQQkFyN0kwajFCNEgwSEhEaGxLN2ZkTGtwY3dDeGtrUXpmRk5OVE52WjRPby1Hb0lfSF95b1d2aVZkT3pPMkdkMTZWUVpScFByb0kwSU9MbEZVQmpaZm1Td2M?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-16T00:12:19.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "영국 총리 \"AI발 사이버공격으로 은행 인출 막힐 수도\"",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "영국 총리 “사이버 공격으로 은행 인출 막힐 수도”…거듭 AI발 공격 경고",
+              "title": "이 대통령, 버넘 영국 총리와 첫 회담…“한·영 FTA 개선 협정 조속히 발효”",
               "source": "KBS 뉴스"
             },
             {
-              "title": "영국 총리 \"AI 해킹에 은행 인출 막힐 수도\"",
-              "source": "지디넷코리아"
+              "title": "李, 버넘 영국 총리와 첫 정상회담… FTA 개선 협정 조속 발효 추진",
+              "source": "매일일보"
             },
             {
-              "title": "영국 총리, AI발 사이버공격 경고…\"은행 인출 막힐 수도\"",
-              "source": "연합뉴스"
+              "title": "李대통령, 영국 버넘 총리와 첫 회담…\"한-영 FTA 개선협정 조속한 발효로 교역 확대\"",
+              "source": "머니투데이"
             }
           ],
           "span": "12.16",
@@ -698,31 +634,31 @@
           "articleCount": 4,
           "articles": [
             {
-              "title": "영국 총리 “사이버 공격으로 은행 인출 막힐 수도”…거듭 AI발 공격 경고",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzS2pVRk9lYzRuZ2xkOXZfaEZVQ2ZUeEJWemNuUXN6dEJkODA2eXY4QXNsMlV4dHlZODZCOU0tYzMwNVR0R0U0VWs5eEZqSXNmS1lVaDNtbXFZeTQ?oc=5",
+              "title": "이 대통령, 버넘 영국 총리와 첫 회담…“한·영 FTA 개선 협정 조속히 발효”",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1EeXFiZzd1NUZPazlPMW5FVWo5TEtJNms5TUlQZ1o1TjRUR1ZIaGc5VVBJOWZtOWl5U0lQb3NuV2JTV3FBMmFhaVRsQXJxOVFtUFMxRzF3OXpyZTg?oc=5",
               "source": "KBS 뉴스",
-              "publishedAt": "2026-12-16T11:01:00.000Z",
+              "publishedAt": "2026-12-15T23:53:00.000Z",
               "kind": "news"
             },
             {
-              "title": "영국 총리 \"AI 해킹에 은행 인출 막힐 수도\"",
-              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMODVhUzMyS2tVdXRPeW9MQks2cGloU0E5bFRtcHhUYzhwOWhpZWJZMmRVOXlBenlvQ2VidnhTMU96azRBbTU3OGlDUDdRc0ZMbV81UEJB?oc=5",
-              "source": "지디넷코리아",
-              "publishedAt": "2026-12-16T10:16:53.000Z",
+              "title": "李, 버넘 영국 총리와 첫 정상회담… FTA 개선 협정 조속 발효 추진",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5mcFpJMWhxaVNvMG8xU0dQNE9tWFVFZlFqbExBZ0ROelFHZUNKQnRDay1EX0FCSE1Ma0EwT2djU2FXVXBMOHJQWExVbEg2Q1U2cDJEV0JRR0huemVXNkRuLWNfZUM?oc=5",
+              "source": "매일일보",
+              "publishedAt": "2026-12-15T23:34:58.000Z",
               "kind": "news"
             },
             {
-              "title": "영국 총리 \"AI발 사이버공격으로 은행 인출 막힐 수도\"",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAzNUNTaGlXTGpuMTN6WTNhSEhvZmNXTnZMMVpoNVUzclBRY3I2d2dScDNJclFvTFlCd05WbFo4SkgtOURicFFtVnJtazcwSF9sTXhuVEZ1VHpkZEdWSzBKU0ZEbzlVc2FUd2c?oc=5",
-              "source": "SBS 뉴스",
-              "publishedAt": "2026-12-16T09:26:37.000Z",
+              "title": "이 대통령, 영국 총리와 첫 정상회담…FTA 개선 협정 조속 발효 추진",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE83Mnlqd2lUTDJfSGJmNnBGdjZkVEp1dkkyWmswQnc4VXN1dzdnSkUzS3ZFa19QSXppeGJQaGF1bmV6MVl6dlFSVVVtWkFBTnVybEdRTkU0d1puSVloRGVacDA4OG1paFdGU19Z?oc=5",
+              "source": "한겨레",
+              "publishedAt": "2026-12-15T23:28:00.000Z",
               "kind": "news"
             },
             {
-              "title": "영국 총리, AI발 사이버공격 경고…\"은행 인출 막힐 수도\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWREY1bEJHdlRYazgyaDBFZFgyaGdQX2tTSTBONV9xQXpQMEZuNUs2aHRYX21wT3NFaGNQcGlKSXNvRnhPQ09ERWgtWnV2RTVuRTFHeXZXNHMxOXPSAWBBVV95cUxNdFdJNVlhU0tySE8wVkJScjQ4N01DcXgyTlpMU0JyQmNHcFpJS3RtSFRoSmJiZ1RBOUhnTFRKVmItOHJzdkhxRXJIUFRSbl83TS1IZjlZbTVTb2RWZVYxQ0g?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-16T09:01:40.000Z",
+              "title": "李대통령, 영국 버넘 총리와 첫 회담…\"한-영 FTA 개선협정 조속한 발효로 교역 확대\"",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3bERlLTRvSHdoZU9naU1HMnJ3eGV3VGZvOVNyTXBOc0hIQ3lWeUxIYkFBdmljNm1pdXdRSEdMc3dEZGRCLVB5ZnRpbkNKQjViZkJabzhRZHZpVUlSVnlDdzhRTVlvZEs3RG9RatIBckFVX3lxTE1EczZxRTY1RFVWNXpFQ3YzMFJsYm9HQlMzLU0wZWx0UjRPZ05sWm5LZG5kQ1RNWUQ0am1CYWRLQWJ5VWRlV0c2N0FOb1ZNalVLYWpJaWFIeGRKb3ZrbThnZnAwenVHMXR5NHpFd0FGdTVOUQ?oc=5",
+              "source": "머니투데이",
+              "publishedAt": "2026-12-15T23:04:20.000Z",
               "kind": "news"
             }
           ]
@@ -773,6 +709,49 @@
               "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uRDh0TzgwSERYQndUVzAtUXpaNjR5Q0RwaW80c0xRODZiN2s3QnpHc3k5Y2hnR2d6b0VPMEFMdTZDQ204NnplZnpQMGVhZXZkNzhhYjVuUnlRVk3SAWBBVV95cUxPcEpFOVRCQ2wzZEl0WFc2UVF1Mm5LQWhpc3ZDX2ZXa2wyOXVCSndkYk5sam5BeGZFR0c0eldOMEJtNDF3R1hVMlQzN2VXMmI5djhJQkQ3VlBOU3hDMFBWeGM?oc=5",
               "source": "연합뉴스",
               "publishedAt": "2026-12-16T18:39:23.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "프랑스, 민법에 '부부간 성관계 의무 없다' 명문화",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "프랑스, ‘부부간 성관계 의무 없다’ 민법에 명문화",
+              "source": "경향신문"
+            },
+            {
+              "title": "프랑스 의회 “부부라도 성관계 의무 없다” 명문화...민법 개정",
+              "source": "경기일보"
+            }
+          ],
+          "span": "12.19",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "프랑스, ‘부부간 성관계 의무 없다’ 민법에 명문화",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Yc1I1UnM0UnJrVjlsUmZTZEMwZkVoNmVQYjNCV2pvYms0QWdZeGxrZGNaLTdnZlk4Z194NktPekgyOHpheTN0bDVZTTExSWxnMDRZdmg5ZmNYUdIBX0FVX3lxTE42ZVo0M2NMeGFGcmk2Q0o4V2lkS0FWRXNGb09WS0V1a3hBSXNUVDBlYXJnaEN6YXpMUG1WaDlfMDZ2MW1tWGJyRV9aWmVTZ21KcmZrQm9iREQ2WTE2a0tR?oc=5",
+              "source": "경향신문",
+              "publishedAt": "2026-12-19T06:35:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "프랑스 의회 “부부라도 성관계 의무 없다” 명문화...민법 개정",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0cnBPaHhuV0poRTRERjhrXzYwUmZzcWtCU3pDTW5aUXdhVlo0YVhEOE1OY215NXlQQXd2YllLYXNaZHd5VHhrQlBTcmVraGg3SkNIOVFQdGpVY3c?oc=5",
+              "source": "경기일보",
+              "publishedAt": "2026-12-19T06:23:07.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "프랑스, 민법에 '부부간 성관계 의무 없다' 명문화",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1OeHFnMWpudzhfNFgzazEwaS1lRUxzNFJOLUNERG0wZmdSOFl4cnVvaHd4YU5DY2VCU3dGcDJ2WW1IOFFYb1JzRV9aZi1BMDZYRzQzblFrT1JBS2_SAWBBVV95cUxQa3FIN2pxazJieG1pVkZ5bGs3NE9sUGwwdUZZdXlwNTBEd3A5YkYtNmdqQkR0V3hLT3dlNmtlclNTUm5OM0VKRC1jeVFlYWZMcks5NjNFZlRDTkp0S3dtYWM?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-19T04:04:06.000Z",
               "kind": "news"
             }
           ]
@@ -864,17 +843,17 @@
           ]
         },
         {
-          "title": "중국 전기차 충격에.... 유럽의회, '2035년 내연기관차 퇴출' 목표 포기",
+          "title": "영국 총리, AI발 사이버공격 경고…\"은행 인출 막힐 수도\"",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "유럽의회, 2035년 내연기관차 금지 사실상 폐기…CO₂ 목표 87.5%로",
-              "source": "제민일보"
+              "title": "영국 총리 “사이버 공격으로 은행 인출 막힐 수도”…거듭 AI발 공격 경고",
+              "source": "KBS 뉴스"
             },
             {
-              "title": "2035년 내연기관차 퇴출 ‘제동’…유럽의회, 규제완화안 채택",
-              "source": "뉴스;트리"
+              "title": "영국 총리 \"AI 해킹에 은행 인출 막힐 수도\"",
+              "source": "지디넷코리아"
             }
           ],
           "span": "12.16",
@@ -884,24 +863,24 @@
           "articleCount": 3,
           "articles": [
             {
-              "title": "유럽의회, 2035년 내연기관차 금지 사실상 폐기…CO₂ 목표 87.5%로",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1va3JWdjB4TzdhOUJpYlBtLVkyV3hSeEN1aXhydG9lekV5R2N1c0haUTFLczl2VWdFSERDbG1CeDNxYnhFWDVaSnIyMk9acURubndOdUhQd3R6OVFvYXFvLUlWYlZKT1U?oc=5",
-              "source": "제민일보",
-              "publishedAt": "2026-12-16T07:48:49.000Z",
+              "title": "영국 총리 “사이버 공격으로 은행 인출 막힐 수도”…거듭 AI발 공격 경고",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzS2pVRk9lYzRuZ2xkOXZfaEZVQ2ZUeEJWemNuUXN6dEJkODA2eXY4QXNsMlV4dHlZODZCOU0tYzMwNVR0R0U0VWs5eEZqSXNmS1lVaDNtbXFZeTQ?oc=5",
+              "source": "KBS 뉴스",
+              "publishedAt": "2026-12-16T11:01:00.000Z",
               "kind": "news"
             },
             {
-              "title": "중국 전기차 충격에.... 유럽의회, '2035년 내연기관차 퇴출' 목표 포기",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE15U0JnRzVTbGJjYTFaVjJVTUFOY3BkRlQ1UjNhWTZONS1sUERzZ05mOFMySFFVUFJkVXN6S1FHcENDSjIyVWgzLS01aEl0R0lzWTRLSVNkOW5IWEZDLU1hVElpR0pyUVBlemtiSHR30gFzQVVfeXFMTnE3WHo0MEJpZ1RRcmU3SENUZFkxNVdrZ0h5dkgzRHlORElPU1dTOXVJX1JNdGJjUE9zZzdMcUlRTmN2OW1RdjA5XzctVFVwUThzRUp3LVlxSVZVZGhTbjN5V1hYNzBoWGw4ZHpEWXhzTmlDMA?oc=5",
-              "source": "한국일보",
-              "publishedAt": "2026-12-16T07:24:00.000Z",
+              "title": "영국 총리 \"AI 해킹에 은행 인출 막힐 수도\"",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMODVhUzMyS2tVdXRPeW9MQks2cGloU0E5bFRtcHhUYzhwOWhpZWJZMmRVOXlBenlvQ2VidnhTMU96azRBbTU3OGlDUDdRc0ZMbV81UEJB?oc=5",
+              "source": "지디넷코리아",
+              "publishedAt": "2026-12-16T10:16:53.000Z",
               "kind": "news"
             },
             {
-              "title": "2035년 내연기관차 퇴출 ‘제동’…유럽의회, 규제완화안 채택",
-              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE92eU5FWHdCbWhJR1hid2Jjb2FkUzM0QWlTLVVpNV9kLUZsdDhybmljM1RBNWxjelE1U2FIaDEwVEhqeXZJeW9CQWhVY2hEdzNNdG9IWXhESGhEeWMzN2hZRGJ3?oc=5",
-              "source": "뉴스;트리",
-              "publishedAt": "2026-12-16T04:06:24.000Z",
+              "title": "영국 총리, AI발 사이버공격 경고…\"은행 인출 막힐 수도\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWREY1bEJHdlRYazgyaDBFZFgyaGdQX2tTSTBONV9xQXpQMEZuNUs2aHRYX21wT3NFaGNQcGlKSXNvRnhPQ09ERWgtWnV2RTVuRTFHeXZXNHMxOXPSAWBBVV95cUxNdFdJNVlhU0tySE8wVkJScjQ4N01DcXgyTlpMU0JyQmNHcFpJS3RtSFRoSmJiZ1RBOUhnTFRKVmItOHJzdkhxRXJIUFRSbl83TS1IZjlZbTVTb2RWZVYxQ0g?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-16T09:01:40.000Z",
               "kind": "news"
             }
           ]

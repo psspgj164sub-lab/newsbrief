@@ -11,7 +11,7 @@
     "monthsAvailable": 6,
     "monthsTotal": 6
   },
-  "updatedAt": "2026-12-18T20:58:23.493Z",
+  "updatedAt": "2026-12-19T20:54:22.125Z",
   "trends": {
     "months": [
       "2026-07",
@@ -31,7 +31,7 @@
           2.4,
           7.7,
           5.3,
-          4.4
+          4.1
         ]
       },
       {
@@ -57,17 +57,6 @@
         ]
       },
       {
-        "word": "수사",
-        "values": [
-          3.3,
-          2,
-          2.4,
-          2.4,
-          0,
-          1.4
-        ]
-      },
-      {
         "word": "부상",
         "values": [
           2.7,
@@ -75,7 +64,18 @@
           0,
           3,
           3,
-          1.4
+          1.7
+        ]
+      },
+      {
+        "word": "수사",
+        "values": [
+          3.3,
+          2,
+          2.4,
+          2.4,
+          0,
+          0
         ]
       },
       {
@@ -86,7 +86,7 @@
           2.9,
           0,
           1.8,
-          2
+          2.4
         ]
       },
       {
@@ -118,8 +118,12 @@
         "change": null
       },
       {
-        "word": "사망",
-        "change": 79
+        "word": "심정지",
+        "change": null
+      },
+      {
+        "word": "개최",
+        "change": null
       },
       {
         "word": "리트",
@@ -130,12 +134,8 @@
         "change": null
       },
       {
-        "word": "개최",
-        "change": null
-      },
-      {
-        "word": "서울",
-        "change": 90
+        "word": "사망",
+        "change": 74
       }
     ],
     "falling": [
@@ -152,19 +152,53 @@
         "change": -100
       },
       {
-        "word": "AI",
-        "change": -54
+        "word": "수사",
+        "change": -100
       }
     ]
   },
   "stats": {
-    "articles": 1135
+    "articles": 1134
   },
   "ai": false,
-  "headline": "최근 6개월 사회: 「법원 \"최태원, 노소영에 재산 분할 9440억 원 지급\"」",
-  "overview": "2026.07부터 2026.12까지 6개월치 사회 기사 1,135건을 월별로 묶어 이었습니다. 기간 후반으로 갈수록 겨울철, 사망, 리트, 만점자 언급은 늘고, 최태원, 노소영, 필수의료 언급은 줄었습니다.",
+  "headline": "최근 6개월 사회: 「서울 서대문구 '담뱃불 화재' 심정지 20대 여성 숨져」",
+  "overview": "2026.07부터 2026.12까지 6개월치 사회 기사 1,134건을 월별로 묶어 이었습니다. 기간 후반으로 갈수록 겨울철, 심정지, 개최, 리트 언급은 늘고, 최태원, 노소영, 필수의료 언급은 줄었습니다.",
   "keyPoints": [],
   "issues": [
+    {
+      "title": "서울 서대문구 '담뱃불 화재' 심정지 20대 여성 숨져",
+      "span": "2026.12",
+      "monthCount": 1,
+      "articleCount": 11,
+      "summary": "",
+      "headlines": [
+        {
+          "title": "서울 서대문구 '담뱃불 화재' 심정지 20대 여성 숨져",
+          "source": "2026.12"
+        },
+        {
+          "title": "경찰, 서대문구 빌라 화재 낸 '담뱃불' 20대 구속영장 신청(종합)",
+          "source": "2026.12"
+        }
+      ],
+      "articles": [
+        {
+          "title": "서대문 대학가 빌라 ‘담뱃불 화재’… 심정지 20대 여성 끝내 숨져",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNd1pRcXJkVGNfeFgxd1FaTGphNU9ZRzAyYXBzSzdqLXBFaTRhUTBua1FhalZXTXZTU01OV3RnZzZrdnZOamFlZmdJeFFGZlpjcnpvSG1EeDFVc1ZnU0hDMEpRQW4zLWs2VkpZc18tQTlSSHE3WVBTSGFYUUJBTDdPbDViWkxHVmNDMTJNWHN2THI?oc=5",
+          "source": "조선일보",
+          "publishedAt": "2026-12-19T02:08:51.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "'담뱃불' 서대문구 빌라 화재 20대 구속‥\"도망 염려\"",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBuRWlESUNUblBlWERRSklOVzZaMW9WR0JIajZpdXh0VDJ4SWtGcTFVWWwxb0dqSUNBLXllSmN0amJnYzRCUUZteEVfRFhVWlpHalFlR2hmX2FMOHBtb2RfUUEtLUJETlhZNjBacnUzRWg3Q1Z4VlNIOdIBeEFVX3lxTE14TFBZazE1R1V1MjE5N2ZlckNOYWF2LXQyWk93Wjk3MGFuVTN6V1BmaUEtZjZfbExKOE9WUldraFRZN2F0VmFqbFVsekZ2b1NQZGdBUW5GMVdYc29VV0tuM0ZPUVNkTThlemdjVkd0REhpZWstb1dYNA?oc=5",
+          "source": "MBC 뉴스",
+          "publishedAt": "2026-12-18T06:32:24.000Z",
+          "kind": "news"
+        }
+      ],
+      "whyItMatters": ""
+    },
     {
       "title": "법원 \"최태원, 노소영에 재산 분할 9440억 원 지급\"",
       "span": "2026.07",
@@ -200,29 +234,6 @@
       "whyItMatters": ""
     },
     {
-      "title": "구례소방서, 겨울철 화재취약시설 ‘화재안전 안전행보’ 추진",
-      "span": "2026.12",
-      "monthCount": 1,
-      "articleCount": 9,
-      "summary": "",
-      "headlines": [
-        {
-          "title": "구례소방서, 겨울철 화재취약시설 ‘화재안전 안전행보’ 추진",
-          "source": "2026.12"
-        }
-      ],
-      "articles": [
-        {
-          "title": "제물포소방서, 대형 판매시설 ‘화재안전 안전행보’ 추진",
-          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE10ZXFnTHd5YU9JaFZXbFJNSEhSYmNFdHp1Ml9MWGMySm5nUlNDM2trZ0h4alZqMXo2c08waVVXMFR4QlJG?oc=5",
-          "source": "FPN-소방방재신문",
-          "publishedAt": "2026-12-18T08:00:00.000Z",
-          "kind": "news"
-        }
-      ],
-      "whyItMatters": ""
-    },
-    {
       "title": "법원 “연락사무소 폭파한 북한, 한국에 446억 배상하라”",
       "span": "2026.09",
       "monthCount": 1,
@@ -246,23 +257,23 @@
       "whyItMatters": ""
     },
     {
-      "title": "경찰, 서대문구 빌라 화재 낸 '담뱃불' 20대 구속영장 신청(종합)",
+      "title": "과천소방서, 과천펜타원 대상 ‘화재안전 안전행보’ 추진",
       "span": "2026.12",
       "monthCount": 1,
       "articleCount": 6,
       "summary": "",
       "headlines": [
         {
-          "title": "경찰, 서대문구 빌라 화재 낸 '담뱃불' 20대 구속영장 신청(종합)",
+          "title": "과천소방서, 과천펜타원 대상 ‘화재안전 안전행보’ 추진",
           "source": "2026.12"
         }
       ],
       "articles": [
         {
-          "title": "’서대문 빌라 화재’ 20대 여성 구속…“도망 염려“",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE95U25zSEJvaUtGQzVWeHpDTlRYb2xIeGxuS1NPZXZ3T1BFSk5zTlZNaEJyQTV6cTZJdFRnM015WkUwbWowMUNKTWd6NU5YaEtBUWpKNzB6ZTAwa1h2bTlkTGFhZFV0TXc?oc=5",
-          "source": "연합뉴스TV",
-          "publishedAt": "2026-12-18T08:54:00.000Z",
+          "title": "구로소방서, 구로자원순환센터 대상 ‘화재안전 안전행보’ 추진",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9EUS1vdlVSaWNKN2RVSWlmSlJKM2VXaE5pRXM1UmFKcm91YTF0LUNqY3dwU29NYUpJY1pFMHFGNGozcXktUWc?oc=5",
+          "source": "FPN-소방방재신문",
+          "publishedAt": "2026-12-18T07:30:00.000Z",
           "kind": "news"
         }
       ],
@@ -278,25 +289,14 @@
         {
           "title": "내년부터 '사회복지시설 종사자 기본급 권고기준' 100% 반영",
           "source": "2026.12"
-        },
-        {
-          "title": "내년 사회복지시설 저연차 종사자 기본급 최대 7% 인상",
-          "source": "2026.12"
         }
       ],
       "articles": [
         {
-          "title": "2027년부터 사회복지시설 종사자 기본급 권고기준 100% 반영",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1sUmF6X3I2cjFXWUtOWjBjSlk2TG1WQkVmTGNQbjVLcWZBd2VubUU2b2lndGcweHpKcGptZDJnRnVUZE95aEZhZGUzWkQ3MHVPOXFpQUtTdk4wU3h4aUdLbEJyZ2U5YnAwTE4xbmxTMA?oc=5",
-          "source": "미디어생활",
-          "publishedAt": "2026-12-17T00:57:00.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "내년 사회복지시설 저연차 종사자 기본급 최대 7% 인상",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4NGN2MG5PaU5fUHN5RGJQUS1qNldKbmZRNkZod3prS0ZSNEVXQ1V0NWtveEJTZVNxQlNQZVhGNExjQjFCYmtMRG0zcDBlOHcyWXZBd3AtY3V6eTdKM2RuQklmeW5qVDRNaDNCZg?oc=5",
-          "source": "대한민국 정책브리핑",
-          "publishedAt": "2026-12-17T06:48:31.000Z",
+          "title": "내년부터 '사회복지시설 종사자 기본급 권고기준' 100% 반영",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBQRmxwTk05dzkyMnNNbElvX05uRm85aDFTOVRIVmc0Q0lKaTY2cU9UVlRRbDRjdVR3OUhkZXRiZmJXZVlpVDlGVmNRV0VjcU1ESDRxaWlLMGthNC1RbmZxT25MUWdhNnJDdTllRmt30gFyQVVfeXFMUFVTcWRQRUlNX1BSUGgxMDdnOWJUY0RGdnRjVzR6LThKWnYzWVFkLVNROGdrUENuQlhYZDV6TEdTTG5rZ0hDRFU3aVQzXzR6ZUU0dTJJU3dfV2owUno5aVIxVnhFdXZydGlsZ0ZsenozZ0F3?oc=5",
+          "source": "에이블뉴스",
+          "publishedAt": "2026-12-18T09:00:00.000Z",
           "kind": "news"
         }
       ],
@@ -372,7 +372,7 @@
     },
     {
       "date": "2026.12",
-      "event": "구례소방서, 겨울철 화재취약시설 ‘화재안전 안전행보’ 추진"
+      "event": "서울 서대문구 '담뱃불 화재' 심정지 20대 여성 숨져"
     }
   ],
   "outlook": ""

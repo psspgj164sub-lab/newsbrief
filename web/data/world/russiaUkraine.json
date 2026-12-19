@@ -2,14 +2,14 @@
   "region": "russiaUkraine",
   "label": "러시아·우크라이나",
   "range": {
-    "from": "2026-12-13",
-    "to": "2026-12-19"
+    "from": "2026-12-14",
+    "to": "2026-12-20"
   },
-  "updatedAt": "2026-12-18T20:58:26.214Z",
+  "updatedAt": "2026-12-19T20:54:24.551Z",
   "ai": false,
-  "overview": "최근 1주 러시아·우크라이나 관련 국내 언론 기사 298건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 정치 분야의 「트럼프 \"젤렌스키, 종전 합의 원하지 않아…푸틴은 원해\"(종합)」(기사 5건)입니다.",
+  "overview": "최근 1주 러시아·우크라이나 관련 국내 언론 기사 289건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 전쟁·안보 분야의 「크림대교, 또 공격 받아 통행 중단…성탄절 휴전 앞두고 긴장 고조」(기사 5건)입니다.",
   "stats": {
-    "articles": 298
+    "articles": 289
   },
   "themes": {
     "economy": {
@@ -18,86 +18,47 @@
       "keywords": [
         {
           "word": "푸틴",
-          "count": 27
+          "count": 22
         },
         {
           "word": "트럼프",
-          "count": 18
+          "count": 16
         },
         {
           "word": "우크라",
-          "count": 17
-        },
-        {
-          "word": "대통령",
-          "count": 12
+          "count": 15
         },
         {
           "word": "전쟁",
-          "count": 11
+          "count": 8
         },
         {
           "word": "정상들",
-          "count": 9
-        },
-        {
-          "word": "유럽",
-          "count": 9
-        },
-        {
-          "word": "협력",
           "count": 8
+        },
+        {
+          "word": "대통령",
+          "count": 8
+        },
+        {
+          "word": "침공",
+          "count": 6
+        },
+        {
+          "word": "EU",
+          "count": 6
         }
       ],
       "items": [
         {
-          "title": "G20 '도럴선언' 공개…AI 규제·우크라이나 전쟁·기후변화 빠져",
+          "title": "러시아 중앙은행, 기준금리 14% 동결",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "도럴 선언서 AI 규제·우크라이나는 빠졌다",
-              "source": "세계비즈"
+              "title": "러 중앙은행, 기준금리 14% 동결…물가 불안에 인상 가능성 시사",
+              "source": "뉴시스"
             },
-            {
-              "title": "G20 도럴 선언 채택됐는데, 기후변화·우크라이나는 왜 빠졌을까? 🌐",
-              "source": "뉴닉"
-            }
-          ],
-          "span": "12.16",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
-          "articles": [
-            {
-              "title": "도럴 선언서 AI 규제·우크라이나는 빠졌다",
-              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBQYUprRXBNcUZBMllGcER3VzZycllUaEVKVVpLc0dQSUlDdm1tcl9EMDMyTmJGMVlzczRVblhzb1Y1ZExUS1F5WGk2WUpncmtfdHllQWZvT3l4cXo0?oc=5",
-              "source": "세계비즈",
-              "publishedAt": "2026-12-16T07:11:28.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "G20 '도럴선언' 공개…AI 규제·우크라이나 전쟁·기후변화 빠져",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9KNmZncHk2a3RFS1g2QVlucWZqS0drQ251bTBxb3JLeFFtSDBFdUgyWGZmdU5VajV5RVdvZm5nX2JHemdVRENoZEUyY2lYMkVJNTk1X04wQldYN2E4OGJ5LTdkSVl2ajdPZHJVUjFR?oc=5",
-              "source": "이슈밸리",
-              "publishedAt": "2026-12-16T02:37:44.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "G20 도럴 선언 채택됐는데, 기후변화·우크라이나는 왜 빠졌을까? 🌐",
-              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1hYmktbUlqd090X0ZvUE9QaU44R09NN3pRSTlSUDBmTEZHc1FlbzRNbzQ3a2RrbXlVemoyYzhSQktJbFZ2QXBraFE2TWQ2QW1CaHFr?oc=5",
-              "source": "뉴닉",
-              "publishedAt": "2026-12-16T01:21:02.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "러 중앙은행, 기준금리 14% 동결…물가 불안에 인상 가능성 시사",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
             {
               "title": "러시아 중앙은행, 물가 상승률 전망치 웃돌아도 기준금리 14% 동결",
               "source": "Investing.com 한국어"
@@ -106,8 +67,8 @@
           "span": "12.18~12.19",
           "days": 2,
           "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
+          "sourceCount": 3,
+          "articleCount": 3,
           "articles": [
             {
               "title": "러 중앙은행, 기준금리 14% 동결…물가 불안에 인상 가능성 시사",
@@ -121,6 +82,13 @@
               "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBOWnM1SlpJZXdHNExVc0ZQYlJ2eW1jSVVySlZBTFdQV1ZvQUFwdGg3N25vcVI1VTlVRmxTMHB0Yi1mVFVZNENOR29oNzU5V0hBel9ROGlBRFRVdU1DTGhkay12cGl3Ync0djVXLWYyOGZpNlBXM25nNjh3?oc=5",
               "source": "Investing.com 한국어",
               "publishedAt": "2026-12-18T10:48:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "러시아 중앙은행, 기준금리 14% 동결",
+              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9sTnExMVdjcjRKRVowSWx3QTluMUVLU2sxZndiQWhrazJ5YUVaNmpDSDg4RVFxOXJ3NndXbzVEOG1uMlowM3RIRnVZc2VUWlJyR3hGMF9SQnLSAV5BVV95cUxOVVg0dWRJUElPaGRsc24tR2o2djh0Y2U0UXcyTEtTdlkyeGh3ODBYOUZtdmZVQ00tM1FBLXFhQjhENU9KTzBqc2VXMldoUVZFbHZicldkOW42ajlrbFJR?oc=5",
+              "source": "토큰포스트",
+              "publishedAt": "2026-12-18T10:46:57.000Z",
               "kind": "news"
             }
           ]
@@ -190,6 +158,40 @@
           ]
         },
         {
+          "title": "푸틴 대통령이 G20 정상회의에서 \"마이애미 신호\"를 보냈다.",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "12.14~12.15",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "푸틴 대통령은 G20에 \"마이애미 신호\"를 보내라고 촉구했습니다.",
+              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTDctaGE3V3JWN2k5dnloRHNSZUlER0lIREFDYmQ0TUFTeG5nTXlyZlVuYUxvNDFrd3N2Z1FPbjFUTE1Wbi1NdFZJM2x3SmhfMWc2ME14cWFmbms3dXBMQ0d0dm5TVjBMeGUtajFNZ1FFZzRzSmo4aHNneUhlN21OcVd3?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-15T06:01:57.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "푸틴 대통령이 G20 정상회의에서 \"마이애미 신호\"를 보냈다.",
+              "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYkcwbW5qSVRvWUo3MTlfdHlFVjkyTU1lbFZHTC10a2hXODdNczhSQlJmcGdRS2NpTVNkM2NZeEJxeHlsaEotQTFRYlgtOHdiSTVCMmtVQS00WUxEaFhpOGhycTI4aEdMekljM0ZNMWxIRHBzTC1rdUlFQzJDTkU0SDZlLWQ?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-15T01:55:39.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "크렘린궁은 푸틴 대통령이 G20 정상회의에서 온라인으로 연설할 예정임을 확인했다.",
+              "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbVJmdF9zOElyaElObllXR0o0cWRHdTZWM0RUelZyLU9GQXNUZGsyaUhLU01uM0U5SEpNX2tob2NGT3dXaW5wcTFVSnd1Yi0waUpMWDFJN2U3N1J5eTRtVUhCak16SXlaRi12UzNJbWhoN3RPbTdkMnJ6VWhVWDdEamxFNWlnUUU2RF9KZlNaNzZONGd5eEtLNGVVSmsyOHZnWTdTVENock4?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-14T02:40:18.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
           "title": "푸틴 대통령: 전 세계 어느 군대도 러시아군만큼 빠르게 발전하고 있지 않습니다.",
           "summary": "",
           "whyItMatters": "",
@@ -251,61 +253,122 @@
       "keywords": [
         {
           "word": "우크라",
-          "count": 29
-        },
-        {
-          "word": "푸틴",
-          "count": 16
+          "count": 28
         },
         {
           "word": "트럼프",
-          "count": 16
-        },
-        {
-          "word": "포로",
           "count": 15
         },
         {
-          "word": "젤렌스키",
+          "word": "포로",
           "count": 14
         },
         {
           "word": "교환",
+          "count": 14
+        },
+        {
+          "word": "푸틴",
           "count": 13
         },
         {
           "word": "최대",
-          "count": 8
+          "count": 11
         },
         {
-          "word": "성탄",
-          "count": 7
+          "word": "젤렌스키",
+          "count": 10
+        },
+        {
+          "word": "규모",
+          "count": 9
         }
       ],
       "items": [
         {
-          "title": "러·우크라, 이틀간 전쟁포로 2,004명 맞교환…개전 후 최대 규모",
+          "title": "크림대교, 또 공격 받아 통행 중단…성탄절 휴전 앞두고 긴장 고조",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "러시아·우크라이나 전쟁포로 2004명 교환…개전 이후 최대 규모",
-              "source": "K뉴스통신"
+              "title": "러시아 \"우크라, 크림대교 또 공격\"…성탄 휴전 앞두고 긴장",
+              "source": "뉴시스"
             },
+            {
+              "title": "우크라 '푸틴의 자존심' 크림대교 또 공격… 성탄 휴전 앞두고 긴장 고조",
+              "source": "한국일보"
+            },
+            {
+              "title": "크림대교 또 공격받아 통행 중단…러·우 휴전 앞두고 긴장",
+              "source": "연합뉴스TV"
+            }
+          ],
+          "span": "12.18~12.19",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 5,
+          "articleCount": 5,
+          "articles": [
+            {
+              "title": "러시아 \"우크라, 크림대교 또 공격\"…성탄 휴전 앞두고 긴장",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE42RUZPY1lsTVJ2aUx3cWZIU1dfNXNObGtyRXo3QWhFenZfUmpQNFRtU0VRRmdsVlVzM3ljMXJ2WWVOX3hBOVVMZmw1enZyUGdyaC01UzNFVExWVi1sOHBKZ9IBeEFVX3lxTE5ZZ3hIYW9SOVZJN3k1WnJpSTMwN1FnVFI1NTl4cjc5TWt1RUpMeWl2eDhiVjJ0ekgtTFBjd2N1UHZQNF9URXAyVTRuS0I4ZlZHS1J1eTBCYjJTbjZiOG9rWTA3Ym9VVlUxSzVuYW5XS0J1ZHg5dXRqZA?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-12-18T15:34:54.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "크림대교, 또 공격 받아 통행 중단…성탄절 휴전 앞두고 긴장 고조",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9BZktuUl9vWktzZ1BnVHBCNVpPNzFxMnpsYllsNmZFQnQzekQ0Z0VSME9xdDd3WUd0Vm5MZ0MzMlgzWllKcEFoNVM0M25uV2NtYl9TdElzWlo1WG52amZaYkZHME9HdzI2aTdPQTVXZWVZOWvSAWZBVV95cUxPeXFsYTB0Q1FDc1lFUThBd3FEWjB1eml4WmNnT0RxVmkxTVhKS3ZrY0xJbHVEVWsxSjJ2UkdiM2VxVWVwX1hYY2g2VjZZMGFVQ0tEeTNUNXFkRGhhM1gzVUE1eVJhTWc?oc=5",
+              "source": "동아일보",
+              "publishedAt": "2026-12-18T12:35:09.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "우크라 '푸틴의 자존심' 크림대교 또 공격… 성탄 휴전 앞두고 긴장 고조",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9VTkw1dXJzUTlpOFNuWDI1ZWZqbkxnbHJnZkJFMkx0ZHJsdl85b0tnY3ZVZkhER3ExZDZlU1hGVWlRQWlsdEQ5bDVDczVjT1FyMDdSN2tqRjhBVll1dXVwMTVtYmRGcE10YlRxMV9B0gFzQVVfeXFMUFZzLUhIYVdJZlNnODN6bFRsX0dya09KT0REN3dhT0RURHR0a1VaUEtvU1R5anppaV9aMG9sb2lTV0xpcWxaa2phQXV1WlppTHlwMGNoMXlDeEppSGRsdmtkdWhFWVdxUTg2cGx3aXREQWNYYw?oc=5",
+              "source": "한국일보",
+              "publishedAt": "2026-12-18T12:03:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "크림대교 또 공격받아 통행 중단…러·우 휴전 앞두고 긴장",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkMTZXWEh1alhjUXFKdzdBSnhDTVgyVk1TZmxRdjZBbkp6Rjd0dktxUFM1RUJ0NFlZM1g5NFFNN3NveUg3ekRTQlJXNUQ3NFc2OW1DX0JacERuY2NBdndVWVphU0k0Znc?oc=5",
+              "source": "연합뉴스TV",
+              "publishedAt": "2026-12-18T10:01:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "크림대교 또 공격받아 통행 중단…성탄·새해 휴전 앞두고 긴장",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0tTDZwbkNwS3l0STgzNkVQaHkwamx3T1RDV1A1R2pUalBXMm43VmNjaEw3OGU0VzNPcWs5b05jTEloMUpjenpGVWNqN2xKZjBQT05Rbk0wUGp4cFHSAWBBVV95cUxNcmlhNnVqWnNHR09UUW4yRG1qQ05acTVvSW1pOVhYMWVNVURSTVU3MXRyZHN6OVFSQTNaTDM1RER4RG8wWk1ndEgyeWVUNEdBN3ZKOVpkcVpIRGZWMXZzeko?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-18T09:53:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "러시아·우크라이나 전쟁포로 2004명 교환…개전 이후 최대 규모",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
             {
               "title": "러·우크라, 이틀간 포로 2004명 교환…역대 최대 규모",
               "source": "조세일보"
             },
             {
-              "title": "러시아와 우크라이나, 개전 후 최대 포로 교환…첫날 500명씩 귀환",
-              "source": "매일신문"
+              "title": "러시아·우크라이나, 개전 이후 최대 규모 ‘포로 교환’",
+              "source": "VOA 한국어 홈페이지"
+            },
+            {
+              "title": "러·우크라, 이틀간 전쟁포로 2,004명 맞교환…개전 후 최대 규모",
+              "source": "KBC광주방송"
             }
           ],
           "span": "12.16~12.17",
           "days": 2,
           "hasPress": false,
-          "sourceCount": 4,
-          "articleCount": 4,
+          "sourceCount": 5,
+          "articleCount": 5,
           "articles": [
             {
               "title": "러시아·우크라이나 전쟁포로 2004명 교환…개전 이후 최대 규모",
@@ -322,6 +385,13 @@
               "kind": "news"
             },
             {
+              "title": "러시아·우크라이나, 개전 이후 최대 규모 ‘포로 교환’",
+              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0yaVdyeVlmYmZmRm9ya2VkSHNoT2Zqd3Z2MXluQVQzdVl2di1US0k1WWh5Z3hKdVpMYmQ3RjZFX3h5S3hNT0pwam1iS0ZzY1hs0gFTQVVfeXFMTy0weEk0cEF0Y3VLSV9yU3pCYVFuWnpNQXh6QnpHUjdWWmJfYUwxM09zYmxJaWN3ejdKYk1NVWNFNjc5MEhSd0lPc2ZBa1ZMQTlKOU0?oc=5",
+              "source": "VOA 한국어 홈페이지",
+              "publishedAt": "2026-12-16T18:11:54.000Z",
+              "kind": "news"
+            },
+            {
               "title": "러·우크라, 이틀간 전쟁포로 2,004명 맞교환…개전 후 최대 규모",
               "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9seWdSX1FRSXJGb2tXVlY4NDJWaFYtaWh5ejcwUFd0U3J1OGFkM1pSRjZVMzVoMUVZRjZ6YnpaRDgwREVnZVVKUjg0U2ZUNzItbHJ0R0p2QTFJZ0ozZldLbw?oc=5",
               "source": "KBC광주방송",
@@ -329,37 +399,37 @@
               "kind": "news"
             },
             {
-              "title": "러시아와 우크라이나, 개전 후 최대 포로 교환…첫날 500명씩 귀환",
-              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8zOWhzRzZQNlItS2poY3dydmF3dGs4X0hiQ25OSW9xdTZxdlExMjRMVGpKTU9nWjY3c2YzZHg0c3BNWXR6UUhUN2VGbGlEX2M5OEI4NWpMd2xqLUZNQWVXUHpR?oc=5",
-              "source": "매일신문",
-              "publishedAt": "2026-12-16T06:32:58.000Z",
+              "title": "러시아·우크라 전쟁포로 500명씩 교환, 개전 이후 최대 규모 : 자포리자 전선에선 주민 소개령",
+              "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9vdlFIUjRQMllNQmFCb0ctTUFLUzExNzJUZk5xU2RpaTMzM1o2S2FBeTJnalQtWi1ETmwyVEhOTmVXbUI1Wlhkd0hHWkJsSEVTUjluNUpxcw?oc=5",
+              "source": "허프포스트코리아",
+              "publishedAt": "2026-12-16T08:13:39.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "트럼프 “이란·우크라 전쟁 끝내고 싶다”···중국엔 석유 정제 협력 제안",
+          "title": "트럼프 “이란·우크라이나 전쟁 끝내고 싶다”",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "트럼프 “이란·우크라이나 전쟁 끝내고 싶다”",
-              "source": "문화일보"
+              "title": "트럼프 “이란·우크라 전쟁 끝내고 싶다”···중국엔 석유 정제 협력 제안",
+              "source": "경향신문"
+            },
+            {
+              "title": "트럼프 “이란·우크라이나 전쟁 끝내고 싶다”…종전 합의 의지 밝혀",
+              "source": "한국NGO신문"
             },
             {
               "title": "트럼프 \"이란·우크라 전쟁 끝내고 싶다\"…미중 석유 정제 협력도 제안",
               "source": "머니투데이"
-            },
-            {
-              "title": "트럼프 \"이란·우크라戰 끝내고 싶다…中과 원유정제 합의 희망\"(종합)",
-              "source": "연합뉴스"
             }
           ],
           "span": "12.15~12.16",
           "days": 2,
           "hasPress": false,
-          "sourceCount": 4,
-          "articleCount": 4,
+          "sourceCount": 5,
+          "articleCount": 5,
           "articles": [
             {
               "title": "트럼프 “이란·우크라이나 전쟁 끝내고 싶다”",
@@ -376,6 +446,13 @@
               "kind": "news"
             },
             {
+              "title": "트럼프 “이란·우크라이나 전쟁 끝내고 싶다”…종전 합의 의지 밝혀",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5sSXN0anZlY3k2b05TNWNnaGZFbEx5SDZ6Z2RYemN6VnNxaXlsRWFzM0NqWUt6MHU2eWRzM2dBYVExTWd1djhENmh1aEpaMlVQT3RvU3RVa2tQOUVRUDRvcHVsR1pDZm5O?oc=5",
+              "source": "한국NGO신문",
+              "publishedAt": "2026-12-14T22:50:10.000Z",
+              "kind": "news"
+            },
+            {
               "title": "트럼프 \"이란·우크라 전쟁 끝내고 싶다\"…미중 석유 정제 협력도 제안",
               "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jUzdKc0thRGRsRzUtRG8teWhGS093aTgtcmdHUWhlVm5vaEgwVk01dTVuNnpTUGRGRGY0RVlvVVVDOERybDlyUFJ6SElIaEdhTmIyWmRxMC15UXQtTlpqMlpfRGk3cTNM0gFuQVVfeXFMTmhCVDdnMjAwZnJCTko5alZUU29XeDdmazlxT1hWbnpRcEpRVmJ5VVQzX04wSXpxbm5rd1FsbHlXMHkybXE0TWlaSmFKMk1yYWktLVlwQl8zaUFDRFlQM3MzMjZsRWk4NVNhVjZzTEE?oc=5",
               "source": "머니투데이",
@@ -387,49 +464,6 @@
               "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yOWQ4dTNSTmdtTmhoOUlCRVRuM3lmS0JOVlllU1pYdWRsSG1FUm5iQ2o4MHdQZWlrQzUwdGFuTDBmaHNWSFN4c3FyNGRqaWo0TGxEVExfa3pieW_SAWBBVV95cUxOMUsyNW1ITHFZa1ZBYnMyTmF2cEhSOUVjVUtzanhfRi1ESE9jdmRYTEZCQ3ltZEtGTzZWQmx0cVlENnB2ZmtqckVsY1pqNFI5UVNHcDlSZHhrdWhFRmVDcU0?oc=5",
               "source": "연합뉴스",
               "publishedAt": "2026-12-14T18:30:58.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "러시아 \"우크라, 크림대교 또 공격\"…성탄 휴전 앞두고 긴장",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "우크라 '푸틴의 자존심' 크림대교 또 공격… 성탄 휴전 앞두고 긴장 고조",
-              "source": "한국일보"
-            },
-            {
-              "title": "크림대교 또 공격받아 통행 중단…성탄·새해 휴전 앞두고 긴장",
-              "source": "연합뉴스"
-            }
-          ],
-          "span": "12.18~12.19",
-          "days": 2,
-          "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
-          "articles": [
-            {
-              "title": "러시아 \"우크라, 크림대교 또 공격\"…성탄 휴전 앞두고 긴장",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE42RUZPY1lsTVJ2aUx3cWZIU1dfNXNObGtyRXo3QWhFenZfUmpQNFRtU0VRRmdsVlVzM3ljMXJ2WWVOX3hBOVVMZmw1enZyUGdyaC01UzNFVExWVi1sOHBKZ9IBeEFVX3lxTE5ZZ3hIYW9SOVZJN3k1WnJpSTMwN1FnVFI1NTl4cjc5TWt1RUpMeWl2eDhiVjJ0ekgtTFBjd2N1UHZQNF9URXAyVTRuS0I4ZlZHS1J1eTBCYjJTbjZiOG9rWTA3Ym9VVlUxSzVuYW5XS0J1ZHg5dXRqZA?oc=5",
-              "source": "뉴시스",
-              "publishedAt": "2026-12-18T15:34:54.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "우크라 '푸틴의 자존심' 크림대교 또 공격… 성탄 휴전 앞두고 긴장 고조",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9VTkw1dXJzUTlpOFNuWDI1ZWZqbkxnbHJnZkJFMkx0ZHJsdl85b0tnY3ZVZkhER3ExZDZlU1hGVWlRQWlsdEQ5bDVDczVjT1FyMDdSN2tqRjhBVll1dXVwMTVtYmRGcE10YlRxMV9B0gFzQVVfeXFMUFZzLUhIYVdJZlNnODN6bFRsX0dya09KT0REN3dhT0RURHR0a1VaUEtvU1R5anppaV9aMG9sb2lTV0xpcWxaa2phQXV1WlppTHlwMGNoMXlDeEppSGRsdmtkdWhFWVdxUTg2cGx3aXREQWNYYw?oc=5",
-              "source": "한국일보",
-              "publishedAt": "2026-12-18T12:03:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "크림대교 또 공격받아 통행 중단…성탄·새해 휴전 앞두고 긴장",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0tTDZwbkNwS3l0STgzNkVQaHkwamx3T1RDV1A1R2pUalBXMm43VmNjaEw3OGU0VzNPcWs5b05jTEloMUpjenpGVWNqN2xKZjBQT05Rbk0wUGp4cFHSAWBBVV95cUxNcmlhNnVqWnNHR09UUW4yRG1qQ05acTVvSW1pOVhYMWVNVURSTVU3MXRyZHN6OVFSQTNaTDM1RER4RG8wWk1ndEgyeWVUNEdBN3ZKOVpkcVpIRGZWMXZzeko?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-18T09:53:00.000Z",
               "kind": "news"
             }
           ]
@@ -467,38 +501,6 @@
           ]
         },
         {
-          "title": "트럼프, G20 폐막 연설서 '푸틴은 합의를 원하지만, 젤렌스키는 원하지 않아'",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "트럼프 \"젤렌스키, 종전 합의 원하지 않아…푸틴은 원해\"(종합)",
-              "source": "연합뉴스"
-            }
-          ],
-          "span": "12.16",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "트럼프, G20 폐막 연설서 '푸틴은 합의를 원하지만, 젤렌스키는 원하지 않아'",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBka211NEpoYXE4NW1DcDg1Q0ZiVnVkMmJ5MVE3dmllSUs4OWlNUGNwcTRuenU4eWNMZENwUUJCTnl3VWJleS05Z001VlgzLWtuWE4zcGdSMFA1TmFOR1HSAWNBVV95cUxNRVd1a2V0YU9YckFvYUxKMG4xWjNIZXFlOFhoa3BNek1qS21XQTZBbHpPeXRMeThKZFFSem9YamFtbFdjVGRMdVF4cUM5TVM1UHlxdFF3RXgxck0wblNrZUltUFU?oc=5",
-              "source": "BBC",
-              "publishedAt": "2026-12-16T09:03:29.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "트럼프 \"젤렌스키, 종전 합의 원하지 않아…푸틴은 원해\"(종합)",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ILWJ4NE8wVmJQSUh0eFFidkVOeUoyd25IWmZCTVoxbWszSDcyTW9qSUtaclhBdmV6NnpZV0ZGdUhoSXJmbGI5NVpMS00tVjRDX0NlV1dqTXJ3cDTSAWBBVV95cUxNUm1IcVplVmxjLTJXbF9hZThxYWt2a184TzhIWjNWZ1d1MmFIeHVEdnBhYjRaY1JWSFM2WHk2b0VTREsweWY3UG5tSGdfZFhGZGVaNWhuSXl1NUtIRFFTcjA?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-16T02:06:59.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
           "title": "젤렌스키, 러시아 전쟁 중단 시 대통령직 사임·대선 불출마 의사 밝혀",
           "summary": "",
           "whyItMatters": "",
@@ -529,6 +531,38 @@
               "kind": "news"
             }
           ]
+        },
+        {
+          "title": "벨라루스 대통령 \"북한 군사 경험 관심…기술 공유 희망\"",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "벨라루스 대통령 \"北 군사 경험 관심…방위기술 공유 희망\"",
+              "source": "연합뉴스"
+            }
+          ],
+          "span": "12.16",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "벨라루스 대통령 \"북한 군사 경험 관심…기술 공유 희망\"",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBXdnVwR2VFdDNicl9JUWh2ajhOMHRLSmEtQXQ4WFBQZWphSWUxU3hsVVdlWmtyYVBJaDFWN0VSRjhLSXp1T2dZcnpMWXFNdTRsOWxRVXQ1RnI4SkZDdWpOZ056cXNuTHc?oc=5",
+              "source": "연합뉴스TV",
+              "publishedAt": "2026-12-15T16:45:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "벨라루스 대통령 \"北 군사 경험 관심…방위기술 공유 희망\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QdnlXd29FZ2RJMjFQVUZpbWh0N0Y3bUQ5V2Q1eG5jWjRhUVR3clQ2UFFVWHE4eGFLYUR2NE1FZjUxVXJDWlloelJKNFpfNlNvY2Z2Umo4cGk3Wk3SAWBBVV95cUxOcUN2c0dYVlZjVy1lRXdRc0djQ0wtMUdVNGVOd3hqV21Ibnd2Qlo0Z0lVejYwbTRDN2ZkNlppUzkzOEU5bWlhTl9Cb0hCRFV3eXBWb09VVFpRLVYtUUg2Vks?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-15T16:15:03.000Z",
+              "kind": "news"
+            }
+          ]
         }
       ]
     },
@@ -538,35 +572,35 @@
       "keywords": [
         {
           "word": "젤렌스키",
-          "count": 40
-        },
-        {
-          "word": "트럼프",
           "count": 35
         },
         {
+          "word": "트럼프",
+          "count": 34
+        },
+        {
           "word": "푸틴",
-          "count": 31
+          "count": 33
         },
         {
           "word": "우크라",
-          "count": 19
-        },
-        {
-          "word": "종전",
-          "count": 18
+          "count": 17
         },
         {
           "word": "전쟁",
-          "count": 11
+          "count": 13
         },
         {
-          "word": "포로",
-          "count": 10
+          "word": "종전",
+          "count": 13
         },
         {
-          "word": "휴전",
-          "count": 9
+          "word": "유럽",
+          "count": 12
+        },
+        {
+          "word": "주장",
+          "count": 6
         }
       ],
       "items": [
@@ -582,17 +616,13 @@
             {
               "title": "트럼프 \"젤렌스키, 종전 합의 원하지 않는 듯‥푸틴은 원해\"",
               "source": "MBC 뉴스"
-            },
-            {
-              "title": "트럼프 \"젤렌스키, 종전 협상 원치 않는 듯…푸틴은 원해\"",
-              "source": "연합뉴스TV"
             }
           ],
           "span": "12.16",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 4,
-          "articleCount": 5,
+          "sourceCount": 3,
+          "articleCount": 4,
           "articles": [
             {
               "title": "트럼프, G20 폐막 연설서 '푸틴은 합의를 원하지만, 젤렌스키는 원하지 않아'",
@@ -616,71 +646,10 @@
               "kind": "news"
             },
             {
-              "title": "트럼프 \"젤렌스키, 종전 협상 원치 않는 듯…푸틴은 원해\"",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE83azAyUWJlbWoxZmR3cGRpYWFTTGNRbUQyTHZrZ3F5cmIzeEtXeFIwVmVRcUZ3bjdSYTdCdjhXdnpGb2xRR3RNMmlpcWJqTmNGNFFJYjBJeDNXVExsLVZ0RU14QlVrZFE?oc=5",
-              "source": "연합뉴스TV",
-              "publishedAt": "2026-12-16T00:28:00.000Z",
-              "kind": "news"
-            },
-            {
               "title": "트럼프 \"젤렌스키, 종전 합의 원하지 않아…푸틴은 원해\"",
               "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1JMWQ3SC02QU9Wc3R2ZWhYQmhvM2c3WVcwbkczUlNiY2xtd182THFnNzRJY2RvcU5jMkZkRzl2ZEN4elFndGRpVFRLdnVaZmt6eDNLNkZhZThNMmfSAWBBVV95cUxPSVp0VTA1TTBSd0lfQnJfWXJ3YW5UNE1wazNISDVvc2VBSlloSEhhX2xKRndUanNPN0ZmMVBDdHhVOHRjdnZwbXdSMDRaM09kMkczRm84TzBlbmh0dlpyd00?oc=5",
               "source": "연합뉴스",
               "publishedAt": "2026-12-16T00:00:55.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "젤렌스키 \"종전에 도움 된다면 대통령직 즉각 물러날 것\"",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "젤렌스키 \"종전에 도움된다면 즉각 퇴진...중립국서 푸틴 만날 용의\"",
-              "source": "YTN"
-            },
-            {
-              "title": "젤렌스키 \"러시아와 전쟁 종식에 도움된다면 즉각 물러날 것\"",
-              "source": "연합뉴스"
-            },
-            {
-              "title": "젤렌스키 \"종전 위해서라면 대통령직서 물러날 준비 돼 있어\"",
-              "source": "조세일보"
-            }
-          ],
-          "span": "12.16",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 4,
-          "articleCount": 4,
-          "articles": [
-            {
-              "title": "젤렌스키 \"종전에 도움된다면 즉각 퇴진...중립국서 푸틴 만날 용의\"",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9kTnF5ME9KTG03ZXZtQ3lEaGFaU0JyRThZNENYRWhPZEE1dk9GcjdrLVF1ZEFDblc5Y2ZxVkN4djFKZjlmY3J0S1BrdXplX21DSFRtZTdkdnB6S2wxaWc?oc=5",
-              "source": "YTN",
-              "publishedAt": "2026-12-16T00:52:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "젤렌스키 \"종전에 도움 된다면 대통령직 즉각 물러날 것\"",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE43bmRoaGI2VTFYbTVFTzJpYlBmRTlSdGRHQS1OcDIxRDlmbC1OV0VybE5wb1pqQ1h6ek1QWjRDU0czYjFsWEdBMEl1a3dweVo0MFZVV3VOOFVacW5qSER0WFZia3dVaEE?oc=5",
-              "source": "연합뉴스TV",
-              "publishedAt": "2026-12-16T00:36:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "젤렌스키 \"러시아와 전쟁 종식에 도움된다면 즉각 물러날 것\"",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9aS3NiNFFnUG5oWWNGUEhrWDg2bWxvWVNjeUZ3Nmhha2hVVHpHZHV2OC14QmFJdmcta3NiOGZmY1pweUlBMHJxbXFKajZTUURENW45VEl0VWdEV0tueVJQNNIBYEFVX3lxTE9aS3NiNFFnUG5oWWNGUEhrWDg2bWxvWVNjeUZ3Nmhha2hVVHpHZHV2OC14QmFJdmcta3NiOGZmY1pweUlBMHJxbXFKajZTUURENW45VEl0VWdEV0tueVJQNA?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-16T00:10:34.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "젤렌스키 \"종전 위해서라면 대통령직서 물러날 준비 돼 있어\"",
-              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE94TGFZMXN6M0pnLUZqc1hrYWN6cUdncExTR1dKUVZmaHlZelIyTl9YT0ZhRkpacUhyR3ROR0cwTERtMFp6aTBMVHZ4ZW1lVEsxeENvdjh6RjhUZDdQTmEwVU41Nk5JWHBlQ1ZUWXdFTQ?oc=5",
-              "source": "조세일보",
-              "publishedAt": "2026-12-16T00:03:58.000Z",
               "kind": "news"
             }
           ]
@@ -725,6 +694,45 @@
           ]
         },
         {
+          "title": "G20 정상회의에 화상으로 참석한 푸틴 러시아 대통령",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "트럼프 \"푸틴, 美 G20 정상회의에 화상으로 참석\"(종합)",
+              "source": "연합뉴스"
+            }
+          ],
+          "span": "12.13~12.16",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "화상으로 G20 참여한 푸틴 러시아 대통령",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBybDI5b2oxdjd1b2NDY092OGZvanRNaDVwVEYtSzRfRXJIUXZHSjI0T2c0ZEx5ZFg2X1Zybkw2VHRUS3FfSlJQTFgyaw?oc=5",
+              "source": "뉴스1",
+              "publishedAt": "2026-12-15T22:13:59.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프 \"푸틴, 美 G20 정상회의에 화상으로 참석\"(종합)",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBX1A5ZzZWdW9ad0tZU0xBb0JFemt0QnRFYm1aTTJOenNLVUp2YWo4VWRCS1lkUWNaTmx6dmtudVd4RmlieG5VVXVSZklvb1VaMTlPYkdpZHB1djTSAWBBVV95cUxOWHV5NDhjQ3c1VjVLNXV0SE93elRndVFjUnpyWVNXTkJ6b0RHaEJQU0VmWHVYNmVWQ1N4R0R1Tl9sRzYxdFIwTXNtTzlvRjhDZ0VUUDhpaEpBQnpyS2ZrSlQ?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-13T03:34:47.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "G20 정상회의에 화상으로 참석한 푸틴 러시아 대통령",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE85RXUtM2FkWjlGUG9fREtndnMtLTV0TUpfRVFUcXBGaE4tZndtb0JqTjExenpwanVob0lXV0ppeGRRY3lEd0VMaHpmRQ?oc=5",
+              "source": "뉴스1",
+              "publishedAt": "2026-12-15T22:10:59.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
           "title": "크렘린궁, 日 방위비 대폭 증액 경계…\"군사화 육안으로도 보여\"",
           "summary": "",
           "whyItMatters": "",
@@ -757,6 +765,38 @@
           ]
         },
         {
+          "title": "젤렌스키, 이스라엘 신임 총리와 첫 통화...“우크라이나 방문해달라” 초청",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "젤렌스키, 이스라엘 신임 총리와 첫 통화…\"안보 분야 협력해야\"",
+              "source": "뉴스핌"
+            }
+          ],
+          "span": "12.18",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "젤렌스키, 이스라엘 신임 총리와 첫 통화...“우크라이나 방문해달라” 초청",
+              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBhOXVKMlRXdE1BYmJvdXdCSHFFWXZLSVJxZHh0cXJrdlJicWtOcUR5WEZqSFlxQWRoemNPX3dzLVhHLVNvLUFtUjNFdzVXLXBp?oc=5",
+              "source": "문화일보",
+              "publishedAt": "2026-12-18T02:20:07.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "젤렌스키, 이스라엘 신임 총리와 첫 통화…\"안보 분야 협력해야\"",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBCeW5pNXhVWExrYUtobGJiR1I5VlhRZDNJUzZac3dNSXRaWVV6NmZZbnIzYnFxVXc0UUdLcjE1aG1scWlWZEhfMFpXNDhCUGVZcjJrd2VBeDM5WFE3?oc=5",
+              "source": "뉴스핌",
+              "publishedAt": "2026-12-18T00:55:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
           "title": "아이젠코트 이스라엘 신임 총리, 젤렌스키와 통화···“조만간 회동”",
           "summary": "",
           "whyItMatters": "",
@@ -784,38 +824,6 @@
               "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93TjY1YWdRQjVEaVdNb2pILWE5NG5HLXpRSDY4b2M3RXVsZFF2UFZwcEF2LXVVN1J0OFpManpld0U0M2pzWENBeWg3YWotY3BDSms0NjEyaGZKX2fSAWBBVV95cUxNaUtwbFNBNFJ0NGtTUDBzU2lVQ1dtN3I2RmRuSVo2ZFRudm5kMV9EMG04QlZvOXZOSHpzakNvUDVKajd1cnpZbkNhQ0d4c2VDMEhBMTlBcDhrSTNnSmRoYUE?oc=5",
               "source": "연합뉴스",
               "publishedAt": "2026-12-17T20:02:18.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "뉴스後｜마크롱, 트럼프에 직격탄…“평화 원하는 나라는 우크라이나”",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "마크롱 “평화 원하는 나라는 우크라이나”…트럼프 주장에 반박",
-              "source": "경향신문"
-            }
-          ],
-          "span": "12.16~12.17",
-          "days": 2,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "뉴스後｜마크롱, 트럼프에 직격탄…“평화 원하는 나라는 우크라이나”",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9FODY5Yy1XaWlmWVRCbU1Ld2NKb2lqWTRQWjdPTWswYmE5WHlJZ3hkaGJFR2Z0Y3VCeDgyY2MtbUliOGNyS2RGWUw1a3pBaFlUZ2hKSVFrc0Z3Qm43RkhUeExNRjVnSzdLU1E?oc=5",
-              "source": "OBC 뉴스",
-              "publishedAt": "2026-12-16T17:00:46.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "마크롱 “평화 원하는 나라는 우크라이나”…트럼프 주장에 반박",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Yd00zVHFJSU5VNmtjR2hGcldxLVA4OGRnSUpwY1hsaElfVzBuRHhBZ3NfTTBzdTJWQldjUDhDSzJQa2d1bmd0N3E1ZjFxMS1NZkQtdEZkaUZ1QdIBX0FVX3lxTE9WWGZ6VzJ6a1RWRlNPdTdmVWxQT1F2ZXA5alNnaW9iUThSM2tkcUhEaFk4ZHRucVdtbk1XcktUenBDX2llaDVDYld1Mm1YaUhZaHBSNUJyRl94NklGWDFv?oc=5",
-              "source": "경향신문",
-              "publishedAt": "2026-12-16T13:44:00.000Z",
               "kind": "news"
             }
           ]

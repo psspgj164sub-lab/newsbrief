@@ -11,7 +11,7 @@
     "monthsAvailable": 6,
     "monthsTotal": 6
   },
-  "updatedAt": "2026-12-18T20:58:23.487Z",
+  "updatedAt": "2026-12-19T20:54:22.118Z",
   "trends": {
     "months": [
       "2026-07",
@@ -31,7 +31,7 @@
           7.4,
           9.2,
           6,
-          3.1
+          3.5
         ]
       },
       {
@@ -42,7 +42,7 @@
           0,
           0,
           22.6,
-          4.2
+          4.9
         ]
       },
       {
@@ -53,7 +53,7 @@
           2.5,
           2.5,
           17.1,
-          4.5
+          4.9
         ]
       },
       {
@@ -90,6 +90,17 @@
         ]
       },
       {
+        "word": "청년",
+        "values": [
+          3.1,
+          3.2,
+          0,
+          0,
+          2.3,
+          7.7
+        ]
+      },
+      {
         "word": "준법투쟁",
         "values": [
           0,
@@ -98,17 +109,6 @@
           0,
           16.1,
           0
-        ]
-      },
-      {
-        "word": "청년",
-        "values": [
-          3.1,
-          3.2,
-          0,
-          0,
-          2.3,
-          7
         ]
       }
     ],
@@ -162,16 +162,20 @@
   },
   "ai": false,
   "headline": "최근 6개월 노동: 「2027년 최저임금 1만700원 확정」",
-  "overview": "2026.07부터 2026.12까지 6개월치 노동 기사 1,358건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「2027년 최저임금 1만700원 확정」(2개월), 「1년간 3명 이상 산재 사망 기업에 영업이익 5% 과징금」(2개월), 「김영훈 \"'노동자 끼임사망' HL만도 대표 중대재해법 입건\"」(2개월)입니다. 기간 후반으로 갈수록 철도노조, 총파업, 학교, 준법투쟁 언급은 늘고, 현대차, 포스코, 사망 언급은 줄었습니다.",
+  "overview": "2026.07부터 2026.12까지 6개월치 노동 기사 1,358건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「2027년 최저임금 1만700원 확정」(3개월), 「1년간 3명 이상 산재 사망 기업에 영업이익 5% 과징금」(2개월), 「김영훈 \"'노동자 끼임사망' HL만도 대표 중대재해법 입건\"」(2개월)입니다. 기간 후반으로 갈수록 철도노조, 총파업, 학교, 준법투쟁 언급은 늘고, 현대차, 포스코, 사망 언급은 줄었습니다.",
   "keyPoints": [],
   "issues": [
     {
       "title": "2027년 최저임금 1만700원 확정",
-      "span": "2026.07~2026.08",
-      "monthCount": 2,
-      "articleCount": 45,
+      "span": "2026.07~2026.12",
+      "monthCount": 3,
+      "articleCount": 50,
       "summary": "",
       "headlines": [
+        {
+          "title": "2027년 선원 최저임금 3.7% 인상…월 279만 4,250원",
+          "source": "2026.12"
+        },
         {
           "title": "2027년 최저임금 1만700원 확정",
           "source": "2026.08"
@@ -183,13 +187,16 @@
         {
           "title": "내년 최저임금 1만700원 결정…노사 모두 반발",
           "source": "2026.07"
-        },
-        {
-          "title": "2027년 적용 최저임금 1만700원 의결",
-          "source": "2026.07"
         }
       ],
       "articles": [
+        {
+          "title": "2027년 선원 최저임금 3.7% 인상…월 279만 4,250원",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYeGV4UVJSeHlxT0RuNnlFVktNc3ZjNTdmWGRFTGxpUFIwNU1rYWU3eVV6VndBOVhLMnRzc0drY2pJdXZCVzdpOG5aZlh2M2JMa1gxd1ZCQjZXU2pNZ3BKa2tCYW1vbngyQVJN?oc=5",
+          "source": "물류신문",
+          "publishedAt": "2026-12-16T02:06:20.000Z",
+          "kind": "news"
+        },
         {
           "title": "내년도 최저임금 '1만 700원'…올해보다 3.7%↑",
           "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9pVnRKcXQybjVYRlBZQzEzMWZOSzhWQjNZSGVQVWtfaFVaUXp4WjJfVDMwT1N2ZU1mWk1hYmZnb05iWUxSQVFSTS01SW1YdGR4cFFOdzM4Ujh6NEplUFZhR281Y2lSNkp2Vmc?oc=5",
@@ -372,7 +379,7 @@
       "title": "‘지방 이전 반대’ 한은 노조 “파업 찬반 총투표 추진”",
       "span": "2026.12",
       "monthCount": 1,
-      "articleCount": 15,
+      "articleCount": 19,
       "summary": "",
       "headlines": [
         {
@@ -381,6 +388,10 @@
         },
         {
           "title": "한은 노조 “한은 지방 이전은 졸속 불법 행정”",
+          "source": "2026.12"
+        },
+        {
+          "title": "한은 노조, 정부·여당에 \"지방 이전 공개 토론 촉구\"",
           "source": "2026.12"
         }
       ],
@@ -397,6 +408,13 @@
           "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnVDRnVHV4SnNXclpCYTZFTEVyMFdUeHBvZE01aHl6R2lQSnRFWUFVYWlDX0p6NkRLMWgyclUtUVJrel9zR3JCMmphdEZabkFkcy1kWG5XX0RmV2c?oc=5",
           "source": "KBS 뉴스",
           "publishedAt": "2026-12-16T05:51:00.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "한은 노조, 지방 이전 반대 집회…정부·여당에 ‘공개 토론’ 제안",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBDV0dsMC1uaDF1dDhqSlNkNkVXLVN5OEI1cjc2VjU1a2xicEQtSW9MRUVhTEdKd2Y0OXNxekUtNzI5cTBVM0JFSE1WTU50blV0Nkc4c2EwVTJ4UzVsQkI3Yjl2ZnRqZ2MtVHpoVTBjQm9Edw?oc=5",
+          "source": "한겨레",
+          "publishedAt": "2026-12-19T08:26:00.000Z",
           "kind": "news"
         }
       ],

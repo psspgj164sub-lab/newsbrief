@@ -2,14 +2,14 @@
   "region": "middleEast",
   "label": "중동",
   "range": {
-    "from": "2026-12-13",
-    "to": "2026-12-19"
+    "from": "2026-12-14",
+    "to": "2026-12-20"
   },
-  "updatedAt": "2026-12-18T20:58:26.371Z",
+  "updatedAt": "2026-12-19T20:54:24.745Z",
   "ai": false,
-  "overview": "최근 1주 중동 관련 국내 언론 기사 268건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 정치 분야의 「아이젠코트 이스라엘 총리, 22일 트럼프와 첫 회동…이란·가자 논의」(기사 8건)입니다.",
+  "overview": "최근 1주 중동 관련 국내 언론 기사 278건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 정치 분야의 「아이젠코트 이스라엘 총리, 22일 트럼프와 첫 회동…이란·가자 논의」(기사 9건)입니다.",
   "stats": {
-    "articles": 268
+    "articles": 278
   },
   "themes": {
     "economy": {
@@ -18,35 +18,35 @@
       "keywords": [
         {
           "word": "전쟁",
-          "count": 11
+          "count": 15
         },
         {
           "word": "트럼프",
-          "count": 11
+          "count": 10
         },
         {
           "word": "급등",
-          "count": 7
-        },
-        {
-          "word": "미국",
-          "count": 6
-        },
-        {
-          "word": "해상",
-          "count": 5
+          "count": 8
         },
         {
           "word": "봉쇄",
-          "count": 5
+          "count": 8
         },
         {
-          "word": "압박",
-          "count": 5
+          "word": "미국",
+          "count": 8
+        },
+        {
+          "word": "협력",
+          "count": 6
         },
         {
           "word": "유조선",
-          "count": 5
+          "count": 6
+        },
+        {
+          "word": "피격",
+          "count": 6
         }
       ],
       "items": [
@@ -56,6 +56,10 @@
           "whyItMatters": "",
           "headlines": [
             {
+              "title": "중동 유조선 피격 확산…국제유가 한 주간 5%대 상승",
+              "source": "스페셜경제"
+            },
+            {
               "title": "미중 무역휴전 연장 기대…중동 유조선 피격에 국제유가 4% 급등 [오늘 아침 글로벌시장 핫이슈]",
               "source": "시티타임스 CityTimes"
             },
@@ -64,12 +68,19 @@
               "source": "헤럴드경제"
             }
           ],
-          "span": "12.17~12.18",
-          "days": 2,
+          "span": "12.17~12.19",
+          "days": 3,
           "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
+          "sourceCount": 4,
+          "articleCount": 4,
           "articles": [
+            {
+              "title": "중동 유조선 피격 확산…국제유가 한 주간 5%대 상승",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vcjhGS3NIS184b18teVh5UmNSSmdYTHM1SEdUU2VNQmtoOHVwQVI3Z3BNcUtRUnQtN2JjTjFQUzVubHZtc3ZTcTYyVWFUYXp2WkwzbFhPaFJaMGhLZjJIaVBhdnAwVUFlTjVOdA?oc=5",
+              "source": "스페셜경제",
+              "publishedAt": "2026-12-19T05:21:08.000Z",
+              "kind": "news"
+            },
             {
               "title": "중동 유조선 피격에…국제유가 4% 넘게 급등",
               "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kMEtyY3V1UlRKMG1UeWNFUUpGdFRGMlhKei1mTk84bGhrdElWa2ctMi1tM3Mxd2RKTVl5UlVuaHEyVlQxeENtd1F2Y20xSVFkN1hkd1JpNjItdw?oc=5",
@@ -89,6 +100,49 @@
               "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAwcWFoTkJFMXBVaEp3aXBnMjBvZkowNmlpa3E2MlhEZW1QXzh3amJsRDk2VkMxUms4M2hUOWUtdjhsVWFwV2xaekZrSVQ3NzZLYlFiV3FXaw?oc=5",
               "source": "헤럴드경제",
               "publishedAt": "2026-12-16T21:18:17.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "G20 주재한 트럼프 보란듯…이란 “해상 봉쇄 뚫겠다”",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "트럼프, G20서 종전 의지 밝혔지만…이란 \"해상 봉쇄 뚫겠다\" 호르무즈 긴장 고조",
+              "source": "JTBC"
+            },
+            {
+              "title": "트럼프는 종전 원한다는데…이란, 보란듯 “해상 봉쇄 뚫겠다”",
+              "source": "헤럴드경제"
+            }
+          ],
+          "span": "12.15",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "트럼프, G20서 종전 의지 밝혔지만…이란 \"해상 봉쇄 뚫겠다\" 호르무즈 긴장 고조",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1VMUVRVGJUTzFZZm8yRFlNQmJxV3VzQXAyZWQ3VnZNZHdDNHlPWEIyUTFrLTZXRWZSSTlBQXNHLVk0Yk9qSW5BM21WblE3VjcyOTRVVA?oc=5",
+              "source": "JTBC",
+              "publishedAt": "2026-12-15T08:08:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "G20 주재한 트럼프 보란듯…이란 “해상 봉쇄 뚫겠다”",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90YUNBMDN0QjVieU90OXNnSGZVSVJjLUxXRW1BRnhPN1VkT0J4R3VzblRfb3JoNklWMDh2aGJtT1pEWEZxNVVmRVlfNDc0dmluMG53ODZHaXVpMUk?oc=5",
+              "source": "KBS 뉴스",
+              "publishedAt": "2026-12-15T03:41:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프는 종전 원한다는데…이란, 보란듯 “해상 봉쇄 뚫겠다”",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9aazFQVENGTXZZcjBBX1FHUEM0bF94LVBrMTJwV25GZnpyc3VUdHZINjZOSUxtaXpkSHZsaU1UcmN5UlpJR1pydmZaMkd3SXRtM1pUME9B?oc=5",
+              "source": "헤럴드경제",
+              "publishedAt": "2026-12-15T02:50:40.000Z",
               "kind": "news"
             }
           ]
@@ -126,81 +180,80 @@
           ]
         },
         {
-          "title": "이스라엘은 핵 시설, 이란은 병원 ‘보복 공습’ 7일째...유럽은 \"또 난민\" 우려",
+          "title": "이란·우크라전, 무역 전쟁 다 끝내고 싶은 트럼프 [뉴스UP]",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "트럼프 “이란·우크라 전쟁 끝내고 싶다…중국과 원유 정제 합의 희망”",
+              "source": "KBS 뉴스"
+            }
+          ],
+          "span": "12.15",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "이란·우크라전, 무역 전쟁 다 끝내고 싶은 트럼프 [뉴스UP]",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE44UG94QUFsUkRnVDJPeDB0clBkSDhDVkJQMWR1cFhaencwRjk0bDJUQl9pcXQ4dDd6aWJMQ3AwUlVpWWZ4QWJLci10Ym9iYms3M0xoLWxPZWRBZFJlMWc?oc=5",
+              "source": "YTN",
+              "publishedAt": "2026-12-14T23:39:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프 “이란·우크라 전쟁 끝내고 싶다…중국과 원유 정제 합의 희망”",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16WFcxUzdOeDIwQlB3eWF3T20tTHNjSVBqdldFVE1ES05wbTVJc3ZMR1h2RGpRTnRpQUthLW8yS0lGQ2psRl9IX09DRlN5WDE4NHdrbFZYUXZjYTQ?oc=5",
+              "source": "KBS 뉴스",
+              "publishedAt": "2026-12-14T18:58:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "베트남과 이스라엘 간 전략 기술 개발 협력 증진.",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
-          "span": "12.19",
+          "span": "12.18~12.19",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "베트남과 이스라엘 간 전략 기술 개발 협력 증진.",
+              "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUW1hYXh0cXN3c1JoQ2lyVDNQdVM2T1BfTWt1ZGJfcVBsMXVON1dVZG5OUE9ybHI5YllLTDFVQnFlam54SnFyMk8wZ29jazJOSlQtbEFLdkg2aWk4a1JNdHFIbllzZlhmaG5NVG9ka3hHQmZqaWFSLUJRTUo4S1EydFhiR0hSWmdYdFRWWTJzSHFnN1VTRjRjVmhFR0Q?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-18T16:01:49.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "베트남과 이스라엘은 전략 기술 연구 개발 분야에서 협력을 증진하고 있다.",
+              "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeUFUZXBhamhtdVFjSWJKNkIyYlhmUHh5MHdxVUI4dnY0Ti1JaGItYXJ0YzdqUVMxRFNNUFM3UDR0VHlZU1B2RkdrSG9rM3pYaS1EdEZFQmUxczNXSE1idks3MlNuc1JwZm9MbW9RcS05YlJJYTNwUFhscXRsbm1tRVU3UG52TTdqVWFfZHVrRmQ5cnJvUXppS05lUmYzclE0S0JZ?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-18T04:55:02.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "\"이란 인구는 알아?\" 인터뷰 중 폭발…미 보수도 ‘내분’ [소셜픽]",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "12.20",
           "days": 1,
           "hasPress": false,
           "sourceCount": 1,
           "articleCount": 1,
           "articles": [
             {
-              "title": "이스라엘은 핵 시설, 이란은 병원 ‘보복 공습’ 7일째...유럽은 \"또 난민\" 우려",
-              "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBpSHQtcEprTWZPclNtMUJlSjAyMkowdkxRdXhKRW1pTXV0Si12R2lhSW1HX1FOVkQyZFFRVEpwcDVOdHVUVV9OQVpvaEhQdUlNQkl6aUdtZnpmQllMVUtfc3NTM2djckwtWGc2S3Q4NDIyM0V6WFlHaEZnNA?oc=5",
+              "title": "\"이란 인구는 알아?\" 인터뷰 중 폭발…미 보수도 ‘내분’ [소셜픽]",
+              "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9mdVY4TU1ueUFGSVFqazZOTEtMZHg2MW9ha1JUVE9PdDcycTM1UGZ4WF9ndGtUTlRBMEpnWlB5US11emNRVGp5VHRFcnNEV2N5VTl4bkJEQ2Fic3RCRGJDU3ZZRUUyRDRBcHdHMTZrbkFZZjN2TlkwUWdkcw?oc=5",
               "source": "JTBC",
-              "publishedAt": "2026-12-18T18:38:52.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "이란 GDP, 상반기 10.8% 역성장…재택근무·비대면 수업 늘어",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "12.18",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 1,
-          "articles": [
-            {
-              "title": "이란 GDP, 상반기 10.8% 역성장…재택근무·비대면 수업 늘어",
-              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUkhJYXpZSm9UVDN0cEdFZ0tLbTBsaW5NUG42ZlZJX2tsaHhWRFlDbl9qb2FKUzFraHIwVkxjaXByUmZqY3NraE91VzdHMnhJMnl0elhnY2J1TWUwVWZSX2VQaVVzLWNVOTBrY2lNWlFBUk1hcDZFVmZoNkp6eGNaeDBR?oc=5",
-              "source": "아시아경제",
-              "publishedAt": "2026-12-18T12:16:00.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "전쟁이 이란 GDP 10.8% 갉아먹었다…에너지 대란 직격탄에 경제 ‘휘청’",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "12.18",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 1,
-          "articles": [
-            {
-              "title": "전쟁이 이란 GDP 10.8% 갉아먹었다…에너지 대란 직격탄에 경제 ‘휘청’",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zNmY1MmlPeFJ3UTFzYVdtdGQxb1otTWs5VDRGcEUxVUZDUjhnUTNob0kySXYySzNkM1FIeUZTM1B5VVg4SG1CUC1FOTJvcnR5U1E2RGhfbWxod9IBX0FVX3lxTE9HempPeVNoT21YRDFzQ0I0WjAwaTZWbEpUNWFEOEpKd19TZDhFZnFsVnNmNmk3c2RRM2Fndnhod1F2d0lGUktYdkVWUDUteHJjeTIyN2JZVDRsbjYxeUw0?oc=5",
-              "source": "경향신문",
-              "publishedAt": "2026-12-18T11:30:00.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "전쟁 후폭풍 이란 경제 10.8% 급락…가스난에 정전까지",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "12.18",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 1,
-          "articles": [
-            {
-              "title": "전쟁 후폭풍 이란 경제 10.8% 급락…가스난에 정전까지",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9nb2ZYV1hnS003WDQxaWVjYjVUVldnTFp3LXgwZGk5ZXZJSHIxcEFfT2JRZnBRMjE4cWNKVXZBNlFielVxVWl0ejA1Yw?oc=5",
-              "source": "재경일보",
-              "publishedAt": "2026-12-18T11:10:42.000Z",
+              "publishedAt": "2026-12-19T17:50:09.000Z",
               "kind": "news"
             }
           ]
@@ -213,99 +266,38 @@
       "keywords": [
         {
           "word": "트럼프",
-          "count": 20
+          "count": 16
         },
         {
           "word": "아이젠코트",
-          "count": 12
+          "count": 11
         },
         {
           "word": "중동전쟁",
-          "count": 8
+          "count": 9
         },
         {
-          "word": "사망",
-          "count": 7
+          "word": "네타냐후",
+          "count": 6
         },
         {
-          "word": "어린",
+          "word": "공격",
+          "count": 6
+        },
+        {
+          "word": "장기화",
           "count": 5
         },
         {
-          "word": "이란전쟁",
+          "word": "경제",
           "count": 5
         },
         {
-          "word": "끝내고",
-          "count": 5
-        },
-        {
-          "word": "싶다",
+          "word": "논의",
           "count": 5
         }
       ],
       "items": [
-        {
-          "title": "트럼프 “이란·우크라 전쟁 끝내고 싶다…중국과 원유 정제 합의 희망”",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "트럼프 “이란·우크라이나 전쟁 끝내고 싶다”",
-              "source": "문화일보"
-            },
-            {
-              "title": "트럼프 “이란·우크라 전쟁 끝내고 싶다”···중국엔 석유 정제 협력 제안",
-              "source": "경향신문"
-            },
-            {
-              "title": "트럼프 \"이란·우크라 전쟁 끝내고 싶다\"…미중 석유 정제 협력도 제안",
-              "source": "머니투데이"
-            }
-          ],
-          "span": "12.15~12.16",
-          "days": 2,
-          "hasPress": false,
-          "sourceCount": 5,
-          "articleCount": 5,
-          "articles": [
-            {
-              "title": "트럼프 “이란·우크라이나 전쟁 끝내고 싶다”",
-              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1LMTJkY0sxaF8tMDlKLXJCNl9fM215MmdjNzhGakNDRkRvMmlkdno3SWxTcll2VzUzMWdBSzZKRVdCaEJ5Q2luNFgtcGJUQmNJ?oc=5",
-              "source": "문화일보",
-              "publishedAt": "2026-12-16T00:01:50.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "트럼프 “이란·우크라 전쟁 끝내고 싶다”···중국엔 석유 정제 협력 제안",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wLUVsaml4SzBhem1yLWRCbGFaa0E1WGdGZHF3akFZQUpQc2R2cHJsZFd1amRkVnRVUEFnVElQUmFGSGpRM0dvZGRfU2xDSXo0aFNJWFFfRG53UdIBX0FVX3lxTE1qVXJDczZzWks1UE01WTgta3VyNkxkNUluN2RtTEN5aHZTbll1TTFzUktGYkEtS255YWxUWGNqX0kwel9rZ3piUEdNWUZGNGlneUk2aEd1R29lRjJiSzFN?oc=5",
-              "source": "경향신문",
-              "publishedAt": "2026-12-14T22:52:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "트럼프 “이란·우크라 전쟁 끝내고 싶다…중국과 원유 정제 합의 희망”",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16WFcxUzdOeDIwQlB3eWF3T20tTHNjSVBqdldFVE1ES05wbTVJc3ZMR1h2RGpRTnRpQUthLW8yS0lGQ2psRl9IX09DRlN5WDE4NHdrbFZYUXZjYTQ?oc=5",
-              "source": "KBS 뉴스",
-              "publishedAt": "2026-12-14T18:58:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "트럼프 \"이란·우크라 전쟁 끝내고 싶다\"…미중 석유 정제 협력도 제안",
-              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jUzdKc0thRGRsRzUtRG8teWhGS093aTgtcmdHUWhlVm5vaEgwVk01dTVuNnpTUGRGRGY0RVlvVVVDOERybDlyUFJ6SElIaEdhTmIyWmRxMC15UXQtTlpqMlpfRGk3cTNM0gFuQVVfeXFMTmhCVDdnMjAwZnJCTko5alZUU29XeDdmazlxT1hWbnpRcEpRVmJ5VVQzX04wSXpxbm5rd1FsbHlXMHkybXE0TWlaSmFKMk1yYWktLVlwQl8zaUFDRFlQM3MzMjZsRWk4NVNhVjZzTEE?oc=5",
-              "source": "머니투데이",
-              "publishedAt": "2026-12-14T18:54:51.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "트럼프 \"이란·우크라戰 끝내고 싶다…中과 원유정제 합의 희망\"(종합)",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yOWQ4dTNSTmdtTmhoOUlCRVRuM3lmS0JOVlllU1pYdWRsSG1FUm5iQ2o4MHdQZWlrQzUwdGFuTDBmaHNWSFN4c3FyNGRqaWo0TGxEVExfa3pieW_SAWBBVV95cUxOMUsyNW1ITHFZa1ZBYnMyTmF2cEhSOUVjVUtzanhfRi1ESE9jdmRYTEZCQ3ltZEtGTzZWQmx0cVlENnB2ZmtqckVsY1pqNFI5UVNHcDlSZHhrdWhFRmVDcU0?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-14T18:30:58.000Z",
-              "kind": "news"
-            }
-          ]
-        },
         {
           "title": "트럼프·아이젠코트, 22일 마러라고서 첫 회동…이란 전쟁 분수령",
           "summary": "",
@@ -320,11 +312,11 @@
               "source": "연합뉴스"
             }
           ],
-          "span": "12.14~12.17",
-          "days": 2,
+          "span": "12.17",
+          "days": 1,
           "hasPress": false,
           "sourceCount": 3,
-          "articleCount": 4,
+          "articleCount": 3,
           "articles": [
             {
               "title": "트럼프, 22일 마러라고서 아이젠코트 이스라엘 총리와 첫 회담…이란 공습 재개 여부 가늠자",
@@ -345,13 +337,6 @@
               "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GZEhQR1RRbUxzX0oyWm9XaUkyOWJrTndZWnhUZGY3cWlfdks1bm41bm1naDd5eUZpNmE1bnUwbTd5RWpwb2w1d1BSS2ZqUmFwRld0MzlIUm5vRElHMzNXRtIBYEFVX3lxTE5GZEhQR1RRbUxzX0oyWm9XaUkyOWJrTndZWnhUZGY3cWlfdks1bm41bm1naDd5eUZpNmE1bnUwbTd5RWpwb2w1d1BSS2ZqUmFwRld0MzlIUm5vRElHMzNXRg?oc=5",
               "source": "연합뉴스",
               "publishedAt": "2026-12-17T11:12:54.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "트럼프, 아이젠코트 이스라엘 총리와 첫 회동…이란戰 분수령(종합)",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90SXA4SS1wNVFsWEJ5WEJSaGxHVFRBZUJyaUJ0Y2tuZDRPOVRjWWIybmhlb0V3akw0cmV3RE51UVo3Mk40Zl8zUlEwUjNfbUdNaWdRLTJxb3hSbkXSAWBBVV95cUxPZGh5LWRybDEtS3lUWlhTU1J0UEtDUmZLaURnWWpITnpHNHR3a1dQV0xYTVZ4S2NUZzVTYU9nWGZSYXhJc0tSOEV0MmtjaEtBdHZ2U3RISmZiTmtDOTRUbUs?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-14T08:36:00.000Z",
               "kind": "news"
             }
           ]
@@ -400,130 +385,140 @@
           ]
         },
         {
-          "title": "트럼프 \"대이란 군사작전 제한하는 국방수권법엔 거부권\"",
+          "title": "트럼프 “이란·우크라 전쟁 끝내고 싶다”···중국엔 석유 정제 협력 제안",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "트럼프 “대이란 군사 제한 법안, 거부권 행사할 것”",
-              "source": "KBS 뉴스"
+              "title": "트럼프 \"이란·우크라 전쟁 끝내고 싶다\"…미중 석유 정제 협력도 제안",
+              "source": "머니투데이"
             },
             {
-              "title": "트럼프 \"이란 군사작전 제한하는 국방수권법엔 거부권 행사\"",
-              "source": "MBC 뉴스"
-            }
-          ],
-          "span": "12.14",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
-          "articles": [
-            {
-              "title": "트럼프 \"대이란 군사작전 제한하는 국방수권법엔 거부권\"",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JRFl0MEVqZHZDa2o4YnlOSU5BT2xQbGt0Yk9BamxZb2xsNG5jUVRicVNFMmJqWVlTeGVad1RiTmpRamFGU1liemJqQ1gyaU0tcmZmaHJwS2hnLVpSMS03dW5RRzZJS2s?oc=5",
-              "source": "연합뉴스TV",
-              "publishedAt": "2026-12-14T06:26:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "트럼프 “대이란 군사 제한 법안, 거부권 행사할 것”",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVU1ZGNnZuU3RtNjN3N09JbEtrX2J4bEFlUjR2SzB4UXpJbGFUSTdFYU9RZlBZQ1h5RkQwd2RVMk1HXzJhNW95Qi1hNm0yQXByeXZINXpHc25YcTA?oc=5",
-              "source": "KBS 뉴스",
-              "publishedAt": "2026-12-14T06:15:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "트럼프 \"이란 군사작전 제한하는 국방수권법엔 거부권 행사\"",
-              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBidjdlNzBLX0ZUbzVwYmpqWC1CemZ5RFJ5RGlWQ2pRTWpVU0c0RVhBYjM1Yy1FVzFJX2hPVUpCRkF0UW9YbDg0dWp4RXV1XzNwMGw1UEFjeTF2T1BBR3QzN0had1dvWDJfNURDZDladmFSei1xd2fSAXZBVV95cUxNQTNMYnNmX243dUo3eVh0WDVtRzVzbFBDRjB0WmZmckRvU1lwZGxOMDlGaF9Zb3gwNzNmemFYSFRPRjEwY0N3XzVLbWpJUUY5UDdOVGFwbXVCdmFpQzBTN0VYb1AwS0NLV0tEZE9DQ01BcHZSVm9n?oc=5",
-              "source": "MBC 뉴스",
-              "publishedAt": "2026-12-14T06:09:38.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "후티 \"사우디 공습에 어린이 6명 등 최소 9명 사망\"",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "후티 \"사우디 공습으로 최소 9명 사망\"",
-              "source": "연합뉴스TV"
-            },
-            {
-              "title": "예멘 후티 \"사우디 공습에 어린이 등 최소 9명 사망\"",
-              "source": "파이낸셜뉴스"
-            }
-          ],
-          "span": "12.14",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
-          "articles": [
-            {
-              "title": "후티 \"사우디 공습으로 최소 9명 사망\"",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Bd0ZuRHpfbnQ2Zk9YZzFPQzVJNVh5c19Xd2hKU1kzWDI0YzlQd1RPQnRMd0h1ZDNsUUo2elFDTVBTV196UnZlcjBDenlVWGdOVVZZR19zZ0RaS3FWY0ItSEdYVnRmbUk?oc=5",
-              "source": "연합뉴스TV",
-              "publishedAt": "2026-12-14T02:12:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "후티 \"사우디 공습에 어린이 6명 등 최소 9명 사망\"",
-              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91TGQtX2p5eWRvY2JyUU9aVEc1Wkhod3Y0Y1JoczhhaHZkTUpMSTdNT3R2M05MOXBhZ19mXzRhWFREcDBJRXB1bElqc0lpZVlEQVBGaXN2a2tWZ0F3OUJSXzZsOW92QnBYWDg1Zm1STlFZdzZuRnfSAXZBVV95cUxObVJxamFBYmJwYmJfdGdVZFhxUFNFQzJGYWEtUWRqaFlzUHBsNFplbHlSazJmaHVBazRiM2JBeUJLNE5xZUozbGRXVW1DZ1ZqbXVhYVNBQUllZlcyMVVsem9aUkVsVVo0QThUTHlMdFM3dGFGWF9B?oc=5",
-              "source": "MBC 뉴스",
-              "publishedAt": "2026-12-14T00:25:26.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "예멘 후티 \"사우디 공습에 어린이 등 최소 9명 사망\"",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BcGJvZ05xVm5rX3dkUUtNTVQ2UDFnUUl1WlptQjZPNFc2anB5TC1MN3JCR0JBb2czS1lxTVBFYUpFcGFaN0JjajdmXzlxY21CSVhFNEVwcnNkQQ?oc=5",
-              "source": "파이낸셜뉴스",
-              "publishedAt": "2026-12-13T21:42:17.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "이스라엘 새 정부도 가자 공습 지속…어린이 등 희생 속출",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "이스라엘 정권 바뀌었지만 가자 공습 계속…어린이 등 민간인 희생 속출",
-              "source": "KBC광주방송"
-            },
-            {
-              "title": "이스라엘 새 정부도 연일 가자 공습…천막촌 어린이 참변 속출",
+              "title": "트럼프 \"이란·우크라戰 끝내고 싶다…中과 원유정제 합의 희망\"(종합)",
               "source": "연합뉴스"
             }
           ],
-          "span": "12.14",
+          "span": "12.15",
           "days": 1,
           "hasPress": false,
           "sourceCount": 3,
           "articleCount": 3,
           "articles": [
             {
-              "title": "이스라엘 정권 바뀌었지만 가자 공습 계속…어린이 등 민간인 희생 속출",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBQQXEtUVlad1dNbWRHS2xDVXlmaEtTQnJtSHhxWkFlSUMxVmVBcjJuLW00RElndWlFMHY3T09Gd00xVmNNZDMxajV5X2ljbFZDdDhLbzUxMkVPeDVDT3JXOQ?oc=5",
-              "source": "KBC광주방송",
-              "publishedAt": "2026-12-14T00:55:03.000Z",
+              "title": "트럼프 “이란·우크라 전쟁 끝내고 싶다”···중국엔 석유 정제 협력 제안",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wLUVsaml4SzBhem1yLWRCbGFaa0E1WGdGZHF3akFZQUpQc2R2cHJsZFd1amRkVnRVUEFnVElQUmFGSGpRM0dvZGRfU2xDSXo0aFNJWFFfRG53UdIBX0FVX3lxTE1qVXJDczZzWks1UE01WTgta3VyNkxkNUluN2RtTEN5aHZTbll1TTFzUktGYkEtS255YWxUWGNqX0kwel9rZ3piUEdNWUZGNGlneUk2aEd1R29lRjJiSzFN?oc=5",
+              "source": "경향신문",
+              "publishedAt": "2026-12-14T22:52:00.000Z",
               "kind": "news"
             },
             {
-              "title": "이스라엘 새 정부도 가자 공습 지속…어린이 등 희생 속출",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9JaW1EZnV6TVB5b0FaWVhvcVdHeng2eHFGd3RtRjNxMzF4QURIb3VuTE40eVlhQUk2Q0puNEh2a2JBVnpVc1JCWTF3OUtLRkxGNDFJd1NoTDV6Zjg?oc=5",
-              "source": "KBS 뉴스",
-              "publishedAt": "2026-12-14T00:27:00.000Z",
+              "title": "트럼프 \"이란·우크라 전쟁 끝내고 싶다\"…미중 석유 정제 협력도 제안",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jUzdKc0thRGRsRzUtRG8teWhGS093aTgtcmdHUWhlVm5vaEgwVk01dTVuNnpTUGRGRGY0RVlvVVVDOERybDlyUFJ6SElIaEdhTmIyWmRxMC15UXQtTlpqMlpfRGk3cTNM0gFuQVVfeXFMTmhCVDdnMjAwZnJCTko5alZUU29XeDdmazlxT1hWbnpRcEpRVmJ5VVQzX04wSXpxbm5rd1FsbHlXMHkybXE0TWlaSmFKMk1yYWktLVlwQl8zaUFDRFlQM3MzMjZsRWk4NVNhVjZzTEE?oc=5",
+              "source": "머니투데이",
+              "publishedAt": "2026-12-14T18:54:51.000Z",
               "kind": "news"
             },
             {
-              "title": "이스라엘 새 정부도 연일 가자 공습…천막촌 어린이 참변 속출",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uTHozV3l6OV9zdzQyaDY0QUxTVUx2ZlpvY2FpaExmbEdXODJXTnZ6TEVPZ3ZCN1Rmel93QXZCdm9qY0d1eV9MZkZOdFBabTYzYmlXS3RKVFpPZXfSAWBBVV95cUxQWnFsQ0JHX0JOamEybjJvaGhKVXc2QXJyQzJFT0JKU2xYcmRjTEVmYzBmNkx5eXB1TXFHMENrdjNsMHZjSGdWaE5fcTd4TXZfQUtLSldYR1p5UHN4WDQwcjU?oc=5",
+              "title": "트럼프 \"이란·우크라戰 끝내고 싶다…中과 원유정제 합의 희망\"(종합)",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yOWQ4dTNSTmdtTmhoOUlCRVRuM3lmS0JOVlllU1pYdWRsSG1FUm5iQ2o4MHdQZWlrQzUwdGFuTDBmaHNWSFN4c3FyNGRqaWo0TGxEVExfa3pieW_SAWBBVV95cUxOMUsyNW1ITHFZa1ZBYnMyTmF2cEhSOUVjVUtzanhfRi1ESE9jdmRYTEZCQ3ltZEtGTzZWQmx0cVlENnB2ZmtqckVsY1pqNFI5UVNHcDlSZHhrdWhFRmVDcU0?oc=5",
               "source": "연합뉴스",
-              "publishedAt": "2026-12-14T00:18:05.000Z",
+              "publishedAt": "2026-12-14T18:30:58.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "이란, 미사일 공격 범위 넓혀…호르무즈 원유 물동량 증가세 주춤",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "이란, 미사일 공격범위 확대…호르무즈 통과 물동량 증가세 주춤",
+              "source": "머니투데이"
+            }
+          ],
+          "span": "12.19",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "이란, 미사일 공격 범위 넓혀…호르무즈 원유 물동량 증가세 주춤",
+              "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA3MTI5RHkwYk5nS1B6RVZkZHlUTzBqeUItWmE2dmp1WHhGdnN0OTR4dDFwMHhTczdqZ2EyWlZuamxyRXJlYmNxT1d2SEMtMDN0cXRWZjVicGlzVGxmZVNkRjFlYw?oc=5",
+              "source": "쿠키뉴스",
+              "publishedAt": "2026-12-19T13:14:48.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "이란, 미사일 공격범위 확대…호르무즈 통과 물동량 증가세 주춤",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvMWVNNkYtcmd2QUxiZlJwNGtaSk1QREhwRlN5Rm5sbWRDWVVZTEdlMGs2LVJULS1PX25CbDk1MnhQSnBsaThITFpBNTFKTDdmVElIdy1vZ2VfMWFSTC1TY0x1bVNKZ3p60gFuQVVfeXFMTVV4a3dVdnZaWk9KUFp5bGVrVkcyWWRTWU5xb2VzZ3RkN3R4ZDN5N0JSdWdfS0l1Q3VjNkxYWVJJR2JfOWM5X0JjdVYyRkNrVGllektybWVQbTdncWJPYlk1MVg3ZXpjVnRDR3NPYVE?oc=5",
+              "source": "머니투데이",
+              "publishedAt": "2026-12-19T10:53:25.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "전쟁 장기화 이란 경제 10.8% 역성장…에너지난도 심화",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "전쟁 장기화에 이란 경제 10.8% 역성장…한파 속 에너지난 심화",
+              "source": "연합뉴스"
+            }
+          ],
+          "span": "12.18",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "전쟁 장기화 이란 경제 10.8% 역성장…에너지난도 심화",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8yMXQ2TEVYVy1NazBaVUtSMFpqMmFpeU5Bbl9pX2RoZUM2MlRoaUNPZnRYNW02UjVoWGRfbjRDc2hiQlkwcUpLeWxXREZ0NDFGRVdkMFFjS0NyNms?oc=5",
+              "source": "KBS 뉴스",
+              "publishedAt": "2026-12-18T11:02:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "전쟁 장기화에 이란 경제 10.8% 역성장…한파 속 에너지난 심화",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GMXZscC1QMFJrZ1U0MmVOVTFlZXowWEVickx3WTlmRFN6dnAzUi1vajNmVFlQTGNLQzI1Q2Jab2hhWDA4QVR0cGpOV3N4MGxnWTlxVUNCMVg2RzjSAWBBVV95cUxOYWNsM0FoaUcwY1B2clFBYl96MnJWT1UtNHhqNzZOTllULWdVaDd2SHMyQ0RjbEhCUFRLd1d6ajdZSm5ueW1hcjZHdl9rR0tZanE5eFBGbXZqNS1Lb1V6S1A?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-18T10:51:39.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "유럽·중동 등 8개국 외교장관 베를린 회동…이란 전쟁 종식·호르무즈 해협 정상화 논의",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "유럽·중동 8개국 외무장관, 독일서 이란전쟁 종식 논의",
+              "source": "뉴스1"
+            }
+          ],
+          "span": "12.18",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "유럽·중동 등 8개국 외교장관 베를린 회동…이란 전쟁 종식·호르무즈 해협 정상화 논의",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5sV1Y5Skl0YldkNTg5bUxfclFJalhfWTRTVUJXcVRwb1VZX3dKWldWZk9tdzVfbDRSUFZOcjU1cUhWX2J1UUd5ZEFDbDhVODVKeGltcy1VNTE3a1g2a3VEbmhpUmU2a05IeElzTy13d1_SAXRBVV95cUxPakxxdW9xU1pLRlVrX1BzRnh2TklIUUczNWd0MEZIYnY4N0V1UnZFN3hleTFNQkZZSXROVml1TDhJMV9hUkg2QnJSTUZQWjdiSEp0MWZrMXcwUTFMcVRhcm1CQjJLaDZJSzRGQW1acUxQdllsVA?oc=5",
+              "source": "뉴스워커",
+              "publishedAt": "2026-12-18T04:58:46.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "유럽·중동 8개국 외무장관, 독일서 이란전쟁 종식 논의",
+              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFByWWNqSnhweGYtV21samZLd0wzMnNGQXJfX0tlRGR1SHVVdTRnSG1Zb1M4NERhQmpkSzJaN001bWlzN3ZmNG1pLTRueVZJOFB5aW9V?oc=5",
+              "source": "뉴스1",
+              "publishedAt": "2026-12-18T02:02:26.000Z",
               "kind": "news"
             }
           ]
@@ -535,35 +530,35 @@
       "summary": "",
       "keywords": [
         {
-          "word": "트럼프",
+          "word": "아이젠코트",
           "count": 27
         },
         {
-          "word": "아이젠코트",
-          "count": 23
-        },
-        {
-          "word": "회동",
-          "count": 16
+          "word": "트럼프",
+          "count": 26
         },
         {
           "word": "네타냐후",
           "count": 16
         },
         {
+          "word": "회동",
+          "count": 13
+        },
+        {
           "word": "신임",
           "count": 11
         },
         {
-          "word": "이란전",
-          "count": 8
+          "word": "사망",
+          "count": 11
         },
         {
-          "word": "공습",
-          "count": 8
+          "word": "통화",
+          "count": 10
         },
         {
-          "word": "하마스",
+          "word": "젤렌스키",
           "count": 8
         }
       ],
@@ -589,8 +584,8 @@
           "span": "12.14~12.17",
           "days": 2,
           "hasPress": false,
-          "sourceCount": 7,
-          "articleCount": 8,
+          "sourceCount": 8,
+          "articleCount": 9,
           "articles": [
             {
               "title": "트럼프, 22일 마러라고서 아이젠코트 이스라엘 총리와 첫 회담…이란 공습 재개 여부 가늠자",
@@ -621,85 +616,85 @@
               "kind": "news"
             },
             {
+              "title": "트럼프, 22일 이스라엘 새 총리와 첫 회담…이란戰 향방 주목",
+              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9kSHRqa1pKZ1ZuTVNBS01RM1U3R24tRFA5aExZSjdKSHhRcUF5ZHdIaktYSVBZZHNJZUZ5LXdVdVVGcjcyWVhuXzVsQS1UZGMybkVXVmdabFM?oc=5",
+              "source": "뉴스1",
+              "publishedAt": "2026-12-17T11:21:20.000Z",
+              "kind": "news"
+            },
+            {
               "title": "아이젠코트·트럼프 22일 첫 회동…이란전 새 국면 맞나",
               "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1mMjdNMU9adk1BakdYUVZTVjY1Y1hZcE96Y0hfYWhqSGNpOGtaWVM0Zk9TMWU0NTVoR2ZQcnhiRGFLbUZtbEF2ZUlFSVg1ekVBMWx4VXAySUxpbnpRTmo3WUFhNWt0YzQ?oc=5",
               "source": "연합뉴스TV",
               "publishedAt": "2026-12-17T11:21:00.000Z",
               "kind": "news"
-            },
-            {
-              "title": "아이젠코트·트럼프, 22일 마러라고 첫 회동…이란전 새 국면 맞나",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GZEhQR1RRbUxzX0oyWm9XaUkyOWJrTndZWnhUZGY3cWlfdks1bm41bm1naDd5eUZpNmE1bnUwbTd5RWpwb2w1d1BSS2ZqUmFwRld0MzlIUm5vRElHMzNXRtIBYEFVX3lxTE5GZEhQR1RRbUxzX0oyWm9XaUkyOWJrTndZWnhUZGY3cWlfdks1bm41bm1naDd5eUZpNmE1bnUwbTd5RWpwb2w1d1BSS2ZqUmFwRld0MzlIUm5vRElHMzNXRg?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-17T11:12:54.000Z",
-              "kind": "news"
             }
           ]
         },
         {
-          "title": "트럼프, 다음주 신임 이스라엘 총리와 첫 회동…이란전 분수령",
+          "title": "젤렌스키, 아이젠코트 이스라엘 신임 총리와 첫 통화…우크라 방문 초청",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "트럼프, 신임 이스라엘 총리와 22일 플로리다서 첫 회동…이란戰 분수령될까",
-              "source": "중앙일보"
+              "title": "젤렌스키, 이스라엘 신임 총리와 첫 통화...“우크라이나 방문해달라” 초청",
+              "source": "문화일보"
             },
             {
-              "title": "트럼프, 이스라엘 신임 총리와 22일 첫 회동···이란전·가자지구 현안 조율",
+              "title": "아이젠코트 이스라엘 신임 총리, 젤렌스키와 통화···“조만간 회동”",
               "source": "경향신문"
             },
             {
-              "title": "트럼프, 이스라엘 총리와 다음 주 회동...이란 전쟁 분수령",
-              "source": "YTN"
+              "title": "젤렌스키, 이스라엘 신임 총리와 첫 통화…\"안보 분야 협력해야\"",
+              "source": "뉴스핌"
             }
           ],
-          "span": "12.14~12.17",
-          "days": 2,
+          "span": "12.18",
+          "days": 1,
           "hasPress": false,
-          "sourceCount": 6,
-          "articleCount": 6,
+          "sourceCount": 8,
+          "articleCount": 8,
           "articles": [
             {
-              "title": "트럼프, 신임 이스라엘 총리와 22일 플로리다서 첫 회동…이란戰 분수령될까",
-              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1TaDFSSUV4TnF0OFptYW1NeVZxVzFwQjdfdndOMWttRi00ZHZyOHNYcl9hbUZ0R3lOQTRJbTRMV3pIajdjemhVQWJVX0hkQU9fUHVRRWFn?oc=5",
-              "source": "중앙일보",
-              "publishedAt": "2026-12-17T13:49:54.000Z",
+              "title": "젤렌스키, 이스라엘 신임 총리와 첫 통화...“우크라이나 방문해달라” 초청",
+              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBhOXVKMlRXdE1BYmJvdXdCSHFFWXZLSVJxZHh0cXJrdlJicWtOcUR5WEZqSFlxQWRoemNPX3dzLVhHLVNvLUFtUjNFdzVXLXBp?oc=5",
+              "source": "문화일보",
+              "publishedAt": "2026-12-18T02:20:07.000Z",
               "kind": "news"
             },
             {
-              "title": "트럼프, 이스라엘 신임 총리와 22일 첫 회동···이란전·가자지구 현안 조율",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LXzlDNV8tUVBSazFXRTdOWVl0czJ6bVppRkJLdTlsM0NBaFNLWDM2aXR6RW9mQUdQWW9nVmJQUGJUaExySzBmenRYaENrM1ZLQjNodm10c3BYd9IBX0FVX3lxTE1vOVFnaWt0TllmM0hibWk5X2FGOG43SFROMEctTDg1MUdCNHR1bDREMXY0RlNQNjVFcWk5a1FrM2RlMFM3TDQ0ZWItZ0xyWFZCTkNRekV6OGwyQW82b3NR?oc=5",
+              "title": "젤렌스키, 아이젠코트 이스라엘 신임 총리와 첫 통화…우크라 방문 초청",
+              "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8wS3MxZ2ZxOWM1TEk3V1B0TmZFVHEyWUI0TVRhYUFPUlV4MDFMc2YycmlLWENUVTBsRjZpRklxVjdDb0IzNUZNT3I2akJxWVJNMUpDWXJZY9IBUkFVX3lxTE5pa2lvZDBnZ1A0WGhhcGhjVFJuQTVPZ0RwTDBTdnFPeEktRzZNdE50VXJEcXNsY1d5djBqX2Nxd0NBc3dmaDI0MHdUSmJGUFZzQ0E?oc=5",
+              "source": "더팩트",
+              "publishedAt": "2026-12-18T02:07:31.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "아이젠코트 이스라엘 신임 총리, 젤렌스키와 통화···“조만간 회동”",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LOElzcTBIR2dPRmNBZWtxemdkckw5VlZZSjdXNjNxWlE1UnBZOFZHbVQwZzRmVkVQRG9pbU95c0FMTkRudjVNYjU5eXU2cWpadV9DM1haZ2xPUdIBX0FVX3lxTE9FamxsbVZEdFVPNl9wVTFzclo0RkNCdUp1ZjRGdGhZMERER1FSeC00OE9GODRqdGxzU1ZIMFlVRmxNSXZxS2ZvT0JSei1nVnNBOU1SM0FidGo2bHB2bnJr?oc=5",
               "source": "경향신문",
-              "publishedAt": "2026-12-17T12:56:00.000Z",
+              "publishedAt": "2026-12-18T01:01:00.000Z",
               "kind": "news"
             },
             {
-              "title": "트럼프, 이스라엘 총리와 다음 주 회동...이란 전쟁 분수령",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBjY2lfSENkQTRCWGhjSzVNd3pfOE5WcnpFaTduRGxMbFBiM2NveWRxV3pLWm9xMy1rRndJZmlnVFgzMTdtT2RVa3hZZmtDdk1rdndxbUVRSXNwcEJ2aWc?oc=5",
-              "source": "YTN",
-              "publishedAt": "2026-12-13T21:35:00.000Z",
+              "title": "젤렌스키, 이스라엘 신임 총리와 첫 통화…\"안보 분야 협력해야\"",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBCeW5pNXhVWExrYUtobGJiR1I5VlhRZDNJUzZac3dNSXRaWVV6NmZZbnIzYnFxVXc0UUdLcjE1aG1scWlWZEhfMFpXNDhCUGVZcjJrd2VBeDM5WFE3?oc=5",
+              "source": "뉴스핌",
+              "publishedAt": "2026-12-18T00:55:00.000Z",
               "kind": "news"
             },
             {
-              "title": "트럼프, 다음 주 신임 이스라엘 총리와 첫 회동‥이란전 분수령",
-              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0M2h6VnI5eXE5SUpUaXJXNE54dXJaNHZBZk1uTVpSQ2tQMkRnUHRRc1BqeXFPX0xqZ1pFXzFGbjV4OFBlNVpVajZfQVVheHdBQV80aEg4Wmlrb29oblNBZmRPWVp1Nk8zT1ZCNXFiQk9XTTgxMkHSAXZBVV95cUxPSVllWnFaSDcxT1BCOVM4MjhlVU00RExFUF9LNHJGaS1TN2hiaTVJVXZQTzVqc0pLcjZDOHp2QjhFVUIyVWpTU05lM0xYQ081TFlNaENDS210bE9BcnVWQXdRTnpPLTNfSHlaY1RiQnVKcUdoSUVB?oc=5",
-              "source": "MBC 뉴스",
-              "publishedAt": "2026-12-13T21:32:52.000Z",
+              "title": "젤렌스키, 이스라엘 신임 총리 우크라 초청…네타냐후와 달라질까",
+              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPS3ZBMV9LejNEUExWSlZhWklhMTA1blBTc3NTbVlPSy1yX211MmhDalJyZHdmbG51czhzSWxaOGxIQzZZVFpOV2FwQ1BtNTRvdFFNNTZRVjBuZDdSZXphX1ZyT2FPUkdRZURZcHpXSXFLd1NOTTBBZFVGcHBqU0tSZQ?oc=5",
+              "source": "이데일리",
+              "publishedAt": "2026-12-17T22:06:20.000Z",
               "kind": "news"
             },
             {
-              "title": "트럼프, 다음주 신임 이스라엘 총리와 첫 회동…이란전 분수령",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoOWpSaHlxLWR1NVRCd2JRMnM0Q2FfcVFaVWF5SGtXSjZaU0t3QlFLZGZuTmdLb3hOWVdqb1JWdzEwY2dOcGpjelotV3VZWUdILVdTQVNtc1ZKd2c?oc=5",
-              "source": "KBS 뉴스",
-              "publishedAt": "2026-12-13T19:42:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "트럼프, 내주 신임 이스라엘 총리와 첫 회동…이란戰 분수령",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jLURobG5iMG11U2MzcVVWNHlGWUJtRDJwSmlSVlhZZmxHY0lZcWtaT09YcXNlZlhBVUpfRDBmTEFYQzBGOFF2X2w3VzU2M2FkdFlnSE0wZFgwX1nSAWBBVV95cUxNUXFzOGxXcjduSDZvOW5EdUp0a2FoVVotYUpyQzRfQjB4Y0NuQlowdjU4LVJIamtib1VHRHo5R3hDMnNfbnh0SURIV1l3VzdtRm1rZkFZTjVTNWlPNlZ2b0c?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-13T19:35:41.000Z",
+              "title": "아이젠코트 이스라엘 총리, 젤렌스키와 첫 통화…\"조만간 회동\"",
+              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA4dHl4RE5xLWxfd2t5UEFTbHN4RmlSbDlOdjJMZW5wUXU2Vl9WcHpPM25LZjZVT3NxQ2txQnFpMHNSVWFicTZQdzFXaG03MXBpTEltWVdMeU5UQTdBcFoteGFB?oc=5",
+              "source": "뉴스1",
+              "publishedAt": "2026-12-17T22:01:18.000Z",
               "kind": "news"
             }
           ]
@@ -718,15 +713,15 @@
               "source": "BBC"
             },
             {
-              "title": "이스라엘군 오발로 시리아 유엔시설 피격‥네팔 대원 2명 사망",
-              "source": "MBC 뉴스"
+              "title": "이스라엘군 시리아 유엔시설 피격…네팔 평화유지군 2명 사망",
+              "source": "경향신문"
             }
           ],
           "span": "12.17",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 5,
-          "articleCount": 6,
+          "sourceCount": 6,
+          "articleCount": 7,
           "articles": [
             {
               "title": "아이젠코트 이스라엘군, 유엔 평화유지군 포격…네팔군 4명 사망",
@@ -750,6 +745,13 @@
               "kind": "news"
             },
             {
+              "title": "이스라엘군 시리아 유엔시설 피격…네팔 평화유지군 2명 사망",
+              "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hd1NhT3RhQ1Z2LXdGdHEycXhydXQ0RkZ0bEtvZ2oxS2ItZURweWY3TmxPOG1kS2dZc2NvOGplWDJvVHhjbTdmOGROZkpmQjhDSWREYTFFQ1FQSWhVaEZr0gFfQVVfeXFMTmF3U2FPdGFDVnYtd0Z0cTJxeHJ1dDRGRnRsS29najFLYi1lRHB5ZjdObE84bWRLZ1lzY284amVYMm9UeGNtN2Y4ZE5mSmZCOENJZERhMUVDUVBJaFVoRms?oc=5",
+              "source": "경향신문",
+              "publishedAt": "2026-12-16T22:27:00.000Z",
+              "kind": "news"
+            },
+            {
               "title": "이스라엘군 오발로 시리아 유엔시설 피격‥네팔 대원 2명 사망",
               "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE41UGdoYS0zd2pRYjFxdnUyOHdLNUQ5Z0RySEZPaGJQSmo4VkdTVEVsc253akhTa3RYbDlUWUQwNGhuTGtjejBHWkgzRHd2bkJOY1U4Zm1qUHM5VUxpNzU5ZDhaX3d1aDNzTS00R2IwV1JoMFJTWkHSAXZBVV95cUxQc0taSFZyQXNmc2FLSGtOZFdwXzRqdENhOXZxVGtmZkdOdnRZblhCSjFEZmh2dUJSNWI4T0NVNVF4WmpzV25JMGYyLXdjUktTRXpFQmJTU0NxS1ZuVnlnX1E1UHJyVXJ2alRqYlY4U1lJelZzRlVR?oc=5",
               "source": "MBC 뉴스",
@@ -762,75 +764,18 @@
               "source": "KBS 뉴스",
               "publishedAt": "2026-12-16T15:24:00.000Z",
               "kind": "news"
-            },
-            {
-              "title": "이스라엘군 오발로 시리아 유엔시설 피격…네팔 대원 2명 사망(종합)",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nbjhLVlZicDk3eWVsT3VGWS15ZmV2dUZZc09XZHNDZmd3YzN5ZE0wVmdkdFF1UElQc0otdUFjNE1xWTd0WHdiUHIteDBneS1ndEpsRzgwT1NFMDjSAWBBVV95cUxNWmhmWGp2VmJZVlJKZV9QZ01tclY5MFAxdlIwZmF6YVI5YUVrMllyUTNCbDN6bGJySFZ0N2VuTWg3RndTWGhJX1FvazFoeXFPSG9Wa095My1WOVVFMjdGQUM?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-16T16:08:45.000Z",
-              "kind": "news"
             }
           ]
         },
         {
-          "title": "이스라엘 새 정부, '하마스 기습' 국가조사위 설치...네타냐후 책임 규명 박차",
+          "title": "아이젠코트 “가자 옐로라인서 軍철수 안해”…트럼프 구상과 엇박자",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "이스라엘 새 정부, '하마스 기습' 조사위 승인... 네타냐후 정조준",
-              "source": "OhmyNews"
+              "title": "아이젠코트 \"가자 옐로라인 군 철수 안 해\"...22일 트럼프와 회담",
+              "source": "YTN"
             },
-            {
-              "title": "이스라엘 새 정부, ‘10·7 하마스 기습’ 국조위 설치…네타냐후 책임 정조준",
-              "source": "한겨레"
-            },
-            {
-              "title": "이스라엘 새 정부, ‘하마스 기습’ 국가조사위 만장일치 승인",
-              "source": "KBS 뉴스"
-            }
-          ],
-          "span": "12.14~12.15",
-          "days": 2,
-          "hasPress": false,
-          "sourceCount": 4,
-          "articleCount": 4,
-          "articles": [
-            {
-              "title": "이스라엘 새 정부, '하마스 기습' 조사위 승인... 네타냐후 정조준",
-              "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1wME45ZHFOazRfQ19pY19fSlo1VDdEbzExUzg1dFNZS19sTkU1aERWNmpfYzlhUEthMFFDV2tvMGxndS1XaTNHdkllNGh0N1pGRXoyazFOcEppdE9oYi16Zl9jMk9SSTBwaURJUUUta1JIS2RicXJr0gF0QVVfeXFMUFBJWV80REoyLVdfQWxaclNQU01fc0NYYjc2cFQyUlJVR2pGTlRHNmRiTWxNVnpxb0liTllsM1JLV21OdE5GdjVtWnRiSGd6bGZyVnlWVmpjX0IzRHpKcEtGR2RpWl81MzFKR1BWaWlKNEw4VmM?oc=5",
-              "source": "OhmyNews",
-              "publishedAt": "2026-12-15T00:15:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "이스라엘 새 정부, ‘10·7 하마스 기습’ 국조위 설치…네타냐후 책임 정조준",
-              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZHliUm9fRE1rTWppWEEyOHZnMmo5RW5IUlhxRXZmc19GdG8zTUtNMFpqUlhBSDNUeEVvQWRPWjBMRXVhSlNQa2k0RGF1cTE2anJPM3dBeXBMQnUyUEVITkNwaW9RNEh4YUpGS2pNTEVUQWV4ZzVlNTd3TUhZQnN5eDB3?oc=5",
-              "source": "한겨레",
-              "publishedAt": "2026-12-14T23:13:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "이스라엘 새 정부, '하마스 기습' 국가조사위 설치...네타냐후 책임 규명 박차",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE15bGUtZ3lvZkM4R3N0NEc2QWc4NjJ3TjJ4WnRaX3JzZk9TdGU4bUp6MXNRVGEwNnl3bXJQNlhwY25sZHdkNXgzNl9yR3lqS2dUSDhVemRKRWdENDlhcmc?oc=5",
-              "source": "YTN",
-              "publishedAt": "2026-12-14T19:17:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "이스라엘 새 정부, ‘하마스 기습’ 국가조사위 만장일치 승인",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwX2tITjhocVNfZm5tU1Q5Zk82dzlXaE9FdWlGSE1QbGI1RF8zNDVOR1ZObjZNRlZXVHpTdzFjVUFnNlN3dHl2cnpPcnY1UXVhQU9HWVlpY3RLMm8?oc=5",
-              "source": "KBS 뉴스",
-              "publishedAt": "2026-12-14T11:24:00.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "아이젠코트 \"가자 옐로라인서 軍철수 안해\"…트럼프 구상과 엇박자",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
             {
               "title": "이스라엘 “가자 옐로라인서 군 철수 안해”…트럼프 구상과 엇박자",
               "source": "KBS 뉴스"
@@ -840,12 +785,26 @@
               "source": "MBC 뉴스"
             }
           ],
-          "span": "12.18",
-          "days": 1,
+          "span": "12.18~12.19",
+          "days": 2,
           "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
+          "sourceCount": 5,
+          "articleCount": 5,
           "articles": [
+            {
+              "title": "아이젠코트 \"가자 옐로라인 군 철수 안 해\"...22일 트럼프와 회담",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBUVGZva0lYcGt5ZWFPVUFTVk4xTmRHaTd4U3I2SnAwSGFOc0gyUWEtSGVRUzVXSUx1OWFIOV9ENjY1WUZydDBBd0Jua1VDclAtV0JiT0xRS3BnaFNTVkE?oc=5",
+              "source": "YTN",
+              "publishedAt": "2026-12-18T19:49:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "아이젠코트 “가자 옐로라인서 軍철수 안해”…트럼프 구상과 엇박자",
+              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE41dWoxUUhuWl9IMmRiQmcxNFpqWjNlaE9LbzhRcEhXYUtCZDVZZ0tfLTBNbThuQlY3VTBiUE02X3p3LTB2N1FNRWROU0Rxc2tOSldR0gFTQVVfeXFMTjV1ajFRSG5aX0gyZGJCZzE0WmpaM2VoT0tvOFFwSFdhS0JkNVlnS18tME1tOG5CVjdVMGJQTTZfenctMHY3UU1FZE5TRHFza05KV1E?oc=5",
+              "source": "서울경제",
+              "publishedAt": "2026-12-18T14:16:29.000Z",
+              "kind": "news"
+            },
             {
               "title": "이스라엘 “가자 옐로라인서 군 철수 안해”…트럼프 구상과 엇박자",
               "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vamE4SHlPVElDM1FEVGxNbm5rUUtSR2ZqdWNUMVVDNEZEUnNxOXU1Wlg1YWoydUFTTkhpTHdpa0RKR1NJQl9oMGxiR1BLTVlTR1BIRTE1eW5RMWs?oc=5",
@@ -897,6 +856,38 @@
               "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBlQV8yUzMxTERGblkxemxrbzl1V1NobTJGSy1lZFhXb3BwU0FlNTdFTHVxOGdqNUpuZ19URm01QUpQWHpUTFBUUi1TcjRzX2xYVzhGb1NRY3ZHTHY1dkJZbF9OejhmZTVSbmc?oc=5",
               "source": "www.sisaworld.kr",
               "publishedAt": "2026-12-18T13:42:30.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "트럼프, 신임 이스라엘 총리와 22일 플로리다서 첫 회동…이란戰 분수령될까",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "트럼프, 이스라엘 신임 총리와 22일 첫 회동···이란전·가자지구 현안 조율",
+              "source": "경향신문"
+            }
+          ],
+          "span": "12.17",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "트럼프, 신임 이스라엘 총리와 22일 플로리다서 첫 회동…이란戰 분수령될까",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1TaDFSSUV4TnF0OFptYW1NeVZxVzFwQjdfdndOMWttRi00ZHZyOHNYcl9hbUZ0R3lOQTRJbTRMV3pIajdjemhVQWJVX0hkQU9fUHVRRWFn?oc=5",
+              "source": "중앙일보",
+              "publishedAt": "2026-12-17T13:49:54.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프, 이스라엘 신임 총리와 22일 첫 회동···이란전·가자지구 현안 조율",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LXzlDNV8tUVBSazFXRTdOWVl0czJ6bVppRkJLdTlsM0NBaFNLWDM2aXR6RW9mQUdQWW9nVmJQUGJUaExySzBmenRYaENrM1ZLQjNodm10c3BYd9IBX0FVX3lxTE1vOVFnaWt0TllmM0hibWk5X2FGOG43SFROMEctTDg1MUdCNHR1bDREMXY0RlNQNjVFcWk5a1FrM2RlMFM3TDQ0ZWItZ0xyWFZCTkNRekV6OGwyQW82b3NR?oc=5",
+              "source": "경향신문",
+              "publishedAt": "2026-12-17T12:56:00.000Z",
               "kind": "news"
             }
           ]
