@@ -11,7 +11,7 @@
     "monthsAvailable": 6,
     "monthsTotal": 6
   },
-  "updatedAt": "2026-12-19T20:54:22.125Z",
+  "updatedAt": "2026-12-20T21:15:54.886Z",
   "trends": {
     "months": [
       "2026-07",
@@ -42,7 +42,7 @@
           0,
           4.2,
           1.8,
-          2.4
+          2.7
         ]
       },
       {
@@ -53,7 +53,7 @@
           10.6,
           0,
           0,
-          0
+          2
         ]
       },
       {
@@ -64,7 +64,18 @@
           0,
           3,
           3,
-          1.7
+          2
+        ]
+      },
+      {
+        "word": "지원",
+        "values": [
+          0,
+          2.7,
+          2.9,
+          0,
+          1.8,
+          2.7
         ]
       },
       {
@@ -79,14 +90,14 @@
         ]
       },
       {
-        "word": "지원",
+        "word": "인정",
         "values": [
-          0,
           2.7,
-          2.9,
           0,
-          1.8,
-          2.4
+          5.3,
+          0,
+          0,
+          1.7
         ]
       },
       {
@@ -99,30 +110,11 @@
           3,
           0
         ]
-      },
-      {
-        "word": "최태원",
-        "values": [
-          8.2,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
       }
     ],
     "rising": [
       {
         "word": "겨울철",
-        "change": null
-      },
-      {
-        "word": "심정지",
-        "change": null
-      },
-      {
-        "word": "개최",
         "change": null
       },
       {
@@ -134,8 +126,16 @@
         "change": null
       },
       {
+        "word": "심정지",
+        "change": null
+      },
+      {
+        "word": "개최",
+        "change": null
+      },
+      {
         "word": "사망",
-        "change": 74
+        "change": 73
       }
     ],
     "falling": [
@@ -158,47 +158,13 @@
     ]
   },
   "stats": {
-    "articles": 1134
+    "articles": 1135
   },
   "ai": false,
-  "headline": "최근 6개월 사회: 「서울 서대문구 '담뱃불 화재' 심정지 20대 여성 숨져」",
-  "overview": "2026.07부터 2026.12까지 6개월치 사회 기사 1,134건을 월별로 묶어 이었습니다. 기간 후반으로 갈수록 겨울철, 심정지, 개최, 리트 언급은 늘고, 최태원, 노소영, 필수의료 언급은 줄었습니다.",
+  "headline": "최근 6개월 사회: 「법원 \"최태원, 노소영에 재산 분할 9440억 원 지급\"」",
+  "overview": "2026.07부터 2026.12까지 6개월치 사회 기사 1,135건을 월별로 묶어 이었습니다. 기간 후반으로 갈수록 겨울철, 리트, 만점자, 심정지 언급은 늘고, 최태원, 노소영, 필수의료 언급은 줄었습니다.",
   "keyPoints": [],
   "issues": [
-    {
-      "title": "서울 서대문구 '담뱃불 화재' 심정지 20대 여성 숨져",
-      "span": "2026.12",
-      "monthCount": 1,
-      "articleCount": 11,
-      "summary": "",
-      "headlines": [
-        {
-          "title": "서울 서대문구 '담뱃불 화재' 심정지 20대 여성 숨져",
-          "source": "2026.12"
-        },
-        {
-          "title": "경찰, 서대문구 빌라 화재 낸 '담뱃불' 20대 구속영장 신청(종합)",
-          "source": "2026.12"
-        }
-      ],
-      "articles": [
-        {
-          "title": "서대문 대학가 빌라 ‘담뱃불 화재’… 심정지 20대 여성 끝내 숨져",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNd1pRcXJkVGNfeFgxd1FaTGphNU9ZRzAyYXBzSzdqLXBFaTRhUTBua1FhalZXTXZTU01OV3RnZzZrdnZOamFlZmdJeFFGZlpjcnpvSG1EeDFVc1ZnU0hDMEpRQW4zLWs2VkpZc18tQTlSSHE3WVBTSGFYUUJBTDdPbDViWkxHVmNDMTJNWHN2THI?oc=5",
-          "source": "조선일보",
-          "publishedAt": "2026-12-19T02:08:51.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "'담뱃불' 서대문구 빌라 화재 20대 구속‥\"도망 염려\"",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBuRWlESUNUblBlWERRSklOVzZaMW9WR0JIajZpdXh0VDJ4SWtGcTFVWWwxb0dqSUNBLXllSmN0amJnYzRCUUZteEVfRFhVWlpHalFlR2hmX2FMOHBtb2RfUUEtLUJETlhZNjBacnUzRWg3Q1Z4VlNIOdIBeEFVX3lxTE14TFBZazE1R1V1MjE5N2ZlckNOYWF2LXQyWk93Wjk3MGFuVTN6V1BmaUEtZjZfbExKOE9WUldraFRZN2F0VmFqbFVsekZ2b1NQZGdBUW5GMVdYc29VV0tuM0ZPUVNkTThlemdjVkd0REhpZWstb1dYNA?oc=5",
-          "source": "MBC 뉴스",
-          "publishedAt": "2026-12-18T06:32:24.000Z",
-          "kind": "news"
-        }
-      ],
-      "whyItMatters": ""
-    },
     {
       "title": "법원 \"최태원, 노소영에 재산 분할 9440억 원 지급\"",
       "span": "2026.07",
@@ -234,6 +200,40 @@
       "whyItMatters": ""
     },
     {
+      "title": "서대문구 '담뱃불 화재' 심정지 20대 여성 끝내 사망",
+      "span": "2026.12",
+      "monthCount": 1,
+      "articleCount": 7,
+      "summary": "",
+      "headlines": [
+        {
+          "title": "서대문구 '담뱃불 화재' 심정지 20대 여성 끝내 사망",
+          "source": "2026.12"
+        },
+        {
+          "title": "경찰, 서대문구 빌라 화재 낸 '담뱃불' 20대 구속영장 신청(종합)",
+          "source": "2026.12"
+        }
+      ],
+      "articles": [
+        {
+          "title": "서울 서대문구 '담뱃불 화재' 심정지 20대 끝내 숨져",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4zcjdEMzh4cnJmZUtmenp0bk9RcTdRSGRienZfajZuWEJfZUthWlExdVhqVVBGNWZ4aG1wOVoyY1JzNW5jZ3JlYU91NXAwY1cyRS1oTlZ1NnNsNVBhRjFFTdIBYEFVX3lxTE4zcjdEMzh4cnJmZUtmenp0bk9RcTdRSGRienZfajZuWEJfZUthWlExdVhqVVBGNWZ4aG1wOVoyY1JzNW5jZ3JlYU91NXAwY1cyRS1oTlZ1NnNsNVBhRjFFTQ?oc=5",
+          "source": "연합뉴스",
+          "publishedAt": "2026-12-19T04:22:50.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "'빌라 화재' 20대 여성 구속영장...\"담뱃불 실수\"",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DYlRxeUplWEVyVTBPOFFlZ3dJOEVFc2dscnlVZnNBVUNhdGhuMk04V242NmlnRTFhSk91UnFHRjVXSkFRXzlkcFk0Y2tFQWVLbUZTejZEd0tvSU9sa0xnaVBFWVloVWw2WTlZTTBfX1V4SmJ5bnc?oc=5",
+          "source": "YTN",
+          "publishedAt": "2026-12-17T10:04:00.000Z",
+          "kind": "news"
+        }
+      ],
+      "whyItMatters": ""
+    },
+    {
       "title": "법원 “연락사무소 폭파한 북한, 한국에 446억 배상하라”",
       "span": "2026.09",
       "monthCount": 1,
@@ -257,29 +257,6 @@
       "whyItMatters": ""
     },
     {
-      "title": "과천소방서, 과천펜타원 대상 ‘화재안전 안전행보’ 추진",
-      "span": "2026.12",
-      "monthCount": 1,
-      "articleCount": 6,
-      "summary": "",
-      "headlines": [
-        {
-          "title": "과천소방서, 과천펜타원 대상 ‘화재안전 안전행보’ 추진",
-          "source": "2026.12"
-        }
-      ],
-      "articles": [
-        {
-          "title": "구로소방서, 구로자원순환센터 대상 ‘화재안전 안전행보’ 추진",
-          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9EUS1vdlVSaWNKN2RVSWlmSlJKM2VXaE5pRXM1UmFKcm91YTF0LUNqY3dwU29NYUpJY1pFMHFGNGozcXktUWc?oc=5",
-          "source": "FPN-소방방재신문",
-          "publishedAt": "2026-12-18T07:30:00.000Z",
-          "kind": "news"
-        }
-      ],
-      "whyItMatters": ""
-    },
-    {
       "title": "내년부터 '사회복지시설 종사자 기본급 권고기준' 100% 반영",
       "span": "2026.12",
       "monthCount": 1,
@@ -297,6 +274,29 @@
           "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBQRmxwTk05dzkyMnNNbElvX05uRm85aDFTOVRIVmc0Q0lKaTY2cU9UVlRRbDRjdVR3OUhkZXRiZmJXZVlpVDlGVmNRV0VjcU1ESDRxaWlLMGthNC1RbmZxT25MUWdhNnJDdTllRmt30gFyQVVfeXFMUFVTcWRQRUlNX1BSUGgxMDdnOWJUY0RGdnRjVzR6LThKWnYzWVFkLVNROGdrUENuQlhYZDV6TEdTTG5rZ0hDRFU3aVQzXzR6ZUU0dTJJU3dfV2owUno5aVIxVnhFdXZydGlsZ0ZsenozZ0F3?oc=5",
           "source": "에이블뉴스",
           "publishedAt": "2026-12-18T09:00:00.000Z",
+          "kind": "news"
+        }
+      ],
+      "whyItMatters": ""
+    },
+    {
+      "title": "금산소방서, 겨울철 창고시설 ‘화재안전 안전행보’ 추진",
+      "span": "2026.12",
+      "monthCount": 1,
+      "articleCount": 5,
+      "summary": "",
+      "headlines": [
+        {
+          "title": "금산소방서, 겨울철 창고시설 ‘화재안전 안전행보’ 추진",
+          "source": "2026.12"
+        }
+      ],
+      "articles": [
+        {
+          "title": "구로소방서, 구로자원순환센터 대상 ‘화재안전 안전행보’ 추진",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9EUS1vdlVSaWNKN2RVSWlmSlJKM2VXaE5pRXM1UmFKcm91YTF0LUNqY3dwU29NYUpJY1pFMHFGNGozcXktUWc?oc=5",
+          "source": "FPN-소방방재신문",
+          "publishedAt": "2026-12-18T07:30:00.000Z",
           "kind": "news"
         }
       ],
@@ -372,7 +372,7 @@
     },
     {
       "date": "2026.12",
-      "event": "서울 서대문구 '담뱃불 화재' 심정지 20대 여성 숨져"
+      "event": "내년부터 '사회복지시설 종사자 기본급 권고기준' 100% 반영"
     }
   ],
   "outlook": ""

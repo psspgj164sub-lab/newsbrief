@@ -2,14 +2,14 @@
   "region": "europe",
   "label": "유럽",
   "range": {
-    "from": "2026-12-14",
-    "to": "2026-12-20"
+    "from": "2026-12-15",
+    "to": "2026-12-21"
   },
-  "updatedAt": "2026-12-19T20:54:23.357Z",
+  "updatedAt": "2026-12-20T21:15:56.576Z",
   "ai": false,
-  "overview": "최근 1주 유럽 관련 국내 언론 기사 253건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 경제 분야의 「유럽중앙은행, 기준금리 0.25%p 인상…연 2.75%로」(기사 12건)입니다.",
+  "overview": "최근 1주 유럽 관련 국내 언론 기사 252건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 경제 분야의 「유럽중앙은행, 기준금리 0.25%p 인상…연 2.75%로」(기사 12건)입니다.",
   "stats": {
-    "articles": 253
+    "articles": 252
   },
   "themes": {
     "economy": {
@@ -18,34 +18,34 @@
       "keywords": [
         {
           "word": "인상",
-          "count": 38
+          "count": 37
         },
         {
           "word": "동결",
-          "count": 18
+          "count": 17
         },
         {
           "word": "기준금리",
-          "count": 17
+          "count": 16
         },
         {
           "word": "유럽중앙은행",
           "count": 13
         },
         {
+          "word": "ECB",
+          "count": 9
+        },
+        {
           "word": "상승",
-          "count": 10
+          "count": 9
         },
         {
           "word": "깜짝",
-          "count": 9
+          "count": 8
         },
         {
           "word": "긴축",
-          "count": 9
-        },
-        {
-          "word": "일본",
           "count": 8
         }
       ],
@@ -119,7 +119,7 @@
           ]
         },
         {
-          "title": "영국 기준금리 연 4%로 깜짝 동결…\"내년 초 인상 가능성\"",
+          "title": "영국 기준금리 연 4%로 깜짝 동결",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
@@ -139,16 +139,9 @@
           "span": "12.17",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 10,
-          "articleCount": 10,
+          "sourceCount": 8,
+          "articleCount": 9,
           "articles": [
-            {
-              "title": "영국 기준금리 연 4%로 깜짝 동결…\"내년 초 인상 가능성\"",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ycjQ3T1VWOHFCb1V6LW5LLWs3ZGpVTDFxZXpKNDJVR1RoYVJEXzd2TEhuWllqU0x2RWhyTW9ZZVdYSHBHaGRIdEw4Zl92VVZITi1VdVJtZzh5MWN6X1EzOWxXYlczSXNMakE?oc=5",
-              "source": "SBS 뉴스",
-              "publishedAt": "2026-12-17T14:08:24.000Z",
-              "kind": "news"
-            },
             {
               "title": "영국 기준금리 연 4%로 깜짝 동결‥\"내년 초 인상 가능성\"",
               "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56SmF1WmFtdkpxWGlzVGRJNEdfTjJUYllfRWdfWVhUdzhWNDY0Ti1IUG1DN0ZhMjhqdGtsSkFFeGxaRTlUY0p1dWVhMWVud3BjMGJ6TFd3cGQyWGt5a1dFbjZ3QlM3SURCWXpTZ0ZqS0VrN0hLOGfSAXZBVV95cUxNazJSR28yOUd1MVR4bWhNdGl0Q1hNeHp5aU9MMXJNMk9peFhZLVhMY0hYVENWTjNJOURfT3pudDdUWDVZQ2pzYVE2VFFzQm10dl80VWNUdGFfMGtPcmE5dl96b05HNzJ2U3VHUzYxQWozdDRUYjVn?oc=5",
@@ -182,6 +175,13 @@
               "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHYWZCc2FsWmdyVUZFTzZwU1Q1NTV2NFNvSnJpX2wtdmRPVU9OTV8zaE5tUmNKZmprSDF0TUgyN0FCTG5DOUx4bDZzcDV4bkEtajBycXNseThBSk9qdjVYVNIBYEFVX3lxTFBHYWZCc2FsWmdyVUZFTzZwU1Q1NTV2NFNvSnJpX2wtdmRPVU9OTV8zaE5tUmNKZmprSDF0TUgyN0FCTG5DOUx4bDZzcDV4bkEtajBycXNseThBSk9qdjVYVA?oc=5",
               "source": "연합뉴스",
               "publishedAt": "2026-12-17T12:56:13.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "영국, 기준금리 연 4%로 깜짝 동결⋯인상 안 했다",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0zbkhVcURmdkpkdEtfQ2U5YUNzTnN4WnYyOXFMaDJkZm9ZbUlZemZlWUVLNktkRTJlSVZ2MmlxMFowNy1pcmhSenBaSQ?oc=5",
+              "source": "아이뉴스24",
+              "publishedAt": "2026-12-17T12:29:54.000Z",
               "kind": "news"
             }
           ]
@@ -316,33 +316,33 @@
           ]
         },
         {
-          "title": "분데스방크, 독일 경제 올해부터 4년간 연 1% 성장 전망",
+          "title": "美 10년물 국채금리 5% 육박…ECB 금리 인상에 유럽 국채금리도 급등[디브리핑]",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "살아나는 독일 경제… 분데스방크 \"올해부터 4년간 매년 1% 성장, 지속적 회복 국면\"",
-              "source": "뉴스핌"
+              "title": "미국 10년물 국채금리 5% 육박…ECB 금리 인상에 유럽 국채금리도 급등[디브리핑]",
+              "source": "헤럴드경제 미주판"
             }
           ],
-          "span": "12.18",
-          "days": 1,
+          "span": "12.19~12.20",
+          "days": 2,
           "hasPress": false,
           "sourceCount": 2,
           "articleCount": 2,
           "articles": [
             {
-              "title": "분데스방크, 독일 경제 올해부터 4년간 연 1% 성장 전망",
-              "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUktmNVJSazVhSEoxOHpVaDlaRkgzYjBxdmNkZklQRmVwYzB5UVR5RzE0a1padFM3OXFxZ3k3aGgtM3hLX2NETzU2V09ZdkdwbGlodnhNOGhPNlJkRllncjlDQmNXMDhjYjJIUzA1TmtEcHhnR2ZGeE84ZWpsUHFhck1xVzYteHdYLXlIbzJJSklLQmluMlotaA?oc=5",
-              "source": "데일리바이트",
-              "publishedAt": "2026-12-18T12:02:57.000Z",
+              "title": "美 10년물 국채금리 5% 육박…ECB 금리 인상에 유럽 국채금리도 급등[디브리핑]",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9EcmpkMi1oeFlwMXRkYnUzbDExejVneFJSZmIwRGEyRldHbVVCVWRZOGtoUW1PbmNpbGZydE16cVlVSGZwWk1MRVZwcUJUN2xtUHBaMzRR?oc=5",
+              "source": "헤럴드경제",
+              "publishedAt": "2026-12-20T02:35:00.000Z",
               "kind": "news"
             },
             {
-              "title": "살아나는 독일 경제… 분데스방크 \"올해부터 4년간 매년 1% 성장, 지속적 회복 국면\"",
-              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZZGxPanBBcVBBT1RsSzVKQy15VzBXTVdsenphS3lEcWZLN3piNk10MzlzRXd2ZWV2Zi1oT1Y3azZOeGhTRk5OYl9VSEM4cVN5LVpiLWJFcExac3VL?oc=5",
-              "source": "뉴스핌",
-              "publishedAt": "2026-12-18T12:02:00.000Z",
+              "title": "미국 10년물 국채금리 5% 육박…ECB 금리 인상에 유럽 국채금리도 급등[디브리핑]",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE13U1AzeGhPRlZoUHpZOWV4Nm1sdlozekc1RkFyeXlwQ0JkbmFteHo1czE3YnZCTXhUWWREOUdGWDJfcUV5ZlJ2eWdnYkpMX2RyWm82WU1IcS0wdnpqS3ZicQ?oc=5",
+              "source": "헤럴드경제 미주판",
+              "publishedAt": "2026-12-19T09:35:00.000Z",
               "kind": "news"
             }
           ]
@@ -354,39 +354,110 @@
       "summary": "",
       "keywords": [
         {
+          "word": "우크라",
+          "count": 9
+        },
+        {
           "word": "러시아",
           "count": 8
         },
         {
-          "word": "우크라",
+          "word": "저항",
           "count": 7
         },
         {
-          "word": "우크라이나",
+          "word": "푸틴",
           "count": 6
         },
         {
-          "word": "대표",
+          "word": "우크라이나",
           "count": 5
         },
         {
-          "word": "연합군",
-          "count": 5
-        },
-        {
-          "word": "범죄",
-          "count": 5
-        },
-        {
-          "word": "푸틴",
+          "word": "있다",
           "count": 5
         },
         {
           "word": "맞선",
           "count": 5
+        },
+        {
+          "word": "개발",
+          "count": 4
         }
       ],
       "items": [
+        {
+          "title": "독일, 이스라엘과 약 50억 달러 규모의 미사일 구매 계약 체결.",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "독일·이스라엘, 50억달러 규모 정밀 지대지 미사일 계약…독일 현지 생산라인 첫 구축",
+              "source": "제민일보"
+            }
+          ],
+          "span": "12.18",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "독일·이스라엘, 50억달러 규모 정밀 지대지 미사일 계약…독일 현지 생산라인 첫 구축",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WZFJOeHNWVE16ZDUxMEJfUm8zQlVZMUxkNGpmMElnOTVuaU1MNjVGZk80QlFxd25qZnVqZVhTS2xHZldRb2d6TGViSzV5Mm1LakpOV0o2OGVwNGk4ZF9YU2t0ajBGRVk?oc=5",
+              "source": "제민일보",
+              "publishedAt": "2026-12-18T08:10:01.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "이스라엘, 독일과 50억 달러 규모 미사일 판매 계약 체결.",
+              "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOXJHT1l4bGtoazB4ZElKNW1xOG1mSk94SVJRd25vZkhiMWE0c3F3c1J3dDJEajB1eTNwYzZpaEpOeTd2RUN0dVYtQWlFOGo5T096c2FMZFJ2ajdtTGduV0ZPcWxnQVM5UXVPWXlvNHhuVk9QSlVkQllDT3VBbGRicHlnbWdOZEM2ZG13?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-18T03:22:12.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "독일, 이스라엘과 약 50억 달러 규모의 미사일 구매 계약 체결.",
+              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORm5kWjUtc3ZhaXZfOVZyOVdXMGk5cmV0dHlLMU9JTzc2UVhfdWQ1S01odi1EVDFrMGhvR1YwWG90Uks3MjhGOFVydTI2OHZIU2NvWE9HYTBhb3FpT0pYMEhGb3BTcXRVeTBib1FuRHRXRzN5M0UyMHV6UTFKMHpnOQ?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-18T01:30:17.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "우크라 버팀목은 궤멸\" 유럽 전역 겨냥한 러시아의 새로운 전쟁",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "\"우크라 버팀목은 궤멸\" 유럽 전역 겨냥한 러시아의 새로운 전쟁 [자막뉴스]",
+              "source": "YTN"
+            }
+          ],
+          "span": "12.20",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "우크라 버팀목은 궤멸\" 유럽 전역 겨냥한 러시아의 새로운 전쟁",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9LVGljSVl6ZFFqV3ZLMWZRQ1MyS2NJWkRhV3Z1NzRzNmI2ellNMGdLcGNpX2JmNl9FcnZJdU5lTzBIQ2lzQXZlNGk1R0tERjBtT1VwNFlIckR5RWdH?oc=5",
+              "source": "인벤",
+              "publishedAt": "2026-12-20T09:52:40.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "\"우크라 버팀목은 궤멸\" 유럽 전역 겨냥한 러시아의 새로운 전쟁 [자막뉴스]",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02X3YwbUFDZ2JOTUVsUG5ZblQ5YWJUVXdONGlkcDZUb1FZVXBIYnRmcFM4UU1NX0o5VEd4MDRWSXRHRG5XU1pDbFdMaUM1V01zRXhKZlYtZVd1UmZNMjI3UHV0cC10YUdDM3FRNE5oV3E3cml4UUE?oc=5",
+              "source": "YTN",
+              "publishedAt": "2026-12-20T00:06:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
         {
           "title": "유럽·중동 등 8개국 외교장관 베를린 회동…이란 전쟁 종식·호르무즈 해협 정상화 논의",
           "summary": "",
@@ -452,70 +523,6 @@
           ]
         },
         {
-          "title": "獨 극우 대표 \"연합군 공습도 반인도적 범죄\"… 역사수정주의 노골화",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "독일 AfD 대표 '연합군 공습은 반인도적 범죄' 발언에 역사수정 논란",
-              "source": "Dosya Haber"
-            }
-          ],
-          "span": "12.13",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "獨 극우 대표 \"연합군 공습도 반인도적 범죄\"… 역사수정주의 노골화",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBuZXJJM3l6Um1GQ0xjSWIwZHZUS3R2ZmI0SDRsaXNMNDFYRGZtX29GQUU4cVhOczc0dWQzWlh1azhfcVhrRU40MG0tQTdJYl9PUWMzYjhpWS1FN25DdDl2RnFtV3paLUhUdDhSNUl30gFzQVVfeXFMTkVhUFJMSG0taEFHU2I0R1hOMjdzRzlxazl1ZkRGVXhacnFyT3hCaG5EZHJUQWlRZVZhYUdMQzREMXBSZ1ZrQXZMWmhWelZEdlhCV3F2X01DMXJBeVVQLWJXbFJoT1lYbE5DLXdCZVJIblVKaw?oc=5",
-              "source": "한국일보",
-              "publishedAt": "2026-12-13T07:30:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "독일 AfD 대표 '연합군 공습은 반인도적 범죄' 발언에 역사수정 논란",
-              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBzaW1zdFJwa2RMU2VfN056TW5EYmd0RmkxRUZDRzhtVGI5cUlFXzRHd2ZmLXZRTFlEYWlyLTdwbGx2RW4wRllESG5qNXpQUHozTHgzN3VmblpieE5mWXRVNVY0S1E?oc=5",
-              "source": "Dosya Haber",
-              "publishedAt": "2026-12-12T23:42:00.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "독일 극우정당 대표 “2차대전 당시 연합군의 독일 공습은 반인도적 범죄”",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "獨극우정당 대표 \"2차대전 연합군의 독일 공습은 반인도적 범죄\"",
-              "source": "연합뉴스"
-            }
-          ],
-          "span": "12.13",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "독일 극우정당 대표 “2차대전 당시 연합군의 독일 공습은 반인도적 범죄”",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95Y2ZhSDh4UHV2eFB6TDNuXzg4Sk1QVVBsTWptdUNkcXp2SDVxeTRsWmlUUGZBRld4SXpVNGJpM3FyRElXcEhIQnc5VklzcENOTERfMXlXNkktVlk?oc=5",
-              "source": "KBS 뉴스",
-              "publishedAt": "2026-12-12T23:52:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "獨극우정당 대표 \"2차대전 연합군의 독일 공습은 반인도적 범죄\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40RUxMZjRiblhEWV9pSlUtOHppdlRjUGYzeUNMSTlMNUJybGhSbjE5NzRnRDVtWXpYd1VPSVVKY0tfeWNTTXd5X3BYSVI1RDVRYVhacUo2YTBiaEXSAWBBVV95cUxQYWd0ZWYwTkdhX1gtOVZLbEtTT2FYaUlPNkxEQU9KUG1SaGxhWUM3V1ZiWGRNY1JrWnZPUERzZXRjcWw5c3hkUWZZNUVfNlVGT2kzbjFhcDFFTmVTQjVLNHM?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-12T23:11:03.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
           "title": "투손동은 프랑스에 맞선 저항 전쟁 동안 안전지대였습니다.",
           "summary": "",
           "whyItMatters": "",
@@ -550,21 +557,28 @@
           ]
         },
         {
-          "title": "장갑차에 대테러부대까지…성탄 앞둔 프랑스 '시위와의 전쟁'",
+          "title": "팜 응우 라오 마을은 프랑스에 맞선 저항 전쟁에서 활약한 역사적 인물 및 공로자 16명을 방문하여 선물을 증정했습니다.",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
-          "span": "12.19",
-          "days": 1,
+          "span": "12.18~12.19",
+          "days": 2,
           "hasPress": false,
           "sourceCount": 1,
-          "articleCount": 1,
+          "articleCount": 2,
           "articles": [
             {
-              "title": "장갑차에 대테러부대까지…성탄 앞둔 프랑스 '시위와의 전쟁'",
-              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE90UGdnakpIWC12aEtkZldGUjlFOU50a0JxMkhjd1ZLUTRqOGZ5MzVqUmRwYktIbmhXRnluVUx3OGxNRGxMc3RhMUljdVh5VDFXNUNZ?oc=5",
-              "source": "뉴스1",
-              "publishedAt": "2026-12-19T14:54:52.000Z",
+              "title": "팜 응우 라오 마을은 프랑스에 맞선 저항 전쟁에서 활약한 역사적 인물 및 공로자 16명을 방문하여 선물을 증정했습니다.",
+              "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWkcyMlVwWl8xSEh1T1VzczNnTEdzbU5laTZ6R01YTnlqSlQ4cTI5eFpmSWg3LTR5My1ydVZuM1lYR2dIYmJlMHdOazBZRkhDdm9hRUtBT3pRSXJHb2w2TzBkRGRrZnJvVkpDSDBsbjVqWDZqRzF0WWNzS3ktZHFWckhveHd6VDQyS0IzVWszUjlaeG85TkNWRF9jdzE1XzVUeFlFRl9kaG4wdHRoQUItSXlCY2lzbzFxaFVocQ?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-19T11:06:53.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "응우옌 짜이 코뮌은 프랑스에 대한 저항 전쟁의 모범적인 역사적 증인 18명과 저항에 기여한 사람들을 방문하여 선물을 증정했습니다.",
+              "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOc1hBREdsZ3VOMTR6elhKUHlLTUFvb1d1bjB0VDdvSDBqR1dEWEtQTVlreVB2dFpUalB5SHB1N1ZxU3FaVXBGRk4zSkZMOGpraTNBN2xxRUJvNTQzcW11ZFMzV19Tb0lwN01iZVlLLVZqRUdJVFR4STRnZThHenVZSW1EUDVucEZXREgwb3FXRURxaGUzWHpFOUpkd1VJc0xBaVk2ZHl5Q2xESHRTdVZqY1ZfSWVhMl9jeEM1YmJGN1V4X2piX1dqdnNRbG51cXV3c0N3aWlvZHJWdXdDTDRfZTJhdk5tZXNY?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-18T09:26:05.000Z",
               "kind": "news"
             }
           ]
@@ -577,162 +591,69 @@
       "keywords": [
         {
           "word": "버넘",
-          "count": 13
+          "count": 10
         },
         {
           "word": "상원",
           "count": 10
         },
         {
-          "word": "부품",
-          "count": 9
-        },
-        {
-          "word": "한국산",
+          "word": "귀족",
           "count": 8
         },
         {
-          "word": "귀족",
+          "word": "부품",
+          "count": 8
+        },
+        {
+          "word": "유럽의회",
           "count": 7
         },
         {
-          "word": "트럼프",
-          "count": 7
-        },
-        {
-          "word": "목표",
+          "word": "의무",
           "count": 6
         },
         {
-          "word": "푸틴",
+          "word": "한국산",
           "count": 6
+        },
+        {
+          "word": "극우",
+          "count": 5
         }
       ],
       "items": [
         {
-          "title": "이 대통령, 영국 총리와 첫 정상회담…FTA 개선 협정 조속 발효 추진",
+          "title": "프랑스, ‘부부간 성관계 의무 없다’ 민법에 명문화",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "이 대통령, 버넘 영국 총리와 첫 회담…“한·영 FTA 개선 협정 조속히 발효”",
-              "source": "KBS 뉴스"
+              "title": "프랑스, 부부간 성관계 의무 없앴다…민법 개정안 통과",
+              "source": "한겨레"
             },
             {
-              "title": "李, 버넘 영국 총리와 첫 정상회담… FTA 개선 협정 조속 발효 추진",
-              "source": "매일일보"
+              "title": "프랑스 의회 “부부라도 성관계 의무 없다” 명문화...민법 개정",
+              "source": "경기일보"
             },
             {
-              "title": "李대통령, 영국 버넘 총리와 첫 회담…\"한-영 FTA 개선협정 조속한 발효로 교역 확대\"",
-              "source": "머니투데이"
+              "title": "프랑스, 민법에 '부부간 성관계 의무 없다' 명문화",
+              "source": "연합뉴스"
             }
           ],
-          "span": "12.16",
-          "days": 1,
+          "span": "12.19~12.20",
+          "days": 2,
           "hasPress": false,
           "sourceCount": 4,
           "articleCount": 4,
           "articles": [
             {
-              "title": "이 대통령, 버넘 영국 총리와 첫 회담…“한·영 FTA 개선 협정 조속히 발효”",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1EeXFiZzd1NUZPazlPMW5FVWo5TEtJNms5TUlQZ1o1TjRUR1ZIaGc5VVBJOWZtOWl5U0lQb3NuV2JTV3FBMmFhaVRsQXJxOVFtUFMxRzF3OXpyZTg?oc=5",
-              "source": "KBS 뉴스",
-              "publishedAt": "2026-12-15T23:53:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "李, 버넘 영국 총리와 첫 정상회담… FTA 개선 협정 조속 발효 추진",
-              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5mcFpJMWhxaVNvMG8xU0dQNE9tWFVFZlFqbExBZ0ROelFHZUNKQnRDay1EX0FCSE1Ma0EwT2djU2FXVXBMOHJQWExVbEg2Q1U2cDJEV0JRR0huemVXNkRuLWNfZUM?oc=5",
-              "source": "매일일보",
-              "publishedAt": "2026-12-15T23:34:58.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "이 대통령, 영국 총리와 첫 정상회담…FTA 개선 협정 조속 발효 추진",
-              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE83Mnlqd2lUTDJfSGJmNnBGdjZkVEp1dkkyWmswQnc4VXN1dzdnSkUzS3ZFa19QSXppeGJQaGF1bmV6MVl6dlFSVVVtWkFBTnVybEdRTkU0d1puSVloRGVacDA4OG1paFdGU19Z?oc=5",
+              "title": "프랑스, 부부간 성관계 의무 없앴다…민법 개정안 통과",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16YmNpcTdZX0w3c3k4VE1tclZmMEZQQUdSUDRHaVZ5TjVKbTJDU0FZZmROUlhGMktiOXFFTnNCajJwNnlDZFpJUTE3OUpYRXBMaFg5THl3NFh2MWpwYXA5RHhsZTZyaUtJaDV4eGR3?oc=5",
               "source": "한겨레",
-              "publishedAt": "2026-12-15T23:28:00.000Z",
+              "publishedAt": "2026-12-19T23:56:00.000Z",
               "kind": "news"
             },
-            {
-              "title": "李대통령, 영국 버넘 총리와 첫 회담…\"한-영 FTA 개선협정 조속한 발효로 교역 확대\"",
-              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3bERlLTRvSHdoZU9naU1HMnJ3eGV3VGZvOVNyTXBOc0hIQ3lWeUxIYkFBdmljNm1pdXdRSEdMc3dEZGRCLVB5ZnRpbkNKQjViZkJabzhRZHZpVUlSVnlDdzhRTVlvZEs3RG9RatIBckFVX3lxTE1EczZxRTY1RFVWNXpFQ3YzMFJsYm9HQlMzLU0wZWx0UjRPZ05sWm5LZG5kQ1RNWUQ0am1CYWRLQWJ5VWRlV0c2N0FOb1ZNalVLYWpJaWFIeGRKb3ZrbThnZnAwenVHMXR5NHpFd0FGdTVOUQ?oc=5",
-              "source": "머니투데이",
-              "publishedAt": "2026-12-15T23:04:20.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "프랑스 “’15세 미만 SNS 금지’ 내년 4월 시행 목표“",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "프랑스 정부, '15세 미만 SNS 금지' 재추진... 4월1일 시행 목표",
-              "source": "파이낸셜뉴스"
-            },
-            {
-              "title": "프랑스 \"내년 4월부터 15세 미만 SNS 금지 목표\"",
-              "source": "연합뉴스"
-            }
-          ],
-          "span": "12.17",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 4,
-          "articles": [
-            {
-              "title": "프랑스 정부, '15세 미만 SNS 금지' 재추진... 4월1일 시행 목표",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44Q1RaVnlzU1l4bm9LcUFWV1d6cU5vU0l2S0ljVTM0NHdkVjJIWUJIaVdESDVSYWw0Ukxid09kQnZLWWRrN013dFRsZUZvbW92MzJiRUtKbkRrUQ?oc=5",
-              "source": "파이낸셜뉴스",
-              "publishedAt": "2026-12-17T05:16:19.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "프랑스 \"내년 4월부터 15세 미만 SNS 금지 목표\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhZTBkYVdxRmNoQWhTNGhJOGhrR0NhNFp2dHY5R2ZDbTg5YTdyYzlhckpTeEtWemlWV3o4cjZscGZOSEtiN1RlaHpVbmNpbzhmVm14MHF3bDJfZHPSAWBBVV95cUxOQXVGOWszbkYwQmw2Zm5wcHlta3ExZ3ptMDFqaHBQV1JaQkpSVU1DSlR0U3JJenVrR2hlMWdVc3NQWWZTUmFJWS01UWVvYk1YYTBUU2RsMzhCZ1V5ZnlGc0w?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-17T04:34:35.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "프랑스 “’15세 미만 SNS 금지’ 내년 4월 시행 목표“",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GNjZFWGJZdDJ5TjFYUkZwTU9zNTBMNXVaRG5jTml3VjVZaktQX1lMczBHdzUwM2Z6TlRzOGR0SmUwcm5nbEp6RE9wbE81Nmlsb1otSTViQklFQl9UQTNldHR5dW1ZX28?oc=5",
-              "source": "연합뉴스TV",
-              "publishedAt": "2026-12-16T18:48:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "프랑스 \"'15세 미만 SNS 금지' 내년 4월 시행 목표\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uRDh0TzgwSERYQndUVzAtUXpaNjR5Q0RwaW80c0xRODZiN2s3QnpHc3k5Y2hnR2d6b0VPMEFMdTZDQ204NnplZnpQMGVhZXZkNzhhYjVuUnlRVk3SAWBBVV95cUxPcEpFOVRCQ2wzZEl0WFc2UVF1Mm5LQWhpc3ZDX2ZXa2wyOXVCSndkYk5sam5BeGZFR0c0eldOMEJtNDF3R1hVMlQzN2VXMmI5djhJQkQ3VlBOU3hDMFBWeGM?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-16T18:39:23.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "프랑스, 민법에 '부부간 성관계 의무 없다' 명문화",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "프랑스, ‘부부간 성관계 의무 없다’ 민법에 명문화",
-              "source": "경향신문"
-            },
-            {
-              "title": "프랑스 의회 “부부라도 성관계 의무 없다” 명문화...민법 개정",
-              "source": "경기일보"
-            }
-          ],
-          "span": "12.19",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
-          "articles": [
             {
               "title": "프랑스, ‘부부간 성관계 의무 없다’ 민법에 명문화",
               "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Yc1I1UnM0UnJrVjlsUmZTZEMwZkVoNmVQYjNCV2pvYms0QWdZeGxrZGNaLTdnZlk4Z194NktPekgyOHpheTN0bDVZTTExSWxnMDRZdmg5ZmNYUdIBX0FVX3lxTE42ZVo0M2NMeGFGcmk2Q0o4V2lkS0FWRXNGb09WS0V1a3hBSXNUVDBlYXJnaEN6YXpMUG1WaDlfMDZ2MW1tWGJyRV9aWmVTZ21KcmZrQm9iREQ2WTE2a0tR?oc=5",
@@ -752,6 +673,92 @@
               "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1OeHFnMWpudzhfNFgzazEwaS1lRUxzNFJOLUNERG0wZmdSOFl4cnVvaHd4YU5DY2VCU3dGcDJ2WW1IOFFYb1JzRV9aZi1BMDZYRzQzblFrT1JBS2_SAWBBVV95cUxQa3FIN2pxazJieG1pVkZ5bGs3NE9sUGwwdUZZdXlwNTBEd3A5YkYtNmdqQkR0V3hLT3dlNmtlclNTUm5OM0VKRC1jeVFlYWZMcks5NjNFZlRDTkp0S3dtYWM?oc=5",
               "source": "연합뉴스",
               "publishedAt": "2026-12-19T04:04:06.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "프랑스 대선 날짜 변경되나…내무장관 “며칠 내 결정”",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "노동절 다음날 결선 논란…프랑스, 대선 날짜 \"며칠 내 결정\"",
+              "source": "연합뉴스TV"
+            },
+            {
+              "title": "프랑스 대선 날짜 변경되나…내무장관 \"며칠 내 결정\"",
+              "source": "연합뉴스"
+            }
+          ],
+          "span": "12.21",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "프랑스 대선 날짜 변경되나…내무장관 “며칠 내 결정”",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oLXRjajUyNjZnOElieEY2MEdYTy1na00xMWdoN0hsd0Yza3lDRWtTa09Ya3dNU1JyRko4Zm9GZG8tRk5SOHVKVnN6TWkxbk1NMjUxOTRDQ2xPN1E?oc=5",
+              "source": "KBS 뉴스",
+              "publishedAt": "2026-12-20T18:38:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "노동절 다음날 결선 논란…프랑스, 대선 날짜 \"며칠 내 결정\"",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5oaC1wamVMaWlRTkp1d0Z0Nl9ibG1XWjJodVgzQkp1MUFLbW9YSXVISXd6TFdIMl9sMWZwRjdJUWV2ZFk4S3ZNV2JMYVh1MnZsRWZVZTZVcHUwb1pvTGRFY0RZZk1YbDQ?oc=5",
+              "source": "연합뉴스TV",
+              "publishedAt": "2026-12-20T18:21:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "프랑스 대선 날짜 변경되나…내무장관 \"며칠 내 결정\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4wNHUyYl9lYnJ1RERXeEJfV0RfT1hnbXMtS2xCU2hDYmdRdWtxVXZOQkxBTWRpYUMzczRxWWZwWVcyZXVhUzRZV2dMcjVic3RjbnQ4MUdJVFk5MmvSAWBBVV95cUxOVThSeFVvSlVXU015UjluVmluaTlHYnBNejhHaThtaE9ZUW5xMmxJbWhBR0Z1SktuM0JjODZUcHBoNjdNZlc4SGxNN0ptZW5la2ZXZkRlVmhDdEIybzlENTE?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-20T18:04:49.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "EU, 2040년 해체?…유럽의회, 4대 미래 시나리오 제시",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "EU, 2040년 통합 강화냐 분권화냐…유럽의회 4가지 시나리오",
+              "source": "글로벌이코노믹"
+            },
+            {
+              "title": "2040년엔 EU 사실상 해체?…유럽의회, 가능성 중 하나로 제시",
+              "source": "연합뉴스"
+            }
+          ],
+          "span": "12.20~12.21",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "EU, 2040년 해체?…유럽의회, 4대 미래 시나리오 제시",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TSVZ2bGpjOEFaWDh3M0N5T3NacG9EaFdSczBGYjZBU2prMVRfSXdCOVpxa1lkZnBVdmpGZVkxaGlUNG9IcVIxbHVpWGd6MW9CWXc3X1Z4YzN0c1RnUV9pctIBeEFVX3lxTE42dXVETUlFUWhDSFd3UVZ3eXAyMTdtLVNDMGpLQ2xWTEVoMjVWRGgzV1pLX1ZIcFZtcnlzanJNSG9nUUhMUktjamRxdmRnTFRGSkJUZi1KclQ4SzYwTlFzNHE5d2wtNVRXQ2d6RTROVTlIMUpqNXBUVQ?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-12-20T15:07:26.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "EU, 2040년 통합 강화냐 분권화냐…유럽의회 4가지 시나리오",
+              "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNX2J1V2UtMnR4NkNzS2JUTi1RRmVBWjN1eUcxbEhSQm14bl9ZVURzUW8yR3RicGI3V2xvQ21kdWVBVVVSbnQtQjdMeTRxVEhFRGpremF2bFdrakY0MmdhSUhrQXZ0ZHBpaFFOSVlyYWdNQk11OHJCYnhFU2xqSnkxczVmWQ?oc=5",
+              "source": "글로벌이코노믹",
+              "publishedAt": "2026-12-20T12:00:40.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "2040년엔 EU 사실상 해체?…유럽의회, 가능성 중 하나로 제시",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EUFdxUXoxMXJweFpLWmlTRF81cFdFTWFybm0xYnZPbTNJRXlCcTdUdEE1WFpYeHdGc253STMzNURmeU8xbGt2SkFrdkRtQzMxek9SbldxZXRDV2fSAWBBVV95cUxOaWFIVFdfampGVVVkWENJWWV4LS1adDZMbTlFVXN0Y0NjM2FNb2FDUkh0TnhVVVd3ejVCMkdiZm5SNGNTUkpYa3lsR0huX2ltVWtJcFJTRVJVdnBMRTJEUWE?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-20T11:48:10.000Z",
               "kind": "news"
             }
           ]
@@ -843,44 +850,44 @@
           ]
         },
         {
-          "title": "영국 총리, AI발 사이버공격 경고…\"은행 인출 막힐 수도\"",
+          "title": "프랑스 “’15세 미만 SNS 금지’ 내년 4월 시행 목표“",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "영국 총리 “사이버 공격으로 은행 인출 막힐 수도”…거듭 AI발 공격 경고",
-              "source": "KBS 뉴스"
+              "title": "프랑스 정부, '15세 미만 SNS 금지' 재추진... 4월1일 시행 목표",
+              "source": "파이낸셜뉴스"
             },
             {
-              "title": "영국 총리 \"AI 해킹에 은행 인출 막힐 수도\"",
-              "source": "지디넷코리아"
+              "title": "프랑스 \"내년 4월부터 15세 미만 SNS 금지 목표\"",
+              "source": "연합뉴스"
             }
           ],
-          "span": "12.16",
+          "span": "12.17",
           "days": 1,
           "hasPress": false,
           "sourceCount": 3,
           "articleCount": 3,
           "articles": [
             {
-              "title": "영국 총리 “사이버 공격으로 은행 인출 막힐 수도”…거듭 AI발 공격 경고",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzS2pVRk9lYzRuZ2xkOXZfaEZVQ2ZUeEJWemNuUXN6dEJkODA2eXY4QXNsMlV4dHlZODZCOU0tYzMwNVR0R0U0VWs5eEZqSXNmS1lVaDNtbXFZeTQ?oc=5",
-              "source": "KBS 뉴스",
-              "publishedAt": "2026-12-16T11:01:00.000Z",
+              "title": "프랑스 정부, '15세 미만 SNS 금지' 재추진... 4월1일 시행 목표",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44Q1RaVnlzU1l4bm9LcUFWV1d6cU5vU0l2S0ljVTM0NHdkVjJIWUJIaVdESDVSYWw0Ukxid09kQnZLWWRrN013dFRsZUZvbW92MzJiRUtKbkRrUQ?oc=5",
+              "source": "파이낸셜뉴스",
+              "publishedAt": "2026-12-17T05:16:19.000Z",
               "kind": "news"
             },
             {
-              "title": "영국 총리 \"AI 해킹에 은행 인출 막힐 수도\"",
-              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMODVhUzMyS2tVdXRPeW9MQks2cGloU0E5bFRtcHhUYzhwOWhpZWJZMmRVOXlBenlvQ2VidnhTMU96azRBbTU3OGlDUDdRc0ZMbV81UEJB?oc=5",
-              "source": "지디넷코리아",
-              "publishedAt": "2026-12-16T10:16:53.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "영국 총리, AI발 사이버공격 경고…\"은행 인출 막힐 수도\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWREY1bEJHdlRYazgyaDBFZFgyaGdQX2tTSTBONV9xQXpQMEZuNUs2aHRYX21wT3NFaGNQcGlKSXNvRnhPQ09ERWgtWnV2RTVuRTFHeXZXNHMxOXPSAWBBVV95cUxNdFdJNVlhU0tySE8wVkJScjQ4N01DcXgyTlpMU0JyQmNHcFpJS3RtSFRoSmJiZ1RBOUhnTFRKVmItOHJzdkhxRXJIUFRSbl83TS1IZjlZbTVTb2RWZVYxQ0g?oc=5",
+              "title": "프랑스 \"내년 4월부터 15세 미만 SNS 금지 목표\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhZTBkYVdxRmNoQWhTNGhJOGhrR0NhNFp2dHY5R2ZDbTg5YTdyYzlhckpTeEtWemlWV3o4cjZscGZOSEtiN1RlaHpVbmNpbzhmVm14MHF3bDJfZHPSAWBBVV95cUxOQXVGOWszbkYwQmw2Zm5wcHlta3ExZ3ptMDFqaHBQV1JaQkpSVU1DSlR0U3JJenVrR2hlMWdVc3NQWWZTUmFJWS01UWVvYk1YYTBUU2RsMzhCZ1V5ZnlGc0w?oc=5",
               "source": "연합뉴스",
-              "publishedAt": "2026-12-16T09:01:40.000Z",
+              "publishedAt": "2026-12-17T04:34:35.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "프랑스 “’15세 미만 SNS 금지’ 내년 4월 시행 목표“",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GNjZFWGJZdDJ5TjFYUkZwTU9zNTBMNXVaRG5jTml3VjVZaktQX1lMczBHdzUwM2Z6TlRzOGR0SmUwcm5nbEp6RE9wbE81Nmlsb1otSTViQklFQl9UQTNldHR5dW1ZX28?oc=5",
+              "source": "연합뉴스TV",
+              "publishedAt": "2026-12-16T18:48:00.000Z",
               "kind": "news"
             }
           ]

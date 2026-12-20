@@ -11,7 +11,7 @@
     "monthsAvailable": 6,
     "monthsTotal": 6
   },
-  "updatedAt": "2026-12-19T20:54:22.122Z",
+  "updatedAt": "2026-12-20T21:15:54.880Z",
   "trends": {
     "months": [
       "2026-07",
@@ -24,17 +24,6 @@
     "unit": "기사 100건당 언급",
     "series": [
       {
-        "word": "대통령",
-        "values": [
-          14.4,
-          9.6,
-          5.9,
-          7,
-          8.3,
-          4.1
-        ]
-      },
-      {
         "word": "조희대",
         "values": [
           0,
@@ -42,7 +31,18 @@
           0,
           8.1,
           16.7,
-          23.1
+          25.2
+        ]
+      },
+      {
+        "word": "대통령",
+        "values": [
+          14.4,
+          9.6,
+          5.9,
+          7,
+          8.3,
+          4.2
         ]
       },
       {
@@ -53,18 +53,7 @@
           3,
           2.2,
           2.6,
-          2.8
-        ]
-      },
-      {
-        "word": "반대",
-        "values": [
-          0,
-          0,
-          0,
-          0,
-          10.9,
-          9
+          1.7
         ]
       },
       {
@@ -79,6 +68,17 @@
         ]
       },
       {
+        "word": "반대",
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          10.9,
+          7.3
+        ]
+      },
+      {
         "word": "통과",
         "values": [
           6.8,
@@ -90,17 +90,6 @@
         ]
       },
       {
-        "word": "대법원장",
-        "values": [
-          0,
-          0,
-          0,
-          2.2,
-          4.2,
-          8.6
-        ]
-      },
-      {
         "word": "민주당",
         "values": [
           2.3,
@@ -108,7 +97,18 @@
           0,
           5.2,
           3.1,
-          0
+          2.4
+        ]
+      },
+      {
+        "word": "대법원장",
+        "values": [
+          0,
+          0,
+          0,
+          2.2,
+          4.2,
+          9.4
         ]
       }
     ],
@@ -158,13 +158,47 @@
     ]
   },
   "stats": {
-    "articles": 1250
+    "articles": 1246
   },
   "ai": false,
-  "headline": "최근 6개월 정치: 「법관대표회의 “재판 독립 흔드는 부당한 탄핵 시도 반대”」",
-  "overview": "2026.07부터 2026.12까지 6개월치 정치 기사 1,250건을 월별로 묶어 이었습니다. 기간 후반으로 갈수록 조희대, 반대, 대법원장, 임명 언급은 늘고, 종합특검, 대통령, 의혹 언급은 줄었습니다.",
+  "headline": "최근 6개월 정치: 「’조희대 탄핵’ 국회 대리인단에 한동수 등 9명」",
+  "overview": "2026.07부터 2026.12까지 6개월치 정치 기사 1,246건을 월별로 묶어 이었습니다. 기간 후반으로 갈수록 조희대, 반대, 대법원장, 임명 언급은 늘고, 종합특검, 대통령, 의혹 언급은 줄었습니다.",
   "keyPoints": [],
   "issues": [
+    {
+      "title": "’조희대 탄핵’ 국회 대리인단에 한동수 등 9명",
+      "span": "2026.12",
+      "monthCount": 1,
+      "articleCount": 14,
+      "summary": "",
+      "headlines": [
+        {
+          "title": "’조희대 탄핵’ 국회 대리인단에 한동수 등 9명",
+          "source": "2026.12"
+        },
+        {
+          "title": "조희대 대법원장 탄핵심판 국회 대리인단",
+          "source": "2026.12"
+        }
+      ],
+      "articles": [
+        {
+          "title": "‘조희대 탄핵’ 국회 대리인단에 한동수·서상범·이금규 등 9명",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB1MUg0anQ2bGh3eDZlU1hnd2Zjd2xtamZZWE13OTV2MUZmNld5MzNFSllYOUc1eG5hcUFyQUZHWnJVZDBTV1BFSkxZNU5CRGwwVW5XWlVTaTVRRWh3TE96QXd5ZXY0MXlTX2RSbUNweElwQXBa?oc=5",
+          "source": "한겨레",
+          "publishedAt": "2026-12-20T07:20:00.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "조희대 대법원장 탄핵심판 국회 대리인단",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZaldSdGxldlNsSHdPWTIydWxpNmRlQklZU3Rid2doRmRhMnUxM2phaXVYaFZSUUgtd2FzUGZSZzE4ZnQzSHhxcnRBU0NiV2ZOUmZrOTF5ejVKX0HSAWBBVV95cUxQZEFWZk5VWlpzaGl2RDI1eWE2NFdFbEVpUElWeVBQdUFCdkpPbExsQXBUbUpmNnpZbEpyNzd5bnhlUUVfak9aZ3RodUxPT01QWGZadXdVWndLU1NRb3RyeE0?oc=5",
+          "source": "연합뉴스",
+          "publishedAt": "2026-12-20T05:18:05.000Z",
+          "kind": "news"
+        }
+      ],
+      "whyItMatters": ""
+    },
     {
       "title": "법관대표회의 “재판 독립 흔드는 부당한 탄핵 시도 반대”",
       "span": "2026.11",
@@ -217,40 +251,6 @@
           "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1wTFE1dWxyb0ZSSEgzU1hjckViYTZ0dTFsSFozWlkyM3Y2cl93YmdhNm13R2dpQmc0cXhOZUliX1ROZnZnMjRhZWdaanNfZk91MEV0VjJPY3ZJY0o4Znc?oc=5",
           "source": "YTN",
           "publishedAt": "2026-11-30T19:57:00.000Z",
-          "kind": "news"
-        }
-      ],
-      "whyItMatters": ""
-    },
-    {
-      "title": "유엔총회, 미국 기권 속 북한인권결의안 11년 만에 표결 채택",
-      "span": "2026.12",
-      "monthCount": 1,
-      "articleCount": 6,
-      "summary": "",
-      "headlines": [
-        {
-          "title": "유엔총회, 미국 기권 속 북한인권결의안 11년 만에 표결 채택",
-          "source": "2026.12"
-        },
-        {
-          "title": "북한, 유엔총회 북한인권결의안에 “국가존엄 먹칠하는 모략 문서”",
-          "source": "2026.12"
-        }
-      ],
-      "articles": [
-        {
-          "title": "유엔총회, 미국 기권 속 북한인권결의안 11년 만에 표결 채택",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9weS1qZjRjdTlPWnZXYTBRdEJpNzZZTTl2UnVwVmtvUXR1U0lxS0JtWWd5cWdITXRDbTNidjY4SHpEZ1o0QUgyNFVYVF83R0xWUXF6WFRwazBwWUpHVjl0ZHZNUzR4cGRCaW1YU3hGOWFaYVdQT1HSAXZBVV95cUxQZ1F6b3Q1MHEzc2JZUkoyN3F0QmpVWUJXSlJtdDVPcVFrandXTTI0blY1ZC1hc1FsYkZHZHJZcnlGRkRRc3JrR0hIS1pGXzJJMnFWWkVpMUpWN0d1SU5Rd1JLVEM2a0VDZGNmNkl5TzNPQ1hqR0dn?oc=5",
-          "source": "MBC 뉴스",
-          "publishedAt": "2026-12-16T19:15:35.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "“북한인권결의안, 국가 존엄 먹칠하는 모략 문서”",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9YN3cwM25SV2h6OEdRTU1idDlzckJCQUtuQWkwUGljLU1vMWl6Q3F6ZFRTY0tkSUdYYmRZQWVJLVdxemNxUXkxVzh6TVItc3l2ZjQtVHNYSU02c0V3NXd4THpXRDA4dw?oc=5",
-          "source": "KBS 뉴스",
-          "publishedAt": "2026-12-19T03:02:00.000Z",
           "kind": "news"
         }
       ],
@@ -372,7 +372,7 @@
     },
     {
       "date": "2026.12",
-      "event": "대법, '국회 위증' 임성근 무죄 취지 파기환송"
+      "event": "’조희대 탄핵’ 국회 대리인단에 한동수 등 9명"
     }
   ],
   "outlook": ""
