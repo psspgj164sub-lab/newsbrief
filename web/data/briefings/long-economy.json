@@ -11,7 +11,7 @@
     "monthsAvailable": 36,
     "monthsTotal": 36
   },
-  "updatedAt": "2026-12-20T21:15:55.012Z",
+  "updatedAt": "2026-12-21T21:01:46.833Z",
   "trends": {
     "months": [
       "2024-01",
@@ -91,7 +91,7 @@
           9.9,
           3.6,
           8,
-          6.5
+          6.4
         ]
       },
       {
@@ -132,7 +132,7 @@
           12.9,
           6.6,
           9.5,
-          7.8
+          7.5
         ]
       },
       {
@@ -173,7 +173,7 @@
           10.9,
           0,
           7,
-          5.1
+          5.4
         ]
       },
       {
@@ -214,7 +214,7 @@
           6.4,
           7.1,
           4.5,
-          9.2
+          10.2
         ]
       },
       {
@@ -255,7 +255,7 @@
           3,
           2.5,
           0,
-          0
+          2
         ]
       },
       {
@@ -296,7 +296,7 @@
           7.9,
           0,
           6,
-          0
+          2.4
         ]
       },
       {
@@ -337,75 +337,75 @@
           10.9,
           8.6,
           4,
-          9.5
+          8.5
         ]
       },
       {
-        "word": "코스닥",
+        "word": "삼성전자",
         "values": [
-          4.8,
-          1.9,
+          16.7,
+          0,
+          0,
+          6.1,
+          0,
+          0,
+          3.8,
+          0,
+          1.7,
+          0,
+          3,
           0,
           0,
           0,
           0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          2.6,
-          7.6,
-          0,
-          4.4,
           4.1,
+          0,
+          0,
+          4.8,
+          0,
           1.9,
+          16,
           0,
+          2.1,
+          2.7,
           0,
-          2,
+          1.8,
+          2.6,
+          3.1,
           0,
-          0,
-          1.6,
-          5,
-          0,
-          0,
+          3.7,
           2.6,
           0,
-          3.1,
-          3.6,
-          6.6,
-          6,
-          5.9,
-          7.1,
-          4,
-          8.5
+          3,
+          2.5,
+          2
         ]
       }
     ],
     "rising": [
       {
         "word": "하락",
-        "change": 532
+        "change": 522
       },
       {
         "word": "달러",
-        "change": 143
-      },
-      {
-        "word": "급락",
-        "change": 1217
+        "change": 142
       },
       {
         "word": "마감",
         "change": null
       },
       {
-        "word": "역대",
-        "change": 231
+        "word": "돌파",
+        "change": 676
       },
       {
-        "word": "돌파",
-        "change": 641
+        "word": "급락",
+        "change": 1173
+      },
+      {
+        "word": "역대",
+        "change": 233
       }
     ],
     "falling": [
@@ -414,12 +414,12 @@
         "change": -90
       },
       {
-        "word": "한국",
-        "change": -54
-      },
-      {
         "word": "일본",
         "change": -92
+      },
+      {
+        "word": "한국",
+        "change": -49
       },
       {
         "word": "시장",
@@ -428,11 +428,11 @@
     ]
   },
   "stats": {
-    "articles": 6033
+    "articles": 6034
   },
   "ai": false,
   "headline": "최근 3년 경제: 「삼성전자, 2025년 3분기 잠정실적 발표 – 삼성전자 뉴스룸」",
-  "overview": "2024.01부터 2026.12까지 36개월치 경제 기사 6,033건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「삼성전자, 2025년 3분기 잠정실적 발표 – 삼성전자 뉴스룸」(7개월), 「2026년 11월 ICT 수출 778억 달러…역대 최대 실적 경신」(6개월), 「한은, 기준금리 연 3%로 인상...2회 연속 인상」(5개월)입니다. 기간 후반으로 갈수록 하락, 달러, 급락, 마감 언급은 늘고, 인하, 한국, 일본 언급은 줄었습니다.",
+  "overview": "2024.01부터 2026.12까지 36개월치 경제 기사 6,034건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「삼성전자, 2025년 3분기 잠정실적 발표 – 삼성전자 뉴스룸」(7개월), 「한은, 기준금리 연 3%로 인상...2회 연속 인상」(5개월), 「2024년 물류기업 경영실적 분석」(5개월)입니다. 기간 후반으로 갈수록 하락, 달러, 마감, 돌파 언급은 늘고, 인하, 일본, 한국 언급은 줄었습니다.",
   "keyPoints": [],
   "issues": [
     {
@@ -500,76 +500,6 @@
           "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTU1EcnRxUHlnWl9ESzVUZUpPRFhFVGxLWEtKcXJIbzA2VXJnNVRBYTZpemd3UzVET0Z6S0pES0x4RElqRngtcFlWM1pERWlZNFI2WHpfLU1NV0VlR3J0bVlRblVkSWxVdnNDcjhoQ29xN3AwekMyNTZuNWNmd3FKUVQxMHRrN0RtdDNQRkRyZWEydm5RQ1VXWlF6dk1Kc3RNdjdvSGd5eHQ1YmNRWWI1U1A4MlZFR0h4U0ZSMEh0cFRiUGxXU1hXaUZOS0hWTjNyVGc?oc=5",
           "source": "samsung.com",
           "publishedAt": "2025-04-30T07:00:00.000Z",
-          "kind": "news"
-        }
-      ],
-      "whyItMatters": ""
-    },
-    {
-      "title": "2026년 11월 ICT 수출 778억 달러…역대 최대 실적 경신",
-      "span": "2024.01~2026.12",
-      "monthCount": 6,
-      "articleCount": 16,
-      "summary": "",
-      "headlines": [
-        {
-          "title": "2026년 11월 ICT 수출 778억 달러…역대 최대 실적 경신",
-          "source": "2026.12"
-        },
-        {
-          "title": "K-푸드+ 수출 120억 달러 돌파…역대 최고 실적 경신",
-          "source": "2026.11"
-        },
-        {
-          "title": "K-콘텐츠, 매출 157조·수출 140억달러 돌파… 역대 최고 실적 경신",
-          "source": "2026.02"
-        },
-        {
-          "title": "2024년 반도체 등 수출 역대 최대실적 달성",
-          "source": "2025.01"
-        }
-      ],
-      "articles": [
-        {
-          "title": "11월 수출 1,217억 달러…역대 최대 실적 경신",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE93ZjNUbzJ2dFBPY09NM28xOWU1U0t6akd2SmN5T3plTm5BamFHVmhPY1dqbmRKWEVOdzc0SWtZVEtKRmlKS05LaHVLWUY0em1nbW9JVXdLN2hYelFPTmp0S3RtU1NnWGPSAWtBVV95cUxPR3RObGJ4MXpwWEZiMFp2eC1zcnc1emR1Q09Gd05RQmdOUUhSRjV0M2R1SXdWT2w0ZUx5eVpJWnpwWTRuODhtZXFtRlZXdHVCU0tOeWxaR2czczV3ckhyRTZKc2lnWVIyaXB4NA?oc=5",
-          "source": "한국관세신문",
-          "publishedAt": "2026-12-15T09:01:00.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "수출 연 1조달러 돌파…K-푸드도 역대최고 실적",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wNEtOc3F1eWk0em1HZU5IS04zYlVEbHpjVFBPNENQRUxaMS1paTB6cXRhOXNNdW5ZVHhPa0t5d1V2bVdiLWF6WGlxY3NHS3YwTTFpV3hpM2lZZw?oc=5",
-          "source": "농민신문",
-          "publishedAt": "2026-11-21T08:00:00.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "K-콘텐츠, 매출 157조·수출 140억달러 돌파… 역대 최고 실적 경신",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9MWXFGY1dIV0dnSngzTU5yRERjdS1Lc1JjNUFhLVVtWWhLUmROb1YzdkpaWW83MHJyTVFwbHdMdjY0cWZLZzdHeThEZTAyTXJpaUFNRzQ0V1hGbWRtckkwdmlMZUZNeGJQdkE?oc=5",
-          "source": "파이낸스스코프",
-          "publishedAt": "2026-02-27T08:00:00.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "2024년 반도체 등 수출 역대 최대실적 달성",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1EWVRGWGp2ZUpMMldURHlFZFJIbDg0ZzB1NmFLbHlJV01MTnBmZWRvS1BGZUtXSmpqYUNTd1U0ZXFzbnJXMGhxMnVjTVN5YVVKdEZNSXotRzlNSDlhWEN4VS0yVFlQRFXSAWtBVV95cUxNM0x0VjFhZmp2UEFhX3o2SFl2cnE2U3AzRHlCMVRYaENlS3M2OWlaSUJrRGFJdDl3Rm1sZWNLaEJheTZnVnZzaUR1UFNOYTRFbUxEcmJ5Z09RdHBDMmlaYTdRRG50aEZ3aHpYUQ?oc=5",
-          "source": "인사이트에너지뉴스",
-          "publishedAt": "2025-01-01T08:00:00.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "2023년 K-소스류 역대 최대 수출 달성",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBtRHkxd3VOMTdNc21PMUEzSTI3Q3pmZGk1QmVOZVhoZXVSdDY5WnFUaUEybWt2c3ZvMC1IRkRVREpsdlNCVU9NRFgyemowTW4zLTVPLTRlQURLeDRkcjJDZzM1eFrSAWpBVV95cUxOeWc5UzhwTWVhUlJFM2ZqMXU4NTk4ZXFoMF9TVWxtVjdQYXFTeGdSUzdBQVQzbXNOZVZWaUgzWmcxbnZGR01QbFFtdFFQS3dzRDV0ZHNvbE56QnpkcHNLcmxEWXNVeDdZYmp3?oc=5",
-          "source": "한국관세신문",
-          "publishedAt": "2024-02-08T08:00:00.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "K뷰티 약진에···중소 화장품 수출 역대 최대 실적 냈다",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HNk5TSEpJSHBfN0ZlVHlIYzVOVVAxNUYtZlNGNlU3UlpyNERoel9Kb2JRSURJVE9Da1J2R2EzRzQyQ1paOFdGN2N6MVlqOWFXdTNOWEw4dnNuZ9IBX0FVX3lxTFBEYkh2alUyQWJiSUJzVFFGR09MR09TY05NQ0hycFNJUVJHVldzWFlfc19FTnphTm41VlVtTnBHTjVuQWZ1eGFIalNWcVhobWtwaHVNVE1wMFlNUjUxMnFB?oc=5",
-          "source": "경향신문",
-          "publishedAt": "2024-01-30T08:00:00.000Z",
           "kind": "news"
         }
       ],
@@ -779,6 +709,69 @@
       "whyItMatters": ""
     },
     {
+      "title": "11월 수출 1,217억 달러…역대 최대 실적 경신",
+      "span": "2025.01~2026.12",
+      "monthCount": 4,
+      "articleCount": 20,
+      "summary": "",
+      "headlines": [
+        {
+          "title": "11월 수출 1,217억 달러…역대 최대 실적 경신",
+          "source": "2026.12"
+        },
+        {
+          "title": "반도체가 견인한 수출…12월 초순 377억달러 역대 ‘최대’",
+          "source": "2026.12"
+        },
+        {
+          "title": "K-푸드+ 수출 120억 달러 돌파…역대 최고 실적 경신",
+          "source": "2026.11"
+        },
+        {
+          "title": "K-콘텐츠, 매출 157조·수출 140억달러 돌파… 역대 최고 실적 경신",
+          "source": "2026.02"
+        }
+      ],
+      "articles": [
+        {
+          "title": "12월 1~20일 수출 789억 달러…역대 최대 실적 기록",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5hQ3FseEltZXJrMEhiT0N6VkZQVTZYdW51ZDk4T2xFbndRSnFqN3lQLXVGdVFFZjNqMjhaU0pIbXVMeFdIWlB2M1hXZkJ3WGdLQ2xTb3VHeVViZw?oc=5",
+          "source": "서남투데이",
+          "publishedAt": "2026-12-21T03:00:00.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "12월 초순 수출 377억 달러, 전년 대비 83.4% 급증… 반도체 호조 속 역대 최대 실적",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBuX0dYa1lJQXgzbUdpbExheGdSTm1oeFZwTGhfUXJiRnJtZTlLa3pBenNDYjVVQ2l2QmI0bUtCNGRGczFyekNVd1VCNTl6VHpkaHNuVGxLRDNZSk5VSUREVXk4SlJ1NFk?oc=5",
+          "source": "기계신문",
+          "publishedAt": "2026-12-11T08:00:00.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "수출 연 1조달러 돌파…K-푸드도 역대최고 실적",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wNEtOc3F1eWk0em1HZU5IS04zYlVEbHpjVFBPNENQRUxaMS1paTB6cXRhOXNNdW5ZVHhPa0t5d1V2bVdiLWF6WGlxY3NHS3YwTTFpV3hpM2lZZw?oc=5",
+          "source": "농민신문",
+          "publishedAt": "2026-11-21T08:00:00.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "K-콘텐츠, 매출 157조·수출 140억달러 돌파… 역대 최고 실적 경신",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9MWXFGY1dIV0dnSngzTU5yRERjdS1Lc1JjNUFhLVVtWWhLUmROb1YzdkpaWW83MHJyTVFwbHdMdjY0cWZLZzdHeThEZTAyTXJpaUFNRzQ0V1hGbWRtckkwdmlMZUZNeGJQdkE?oc=5",
+          "source": "파이낸스스코프",
+          "publishedAt": "2026-02-27T08:00:00.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "작년 수출 6천838억달러 '역대 최대'…'44% 증가' 반도체가 견인(종합)",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12SzlRU1BrejNnUThUT0l3bEZlMzk0RUZZcGtmbkE5UElDOWdHZW1LNEZPUzJOckZIbUVIMjZxT20wZ3NzQWRxcjd5aWlYY2JTaXNYWEtMQ3oxZzTSAWBBVV95cUxNcVduZWhMRFNjR3ctXzhpbEQycTg2YjBJeTVsRkFXeng2UlQtekZjWTJoQ3dfZ2FQWHQyTnVuMkx6UmdPRjVSQkNndEpKQXhWT3FJMXVkUVI5Rnc3NjhXNWk?oc=5",
+          "source": "연합뉴스",
+          "publishedAt": "2025-01-01T08:00:00.000Z",
+          "kind": "news"
+        }
+      ],
+      "whyItMatters": ""
+    },
+    {
       "title": "기준금리 변동 추이",
       "span": "2024.07~2025.08",
       "monthCount": 4,
@@ -972,7 +965,7 @@
     },
     {
       "date": "2026.12",
-      "event": "코스피, 장초반 2%대 상승 5,100대 회복…코스닥 1%대↑"
+      "event": "11월 수출 1,217억 달러…역대 최대 실적 경신"
     }
   ],
   "outlook": ""

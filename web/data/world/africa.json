@@ -2,14 +2,14 @@
   "region": "africa",
   "label": "아프리카",
   "range": {
-    "from": "2026-12-15",
-    "to": "2026-12-21"
+    "from": "2026-12-16",
+    "to": "2026-12-22"
   },
-  "updatedAt": "2026-12-20T21:16:00.413Z",
+  "updatedAt": "2026-12-21T21:01:51.708Z",
   "ai": false,
-  "overview": "최근 1주 아프리카 관련 국내 언론 기사 186건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 정치 분야의 「스패로우, 'GITEX GLOBAL 2026' 참가… 중동·아프리카 사업 확대 박차」(기사 4건)입니다.",
+  "overview": "최근 1주 아프리카 관련 국내 언론 기사 130건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 0개, 정치 6개 이슈). 가장 많이 보도된 이슈는 경제 분야의 「MTN그룹, 남아공 증시서 3%대 하락 마감」(기사 4건)입니다.",
   "stats": {
-    "articles": 186
+    "articles": 130
   },
   "themes": {
     "economy": {
@@ -17,81 +17,49 @@
       "summary": "",
       "keywords": [
         {
-          "word": "중동",
-          "count": 7
+          "word": "마감",
+          "count": 17
+        },
+        {
+          "word": "상승",
+          "count": 11
         },
         {
           "word": "증시서",
-          "count": 5
+          "count": 10
         },
         {
-          "word": "마감",
-          "count": 5
-        },
-        {
-          "word": "수출",
-          "count": 4
-        },
-        {
-          "word": "기업",
-          "count": 4
+          "word": "주가",
+          "count": 7
         },
         {
           "word": "하락",
-          "count": 4
+          "count": 6
         },
         {
-          "word": "기회",
-          "count": 4
+          "word": "기록",
+          "count": 6
         },
         {
-          "word": "생계",
-          "count": 4
+          "word": "수출",
+          "count": 5
+        },
+        {
+          "word": "중동",
+          "count": 5
         }
       ],
       "items": [
-        {
-          "title": "방한 아프리카 스타트업, 국내외 기관·기업과 50여건 업무협약",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "방한 아프리카 스타트업 13곳, 국내외 기관·기업과 50여건 MOU",
-              "source": "Dosya Haber"
-            }
-          ],
-          "span": "12.16~12.17",
-          "days": 2,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "방한 아프리카 스타트업, 국내외 기관·기업과 50여건 업무협약",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04TFc3VDY0ZjRtVFBKWXU3MnRhczFaNWpvWV9ZbnBZUjZiV2gxZjF5WFhINE1OWEZzMTFyWlNNNFdjSlRfTFRoSnhGcEEwWWpJaGx2Rmt4dnF6MmfSAWBBVV95cUxOZ0ctODduaXU3UzJWNE9iRlJ4a1U3TVpOZFdlLWJhalJvcDl2SGVESE8wUDVOaU95RlpqZnFuejJtdHQyVmJ3bEp2QVg3akNLMUVEQ0NkNmd4eDdITWx0VXk?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-17T00:02:49.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "방한 아프리카 스타트업 13곳, 국내외 기관·기업과 50여건 MOU",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5TbGNEal8xLU1qdTRnRHVsYjBBdUxxdjhUaFk1RGxtQTVjb2ZHOHFYNElWcUM0RlQ3MXRQOTlEcEI5Sk1jbUtsdFBhNERHalZaVFBYU3hua05LbFpnVjFHdVR3cUt0NnpPX2taY1ZB?oc=5",
-              "source": "Dosya Haber",
-              "publishedAt": "2026-12-16T07:18:00.000Z",
-              "kind": "news"
-            }
-          ]
-        },
         {
           "title": "MTN그룹, 남아공 증시서 3%대 하락 마감",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
-          "span": "12.16~12.19",
-          "days": 3,
+          "span": "12.15~12.19",
+          "days": 4,
           "hasPress": false,
           "sourceCount": 1,
-          "articleCount": 3,
+          "articleCount": 4,
           "articles": [
             {
               "title": "MTN그룹, 남아공 증시서 3%대 상승세 기록",
@@ -112,6 +80,138 @@
               "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5QT2Z2TDlqTHYxdnlnek5oNF9CQ3QzdS1rcF9fQ3BEZGNKa2x1blE3aHdLM29QTFpiWHRBS3FOZXF1dEpJTVd6Wkp0QQ?oc=5",
               "source": "재경일보",
               "publishedAt": "2026-12-16T03:51:06.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "골드필즈 남아공 증시서 3%대 하락 마감 6만5200ZAc 기록",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBMSWUzTnY5YjZobndFR3BuNEVJOFd2QzZzNTlWNjRieHdpQUNUeTVOUDEzVE1NQkRJWlpvblFxOHQ0WnFwREFjM1M4MA?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-12-15T04:01:05.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "SK바이오사이언스, 남아공서 RSV 예방항체 임상 1b상 승인",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "SK바이오사이언스, 남아공서 RSV 예방항체 영아 임상 1b상 착수",
+              "source": "Dosya Haber"
+            }
+          ],
+          "span": "12.20~12.21",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "SK바이오사이언스, 남아공서 RSV 예방항체 임상 1b상 승인",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE45NE1HWUhOeVJHaWRzalVHbE8zUGlPblFwR1pYY1VvLVhvZFZLeVNZUTBrLUVpT1RBRkR0NHJ6a3hNcUtzNlE5aHVGVUhnenBRekIyQkxCWnNkUlUyemJ1WDRlT1FPVEtqNF9LZGZXQdIBc0FVX3lxTE8xeDZJWUhWbHhud1VzM201elp1V2FSX1ZfQ2RxUXoyRzFZQWF0LXhBcTgwclZFWFJwenBWWU9sdm1Cc0lPa0hjMmxkSXZ4WUxXLXQ4VkRMbTFBaHhtbTF4eXpiWDZkNUdBTllpUzY3ak1kZUE?oc=5",
+              "source": "화이트페이퍼",
+              "publishedAt": "2026-12-21T02:32:29.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "SK바이오사이언스, 남아공서 RSV 예방항체 영아 임상 1b상 착수",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBGaTA0RjZEQm1ZVjlLMG1jWGFqcE4tdVFkZXY0M0poZWhOUTdlU0NFenJaWkwteXdjUktHMXYxMFAxN3M5dHdUaW5FRlc1cXpzbFNRdlM1VkhKSl9hdC1STlJoM1BXR1B5TURsT1VB?oc=5",
+              "source": "Dosya Haber",
+              "publishedAt": "2026-12-20T07:36:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "미 G20 정상선언서 아프리카 명칭 빠져…시민단체 의제 축소 지적",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "美 G20서 '아프리카 이슈' 축소 지적…정상선언서 'AU' 표기만",
+              "source": "연합뉴스"
+            }
+          ],
+          "span": "12.21",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "미 G20 정상선언서 아프리카 명칭 빠져…시민단체 의제 축소 지적",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE40OUNBN0g0Y3FXUFFyMVhkcUl0VUxhMXVGUzdnVVNuSGZGM0E4STZiREFISzNGbFR0WGx6R1FFbjlKY0tQa0Y4TjJvM09ELVRlNVFQUk1yRDF2aWdpSXZDb205aUlMS2J0NVNzXy1ZMA?oc=5",
+              "source": "전남일보|진일보",
+              "publishedAt": "2026-12-21T00:38:10.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "美 G20서 '아프리카 이슈' 축소 지적…정상선언서 'AU' 표기만",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TOF9sNjFqTUFIcVJQSE9yWW45eE9XcEdtVmFxeDZaOXZhMnJTVkxvNEZjMVUxRndIVzdTNV91ZFVrWE1CRDJFdjlnWnRqRURxeVNTelR0QjBSS3PSAWBBVV95cUxOS1dtUjFMYVp0eUU3TWVtZlc2TjdUT1UwMU1aTUdsMWw2SVlsQUk3UjhKSDBZaHE4and1LUlCXzNRTlNfdGFXU243Nl9jZHFjRUJuZG5qbWlBcW1wQVlGZXE?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-21T00:17:36.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "에어버스, 프랑스 파리 증시서 3.90% 큰 폭 상승 마감",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "12.22",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "에어버스, 프랑스 파리 증시서 3.90% 큰 폭 상승 마감",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBONXlVMG1KSE9EanR2TUhDbWNtdmJ4LVJMRjNlRHdrdXdzc2Z5Mm1VS0JPMHVwbldvZmpRV2ptdDZzTG9LOWp2aS1ZTQ?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-12-21T17:51:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "프랑스 르노, 파리 증시서 4.51% 큰 폭 상승 마감",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5POWh1SWVuMlpJYkpFdEp6OTNmQTFMMXo5SFZRcnJqZHBFTmswcWFoTlpWVnpuOThmdV9wZzlaNTlyREpjNEpLbG5XRQ?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-12-21T17:25:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "스텔란티스, 파리 증시서 5.40% 상승 마감",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ocGtVZHFnT1R2RE5aaEYtRHBmcjZYWWctcU1zREVwcDcxc1I0SFAwc2VZazE5QjFLNnptb1FqdDVqOThCbXZteU9ndw?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-12-21T17:05:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "티센크루프 주가 4.53% 상승 마감… 10.36유로 기록",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "12.22",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "티센크루프 주가 4.53% 상승 마감… 10.36유로 기록",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5nVlhjRGxKazJzZXpybVJlQWZBd3Y4cGhsNU04QW9aMk9Pd1FzSVdPMG9PTjBKSmFLRERyODBPOE1iWW96SmxQMmtkNA?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-12-21T17:46:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "울워스 주가 1.03% 상승 마감…36.30랜드 기록",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1UN3ZWb1p6S09kQ0c4SHVTNmZOdHFERnc0eWNQWFpfUm1ZV2JUUjhCR040SjdCM1RIaWZTTHdOSkJ6RGNYdkQ0b1Fybw?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-12-21T16:58:00.000Z",
               "kind": "news"
             }
           ]
@@ -142,263 +242,14 @@
               "kind": "news"
             }
           ]
-        },
-        {
-          "title": "성남시 “삭감된 민생예산 되살리기 위해 모든 행정적 수단 강구할 것”",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "12.20",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 1,
-          "articles": [
-            {
-              "title": "성남시 “삭감된 민생예산 되살리기 위해 모든 행정적 수단 강구할 것”",
-              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1jSm5MOXo0bWFsdHRYZC1uMmpTX3NOZ1lnNVRNX1R2RWZpalI0V1NSUlhUejlBeVBQN09YeXhtdEk3V05sZWVYcEg3ZGYtQldOY3dIbnBQN1F6RHFCMG1NSWtfQTTSAWdBVV95cUxQQUpnOUxzOTA3aWRFb1loSGFja2FmVWJLeG5nblAzcnpCZ2lMNnJnZHFzSzJJZmVWN1h4Z3RSQ3c4UkowUUd1T0pnZFNNdVVwWDNxMlBvOHZBTnNqNjRtLTJUM2J4bE40?oc=5",
-              "source": "국민기자뉴스",
-              "publishedAt": "2026-12-20T10:00:00.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "AfDB-KIEP 2026 아프리카 경제전망 세미나 개최 | 연구원동정 | 연구원소식",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "12.20",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 1,
-          "articles": [
-            {
-              "title": "AfDB-KIEP 2026 아프리카 경제전망 세미나 개최 | 연구원동정 | 연구원소식",
-              "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWEQ1ZjYtZlNDb1VKTDBhbldvdUQ1TnNWZTVDajNzbGFkQnFwZXpSM2owQ0pXeFFHa0dNVnFFMGJuSWlwSEVzd0treU85d2VMcF9nSlhlSVhORVp6MUtpUHZ2YldKNVhNekVDdVBlUTJ3WU45SEdUUkdwYVhxS0d4TzRjcXhuYzJlUVp0ZHl6elVRSjJITUpldkRoVW5FLVlObzFCRU5SUUdjZHZoNVNIU3JPdnBCQVNSRjRXR0RvYlhpM2g0YVlVWkQzNlZSQQ?oc=5",
-              "source": "대외경제정책연구원",
-              "publishedAt": "2026-12-20T09:53:37.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "중국 '델타 포스' 이용자들, 저렴한 비용으로 '골드 파밍' 맡길 아프리카 청년 게이머 찾아",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "12.20",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 1,
-          "articles": [
-            {
-              "title": "중국 '델타 포스' 이용자들, 저렴한 비용으로 '골드 파밍' 맡길 아프리카 청년 게이머 찾아",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBieXpHcFE2R2VsQ3VhLXZBS25pOTFfVnRaZVVwQVI5TWdGcHhDUzY5WmZVOUx2OVRfVFBhM3Q2WWtWOVdFZGp3VWtZZ2FnQ05uR3NLZFRiR2NMRVNoR0HSAWNBVV95cUxNb1oydk5iVEtzRlZWUXNnWkZXWjFCX2gxSkxKbU1LaXAzRU5vUDBjSjBVTnV4NnBNVVdaSXlZLTZCOFpTTk5vVHJXLS1qN2xtZG55clZJand2cm01LW1MNU56TDQ?oc=5",
-              "source": "BBC",
-              "publishedAt": "2026-12-20T08:09:47.000Z",
-              "kind": "news"
-            }
-          ]
         }
       ]
     },
     "war": {
       "label": "전쟁·안보",
       "summary": "",
-      "keywords": [
-        {
-          "word": "드론",
-          "count": 7
-        },
-        {
-          "word": "이란",
-          "count": 7
-        },
-        {
-          "word": "반군",
-          "count": 6
-        },
-        {
-          "word": "참전용사",
-          "count": 4
-        },
-        {
-          "word": "수단군",
-          "count": 3
-        },
-        {
-          "word": "사망",
-          "count": 3
-        },
-        {
-          "word": "대통령",
-          "count": 3
-        },
-        {
-          "word": "전운",
-          "count": 3
-        }
-      ],
-      "items": [
-        {
-          "title": "“수단군 드론 공습에 반군 캠프서 160명 사망…내전 격화”",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "\"수단군 드론 공습에 반군 캠프서 160명 사망‥내전 격화\"",
-              "source": "MBC 뉴스"
-            },
-            {
-              "title": "수단군 드론 공습…반군 최소 160명 사망",
-              "source": "재경일보"
-            }
-          ],
-          "span": "12.15~12.16",
-          "days": 2,
-          "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
-          "articles": [
-            {
-              "title": "“수단군 드론 공습에 반군 캠프서 160명 사망…내전 격화”",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE10MjhPdmdlbjZLT0dORWExRHBhOWtZd0Fvd2xGbDg1cXN6QVAxbTY2dUo3aDFxRUxtb0loQ3dKLXF5dUY5WGVEUW9NSW1sYm9OVUlMUmhiVElCVlU?oc=5",
-              "source": "KBS 뉴스",
-              "publishedAt": "2026-12-15T15:16:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "\"수단군 드론 공습에 반군 캠프서 160명 사망‥내전 격화\"",
-              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KOTdYM1pBa21GY0I3c1AxM25IZ05xQWZmNVU5Mm03VFhHWHRlc1NmOVNjSzNocTRYQWMwN2dZVFZKQzJOUzAtWWFxLXJBU2lVRnA3WmNpMm1OUUh6c3VSSEhPYlN0Z1I0OXM4c3FhZ1JZNXgxU1HSAXZBVV95cUxPekRfQ041bTRjNXBJbF9USkhibUtrQnJIalFkODY0UE80ZlZ1RzFyOENFWmNkdkY1WENsUGE0MkMzOFlmUEhiQW96dllFWnh5b29ES2tVV2h0dWU2VVhsMzlUcDN2Um1uNURrbVI4Z3hEbkt1ZEVR?oc=5",
-              "source": "MBC 뉴스",
-              "publishedAt": "2026-12-15T14:10:11.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "수단군 드론 공습…반군 최소 160명 사망",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE11bVVSNDU5czR5Vm5FczVld054cjk1RUNSaG5zMzc2N0Q2cXhZWGd6WFpnTWd2SDJhZm1nbzRGcFhRY0M2ZDI1WjVxOA?oc=5",
-              "source": "재경일보",
-              "publishedAt": "2026-12-15T13:43:47.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "세계 전쟁 65건…2020년대 끝난 전쟁 평균 27년",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "세계는 '끝없는 전쟁' 시대…2020년대 종식된 전쟁 평균 27년",
-              "source": "연합뉴스"
-            }
-          ],
-          "span": "12.16",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "세계 전쟁 65건…2020년대 끝난 전쟁 평균 27년",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBjTVItMjl6a21WMWt6Tkc1THhmZlozUTJvYldkSzEtZU1jQWVGSm1jblc3QzRKeGRnT0l3bG5Nak9wYUZZcWZzclkyVQ?oc=5",
-              "source": "재경일보",
-              "publishedAt": "2026-12-15T23:44:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "세계는 '끝없는 전쟁' 시대…2020년대 종식된 전쟁 평균 27년",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hbWtxYmpwWGZMZmR6dDFvN3Z6Mk9SeURZQzIwRFlTOTVfSVRGUkhGOXRrLXRjdEY3ZEpsWGtBakdEdlpEdmcxTVB6VUl5RW02SnJWVGpYSTl2R1XSAWBBVV95cUxQNThzR3hia3kzUGotSURlVVZDWkhJZFcxdU5mLUN1c3ZHRmtSc0N2R255Q1pHVUduQ2kzZVBuWGFvQUYzaElRdzRHR1JGa0pxUGxjRm9YRDN6aHdySEpDQ3Q?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-15T23:37:45.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "反헌법적 수단으로 정치 위기 넘을 수 있다고 기대한 대통령",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "12.21",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 1,
-          "articles": [
-            {
-              "title": "反헌법적 수단으로 정치 위기 넘을 수 있다고 기대한 대통령",
-              "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQczZ4dkpVUTdMUUlnUTFGS0tRUU9KY0pqRXJteFlpdExfd294aGZITkt3SkNmQ1A4dE5hTTBWVGQ4WWNac2dOUVR6cUl0enhDS09MVGhiMkhtYndIS2lfaTdpYWVDNDlXQkJmZWdrZ3hmTXZHRVhxNzR2VlBzZ2RtOEJmQXA?oc=5",
-              "source": "조선일보",
-              "publishedAt": "2026-12-20T19:06:22.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "사우디 연합군 \"후티 드론, 제다 LPG 회사 공격\"",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "12.20",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 1,
-          "articles": [
-            {
-              "title": "사우디 연합군 \"후티 드론, 제다 LPG 회사 공격\"",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1JWUFzbWJFUnBERGFLdGZwVFNHek1EWDFKX3liUHZEQ004dm5aSGpzazZVeGV3X2hDWU9pQ0o2NGp2YUY2RHNndTMtTFJfZkZhVm5ydUZVTUhGRGNaUS1LTng1eDVHSGh3UDM3Y1FvNWIwdHpS?oc=5",
-              "source": "연합뉴스 한민족센터",
-              "publishedAt": "2026-12-20T14:31:02.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "카리브해에 감도는 전운…미 해병대 관타나모 훈련 Vs 쿠바 방어 계획 강화",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "12.20",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 1,
-          "articles": [
-            {
-              "title": "카리브해에 감도는 전운…미 해병대 관타나모 훈련 Vs 쿠바 방어 계획 강화",
-              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0zYVFRaDhnR3NCZ3FZc29QT2s0MkJaN251bktaY0xJM3RNUWhqWmVnWHNQRGNtN1F3V0NYT1FmeHVoWVZRb3RBMThEZXl2MXdIbkN0aHFXREJhQ1BiVXVGVEtB?oc=5",
-              "source": "매일신문",
-              "publishedAt": "2026-12-20T05:31:12.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "이브라힘 트라오레… 크리에이터들이 부르키나파소로 몰려드는 이유",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "12.20",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 1,
-          "articles": [
-            {
-              "title": "이브라힘 트라오레… 크리에이터들이 부르키나파소로 몰려드는 이유",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1hdDlGV29ERzZDcC1UNGIwWGpLODM0NzJHQVZOeXV6ampBYlVmaS1ybEJkWnZPcjBRaUFVS1lTbDNZVVBVUEJmWDNZWlBxQjNTeUhUUHRQWXdjNlJVanfSAWNBVV95cUxQRGF5dV9aN2xucFNfVlVSdDdvcXc5ejByYnZQRW9NbDRzbGlaczhJY3E0eDJrY0F6VFVpU2tweDcxQ2pJNEVwQ0NIcnhDdjZpSTlKZ2JHd2hka0hPVEVYeTlBVm8?oc=5",
-              "source": "BBC",
-              "publishedAt": "2026-12-20T02:46:42.000Z",
-              "kind": "news"
-            }
-          ]
-        }
-      ]
+      "keywords": [],
+      "items": []
     },
     "politics": {
       "label": "정치",
@@ -406,22 +257,26 @@
       "keywords": [
         {
           "word": "트럼프",
-          "count": 7
+          "count": 6
         },
         {
-          "word": "모든",
+          "word": "이스라엘",
           "count": 5
         },
         {
-          "word": "스패로우",
+          "word": "러시아",
           "count": 4
         },
         {
-          "word": "참가",
+          "word": "AI",
           "count": 4
         },
         {
-          "word": "중동",
+          "word": "예산",
+          "count": 4
+        },
+        {
+          "word": "성남시",
           "count": 4
         },
         {
@@ -429,93 +284,39 @@
           "count": 3
         },
         {
-          "word": "정상회의",
-          "count": 3
-        },
-        {
-          "word": "핵심",
+          "word": "광물",
           "count": 3
         }
       ],
       "items": [
         {
-          "title": "스패로우, 'GITEX GLOBAL 2026' 참가… 중동·아프리카 사업 확대 박차",
+          "title": "미 G20 정상선언서 아프리카 명칭 빠져…시민단체 의제 축소 지적",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "스패로우, ‘자이텍스 글로벌 2026’ 참가…“중동·아프리카 사업 확대 박차”",
-              "source": "테크월드"
-            },
-            {
-              "title": "스패로우, ‘GITEX GLOBAL 2026’ 참가…중동·아프리카 SW 공급망 보안 시장 공략",
-              "source": "데일리시큐"
+              "title": "美 G20서 '아프리카 이슈' 축소 지적…정상선언서 'AU' 표기만",
+              "source": "연합뉴스"
             }
           ],
-          "span": "12.14",
+          "span": "12.21",
           "days": 1,
-          "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 4,
-          "articles": [
-            {
-              "title": "스패로우, 두바이 '자이텍스 2026' 참가…중동·아프리카 시장 공략",
-              "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBma1p5dnlsdFg0UE5DZnA4MGxEaTVyTVFTR1FRZEF5NElxRkhlUXVXWWp2SGtjRmhQV1lrREdneENrVGFOQUtSaHA4VlQyQQ?oc=5",
-              "source": "전자신문",
-              "publishedAt": "2026-12-14T05:28:59.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "스패로우, ‘자이텍스 글로벌 2026’ 참가…“중동·아프리카 사업 확대 박차”",
-              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9CMjk4SklvRlpRcXNOUElBeFh4Z1p0SGlObTBjTEdhRE9hd3ROWHE5d1NLTkkwT1ZCT3NTbVROd2VqbzRMWUFtdHkzZXMySlRuVGdzbVNTWFp6OXFmZFZESWlCUFAxdElP?oc=5",
-              "source": "테크월드",
-              "publishedAt": "2026-12-14T04:40:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "스패로우, ‘GITEX GLOBAL 2026’ 참가…중동·아프리카 SW 공급망 보안 시장 공략",
-              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3dklBMlpNRDgtQm5tZ0JHR1plOW5vaHBIZWxtbHY4dUFKWGFMTWxjd3VFd1p2Y01sNm5xYUJOYzZILXN1OHFGMDNQSGZpYW1VVHlCNHpWbk1NaVV6cmVWRVdNaDN5Rml6ODd6bw?oc=5",
-              "source": "데일리시큐",
-              "publishedAt": "2026-12-14T01:30:42.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "스패로우, 'GITEX GLOBAL 2026' 참가… 중동·아프리카 사업 확대 박차",
-              "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8wN1loUkVua1hxOC1EYVk3NWwyUXZIRkM4SXB4SVRfZk5DSGt1Q2FYdllmLXptM0M2OEQ1OFdhVHQzT2lvVWd3WWxEdWw3UQ?oc=5",
-              "source": "전자신문",
-              "publishedAt": "2026-12-14T01:36:07.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "여수시의회 민덕희 의원, 교통약자 이동권 보장 위한 조례 전부개정안 본회의 통과 > 뉴스",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "여수시의회 민덕희 의원, 교통약자 이동권 보장 위한 조례 전부개정안 본회의 통과",
-              "source": "한국미디어뉴스"
-            }
-          ],
-          "span": "12.14~12.19",
-          "days": 2,
           "hasPress": false,
           "sourceCount": 2,
           "articleCount": 2,
           "articles": [
             {
-              "title": "여수시의회 민덕희 의원, 교통약자 이동권 보장 위한 조례 전부개정안 본회의 통과 > 뉴스",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5OVjRLczR6WXZfSXFRYTBSek5aRlNBVGtJZFZveGZ3NHMxa1dKSkR3ZkxRN01nYTVJOEx1ckZ0SE0wSWJibElqSlZqSQ?oc=5",
-              "source": "더코리아",
-              "publishedAt": "2026-12-19T03:36:28.000Z",
+              "title": "미 G20 정상선언서 아프리카 명칭 빠져…시민단체 의제 축소 지적",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE40OUNBN0g0Y3FXUFFyMVhkcUl0VUxhMXVGUzdnVVNuSGZGM0E4STZiREFISzNGbFR0WGx6R1FFbjlKY0tQa0Y4TjJvM09ELVRlNVFQUk1yRDF2aWdpSXZDb205aUlMS2J0NVNzXy1ZMA?oc=5",
+              "source": "전남일보|진일보",
+              "publishedAt": "2026-12-21T00:38:10.000Z",
               "kind": "news"
             },
             {
-              "title": "여수시의회 민덕희 의원, 교통약자 이동권 보장 위한 조례 전부개정안 본회의 통과",
-              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1pVVhaRE80ZFJ0d05PODhzalFEVUYxbU94dTlFTWxVYzAwUkNQR01BbzFVT0tZSVY1aE44YWpMN19yZzk3NVlpOFZqNUZSSW9nZlRYdEVvUUpGOENlNHplT1B3Mkk3dw?oc=5",
-              "source": "한국미디어뉴스",
-              "publishedAt": "2026-12-14T07:30:40.000Z",
+              "title": "美 G20서 '아프리카 이슈' 축소 지적…정상선언서 'AU' 표기만",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LV21SMUxhWnR5RTdNZW1mVzZON1RPVTAxTVpNR2wxbDZJWWxBSTdSOEpIMFlocThqd3UtSUJfM1FOU190YVdTbjc2X2NkcWNFQm5kbmptaUFxbXBBWUZlcdIBYEFVX3lxTE5LV21SMUxhWnR5RTdNZW1mVzZON1RPVTAxTVpNR2wxbDZJWWxBSTdSOEpIMFlocThqd3UtSUJfM1FOU190YVdTbjc2X2NkcWNFQm5kbmptaUFxbXBBWUZlcQ?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-21T00:17:36.000Z",
               "kind": "news"
             }
           ]
@@ -553,7 +354,79 @@
           ]
         },
         {
-          "title": "反헌법적 수단으로 정치 위기 넘을 수 있다고 기대한 대통령",
+          "title": "아프리카 흔드는 러시아 삼각파도…'군사·광물·반식민'",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "아프리카 흔드는 러시아 삼각파도…＇군사·광물·반식민＇",
+              "source": "한국경제TV"
+            }
+          ],
+          "span": "12.15",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "아프리카 흔드는 러시아 삼각파도…'군사·광물·반식민'",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XNTBhMGxuMWVXQ3dRelhEaVpyM3JSY1cxdC1lVk1QZFlYTU5KZzdGMzYybnhybUZVdWRnQzF6dlJYYUk2bjVJSjV3a05rWGtFcEZKZmFnRDN3VlnSAWBBVV95cUxOaGZnaW9YYmE3c0hhVjIxVWR4TDB3T1BqMW9pbHQ2V3VkTDVFbVdqSFlVeUMyaGpnMnZNb2xPMkQ1S0NlYlpZNDRWck13eXkzZ3laQmFsYXJ6Y2Q3QkwzUmo?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-14T22:00:04.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "아프리카 흔드는 러시아 삼각파도…＇군사·광물·반식민＇",
+              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQ3FiMHBFYkJJRm5PcTZNWjFXcmhvamF2Q1NTZTRYbmVNLURwdnNseDY2WW02U3BUUEN3M3M0SjQ4VjFNOUhsNUFKLVUwX3lqcEtUMkZkM1lSREMydkVEc05SY0pSTHFfbHktUlI5T1dVanVUdnUyQldEWnFTSXQ1bA?oc=5",
+              "source": "한국경제TV",
+              "publishedAt": "2026-12-14T22:00:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "이스라엘 총리실 \"트럼프-아이젠코트 회담, 이란 핵 대응 집중\"",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "12.22",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 1,
+          "articles": [
+            {
+              "title": "이스라엘 총리실 \"트럼프-아이젠코트 회담, 이란 핵 대응 집중\"",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5SX1BVd2lSWUtFa0Zta3Q5ZkVGSUVfakpXTnk3VE50c0h1T09yaTg2aXBaYmJTX0x2OTR4a1cxSlU3ODFjWlFtVWJaMFJLeXlGelRobFUzd253dndqS3lyaVdlb2NGZG9aZEd3S0hFS242S1Jf?oc=5",
+              "source": "연합뉴스 한민족센터",
+              "publishedAt": "2026-12-21T18:17:33.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "남아공, 미국 핵심광물 우선 공급 제안에 제동…통상협상 난기류",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "12.22",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 1,
+          "articles": [
+            {
+              "title": "남아공, 미국 핵심광물 우선 공급 제안에 제동…통상협상 난기류",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZQzRWV0Mwdy1pakhyeDJ4X3ZzYnd2VU1OazBKSW5jN0lYSVhXRzlFX1ljd09ISWx6RjhZMDZTME5tWW1kVWllVzF2bmJmRDNKUldob1JjMlF0OXVYM3ZWMEhLVUJreXJy?oc=5",
+              "source": "국제통상신문",
+              "publishedAt": "2026-12-21T16:48:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "국힘 시흥시의원들, 사법부 독립 촉구…이 대통령 재판 재개 요구",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
@@ -564,50 +437,10 @@
           "articleCount": 1,
           "articles": [
             {
-              "title": "反헌법적 수단으로 정치 위기 넘을 수 있다고 기대한 대통령",
-              "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQczZ4dkpVUTdMUUlnUTFGS0tRUU9KY0pqRXJteFlpdExfd294aGZITkt3SkNmQ1A4dE5hTTBWVGQ4WWNac2dOUVR6cUl0enhDS09MVGhiMkhtYndIS2lfaTdpYWVDNDlXQkJmZWdrZ3hmTXZHRVhxNzR2VlBzZ2RtOEJmQXA?oc=5",
-              "source": "조선일보",
-              "publishedAt": "2026-12-20T19:06:22.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "AI 상시 감시로 해킹 막는다? \"약점 찾아도 방어 수단 제공해야\"",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "12.21",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 1,
-          "articles": [
-            {
-              "title": "AI 상시 감시로 해킹 막는다? \"약점 찾아도 방어 수단 제공해야\"",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5DbjhCZGdvRFRRc1pqM05RbWExZ2txeV9OY1M2TnFwWnRNVEV4dmNtc2ZRQm9QOGJmODlsNno2WXJ4VDJpTG9yRllnT2hxYW1UMTY1SWJYMlY3TEhNX2hmb1VMQjNHd0XSAWxBVV95cUxPUzZlcnVuV0RlOTM4cGkwUnd6aDBQQlRFSlJzeXJ2VXRpZ2VreHJtQWxfYlRPMWdMNGVBblFGeHE4NFFrSUdNb21kai1RZjF2aDZnZi1IczF6QVAtMnZkWjJoM0dxTTdoUjN5OW4?oc=5",
-              "source": "머니투데이",
-              "publishedAt": "2026-12-20T17:00:44.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "‘비정상회담’ 아킴 \"남아공, ‘똑똑’ 클릭 소리 내는 언어 있다\"",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "12.20",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 1,
-          "articles": [
-            {
-              "title": "‘비정상회담’ 아킴 \"남아공, ‘똑똑’ 클릭 소리 내는 언어 있다\"",
-              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1wSnN6NWJacmVWX0NVcVhrY24taU5nMHNDN1k1d2d6ZjhGVm1rWXlpSDNIdjZEYzBnY0ctRDNFTnZURVdZUGFqLWhpU05NQ1huU2tDNg?oc=5",
-              "source": "JTBC",
-              "publishedAt": "2026-12-20T11:02:38.000Z",
+              "title": "국힘 시흥시의원들, 사법부 독립 촉구…이 대통령 재판 재개 요구",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5kaGR2bTRJZWFsa09VLUdpVF95Y3d1MEUwcGRIdVJZT0tVVHAzbWhIcUpKRFh5YnE0cUVQSE9BUVlMNFJvaVYzMlk3U28ydG9WQUJtYmxrTk9SVkVYYWc?oc=5",
+              "source": "시흥타임즈",
+              "publishedAt": "2026-12-21T08:07:47.000Z",
               "kind": "news"
             }
           ]

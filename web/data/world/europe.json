@@ -2,14 +2,14 @@
   "region": "europe",
   "label": "유럽",
   "range": {
-    "from": "2026-12-15",
-    "to": "2026-12-21"
+    "from": "2026-12-16",
+    "to": "2026-12-22"
   },
-  "updatedAt": "2026-12-20T21:15:56.576Z",
+  "updatedAt": "2026-12-21T21:01:47.904Z",
   "ai": false,
-  "overview": "최근 1주 유럽 관련 국내 언론 기사 252건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 경제 분야의 「유럽중앙은행, 기준금리 0.25%p 인상…연 2.75%로」(기사 12건)입니다.",
+  "overview": "최근 1주 유럽 관련 국내 언론 기사 156건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 0개 이슈). 가장 많이 보도된 이슈는 경제 분야의 「중국, 한·미·EU산 합성고무 반덤핑 관세 5년 연장」(기사 9건)입니다.",
   "stats": {
-    "articles": 252
+    "articles": 156
   },
   "themes": {
     "economy": {
@@ -18,194 +18,76 @@
       "keywords": [
         {
           "word": "인상",
-          "count": 37
+          "count": 20
         },
         {
-          "word": "동결",
-          "count": 17
+          "word": "상승",
+          "count": 11
         },
         {
-          "word": "기준금리",
-          "count": 16
-        },
-        {
-          "word": "유럽중앙은행",
-          "count": 13
+          "word": "한국",
+          "count": 10
         },
         {
           "word": "ECB",
           "count": 9
         },
         {
-          "word": "상승",
+          "word": "합성고무",
           "count": 9
         },
         {
-          "word": "깜짝",
+          "word": "반덤핑",
+          "count": 9
+        },
+        {
+          "word": "연장",
           "count": 8
         },
         {
-          "word": "긴축",
+          "word": "미국",
           "count": 8
         }
       ],
       "items": [
-        {
-          "title": "유럽중앙은행, 기준금리 0.25%p 인상…연 2.75%로",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "유럽중앙은행, 에너지 물가 압박에 기준금리 0.25%p 전격 인상",
-              "source": "제민일보"
-            },
-            {
-              "title": "美 이어 유럽중앙은행(ECB)도 금리 0.25%p 인상…올해만 세 번째",
-              "source": "https://www.sisaworld.kr/"
-            },
-            {
-              "title": "유럽중앙은행, 올해 세 번째 금리 인상 0.25%p↑‥예금금리 연 2.75%",
-              "source": "MBC 뉴스"
-            }
-          ],
-          "span": "12.17~12.18",
-          "days": 2,
-          "hasPress": false,
-          "sourceCount": 11,
-          "articleCount": 12,
-          "articles": [
-            {
-              "title": "유럽중앙은행, 에너지 물가 압박에 기준금리 0.25%p 전격 인상",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5QYTdWcnRneTVUZmNVcW44eE1lNWhEakZNLVhNYkJ5X1FXcUFJQzdTd1VaRFdUdVBqenNoMHJyWVFwUTZrajE1OXNCUmMyYnB1cUdPdm01ZC00VUxzN3Q4MzBRd3hPUmM?oc=5",
-              "source": "제민일보",
-              "publishedAt": "2026-12-17T18:10:57.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "美 이어 유럽중앙은행(ECB)도 금리 0.25%p 인상…올해만 세 번째",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBUbkwxUUlfZ3hZYXBHUkl2dnpXRGh4VURwRDYxRHZCUzY1cTFGOGQzTVJLX0VaZUNyMTRWLTJjdXk3c00xMzl3cVBpd3VtU05PZV82OWMybFFYRGxqTEVsSENLTml0Rm5LeVE?oc=5",
-              "source": "https://www.sisaworld.kr/",
-              "publishedAt": "2026-12-17T14:52:24.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "유럽중앙은행, 올해 세 번째 금리 인상 0.25%p↑‥예금금리 연 2.75%",
-              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5sRS1zNktBMzJHUHBzZFpPRWk1TXpicGlwTjFteEtfM3R6aWlRaExhVmZRelFqWFBHQW4xY0I3Z0NERnIyNFZtck9qOU5UOExPcGxZekw3bHEyc1Ztb2dobGxMa0F2WHlfUVBlQXZzVGZQMkNyMmfSAXZBVV95cUxPZE1IYmpaVnFfc2pWVXh0ZjZ1QWpnVDNJR25FdlJkR1RuMGRob2g2YlRvUlNDS2ZDUTJzaDNDSElNc1IyOU1xa1U3OHN0WmZMcVd5emc4SThKWnBKRTNpT2JnRTBMOHBKOXVxRFFLYV9yLVFHSGZR?oc=5",
-              "source": "MBC 뉴스",
-              "publishedAt": "2026-12-17T14:45:24.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "유럽중앙은행, 예금금리 연 2.75%로 인상…올 들어 세번째",
-              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaWMzR0xHUjR0Y0g2WW02akcwTDNYT25TRzBWZUptZzVkcXRuQnp0ajlqVUVnQXhDZkJXSFdXM0pjNWVSSVBpWmpmd3VJMG5abjJHbjF5RjdTT0dvQ080ZS0wYkZHTHF4Z2NqSldYYjBBYVRiLU4teGVsVUFET3dhbUZR?oc=5",
-              "source": "한겨레",
-              "publishedAt": "2026-12-17T14:42:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "유럽중앙은행, 올해 세 번째 금리 인상…물가 안정 2029년에나",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5mel9qc3lHOWFCb3FZSE9vYUZHTGg5VDV2MHc5RUd2WHNxRVlWRUN5MWR0emZYbHVEUlRNZVF6cGs0NkV5dnByREpobHZiRW5BUkQ4T1dhTUZoVVFoOHNZWHBHWWFpaXgwdXc?oc=5",
-              "source": "OBC 뉴스",
-              "publishedAt": "2026-12-17T14:21:33.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "엇갈린 유럽 중앙은행 금리 판단… ECB 2.75%로 인상, 영국은 4% 동결",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLdW11N05pRFVBNTNKS2tDVUw3RzNGc1NEOFFnTlF2SWhvUXl3ZE9pR1JTQlJnMkNENDE1WFV0NmF1dEJ2S3dHX1A4WWxXakM5cW5JOUM1WElyWjdLMllUX2dSOEhkUm5WS0FKWE9B0gFzQVVfeXFMTjluZm5NZ1NRcnN5dTZCRTBwWE82aEx4azRqQ1ZHTzUtRHU0UkpNMmM0ekxySWNHb0dMRHU1V2xhVGFHZGxWRWdjcEM2ck1SLVNla0xNU2pURDNHVWdFNUVxMlpvaUJPNURXSF85enlFZVlPSQ?oc=5",
-              "source": "한국일보",
-              "publishedAt": "2026-12-17T14:00:00.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "영국 기준금리 연 4%로 깜짝 동결",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "영국 기준금리 연 4%로 깜짝 동결‥\"내년 초 인상 가능성\"",
-              "source": "MBC 뉴스"
-            },
-            {
-              "title": "영국, 기준금리 안 올렸다…연 4%로 ‘깜짝 동결’",
-              "source": "문화일보"
-            },
-            {
-              "title": "영국은행, 기준금리 '깜짝 동결'…\"내년 초 인상 가능성\"",
-              "source": "블루밍비트"
-            }
-          ],
-          "span": "12.17",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 8,
-          "articleCount": 9,
-          "articles": [
-            {
-              "title": "영국 기준금리 연 4%로 깜짝 동결‥\"내년 초 인상 가능성\"",
-              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56SmF1WmFtdkpxWGlzVGRJNEdfTjJUYllfRWdfWVhUdzhWNDY0Ti1IUG1DN0ZhMjhqdGtsSkFFeGxaRTlUY0p1dWVhMWVud3BjMGJ6TFd3cGQyWGt5a1dFbjZ3QlM3SURCWXpTZ0ZqS0VrN0hLOGfSAXZBVV95cUxNazJSR28yOUd1MVR4bWhNdGl0Q1hNeHp5aU9MMXJNMk9peFhZLVhMY0hYVENWTjNJOURfT3pudDdUWDVZQ2pzYVE2VFFzQm10dl80VWNUdGFfMGtPcmE5dl96b05HNzJ2U3VHUzYxQWozdDRUYjVn?oc=5",
-              "source": "MBC 뉴스",
-              "publishedAt": "2026-12-17T13:34:13.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "영국, 기준금리 안 올렸다…연 4%로 ‘깜짝 동결’",
-              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE91UFIzNkZUMnlicWdKSF9qSXRnZk0wblpOTHoycXUwcTJYcTdzRmRWcHRqY1Jmb01vd2FzUGJQOGk2ZDVaTGUwSWZkYXVVUVRK?oc=5",
-              "source": "문화일보",
-              "publishedAt": "2026-12-17T13:21:33.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "영국은행, 기준금리 '깜짝 동결'…\"내년 초 인상 가능성\"",
-              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5kQ055SnVVcmF6U1NPak96aHU2aUdEcThDODE1QlczNjB0OWJFNlo2eHpSR3F4cVYtQ3N1VTVkUEQ3MVFSVnJvZG4tcEkzSER1?oc=5",
-              "source": "블루밍비트",
-              "publishedAt": "2026-12-17T13:16:41.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "영국 기준금리 연 4%로 ‘깜짝 동결’…두 달 연속 인상 전망 뒤집어",
-              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kaldTdHRjOUt1c3o0WVZHdFFyNFhOWGVEWWtCaDlqQjBra1JrdG95MGFOZXdXYUdiaThpRl9pQTdwajEzUzJ6MkN0UzVEQ3FqMC1QQmZn?oc=5",
-              "source": "중앙일보",
-              "publishedAt": "2026-12-17T13:13:32.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "영국 기준금리 연 4%로 깜짝 동결…\"내년 초 인상 가능성\"(종합)",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHYWZCc2FsWmdyVUZFTzZwU1Q1NTV2NFNvSnJpX2wtdmRPVU9OTV8zaE5tUmNKZmprSDF0TUgyN0FCTG5DOUx4bDZzcDV4bkEtajBycXNseThBSk9qdjVYVNIBYEFVX3lxTFBHYWZCc2FsWmdyVUZFTzZwU1Q1NTV2NFNvSnJpX2wtdmRPVU9OTV8zaE5tUmNKZmprSDF0TUgyN0FCTG5DOUx4bDZzcDV4bkEtajBycXNseThBSk9qdjVYVA?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-17T12:56:13.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "영국, 기준금리 연 4%로 깜짝 동결⋯인상 안 했다",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0zbkhVcURmdkpkdEtfQ2U5YUNzTnN4WnYyOXFMaDJkZm9ZbUlZemZlWUVLNktkRTJlSVZ2MmlxMFowNy1pcmhSenBaSQ?oc=5",
-              "source": "아이뉴스24",
-              "publishedAt": "2026-12-17T12:29:54.000Z",
-              "kind": "news"
-            }
-          ]
-        },
         {
           "title": "중국, 한·미·EU산 합성고무 반덤핑 관세 5년 연장",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "중국, 한·미·EU산 합성고무 반덤핑 관세 5년 연장···한국산 최고 24.5%",
-              "source": "경향신문"
+              "title": "중국, 한·미·EU 합성고무 반덤핑 관세 5년 연장",
+              "source": "초이스경제"
             },
             {
               "title": "中, 한·미·EU산 합성고무 반덤핑 관세 5년 연장",
-              "source": "연합뉴스"
+              "source": "뉴스1"
+            },
+            {
+              "title": "中, 한국·미국·EU산 합성고무 반덤핑 관세 5년 연장",
+              "source": "쿠키뉴스"
             }
           ],
-          "span": "12.19",
-          "days": 1,
+          "span": "12.19~12.20",
+          "days": 2,
           "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
+          "sourceCount": 9,
+          "articleCount": 9,
           "articles": [
+            {
+              "title": "중국, 한·미·EU 합성고무 반덤핑 관세 5년 연장",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE53RkpjUjVsMFByd2ZzTE1tNzVkdDZTTHRNTW40djhKZWdUY0pZZDRQSXhVSjlnUzhNaFZWZ2loaUt6Q3ZlOTM0WGJyamZpbnI3aHpiRXBqNF9xQkp2RlE3VWs4SXY0Q2VyZDhkODlOMk7SAXNBVV95cUxOdWJacU1TQVRYSGNjRU8wb3AzRjJpZGoxemE1ZXJmZ0tSQ3I1Z1A0b2N2ekdxSmFFMGk4dTFzanM3OWFZRzMwU1p2TTlEaFhzdVhDY0pKQy1LdTJITnRleDM2ZVRSWFJHZ2tjTUFBMlJNTk9N?oc=5",
+              "source": "초이스경제",
+              "publishedAt": "2026-12-19T23:36:48.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "中, 한·미·EU산 합성고무 반덤핑 관세 5년 연장",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2QTBTbUM4NnlSWnFKTE11aDU0UzBCclp4enVicVRPVlZjUzZDQWVJS01Ydk1tNl9uYjlXTmJXSzl2ZWZxSm1icVJmLVotNEZiYXVvTVByYkppSXZtQWc?oc=5",
+              "source": "뉴스1",
+              "publishedAt": "2026-12-19T11:06:50.000Z",
+              "kind": "news"
+            },
             {
               "title": "중국, 한·미·EU산 합성고무 반덤핑 관세 5년 연장",
               "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUy1OYkcteVk3QXYzcjYxa0wyZE9SRnFfbjdYSDNYZFdiZEN1MmhhQ2ctVExBdUhNZ2JXbWtVMC0teFdzQnNIX3BsQ3pRRjB0R0NyUmxoNGhpdV9OU2VQU2d6Nnd5bXFZVVN2Rm5jS1R4RW94ZEJWSTJOaFdBUVplOEw2cGpDUnJuUXY0VUVUWlZJSHBWX1VWMFZLME1DZ9IBsgFBVV95cUxPUnd3LV9rVldrY0RmXzcxVUUtU2F5UnRSQVFLTVhFZ05YWHczX1l6MVFVZGhOVnoyVWMtSmt2RFNEdXJMVm5KR1hKSzFmUG1MZFpyVjFNYi1TN0x4ZDRYclVvekxmV25QWHozTFAxV1JLeVJYZkxhY05SMjBRWHlOcVF3dXlqQ2JaYWR3RmFaa01GOXhMbXdXd3IyOHFtQXRpeC12b2RfOU1EOW53V1ZlbmJR?oc=5",
@@ -214,103 +96,163 @@
               "kind": "news"
             },
             {
+              "title": "中, 한국·미국·EU산 합성고무 반덤핑 관세 5년 연장",
+              "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1VNkVDUGVFTTBaV0d6dEJnM2txaFNIaHppTzZ4V0hfTzhXSWU2cFZGRDFiY0ljeUhDMTFhYk84VURRM0hIRUNzLTVhMlQybkZWdnVVdmNodkYzYmZFV0RTd2labw?oc=5",
+              "source": "쿠키뉴스",
+              "publishedAt": "2026-12-19T10:50:04.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "중국, 韓·美·EU 합성고무 반덤핑 관세 5년 연장",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4waUFpU2YxZ0p0MTJnS2VDYUl2aHhmcmdkeHF5T0psanNpTlNyS0s3ak1fY0cyVWdBci14aVRFa0tXMGVoZmdyOC1wdkZoZ1Q4MkYzYXJZZzdxVWV1UWdhZDNVTVZyVElISWc?oc=5",
+              "source": "OBC 뉴스",
+              "publishedAt": "2026-12-19T10:10:46.000Z",
+              "kind": "news"
+            },
+            {
               "title": "중국, 한·미·EU산 합성고무 반덤핑 관세 5년 연장···한국산 최고 24.5%",
               "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIZ1V0MWo2SXg3eTBYWHNVdkViR3NoUTBXdW1kMG1ZSWdrMmRHUGlyOV9xRTYyNWE3MS1QRmpYUnJEOGdjQ0FxcHFuRHN1Xy03Y2xSVEJKZkRvZ9IBX0FVX3lxTE5kUjhfcGc4Wnd1NG15V0R1TldiR1pJcVhRVV9ibDl4aXcyRUJYZG0tS2RSWGY1SnVUT2xXUzdxeTR2THdjc1VDbUtBSE5OMUdVVkhSTE5hS1MwMENuQ2JN?oc=5",
               "source": "경향신문",
               "publishedAt": "2026-12-19T09:55:00.000Z",
               "kind": "news"
-            },
-            {
-              "title": "中, 한·미·EU산 합성고무 반덤핑 관세 5년 연장",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qZndjWDRRckk4MTFieV9RY21zT1lYMXE5MS1kVW5tNkhkWDFxdHFDaE5oZHlVLVlvT1NUQVdzY09VNFZqQkt5S29rdVRLOWJnVTNJSmNjV3JFaWfSAWBBVV95cUxNVGVTaXU4SXNmQXhZX3gxQ2hvMG0yVks0aWJ2RWFmcmVLajRsWjUxdS1OMEV1OGd6RlI4U3ItZWlIbkc2cUw5WUxtU2RUd1BtU2RuUFRtTkxReGl4MEtqcTU?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-19T09:38:59.000Z",
-              "kind": "news"
             }
           ]
         },
         {
-          "title": "미국 이어 유럽도 금리 인상 … 긴축 고삐 죈다",
+          "title": "한화자산운용, 유럽 증시에 K-방산·제조업 ETF 상장",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "미국·유럽 이어 일본도 금리 인상…긴축 속도는 엇갈려",
-              "source": "매일경제TV"
+              "title": "한화자산운용, 유럽 ETF 시장 진출…K-방산·제조업 2종 상장",
+              "source": "뉴스워치"
             },
             {
-              "title": "글로벌 재긴축…미국 이어 유로존·일본도 금리인상",
-              "source": "연합뉴스"
+              "title": "한화운용, 유럽 증시에 ETF 2종 상장",
+              "source": "이뉴스투데이"
             }
           ],
-          "span": "12.17~12.18",
-          "days": 2,
+          "span": "12.18",
+          "days": 1,
           "hasPress": false,
           "sourceCount": 3,
           "articleCount": 3,
           "articles": [
             {
-              "title": "미국·유럽 이어 일본도 금리 인상…긴축 속도는 엇갈려",
-              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1HVFJfLXRObEh5eWtUU2NUd1RWZnBjckF6S29raUdTQ1lUU1lGTlhfdGROaW1IWVU5OS1oVUowQU03S3ZiTm1vT0FiZVNOekZlbHVCRWRJdHhYT3FrUklKVEZ1bEtmWi1u?oc=5",
-              "source": "매일경제TV",
-              "publishedAt": "2026-12-18T07:42:00.000Z",
+              "title": "한화자산운용, 유럽 증시에 K-방산·제조업 ETF 상장",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBtMFRRZ0Rva3hrLWg4bDFnM0JmQkJKWWJ4Q3VrZUZ2T3hncnRGNVdneklrWkRjMF9CWmNOalljSmpZWVY2by01UURxb3ZVbWhELVItb3ZFaHJmdUJMaWFtQTJOT2FVYWdIc0daWjEzZ9IBckFVX3lxTE5iTlM5djRBMWtsaXlIMTlrZ0xLcjBfWEZRZ3RSLTQ3YUpTQjBaamZJb2Q2dTJCUGFVaHcyWVctV3hIeTd5ZjJULUhHWnZwSUhua0lhOWJ3NW5PV2lJREJFcmRVYk04VDhxNzk2Q09UNEs2UQ?oc=5",
+              "source": "팝콘뉴스",
+              "publishedAt": "2026-12-18T05:20:00.000Z",
               "kind": "news"
             },
             {
-              "title": "글로벌 재긴축…미국 이어 유로존·일본도 금리인상",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5xdTJqY1RQdWd4OWJLUTBRQW1xUlF0NDJ2RGxLNVM3cFRnanpvOHNkenBNX1d4LTVfX2J3SkVkVmxZelE3akI3MzM4YlVXTTNwdlhnZlMweGJxQmNVMEtzU9IBYEFVX3lxTE5xdTJqY1RQdWd4OWJLUTBRQW1xUlF0NDJ2RGxLNVM3cFRnanpvOHNkenBNX1d4LTVfX2J3SkVkVmxZelE3akI3MzM4YlVXTTNwdlhnZlMweGJxQmNVMEtzUw?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-18T06:27:24.000Z",
+              "title": "한화자산운용, 유럽 ETF 시장 진출…K-방산·제조업 2종 상장",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PV3psVnlMd25BMG5aUjNBcHhDZFRBME1ER2paQ0lDUVdwUmc5Q0NKTkgwb0tOMUdDc0VyNTNfMm9wX0phR0JmQms3eGpVbU8yUHowSHF4Y0trUmFsUXBkLVVzaWxSTjF0Z0E?oc=5",
+              "source": "뉴스워치",
+              "publishedAt": "2026-12-18T04:13:38.000Z",
               "kind": "news"
             },
             {
-              "title": "미국 이어 유럽도 금리 인상 … 긴축 고삐 죈다",
-              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBaVkY2bG1aNklFR2F3bVNXcU5TV1MxODBrQm44WmRYN0lCeS05OFo2azBJckNUcjE1UHR1RFQ3ZURfdU9ORFpqZEJpQjRmclhTQ0E?oc=5",
-              "source": "매일경제",
-              "publishedAt": "2026-12-17T14:11:54.000Z",
+              "title": "한화운용, 유럽 증시에 ETF 2종 상장",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzQm1kSVphNmZLZ0xRdS1EbTQxUk9vdkZRZzRnWW9feEVYaWxtTGNNeklVd3UyVmNNZVhETnFGcHk4TEI4YzhnN1BvXzAzdzVqNi1JUHNWY0ZLVVE2UWd1T1VQX0c1UTZMMFdTYWVVUjfSAXRBVV95cUxPVjJfNEp2LTVLTC01NFZHczZxZU14MzlaOE51QUdzMWwxWDJBeFQwWWF2MUUtQjBLTUlvaWpoeFJQQi1faUJFazJNNldEYnRaVS0ySVlHdzB4MmJNRFM2NzZaRTYxNTUycFZUYTlHejV1dFJUXw?oc=5",
+              "source": "이뉴스투데이",
+              "publishedAt": "2026-12-18T01:24:31.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "EU·인도, FTA 서명...세계 GDP 25% 차지하는 거대시장 탄생",
+          "title": "뉴욕증시, 기술주 강세에 상승 출발",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "EU-인도 FTA 서명… 세계경제 25% 거대 시장 탄생",
-              "source": "동아일보"
+              "title": "뉴욕증시, 기술주 강세 속 미 3대지수 일제히 1%대↑",
+              "source": "오피니언뉴스"
+            }
+          ],
+          "span": "12.19~12.21",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "뉴욕증시, 기술주 강세에 상승 출발",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9vemo3cGJrZWpjVWVqWjE5aWE4Yy1Bd1AyYWJDcHZYMGxPd0tGNzRoX0tIYW1JYmNvX1BGMDdQNGk5dWtveEwxdzdxUUVKN3lPYk9pYmJfOG1Cd2xOaFNjd9IBYEFVX3lxTE9vemo3cGJrZWpjVWVqWjE5aWE4Yy1Bd1AyYWJDcHZYMGxPd0tGNzRoX0tIYW1JYmNvX1BGMDdQNGk5dWtveEwxdzdxUUVKN3lPYk9pYmJfOG1Cd2xOaFNjdw?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-21T14:56:27.000Z",
+              "kind": "news"
             },
             {
-              "title": "EU·인도, FTA 서명…전세계 GDP ¼·20억명 거대시장 탄생",
+              "title": "뉴욕증시, 기술주 강세 속 미 3대지수 일제히 1%대↑",
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE44OFhBYlZEcFZxQWVoNzNzX3pqS0FqeTloeGE4Y01JVWxvMTVKOUFHdTV0RnkzbGh3cjJRcUVleEQ4UGRDb3cyMmdkd242VHRGUnQ3TnEyZVN4N0E2d0VMZXo2YmtIcVpzdG4yRURobVRqQQ?oc=5",
+              "source": "오피니언뉴스",
+              "publishedAt": "2026-12-18T22:46:17.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "구글, 유럽서 136조원 벌고 세금은 ‘1%’",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "구글, 유럽서 136조 원 벌었는데…법인세는 매출의 1%대",
+              "source": "JTBC"
+            }
+          ],
+          "span": "12.21",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "구글, 유럽서 136조원 벌고 세금은 ‘1%’",
+              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9CX1pnSmVPT2FrWnhtYVluSEFmN2FadE8waXRwWWZOWkhKZlJLeTRweDJucHZTdHQ3Y3EyS1BXdVFDOU5oYURJSXpZRFRWR2ZfM1HSAVNBVV95cUxPSkIzS21KTGxab19VV3gxWUFlLWRKSk9mWWNfZWNweUphai1KQWg0dFpMRkRqOGRXa3Q3UHdmWUQtVEthMkJ3b0xtUXlyNDYyYmw4QQ?oc=5",
+              "source": "서울경제",
+              "publishedAt": "2026-12-21T07:42:44.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "구글, 유럽서 136조 원 벌었는데…법인세는 매출의 1%대",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE04QmRtTm9GaXl4amRGVzhCeS1sLVlHVjF3QklyVkFRT2JhOVc1YzZES2pOMnY3dV9JRjhEcU44LTlNVmFwbU9VY0FCQVo2U1lHY255TQ?oc=5",
+              "source": "JTBC",
+              "publishedAt": "2026-12-21T00:09:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "유럽의회, 2040년 EU 미래 4대 시나리오 제시…\"해체 가능성도\"",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "2040년엔 EU 사실상 해체?…유럽의회, 가능성 중 하나로 제시",
               "source": "연합뉴스"
             }
           ],
-          "span": "12.17~12.18",
+          "span": "12.20~12.21",
           "days": 2,
           "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
+          "sourceCount": 2,
+          "articleCount": 2,
           "articles": [
             {
-              "title": "EU-인도 FTA 서명… 세계경제 25% 거대 시장 탄생",
-              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zZkljRlFpendBOG8yS1dnVTRDRm4yRVZya09TbWVCd0QxRTV4OThDcnQ0dUVHbDIxeVc4WmNyVzNjRkwwXzQwbWxocW9GSmx0MlF3Tlh6VEtEbmI2ZEI2Y2g4M2tqbk9RT0FwZ0hKY3F4Y2hfOHfSAWZBVV95cUxOb3BvcnhoUndKbk10cktwaThpQUxCZ0NyU0tfdGdLTUV1cGFaUXZXRUxueFdyTVktcW5FYUZjT3VpUzd6a0JvY2hTeDRWRy03T3NjY2ZveU05ZGhxbDF5THVKMzdwbXc?oc=5",
-              "source": "동아일보",
-              "publishedAt": "2026-12-17T15:30:00.000Z",
+              "title": "유럽의회, 2040년 EU 미래 4대 시나리오 제시…\"해체 가능성도\"",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QZ1pDSzlOdy1JTU1WbWRGYjdNLWNCSmExbW5yaGdQZUZmS2kxMTV6ODlxMFF4US1jUkJfOFh3WjQta3RKT1poNXJTZm9rbG1Yc3FNQTgwQWFNTFdDTDBURA?oc=5",
+              "source": "아시아경제",
+              "publishedAt": "2026-12-21T01:51:00.000Z",
               "kind": "news"
             },
             {
-              "title": "EU·인도, FTA 서명...세계 GDP 25% 차지하는 거대시장 탄생",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9LNW1HOW0xWXJHbldtNXctNUhUVnE4QWowY1FwZ3dieHV4UzRWZmxGWl9aR2ZCT29oTW9OLVZWOERUQVVLUENidUJTUmhLdnktUE14dUtpWXpIYkhocVE?oc=5",
-              "source": "YTN",
-              "publishedAt": "2026-12-16T19:54:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "EU·인도, FTA 서명…전세계 GDP ¼·20억명 거대시장 탄생",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfUjZWWGdwNG9xQUR4eUtwV3g2djlYV1E4UkxUUWNOMnVMWUJqdVBQNXV0WEd0Yy1IbzFIbFRxRmc2Mk5KN2FwQ2hPaXNlVHhuS1ZCbWcwWWM4c03SAWBBVV95cUxNNU1IMC1UejhjOFJSQzZBXzFhWFk1d2FxR3QwcUN2SFFoOFd5UWNVS1JPNGNLNV9mM3hiVXh4blFKZU1uckFJU2hQZ2hweTVXb3RrbnNZdTNKcnU2RDdoZkg?oc=5",
+              "title": "2040년엔 EU 사실상 해체?…유럽의회, 가능성 중 하나로 제시",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EUFdxUXoxMXJweFpLWmlTRF81cFdFTWFybm0xYnZPbTNJRXlCcTdUdEE1WFpYeHdGc253STMzNURmeU8xbGt2SkFrdkRtQzMxek9SbldxZXRDV2fSAWBBVV95cUxOaWFIVFdfampGVVVkWENJWWV4LS1adDZMbTlFVXN0Y0NjM2FNb2FDUkh0TnhVVVd3ejVCMkdiZm5SNGNTUkpYa3lsR0huX2ltVWtJcFJTRVJVdnBMRTJEUWE?oc=5",
               "source": "연합뉴스",
-              "publishedAt": "2026-12-16T18:16:46.000Z",
+              "publishedAt": "2026-12-20T11:48:10.000Z",
               "kind": "news"
             }
           ]
@@ -333,14 +275,14 @@
           "articles": [
             {
               "title": "美 10년물 국채금리 5% 육박…ECB 금리 인상에 유럽 국채금리도 급등[디브리핑]",
-              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9EcmpkMi1oeFlwMXRkYnUzbDExejVneFJSZmIwRGEyRldHbVVCVWRZOGtoUW1PbmNpbGZydE16cVlVSGZwWk1MRVZwcUJUN2xtUHBaMzRR?oc=5",
+              "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9YaTBpMkpSOVpWa2NxZ2JtbjhvX1czaldaS0lfMk1hME9wb2M3QmNTS3A1d29DQWhmVzE5VzN0alZvdVhuRGZZUE5WVFlxN0xUaFMzczlpZw?oc=5",
               "source": "헤럴드경제",
               "publishedAt": "2026-12-20T02:35:00.000Z",
               "kind": "news"
             },
             {
               "title": "미국 10년물 국채금리 5% 육박…ECB 금리 인상에 유럽 국채금리도 급등[디브리핑]",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE13U1AzeGhPRlZoUHpZOWV4Nm1sdlozekc1RkFyeXlwQ0JkbmFteHo1czE3YnZCTXhUWWREOUdGWDJfcUV5ZlJ2eWdnYkpMX2RyWm82WU1IcS0wdnpqS3ZicQ?oc=5",
+              "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xQndGVmlreDVueFRRcUQ5c2ZGZzRVM1BUOUZfTW1Uazl6eWdDZ0hIYlNnQlhnZ01FOHFnN2N5Smtzeno4MHJhY0pFUGxlcUh2Yjl3dXNJZU5UUEVnMVBj?oc=5",
               "source": "헤럴드경제 미주판",
               "publishedAt": "2026-12-19T09:35:00.000Z",
               "kind": "news"
@@ -355,34 +297,34 @@
       "keywords": [
         {
           "word": "우크라",
-          "count": 9
+          "count": 10
         },
         {
           "word": "러시아",
           "count": 8
         },
         {
-          "word": "저항",
+          "word": "우크라이나",
           "count": 7
         },
         {
-          "word": "푸틴",
+          "word": "저항",
           "count": 6
-        },
-        {
-          "word": "우크라이나",
-          "count": 5
-        },
-        {
-          "word": "있다",
-          "count": 5
         },
         {
           "word": "맞선",
           "count": 5
         },
         {
-          "word": "개발",
+          "word": "푸틴",
+          "count": 4
+        },
+        {
+          "word": "MBDA",
+          "count": 4
+        },
+        {
+          "word": "패트리어트",
           "count": 4
         }
       ],
@@ -422,38 +364,6 @@
               "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORm5kWjUtc3ZhaXZfOVZyOVdXMGk5cmV0dHlLMU9JTzc2UVhfdWQ1S01odi1EVDFrMGhvR1YwWG90Uks3MjhGOFVydTI2OHZIU2NvWE9HYTBhb3FpT0pYMEhGb3BTcXRVeTBib1FuRHRXRzN5M0UyMHV6UTFKMHpnOQ?oc=5",
               "source": "Vietnam.vn",
               "publishedAt": "2026-12-18T01:30:17.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "우크라 버팀목은 궤멸\" 유럽 전역 겨냥한 러시아의 새로운 전쟁",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "\"우크라 버팀목은 궤멸\" 유럽 전역 겨냥한 러시아의 새로운 전쟁 [자막뉴스]",
-              "source": "YTN"
-            }
-          ],
-          "span": "12.20",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "우크라 버팀목은 궤멸\" 유럽 전역 겨냥한 러시아의 새로운 전쟁",
-              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9LVGljSVl6ZFFqV3ZLMWZRQ1MyS2NJWkRhV3Z1NzRzNmI2ellNMGdLcGNpX2JmNl9FcnZJdU5lTzBIQ2lzQXZlNGk1R0tERjBtT1VwNFlIckR5RWdH?oc=5",
-              "source": "인벤",
-              "publishedAt": "2026-12-20T09:52:40.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "\"우크라 버팀목은 궤멸\" 유럽 전역 겨냥한 러시아의 새로운 전쟁 [자막뉴스]",
-              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02X3YwbUFDZ2JOTUVsUG5ZblQ5YWJUVXdONGlkcDZUb1FZVXBIYnRmcFM4UU1NX0o5VEd4MDRWSXRHRG5XU1pDbFdMaUM1V01zRXhKZlYtZVd1UmZNMjI3UHV0cC10YUdDM3FRNE5oV3E3cml4UUE?oc=5",
-              "source": "YTN",
-              "publishedAt": "2026-12-20T00:06:00.000Z",
               "kind": "news"
             }
           ]
@@ -557,28 +467,41 @@
           ]
         },
         {
-          "title": "팜 응우 라오 마을은 프랑스에 맞선 저항 전쟁에서 활약한 역사적 인물 및 공로자 16명을 방문하여 선물을 증정했습니다.",
+          "title": "전시 경제 버팀목 우크라이나 철강, 생산량 80% 급감…공습·정전·EU 쿼터 축소 ‘삼중고’",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
-          "span": "12.18~12.19",
-          "days": 2,
+          "span": "12.21",
+          "days": 1,
           "hasPress": false,
           "sourceCount": 1,
-          "articleCount": 2,
+          "articleCount": 1,
           "articles": [
             {
-              "title": "팜 응우 라오 마을은 프랑스에 맞선 저항 전쟁에서 활약한 역사적 인물 및 공로자 16명을 방문하여 선물을 증정했습니다.",
-              "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWkcyMlVwWl8xSEh1T1VzczNnTEdzbU5laTZ6R01YTnlqSlQ4cTI5eFpmSWg3LTR5My1ydVZuM1lYR2dIYmJlMHdOazBZRkhDdm9hRUtBT3pRSXJHb2w2TzBkRGRrZnJvVkpDSDBsbjVqWDZqRzF0WWNzS3ktZHFWckhveHd6VDQyS0IzVWszUjlaeG85TkNWRF9jdzE1XzVUeFlFRl9kaG4wdHRoQUItSXlCY2lzbzFxaFVocQ?oc=5",
-              "source": "Vietnam.vn",
-              "publishedAt": "2026-12-19T11:06:53.000Z",
+              "title": "전시 경제 버팀목 우크라이나 철강, 생산량 80% 급감…공습·정전·EU 쿼터 축소 ‘삼중고’",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxN3NjNEc3SzF0TGxTRksyZHdUYUM4d2huOGhKNGhaZ0Ryc3NLakU1MGRDT01GVlFTYmVsOEpOc1h3Vl82dFNXYnluek5meXJKNmdfdzJhMlV1TE1VdkxVMXRqeDJ3Nl82UVE?oc=5",
+              "source": "www.sisaworld.kr",
+              "publishedAt": "2026-12-21T14:07:50.000Z",
               "kind": "news"
-            },
+            }
+          ]
+        },
+        {
+          "title": "영국, 우크라이나와 국방 소버린 AI 인프라 구축…군사 데이터 주권 확보 나선다",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "12.21",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 1,
+          "articles": [
             {
-              "title": "응우옌 짜이 코뮌은 프랑스에 대한 저항 전쟁의 모범적인 역사적 증인 18명과 저항에 기여한 사람들을 방문하여 선물을 증정했습니다.",
-              "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOc1hBREdsZ3VOMTR6elhKUHlLTUFvb1d1bjB0VDdvSDBqR1dEWEtQTVlreVB2dFpUalB5SHB1N1ZxU3FaVXBGRk4zSkZMOGpraTNBN2xxRUJvNTQzcW11ZFMzV19Tb0lwN01iZVlLLVZqRUdJVFR4STRnZThHenVZSW1EUDVucEZXREgwb3FXRURxaGUzWHpFOUpkd1VJc0xBaVk2ZHl5Q2xESHRTdVZqY1ZfSWVhMl9jeEM1YmJGN1V4X2piX1dqdnNRbG51cXV3c0N3aWlvZHJWdXdDTDRfZTJhdk5tZXNY?oc=5",
-              "source": "Vietnam.vn",
-              "publishedAt": "2026-12-18T09:26:05.000Z",
+              "title": "영국, 우크라이나와 국방 소버린 AI 인프라 구축…군사 데이터 주권 확보 나선다",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1PUjJUNDFJWk9pUVBabVdzbDVpalJTOEI5UEphU0pfQ0Nsc3BrRXJSOWlyZWs5OXRmYy1FYVYwZHBKeTEzSHlmNVBxNTRaZG1YU0N1T1JtZ2h6NHRzNDNBWW1RMDdSYTQ?oc=5",
+              "source": "인공지능신문",
+              "publishedAt": "2026-12-21T11:56:06.000Z",
               "kind": "news"
             }
           ]
@@ -588,311 +511,8 @@
     "politics": {
       "label": "정치",
       "summary": "",
-      "keywords": [
-        {
-          "word": "버넘",
-          "count": 10
-        },
-        {
-          "word": "상원",
-          "count": 10
-        },
-        {
-          "word": "귀족",
-          "count": 8
-        },
-        {
-          "word": "부품",
-          "count": 8
-        },
-        {
-          "word": "유럽의회",
-          "count": 7
-        },
-        {
-          "word": "의무",
-          "count": 6
-        },
-        {
-          "word": "한국산",
-          "count": 6
-        },
-        {
-          "word": "극우",
-          "count": 5
-        }
-      ],
-      "items": [
-        {
-          "title": "프랑스, ‘부부간 성관계 의무 없다’ 민법에 명문화",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "프랑스, 부부간 성관계 의무 없앴다…민법 개정안 통과",
-              "source": "한겨레"
-            },
-            {
-              "title": "프랑스 의회 “부부라도 성관계 의무 없다” 명문화...민법 개정",
-              "source": "경기일보"
-            },
-            {
-              "title": "프랑스, 민법에 '부부간 성관계 의무 없다' 명문화",
-              "source": "연합뉴스"
-            }
-          ],
-          "span": "12.19~12.20",
-          "days": 2,
-          "hasPress": false,
-          "sourceCount": 4,
-          "articleCount": 4,
-          "articles": [
-            {
-              "title": "프랑스, 부부간 성관계 의무 없앴다…민법 개정안 통과",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16YmNpcTdZX0w3c3k4VE1tclZmMEZQQUdSUDRHaVZ5TjVKbTJDU0FZZmROUlhGMktiOXFFTnNCajJwNnlDZFpJUTE3OUpYRXBMaFg5THl3NFh2MWpwYXA5RHhsZTZyaUtJaDV4eGR3?oc=5",
-              "source": "한겨레",
-              "publishedAt": "2026-12-19T23:56:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "프랑스, ‘부부간 성관계 의무 없다’ 민법에 명문화",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Yc1I1UnM0UnJrVjlsUmZTZEMwZkVoNmVQYjNCV2pvYms0QWdZeGxrZGNaLTdnZlk4Z194NktPekgyOHpheTN0bDVZTTExSWxnMDRZdmg5ZmNYUdIBX0FVX3lxTE42ZVo0M2NMeGFGcmk2Q0o4V2lkS0FWRXNGb09WS0V1a3hBSXNUVDBlYXJnaEN6YXpMUG1WaDlfMDZ2MW1tWGJyRV9aWmVTZ21KcmZrQm9iREQ2WTE2a0tR?oc=5",
-              "source": "경향신문",
-              "publishedAt": "2026-12-19T06:35:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "프랑스 의회 “부부라도 성관계 의무 없다” 명문화...민법 개정",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0cnBPaHhuV0poRTRERjhrXzYwUmZzcWtCU3pDTW5aUXdhVlo0YVhEOE1OY215NXlQQXd2YllLYXNaZHd5VHhrQlBTcmVraGg3SkNIOVFQdGpVY3c?oc=5",
-              "source": "경기일보",
-              "publishedAt": "2026-12-19T06:23:07.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "프랑스, 민법에 '부부간 성관계 의무 없다' 명문화",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1OeHFnMWpudzhfNFgzazEwaS1lRUxzNFJOLUNERG0wZmdSOFl4cnVvaHd4YU5DY2VCU3dGcDJ2WW1IOFFYb1JzRV9aZi1BMDZYRzQzblFrT1JBS2_SAWBBVV95cUxQa3FIN2pxazJieG1pVkZ5bGs3NE9sUGwwdUZZdXlwNTBEd3A5YkYtNmdqQkR0V3hLT3dlNmtlclNTUm5OM0VKRC1jeVFlYWZMcks5NjNFZlRDTkp0S3dtYWM?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-19T04:04:06.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "프랑스 대선 날짜 변경되나…내무장관 “며칠 내 결정”",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "노동절 다음날 결선 논란…프랑스, 대선 날짜 \"며칠 내 결정\"",
-              "source": "연합뉴스TV"
-            },
-            {
-              "title": "프랑스 대선 날짜 변경되나…내무장관 \"며칠 내 결정\"",
-              "source": "연합뉴스"
-            }
-          ],
-          "span": "12.21",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
-          "articles": [
-            {
-              "title": "프랑스 대선 날짜 변경되나…내무장관 “며칠 내 결정”",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oLXRjajUyNjZnOElieEY2MEdYTy1na00xMWdoN0hsd0Yza3lDRWtTa09Ya3dNU1JyRko4Zm9GZG8tRk5SOHVKVnN6TWkxbk1NMjUxOTRDQ2xPN1E?oc=5",
-              "source": "KBS 뉴스",
-              "publishedAt": "2026-12-20T18:38:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "노동절 다음날 결선 논란…프랑스, 대선 날짜 \"며칠 내 결정\"",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5oaC1wamVMaWlRTkp1d0Z0Nl9ibG1XWjJodVgzQkp1MUFLbW9YSXVISXd6TFdIMl9sMWZwRjdJUWV2ZFk4S3ZNV2JMYVh1MnZsRWZVZTZVcHUwb1pvTGRFY0RZZk1YbDQ?oc=5",
-              "source": "연합뉴스TV",
-              "publishedAt": "2026-12-20T18:21:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "프랑스 대선 날짜 변경되나…내무장관 \"며칠 내 결정\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4wNHUyYl9lYnJ1RERXeEJfV0RfT1hnbXMtS2xCU2hDYmdRdWtxVXZOQkxBTWRpYUMzczRxWWZwWVcyZXVhUzRZV2dMcjVic3RjbnQ4MUdJVFk5MmvSAWBBVV95cUxOVThSeFVvSlVXU015UjluVmluaTlHYnBNejhHaThtaE9ZUW5xMmxJbWhBR0Z1SktuM0JjODZUcHBoNjdNZlc4SGxNN0ptZW5la2ZXZkRlVmhDdEIybzlENTE?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-20T18:04:49.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "EU, 2040년 해체?…유럽의회, 4대 미래 시나리오 제시",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "EU, 2040년 통합 강화냐 분권화냐…유럽의회 4가지 시나리오",
-              "source": "글로벌이코노믹"
-            },
-            {
-              "title": "2040년엔 EU 사실상 해체?…유럽의회, 가능성 중 하나로 제시",
-              "source": "연합뉴스"
-            }
-          ],
-          "span": "12.20~12.21",
-          "days": 2,
-          "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
-          "articles": [
-            {
-              "title": "EU, 2040년 해체?…유럽의회, 4대 미래 시나리오 제시",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TSVZ2bGpjOEFaWDh3M0N5T3NacG9EaFdSczBGYjZBU2prMVRfSXdCOVpxa1lkZnBVdmpGZVkxaGlUNG9IcVIxbHVpWGd6MW9CWXc3X1Z4YzN0c1RnUV9pctIBeEFVX3lxTE42dXVETUlFUWhDSFd3UVZ3eXAyMTdtLVNDMGpLQ2xWTEVoMjVWRGgzV1pLX1ZIcFZtcnlzanJNSG9nUUhMUktjamRxdmRnTFRGSkJUZi1KclQ4SzYwTlFzNHE5d2wtNVRXQ2d6RTROVTlIMUpqNXBUVQ?oc=5",
-              "source": "뉴시스",
-              "publishedAt": "2026-12-20T15:07:26.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "EU, 2040년 통합 강화냐 분권화냐…유럽의회 4가지 시나리오",
-              "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNX2J1V2UtMnR4NkNzS2JUTi1RRmVBWjN1eUcxbEhSQm14bl9ZVURzUW8yR3RicGI3V2xvQ21kdWVBVVVSbnQtQjdMeTRxVEhFRGpremF2bFdrakY0MmdhSUhrQXZ0ZHBpaFFOSVlyYWdNQk11OHJCYnhFU2xqSnkxczVmWQ?oc=5",
-              "source": "글로벌이코노믹",
-              "publishedAt": "2026-12-20T12:00:40.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "2040년엔 EU 사실상 해체?…유럽의회, 가능성 중 하나로 제시",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EUFdxUXoxMXJweFpLWmlTRF81cFdFTWFybm0xYnZPbTNJRXlCcTdUdEE1WFpYeHdGc253STMzNURmeU8xbGt2SkFrdkRtQzMxek9SbldxZXRDV2fSAWBBVV95cUxOaWFIVFdfampGVVVkWENJWWV4LS1adDZMbTlFVXN0Y0NjM2FNb2FDUkh0TnhVVVd3ejVCMkdiZm5SNGNTUkpYa3lsR0huX2ltVWtJcFJTRVJVdnBMRTJEUWE?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-20T11:48:10.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "’공짜 크리스마스’ 약탈 선동에…프랑스 “도심 시위 불허“",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "\"장바구니 챙겨라, 공짜 크리스마스\"…프랑스에 번지는 약탈 선동 [지금이뉴스]",
-              "source": "YTN"
-            },
-            {
-              "title": "\"공짜 크리스마스\" 약탈 선동에…프랑스, 도심 시위 불허",
-              "source": "연합뉴스"
-            }
-          ],
-          "span": "12.18",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
-          "articles": [
-            {
-              "title": "\"장바구니 챙겨라, 공짜 크리스마스\"…프랑스에 번지는 약탈 선동 [지금이뉴스]",
-              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5wT3pjdUtTbENmZVdwYVhGY1VsWFlsTGp3U2VzTm9BdjVMS1dvS0FIcmlFb2hHeElTLUJHRXhrSWR5Um5mU1R3MGxrNTh1YlY5Z0dBZDJ1LXVFMEZzaGRWOFptRTlZdkF2OHF0d1h2eTcwOVQ4SEE?oc=5",
-              "source": "YTN",
-              "publishedAt": "2026-12-18T04:20:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "’공짜 크리스마스’ 약탈 선동에…프랑스 “도심 시위 불허“",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBweEN3QXh0WmpnZUZ1MGxoUFZaOHBGNGc0UXMzZWJ1bHU5SG9hbWJKVm4wNWRmSEc4MlpNUHo5cUR2aUlkeWRRZ2lLNERqTDI3UEFReHRFRmhBeXNwc3hmUEN3NXdadFU?oc=5",
-              "source": "연합뉴스TV",
-              "publishedAt": "2026-12-18T04:15:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "\"공짜 크리스마스\" 약탈 선동에…프랑스, 도심 시위 불허",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4wVVBhQmRxOGZFRGtNRTg3VEhWM2RGQWhKYnNKMmdCZ19pd1FFUlg5SEpjaW5XSEpvTnlORmNHYU9QZmRDNTNpaGZISnpPNllzVkRBRHZuNGg2NUnSAWBBVV95cUxQWHl6Q0xjVXBFcERCUWQ4V0Z1RFQ2eEpfQm9FSjAzM2wtWkNydlROS01qeGdVUnJtMTFjR1JDeTdBSHhIazB2OGFkT3pJMVd1SUhLRUNDdXBab3FiSUZNMlA?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-17T16:27:44.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "'귀족'으로 구성된 영국 상원, 700년 만에 선출제로 바뀌나",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "영국, 귀족으로 구성된 상원 700년 만 개혁···버넘 “귀족 상원, 영국에 잘못된 선택”",
-              "source": "경향신문"
-            },
-            {
-              "title": "영국 '귀족' 상원, 700년만에 선출제로 바뀌나…버킹엄궁 '우려'",
-              "source": "연합뉴스"
-            }
-          ],
-          "span": "12.18",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
-          "articles": [
-            {
-              "title": "'귀족'으로 구성된 영국 상원, 700년 만에 선출제로 바뀌나",
-              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE16NWdSa1R1bjRxbGgtSFVFWTFidlFNV3VVeWtOdGcwelRVWmJpbnljVHhiNmRzUlZSMFBaQ2JmQW80WHlFaWVsdzdvcVlBdFFPZF9YcTNWNThaR0Fvdi05Yk83MkxmWnp1OFBHcWxmRm1seVnSAXNBVV95cUxNejVnUmtUdW40cWxoLUhVRVkxYnZRTVd1VXlrTnRnMHpUVVpiaW55Y1R4YjZkc1JWUjBQWkNiZkFvNFh5RWllbHc3b3FZQXRRT2RfWHEzVjU4WkdBb3YtOWJPNzJMZlp6dThQR3FsZkZtbHlZ?oc=5",
-              "source": "한국일보",
-              "publishedAt": "2026-12-18T02:12:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "영국, 귀족으로 구성된 상원 700년 만 개혁···버넘 “귀족 상원, 영국에 잘못된 선택”",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4yb1ZvYkM3cGFWUnRpUzBGUmp2ZlZXaHFzOTJGRWY0dTIwSmVaOHdQQk1KUEkwelVCZm44WVNpbmVscnVlaHFqWlVOanhncjUtM2VkNEROUEVBd9IBX0FVX3lxTFBLSGpPbGhndjdMY3N4RWJwUXZUdDU3LV9UNXdDRVIzWmdmOEdLLTJtdEhoQlJmRi1vTXNNSHdIQzJBSzA4WnY2NmNFVjFObTg3X2VlZlJFN1JOaE1Yemtr?oc=5",
-              "source": "경향신문",
-              "publishedAt": "2026-12-17T23:43:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "영국 '귀족' 상원, 700년만에 선출제로 바뀌나…버킹엄궁 '우려'",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4teHRFcGh3QTZGeS1NcFpZTDRreXlvQXdaU1o3YllPNlQ5bDlYZGxBUl84WlNCV0JrZU1vLVpPcmwza3hsR0ZVVVphREdKeTNIb1RzTThVcVIxaU3SAWBBVV95cUxQVk1PamR6aVNoQVhTNGE4d0hzNzFybXN1OXdjTVJ3SnpXTTF3RFJCRDdHbG1wRC0zRF9BS1FReGl3R2lPdTV0VDFaRk10UnZrV1ZfMWVCRzNzYU9hNVBvX3k?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-17T17:13:50.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "프랑스 “’15세 미만 SNS 금지’ 내년 4월 시행 목표“",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "프랑스 정부, '15세 미만 SNS 금지' 재추진... 4월1일 시행 목표",
-              "source": "파이낸셜뉴스"
-            },
-            {
-              "title": "프랑스 \"내년 4월부터 15세 미만 SNS 금지 목표\"",
-              "source": "연합뉴스"
-            }
-          ],
-          "span": "12.17",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
-          "articles": [
-            {
-              "title": "프랑스 정부, '15세 미만 SNS 금지' 재추진... 4월1일 시행 목표",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44Q1RaVnlzU1l4bm9LcUFWV1d6cU5vU0l2S0ljVTM0NHdkVjJIWUJIaVdESDVSYWw0Ukxid09kQnZLWWRrN013dFRsZUZvbW92MzJiRUtKbkRrUQ?oc=5",
-              "source": "파이낸셜뉴스",
-              "publishedAt": "2026-12-17T05:16:19.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "프랑스 \"내년 4월부터 15세 미만 SNS 금지 목표\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhZTBkYVdxRmNoQWhTNGhJOGhrR0NhNFp2dHY5R2ZDbTg5YTdyYzlhckpTeEtWemlWV3o4cjZscGZOSEtiN1RlaHpVbmNpbzhmVm14MHF3bDJfZHPSAWBBVV95cUxOQXVGOWszbkYwQmw2Zm5wcHlta3ExZ3ptMDFqaHBQV1JaQkpSVU1DSlR0U3JJenVrR2hlMWdVc3NQWWZTUmFJWS01UWVvYk1YYTBUU2RsMzhCZ1V5ZnlGc0w?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-17T04:34:35.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "프랑스 “’15세 미만 SNS 금지’ 내년 4월 시행 목표“",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GNjZFWGJZdDJ5TjFYUkZwTU9zNTBMNXVaRG5jTml3VjVZaktQX1lMczBHdzUwM2Z6TlRzOGR0SmUwcm5nbEp6RE9wbE81Nmlsb1otSTViQklFQl9UQTNldHR5dW1ZX28?oc=5",
-              "source": "연합뉴스TV",
-              "publishedAt": "2026-12-16T18:48:00.000Z",
-              "kind": "news"
-            }
-          ]
-        }
-      ]
+      "keywords": [],
+      "items": []
     }
   }
 }

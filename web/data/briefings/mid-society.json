@@ -11,7 +11,7 @@
     "monthsAvailable": 6,
     "monthsTotal": 6
   },
-  "updatedAt": "2026-12-20T21:15:54.886Z",
+  "updatedAt": "2026-12-21T21:01:46.734Z",
   "trends": {
     "months": [
       "2026-07",
@@ -31,18 +31,7 @@
           2.4,
           7.7,
           5.3,
-          4.1
-        ]
-      },
-      {
-        "word": "AI",
-        "values": [
-          1.6,
-          7.3,
-          0,
-          4.2,
-          1.8,
-          2.7
+          4
         ]
       },
       {
@@ -57,25 +46,14 @@
         ]
       },
       {
-        "word": "부상",
+        "word": "AI",
         "values": [
-          2.7,
+          1.6,
+          7.3,
           0,
-          0,
-          3,
-          3,
-          2
-        ]
-      },
-      {
-        "word": "지원",
-        "values": [
-          0,
-          2.7,
-          2.9,
-          0,
+          4.2,
           1.8,
-          2.7
+          0
         ]
       },
       {
@@ -86,17 +64,17 @@
           2.4,
           2.4,
           0,
-          0
+          1.3
         ]
       },
       {
-        "word": "인정",
+        "word": "지원",
         "values": [
+          0,
           2.7,
+          2.9,
           0,
-          5.3,
-          0,
-          0,
+          1.8,
           1.7
         ]
       },
@@ -110,11 +88,41 @@
           3,
           0
         ]
+      },
+      {
+        "word": "부상",
+        "values": [
+          2.7,
+          0,
+          0,
+          3,
+          3,
+          0
+        ]
+      },
+      {
+        "word": "최태원",
+        "values": [
+          8.2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
       }
     ],
     "rising": [
       {
+        "word": "개최",
+        "change": null
+      },
+      {
         "word": "겨울철",
+        "change": null
+      },
+      {
+        "word": "심정지",
         "change": null
       },
       {
@@ -123,14 +131,6 @@
       },
       {
         "word": "만점자",
-        "change": null
-      },
-      {
-        "word": "심정지",
-        "change": null
-      },
-      {
-        "word": "개최",
         "change": null
       },
       {
@@ -148,21 +148,21 @@
         "change": -100
       },
       {
-        "word": "필수의료",
-        "change": -100
+        "word": "AI",
+        "change": -80
       },
       {
-        "word": "수사",
+        "word": "필수의료",
         "change": -100
       }
     ]
   },
   "stats": {
-    "articles": 1135
+    "articles": 1137
   },
   "ai": false,
   "headline": "최근 6개월 사회: 「법원 \"최태원, 노소영에 재산 분할 9440억 원 지급\"」",
-  "overview": "2026.07부터 2026.12까지 6개월치 사회 기사 1,135건을 월별로 묶어 이었습니다. 기간 후반으로 갈수록 겨울철, 리트, 만점자, 심정지 언급은 늘고, 최태원, 노소영, 필수의료 언급은 줄었습니다.",
+  "overview": "2026.07부터 2026.12까지 6개월치 사회 기사 1,137건을 월별로 묶어 이었습니다. 기간 후반으로 갈수록 개최, 겨울철, 심정지, 리트 언급은 늘고, 최태원, 노소영, AI 언급은 줄었습니다.",
   "keyPoints": [],
   "issues": [
     {
@@ -200,40 +200,6 @@
       "whyItMatters": ""
     },
     {
-      "title": "서대문구 '담뱃불 화재' 심정지 20대 여성 끝내 사망",
-      "span": "2026.12",
-      "monthCount": 1,
-      "articleCount": 7,
-      "summary": "",
-      "headlines": [
-        {
-          "title": "서대문구 '담뱃불 화재' 심정지 20대 여성 끝내 사망",
-          "source": "2026.12"
-        },
-        {
-          "title": "경찰, 서대문구 빌라 화재 낸 '담뱃불' 20대 구속영장 신청(종합)",
-          "source": "2026.12"
-        }
-      ],
-      "articles": [
-        {
-          "title": "서울 서대문구 '담뱃불 화재' 심정지 20대 끝내 숨져",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4zcjdEMzh4cnJmZUtmenp0bk9RcTdRSGRienZfajZuWEJfZUthWlExdVhqVVBGNWZ4aG1wOVoyY1JzNW5jZ3JlYU91NXAwY1cyRS1oTlZ1NnNsNVBhRjFFTdIBYEFVX3lxTE4zcjdEMzh4cnJmZUtmenp0bk9RcTdRSGRienZfajZuWEJfZUthWlExdVhqVVBGNWZ4aG1wOVoyY1JzNW5jZ3JlYU91NXAwY1cyRS1oTlZ1NnNsNVBhRjFFTQ?oc=5",
-          "source": "연합뉴스",
-          "publishedAt": "2026-12-19T04:22:50.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "'빌라 화재' 20대 여성 구속영장...\"담뱃불 실수\"",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DYlRxeUplWEVyVTBPOFFlZ3dJOEVFc2dscnlVZnNBVUNhdGhuMk04V242NmlnRTFhSk91UnFHRjVXSkFRXzlkcFk0Y2tFQWVLbUZTejZEd0tvSU9sa0xnaVBFWVloVWw2WTlZTTBfX1V4SmJ5bnc?oc=5",
-          "source": "YTN",
-          "publishedAt": "2026-12-17T10:04:00.000Z",
-          "kind": "news"
-        }
-      ],
-      "whyItMatters": ""
-    },
-    {
       "title": "법원 “연락사무소 폭파한 북한, 한국에 446억 배상하라”",
       "span": "2026.09",
       "monthCount": 1,
@@ -257,46 +223,80 @@
       "whyItMatters": ""
     },
     {
-      "title": "내년부터 '사회복지시설 종사자 기본급 권고기준' 100% 반영",
+      "title": "대전 모텔 화재 심정지 40대 여성 사망…합동감식 착수",
       "span": "2026.12",
       "monthCount": 1,
       "articleCount": 5,
       "summary": "",
       "headlines": [
         {
-          "title": "내년부터 '사회복지시설 종사자 기본급 권고기준' 100% 반영",
+          "title": "대전 모텔 화재 심정지 40대 여성 사망…합동감식 착수",
           "source": "2026.12"
         }
       ],
       "articles": [
         {
-          "title": "내년부터 '사회복지시설 종사자 기본급 권고기준' 100% 반영",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBQRmxwTk05dzkyMnNNbElvX05uRm85aDFTOVRIVmc0Q0lKaTY2cU9UVlRRbDRjdVR3OUhkZXRiZmJXZVlpVDlGVmNRV0VjcU1ESDRxaWlLMGthNC1RbmZxT25MUWdhNnJDdTllRmt30gFyQVVfeXFMUFVTcWRQRUlNX1BSUGgxMDdnOWJUY0RGdnRjVzR6LThKWnYzWVFkLVNROGdrUENuQlhYZDV6TEdTTG5rZ0hDRFU3aVQzXzR6ZUU0dTJJU3dfV2owUno5aVIxVnhFdXZydGlsZ0ZsenozZ0F3?oc=5",
-          "source": "에이블뉴스",
-          "publishedAt": "2026-12-18T09:00:00.000Z",
+          "title": "대전 모텔 화재 심정지 40대 여성 사망…합동감식 착수",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16OUN2OEZlaFFkSjc1eXM0TzJiLTdzVTlvWDVLR1FCSTEyYnc0bHpNMnc2R1dIUW9oZThBaW9ScnAzTVFYWmpFcXI0NW1GS0NkSlJlNHJiWFc1cUJqdXhqbVYwcGdnZlE?oc=5",
+          "source": "연합뉴스TV",
+          "publishedAt": "2026-12-21T13:54:00.000Z",
           "kind": "news"
         }
       ],
       "whyItMatters": ""
     },
     {
-      "title": "금산소방서, 겨울철 창고시설 ‘화재안전 안전행보’ 추진",
+      "title": "내년 사회복지시설 저연차 종사자 기본급 최대 7% 인상",
       "span": "2026.12",
       "monthCount": 1,
-      "articleCount": 5,
+      "articleCount": 4,
       "summary": "",
       "headlines": [
         {
-          "title": "금산소방서, 겨울철 창고시설 ‘화재안전 안전행보’ 추진",
+          "title": "내년 사회복지시설 저연차 종사자 기본급 최대 7% 인상",
+          "source": "2026.12"
+        },
+        {
+          "title": "2027년부터 사회복지시설 종사자 기본급 권고기준 100% 반영",
           "source": "2026.12"
         }
       ],
       "articles": [
         {
-          "title": "구로소방서, 구로자원순환센터 대상 ‘화재안전 안전행보’ 추진",
-          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9EUS1vdlVSaWNKN2RVSWlmSlJKM2VXaE5pRXM1UmFKcm91YTF0LUNqY3dwU29NYUpJY1pFMHFGNGozcXktUWc?oc=5",
+          "title": "내년 사회복지시설 저연차 종사자 기본급 최대 7% 인상",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4NGN2MG5PaU5fUHN5RGJQUS1qNldKbmZRNkZod3prS0ZSNEVXQ1V0NWtveEJTZVNxQlNQZVhGNExjQjFCYmtMRG0zcDBlOHcyWXZBd3AtY3V6eTdKM2RuQklmeW5qVDRNaDNCZg?oc=5",
+          "source": "대한민국 정책브리핑",
+          "publishedAt": "2026-12-17T06:48:31.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "2027년부터 사회복지시설 종사자 기본급 권고기준 100% 반영",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1sUmF6X3I2cjFXWUtOWjBjSlk2TG1WQkVmTGNQbjVLcWZBd2VubUU2b2lndGcweHpKcGptZDJnRnVUZE95aEZhZGUzWkQ3MHVPOXFpQUtTdk4wU3h4aUdLbEJyZ2U5YnAwTE4xbmxTMA?oc=5",
+          "source": "미디어생활",
+          "publishedAt": "2026-12-17T00:57:00.000Z",
+          "kind": "news"
+        }
+      ],
+      "whyItMatters": ""
+    },
+    {
+      "title": "대구강북소방서, 겨울철 다중이용시설 ‘화재안전 안전행보’ 추진",
+      "span": "2026.12",
+      "monthCount": 1,
+      "articleCount": 4,
+      "summary": "",
+      "headlines": [
+        {
+          "title": "대구강북소방서, 겨울철 다중이용시설 ‘화재안전 안전행보’ 추진",
+          "source": "2026.12"
+        }
+      ],
+      "articles": [
+        {
+          "title": "구례소방서, 겨울철 다중이용시설 화재안전관리 강화",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1kWkRZMG1fVUVxRnVpdjFLUlFtbHczWHpNTTA5bXNZeDZrcWVxZVJwS2hyRlN3M2JSM1FuaU9CR0V1LXo1UXc?oc=5",
           "source": "FPN-소방방재신문",
-          "publishedAt": "2026-12-18T07:30:00.000Z",
+          "publishedAt": "2026-12-21T08:03:00.000Z",
           "kind": "news"
         }
       ],
@@ -372,7 +372,7 @@
     },
     {
       "date": "2026.12",
-      "event": "내년부터 '사회복지시설 종사자 기본급 권고기준' 100% 반영"
+      "event": "대전 모텔 화재 심정지 40대 여성 사망…합동감식 착수"
     }
   ],
   "outlook": ""

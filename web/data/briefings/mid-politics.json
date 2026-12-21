@@ -11,7 +11,7 @@
     "monthsAvailable": 6,
     "monthsTotal": 6
   },
-  "updatedAt": "2026-12-20T21:15:54.880Z",
+  "updatedAt": "2026-12-21T21:01:46.731Z",
   "trends": {
     "months": [
       "2026-07",
@@ -24,17 +24,6 @@
     "unit": "기사 100건당 언급",
     "series": [
       {
-        "word": "조희대",
-        "values": [
-          0,
-          0,
-          0,
-          8.1,
-          16.7,
-          25.2
-        ]
-      },
-      {
         "word": "대통령",
         "values": [
           14.4,
@@ -42,18 +31,29 @@
           5.9,
           7,
           8.3,
-          4.2
+          5.2
         ]
       },
       {
-        "word": "국힘",
+        "word": "조희대",
         "values": [
-          6.1,
-          3.5,
-          3,
-          2.2,
-          2.6,
-          1.7
+          0,
+          0,
+          0,
+          8.1,
+          16.7,
+          18.6
+        ]
+      },
+      {
+        "word": "통과",
+        "values": [
+          6.8,
+          4.8,
+          0,
+          0,
+          4.2,
+          4.1
         ]
       },
       {
@@ -68,6 +68,17 @@
         ]
       },
       {
+        "word": "국힘",
+        "values": [
+          6.1,
+          3.5,
+          3,
+          2.2,
+          2.6,
+          0
+        ]
+      },
+      {
         "word": "반대",
         "values": [
           0,
@@ -75,18 +86,7 @@
           0,
           0,
           10.9,
-          7.3
-        ]
-      },
-      {
-        "word": "통과",
-        "values": [
-          6.8,
-          4.8,
-          0,
-          0,
-          4.2,
-          2.4
+          5.2
         ]
       },
       {
@@ -97,18 +97,18 @@
           0,
           5.2,
           3.1,
-          2.4
+          0
         ]
       },
       {
-        "word": "대법원장",
+        "word": "김민석",
         "values": [
+          2.3,
+          2.6,
+          5.2,
           0,
-          0,
-          0,
-          2.2,
-          4.2,
-          9.4
+          2.6,
+          0
         ]
       }
     ],
@@ -122,19 +122,19 @@
         "change": null
       },
       {
+        "word": "대리인단",
+        "change": null
+      },
+      {
+        "word": "남용",
+        "change": null
+      },
+      {
         "word": "대법원장",
         "change": null
       },
       {
-        "word": "임명",
-        "change": null
-      },
-      {
         "word": "김정",
-        "change": null
-      },
-      {
-        "word": "조작기소",
         "change": null
       }
     ],
@@ -145,7 +145,7 @@
       },
       {
         "word": "대통령",
-        "change": -48
+        "change": -44
       },
       {
         "word": "의혹",
@@ -158,47 +158,13 @@
     ]
   },
   "stats": {
-    "articles": 1246
+    "articles": 1057
   },
   "ai": false,
-  "headline": "최근 6개월 정치: 「’조희대 탄핵’ 국회 대리인단에 한동수 등 9명」",
-  "overview": "2026.07부터 2026.12까지 6개월치 정치 기사 1,246건을 월별로 묶어 이었습니다. 기간 후반으로 갈수록 조희대, 반대, 대법원장, 임명 언급은 늘고, 종합특검, 대통령, 의혹 언급은 줄었습니다.",
+  "headline": "최근 6개월 정치: 「법관대표회의 “재판 독립 흔드는 부당한 탄핵 시도 반대”」",
+  "overview": "2026.07부터 2026.12까지 6개월치 정치 기사 1,057건을 월별로 묶어 이었습니다. 기간 후반으로 갈수록 조희대, 반대, 대리인단, 남용 언급은 늘고, 종합특검, 대통령, 의혹 언급은 줄었습니다.",
   "keyPoints": [],
   "issues": [
-    {
-      "title": "’조희대 탄핵’ 국회 대리인단에 한동수 등 9명",
-      "span": "2026.12",
-      "monthCount": 1,
-      "articleCount": 14,
-      "summary": "",
-      "headlines": [
-        {
-          "title": "’조희대 탄핵’ 국회 대리인단에 한동수 등 9명",
-          "source": "2026.12"
-        },
-        {
-          "title": "조희대 대법원장 탄핵심판 국회 대리인단",
-          "source": "2026.12"
-        }
-      ],
-      "articles": [
-        {
-          "title": "‘조희대 탄핵’ 국회 대리인단에 한동수·서상범·이금규 등 9명",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB1MUg0anQ2bGh3eDZlU1hnd2Zjd2xtamZZWE13OTV2MUZmNld5MzNFSllYOUc1eG5hcUFyQUZHWnJVZDBTV1BFSkxZNU5CRGwwVW5XWlVTaTVRRWh3TE96QXd5ZXY0MXlTX2RSbUNweElwQXBa?oc=5",
-          "source": "한겨레",
-          "publishedAt": "2026-12-20T07:20:00.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "조희대 대법원장 탄핵심판 국회 대리인단",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZaldSdGxldlNsSHdPWTIydWxpNmRlQklZU3Rid2doRmRhMnUxM2phaXVYaFZSUUgtd2FzUGZSZzE4ZnQzSHhxcnRBU0NiV2ZOUmZrOTF5ejVKX0HSAWBBVV95cUxQZEFWZk5VWlpzaGl2RDI1eWE2NFdFbEVpUElWeVBQdUFCdkpPbExsQXBUbUpmNnpZbEpyNzd5bnhlUUVfak9aZ3RodUxPT01QWGZadXdVWndLU1NRb3RyeE0?oc=5",
-          "source": "연합뉴스",
-          "publishedAt": "2026-12-20T05:18:05.000Z",
-          "kind": "news"
-        }
-      ],
-      "whyItMatters": ""
-    },
     {
       "title": "법관대표회의 “재판 독립 흔드는 부당한 탄핵 시도 반대”",
       "span": "2026.11",
@@ -326,23 +292,46 @@
       "whyItMatters": ""
     },
     {
-      "title": "특검, 尹 ’내란 우두머리’ 항소심도 사형 구형",
-      "span": "2026.10",
+      "title": "대법, '국회 위증' 임성근 무죄 취지 파기환송",
+      "span": "2026.12",
       "monthCount": 1,
       "articleCount": 5,
       "summary": "",
       "headlines": [
         {
-          "title": "특검, 尹 ’내란 우두머리’ 항소심도 사형 구형",
-          "source": "2026.10"
+          "title": "대법, '국회 위증' 임성근 무죄 취지 파기환송",
+          "source": "2026.12"
         }
       ],
       "articles": [
         {
-          "title": "특검, 윤석열 ‘내란 우두머리’ 2심도 사형 구형…“국민이 막은 내란, 감형 이유 안돼”",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kdUZNRUdvZXR1RTgzNnhqd0JkTENibXJSSTRCN1RKLVdER3NucHBkdktWeFlRWVh2Z0IyaDQtemVqQnRGX28yeGsxTG43VzVMY0pJeXpManlRZ9IBX0FVX3lxTFBzRkFQcWs1OUZTbG56cFJDaTVFb2VOYklqcXpxLS15T1AyR0JIcXk3b0tzUjg2d3luc294WUFWOUxxU3JSaHdPQXFmaExFdHFyZkVFYlUxU1B0ZEFQTzFz?oc=5",
-          "source": "경향신문",
-          "publishedAt": "2026-10-29T07:00:00.000Z",
+          "title": "대법, 임성근 ‘국회 위증’ 무죄 취지 파기환송",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBGcHV4U0oxc1pGWWtQY3F5Sm5sMUF4d3RIM21CQ1hBenREX0JUOWRpX3BVVGJobUJ4Y3ZNS2JrbzBPUzBLUk1BYzVkRHN4Q3AyRG9uQ1dMUkdWekdGZmZwQnhGOS16QjdkcmVUaXd30gFyQVVfeXFMUFAyU19iS2s5RVRkMGlRV0VfenRCR0tnQkdMcTFRZjE0dkZOMlJzd3V0TFRuYWFKSHVRTjZwUDkybVF0RHl0bk80dEJhZ1lRTUVnM2w0U0g0cjhXME9sd2xNemJpWFQ5M2RuRGNiYUFJUE5B?oc=5",
+          "source": "법률신문",
+          "publishedAt": "2026-12-18T05:45:44.000Z",
+          "kind": "news"
+        }
+      ],
+      "whyItMatters": ""
+    },
+    {
+      "title": "’曺 탄핵’ 국회 대리인단에 한동수·서상범·이금규 등 9명",
+      "span": "2026.12",
+      "monthCount": 1,
+      "articleCount": 5,
+      "summary": "",
+      "headlines": [
+        {
+          "title": "’曺 탄핵’ 국회 대리인단에 한동수·서상범·이금규 등 9명",
+          "source": "2026.12"
+        }
+      ],
+      "articles": [
+        {
+          "title": "‘탄핵 소추’ 국회 대리인단에 한동수·서상범",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAwNXNmT29qbUstTlJQVFVXZGhjN0RtbXhBM200cTVRNlBiQlQyMmoyYXM5QVVLc2szZGN6RE45ZUY1VTV4SHBSNWtBb1EtaDEtc01aVW1wanZ6cC1hRUl4VnVMRFpSUQ?oc=5",
+          "source": "KBS 뉴스",
+          "publishedAt": "2026-12-20T03:03:00.000Z",
           "kind": "news"
         }
       ],
@@ -372,7 +361,7 @@
     },
     {
       "date": "2026.12",
-      "event": "’조희대 탄핵’ 국회 대리인단에 한동수 등 9명"
+      "event": "대법, '국회 위증' 임성근 무죄 취지 파기환송"
     }
   ],
   "outlook": ""
