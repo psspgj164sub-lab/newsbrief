@@ -2,14 +2,14 @@
   "region": "europe",
   "label": "유럽",
   "range": {
-    "from": "2026-12-16",
-    "to": "2026-12-22"
+    "from": "2026-12-17",
+    "to": "2026-12-23"
   },
-  "updatedAt": "2026-12-21T21:01:47.904Z",
+  "updatedAt": "2026-12-22T21:04:50.323Z",
   "ai": false,
-  "overview": "최근 1주 유럽 관련 국내 언론 기사 156건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 0개 이슈). 가장 많이 보도된 이슈는 경제 분야의 「중국, 한·미·EU산 합성고무 반덤핑 관세 5년 연장」(기사 9건)입니다.",
+  "overview": "최근 1주 유럽 관련 국내 언론 기사 243건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 정치 분야의 「노동절 다음 날 결선 논란…프랑스, 내년 대선 일정 일주일 앞당기나」(기사 6건)입니다.",
   "stats": {
-    "articles": 156
+    "articles": 243
   },
   "themes": {
     "economy": {
@@ -17,190 +17,133 @@
       "summary": "",
       "keywords": [
         {
-          "word": "인상",
-          "count": 20
-        },
-        {
-          "word": "상승",
-          "count": 11
+          "word": "전기차",
+          "count": 13
         },
         {
           "word": "한국",
+          "count": 11
+        },
+        {
+          "word": "상승",
           "count": 10
         },
         {
-          "word": "ECB",
-          "count": 9
-        },
-        {
-          "word": "합성고무",
-          "count": 9
-        },
-        {
-          "word": "반덤핑",
-          "count": 9
-        },
-        {
-          "word": "연장",
+          "word": "인상",
           "count": 8
+        },
+        {
+          "word": "자동차",
+          "count": 7
+        },
+        {
+          "word": "FTA",
+          "count": 7
         },
         {
           "word": "미국",
-          "count": 8
+          "count": 6
+        },
+        {
+          "word": "부과",
+          "count": 5
         }
       ],
       "items": [
         {
-          "title": "중국, 한·미·EU산 합성고무 반덤핑 관세 5년 연장",
+          "title": "EU·영국, 전기차 관세 부과 2028년 말까지 연기",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "중국, 한·미·EU 합성고무 반덤핑 관세 5년 연장",
-              "source": "초이스경제"
+              "title": "영국과 EU, 전기차 관세 적용을 2028년까지 다시 연기",
+              "source": "IDNFinancials"
             },
             {
-              "title": "中, 한·미·EU산 합성고무 반덤핑 관세 5년 연장",
+              "title": "U·영국, 전기차 관세 부과 2년 추가 연기…中업체와 경쟁 부담 고려",
               "source": "뉴스1"
-            },
-            {
-              "title": "中, 한국·미국·EU산 합성고무 반덤핑 관세 5년 연장",
-              "source": "쿠키뉴스"
             }
           ],
-          "span": "12.19~12.20",
-          "days": 2,
-          "hasPress": false,
-          "sourceCount": 9,
-          "articleCount": 9,
-          "articles": [
-            {
-              "title": "중국, 한·미·EU 합성고무 반덤핑 관세 5년 연장",
-              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE53RkpjUjVsMFByd2ZzTE1tNzVkdDZTTHRNTW40djhKZWdUY0pZZDRQSXhVSjlnUzhNaFZWZ2loaUt6Q3ZlOTM0WGJyamZpbnI3aHpiRXBqNF9xQkp2RlE3VWs4SXY0Q2VyZDhkODlOMk7SAXNBVV95cUxOdWJacU1TQVRYSGNjRU8wb3AzRjJpZGoxemE1ZXJmZ0tSQ3I1Z1A0b2N2ekdxSmFFMGk4dTFzanM3OWFZRzMwU1p2TTlEaFhzdVhDY0pKQy1LdTJITnRleDM2ZVRSWFJHZ2tjTUFBMlJNTk9N?oc=5",
-              "source": "초이스경제",
-              "publishedAt": "2026-12-19T23:36:48.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "中, 한·미·EU산 합성고무 반덤핑 관세 5년 연장",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2QTBTbUM4NnlSWnFKTE11aDU0UzBCclp4enVicVRPVlZjUzZDQWVJS01Ydk1tNl9uYjlXTmJXSzl2ZWZxSm1icVJmLVotNEZiYXVvTVByYkppSXZtQWc?oc=5",
-              "source": "뉴스1",
-              "publishedAt": "2026-12-19T11:06:50.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "중국, 한·미·EU산 합성고무 반덤핑 관세 5년 연장",
-              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUy1OYkcteVk3QXYzcjYxa0wyZE9SRnFfbjdYSDNYZFdiZEN1MmhhQ2ctVExBdUhNZ2JXbWtVMC0teFdzQnNIX3BsQ3pRRjB0R0NyUmxoNGhpdV9OU2VQU2d6Nnd5bXFZVVN2Rm5jS1R4RW94ZEJWSTJOaFdBUVplOEw2cGpDUnJuUXY0VUVUWlZJSHBWX1VWMFZLME1DZ9IBsgFBVV95cUxPUnd3LV9rVldrY0RmXzcxVUUtU2F5UnRSQVFLTVhFZ05YWHczX1l6MVFVZGhOVnoyVWMtSmt2RFNEdXJMVm5KR1hKSzFmUG1MZFpyVjFNYi1TN0x4ZDRYclVvekxmV25QWHozTFAxV1JLeVJYZkxhY05SMjBRWHlOcVF3dXlqQ2JaYWR3RmFaa01GOXhMbXdXd3IyOHFtQXRpeC12b2RfOU1EOW53V1ZlbmJR?oc=5",
-              "source": "Chosunbiz",
-              "publishedAt": "2026-12-19T10:52:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "中, 한국·미국·EU산 합성고무 반덤핑 관세 5년 연장",
-              "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1VNkVDUGVFTTBaV0d6dEJnM2txaFNIaHppTzZ4V0hfTzhXSWU2cFZGRDFiY0ljeUhDMTFhYk84VURRM0hIRUNzLTVhMlQybkZWdnVVdmNodkYzYmZFV0RTd2labw?oc=5",
-              "source": "쿠키뉴스",
-              "publishedAt": "2026-12-19T10:50:04.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "중국, 韓·美·EU 합성고무 반덤핑 관세 5년 연장",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4waUFpU2YxZ0p0MTJnS2VDYUl2aHhmcmdkeHF5T0psanNpTlNyS0s3ak1fY0cyVWdBci14aVRFa0tXMGVoZmdyOC1wdkZoZ1Q4MkYzYXJZZzdxVWV1UWdhZDNVTVZyVElISWc?oc=5",
-              "source": "OBC 뉴스",
-              "publishedAt": "2026-12-19T10:10:46.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "중국, 한·미·EU산 합성고무 반덤핑 관세 5년 연장···한국산 최고 24.5%",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIZ1V0MWo2SXg3eTBYWHNVdkViR3NoUTBXdW1kMG1ZSWdrMmRHUGlyOV9xRTYyNWE3MS1QRmpYUnJEOGdjQ0FxcHFuRHN1Xy03Y2xSVEJKZkRvZ9IBX0FVX3lxTE5kUjhfcGc4Wnd1NG15V0R1TldiR1pJcVhRVV9ibDl4aXcyRUJYZG0tS2RSWGY1SnVUT2xXUzdxeTR2THdjc1VDbUtBSE5OMUdVVkhSTE5hS1MwMENuQ2JN?oc=5",
-              "source": "경향신문",
-              "publishedAt": "2026-12-19T09:55:00.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "한화자산운용, 유럽 증시에 K-방산·제조업 ETF 상장",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "한화자산운용, 유럽 ETF 시장 진출…K-방산·제조업 2종 상장",
-              "source": "뉴스워치"
-            },
-            {
-              "title": "한화운용, 유럽 증시에 ETF 2종 상장",
-              "source": "이뉴스투데이"
-            }
-          ],
-          "span": "12.18",
+          "span": "12.22",
           "days": 1,
           "hasPress": false,
           "sourceCount": 3,
           "articleCount": 3,
           "articles": [
             {
-              "title": "한화자산운용, 유럽 증시에 K-방산·제조업 ETF 상장",
-              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBtMFRRZ0Rva3hrLWg4bDFnM0JmQkJKWWJ4Q3VrZUZ2T3hncnRGNVdneklrWkRjMF9CWmNOalljSmpZWVY2by01UURxb3ZVbWhELVItb3ZFaHJmdUJMaWFtQTJOT2FVYWdIc0daWjEzZ9IBckFVX3lxTE5iTlM5djRBMWtsaXlIMTlrZ0xLcjBfWEZRZ3RSLTQ3YUpTQjBaamZJb2Q2dTJCUGFVaHcyWVctV3hIeTd5ZjJULUhHWnZwSUhua0lhOWJ3NW5PV2lJREJFcmRVYk04VDhxNzk2Q09UNEs2UQ?oc=5",
-              "source": "팝콘뉴스",
-              "publishedAt": "2026-12-18T05:20:00.000Z",
+              "title": "EU·영국, 전기차 관세 부과 2028년 말까지 연기",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5NdG5XSzZJZ2lLelNzQkZFN1hMeURZUjBVLXotUDdvUUdYNjdjbk00MnNXYmJkbnl1RThjekRlQ2Z3eWw3Nl9peTExVVkzMHJoQzF0QlRmRXdyU1JEYU9mRl9uajJGZ2hY0gFuQVVfeXFMUEtlY2xFdFk3WF9jdG1qRnNDai1aQWZHZ3dJdlFHcUpQOFFHRXM2dmI1VF9TVVZUSlpmQ0toZXQ2Zm9mbHlNYTlJbkVQcUI3THJrY21sU1E4NGswRkZFRnhVZFBibVhxSU5BN3paSEE?oc=5",
+              "source": "머니투데이",
+              "publishedAt": "2026-12-22T11:20:26.000Z",
               "kind": "news"
             },
             {
-              "title": "한화자산운용, 유럽 ETF 시장 진출…K-방산·제조업 2종 상장",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PV3psVnlMd25BMG5aUjNBcHhDZFRBME1ER2paQ0lDUVdwUmc5Q0NKTkgwb0tOMUdDc0VyNTNfMm9wX0phR0JmQms3eGpVbU8yUHowSHF4Y0trUmFsUXBkLVVzaWxSTjF0Z0E?oc=5",
-              "source": "뉴스워치",
-              "publishedAt": "2026-12-18T04:13:38.000Z",
+              "title": "영국과 EU, 전기차 관세 적용을 2028년까지 다시 연기",
+              "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQOTJfY2xyei1GU0JXbHF1TlVmYUt5bVJzdVJUMVBvM2hOUXo4U3hSQVAxVXNJLVRrdi1PeEpHX0xMS0tobUdmb1FPOEs3UHllNUtHX0hzT0x1QWljdzNQZUwyRVpZNzJNQnB2ZDB1Q0piMERUOTVQOWs1UEZ2WndwU2s4VTNzOUNpNzk1TnNXdmlIUmJ6S0dtc2xTRmNfOC16Y2pXSkxyUUJLaDhhWmhUbU5BbVd3U3RLeVdMeFhvanVYNGdEZ05WUW02TWV3NWpzWURHZmd4ZmxUSnZwenVkOHpqODVFSllLTmtKVHhmMWk2THZNa1hKLUc4QUJ1QmMtQWFxd1hqNWxzRW96QWQxSVlNcm5lUGIwakNZSDRkMlItUjc4RkFGU0NMZTlvaTZEaUpWOGp0M3c0NzBjcnNrdw?oc=5",
+              "source": "IDNFinancials",
+              "publishedAt": "2026-12-22T11:20:00.000Z",
               "kind": "news"
             },
             {
-              "title": "한화운용, 유럽 증시에 ETF 2종 상장",
-              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzQm1kSVphNmZLZ0xRdS1EbTQxUk9vdkZRZzRnWW9feEVYaWxtTGNNeklVd3UyVmNNZVhETnFGcHk4TEI4YzhnN1BvXzAzdzVqNi1JUHNWY0ZLVVE2UWd1T1VQX0c1UTZMMFdTYWVVUjfSAXRBVV95cUxPVjJfNEp2LTVLTC01NFZHczZxZU14MzlaOE51QUdzMWwxWDJBeFQwWWF2MUUtQjBLTUlvaWpoeFJQQi1faUJFazJNNldEYnRaVS0ySVlHdzB4MmJNRFM2NzZaRTYxNTUycFZUYTlHejV1dFJUXw?oc=5",
-              "source": "이뉴스투데이",
-              "publishedAt": "2026-12-18T01:24:31.000Z",
+              "title": "U·영국, 전기차 관세 부과 2년 추가 연기…中업체와 경쟁 부담 고려",
+              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBNcm1ZcE9peUgyMjRRekhiLXdocTNESWlkS1BHNkxqZmcxS250Ry1QMHd1clExYU1YRE9YY1ZBOTdqSi1lRE1rTVRQSmxJSEpTaUk0?oc=5",
+              "source": "뉴스1",
+              "publishedAt": "2026-12-21T16:50:10.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "뉴욕증시, 기술주 강세에 상승 출발",
+          "title": "EU·英, 전기차 10% 관세 부과 2년 유예…中 공세 대응",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "뉴욕증시, 기술주 강세 속 미 3대지수 일제히 1%대↑",
-              "source": "오피니언뉴스"
+              "title": "EU·영국, 전기차 '10% 관세' 시행 2년 연기",
+              "source": "이데일리"
+            },
+            {
+              "title": "EU·英, 전기차 10% 관세 2년 더 유예⋯中 배터리 장벽에 밀린 공급망 자립",
+              "source": "포커스온경제"
             }
           ],
-          "span": "12.19~12.21",
-          "days": 2,
+          "span": "12.22",
+          "days": 1,
           "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
+          "sourceCount": 3,
+          "articleCount": 3,
           "articles": [
             {
-              "title": "뉴욕증시, 기술주 강세에 상승 출발",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9vemo3cGJrZWpjVWVqWjE5aWE4Yy1Bd1AyYWJDcHZYMGxPd0tGNzRoX0tIYW1JYmNvX1BGMDdQNGk5dWtveEwxdzdxUUVKN3lPYk9pYmJfOG1Cd2xOaFNjd9IBYEFVX3lxTE9vemo3cGJrZWpjVWVqWjE5aWE4Yy1Bd1AyYWJDcHZYMGxPd0tGNzRoX0tIYW1JYmNvX1BGMDdQNGk5dWtveEwxdzdxUUVKN3lPYk9pYmJfOG1Cd2xOaFNjdw?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-21T14:56:27.000Z",
+              "title": "EU·英, 전기차 10% 관세 부과 2년 유예…中 공세 대응",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0tdzNIOVM5QmZFWmVadEV3UVEyTkk4bzVwNVg5YTFqWXdCaUxKTGU5RXJia19GOHBhcGdDMmI0OU1mVUpndnMtcFNhSlZSMmFQbFY3dmxBUVJac3NySnZIakdjTEx6bmkxaDh0LTlZZ2xvRDjSAWZBVV95cUxOQmpWRXFyM2UyaGxIVTZMYlNrZ1Y5eHg2NjljV3lUR2tNTGhKRjE4WVJfQWh4NjhVcnpDVGtkNzVOMUJjcWtraFY1UHJMWnBlTVFzQkRfWkROZEZrU3hqYjgwVGk5R1E?oc=5",
+              "source": "동아일보",
+              "publishedAt": "2026-12-22T01:29:58.000Z",
               "kind": "news"
             },
             {
-              "title": "뉴욕증시, 기술주 강세 속 미 3대지수 일제히 1%대↑",
-              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE44OFhBYlZEcFZxQWVoNzNzX3pqS0FqeTloeGE4Y01JVWxvMTVKOUFHdTV0RnkzbGh3cjJRcUVleEQ4UGRDb3cyMmdkd242VHRGUnQ3TnEyZVN4N0E2d0VMZXo2YmtIcVpzdG4yRURobVRqQQ?oc=5",
-              "source": "오피니언뉴스",
-              "publishedAt": "2026-12-18T22:46:17.000Z",
+              "title": "EU·영국, 전기차 '10% 관세' 시행 2년 연기",
+              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOa3JURmRROGlMTFZ5aFRlQmlCSy10Z2xRbFA3c1BXLVkxWkJ3b2RyeHgwQmVRSVVYa19uZ1J0M0l4MnRWY05ScDJCMkFOSVJ6UHNySENaM2NCXzJLWjY2a2dfYlBGOFl0NjN1VGhiLXAxQWNLeWRHQXRkRGREcGJ2ZQ?oc=5",
+              "source": "이데일리",
+              "publishedAt": "2026-12-21T22:43:14.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "EU·英, 전기차 10% 관세 2년 더 유예⋯中 배터리 장벽에 밀린 공급망 자립",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYS0ZWT2RXZ2pWQjdkZGQ3VXZQUzhZbktLS25HOXJXNDJNTlBFcmlpemNxWk5TaTU4U1duNnFFSkFpRk5UVmw1OWx1Zi1LWHhySnlRSjkwOFFab0FLdE5Pdg?oc=5",
+              "source": "포커스온경제",
+              "publishedAt": "2026-12-21T21:04:11.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "구글, 유럽서 136조원 벌고 세금은 ‘1%’",
+          "title": "韓, 이코노미스트 선정 '올해 경제 성적' 세계 2위…\"AI 호황 덕분\"",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "구글, 유럽서 136조 원 벌었는데…법인세는 매출의 1%대",
-              "source": "JTBC"
+              "title": "이코노미스트 \"韓, 올해 경제 성적 2위\"…삼성·SK하이닉스 덕",
+              "source": "뉴시스"
             }
           ],
           "span": "12.21",
@@ -210,81 +153,89 @@
           "articleCount": 2,
           "articles": [
             {
-              "title": "구글, 유럽서 136조원 벌고 세금은 ‘1%’",
-              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9CX1pnSmVPT2FrWnhtYVluSEFmN2FadE8waXRwWWZOWkhKZlJLeTRweDJucHZTdHQ3Y3EyS1BXdVFDOU5oYURJSXpZRFRWR2ZfM1HSAVNBVV95cUxPSkIzS21KTGxab19VV3gxWUFlLWRKSk9mWWNfZWNweUphai1KQWg0dFpMRkRqOGRXa3Q3UHdmWUQtVEthMkJ3b0xtUXlyNDYyYmw4QQ?oc=5",
-              "source": "서울경제",
-              "publishedAt": "2026-12-21T07:42:44.000Z",
+              "title": "韓, 이코노미스트 선정 '올해 경제 성적' 세계 2위…\"AI 호황 덕분\"",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1WcHN6R3U5cmZKS0I0eExNNHl2R2hkY2tJeUtPdkFPR0lnNFJyWm5reVdWNk5JZUdWMGVuOG9EdERoTjRlZUhvczh4bnJxa2hpMnA3cTE1MGZnS1hWSmVSRmhmb1BKbXFK0gFuQVVfeXFMT0UtbEJQd0M2MmJWaWxqblJnTUFzX3FxX3NUTThUT01IVWUzLVAwbHRva0Y5OFA2czZmTHRQT0pnaWxWU1hGOHZOVFR3TlFFWE1QcGVsbkFMZXM3Zk1tNjREeXdQN2JKZ29XaVJwcUE?oc=5",
+              "source": "머니투데이",
+              "publishedAt": "2026-12-21T06:10:25.000Z",
               "kind": "news"
             },
             {
-              "title": "구글, 유럽서 136조 원 벌었는데…법인세는 매출의 1%대",
-              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE04QmRtTm9GaXl4amRGVzhCeS1sLVlHVjF3QklyVkFRT2JhOVc1YzZES2pOMnY3dV9JRjhEcU44LTlNVmFwbU9VY0FCQVo2U1lHY255TQ?oc=5",
-              "source": "JTBC",
-              "publishedAt": "2026-12-21T00:09:00.000Z",
+              "title": "이코노미스트 \"韓, 올해 경제 성적 2위\"…삼성·SK하이닉스 덕",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zcWxEWHVFM3N0b184RlFQZFFUc09XckJWeW5WY1B5bjNBVHlKWG5JQUlpOTNPTktsd1lsVUo4aUNMdDA4c3RWQW8tVTlxVTJ6NEFPWjNyZVRIWEJ1R1ZUZtIBeEFVX3lxTFBiRm9QS0czR3ROX2NqcklJNU1pM3VENlhmOUZ6aXhzekxtLUVvY0U0RDYtTmw1a3Y0enRlbC1nZVhZRk9hX0FXZ1lZZGdZcndlUHkyYnIwQUd5MWFuVTlWa2M3TWVxaWdXeEVQRnh6STRDRnU3ZmhpZA?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-12-21T03:56:52.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "유럽의회, 2040년 EU 미래 4대 시나리오 제시…\"해체 가능성도\"",
+          "title": "중국, 한·미·EU산 합성고무 반덤핑 관세 5년 연장···한국산 최고 24.5%",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "2040년엔 EU 사실상 해체?…유럽의회, 가능성 중 하나로 제시",
+              "title": "中, 한·미·EU산 합성고무 반덤핑 관세 5년 연장",
               "source": "연합뉴스"
             }
           ],
-          "span": "12.20~12.21",
-          "days": 2,
+          "span": "12.19",
+          "days": 1,
           "hasPress": false,
           "sourceCount": 2,
           "articleCount": 2,
           "articles": [
             {
-              "title": "유럽의회, 2040년 EU 미래 4대 시나리오 제시…\"해체 가능성도\"",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QZ1pDSzlOdy1JTU1WbWRGYjdNLWNCSmExbW5yaGdQZUZmS2kxMTV6ODlxMFF4US1jUkJfOFh3WjQta3RKT1poNXJTZm9rbG1Yc3FNQTgwQWFNTFdDTDBURA?oc=5",
-              "source": "아시아경제",
-              "publishedAt": "2026-12-21T01:51:00.000Z",
+              "title": "중국, 한·미·EU산 합성고무 반덤핑 관세 5년 연장···한국산 최고 24.5%",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIZ1V0MWo2SXg3eTBYWHNVdkViR3NoUTBXdW1kMG1ZSWdrMmRHUGlyOV9xRTYyNWE3MS1QRmpYUnJEOGdjQ0FxcHFuRHN1Xy03Y2xSVEJKZkRvZ9IBX0FVX3lxTE5kUjhfcGc4Wnd1NG15V0R1TldiR1pJcVhRVV9ibDl4aXcyRUJYZG0tS2RSWGY1SnVUT2xXUzdxeTR2THdjc1VDbUtBSE5OMUdVVkhSTE5hS1MwMENuQ2JN?oc=5",
+              "source": "경향신문",
+              "publishedAt": "2026-12-19T09:55:00.000Z",
               "kind": "news"
             },
             {
-              "title": "2040년엔 EU 사실상 해체?…유럽의회, 가능성 중 하나로 제시",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EUFdxUXoxMXJweFpLWmlTRF81cFdFTWFybm0xYnZPbTNJRXlCcTdUdEE1WFpYeHdGc253STMzNURmeU8xbGt2SkFrdkRtQzMxek9SbldxZXRDV2fSAWBBVV95cUxOaWFIVFdfampGVVVkWENJWWV4LS1adDZMbTlFVXN0Y0NjM2FNb2FDUkh0TnhVVVd3ejVCMkdiZm5SNGNTUkpYa3lsR0huX2ltVWtJcFJTRVJVdnBMRTJEUWE?oc=5",
+              "title": "中, 한·미·EU산 합성고무 반덤핑 관세 5년 연장",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qZndjWDRRckk4MTFieV9RY21zT1lYMXE5MS1kVW5tNkhkWDFxdHFDaE5oZHlVLVlvT1NUQVdzY09VNFZqQkt5S29rdVRLOWJnVTNJSmNjV3JFaWfSAWBBVV95cUxNVGVTaXU4SXNmQXhZX3gxQ2hvMG0yVks0aWJ2RWFmcmVLajRsWjUxdS1OMEV1OGd6RlI4U3ItZWlIbkc2cUw5WUxtU2RUd1BtU2RuUFRtTkxReGl4MEtqcTU?oc=5",
               "source": "연합뉴스",
-              "publishedAt": "2026-12-20T11:48:10.000Z",
+              "publishedAt": "2026-12-19T09:38:59.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "美 10년물 국채금리 5% 육박…ECB 금리 인상에 유럽 국채금리도 급등[디브리핑]",
+          "title": "유럽증시, 자동차·금융이 오름세 주도하며 나흘 연속 상승세… 기술주는 1.6% 하락",
           "summary": "",
           "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "미국 10년물 국채금리 5% 육박…ECB 금리 인상에 유럽 국채금리도 급등[디브리핑]",
-              "source": "헤럴드경제 미주판"
-            }
-          ],
-          "span": "12.19~12.20",
-          "days": 2,
+          "headlines": [],
+          "span": "12.23",
+          "days": 1,
           "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
+          "sourceCount": 1,
+          "articleCount": 1,
           "articles": [
             {
-              "title": "美 10년물 국채금리 5% 육박…ECB 금리 인상에 유럽 국채금리도 급등[디브리핑]",
-              "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9YaTBpMkpSOVpWa2NxZ2JtbjhvX1czaldaS0lfMk1hME9wb2M3QmNTS3A1d29DQWhmVzE5VzN0alZvdVhuRGZZUE5WVFlxN0xUaFMzczlpZw?oc=5",
-              "source": "헤럴드경제",
-              "publishedAt": "2026-12-20T02:35:00.000Z",
+              "title": "유럽증시, 자동차·금융이 오름세 주도하며 나흘 연속 상승세… 기술주는 1.6% 하락",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1EcGd0bjlIRW9fZ3gxa1JXOEtCdXkwRjBteWs0ZHpTZXhzRjFNMVBTaXJHckJQMW5xTVZROHdBNC1rWE9mQW5TZDVBQ3NQWTBuRUJWSkNYUTEtTEJi?oc=5",
+              "source": "뉴스핌",
+              "publishedAt": "2026-12-22T18:12:00.000Z",
               "kind": "news"
-            },
+            }
+          ]
+        },
+        {
+          "title": "美 칩통제법에 글로벌 파장…中 보복 예고, 유럽·日 강력 반발",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "12.23",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 1,
+          "articles": [
             {
-              "title": "미국 10년물 국채금리 5% 육박…ECB 금리 인상에 유럽 국채금리도 급등[디브리핑]",
-              "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xQndGVmlreDVueFRRcUQ5c2ZGZzRVM1BUOUZfTW1Uazl6eWdDZ0hIYlNnQlhnZ01FOHFnN2N5Smtzeno4MHJhY0pFUGxlcUh2Yjl3dXNJZU5UUEVnMVBj?oc=5",
-              "source": "헤럴드경제 미주판",
-              "publishedAt": "2026-12-19T09:35:00.000Z",
+              "title": "美 칩통제법에 글로벌 파장…中 보복 예고, 유럽·日 강력 반발",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBOWlF3TS1TejhSR0ZhSXBGdW8tNklWaVBGMC1TSEhyeWt6ZHR0UnIwSDgyZVlYRGw2M3Fib1hXRzZZSkZRQjNEMkppcTYxaE44T3VPdHd5cVkzMEnSAWBBVV95cUxQSGY0aXlqd1RndG8zdDNOZ3pVOW4xZ05WazRMal9tVzdDdXFic0tmc2tWYzVSYkJ3V1A0bXZTcmMyWXNkRC1rRHFidnJvMnp2VmpxWVJRYmdYWjBlbU8tUm8?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-22T16:32:29.000Z",
               "kind": "news"
             }
           ]
@@ -296,110 +247,39 @@
       "summary": "",
       "keywords": [
         {
-          "word": "우크라",
+          "word": "러시아",
           "count": 10
         },
         {
-          "word": "러시아",
-          "count": 8
+          "word": "우크라",
+          "count": 9
         },
         {
           "word": "우크라이나",
-          "count": 7
+          "count": 8
         },
         {
-          "word": "저항",
-          "count": 6
-        },
-        {
-          "word": "맞선",
+          "word": "방공",
           "count": 5
         },
         {
-          "word": "푸틴",
+          "word": "개발",
           "count": 4
         },
         {
-          "word": "MBDA",
+          "word": "공격",
           "count": 4
         },
         {
-          "word": "패트리어트",
+          "word": "있다",
           "count": 4
+        },
+        {
+          "word": "마크롱",
+          "count": 3
         }
       ],
       "items": [
-        {
-          "title": "독일, 이스라엘과 약 50억 달러 규모의 미사일 구매 계약 체결.",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "독일·이스라엘, 50억달러 규모 정밀 지대지 미사일 계약…독일 현지 생산라인 첫 구축",
-              "source": "제민일보"
-            }
-          ],
-          "span": "12.18",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 3,
-          "articles": [
-            {
-              "title": "독일·이스라엘, 50억달러 규모 정밀 지대지 미사일 계약…독일 현지 생산라인 첫 구축",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WZFJOeHNWVE16ZDUxMEJfUm8zQlVZMUxkNGpmMElnOTVuaU1MNjVGZk80QlFxd25qZnVqZVhTS2xHZldRb2d6TGViSzV5Mm1LakpOV0o2OGVwNGk4ZF9YU2t0ajBGRVk?oc=5",
-              "source": "제민일보",
-              "publishedAt": "2026-12-18T08:10:01.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "이스라엘, 독일과 50억 달러 규모 미사일 판매 계약 체결.",
-              "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOXJHT1l4bGtoazB4ZElKNW1xOG1mSk94SVJRd25vZkhiMWE0c3F3c1J3dDJEajB1eTNwYzZpaEpOeTd2RUN0dVYtQWlFOGo5T096c2FMZFJ2ajdtTGduV0ZPcWxnQVM5UXVPWXlvNHhuVk9QSlVkQllDT3VBbGRicHlnbWdOZEM2ZG13?oc=5",
-              "source": "Vietnam.vn",
-              "publishedAt": "2026-12-18T03:22:12.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "독일, 이스라엘과 약 50억 달러 규모의 미사일 구매 계약 체결.",
-              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORm5kWjUtc3ZhaXZfOVZyOVdXMGk5cmV0dHlLMU9JTzc2UVhfdWQ1S01odi1EVDFrMGhvR1YwWG90Uks3MjhGOFVydTI2OHZIU2NvWE9HYTBhb3FpT0pYMEhGb3BTcXRVeTBib1FuRHRXRzN5M0UyMHV6UTFKMHpnOQ?oc=5",
-              "source": "Vietnam.vn",
-              "publishedAt": "2026-12-18T01:30:17.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "유럽·중동 등 8개국 외교장관 베를린 회동…이란 전쟁 종식·호르무즈 해협 정상화 논의",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "유럽·중동 8개국 외무장관, 독일서 이란전쟁 종식 논의",
-              "source": "뉴스1"
-            }
-          ],
-          "span": "12.18",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "유럽·중동 등 8개국 외교장관 베를린 회동…이란 전쟁 종식·호르무즈 해협 정상화 논의",
-              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5sV1Y5Skl0YldkNTg5bUxfclFJalhfWTRTVUJXcVRwb1VZX3dKWldWZk9tdzVfbDRSUFZOcjU1cUhWX2J1UUd5ZEFDbDhVODVKeGltcy1VNTE3a1g2a3VEbmhpUmU2a05IeElzTy13d1_SAXRBVV95cUxPakxxdW9xU1pLRlVrX1BzRnh2TklIUUczNWd0MEZIYnY4N0V1UnZFN3hleTFNQkZZSXROVml1TDhJMV9hUkg2QnJSTUZQWjdiSEp0MWZrMXcwUTFMcVRhcm1CQjJLaDZJSzRGQW1acUxQdllsVA?oc=5",
-              "source": "뉴스워커",
-              "publishedAt": "2026-12-18T04:58:46.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "유럽·중동 8개국 외무장관, 독일서 이란전쟁 종식 논의",
-              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFByWWNqSnhweGYtV21samZLd0wzMnNGQXJfX0tlRGR1SHVVdTRnSG1Zb1M4NERhQmpkSzJaN001bWlzN3ZmNG1pLTRueVZJOFB5aW9V?oc=5",
-              "source": "뉴스1",
-              "publishedAt": "2026-12-18T02:02:26.000Z",
-              "kind": "news"
-            }
-          ]
-        },
         {
           "title": "마크롱 \"우크라·유럽 공동 개발 미사일방어체계 내년 초 첫 시험\"",
           "summary": "",
@@ -433,7 +313,7 @@
           ]
         },
         {
-          "title": "투손동은 프랑스에 맞선 저항 전쟁 동안 안전지대였습니다.",
+          "title": "팜 응우 라오 마을은 프랑스에 맞선 저항 전쟁에서 활약한 역사적 인물 및 공로자 16명을 방문하여 선물을 증정했습니다.",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
@@ -441,67 +321,100 @@
           "days": 2,
           "hasPress": false,
           "sourceCount": 1,
-          "articleCount": 3,
+          "articleCount": 2,
           "articles": [
             {
-              "title": "투손 동(박닌시)은 프랑스에 맞선 저항 전쟁 중 안전지대로 인정받는 결정을 받았습니다.",
-              "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPS1N6NjVlemZsYzVnOEZEWFZ5UFJ5MVhVdWZCZURvRXA4NklpWU1SdDhpaFBtUklhQzY4VlpQSU9TX29Ia0RjM3VoMWFfdy13UlNjVTN1YTZzSnRnUkdhV2RIWG1wZ1gzUHpoRlBNSkFTX2UyOE41MnVMWjdfTGxmN2dHUUxDcWxfUFFsS3VIUkp5V08yeGFsSExEd3o3cG0wRzVVbWFWV2NTQXh1d19pc1p0QkdRb0thSTd0dWhKX3M?oc=5",
+              "title": "팜 응우 라오 마을은 프랑스에 맞선 저항 전쟁에서 활약한 역사적 인물 및 공로자 16명을 방문하여 선물을 증정했습니다.",
+              "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWkcyMlVwWl8xSEh1T1VzczNnTEdzbU5laTZ6R01YTnlqSlQ4cTI5eFpmSWg3LTR5My1ydVZuM1lYR2dIYmJlMHdOazBZRkhDdm9hRUtBT3pRSXJHb2w2TzBkRGRrZnJvVkpDSDBsbjVqWDZqRzF0WWNzS3ktZHFWckhveHd6VDQyS0IzVWszUjlaeG85TkNWRF9jdzE1XzVUeFlFRl9kaG4wdHRoQUItSXlCY2lzbzFxaFVocQ?oc=5",
               "source": "Vietnam.vn",
-              "publishedAt": "2026-12-18T16:01:49.000Z",
+              "publishedAt": "2026-12-19T11:06:53.000Z",
               "kind": "news"
             },
             {
-              "title": "투손동은 프랑스에 맞선 저항 전쟁 동안 안전지대였습니다.",
-              "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcnpvV1JSTWllQktLNm1aTDczandWN0FKODMtRTF0cU5HVEExNXhOaXpWb1RreGRzQlZRWml3d05nS0NZYUh1YzI2NU16Ul84SG9iTlVDWWFRb2lkLWNwZmdaaTZQU1Mxc3pDT25vbThsTmt3WkZfWkl0b3RScVdXRWN0N3FKV2lObjBLTVpWRXUzSG1nbUQxRA?oc=5",
+              "title": "응우옌 짜이 코뮌은 프랑스에 대한 저항 전쟁의 모범적인 역사적 증인 18명과 저항에 기여한 사람들을 방문하여 선물을 증정했습니다.",
+              "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOc1hBREdsZ3VOMTR6elhKUHlLTUFvb1d1bjB0VDdvSDBqR1dEWEtQTVlreVB2dFpUalB5SHB1N1ZxU3FaVXBGRk4zSkZMOGpraTNBN2xxRUJvNTQzcW11ZFMzV19Tb0lwN01iZVlLLVZqRUdJVFR4STRnZThHenVZSW1EUDVucEZXREgwb3FXRURxaGUzWHpFOUpkd1VJc0xBaVk2ZHl5Q2xESHRTdVZqY1ZfSWVhMl9jeEM1YmJGN1V4X2piX1dqdnNRbG51cXV3c0N3aWlvZHJWdXdDTDRfZTJhdk5tZXNY?oc=5",
               "source": "Vietnam.vn",
-              "publishedAt": "2026-12-18T15:06:23.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "투손 지역은 프랑스에 맞선 저항 전쟁 기간 동안 \"안전지대\"로 선포되었습니다.",
-              "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZW1LeDJHQVdTRWplY3NmRVR5V2VuQVJGNmRGRDhEZXJKX3BkZHBSWmFQZ3RqUXo3NElXdHBxZGwzRU02d3p1MzZ1WkhOWUItb0tkQnNPb0RjeTZKUGk1THQzVng4RFZ2UTZEYm5PTncxa0N2MnFCUFdGQV9CVmUtLXVoa0U3NUFFQ0VHLUE2dGZiLVlGanFzcGpOZEQ?oc=5",
-              "source": "Vietnam.vn",
-              "publishedAt": "2026-12-18T14:33:10.000Z",
+              "publishedAt": "2026-12-18T09:26:05.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "전시 경제 버팀목 우크라이나 철강, 생산량 80% 급감…공습·정전·EU 쿼터 축소 ‘삼중고’",
+          "title": "EU, 우크라에 450억유로 쏟고도…내년 전쟁자금 700억유로 부족",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
-          "span": "12.21",
+          "span": "12.22",
           "days": 1,
           "hasPress": false,
           "sourceCount": 1,
           "articleCount": 1,
           "articles": [
             {
-              "title": "전시 경제 버팀목 우크라이나 철강, 생산량 80% 급감…공습·정전·EU 쿼터 축소 ‘삼중고’",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxN3NjNEc3SzF0TGxTRksyZHdUYUM4d2huOGhKNGhaZ0Ryc3NLakU1MGRDT01GVlFTYmVsOEpOc1h3Vl82dFNXYnluek5meXJKNmdfdzJhMlV1TE1VdkxVMXRqeDJ3Nl82UVE?oc=5",
-              "source": "www.sisaworld.kr",
-              "publishedAt": "2026-12-21T14:07:50.000Z",
+              "title": "EU, 우크라에 450억유로 쏟고도…내년 전쟁자금 700억유로 부족",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9naWx0dng3UU5iRFJqaEhFZGs5S0loZGYwVDFkNHJCZ3ctZ0VxR004aXVFUXZmcmdrMG9WWFdwLS12RnlqT1lHTXd2VTg4M2JMQVpvY3RNWkh3TlVuWlp5bmV5OFRNN0pyTnc?oc=5",
+              "source": "OBC 뉴스",
+              "publishedAt": "2026-12-22T14:55:01.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "영국, 우크라이나와 국방 소버린 AI 인프라 구축…군사 데이터 주권 확보 나선다",
+          "title": "폭격기 한 대를 위해 급유기들이 총동원됐다｜포클랜드 전쟁, 영국의 반격",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
-          "span": "12.21",
+          "span": "12.22",
           "days": 1,
           "hasPress": false,
           "sourceCount": 1,
           "articleCount": 1,
           "articles": [
             {
-              "title": "영국, 우크라이나와 국방 소버린 AI 인프라 구축…군사 데이터 주권 확보 나선다",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1PUjJUNDFJWk9pUVBabVdzbDVpalJTOEI5UEphU0pfQ0Nsc3BrRXJSOWlyZWs5OXRmYy1FYVYwZHBKeTEzSHlmNVBxNTRaZG1YU0N1T1JtZ2h6NHRzNDNBWW1RMDdSYTQ?oc=5",
-              "source": "인공지능신문",
-              "publishedAt": "2026-12-21T11:56:06.000Z",
+              "title": "폭격기 한 대를 위해 급유기들이 총동원됐다｜포클랜드 전쟁, 영국의 반격",
+              "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE92bVIwakRnNTdTOWFQc1hqSFRod1ljXzg2akhnX043NWNXYUprODhnMEM3TzlvdThySXdR?oc=5",
+              "source": "Howl.link",
+              "publishedAt": "2026-12-22T13:00:18.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "젤렌스키 \"자체 개발 탄도미사일, 러 목표물 타격 첫 성공\"",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "12.22",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 1,
+          "articles": [
+            {
+              "title": "젤렌스키 \"자체 개발 탄도미사일, 러 목표물 타격 첫 성공\"",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1iYlNvLUstUXVpNnNhNTRCX09zY1BFcEkyNm1NdkpISzdPZnI0eEJMV1h3WGN5MGpLNEhaLWxkUDc4YnFyZmlrZmhJZ3pKLUxzbnFQS0JCZms0ZFhlTkhjdm8tZE9aY2RfSDlPMWJNSXRtdFlZ?oc=5",
+              "source": "연합뉴스 한민족센터",
+              "publishedAt": "2026-12-22T10:04:22.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "러시아: 유럽이 전면전을 준비하고 있다는 증거가 있다.",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "12.22",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 1,
+          "articles": [
+            {
+              "title": "러시아: 유럽이 전면전을 준비하고 있다는 증거가 있다.",
+              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWUhsa0JISVp5aUpyRU1XaDlSSktJTHo3bmp0TG1PaENPNk5PMUI5cDFPZWw5OFN1R1M3aGFRQW9LYmtRUU4wN1hiQy1lMlNoWHJ3WWlsUi1TdUg3SXJLY3lrZmpYSm9GTGJteUM5elB6OVE2MXJUbUlVcUM3Y0g1cXNpdGpyUlBDNlZRakcyTFljd1RRNDdoZ0hOZ2pnQQ?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-22T08:58:14.000Z",
               "kind": "news"
             }
           ]
@@ -511,8 +424,328 @@
     "politics": {
       "label": "정치",
       "summary": "",
-      "keywords": [],
-      "items": []
+      "keywords": [
+        {
+          "word": "유럽의회",
+          "count": 8
+        },
+        {
+          "word": "노동절",
+          "count": 7
+        },
+        {
+          "word": "극우",
+          "count": 6
+        },
+        {
+          "word": "시나리오",
+          "count": 6
+        },
+        {
+          "word": "상원",
+          "count": 6
+        },
+        {
+          "word": "트럼프",
+          "count": 6
+        },
+        {
+          "word": "의무",
+          "count": 5
+        },
+        {
+          "word": "시위",
+          "count": 5
+        }
+      ],
+      "items": [
+        {
+          "title": "노동절 다음 날 결선 논란…프랑스, 내년 대선 일정 일주일 앞당기나",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "마크롱, 프랑스 대선 일정 변경 검토…노동절 피해 1주일 앞당기나",
+              "source": "더팩트"
+            },
+            {
+              "title": "프랑스 대선 일정 앞당기나…노동절 시위가 변수로",
+              "source": "뉴시스"
+            },
+            {
+              "title": "프랑스, 노동절 여파로 대선일 변경 검토…\"일주일 정도 앞당길 것\"",
+              "source": "아시아경제"
+            }
+          ],
+          "span": "12.21",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 5,
+          "articleCount": 6,
+          "articles": [
+            {
+              "title": "마크롱, 프랑스 대선 일정 변경 검토…노동절 피해 1주일 앞당기나",
+              "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9IX05IVzFFbjdaWFN1ZmlYWVhNZVFTSGFQMUZBOXBHWlgzUGcySjZVWmtDSE5IQTRWbklqZ1c1YjY5Yk51QXR2OWZUTmx1d25kemVfR3FCQdIBUkFVX3lxTE1aQXJxZUlmZDJ0djhqX2pWUlRGZ2RRcEs2SjRWOTlRNE9KV21oYmhMbEhEX25GS2FJQU9OelBKVzNOT1N6bmI0UlotNWt2eGJhU1E?oc=5",
+              "source": "더팩트",
+              "publishedAt": "2026-12-21T06:38:06.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "노동절 다음 날 결선 논란…프랑스, 내년 대선 일정 일주일 앞당기나",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE44OVdSNElTMmJtWlBXXzhubU5TUzAzbDNXOHZ6dXAxenpjSDJZOFBfaE0xenNUaUtHRUNmdWFhZ3QzNjluc1FhcFJLMjJWRTlOTlhwMU1oSE4wSFRWX0RhZw?oc=5",
+              "source": "메트로신문",
+              "publishedAt": "2026-12-21T04:03:30.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "프랑스 대선 일정 앞당기나…노동절 시위가 변수로",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5NDRYZHY4QTRVT0FKOU5EUDVvVFE4YktreC0tWF9OYWlfa1hkTmxGZnc3OGIxcjNQUENUNTJwMldYRi1Yd0tIa2ZZR3ZLSy1EVUdoamwyVEsxMk9WZ2tSVNIBeEFVX3lxTE45Xzh3dnd0OVlkdlM5M2o2X2FMU3FuYU9Wd0RhSzlOZUtJWThaZUtWaXUzcmlHbURwQnBvclU3RF9zRTJPZmJzbkRBQk1JQWhOS0NoNW9sN083UmhwS0pIZVB4d041cnVLS0RrUEZxU1RhT1VxWVZMWA?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-12-20T22:44:39.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "프랑스, 노동절 여파로 대선일 변경 검토…\"일주일 정도 앞당길 것\"",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE12V09ERGtYU1lsNjdwSjRSYXZsYVVoTVlNZUREbDQ0bU9SMUk3SlRMYjRfcnpZVjM0RkgtLWNEVENrWUtaNkhWSnFTRzlYU1ppdFR2OUZZaDdtVkJ0ay1hMA?oc=5",
+              "source": "아시아경제",
+              "publishedAt": "2026-12-20T20:44:09.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "노동절 다음날 결선 논란…프랑스, 대선 날짜 \"며칠 내 결정\"",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5oaC1wamVMaWlRTkp1d0Z0Nl9ibG1XWjJodVgzQkp1MUFLbW9YSXVISXd6TFdIMl9sMWZwRjdJUWV2ZFk4S3ZNV2JMYVh1MnZsRWZVZTZVcHUwb1pvTGRFY0RZZk1YbDQ?oc=5",
+              "source": "연합뉴스TV",
+              "publishedAt": "2026-12-20T18:21:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "프랑스, 내년 대선 일정 조정 검토...노동절 시위에 일주일 앞당기나",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAyaUh1MlNvek15VDdGTVFwZ280VjNGWHlYeDRoTTktRG55VlBDcmlvcmZGcG1ORDBpdkhNQzdHVHBpUUhncjcybGpFbndod3VRNGdQSTMwSVYyV3NKSWtwVw?oc=5",
+              "source": "메트로신문",
+              "publishedAt": "2026-12-21T00:57:36.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "EU, 2040년 해체?…유럽의회, 4대 미래 시나리오 제시",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "2040년 EU 사라질 수도⋯유럽의회, 충격 시나리오",
+              "source": "이투데이"
+            },
+            {
+              "title": "유럽의회, 2040년 EU 미래 4대 시나리오 제시…\"해체 가능성도\"",
+              "source": "아시아경제"
+            },
+            {
+              "title": "EU, 2040년 통합 강화냐 분권화냐…유럽의회 4가지 시나리오",
+              "source": "글로벌이코노믹"
+            }
+          ],
+          "span": "12.20~12.21",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 5,
+          "articleCount": 5,
+          "articles": [
+            {
+              "title": "2040년 EU 사라질 수도⋯유럽의회, 충격 시나리오",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBYS1l0dG1IV29HTzVUZU1HLVpFeHVVMG1KcVhfSlNUR3ZXTWhtR3NLWXRialZLbTRZc2p1THIwcW1wT1ZQeTVaTlNubHl1emdpdENLVQ?oc=5",
+              "source": "이투데이",
+              "publishedAt": "2026-12-21T08:25:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "유럽의회, 2040년 EU 미래 4대 시나리오 제시…\"해체 가능성도\"",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QZ1pDSzlOdy1JTU1WbWRGYjdNLWNCSmExbW5yaGdQZUZmS2kxMTV6ODlxMFF4US1jUkJfOFh3WjQta3RKT1poNXJTZm9rbG1Yc3FNQTgwQWFNTFdDTDBURA?oc=5",
+              "source": "아시아경제",
+              "publishedAt": "2026-12-21T01:51:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "EU, 2040년 해체?…유럽의회, 4대 미래 시나리오 제시",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TSVZ2bGpjOEFaWDh3M0N5T3NacG9EaFdSczBGYjZBU2prMVRfSXdCOVpxa1lkZnBVdmpGZVkxaGlUNG9IcVIxbHVpWGd6MW9CWXc3X1Z4YzN0c1RnUV9pctIBeEFVX3lxTE42dXVETUlFUWhDSFd3UVZ3eXAyMTdtLVNDMGpLQ2xWTEVoMjVWRGgzV1pLX1ZIcFZtcnlzanJNSG9nUUhMUktjamRxdmRnTFRGSkJUZi1KclQ4SzYwTlFzNHE5d2wtNVRXQ2d6RTROVTlIMUpqNXBUVQ?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-12-20T15:07:26.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "EU, 2040년 통합 강화냐 분권화냐…유럽의회 4가지 시나리오",
+              "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNX2J1V2UtMnR4NkNzS2JUTi1RRmVBWjN1eUcxbEhSQm14bl9ZVURzUW8yR3RicGI3V2xvQ21kdWVBVVVSbnQtQjdMeTRxVEhFRGpremF2bFdrakY0MmdhSUhrQXZ0ZHBpaFFOSVlyYWdNQk11OHJCYnhFU2xqSnkxczVmWQ?oc=5",
+              "source": "글로벌이코노믹",
+              "publishedAt": "2026-12-20T12:00:40.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "2040년엔 EU 사실상 해체?…유럽의회, 가능성 중 하나로 제시",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EUFdxUXoxMXJweFpLWmlTRF81cFdFTWFybm0xYnZPbTNJRXlCcTdUdEE1WFpYeHdGc253STMzNURmeU8xbGt2SkFrdkRtQzMxek9SbldxZXRDV2fSAWBBVV95cUxOaWFIVFdfampGVVVkWENJWWV4LS1adDZMbTlFVXN0Y0NjM2FNb2FDUkh0TnhVVVd3ejVCMkdiZm5SNGNTUkpYa3lsR0huX2ltVWtJcFJTRVJVdnBMRTJEUWE?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-20T11:48:10.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "프랑스, ‘부부간 성관계 의무 없다’ 민법에 명문화",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "프랑스, 부부간 성관계 의무 폐지…민법 개정안 의회 통과",
+              "source": "인터내셔널포커스"
+            },
+            {
+              "title": "`부부간 성관계 의무 없다` 민법에 명문화한 프랑스",
+              "source": "부산일보"
+            },
+            {
+              "title": "프랑스, 민법에 '부부간 성관계 의무 없다' 명문화",
+              "source": "연합뉴스"
+            }
+          ],
+          "span": "12.19~12.20",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 4,
+          "articleCount": 4,
+          "articles": [
+            {
+              "title": "프랑스, 부부간 성관계 의무 폐지…민법 개정안 의회 통과",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Od2QxWDRTUEJSeTZqc19yeWx0UmVPVDYxSEhZR2VrZEI0blFaUlBNSmlQOGRLLXJuYXJ5bFM1c1BiTUE3R1hKN0tOeUprdHp3VlF0SHJR?oc=5",
+              "source": "인터내셔널포커스",
+              "publishedAt": "2026-12-20T04:19:25.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "`부부간 성관계 의무 없다` 민법에 명문화한 프랑스",
+              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE02anp6OGFqR3B3NEgybDBKeUp3c1lOMVNfSXp6ODMzckgyeGphMHB3eXNXMmQ0Qm9xbGk3MGFQVk1tOHZtVTR0UENOOW9SUjlFb2NoRTlHcE1xQXh3RURRYy1TSkNZdVR2UDBmZjI5QUl1RWwtR2tiRQ?oc=5",
+              "source": "부산일보",
+              "publishedAt": "2026-12-19T23:18:42.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "프랑스, ‘부부간 성관계 의무 없다’ 민법에 명문화",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Yc1I1UnM0UnJrVjlsUmZTZEMwZkVoNmVQYjNCV2pvYms0QWdZeGxrZGNaLTdnZlk4Z194NktPekgyOHpheTN0bDVZTTExSWxnMDRZdmg5ZmNYUdIBX0FVX3lxTE42ZVo0M2NMeGFGcmk2Q0o4V2lkS0FWRXNGb09WS0V1a3hBSXNUVDBlYXJnaEN6YXpMUG1WaDlfMDZ2MW1tWGJyRV9aWmVTZ21KcmZrQm9iREQ2WTE2a0tR?oc=5",
+              "source": "경향신문",
+              "publishedAt": "2026-12-19T06:35:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "프랑스, 민법에 '부부간 성관계 의무 없다' 명문화",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1OeHFnMWpudzhfNFgzazEwaS1lRUxzNFJOLUNERG0wZmdSOFl4cnVvaHd4YU5DY2VCU3dGcDJ2WW1IOFFYb1JzRV9aZi1BMDZYRzQzblFrT1JBS2_SAWBBVV95cUxQa3FIN2pxazJieG1pVkZ5bGs3NE9sUGwwdUZZdXlwNTBEd3A5YkYtNmdqQkR0V3hLT3dlNmtlclNTUm5OM0VKRC1jeVFlYWZMcks5NjNFZlRDTkp0S3dtYWM?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-19T04:04:06.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "튀르키예, '메이드 인 유럽' 제외 반발…현대차 공장도 영향권(종합)",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "튀르키예, EU 자동차 우대안 반발…현대차도 영향권",
+              "source": "경북매일"
+            }
+          ],
+          "span": "12.22",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "튀르키예, EU 자동차 우대안 반발…현대차도 영향권",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xc0FEaFZOX3RMQmlrdWZlQVEyNEdGemFyOC1YcVdDcnlaNzVMVjMtd1RPMWlEN1NfOFRfNHVPemtkYTQwcFVpODhwLXczc1BDYXVzeEJuMDFWUQ?oc=5",
+              "source": "경북매일",
+              "publishedAt": "2026-12-21T19:35:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "튀르키예, '메이드 인 유럽' 제외 반발…현대차 공장도 영향권(종합)",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WaVFLU0VyNWdtVXllSXZMTXFfalRKZHZ6bjVUUjhyOHE4aTZfZ1hLeEpDM1hlTk1HSmx0WFFnM282SHM1MGVBcUZXNTBkUlNsVTBaNkhQQjN0YVXSAWBBVV95cUxQV1l1cVl4TklmbGRtaWh1SE5hNVVtT3hEVE5wTXl5MjNUWXJObFk0QnVFNWM4dE9mUDBfMExsc2lQc1VvcGdSMEE2bGNHVm1YVW43cmRpVnlfZHozR01QMG4?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-21T18:20:12.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "튀르키예, '메이드 인 유럽' 제외 반발…현대차 공장도 영향권",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE04S3pZNmNJRmFmdlhld0hUM1Q5amkzbWU1MVJSV1dDMFA1NnBrdVBjN1dWRm9TMnJveXlrTDJyeFJqU3BrZmJuRjhwZkRraUdCMXBsdHhyZmItMzNqc1F3M9IBYEFVX3lxTE04S3pZNmNJRmFmdlhld0hUM1Q5amkzbWU1MVJSV1dDMFA1NnBrdVBjN1dWRm9TMnJveXlrTDJyeFJqU3BrZmJuRjhwZkRraUdCMXBsdHhyZmItMzNqc1F3Mw?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-21T17:04:56.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "한중 \"더 높은 수준으로 관계 발전\"··· 캐나다·영국과 미래산업 협력 확대 : 네이버 블로그",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "한중 “더 높은 수준으로 관계 발전”… 캐나다·영국과 미래산업 협력 확대",
+              "source": "K-공감"
+            }
+          ],
+          "span": "12.18~12.22",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "한중 \"더 높은 수준으로 관계 발전\"··· 캐나다·영국과 미래산업 협력 확대 : 네이버 블로그",
+              "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPX1pmVFJsTkJzVVZmdFh6aHNtSWd6YUcwX096NlVNVWZMaG5IZVZUbkVvMlNuTUt3LUJaZDRZQ0dYR0F4QWRrenc5cF9DOWdQTXR4V2hxa3I2VTg1TEZMS1RCbFN1cjZFU0kxZUwwREE0T0w1d0ZlTXJfdm5YR0dnUTUxS1hnWXptZDV2Y0V3?oc=5",
+              "source": "Naver Blog",
+              "publishedAt": "2026-12-22T14:59:59.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "한중 “더 높은 수준으로 관계 발전”… 캐나다·영국과 미래산업 협력 확대",
+              "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQWk56ajk2X0FuTllWdE9uN2VoSGkyRVM5Q2gtTGl3Y0ZUdTNMQUhLOW9aaXJVdHluZTlCQnZpbzZLbjNnbVJ6WDhRSnFJazZqbG5JWENZWDB2WnhTNnRXWEU1alBGNjlTRExRVGIxMVFxaG91R0dEbkdXdE1kRXNUT0lZNk5DN05XQlBfVF9xLXRsb2s5eExHR0ozY1c4NWYtT0tScG1hR0UxX3B6QktKdnZ4NERtS1JHY0c3TE1qQzN1NEdybnFQaHBkZHJpazdLNHZqcDVIZExST0tQa3lQMEFwM0dVajRBZnFqdkh6Yw?oc=5",
+              "source": "K-공감",
+              "publishedAt": "2026-12-18T07:04:48.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "‘미국 나토 탈퇴, 러시아는 우크라 절반 장악’…유럽의회의 2040년 EU 붕괴 시나리오",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "美는 나토 탈퇴, 러는 우크라 절반 장악...\"2040년 EU 붕괴\"",
+              "source": "조선일보"
+            }
+          ],
+          "span": "12.21",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "‘미국 나토 탈퇴, 러시아는 우크라 절반 장악’…유럽의회의 2040년 EU 붕괴 시나리오",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9OQlY3REFCeVA0VERQU1A3anBCVzl2V0RzcHlfeDYtcGhGTUxHT1ZISW9EZ3QxRmJLNHFLTVJ6Wk8tR0Z0QXBCOFFBdUZvUC1BR0Y0Wg?oc=5",
+              "source": "JTBC",
+              "publishedAt": "2026-12-21T07:39:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "美는 나토 탈퇴, 러는 우크라 절반 장악...\"2040년 EU 붕괴\"",
+              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUVFocTU3RVF5bk5ub2k2RVVEblVkQWhjSUxKcHpWU2ZSQXlzbnVTVlI3eVNQLU9hNUEtVUtYRHdYSGhxUTFMWHl2akNmOWZYNjYtU2FVWXQ4SHE5UXBqZUVSTkRONzVRUWhYekpyaFdhNk5aT28tSFJiYUtpcVRGaWk3cjBHazJZSUdoa0NaZ2tNLTlXYzlQcm5xcHhyZw?oc=5",
+              "source": "조선일보",
+              "publishedAt": "2026-12-20T22:54:03.000Z",
+              "kind": "news"
+            }
+          ]
+        }
+      ]
     }
   }
 }

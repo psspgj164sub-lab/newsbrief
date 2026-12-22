@@ -11,7 +11,7 @@
     "monthsAvailable": 6,
     "monthsTotal": 6
   },
-  "updatedAt": "2026-12-21T21:01:46.737Z",
+  "updatedAt": "2026-12-22T21:04:48.916Z",
   "trends": {
     "months": [
       "2026-07",
@@ -31,7 +31,7 @@
           12.9,
           6.6,
           9.5,
-          7.5
+          5.7
         ]
       },
       {
@@ -42,7 +42,7 @@
           10.9,
           8.6,
           4,
-          8.5
+          8.8
         ]
       },
       {
@@ -53,7 +53,7 @@
           5.9,
           7.1,
           4,
-          6.4
+          8.4
         ]
       },
       {
@@ -64,18 +64,7 @@
           9.9,
           3.6,
           8,
-          6.4
-        ]
-      },
-      {
-        "word": "상승",
-        "values": [
-          0,
-          4.5,
-          6.4,
-          7.1,
-          4.5,
-          10.2
+          6.7
         ]
       },
       {
@@ -86,18 +75,18 @@
           0,
           11.2,
           6,
-          2.4
+          3.7
         ]
       },
       {
-        "word": "마감",
+        "word": "상승",
         "values": [
-          4.4,
-          4.9,
-          4,
-          5.1,
-          3,
-          9.5
+          0,
+          4.5,
+          6.4,
+          7.1,
+          4.5,
+          8.8
         ]
       },
       {
@@ -108,34 +97,45 @@
           0,
           3.6,
           6,
-          2.7
+          3
+        ]
+      },
+      {
+        "word": "마감",
+        "values": [
+          4.4,
+          4.9,
+          4,
+          5.1,
+          3,
+          7.7
         ]
       }
     ],
     "rising": [
       {
-        "word": "상승",
-        "change": 227
+        "word": "최대",
+        "change": 164
       },
       {
-        "word": "최대",
-        "change": 159
+        "word": "상승",
+        "change": 196
       },
       {
         "word": "증안펀드",
         "change": null
       },
       {
+        "word": "돌파",
+        "change": 206
+      },
+      {
         "word": "역대",
-        "change": 108
+        "change": 101
       },
       {
-        "word": "반등",
-        "change": 170
-      },
-      {
-        "word": "급등",
-        "change": 118
+        "word": "강세",
+        "change": 228
       }
     ],
     "falling": [
@@ -145,24 +145,24 @@
       },
       {
         "word": "연속",
-        "change": -76
+        "change": -81
       },
       {
         "word": "인상",
-        "change": -49
+        "change": -47
       },
       {
-        "word": "한은",
-        "change": -36
+        "word": "빅테크",
+        "change": -100
       }
     ]
   },
   "stats": {
-    "articles": 1299
+    "articles": 1301
   },
   "ai": false,
   "headline": "최근 6개월 경제: 「코스피, 4%대 급등…매수 사이드카 발동」",
-  "overview": "2026.07부터 2026.12까지 6개월치 경제 기사 1,299건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「코스피, 4%대 급등…매수 사이드카 발동」(4개월), 「한은, 기준금리 연 3%로 인상...2회 연속 인상」(2개월), 「11월 수출 1,217억 달러…역대 최대 실적 경신」(2개월)입니다. 기간 후반으로 갈수록 상승, 최대, 증안펀드, 역대 언급은 늘고, 기준금리, 연속, 인상 언급은 줄었습니다.",
+  "overview": "2026.07부터 2026.12까지 6개월치 경제 기사 1,301건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「코스피, 4%대 급등…매수 사이드카 발동」(4개월), 「한은, 기준금리 연 3%로 인상...2회 연속 인상」(2개월), 「8월 수출 983억달러로 역대 3위…반도체 사상 최대」(2개월)입니다. 기간 후반으로 갈수록 최대, 상승, 증안펀드, 돌파 언급은 늘고, 기준금리, 연속, 인상 언급은 줄었습니다.",
   "keyPoints": [],
   "issues": [
     {
@@ -278,51 +278,6 @@
       "whyItMatters": ""
     },
     {
-      "title": "11월 수출 1,217억 달러…역대 최대 실적 경신",
-      "span": "2026.11~2026.12",
-      "monthCount": 2,
-      "articleCount": 17,
-      "summary": "",
-      "headlines": [
-        {
-          "title": "11월 수출 1,217억 달러…역대 최대 실적 경신",
-          "source": "2026.12"
-        },
-        {
-          "title": "반도체가 견인한 수출…12월 초순 377억달러 역대 ‘최대’",
-          "source": "2026.12"
-        },
-        {
-          "title": "K-푸드+ 수출 120억 달러 돌파…역대 최고 실적 경신",
-          "source": "2026.11"
-        }
-      ],
-      "articles": [
-        {
-          "title": "12월 1~20일 수출 789억 달러…역대 최대 실적 기록",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5hQ3FseEltZXJrMEhiT0N6VkZQVTZYdW51ZDk4T2xFbndRSnFqN3lQLXVGdVFFZjNqMjhaU0pIbXVMeFdIWlB2M1hXZkJ3WGdLQ2xTb3VHeVViZw?oc=5",
-          "source": "서남투데이",
-          "publishedAt": "2026-12-21T03:00:00.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "12월 초순 수출 377억 달러, 전년 대비 83.4% 급증… 반도체 호조 속 역대 최대 실적",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBuX0dYa1lJQXgzbUdpbExheGdSTm1oeFZwTGhfUXJiRnJtZTlLa3pBenNDYjVVQ2l2QmI0bUtCNGRGczFyekNVd1VCNTl6VHpkaHNuVGxLRDNZSk5VSUREVXk4SlJ1NFk?oc=5",
-          "source": "기계신문",
-          "publishedAt": "2026-12-11T08:00:00.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "수출 연 1조달러 돌파…K-푸드도 역대최고 실적",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wNEtOc3F1eWk0em1HZU5IS04zYlVEbHpjVFBPNENQRUxaMS1paTB6cXRhOXNNdW5ZVHhPa0t5d1V2bVdiLWF6WGlxY3NHS3YwTTFpV3hpM2lZZw?oc=5",
-          "source": "농민신문",
-          "publishedAt": "2026-11-21T08:00:00.000Z",
-          "kind": "news"
-        }
-      ],
-      "whyItMatters": ""
-    },
-    {
       "title": "8월 수출 983억달러로 역대 3위…반도체 사상 최대",
       "span": "2026.08~2026.09",
       "monthCount": 2,
@@ -351,6 +306,51 @@
           "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBFLUVjcGVSTnQ2dEs4QTd6dm9IVV9FUG5fS0NZYkZoQUEyNHIxS1ROMG44MlBJYTNINlE4RGFjUndnYXI3MVZnQ1ZrbHB2MEFvTGdCdjY4d2Jjdmp6dnpTVkdiOE02b09pbXZFR0hB0gFyQVVfeXFMTU84UFhqbWdCcDlyZ2FWZXZKdTZ3ZU1nYWNrcVBxRjNqbGtFeWIxbWNtNnpWVWNYdDA5RWNKOWFEN1F5WFVIOUpobmdxTmk1Qlhhd2IybU15aE5RaS0tcGtnaGJVR3dEOVpnWDZKQi0xa2J3?oc=5",
           "source": "테크데일리",
           "publishedAt": "2026-08-04T07:00:00.000Z",
+          "kind": "news"
+        }
+      ],
+      "whyItMatters": ""
+    },
+    {
+      "title": "11월 수출 1,217억 달러…역대 최대 실적 경신",
+      "span": "2026.11~2026.12",
+      "monthCount": 2,
+      "articleCount": 12,
+      "summary": "",
+      "headlines": [
+        {
+          "title": "11월 수출 1,217억 달러…역대 최대 실적 경신",
+          "source": "2026.12"
+        },
+        {
+          "title": "인천 수출 600억달러 돌파···올해 역대 최대 실적 눈앞",
+          "source": "2026.12"
+        },
+        {
+          "title": "K-푸드+ 수출 120억 달러 돌파…역대 최고 실적 경신",
+          "source": "2026.11"
+        }
+      ],
+      "articles": [
+        {
+          "title": "인천, 11월 수출 17.5%↑… 연간 ‘역대 최대’ 실적 경신 초읽기",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4yRm52cGJjVl9CZkpHaEtBWGo1VC1RdFp5TmtZQmhyTkFmYkREbTZ2azV5ZWlTUVBKZVptbjJPcVlWdmpwV0NqZU0yMGFzRGh2NEpCdmR3?oc=5",
+          "source": "헤럴드경제",
+          "publishedAt": "2026-12-22T07:57:00.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "인천 수출 600억달러 돌파···올해 역대 최대 실적 눈앞",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9oamZEc183ejB5VkttTlRSSVM0THdyRkg2b3FYYjlBVjh4WE5BU0xXOExQdDhJZGpNcUhieGZxdnMtS0lwTUV2V19weWlTOUFwZmh1ME5PenlhR1habFlRcHBpRnkzMlVERmxQMzUtZGI?oc=5",
+          "source": "인천투데이",
+          "publishedAt": "2026-12-22T06:44:56.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "수출 연 1조달러 돌파…K-푸드도 역대최고 실적",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wNEtOc3F1eWk0em1HZU5IS04zYlVEbHpjVFBPNENQRUxaMS1paTB6cXRhOXNNdW5ZVHhPa0t5d1V2bVdiLWF6WGlxY3NHS3YwTTFpV3hpM2lZZw?oc=5",
+          "source": "농민신문",
+          "publishedAt": "2026-11-21T08:00:00.000Z",
           "kind": "news"
         }
       ],
@@ -425,23 +425,34 @@
       "whyItMatters": ""
     },
     {
-      "title": "원/달러 환율 1,310원대 근접…명목실효환율 2년만에 최고",
-      "span": "2026.10",
+      "title": "코스피, 0.3% 하락 5,200대 마감…코스닥도 내려",
+      "span": "2026.12",
       "monthCount": 1,
-      "articleCount": 6,
+      "articleCount": 7,
       "summary": "",
       "headlines": [
         {
-          "title": "원/달러 환율 1,310원대 근접…명목실효환율 2년만에 최고",
-          "source": "2026.10"
+          "title": "코스피, 2.72% 오른 5,290.34 마감…코스닥도 1%대 상승",
+          "source": "2026.12"
+        },
+        {
+          "title": "코스피, 0.3% 하락 5,200대 마감…코스닥도 내려",
+          "source": "2026.12"
         }
       ],
       "articles": [
         {
-          "title": "’1,310원대 근접’ 원·달러 환율…명목실효환율 2년 만에 최고",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE93M1h6SUhDYnRsN0dpNFRkQU5hOEI1Zzc2MXVwbnlWQkdpS0dPTTJiQTlBU3pJQXRXWGlqQjFVMk1tM2RJR0NWc2U1S1VtZVJhalBKMUlZSEJoR2pkOUg4eDdkS2JMdHM?oc=5",
+          "title": "산타랠리 기대 키우나…코스피 2.7% 오른 5,290 마감(종합)",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mMlpHN2RuWjdUelRFOFdBOV9JcFlNd0thZGRqT2xEVVNPNjlEVjhSY3JobGFwc1VDbG4yWnBPLUNKTWtMbkdsS2RCeTREVFAtbFNpQTVTTVNtOU3SAWBBVV95cUxPU1lDTkVja1lMLTN5ZEpoc3JXdXJjRTVnNjVfNVhjM0xuMFppWnhEUnRfZ3p3cW44TXhZLVhVYldtQW5OVjRQU0NtdVI0dWFGS1poWnFJS2xIMHZsdURGdGY?oc=5",
+          "source": "연합뉴스",
+          "publishedAt": "2026-12-21T07:26:17.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "코스피, 5,200선 내림세…코스닥도 하락",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54dTVqRjdZSkt0c1FCX0liaVBLTm04cDRsSlRVQnlRSmtUNzZhWHp6NlBYMmVfY3A1MXJHZnd6THRtemFuX1NJME9UOTE0VnhfclBGdDZqRDVLWkszTjIzWjZCSU1MTGs?oc=5",
           "source": "연합뉴스TV",
-          "publishedAt": "2026-10-26T07:00:00.000Z",
+          "publishedAt": "2026-12-22T01:18:00.000Z",
           "kind": "news"
         }
       ],

@@ -11,7 +11,7 @@
     "monthsAvailable": 36,
     "monthsTotal": 36
   },
-  "updatedAt": "2026-12-21T21:01:46.745Z",
+  "updatedAt": "2026-12-22T21:04:48.923Z",
   "trends": {
     "months": [
       "2024-01",
@@ -91,7 +91,7 @@
           7.4,
           9.2,
           6,
-          12.5
+          3.4
         ]
       },
       {
@@ -136,47 +136,6 @@
         ]
       },
       {
-        "word": "사망",
-        "values": [
-          0,
-          3,
-          0,
-          1.8,
-          5,
-          0,
-          0,
-          0,
-          2,
-          0,
-          0,
-          0,
-          2.7,
-          0,
-          3,
-          2.3,
-          0,
-          0,
-          3.3,
-          0,
-          6.6,
-          5.4,
-          2.7,
-          3.8,
-          0,
-          0,
-          12.3,
-          3.3,
-          0,
-          6.6,
-          6.6,
-          3.5,
-          6.6,
-          4.3,
-          2.8,
-          8.3
-        ]
-      },
-      {
         "word": "총파업",
         "values": [
           0,
@@ -214,7 +173,48 @@
           2.5,
           2.5,
           17.1,
-          0
+          5.9
+        ]
+      },
+      {
+        "word": "사망",
+        "values": [
+          0,
+          3,
+          0,
+          1.8,
+          5,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          2.7,
+          0,
+          3,
+          2.3,
+          0,
+          0,
+          3.3,
+          0,
+          6.6,
+          5.4,
+          2.7,
+          3.8,
+          0,
+          0,
+          12.3,
+          3.3,
+          0,
+          6.6,
+          6.6,
+          3.5,
+          6.6,
+          4.3,
+          2.8,
+          2.4
         ]
       },
       {
@@ -255,7 +255,7 @@
           4.9,
           3.7,
           3.2,
-          0
+          2.4
         ]
       },
       {
@@ -300,44 +300,44 @@
         ]
       },
       {
-        "word": "외국인",
+        "word": "철도노조",
         "values": [
           0,
           0,
-          4.1,
-          2.6,
-          0,
-          2.5,
-          2.6,
-          5.8,
-          3.3,
-          0,
-          5.4,
-          0,
-          1.8,
-          0,
-          3.3,
-          0,
-          2.2,
-          0,
-          2.2,
-          3.7,
-          2,
-          1.8,
-          2.2,
           0,
           0,
           0,
           0,
-          2.2,
-          0,
-          2.8,
-          2.1,
           0,
           0,
-          4.9,
           0,
-          6.3
+          0,
+          3.4,
+          14.8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          17.9,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          22.6,
+          5.2
         ]
       },
       {
@@ -388,16 +388,16 @@
         "change": 272
       },
       {
-        "word": "사망",
-        "change": 362
-      },
-      {
         "word": "교섭",
-        "change": 373
+        "change": 398
       },
       {
         "word": "총파업",
-        "change": 221
+        "change": 262
+      },
+      {
+        "word": "사망",
+        "change": 311
       },
       {
         "word": "대통령",
@@ -410,6 +410,10 @@
     ],
     "falling": [
       {
+        "word": "외국인",
+        "change": -47
+      },
+      {
         "word": "근로자",
         "change": -58
       },
@@ -420,11 +424,11 @@
     ]
   },
   "stats": {
-    "articles": 6400
+    "articles": 6594
   },
   "ai": false,
   "headline": "최근 3년 노동: 「2027년 최저임금 1만700원 확정」",
-  "overview": "2024.01부터 2026.12까지 36개월치 노동 기사 6,400건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「2027년 최저임금 1만700원 확정」(7개월), 「대법 양형위, 중대재해처벌법 위반 양형기준 만든다」(4개월), 「'중대재해처벌법 1호' 삼표산업 사건에서 무죄판결 선고」(4개월)입니다. 기간 후반으로 갈수록 삼성전자, 사망, 교섭, 총파업 언급은 늘고, 근로자, 법원 언급은 줄었습니다.",
+  "overview": "2024.01부터 2026.12까지 36개월치 노동 기사 6,594건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「2027년 최저임금 1만700원 확정」(7개월), 「대법 양형위, 중대재해처벌법 위반 양형기준 만든다」(4개월), 「'중대재해처벌법 1호' 삼표산업 사건에서 무죄판결 선고」(4개월)입니다. 기간 후반으로 갈수록 삼성전자, 교섭, 총파업, 사망 언급은 늘고, 외국인, 근로자, 법원 언급은 줄었습니다.",
   "keyPoints": [],
   "issues": [
     {
@@ -806,6 +810,62 @@
       "whyItMatters": ""
     },
     {
+      "title": "현대차 노조, 10년 만에 ‘전면 파업’ 예고",
+      "span": "2025.12~2026.12",
+      "monthCount": 3,
+      "articleCount": 20,
+      "summary": "",
+      "headlines": [
+        {
+          "title": "10일 철도노조 파업 예고",
+          "source": "2026.12"
+        },
+        {
+          "title": "총파업 하루 앞둔 철도노조",
+          "source": "2026.12"
+        },
+        {
+          "title": "현대차 노조, 10년 만에 ‘전면 파업’ 예고",
+          "source": "2026.08"
+        },
+        {
+          "title": "철도노조 23일 총파업하나…성과급 정상화 논의 '파열음'(종합)",
+          "source": "2025.12"
+        }
+      ],
+      "articles": [
+        {
+          "title": "10일 철도노조 파업 예고",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1SV1VCQzdrc2t3LTBoRDV5cE5Yb2lKM3VKVVJWd0k3Q3VrdzR0TEotWjUwVldpZWdCVlhFamxtUklHMk9DSGZLakJnME1nMDBGTzMtclBVZU5VbVXSAWBBVV95cUxQbmJKSURIMlo4Q0E2UjY0Tl9ocGxMdDhyYkwwd2xRaTVmUVUtTzZWbS01WFBWRHVsX1c2S1NmMG0tY2RaZzBaTmpxZEhKOHJfMDNERHBqeDFQOTJma0JTQWg?oc=5",
+          "source": "연합뉴스",
+          "publishedAt": "2026-12-09T08:00:00.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "하루 앞으로 다가온 철도노조 파업",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1UW1teTFlQVVKc1F0RXEwb0dqRm1PdHJHN2p6UV9Nc1JzSEg2R1Iwb3ZjN3NCbTBkWVRWYXNGc2I0aWkza29tWTVEMHBVblk3NGRsTkRMUVRWbmfSAWBBVV95cUxOQ0xCcUFfR2RkdVVUT2c3TGlLMHNnREJRVGh5T3VkeTFfYXRWSU5wUkJrVWlGVllfblBVbUxwcHVfTHFTVjRKWVFDeV9SemNINm0tRk1sSDdFYS1fMUowVTc?oc=5",
+          "source": "연합뉴스",
+          "publishedAt": "2026-12-09T08:00:00.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "현대차 노조, 10년 만에 전면파업…전 공장 '올스톱'",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DQkFxdUVmeUFSdWNvZnhuNjdiQ2VFMXhQOVZxV3ZoOHZ0MmNvVTYzQzZIWkdWWDdzdXFGRnBSaFF5NmdFNWRoRnM4WlJYWUhXby01S0VGYjBDUUnSAWBBVV95cUxQa1RZdy1XS3JIZFlCR1pXTFpqWjIzVWZGWlhaejZ6Y2Q0ZGRqSlVJR0k0VzBxbUdRd3pPRmxqWWxybXFZa2hlSXNnMWpPOGREd0hKTDQtLS1ob1lXNnRHaDE?oc=5",
+          "source": "연합뉴스",
+          "publishedAt": "2026-08-21T07:00:00.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "철도노조, 내일부터 총파업 예고...\"성과급 정상화\" 요구",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAyRjZTU0dCX2dpTmFodDk3S2Q1ZTIzbm5oVHJvbkZzdFF5eXFGLXpjZmdSOWhFNlNKNjF2WTMtcEFDNHNEY1NlbFhicElpYzY1ZW9SOXVPUHI5VFVjTmc?oc=5",
+          "source": "YTN",
+          "publishedAt": "2025-12-22T08:00:00.000Z",
+          "kind": "news"
+        }
+      ],
+      "whyItMatters": ""
+    },
+    {
       "title": "정규직-비정규직 임금 격차 181만원…역대 최대 폭",
       "span": "2024.10~2026.04",
       "monthCount": 3,
@@ -863,51 +923,6 @@
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5nMnJtVEFqeU1IeWdKbnpwaGFzaXZaNWljUnUxc2hFYVZPY0w1RXZEWUZoY1ROa1RYWlkwalU0MlduWl9pNTJ1R2gzb09raFNTM19JdjdLaktDQdIBX0FVX3lxTE1YX3pYSUdveERVcXZwUGRyTG91RTlneS1zelF1b0pwdklSR3hjSzZmcmlFQXFhSWJrMGMyXzctMmlNSERuRkZVTVItajByVE5jT1dna3JjbWQxMjF5UDVr?oc=5",
           "source": "경향신문",
           "publishedAt": "2024-10-22T07:00:00.000Z",
-          "kind": "news"
-        }
-      ],
-      "whyItMatters": ""
-    },
-    {
-      "title": "산재사망 반복 기업에 영업이익 5% 과징금 부과‧건설사 등록말소",
-      "span": "2025.09~2026.10",
-      "monthCount": 3,
-      "articleCount": 10,
-      "summary": "",
-      "headlines": [
-        {
-          "title": "1년간 3명 이상 산재 사망 기업에 영업이익 5% 과징금",
-          "source": "2026.10"
-        },
-        {
-          "title": "산재사망 3명 이상 기업, 영업이익 최대 5% 과징금…규모별 차등 부과 검토",
-          "source": "2026.08"
-        },
-        {
-          "title": "산재사망 반복 기업에 영업이익 5% 과징금 부과‧건설사 등록말소",
-          "source": "2025.09"
-        }
-      ],
-      "articles": [
-        {
-          "title": "1년간 3명 이상 산재 사망 기업에 영업이익 5% 과징금",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mNzVGV0ZrdjNBYTJwOUtmaUVaeWFUVExnOTl5c2tLUVRzaHlaR1BmNkVhQkdFMVotYnlYRDBsbHNfeDY0YzFkZ3pTbDlCenRMV3lfSGpQQ3FmZUdfRFVCLTZySXZjVG0xY3ZsUA?oc=5",
-          "source": "대한민국 정책브리핑",
-          "publishedAt": "2026-10-27T07:00:00.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "산재사망 3명 이상 기업, 영업이익 최대 5% 과징금…규모별 차등 부과 검토",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBuVFZQSWFRTXFIbzVBWjhLQVNZbW5OdXBaOXNBMzF6c0RyWWJMWGZsMjNKNFVEV2JpTUVpZFFlVXFyZFZYdkpYZkowRl9tZDBCSFdvQldLenhSenZ5aWZicEY5U0c2WXc?oc=5",
-          "source": "안전저널",
-          "publishedAt": "2026-08-18T07:00:00.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "‘연간 3명 이상 산재 사망’ 법인에 ‘영업이익 5%’ 과징금",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1YY1pBaXZUTncyNDV1bFJMT0RCWnZnblNaQW1NLXpWRjBITnhhNFZkV0pMbGkzTjJ5UWd2UW1CRXNkbWttc045amZWaWtLZXE1VE1HS0hZTVI1d9IBX0FVX3lxTE45TmZObnBtR2sxMnJZYWlCUnM3NXFVclY5Y3dSS1dVNW9XTDE3UkxyWDVfQ2dLZlB5SndSZjlnR2VzM2lxNk42cWVMbUJaQ1d3U3B6QjNSMDhjRFBuTUNB?oc=5",
-          "source": "경향신문",
-          "publishedAt": "2025-09-15T07:00:00.000Z",
           "kind": "news"
         }
       ],
