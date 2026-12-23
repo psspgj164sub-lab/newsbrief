@@ -2,14 +2,14 @@
   "region": "southAsia",
   "label": "남·동남아시아",
   "range": {
-    "from": "2026-12-17",
-    "to": "2026-12-23"
+    "from": "2026-12-18",
+    "to": "2026-12-24"
   },
-  "updatedAt": "2026-12-22T21:04:52.892Z",
+  "updatedAt": "2026-12-23T21:01:32.770Z",
   "ai": false,
-  "overview": "최근 1주 남·동남아시아 관련 국내 언론 기사 252건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 정치 분야의 「GS건설·포스코이앤씨, 필리핀 라구나호 호반도로 공동 수주… 5719억원 규모」(기사 13건)입니다.",
+  "overview": "최근 1주 남·동남아시아 관련 국내 언론 기사 100건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 0개, 정치 0개 이슈). 가장 많이 보도된 이슈는 경제 분야의 「대전 서구, 베트남 박장프엉과 교류 확대…교육·경제 협력 모색」(기사 4건)입니다.",
   "stats": {
-    "articles": 252
+    "articles": 100
   },
   "themes": {
     "economy": {
@@ -18,88 +18,121 @@
       "keywords": [
         {
           "word": "달러",
-          "count": 10
+          "count": 11
         },
         {
           "word": "한국",
-          "count": 8
+          "count": 7
         },
         {
-          "word": "EU",
-          "count": 8
-        },
-        {
-          "word": "FTA",
-          "count": 6
-        },
-        {
-          "word": "포스코이앤씨",
+          "word": "vn지수",
           "count": 6
         },
         {
           "word": "하락",
+          "count": 6
+        },
+        {
+          "word": "급락",
+          "count": 6
+        },
+        {
+          "word": "협력",
+          "count": 6
+        },
+        {
+          "word": "미국",
           "count": 5
         },
         {
-          "word": "vn지수",
-          "count": 5
-        },
-        {
-          "word": "수출",
+          "word": "강세",
           "count": 5
         }
       ],
       "items": [
+        {
+          "title": "대전 서구, 베트남 박장프엉과 교류 확대…교육·경제 협력 모색",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "베트남 박장프엉과 국제 교류 확대…교육·경제 협력 모색 외",
+              "source": "데일리한국"
+            },
+            {
+              "title": "대전 서구, 베트남 박장프엉 우호 협력 재확인... 경제·교육 교류 확대 모색",
+              "source": "충남일보"
+            },
+            {
+              "title": "대전시 서구 대표단, 베트남과 국제 교류 확대…교육·경제 협력 모색 - 보도자료 | 기사",
+              "source": "더팩트"
+            }
+          ],
+          "span": "12.23",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 4,
+          "articleCount": 4,
+          "articles": [
+            {
+              "title": "대전 서구, 베트남 박장프엉과 교류 확대…교육·경제 협력 모색",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0yRUt5bmZPb3hpdThqVnh0d2hmZ3JvU0Ytcl92M09FRVowNUdFcXMxTmVlZm8wZnBqNE1fZmN0YUV3NWZ6Nnl6MnQxclkxc0ZfNzMwMk9LRFVvV3dkV21sa2NyclYtWEs2Tmc?oc=5",
+              "source": "충청매일",
+              "publishedAt": "2026-12-23T07:15:14.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "베트남 박장프엉과 국제 교류 확대…교육·경제 협력 모색 외",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1DY2RxOFJ1UnA5LXJHZTN6cGlCc0tKd3BLN1F5VWh4S0xmQkFUUjIySHhIQ3ZONXh1N2ZsNEdqYzFlU1M2TzVDS3JUR0s1LVo1eGUtbTJZT21CNndiRzdxUjFpSVNCV1pxdmRtT2g0MNIBc0FVX3lxTE45Wkl6c1NaWkR2aGNNWHQxRzVxZDF1YU1kYklINEs0UW81SllDcmxNdGFkQjVrUWRISkhLUVFCVnBTR3dONFJ4VTJfemtXUGxWbXdCdWpqeEhIR2lUTWNUcTJDZFpDMTluSHdLNG1mUHdxRHM?oc=5",
+              "source": "데일리한국",
+              "publishedAt": "2026-12-23T05:15:47.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "대전 서구, 베트남 박장프엉 우호 협력 재확인... 경제·교육 교류 확대 모색",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1mM2xtYnNWNkxfclh1eXg5ZExZQkUwZU5xQTJZam5LNVpJZk1vRERYUGp5OVJJLXFyLS1LYmpTSUd0bm4weG9oLTNZMWtQWm94Z09IM3g2aDZTV0E4VHFMa3l4ZGVXMklray1kMFRkc1dJZ0E?oc=5",
+              "source": "충남일보",
+              "publishedAt": "2026-12-23T04:37:07.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "대전시 서구 대표단, 베트남과 국제 교류 확대…교육·경제 협력 모색 - 보도자료 | 기사",
+              "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1za2VnY2Mxc1NQVG9xanI4SzRzQm5uUU1zeE40UTZPaHFSd3RHQThNbzRYSGIyQnhobS1ZOTh5X2JhVFpXWEFFajRJLW9yS0FoS1JLRE44NVFKVVdkalJR?oc=5",
+              "source": "더팩트",
+              "publishedAt": "2026-12-23T04:18:10.000Z",
+              "kind": "news"
+            }
+          ]
+        },
         {
           "title": "GS건설·포스코이앤씨, 필리핀서 5719억원 도로공사 수주",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "GS건설·포스코이앤씨, 필리핀 라구나호 도로공사 공동 수주…5719억원 규모",
-              "source": "나눔경제뉴스"
-            },
-            {
-              "title": "GS건설-포스코이앤씨, 필리핀 라구나호 호반도로 건설 공동 수주",
-              "source": "파이낸셜신문"
-            },
-            {
               "title": "GS·포스코이앤씨, 필리핀 5700억대 호반도로 공동 건설",
               "source": "서울경제"
+            },
+            {
+              "title": "GS건설·포스코이앤씨, 5719억원 규모 필리핀 도로공사 공동 수주",
+              "source": "헤럴드경제"
+            },
+            {
+              "title": "GS건설·포스코이앤씨, 필리핀 5719억 도로공사 수주…GS 지분 55%",
+              "source": "비즈니스플러스"
             }
           ],
           "span": "12.22",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 6,
-          "articleCount": 6,
+          "sourceCount": 4,
+          "articleCount": 4,
           "articles": [
-            {
-              "title": "GS건설·포스코이앤씨, 필리핀 라구나호 도로공사 공동 수주…5719억원 규모",
-              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tZXlFSXBzQ1Z1Um11RGNtVS1od0hrZ3Z3Wkw1UU9nSXdUMTBpXzVBNmVVeGhENThnWEx5d0d6cHczUl9aV0s3cGNsTmc5NzVYekdBbjRlSE4ybWx1VlNXLW1xMXc3bmkzdlRBdQ?oc=5",
-              "source": "나눔경제뉴스",
-              "publishedAt": "2026-12-22T06:16:07.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "GS건설-포스코이앤씨, 필리핀 라구나호 호반도로 건설 공동 수주",
-              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA1XzFEd04zV2o5cllNUjZ2ZjJsZVhqVmFrUk9zWk1EUnhfMEl5Q3U4VDVmMmZ6bFJtNUlXaUFGcEhKMW5nZkM5RHdoUTczd0NRVXRZek1QSXF3eVNrS2dHZFN4bWc3UFl2MHpJ?oc=5",
-              "source": "파이낸셜신문",
-              "publishedAt": "2026-12-22T06:03:46.000Z",
-              "kind": "news"
-            },
             {
               "title": "GS·포스코이앤씨, 필리핀 5700억대 호반도로 공동 건설",
               "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5odDdqZDdKZkhjYTc3S25zT0lneXMxLWRKWUVxRWRnTWx3Y0wtQXg4QVRBSWYzRlRKcTdjcDdtZzlGNVgyMXN5aVU2UHE2bS1SRVHSAVNBVV95cUxPYXF6aGlNTHN5cHZvZU1SSmRZNlZaY2h3UkhpQ3BOclhMX1BsczZUWk5nWjhONUFBR0s4ZUNrMEVlc1FkTjFxeW5xdDNBc1cySVh6aw?oc=5",
               "source": "서울경제",
               "publishedAt": "2026-12-22T05:23:07.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "GS건설·포스코이앤씨, '5719억 규모 필리핀 대형 도로사업 공동 수주'…동남아 시장 공략 강화",
-              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1HQk4zQzA1TjFDanJLS2ZkdTZQMTFjZS1lclBMTmZEMmVvbElnUGR1VnU5UVg1UTc3OWZmUEducXB4VWZRYVpGcU1pUkRkQVV2Wm9FUEs5T2phaEFRWm1OeFVzdDU3dzQ1UWVz?oc=5",
-              "source": "비즈월드",
-              "publishedAt": "2026-12-22T05:04:00.000Z",
               "kind": "news"
             },
             {
@@ -110,10 +143,81 @@
               "kind": "news"
             },
             {
-              "title": "GS건설, 포스코이앤씨와 필리핀 도로공사 수주",
-              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3WGlLeHczMlJjT2U3VXR4aXRlcnNEaDZSTHlDZld1OXp5MmcyYXJ5UF9hUGt2YTBpVlctTXdhTXg1R05zVnZlc2x5QWpyWFVMWkszaGZtMDM2aWNCWm5yc2xDcy1vcmZHN2Nz?oc=5",
-              "source": "CNB뉴스",
-              "publishedAt": "2026-12-22T01:02:29.000Z",
+              "title": "GS건설·포스코이앤씨, 5719억원 규모 필리핀 도로공사 공동 수주",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0yZTN1WFdtTTZMV1Y2eFk1ZjhRWVNjMHd1NkY5NVd5eU0wMDFQbTZHblhMSGpYMHpyMHNHZWJHQmJlNHMzS1FJQ1JRM0pzT0JJdmhBMlZB?oc=5",
+              "source": "헤럴드경제",
+              "publishedAt": "2026-12-22T01:05:59.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "GS건설·포스코이앤씨, 필리핀 5719억 도로공사 수주…GS 지분 55%",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE50eVRBMnA3REl4R29vQUhpd1FVTTFBWEY4NUhyQTUxSnFXSEZMNFF6Y3hGQU00Q2lwaWlhVjdjNlpnLUl3dG1vb25kc1FVcWxGN1ZjR1Q3Y1ZWaGFWSC1pZC1ncnF1NHZGOFlmM1RhZw?oc=5",
+              "source": "비즈니스플러스",
+              "publishedAt": "2026-12-22T00:11:23.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "포스코인터내셔널, 인도네시아 가스전 인수 계약에 '불기둥' [종목+]",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "포스코인터, 인도네시아 대형 가스전 지분 20% 인수",
+              "source": "매일경제"
+            }
+          ],
+          "span": "12.22~12.23",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "포스코인터내셔널, 인도네시아 가스전 인수 계약에 '불기둥' [종목+]",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5IUzhGQ25iTTFvMVZna3JoeDNuYVhEWGE2STJTY1RxYzlQOFdQVEY3aVp2RmQyOEJPMGVtQkh1N21icHFBbzZIRndZWjJITE9iMl9UdEllUENIZw?oc=5",
+              "source": "한국경제",
+              "publishedAt": "2026-12-23T01:40:34.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "포스코인터, 인도네시아 대형 가스전 지분 20% 인수",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5EX3g0LUN1SGtaY1JYM2J1YlVOTFM2aEdEQ1F1VUpMWE1ialU2N1lYSkdqUlVRdy1vS2c0QWlmR09fMjhQQzcybW96RDN2cFlpX0F3bVh3?oc=5",
+              "source": "매일경제",
+              "publishedAt": "2026-12-22T07:02:21.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "베트남, HD현대에 조선 기술 이전 요청…연간 선박 30척 생산 목표",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "베트남 부총리, HD현대에 조선업 기술 이전·R&D 확대 요청",
+              "source": "한국신용신문"
+            }
+          ],
+          "span": "12.22~12.23",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "베트남, HD현대에 조선 기술 이전 요청…연간 선박 30척 생산 목표",
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5vZUtYYUxiU3lZT0d2Z3VSWUNJVEp3Qmt3ZWF6VTVTbUhQbG00aGNFNHpUeGlwX0xmR2t5dUFtMVZzZWNoLXEwM0RpUjUwTl9GblNfTG5nMDJEeVhPcXh4R09idzhTeDdDakF2VFdVMnRmZw?oc=5",
+              "source": "아세안데일리 뉴스",
+              "publishedAt": "2026-12-22T23:48:29.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "베트남 부총리, HD현대에 조선업 기술 이전·R&D 확대 요청",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBkUExieDY3UmFUNWlwaWs1NGFSRXVZbThiUWtnUXVrYWxLRXBGYmF6RC16Z25neThIbHYwSTB6QUFoUENSbnlrZmdIbldRRThDTFc1RGxJRlBPMG5aMFRCNzFhc0swTk5OTU1r?oc=5",
+              "source": "한국신용신문",
+              "publishedAt": "2026-12-22T12:11:00.000Z",
               "kind": "news"
             }
           ]
@@ -181,713 +285,20 @@
               "kind": "news"
             }
           ]
-        },
-        {
-          "title": "김종천 국제교류문화원 이사장, 취임 첫 공식 행보로 베트남 호치민시 방문",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "김종천 국제교류문화원 이사장, 베트남 호치민 공식 방문 '경제교류 확대 모색'",
-              "source": "브레이크뉴스"
-            }
-          ],
-          "span": "12.21",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "김종천 국제교류문화원 이사장, 취임 첫 공식 행보로 베트남 호치민시 방문",
-              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9lTGl2b2tpdk1xd29hVVB5UW9iMFU3Y2p4QzJ0R0ZEZ0FyMUFfNGtpVmRzLW1UYUNFTkQ1elV0emMxZlBhSGQ2MHNCSmV0Z1VWSWNyZUtYS3JMaG5WQzZCa243STFuUQ?oc=5",
-              "source": "코리아플러스",
-              "publishedAt": "2026-12-21T11:25:58.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "김종천 국제교류문화원 이사장, 베트남 호치민 공식 방문 '경제교류 확대 모색'",
-              "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBmVDhHajF4Qm9vaF8zYTNPNkhkdE5tVjdLeG5pMnVlaURsWnRaYk91Y0UybVBjV2lhOUFFRDYwYklrZDYyOElJOA?oc=5",
-              "source": "브레이크뉴스",
-              "publishedAt": "2026-12-21T01:54:00.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "원자력연, 베트남 원전 도입 인력 양성 지원",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "원자력연, 베트남에 원전 도입 노하우 전수",
-              "source": "서울경제"
-            }
-          ],
-          "span": "12.21",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "원자력연, 베트남 원전 도입 인력 양성 지원",
-              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1hMW9MdlE1Q0dRaTFPU245TFRUZ1o2UUF0T2pQWW9JT1V1ekpmNTRjT2JOTGt4S3FtWldiTFMxTHZYSlpaTEk3VlE3Q0Zxbl9sc1h0TzhtbTZaa2lQY3dJUWloSzh2cTZyZE5iY0NyNDQwZHc?oc=5",
-              "source": "충남일보",
-              "publishedAt": "2026-12-21T07:10:27.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "원자력연, 베트남에 원전 도입 노하우 전수",
-              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56Y1JLeThNSVdQa3VJYnVWZUlpVkFaWXFTSHB5eGFwQnBZTVVXRG5ESzRqNGlzbHlkRFhuU3pDZ3pZUUtrM21RVzk4cEp1UE9OY2fSAVNBVV95cUxNaUVUZnVPVWQ0MV8wSWtNTE8xV2lUMllYUlBzaVpfVEhwYWxMT1RRaFJXdld1VjdId2hJV1lQY3MwOElFUVg5RGkyX0F5REdyZXRnOA?oc=5",
-              "source": "서울경제",
-              "publishedAt": "2026-12-21T04:18:37.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "베트남 경제 모닝 브리핑 | 2026년 12월 22일",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "12.21~12.22",
-          "days": 2,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "베트남 경제 모닝 브리핑 | 2026년 12월 22일",
-              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rcW94WVdIeUZuRU42V1Nxb3psRGNIT01FSVZmU21ESG9nTXZwTkFJR0l4ZTFZWV9rS01nZmpoclRCLVNPQmJhT0kyLVNaSzUzRkN1UEJxUzZfMWk5YUFJdWs4Z09LSnNubWVKNEw0cm8?oc=5",
-              "source": "굿모닝베트남미디어",
-              "publishedAt": "2026-12-22T01:18:28.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "베트남 경제 모닝 브리핑 | 2026년 12월 21일",
-              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBmOWlzRnVqT1o2akg4R3N3VWhoUXk1NngyQTFlbXpkNzVMR3RSYUNoOUtuT05RbktwdTB6cjJEUjdhVlNzTGFnbFAtaWhicjZTZmlDTml2b0tWQ2lxSGt2Ny0wY1RjeHF5MjlwUUxJYUs?oc=5",
-              "source": "굿모닝베트남미디어",
-              "publishedAt": "2026-12-20T22:40:45.000Z",
-              "kind": "news"
-            }
-          ]
         }
       ]
     },
     "war": {
       "label": "전쟁·안보",
       "summary": "",
-      "keywords": [
-        {
-          "word": "다산정약용함",
-          "count": 10
-        },
-        {
-          "word": "탄도미사일",
-          "count": 10
-        },
-        {
-          "word": "요격",
-          "count": 8
-        },
-        {
-          "word": "해군",
-          "count": 8
-        },
-        {
-          "word": "조기",
-          "count": 5
-        },
-        {
-          "word": "저항",
-          "count": 5
-        },
-        {
-          "word": "hd현대",
-          "count": 4
-        },
-        {
-          "word": "항일",
-          "count": 4
-        }
-      ],
-      "items": [
-        {
-          "title": "HD현대重, '다산정약용함' 조기 인도…탄도미사일 요격 가능",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "탄도미사일 요격 가능한 정약용함, 해군에 조기 인도",
-              "source": "데일리방산"
-            },
-            {
-              "title": "HD현대중, 탄도미사일 잡는 '최신예 이지스구축함' 조기 인도",
-              "source": "프라임경제"
-            },
-            {
-              "title": "北 탄도미사일 요격한다... HD현대, 해군에 ‘다산정약용함’ 인도",
-              "source": "조선일보"
-            }
-          ],
-          "span": "12.22~12.23",
-          "days": 2,
-          "hasPress": false,
-          "sourceCount": 9,
-          "articleCount": 9,
-          "articles": [
-            {
-              "title": "탄도미사일 요격 가능한 정약용함, 해군에 조기 인도",
-              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB4dkE0dk50SE0xTkhkaW5FRi0zallGZEotVVE4bmgyWjJCMjNRZnMxWGtnQURreVJPUVRseTdfamdPMjVGT0RWcU5LLXE5T2JPbzN2LUM0QUJlMGFLQUN2THQ1Y1Rmd1F5bFJ5b2o1V2c?oc=5",
-              "source": "데일리방산",
-              "publishedAt": "2026-12-22T17:00:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "HD현대重, '다산정약용함' 조기 인도…탄도미사일 요격 가능",
-              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54QXhWY1dsNTc3X0dGd1BpdnJranNZUUZTek40QnVBS1NIMWQtcnlzcUZHSXNWQmt4Q3k3UVRkejFmb21tMWhKbmVmQmRCVlZrZWt6MTBB?oc=5",
-              "source": "지디넷코리아",
-              "publishedAt": "2026-12-22T05:17:21.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "HD현대중, 탄도미사일 잡는 '최신예 이지스구축함' 조기 인도",
-              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4tdk53VTVJUjZVRFNiZ3JobUJ6S1l1bFRMalJVeWFEcUp5NG1VeDVpNGEzVF9GSFYtdkRfcUdTRndsV1dJbTJPSFd0V1RHdEJEbDlPRV9GbVlta3pSTk0wamZLMkZWRmszV3BBck9tUHMydw?oc=5",
-              "source": "프라임경제",
-              "publishedAt": "2026-12-22T04:48:26.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "北 탄도미사일 요격한다... HD현대, 해군에 ‘다산정약용함’ 인도",
-              "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUUJjN0xqRWVhZWk1UUk0MjJ6NzVONC00N1Fzb2loMWhNWWN0dHRXdngwMDJ0dml3UWxyVDhWNkJXSjlTZmV2cWFscnBSeFc3RG1lSEw1VzRQMmU5VmpZQlJnZWJhUlVDS05zNzhQNm5DRjFBTzlwT080QjRVMTNBWHByNWwwQjh1X21YSVk5NA?oc=5",
-              "source": "조선일보",
-              "publishedAt": "2026-12-22T02:36:15.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "HD현대중공업 다산정약용함 인도…탄도미사일 잡는 이지스함",
-              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhdWdGNmtQaHV5X3NDWWdOZ1Nva2lxMVp2M2wxUUJYQkZFMmhsb2o4RUcwQVVvUEpfOFltXzhmSzl0a2lhbVdEZmttbmVWVnFXT1NvN2N0OXhCUmVJN1F0UlIxZ0NHbHFj?oc=5",
-              "source": "자본시장뉴스",
-              "publishedAt": "2026-12-22T01:55:28.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "탄도미사일 요격하는 ‘다산정약용함’···해군에 조기 인도",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1hYk4wYXQ4d1VNMk93VzRjQUFoSWNsSDQ2aWVHQzJuWDhOeGoxOTVhdF9EVDZma045TXpkQlFJamd4aEJpMUtwZ0FLWUpaNnhIS0hqYlBEMmtiMWxSLUxCdlpBVlFTZkZpN2Q0QXpqT2ZNVjd30gF0QVVfeXFMTWFiTjBhdDh3VU0yT3dXNGNBQWhJY2xINDZpZUdDMm5YOE54ajE5NWF0X0RUNmZrTjlNemRCUUlqZ3hoQmkxS3BnQUtZSlo2eEhLSGpiUEQya2IxbFItTEJ2WkFWUVNmRmk3ZDRBempPZk1WN3c?oc=5",
-              "source": "이뉴스투데이",
-              "publishedAt": "2026-12-22T01:40:21.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "북핵·미사일 대응 이지스구축함 '다산정약용함' 해군 인도",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "'北 탄도미사일 요격' 정조대왕급 이지스구축함 2번함 해군 인도",
-              "source": "뉴스1"
-            },
-            {
-              "title": "‘바다의 방패’ 다산정약용함 해군 인도…北 핵·미사일 대응 전력 강화",
-              "source": "헤럴드경제"
-            }
-          ],
-          "span": "12.22",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
-          "articles": [
-            {
-              "title": "'北 탄도미사일 요격' 정조대왕급 이지스구축함 2번함 해군 인도",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5JNEwyekVPSnFuSmhyckttd19PeDVVOGFZODdaLXF6QzZtMjg0N3RwbTdldVV6MlJBdHFpcFRWTzl4cTU2LWlkSTVJX28ySkNvRTZWZkRyb1NYc2pyaGZJN1FiUXRFYmM?oc=5",
-              "source": "뉴스1",
-              "publishedAt": "2026-12-22T00:59:45.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "북핵·미사일 대응 이지스구축함 '다산정약용함' 해군 인도",
-              "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOWWRXdDRIRkIybDZVdmlDX1gxZjFVbXZPZ3BlaV9XMkdRZWhVRzJhYUQyc3U2U194cXhjRUhfUU1Db0JhUU5zVnFoZkNTZ2dOZGVuOFh2UW1pUXZ3UzRnbHJXSDB5cGlmZVpjdjJPUXQwaGo0UU1BaFRaTGY3OHl2cDJpdGU4dTM1V0VpUy1xNmNDS1MyWkRQLVdLcmIyay1hZ2h0QVo1OWtkcHdjc000dDNtMm5oZTRtUWIxS2dMd3NzQ2FyYWFjblBCcTA5clVrWElGREdURzhCQ2VjODRReHNkWTB5Z1NhS3hFZHdIQzdnVFFSMWJxU3lsd0NHSjliTnZYdEJ2OVg1RHotcHpSMmtINUU5WXVtaXlfWXN6czBWVzlTRUg1Q0hLMmlxQQ?oc=5",
-              "source": "데일리안",
-              "publishedAt": "2026-12-22T00:18:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "‘바다의 방패’ 다산정약용함 해군 인도…北 핵·미사일 대응 전력 강화",
-              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1uWkVZLV9Ha0lyenRwcXRXeUZsdmRtd01RMGRvaDA3TF8tQzA0c1oxSWl6OHNJaFVRT1M1TGxNV1gxRk05Tl8yakZtUzVLSVBoWWY4eEFB?oc=5",
-              "source": "헤럴드경제",
-              "publishedAt": "2026-12-22T00:15:33.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "베트남 통신사(VNA)는 항일 전쟁 80주년을 기념하는 사진전을 개최합니다.",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "12.19",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "베트남 통신사(VNA)는 항일 전쟁 80주년을 기념하는 사진전을 개최합니다.",
-              "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTGwzN0tfcUZkMy01ZmVldklOV1JqOU1kRWVzb2xJRGRJTzJ5dTZpTzg1S2NSb1VrMnpvUkpQSTFWOTAzTEtPZjg0V19ySHl4UHpndkNWMWttT19fcWwzZDZZUmRDbE5FUXlOd3lrLUVjM05ZS2dnWDkzSFJwU3hKakxScUdpcERNUUE?oc=5",
-              "source": "Vietnam.vn",
-              "publishedAt": "2026-12-19T00:14:32.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "베트남 통신사(VNA)가 전국 항일 전쟁 80주년을 기념하는 사진전을 개최했습니다.",
-              "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeVROSTlpeC1udTRPOWx3VTlLV2tqcWNRNm1YZzdQcXhJM3ZkYjFoNmRoUm42ckF0dWVoVkNSd1J2Uy1fZGo2TUV2RFRzRkNESHZVX3lJdF8yWDMzN0dPNERMbGVmanN0MjRXRkNGQlhQY2VTbGxVa3cyTkJ5Mm9tSGpOdmFrczhJY21nc0ZaeExTOVVscXJFTnFsRkg?oc=5",
-              "source": "Vietnam.vn",
-              "publishedAt": "2026-12-18T16:52:09.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "베트남 인민군 창설 82주년(1944년 12월 22일 ~ 2026년 12월 22일)을 기념하며: 적군이 인정한 쯔엉선의 기적.",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "12.22",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 1,
-          "articles": [
-            {
-              "title": "베트남 인민군 창설 82주년(1944년 12월 22일 ~ 2026년 12월 22일)을 기념하며: 적군이 인정한 쯔엉선의 기적.",
-              "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbzRvai1Ebk5iLWtjX1RhVVZMLW44RXAwSlBzRUl2V1lNSFNhZmpVTDlVazNSUUtFT2FnUUVNMGFveWFOOENMTWxLalhmYmdXWEs3VEhoWlFuT0VacEJpaXlpM0szNTFvbGNjWFhIWWhRc1N4NWRkaE54eHN1cDdWTmRXRXQ0eHZORG5zdGRNSmZ1S0JJYkNrZ3JmZFQ4b3hPXzFOOVExS0E4QWQ3M2VVYjJ2VkZwcU1lcWFydVp6OUVKVzRpMVhhMmxFTEs3clFUOTVOU3Q4dHltcXE0ZnlMamFJU2RtYVdVUmE0?oc=5",
-              "source": "Vietnam.vn",
-              "publishedAt": "2026-12-22T13:48:22.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "베트남, 240km 대함미사일·국산 대잠함 공개…자체 건함 가속",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "12.22",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 1,
-          "articles": [
-            {
-              "title": "베트남, 240km 대함미사일·국산 대잠함 공개…자체 건함 가속",
-              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DelhfOXJ3XzJuZ2pocVBwOGI4UzVTY2kxWXNHWUJ0NjZnbW90VlBGQzREVGxKUUpnOUV3T0pkNmJBTHpaMnY5QXNvS3hJWVU1SnFKZTRjeDlYLWVYeWFUR3lGREphZ1lINUFEeVp0S2I?oc=5",
-              "source": "데일리방산",
-              "publishedAt": "2026-12-22T09:30:00.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "미사일 탐지부터 요격까지…최신예 '다산정약용함' 조기 인도",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "12.22",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 1,
-          "articles": [
-            {
-              "title": "미사일 탐지부터 요격까지…최신예 '다산정약용함' 조기 인도",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jTE53cHZwZ055UmxYano2VTQyc1duSVI0VnZhOU54VTAtLTZqU2hYNzMzdnJ5ck8yZDV5b3ZSZU5sd2JTbkNuRk5iY3FYTWFUeXZOOENsckZtTTjSAWBBVV95cUxNYWxWUHowN3lnWGhrYm1sUWF3aXo4WXQwRWlxSXR1ZnJFWlhkU3BybGZuMEplSkE2djhMeXNQSG95bWpSempZdERDQk9saERYMGVRR1JBWENOUlFibFEyQVY?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-22T07:30:57.000Z",
-              "kind": "news"
-            }
-          ]
-        }
-      ]
+      "keywords": [],
+      "items": []
     },
     "politics": {
       "label": "정치",
       "summary": "",
-      "keywords": [
-        {
-          "word": "포스코이앤씨",
-          "count": 13
-        },
-        {
-          "word": "gs건설",
-          "count": 12
-        },
-        {
-          "word": "수주",
-          "count": 12
-        },
-        {
-          "word": "부통령",
-          "count": 10
-        },
-        {
-          "word": "협력",
-          "count": 10
-        },
-        {
-          "word": "도입",
-          "count": 9
-        },
-        {
-          "word": "지명",
-          "count": 8
-        },
-        {
-          "word": "코미디언",
-          "count": 7
-        }
-      ],
-      "items": [
-        {
-          "title": "GS건설·포스코이앤씨, 필리핀 라구나호 호반도로 공동 수주… 5719억원 규모",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "GS건설·포스코이앤씨, 필리핀서 5719억 도로 수주",
-              "source": "아시아투데이"
-            },
-            {
-              "title": "GS·포스코이앤씨, 필리핀 5700억대 호반도로 공동 건설",
-              "source": "서울경제"
-            },
-            {
-              "title": "GS건설·포스코이앤씨, 5719억 규모 필리핀 라구나호 호반도로 공동 수주",
-              "source": "KPI뉴스"
-            }
-          ],
-          "span": "12.22",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 13,
-          "articleCount": 13,
-          "articles": [
-            {
-              "title": "GS건설·포스코이앤씨, 필리핀서 5719억 도로 수주",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE01SEp0ZFlFRFB6RnFuYXZUb285bloyanlNeV95RHVjOHEzT2FxSGF5UXEycnhaaW5YY2dGVEhFOTRYcmxGTGFrUTQxejhQTzlWNlBkeFV1SUluNmwxMVR0NGV3WG90aGN4cGduWlF3?oc=5",
-              "source": "아시아투데이",
-              "publishedAt": "2026-12-22T06:04:49.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "GS건설·포스코이앤씨, 필리핀 라구나호 호반도로 공동 수주… 5719억원 규모",
-              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE42X04ycV9xRDJwbkhWTGxKN3pTU3Z1YWpxRDdSOW91ajRvMGc5cjBIWnFaYS1hQWVnZmcxdzdfdzl4S3laanVBVUxpNkhTVDJtbVR5TXVwWU9zbHlsV05RTG5UZjdueDdNLXZqYmllWmM?oc=5",
-              "source": "비즈트리뷴",
-              "publishedAt": "2026-12-22T06:03:19.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "GS·포스코이앤씨, 필리핀 5700억대 호반도로 공동 건설",
-              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5odDdqZDdKZkhjYTc3S25zT0lneXMxLWRKWUVxRWRnTWx3Y0wtQXg4QVRBSWYzRlRKcTdjcDdtZzlGNVgyMXN5aVU2UHE2bS1SRVHSAVNBVV95cUxPYXF6aGlNTHN5cHZvZU1SSmRZNlZaY2h3UkhpQ3BOclhMX1BsczZUWk5nWjhONUFBR0s4ZUNrMEVlc1FkTjFxeW5xdDNBc1cySVh6aw?oc=5",
-              "source": "서울경제",
-              "publishedAt": "2026-12-22T05:23:07.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "GS건설·포스코이앤씨, 5719억 규모 필리핀 라구나호 호반도로 공동 수주",
-              "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE44WVhQVERYUUI1YkxKMnhlc1dTSzRZNUl5VEotVC1BOWRDVlNkQXFiV3RUYXFqbkhyOGtkRmFKVnJ5WjJVSjJsYno2TjdXZUIyaFpaVGRMc9IBU0FVX3lxTFBnNk9KVVlFRkVVNmdUaHpwMzNuc202RTBWUzlpelozd3BhWG9fblNub0tUTmVUcTY0YWwxMkhtZTlNVHFvQmxPU2dGUlk1enBBcmJJ?oc=5",
-              "source": "KPI뉴스",
-              "publishedAt": "2026-12-22T04:35:04.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "GS건설, 포스코이앤씨와 5,719억원 규모 필리핀 라구나호 호반도로 건설공사 공동 수주",
-              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1FaUdlcnFSY0NhdUVtQlFFY0pheXptdWlMQ3hnd2pSXzdib2hYRHJTVTZpWmJ6N0p1UEcyY3RpTjV2Y3h4MTBCUHQ5dFlXOVRic1FKVno0M3RrTllFZ1k4cUh4UnnSAWdBVV95cUxNTDkxRi0xSWZoR0ViWTJGVmlKVDVvTHhaZWhEQlJDNS1MYWFfTENUazFTQzE3Y3JvcmtRTXMwQUVtRWlneU5oaGZmbU9xY3ZZMm1wSXRNZGNzMjI5WXRSZ1dFZkNVVmNr?oc=5",
-              "source": "리버티코리아포스트",
-              "publishedAt": "2026-12-22T04:30:02.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "'원팀' GS건설·포스코이앤씨, 필리핀 인프라 시장 공략",
-              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTZXl3MzBwUmk3c3BrTzM5WU9FeU5SbUF4dXo4UDZGLWtwSm1ycnJVRGxRZllBbnFsekZ4TjFra0Ffbm9RNVlaUS1sMVZ3Mm96V3hjSEQ1dGs4dmdUTWdmWUg5WmctSERqVTVYaw?oc=5",
-              "source": "프라임경제",
-              "publishedAt": "2026-12-22T02:26:13.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "필리핀 대통령, 탄핵당한 부통령 후임에 코미디언 출신 측근 지명",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "필리핀 대통령, 부통령에 코미디언 출신 측근 지명",
-              "source": "OBS경인TV"
-            },
-            {
-              "title": "필리핀 대통령, 탄핵 부통령 후임에 코미디언 출신 5선 의원 지명",
-              "source": "씬짜오베트남"
-            },
-            {
-              "title": "탄핵된 필리핀 부통령 후임에 코미디언 출신 대통령 측근 지명",
-              "source": "KBS 뉴스"
-            }
-          ],
-          "span": "12.21~12.22",
-          "days": 2,
-          "hasPress": false,
-          "sourceCount": 7,
-          "articleCount": 7,
-          "articles": [
-            {
-              "title": "필리핀 대통령, 부통령에 코미디언 출신 측근 지명",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB4eFNGYTgwMjR4Vk1MUmJEbjlJMEYtdGVJcFhKQXdETmw2NmpvOVpud0tGSFo3bWx2cVNTMVg2YTZfRkZ2MkowalZ0TmhaYUV0VmVBdmxmV2dXWFFSbm5nUjFsT21IQzFhbGlpbjNn?oc=5",
-              "source": "OBS경인TV",
-              "publishedAt": "2026-12-22T06:08:14.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "필리핀 대통령, 탄핵 부통령 후임에 코미디언 출신 5선 의원 지명",
-              "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9qeUVlT1paTVN4TTlFWGg2RFhPcnl0LXhBanp2QnBpekllOENNVmMwdXJyS0J6LTA1N0pDOEh2bDVrOXBhcHBmSw?oc=5",
-              "source": "씬짜오베트남",
-              "publishedAt": "2026-12-22T00:05:58.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "탄핵된 필리핀 부통령 후임에 코미디언 출신 대통령 측근 지명",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YUXNyUjVfZlBUQXBRQk1ZUUhjeC1JLWNnQWJOLXJCOVdMRHZnYnFGN0g5b2lUYnNBVnVBWFZ1eUQ0eldRcTFMTkRnSGU4TXdZdmJOUk5XU2prems?oc=5",
-              "source": "KBS 뉴스",
-              "publishedAt": "2026-12-21T08:18:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "필리핀 대통령, 탄핵당한 부통령 후임에 코미디언 출신 측근 지명",
-              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1IRGtSVnFBMXp3MzFmZlBWY3YyOWh3Rm1USXdBVmF3NVllUm5zcEJvZkh3SzM1LWNXR2tySkMxQUhPVFF4ajZDdG9hTjcxWTlYa1VCOTl6Nml4c3pmMHIxaHRPNFRrcmZ0eThCOEFHMGVkYnNhcUHSAXZBVV95cUxQbW5rZlktMlZTd0kwN3VEQ2E0cU9CNzFhMDlwZ0FuNUp3bWM2X3I1TC1ScHRkV0dBZFRSREVGWFZhU1Ryb29qRjVlQUNwdXgya28xUXphdEhROFlSeU14amRrOFlfYXc0Y1dzbXdzNWdsMmRaVU1B?oc=5",
-              "source": "MBC 뉴스",
-              "publishedAt": "2026-12-21T08:07:03.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "필리핀 대통령, 새 부통령에 코미디언 출신 78세 상임위원 지명",
-              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9GS0tTZXFQeURGdWlQZVZYMGZxRUFKMFBLbDBiVDZHTkFPWGE5bFBlYjhibmZRZXh0Q01uX1ZaODlFX1BEMUhZZzh0M2cwbWNpWFRmbXFHS0gtYVZjY0ZZaU1n?oc=5",
-              "source": "뉴시스",
-              "publishedAt": "2026-12-21T07:58:24.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "필리핀 대통령, '탄핵' 두테르테 부통령 후임에 78세 상원의원 지명",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zRkZVQVFYMFJxUnc0NlNOU1pxX2p1VDBYSnB6QzlzbjdTcEVBVDh3VlYwcDNFSFhDNlR6WVlXSDlkVk0zUWdiN1Z3eHVSQjBtUWhRUlFEdEdabksyOVE?oc=5",
-              "source": "뉴스1",
-              "publishedAt": "2026-12-21T05:16:33.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "영주시, 베트남 2개 지방정부와 계절근로자 유치 협력…내년 1000명 도입 추진",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "영주시, 베트남 2개 지방정부와 계절근로자 유치 협력…2027년 1000명 도입 추진",
-              "source": "코리아이글뉴스"
-            },
-            {
-              "title": "영주시, 베트남 지방정부와 계절근로자 수급 다각화 추진",
-              "source": "대경일보"
-            },
-            {
-              "title": "영주시, 베트남 2개 지방정부와 계절근로자 유치 협력 강화",
-              "source": "매일신문"
-            }
-          ],
-          "span": "12.22",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 6,
-          "articleCount": 6,
-          "articles": [
-            {
-              "title": "영주시, 베트남 2개 지방정부와 계절근로자 유치 협력…2027년 1000명 도입 추진",
-              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0wa0hna2RYSGZZblZzS19Xb0E4TF8yRENia1FtZDVhcVRmY3o2VFhySHVjbjJNOHY0dVB6U0dRNVNfT0Nzd3BxQ1JFdktqYnlvcUZ0ejhtaHl1VHBrZWlFbUo1Ulc0MXcwR2xlRTA4SWJRaGM?oc=5",
-              "source": "코리아이글뉴스",
-              "publishedAt": "2026-12-22T08:19:08.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "영주시, 베트남 2개 지방정부와 계절근로자 유치 협력…내년 1000명 도입 추진",
-              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBoN1BEdWx4NG9MVUE4VFE4LU1Cd1A0bi1HSWFmRjVxZ0hsUUJmRklrU3ZNUmIyWkxmN0FLTUhYVndJd1RlbldfRTF2QXpSM0xfQ0dNUWZwM08yLU1pRl96VHNfV3pETFcyM2ZkTnNiOTA?oc=5",
-              "source": "신아일보",
-              "publishedAt": "2026-12-22T07:22:46.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "영주시, 베트남 지방정부와 계절근로자 수급 다각화 추진",
-              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBoYjJ3UlI1SE5JU0xrNzlWVmRUdW4yYWdDRFFLV3QzOVJ3ajFUMk42dUpJa1VtQ3kzaFJhV184TXM0el90bkZLWVFkSGdkY3lUY0dGdWtOMVZoSHMzVXAwTTdlMzJib19D?oc=5",
-              "source": "대경일보",
-              "publishedAt": "2026-12-22T05:08:59.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "영주시, 베트남 2개 지방정부와 계절근로자 유치 협력 강화",
-              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBoR0I4V1hMSGtGQzVnRzdvNGFHcDUxdlFoQ3J0Rl9uel9CNTF5bXNSdnFyQmN0OFFBbmdFemhvdk55cHVFNFl2ME1sWmROSEdsSnNWcGhrc3dMb2d1bjZkRW13?oc=5",
-              "source": "매일신문",
-              "publishedAt": "2026-12-22T04:56:03.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "영주시, 베트남 2개 지방정부와 계절근로 협력 확대…2027년 1천 명 도입 추진",
-              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1xcmNINHFjXzAzYTFWSV95U3hVVXdMekROaDVVQ1NNM2dQd3BiWXVsd3FoYXl1Qzk3Nk5vRGxaSEJ6N2xZcDdBd2d4a29pX2tlbk1QRjQ0VHF0ZnpsamRGNkdvRTZjLXFHVEJ4cVNaSzJKUQ?oc=5",
-              "source": "http://www.reporternside.com/",
-              "publishedAt": "2026-12-22T00:46:34.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "영주시, 베트남 2개 지방정부와 '계절근로자' 협력",
-              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTcGlGanJYZFFpYjNPRnY0YmRLWGFGVEc3bHZkQjFUMkcyM25nNDdjR1JTQzhVRE5aU1hHTmV1eUlHOGY1WkQxX2JiWEVpdE5POFFWc2s3OWI4YkxtR3AyZ0RPWTMxX0VYQXEwQ2dkWVFmM1hud2luNtIBeEFVX3lxTFBTcGlGanJYZFFpYjNPRnY0YmRLWGFGVEc3bHZkQjFUMkcyM25nNDdjR1JTQzhVRE5aU1hHTmV1eUlHOGY1WkQxX2JiWEVpdE5POFFWc2s3OWI4YkxtR3AyZ0RPWTMxX0VYQXEwQ2dkWVFmM1hud2luNg?oc=5",
-              "source": "뉴시스",
-              "publishedAt": "2026-12-22T00:42:37.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "원자력硏, 베트남에 ‘원전 도입 노하우’ 전수",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "원자력硏, 베트남에 원전 도입 노하우 전수…양국 원전협력 기반 다진다",
-              "source": "에너지프로슈머"
-            },
-            {
-              "title": "베트남 원전 도입에 힘 보탰다…원자력硏, 정책 노하우 전수",
-              "source": "전기신문"
-            },
-            {
-              "title": "원자력연, 베트남에 원전 도입 경험 전수",
-              "source": "충청뉴스"
-            }
-          ],
-          "span": "12.21~12.22",
-          "days": 2,
-          "hasPress": false,
-          "sourceCount": 6,
-          "articleCount": 6,
-          "articles": [
-            {
-              "title": "원자력硏, 베트남에 원전 도입 노하우 전수…양국 원전협력 기반 다진다",
-              "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5kTUpWa1BSVWljcUZBT1FSdnN6Sjd6aC00dTNzYm1uVVlhVGpvbHlVM0p6bDY2c3F6ek1RWkVOOENSd09sZ0kyOWtYNG8?oc=5",
-              "source": "에너지프로슈머",
-              "publishedAt": "2026-12-22T03:13:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "베트남 원전 도입에 힘 보탰다…원자력硏, 정책 노하우 전수",
-              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VSDhucUNmV0VvYTRZMHlJYzJMcEsySVVOZUV0clNQUkNwZlFSMGRyNmVxVEFaeG15YUtZOVF4ODZGcm01RUk4V2U5c3UwME10S2V4b2VhaEtRTTJlQVNvNmxoWndINmJRVlVsddIBcEFVX3lxTE5QVnd4MkQ0N3U2SXVXWVZ3eW8waDR1U1FuSV8tY0lTeFEtMFZPLUkwWDNlVTFFM3I0alRoUE1KQk1mQ3lsdUdGYTlqM01JVVlJRjBCS04zWlNlYW82dGRqUm10X19LNHhMQ3Y4ZGdnT24?oc=5",
-              "source": "전기신문",
-              "publishedAt": "2026-12-21T05:39:31.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "원자력연, 베트남에 원전 도입 경험 전수",
-              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1lZVR5N0p4WWxONW9XVDRJclFkel9zcDQ3UlFfcmpGNVREMGlKT01VVXZFMi10dGxCZVRhUzN4MU1wWGF3RXZwUWptRl9NSnNocFNhWFRDY08yNGZlM3JEcnRrbGJhQUY3RXln?oc=5",
-              "source": "충청뉴스",
-              "publishedAt": "2026-12-21T05:30:29.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "원자력硏 “韓 원전 도입 경험, 베트남에 전수한다”",
-              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE92eGFsZWZfWWNsMlZjNlVyZGF3bUtKN3R5NTlGSm5sUHJINnNVaWZjczQ2Nm1naEtsU2s0eVdUc3Q5a25RZEFaeUQtZjFRZjZjMHAtZS1SNmY4NExVcXNWMTJ1eHRnZw?oc=5",
-              "source": "인사이트N파워",
-              "publishedAt": "2026-12-21T03:25:16.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "원자력硏, 베트남에 ‘원전 도입 노하우’ 전수",
-              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1uV3Y4clpqVTNmd2dHMkZ3ZkFraDhQRDNPYUVBWHUxUmdzWUFvcGlRaHVxczdncEkzbXBjdC1YQ3VQREVRS2M2eTYzTjAwazRUbDdqN3pNQmxSbnNqVnJzMVBqSTFpMHNU?oc=5",
-              "source": "발전산업신문",
-              "publishedAt": "2026-12-21T03:18:29.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "원자력연구원, 베트남에 원전 도입 노하우 전수…협력 기반 다져",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8yVHVmd3Y3N0lRM3Zkc3lyZWxpNDA1MkJaLXgzMXdHOFJzdXM5bE5xdUFBaXJzWTVXTU1MOWw1NkZHb3pTX0MtTnVrcnZUWVpZdzdySzJzSTE1Q0xlYk90aTFsNVp4azFfZEExX3Z30gFwQVVfeXFMTldQWTQ0blI5TWFvdnV1dFJzZTJuWHB0ZmxCNkM5ejMyNDN0YTM0a3BONk9EUlFzTjNweEMzd3ptemNuTk1IOGZSSGpaWndmOEdxMi1vYlNsZ2w2UzNWXy1NYUZQVmxRNjZZcm11WU1wRw?oc=5",
-              "source": "에너지플랫폼뉴스",
-              "publishedAt": "2026-12-20T23:59:23.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "베트남 부총리, HD현대에 조선업 기술 이전·R&D 확대 요청",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "베트남 부총리, HD현대에 기술 이전·R&D 확대 요청...\"연 30척 건조해달라\"",
-              "source": "파이낸셜뉴스"
-            }
-          ],
-          "span": "12.22",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "베트남 부총리, HD현대에 조선업 기술 이전·R&D 확대 요청",
-              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBkUExieDY3UmFUNWlwaWs1NGFSRXVZbThiUWtnUXVrYWxLRXBGYmF6RC16Z25neThIbHYwSTB6QUFoUENSbnlrZmdIbldRRThDTFc1RGxJRlBPMG5aMFRCNzFhc0swTk5OTU1r?oc=5",
-              "source": "한국신용신문",
-              "publishedAt": "2026-12-22T12:11:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "베트남 부총리, HD현대에 기술 이전·R&D 확대 요청...\"연 30척 건조해달라\"",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tb0d5Q0ZxYnJtc2Q0SkI3cm5kR3BWOGhPSndsNkN4RHotWE9zTl94akhvNHZVTWhpb1AwM1M5eEhHUkh6RHpLN2U1czlUX3NUWDJ3bFRwbGZmdw?oc=5",
-              "source": "파이낸셜뉴스",
-              "publishedAt": "2026-12-22T10:48:07.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "레 민 흥 총리, 中 왕후닝 정협 주석 접견…다분야 협력 강화 합의",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "레 밍 흥 총리, 中 왕후닝 정협 주석 접견…다분야 협력 강화 합의",
-              "source": "Thông tấn xã Việt Nam (TTXVN)"
-            }
-          ],
-          "span": "12.22",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "레 민 흥 총리, 中 왕후닝 정협 주석 접견…다분야 협력 강화 합의",
-              "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWTdWMm93R01fdnhlNnU0ZV82bmtwMGJYbk9qVUd3QlBFQnB3ajg4N3FIa0ZGdkZwUERfdlRWLWpvTE40bzMyMThsV0wyN2NVaGFhb2N2MTJWNmxaa3V2RWp5czdZdHV6WE1kYlBQRlZCR0FGdmdqeno1a0thMDdsWEFzMnFfX1gtZ2MtTXE3aFZ4bkthYkt3ZWlNUkFka2ZvWDdpQVRwRmZmMjFkLW9NN0prRE56YkxSNWRpNHVKalU0T3BBT1IyRHY1Qm9EOFMxNjRDZ0ZBcmU1cFU?oc=5",
-              "source": "VOV5.VN",
-              "publishedAt": "2026-12-22T04:19:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "레 밍 흥 총리, 中 왕후닝 정협 주석 접견…다분야 협력 강화 합의",
-              "link": "https://news.google.com/rss/articles/CBMi2gZBVV95cUxOVGQxUEdKTDZodHJYQU1tczJhOGo3Rm5zeHVVWDFzX1I3TDVVcE5kR3lKUHVpMWpNc2JOTVJKbnRWZXMxcFRQQjdwd1o5RnRjMzd3YXp4Y05xV0xyVS11V3lFdkttdEQzSHU1UjhuUDJmcWdPT0kwTWlzT09wVXNjOVpFZWFNY2lLVHJneTNQU0szVDBiZGtoZi1QdFBLR1NyMS1OTFg5cF82UEEtRkQ5OW5TWXFzWGhJcXB0SUg2aTZzZUE1bnpTR0UxM0ZpbEVnMWxQd3FhRVozNnNrYklja2pyV2xna3JCek5TOUR3OFF4ZEgtVEsxNEVadFozYm0zRVRfb3NPTnNkV2tfdkVJMEFrdEowZ3QxTWR0RnJ3TkxocnVUVkpON1dBeURRZnZhSll1YWtfemlfOVdweHlNMW9uYlFYendHRnN3bE9qYU5LYk5CZ0ZIeVJ4SkpoZ3Y3V0lQdGpJV2dIUTlyRWNxWi1HNzFHTVprSlI2Y01BUV9HM3lpaDdRSmpqUHJNdzdGcURoOVdJRk1HemJ2UFFnb0lYT0pSSTJLdC1MWlNBVTRWaHlueFNrSU9XNWVXREZoU21NNFp0WFkyNk9kbktuanRRY3JJYlhqTUszWTRNTHl4VVVkOW5hcFpkQjlDZlUxUjE3MVBTLVBqZXhDdnN4ZjAtcWZuckUyQlh2Qmd6emc0YmNFQTlMSlRjODdVMERBcGY1U1JQU3RheXg4N1MtT0QxNDYwS2FTbkRTMWZNXzZhR1FyUjU2TEtvTW9EcGlESlpYOS1GNjFkemxOamQ2ZmgwNWRZUG9ZY0xtM19DNWR5YXkwV3piSkpMV2pvQUI5WTZHU1FGcDRmSnVMQkw3VmlvUDdlZWpob3dpNFRia1k1WHIwZkFDalJ4cHh3OERadUpvZkZtX2ZiaDlOb1ZQWlpEcEtxbDJPRzJjbmpYWWpXSkJIOUJ0dDdoZTBZT015QmdHcWFNNmg4TlRYNjB1UmdWbzJoZ2FjOTVmYnA4NjYyT0xONk5qajhmRkJhUUo1TUxhcHJaS25ZLXZkX0U5TkpULU1yaHBFNk9IS09BcGUySlNXbmxOR3NkTHhjUEFSVTJvdlJVSDNOa3hZUDNFMHRlQTdmakxVa2c?oc=5",
-              "source": "Thông tấn xã Việt Nam (TTXVN)",
-              "publishedAt": "2026-12-21T19:30:00.000Z",
-              "kind": "news"
-            }
-          ]
-        }
-      ]
+      "keywords": [],
+      "items": []
     }
   }
 }

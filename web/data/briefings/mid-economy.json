@@ -11,7 +11,7 @@
     "monthsAvailable": 6,
     "monthsTotal": 6
   },
-  "updatedAt": "2026-12-22T21:04:48.916Z",
+  "updatedAt": "2026-12-23T21:01:29.054Z",
   "trends": {
     "months": [
       "2026-07",
@@ -24,17 +24,6 @@
     "unit": "기사 100건당 언급",
     "series": [
       {
-        "word": "달러",
-        "values": [
-          6.6,
-          5.2,
-          12.9,
-          6.6,
-          9.5,
-          5.7
-        ]
-      },
-      {
         "word": "하락",
         "values": [
           3.7,
@@ -42,7 +31,18 @@
           10.9,
           8.6,
           4,
-          8.8
+          19.4
+        ]
+      },
+      {
+        "word": "달러",
+        "values": [
+          6.6,
+          5.2,
+          12.9,
+          6.6,
+          9.5,
+          4.1
         ]
       },
       {
@@ -53,29 +53,7 @@
           5.9,
           7.1,
           4,
-          8.4
-        ]
-      },
-      {
-        "word": "최대",
-        "values": [
-          2.2,
-          3.4,
-          9.9,
-          3.6,
-          8,
-          6.7
-        ]
-      },
-      {
-        "word": "급락",
-        "values": [
-          8.1,
-          3.7,
-          0,
-          11.2,
-          6,
-          3.7
+          12.2
         ]
       },
       {
@@ -86,18 +64,7 @@
           6.4,
           7.1,
           4.5,
-          8.8
-        ]
-      },
-      {
-        "word": "인상",
-        "values": [
-          5.9,
-          11.2,
-          0,
-          3.6,
-          6,
-          3
+          12.8
         ]
       },
       {
@@ -108,34 +75,67 @@
           4,
           5.1,
           3,
-          7.7
+          12.8
+        ]
+      },
+      {
+        "word": "급락",
+        "values": [
+          8.1,
+          3.7,
+          0,
+          11.2,
+          6,
+          4.1
+        ]
+      },
+      {
+        "word": "한은",
+        "values": [
+          3.7,
+          9,
+          0,
+          2.5,
+          2,
+          15.8
+        ]
+      },
+      {
+        "word": "인상",
+        "values": [
+          5.9,
+          11.2,
+          0,
+          3.6,
+          6,
+          5.1
         ]
       }
     ],
     "rising": [
       {
-        "word": "최대",
-        "change": 164
+        "word": "상승",
+        "change": 285
       },
       {
-        "word": "상승",
-        "change": 196
+        "word": "하락",
+        "change": 65
+      },
+      {
+        "word": "서울",
+        "change": null
+      },
+      {
+        "word": "강세",
+        "change": 351
+      },
+      {
+        "word": "마감",
+        "change": 70
       },
       {
         "word": "증안펀드",
         "change": null
-      },
-      {
-        "word": "돌파",
-        "change": 206
-      },
-      {
-        "word": "역대",
-        "change": 101
-      },
-      {
-        "word": "강세",
-        "change": 228
       }
     ],
     "falling": [
@@ -145,11 +145,11 @@
       },
       {
         "word": "연속",
-        "change": -81
+        "change": -84
       },
       {
         "word": "인상",
-        "change": -47
+        "change": -35
       },
       {
         "word": "빅테크",
@@ -158,11 +158,11 @@
     ]
   },
   "stats": {
-    "articles": 1301
+    "articles": 1200
   },
   "ai": false,
   "headline": "최근 6개월 경제: 「코스피, 4%대 급등…매수 사이드카 발동」",
-  "overview": "2026.07부터 2026.12까지 6개월치 경제 기사 1,301건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「코스피, 4%대 급등…매수 사이드카 발동」(4개월), 「한은, 기준금리 연 3%로 인상...2회 연속 인상」(2개월), 「8월 수출 983억달러로 역대 3위…반도체 사상 최대」(2개월)입니다. 기간 후반으로 갈수록 최대, 상승, 증안펀드, 돌파 언급은 늘고, 기준금리, 연속, 인상 언급은 줄었습니다.",
+  "overview": "2026.07부터 2026.12까지 6개월치 경제 기사 1,200건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「코스피, 4%대 급등…매수 사이드카 발동」(4개월), 「한은, 기준금리 연 3%로 인상...2회 연속 인상」(2개월), 「8월 수출 983억달러로 역대 3위…반도체 사상 최대」(2개월)입니다. 기간 후반으로 갈수록 상승, 하락, 서울, 강세 언급은 늘고, 기준금리, 연속, 인상 언급은 줄었습니다.",
   "keyPoints": [],
   "issues": [
     {
@@ -312,51 +312,6 @@
       "whyItMatters": ""
     },
     {
-      "title": "11월 수출 1,217억 달러…역대 최대 실적 경신",
-      "span": "2026.11~2026.12",
-      "monthCount": 2,
-      "articleCount": 12,
-      "summary": "",
-      "headlines": [
-        {
-          "title": "11월 수출 1,217억 달러…역대 최대 실적 경신",
-          "source": "2026.12"
-        },
-        {
-          "title": "인천 수출 600억달러 돌파···올해 역대 최대 실적 눈앞",
-          "source": "2026.12"
-        },
-        {
-          "title": "K-푸드+ 수출 120억 달러 돌파…역대 최고 실적 경신",
-          "source": "2026.11"
-        }
-      ],
-      "articles": [
-        {
-          "title": "인천, 11월 수출 17.5%↑… 연간 ‘역대 최대’ 실적 경신 초읽기",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4yRm52cGJjVl9CZkpHaEtBWGo1VC1RdFp5TmtZQmhyTkFmYkREbTZ2azV5ZWlTUVBKZVptbjJPcVlWdmpwV0NqZU0yMGFzRGh2NEpCdmR3?oc=5",
-          "source": "헤럴드경제",
-          "publishedAt": "2026-12-22T07:57:00.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "인천 수출 600억달러 돌파···올해 역대 최대 실적 눈앞",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9oamZEc183ejB5VkttTlRSSVM0THdyRkg2b3FYYjlBVjh4WE5BU0xXOExQdDhJZGpNcUhieGZxdnMtS0lwTUV2V19weWlTOUFwZmh1ME5PenlhR1habFlRcHBpRnkzMlVERmxQMzUtZGI?oc=5",
-          "source": "인천투데이",
-          "publishedAt": "2026-12-22T06:44:56.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "수출 연 1조달러 돌파…K-푸드도 역대최고 실적",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wNEtOc3F1eWk0em1HZU5IS04zYlVEbHpjVFBPNENQRUxaMS1paTB6cXRhOXNNdW5ZVHhPa0t5d1V2bVdiLWF6WGlxY3NHS3YwTTFpV3hpM2lZZw?oc=5",
-          "source": "농민신문",
-          "publishedAt": "2026-11-21T08:00:00.000Z",
-          "kind": "news"
-        }
-      ],
-      "whyItMatters": ""
-    },
-    {
       "title": "8월 수출도 900억달러 돌파…1조 고지 보인다",
       "span": "2026.07~2026.09",
       "monthCount": 2,
@@ -425,6 +380,29 @@
       "whyItMatters": ""
     },
     {
+      "title": "한은 \"금리 0.75%p 인상 시 서울 아파트값 11.3% 하락 효과\"",
+      "span": "2026.12",
+      "monthCount": 1,
+      "articleCount": 8,
+      "summary": "",
+      "headlines": [
+        {
+          "title": "한은 \"금리 0.75%p 인상 시 서울 아파트값 11.3% 하락 효과\"",
+          "source": "2026.12"
+        }
+      ],
+      "articles": [
+        {
+          "title": "한은 “올해 금리인상으로 2년뒤 서울 집값 11.3% 하락 효과”",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4waHlCWFBoWU9Yd1VwSUp4aS15ZUQ0SDFNWWpfaG1VMFlPTXlCT3A0WlRxa3dpaFYwNWw2Zi00aGdnellLTHB0c2ZmR3FVRGhWV0NxRF8wWDhYNllxUlk5bm9sVlVfajNXYWNWSUl1bk9kcnhsdmfSAWZBVV95cUxPTnRwZE55SUU0XzRzN1RxV0ZWeWZSMWF0N05tc3Z6cEMwUUNSLVhHb0hQR3N6d1dTZlpUTFJ5Q3Fud0VZNkZmNkJuMmlnUEZfZWxVc01BMExZYWxvdUlqZTQwbnpDb1E?oc=5",
+          "source": "동아일보",
+          "publishedAt": "2026-12-23T15:30:00.000Z",
+          "kind": "news"
+        }
+      ],
+      "whyItMatters": ""
+    },
+    {
       "title": "코스피, 0.3% 하락 5,200대 마감…코스닥도 내려",
       "span": "2026.12",
       "monthCount": 1,
@@ -482,7 +460,7 @@
     },
     {
       "date": "2026.12",
-      "event": "11월 수출 1,217억 달러…역대 최대 실적 경신"
+      "event": "한은 \"금리 0.75%p 인상 시 서울 아파트값 11.3% 하락 효과\""
     }
   ],
   "outlook": ""

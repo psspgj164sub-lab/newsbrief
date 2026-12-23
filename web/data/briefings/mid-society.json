@@ -11,7 +11,7 @@
     "monthsAvailable": 6,
     "monthsTotal": 6
   },
-  "updatedAt": "2026-12-22T21:04:48.914Z",
+  "updatedAt": "2026-12-23T21:01:29.052Z",
   "trends": {
     "months": [
       "2026-07",
@@ -31,7 +31,7 @@
           2.4,
           7.7,
           5.3,
-          3
+          3.7
         ]
       },
       {
@@ -42,7 +42,7 @@
           0,
           4.2,
           1.8,
-          3
+          2.7
         ]
       },
       {
@@ -53,7 +53,7 @@
           10.6,
           0,
           0,
-          1.7
+          2
         ]
       },
       {
@@ -64,18 +64,18 @@
           2.4,
           2.4,
           0,
-          0
+          1.7
         ]
       },
       {
-        "word": "지원",
+        "word": "취소",
         "values": [
+          2.2,
           0,
-          2.7,
-          2.9,
+          0,
           0,
           1.8,
-          2
+          5.7
         ]
       },
       {
@@ -101,40 +101,40 @@
         ]
       },
       {
-        "word": "대응",
+        "word": "최태원",
         "values": [
+          8.2,
           0,
-          2.7,
           0,
-          1.8,
-          1.8,
-          2
+          0,
+          0,
+          0
         ]
       }
     ],
     "rising": [
       {
+        "word": "헌재",
+        "change": null
+      },
+      {
+        "word": "재판소원",
+        "change": null
+      },
+      {
         "word": "겨울철",
         "change": null
       },
       {
+        "word": "취소",
+        "change": 241
+      },
+      {
+        "word": "대법원",
+        "change": null
+      },
+      {
         "word": "리트",
-        "change": null
-      },
-      {
-        "word": "만점자",
-        "change": null
-      },
-      {
-        "word": "심정지",
-        "change": null
-      },
-      {
-        "word": "개최",
-        "change": null
-      },
-      {
-        "word": "중단",
         "change": null
       }
     ],
@@ -152,19 +152,42 @@
         "change": -100
       },
       {
-        "word": "수사",
+        "word": "지급",
         "change": -100
       }
     ]
   },
   "stats": {
-    "articles": 1135
+    "articles": 1136
   },
   "ai": false,
-  "headline": "최근 6개월 사회: 「법원 \"최태원, 노소영에 재산 분할 9440억 원 지급\"」",
-  "overview": "2026.07부터 2026.12까지 6개월치 사회 기사 1,135건을 월별로 묶어 이었습니다. 기간 후반으로 갈수록 겨울철, 리트, 만점자, 심정지 언급은 늘고, 최태원, 노소영, 필수의료 언급은 줄었습니다.",
+  "headline": "최근 6개월 사회: 「헌재, 재판소원 첫 인용... 대법원 확정판결 취소」",
+  "overview": "2026.07부터 2026.12까지 6개월치 사회 기사 1,136건을 월별로 묶어 이었습니다. 기간 후반으로 갈수록 헌재, 재판소원, 겨울철, 취소 언급은 늘고, 최태원, 노소영, 필수의료 언급은 줄었습니다.",
   "keyPoints": [],
   "issues": [
+    {
+      "title": "헌재, 재판소원 첫 인용... 대법원 확정판결 취소",
+      "span": "2026.12",
+      "monthCount": 1,
+      "articleCount": 13,
+      "summary": "",
+      "headlines": [
+        {
+          "title": "헌재, 재판소원 첫 인용... 대법원 확정판결 취소",
+          "source": "2026.12"
+        }
+      ],
+      "articles": [
+        {
+          "title": "헌재, '재판소원' 첫 인용…대법 판결 무효화",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9zWENVaEN3UDRHY2JhVDNjZjF6dzJhTWNLWWRfQ1NDV0d0R2JHRmJYTUNIRkduOTh1dG1xb2NROGMwbzBqME91dTZpWnM1b0d6eE9uZWlNS0JrOFNKanZSb0NJc3paVF9CblJyamNB?oc=5",
+          "source": "OBS경인TV",
+          "publishedAt": "2026-12-23T11:16:56.000Z",
+          "kind": "news"
+        }
+      ],
+      "whyItMatters": ""
+    },
     {
       "title": "법원 \"최태원, 노소영에 재산 분할 9440억 원 지급\"",
       "span": "2026.07",
@@ -223,34 +246,34 @@
       "whyItMatters": ""
     },
     {
-      "title": "보건복지부장관 표창 수상",
+      "title": "한준호, 본인 경찰 수사사건 관련 직무회피…인사권은 제외",
       "span": "2026.12",
       "monthCount": 1,
-      "articleCount": 4,
+      "articleCount": 5,
       "summary": "",
       "headlines": [
         {
-          "title": "보건복지부장관 표창 수상",
+          "title": "한준호, 본인 경찰 수사사건 관련 직무회피…인사권은 제외",
           "source": "2026.12"
         },
         {
-          "title": "대전성모병원, 장애인등록제도 개선 공로 복지부장관 표창",
+          "title": "한준호, 본인 고발 사건 관련 직무수행 일시 중지…경찰 인사권은 유지",
           "source": "2026.12"
         }
       ],
       "articles": [
         {
-          "title": "보건복지부장관 표창 수상",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5IMzlDYTlMOV8wVDA3UW1XRWZMUjMtakthbkI0bUZmSGdYUkpMMXFORVd1dDE3LWVrX01mcV84NnlqMWlLcGU5SVNkTnVMQlNqLVFUaE9TUHREQ2FCZVRidFdhbmJLZUo5LUE?oc=5",
-          "source": "병원신문",
-          "publishedAt": "2026-12-22T12:02:19.000Z",
+          "title": "한준호 장관, ‘고발 사건’ 직무 회피…인사권은 제외",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE83THFNSGJBanVLVTdNZWFsTWhuejRpMERNMVUxVW5FOGlkVTVyZ1ZjWUw4YXd3dm1OUk1aSm5wdHBDLTZGeWdXNng3NVdMSS1aYm5uOHpJTDVrMkNYOUFuVTZxcFd3dw?oc=5",
+          "source": "KBS 뉴스",
+          "publishedAt": "2026-12-23T12:34:00.000Z",
           "kind": "news"
         },
         {
-          "title": "대전성모병원, 장애인등록제도 개선 공로 복지부장관 표창",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52d0h6bGtBQ0xIdVJNREhQSnhDNnNZMjgwRkRoa25qN1pPb0RhME9xVEVBUmhPWGNEUks0RFU5Z19VS3lvMDBUOThRcGpXMkwzWE5lN1R5RjM1QVo3emV5alZ4ZmhQd0doanZBZw?oc=5",
-          "source": "충청뉴스",
-          "publishedAt": "2026-12-22T06:30:32.000Z",
+          "title": "한준호, 본인 고발 사건 관련 직무수행 일시 중지…경찰 인사권은 유지",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAzSmQ4dGpqTU9uckM2Z0xvbjBVU2pEbTVXdVRYMU5qVEZWQ2dOR2ZoRjFHd2hHYXIyeUNBbmdjWmxpTmgzMUtPWTZ6WFMtakhsQ1lwQWdUdzV5cnFIQnRBZWxGNWgyZzJZMVdJ?oc=5",
+          "source": "주간조선",
+          "publishedAt": "2026-12-23T07:30:01.000Z",
           "kind": "news"
         }
       ],
@@ -303,29 +326,6 @@
       "whyItMatters": ""
     },
     {
-      "title": "내일 첫 재판소원 선고…대법원 확정판결 취소되나",
-      "span": "2026.12",
-      "monthCount": 1,
-      "articleCount": 3,
-      "summary": "",
-      "headlines": [
-        {
-          "title": "내일 첫 재판소원 선고…대법원 확정판결 취소되나",
-          "source": "2026.12"
-        }
-      ],
-      "articles": [
-        {
-          "title": "법원 판결도 헌법소원 대상 되나…헌재 첫 재판소원 선고",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBXVU02U2VHVW9qRXdfSnlmZC1Cc2dXN3J4NFE3RmtMNzlCeXRzcHNFckg2Rk0tcFZJNkEwZkhxR1o5d3BpQUJYWDN0UQ?oc=5",
-          "source": "재경일보",
-          "publishedAt": "2026-12-22T20:21:00.000Z",
-          "kind": "news"
-        }
-      ],
-      "whyItMatters": ""
-    },
-    {
       "title": "‘대전 모텔 화재’ 심정지 30대 여성 끝내 사망… 다른 1명도 위독",
       "span": "2026.12",
       "monthCount": 1,
@@ -372,7 +372,7 @@
     },
     {
       "date": "2026.12",
-      "event": "내일 첫 재판소원 선고…대법원 확정판결 취소되나"
+      "event": "헌재, 재판소원 첫 인용... 대법원 확정판결 취소"
     }
   ],
   "outlook": ""

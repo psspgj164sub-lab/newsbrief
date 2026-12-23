@@ -2,12 +2,12 @@
   "region": "eastAsia",
   "label": "동아시아",
   "range": {
-    "from": "2026-12-17",
-    "to": "2026-12-23"
+    "from": "2026-12-18",
+    "to": "2026-12-24"
   },
-  "updatedAt": "2026-12-22T21:04:52.802Z",
+  "updatedAt": "2026-12-23T21:01:32.672Z",
   "ai": false,
-  "overview": "최근 1주 동아시아 관련 국내 언론 기사 275건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 경제 분야의 「일본은행, 기준금리 1.5%로 인상…31년 만에 최고 수준(종합)」(기사 5건)입니다.",
+  "overview": "최근 1주 동아시아 관련 국내 언론 기사 275건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 경제 분야의 「일본은행, 기준금리 1.5%로 인상…31년 만에 최고」(기사 5건)입니다.",
   "stats": {
     "articles": 275
   },
@@ -18,74 +18,74 @@
       "keywords": [
         {
           "word": "반도체",
-          "count": 14
+          "count": 23
+        },
+        {
+          "word": "규제",
+          "count": 11
+        },
+        {
+          "word": "하락",
+          "count": 10
         },
         {
           "word": "인상",
-          "count": 12
+          "count": 8
         },
         {
-          "word": "기준금리",
-          "count": 9
+          "word": "트럼프",
+          "count": 8
         },
         {
-          "word": "AI",
-          "count": 9
+          "word": "수출",
+          "count": 8
         },
         {
           "word": "상승",
           "count": 7
         },
         {
-          "word": "내수",
-          "count": 6
-        },
-        {
-          "word": "일본은행",
-          "count": 5
-        },
-        {
-          "word": "최고",
-          "count": 5
+          "word": "한국",
+          "count": 7
         }
       ],
       "items": [
         {
-          "title": "일본은행, 기준금리 1.5%로 인상…31년 만에 최고 수준(종합)",
+          "title": "일본은행, 기준금리 1.5%로 인상…31년 만에 최고",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "일본은행 기준금리 1.5%로 인상… 기업, 비용 상승분 소비자에 전가",
-              "source": "CEO Economy"
+              "title": "일본은행, 기준 금리 1.5%로 인상···31년만 최고치",
+              "source": "경향신문"
             },
             {
-              "title": "일본은행, 기준금리 年1.5%로 인상…31년 만에 최고",
-              "source": "한국경제"
+              "title": "일본은행, 기준금리 1.5%로 인상…31년 만에 최고 수준(종합)",
+              "source": "연합뉴스"
             },
             {
               "title": "속보 일본, 올해 세 번째 금리 인상...31년 만에 최고 수준",
               "source": "YTN"
             }
           ],
-          "span": "12.18~12.19",
-          "days": 2,
+          "span": "12.18",
+          "days": 1,
           "hasPress": false,
           "sourceCount": 4,
           "articleCount": 5,
           "articles": [
             {
-              "title": "일본은행 기준금리 1.5%로 인상… 기업, 비용 상승분 소비자에 전가",
-              "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRklTOG1UVUxNZXdhNFYzMk1fbmM2Zy1scWpEOHB6eGpVdGpKT0p4SXpYVVREaVdtTnNLUXdoZlJaVXZDa3JMemdQbGRnT0JFTUpqbl9XanJiOVUyUzF2RkRrM3ladXJzbUNaNmNIMXlMNGlsNzI4NmNLZ0ZYQ2lTMXBXdHNtcWdwWXdidkNn?oc=5",
-              "source": "CEO Economy",
-              "publishedAt": "2026-12-19T07:33:01.000Z",
-              "kind": "news"
-            },
-            {
               "title": "일본은행, 기준금리 年1.5%로 인상…31년 만에 최고",
               "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvU1NuYnRzdHg3ZTFXUlh5dTBjc2N0TnE2VWRGRTNhX0lwTy1DTmZaVTlGM1NoNDF6OHFYOVhVdHZvVDlnem9ubngyVEl0ekJ6b0QtWjZ2eXcyZw?oc=5",
               "source": "한국경제",
               "publishedAt": "2026-12-18T08:35:01.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "일본은행, 기준 금리 1.5%로 인상···31년만 최고치",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Ta2FCVVlKcmVEZTdDUlFZb3VhVFRnRTc4WGVGQ0F3X29QZnZsTzFuZWJSSUo2UVJxbnIzNlR6THFjbWszaEVWMkxhWHpaNnF6MmdoTHZsMWRuZ9IBX0FVX3lxTE16UHRsbnFVMWpGV2pHakhoRm13ZjhiN2lPM2lGOVpQbFZkd1M1a28xRlptdkxsSW1IcVNTYWUzdTZBSTRhMDNMZHRNa0FjNGM4OEVxUDRPTnVDSkhOaWk0?oc=5",
+              "source": "경향신문",
+              "publishedAt": "2026-12-18T04:26:00.000Z",
               "kind": "news"
             },
             {
@@ -103,10 +103,10 @@
               "kind": "news"
             },
             {
-              "title": "일본은행, 기준금리 1.5%로 인상…37년만에 가장 빠른 속도",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfSjhObzluODJpTkNBRzVpdjhFcmJ3Xzl0aVRJOG51dVdyT3ZoZmMydTdmSy1QT1poa2pIMDlvLXJJWGYtTzk1eHYtNzhUcjNnNm1UNko1NkZRcEnSAWBBVV95cUxPZk5zX3JkRldMR1lveGtacU5nXzFYSWFNREtvWHUwWTRTWGk1eVVMVXVXNG1ZZzNoejdpOVY4RVc4bFhROW9raHNsNllKbDZXVDdVbmUzR1hRRGxaOXE2Nkc?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-18T03:05:54.000Z",
+              "title": "일본은행, 기준금리 1.5%로 인상…31년 만에 최고",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12Zl9MWjZmQjhpMWtlbHZub29rSENzSjdUWGZhR2tXdVJURUdCcEo2TlZOQmNXMjlkZlpSVk5SYm5rT1JXdmVVQVB1bkFaQ0hiZmZTUEV1OEROQQ?oc=5",
+              "source": "한국경제",
+              "publishedAt": "2026-12-18T03:00:10.000Z",
               "kind": "news"
             }
           ]
@@ -155,87 +155,106 @@
           ]
         },
         {
-          "title": "中사회과학원 “내년 경제성장률 4.5~4.6% 전망”",
+          "title": "일제히 상승…美 반도체 규제 우려에도 정책 기대",
           "summary": "",
           "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "중 사회과학원 “내년 성장률 4.5~4.8%…첨단 제조업·AI 산업이 견인”",
-              "source": "한겨레"
-            },
-            {
-              "title": "中사회과학원 부원장 \"내년 경제성장률 4.5∼4.6% 전망\"",
-              "source": "연합뉴스"
-            }
-          ],
-          "span": "12.20~12.21",
+          "headlines": [],
+          "span": "12.21~12.23",
           "days": 2,
           "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
+          "sourceCount": 1,
+          "articleCount": 4,
           "articles": [
             {
-              "title": "中사회과학원 “내년 경제성장률 4.5~4.6% 전망”",
-              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5nWEtQbnBzaldtcEVGYTRNRE1jYURIUGRqcGlhQzB3TkpVM3Nsejd3a0pzUHNvdElBZEVISHRjc1czZTFCWDgwek52cHFCZFJ3cVHSAVNBVV95cUxObllRdG53X3ZJb3dkUS1GaGM0NWZIcHZQYkpMLXF3YU96cGZLZVhWT0h2N2Y4TENnTWRETW9mNDJvVzk2RklQcUNxUVM5RllDMjRnTQ?oc=5",
-              "source": "서울경제",
-              "publishedAt": "2026-12-21T06:10:47.000Z",
+              "title": "美 반도체 규제 우려에 혼조…臺 급락·港 상승",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94Z1FjYjVqbzl6M2VrNkNEbHVSSlEwa2tjRS1MUDBIWU45Qlg3NlRNX25yU0VnR24zYVpFbXllamx5Q2duQlo4YzVvWkpYTG5qZTJFV3J4VHJnRDI5YmNjRkZxRmhIQW9TVURDSnRvZmc?oc=5",
+              "source": "연합인포맥스",
+              "publishedAt": "2026-12-23T10:22:00.000Z",
               "kind": "news"
             },
             {
-              "title": "중 사회과학원 “내년 성장률 4.5~4.8%…첨단 제조업·AI 산업이 견인”",
-              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAtNzlqSkxzUjB4RXNuNTlOb3RNVHQ3NUFGSkYzd0V1MllSbmdRLS1yVjByeWhoY2prc255MS1MeFVfNmEzQWhLRE9NS1BlR0Y5M2JWU0VVbEkwUDN3T1BDSHg2SkMyU1FVSEFFVA?oc=5",
-              "source": "한겨레",
-              "publishedAt": "2026-12-21T06:06:00.000Z",
+              "title": "美 반도체 규제 우려에 약세",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1jNU9LcS0zekFsLXM5TkJadVpmdHU5eDBVSGJFMmZRLWlRdG5odTU0S2p5OGVxejBhRTJOd3FsX3RQaW95Qm94Vncxak03dUc3SklLeHprb085M1A0YXdpRGZjM1plQ3ltakFVMjd2Zzc?oc=5",
+              "source": "연합인포맥스",
+              "publishedAt": "2026-12-23T09:16:05.000Z",
               "kind": "news"
             },
             {
-              "title": "中사회과학원 부원장 \"내년 경제성장률 4.5∼4.6% 전망\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11eU9KSWVLUDBxNGRkeUNjSjU1VDF4SWRmX292UkVhbTBTTHR2bDZOYUpXYXBka0FIeThQQmhVeHlPZE9QVlFMMERiUy1VUTc5RlJDT2NpbDlpUVHSAWBBVV95cUxOQXIzdGZ3dnlqQzc2ZUwxb0pVRU9Ed193TkRMblNSUGRXQXhobDZsbDBxR1JHb0ZYOW5vSlhBdU4xdmRjVk1CM0VaaEZOWUYzazJVZTJVZEVmMWI4bEtMcVE?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-20T12:11:16.000Z",
+              "title": "일제히 상승…美 반도체 규제 우려에도 정책 기대",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9jbUg3ZjQwMURMcHBwOWlkX2lQOV80VWU4MXpiNGRMdklFNXF4eWlrbVdPX245T2x4ekdFUkgxUEtBcDNQTG82eWZCcjE1TUhIaHExRTRxelRBUFZwWDlTN2FLaEpmNW16TXQtWFFlWVI?oc=5",
+              "source": "연합인포맥스",
+              "publishedAt": "2026-12-21T10:33:14.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "美 대중 반도체 규제 우려에도 상승…정책 기대",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZaHhvS2MxcnpUX0xDdVZpWFZ5UVdNYV9kMHBwbHpHaE9ldVhlQWZnQTgyNG1OZFVSeE1FeTQ1MGFqd0lMb2pTaE5xOWswV0phMVNsMzFxYmczWE16NG5rdGo4VDB1cXh1dkdOTkZXOEU?oc=5",
+              "source": "연합인포맥스",
+              "publishedAt": "2026-12-21T09:12:10.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "중국 기준금리 19개월째 동결…내수 부진에도 미중 금리 차 부담",
+          "title": "트럼프 \"대중 반도체 수출 규제법, 대규모 무역전쟁 초래할 것\"",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "내수 부진에도 금리 인하 주저, 중국 사실상 기준금리 19개월째 동결",
-              "source": "이데일리"
-            },
-            {
-              "title": "중국 기준금리 19개월째 동결, 1년물 3.0%, 5년물 3.5%",
-              "source": "뉴스핌"
+              "title": "트럼프 \"대중 반도체 수출 통제법, 대규모 무역전쟁 촉발할 것\"",
+              "source": "연합뉴스"
             }
           ],
-          "span": "12.21",
+          "span": "12.23",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
+          "sourceCount": 2,
+          "articleCount": 2,
           "articles": [
             {
-              "title": "중국 기준금리 19개월째 동결…내수 부진에도 미중 금리 차 부담",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLVF9uZndZa2xKUUFkRFpERHQ3c29yZkNiSjhWdWFvbVNacktrT3pQYTh3Q0hGQnRVeHNHNXNvOFg0TFgzZ2RNZlMzUXIzYXNJT1lBcjJzQ3Iwd9IBWEFVX3lxTE1GeGR3YWZYTzEyWmRxZjBHd19RLUNGZVB0VEY3QlB2RXVCOWFqMVhEUW1qSmtmdllzZTZ6UWdNNnltN3ZPb1FlUXp6NUFXYW9FcnJBRGRJaHQ?oc=5",
-              "source": "아주경제",
-              "publishedAt": "2026-12-21T03:23:05.000Z",
+              "title": "트럼프 \"대중 반도체 수출 규제법, 대규모 무역전쟁 초래할 것\"",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBBM09rTzk4NWNENkFlYnNZUlZ0R2N4ak1yN01TTFFSYlVQSXFqWXdrOXRCZExad0IyNlh4TmhJTmc0dWhGcnFjQ2ZMSFVEeFJnOWNiaW1TSnA1UW1aa1NmVXh4LVVKTE91SmlDOEd6N0I?oc=5",
+              "source": "연합인포맥스",
+              "publishedAt": "2026-12-23T12:57:08.000Z",
               "kind": "news"
             },
             {
-              "title": "내수 부진에도 금리 인하 주저, 중국 사실상 기준금리 19개월째 동결",
-              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUmwydUExZFNwV1Zxemc2R0RWQmM0Mld5a1k2eTI0b0lSUUdnMGRlTlA3ZEtPWGRJSFQtWnFDQVpmcFVzeXBJTWJNOWdTWkpxWnRPaVB2dFE1T3N6Y0M0YXhybnZFLUt5ck0wNHpHV1VOUHpQRkttWXBjcjd5dVVDWA?oc=5",
-              "source": "이데일리",
-              "publishedAt": "2026-12-21T02:39:55.000Z",
+              "title": "트럼프 \"대중 반도체 수출 통제법, 대규모 무역전쟁 촉발할 것\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RdjNCdlI3ajhUdjBETWFJUWpCMEx4cWlweGZFdWM4Y3JYUVFfQnJHUC1GVERfYndoeTVKRDhESXFzREFwbjJHTEtKRFh5ZV8yUVBrVk82ampzSnfSAWBBVV95cUxNMjZ3SXBHN2FZdHBENWo2d2JJR1BmYWVtVGRnU1JDZzdSZzdjTFFFLXA5eS05WFdIb3laT3BUcWFuRkpqYWxpVm1IMWlOeHE0eVhOUVJIRkRIU2gyRW5GUU8?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-23T10:25:07.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "하동군·중국 장자제시, 경제·무역 교류 확대",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "하동군, 중국 장자제시와 경제무역 교류협력 협약",
+              "source": "경남도민일보"
+            }
+          ],
+          "span": "12.23",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "하동군·중국 장자제시, 경제·무역 교류 확대",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE52cmJGS2plNkNjdU43Tkxpb0V3OTFkTjlQS2VZeEtWUFRjdzUyY3BBRXJkMElOOTQ5aU5kWEpqN0o3d0lXbzJ3bGpsUXVzWS1LVzRVQW1iM3duZVoxWkRWOGVrNmpNN2s2UzRN?oc=5",
+              "source": "경남일보",
+              "publishedAt": "2026-12-23T08:38:32.000Z",
               "kind": "news"
             },
             {
-              "title": "중국 기준금리 19개월째 동결, 1년물 3.0%, 5년물 3.5%",
-              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBKRzNZUGVuMjRSMHRmRzB5UjdNclRPcWdkZTkzaEw3UjZOVDZFamhzMXJ2ZnZxNVJFQjF1NVNCZ05Wb2hOcE9fdGNuV1pYNXlmMTc1NDRaR1RVaFMx?oc=5",
-              "source": "뉴스핌",
-              "publishedAt": "2026-12-21T02:10:00.000Z",
+              "title": "하동군, 중국 장자제시와 경제무역 교류협력 협약",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMV2JfZFlvZ2pOVHdCQ3R2NGtKX1IwUFhvekczUmwyeFdyMGZpQk9nZzA0cXFtQ0FCdkFSTG1FTExnc0IzYjVjRzhNSEwtYlUydnI5WnN2OVVGVzhYUlV6cktTajJBRlQ3SXc?oc=5",
+              "source": "경남도민일보",
+              "publishedAt": "2026-12-23T04:30:46.000Z",
               "kind": "news"
             }
           ]
@@ -271,38 +290,6 @@
               "kind": "news"
             }
           ]
-        },
-        {
-          "title": "한은 \"내년 中성장률 4% 초중반 전망…첨단제조업이 견인\"",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "한은 \"내년 中성장률 4% 초중반 전망…수출 증가세 둔화될 듯\"",
-              "source": "뉴시스"
-            }
-          ],
-          "span": "12.22",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "한은 \"내년 中성장률 4% 초중반 전망…첨단제조업이 견인\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBneTBzOGtwOUFEeTYyS2NXMEZCRk9JSmN0VWhtbXh1clBmWmxIc0xQaHhPZE9iOGE2bjAyUmhfSDJ4MF9nbnhBTmw2bUNTN1IxZmVsZnRBZWt6Q1XSAWBBVV95cUxQdmY0YTQ4dlFfdWNyZV9vd1Jmd1U2em1lUVlISkNtTjBraU80WFpQUTdyUlFJbEhrb3JaaEpPZ09hVENFaEhSR0xYUFU5YkZIbjhfVlhPaWh5bnRDOGxsVHA?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-22T08:36:50.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "한은 \"내년 中성장률 4% 초중반 전망…수출 증가세 둔화될 듯\"",
-              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5KVmZrdmpDM1JaTTdXSVJ4ZldOZlQ5cWtWU2UzQmx5VXR0MHIzNTlVNVhJamhXeUtfaDM4anJSVE15LUJ0X3luc18yTXNIUU4yUElGOFg5LVNmajJod3d3R0xZS18tcmM2VmQtY19CRjdTdnpwZS1yT9IBeEFVX3lxTE5KVmZrdmpDM1JaTTdXSVJ4ZldOZlQ5cWtWU2UzQmx5VXR0MHIzNTlVNVhJamhXeUtfaDM4anJSVE15LUJ0X3luc18yTXNIUU4yUElGOFg5LVNmajJod3d3R0xZS18tcmM2VmQtY19CRjdTdnpwZS1yTw?oc=5",
-              "source": "뉴시스",
-              "publishedAt": "2026-12-22T07:05:27.000Z",
-              "kind": "news"
-            }
-          ]
         }
       ]
     },
@@ -311,35 +298,35 @@
       "summary": "",
       "keywords": [
         {
-          "word": "연장",
-          "count": 18
+          "word": "트럼프",
+          "count": 14
         },
         {
           "word": "무역휴전",
-          "count": 18
-        },
-        {
-          "word": "미중",
-          "count": 15
-        },
-        {
-          "word": "트럼프",
           "count": 11
         },
         {
-          "word": "무역",
-          "count": 9
+          "word": "미중",
+          "count": 10
         },
         {
-          "word": "핵잠",
+          "word": "연장",
+          "count": 10
+        },
+        {
+          "word": "반도체",
           "count": 8
         },
         {
-          "word": "합의",
+          "word": "핵잠",
           "count": 7
         },
         {
           "word": "전쟁도박",
+          "count": 6
+        },
+        {
+          "word": "미국",
           "count": 6
         }
       ],
@@ -406,67 +393,6 @@
           ]
         },
         {
-          "title": "중국 상무부 “미중, 무역 휴전 합의 연장할 것”",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "중국 상무부 \"美와 무역 휴전 연장할 것\"… 구체적 기간 언급은 없어",
-              "source": "한국일보"
-            },
-            {
-              "title": "중국 상무부 “미중 무역 휴전 추가 연장”…내달 만료 앞두고 발표",
-              "source": "채널A"
-            },
-            {
-              "title": "중국 상무부 \"미중 무역 휴전 합의 연장할 것\"",
-              "source": "스페셜타임스"
-            }
-          ],
-          "span": "12.17",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 4,
-          "articleCount": 5,
-          "articles": [
-            {
-              "title": "중국 상무부 “미중, 무역 휴전 합의 연장할 것”",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1kWGFBcEVIRHNINmcyOVlYOXliTmhQbVktU2dsUnMxZzZYQUlpZnhjLXdYSTF3ckxKTEstNjMwNG1KUDZWWVBrWXhWdGZsbXJESThTSVVaWVpCZU0?oc=5",
-              "source": "KBS 뉴스",
-              "publishedAt": "2026-12-17T10:22:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "중국 상무부 \"美와 무역 휴전 연장할 것\"… 구체적 기간 언급은 없어",
-              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1USE40Q3I4QnotWldLaUxjOVhld0psajEwNjlhaWswb25ERGdOZ1ZsZ2NEMmhIRU1LRXMtM0huQ3p6SDk5RHhjV0RBQy1uRzhLNm5TVFV6eDNua3JtQlc3UVdadDN0SVNjRjhNMkg2SW4zRG_SAXNBVV95cUxNVEhONENyOEJ6LVpXS2lMYzlYZXdKbGoxMDY5YWlrMG9uRERnTmdWbGdjRDJoSEVNS0VzLTNIbkN6ekg5OUR4Y1dEQUMtbkc4SzZuU1RVengzbmtybUJXN1FXWnQzdElTY0Y4TTJINkluM0Rv?oc=5",
-              "source": "한국일보",
-              "publishedAt": "2026-12-17T08:52:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "중국 상무부 “미중 무역 휴전 추가 연장”…내달 만료 앞두고 발표",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBJTHk0ckc5aVk4emNXeGZVeHZNdlJHWTN1TEpRNy1rZ2ZoQ0V5OC1MMWR5WHhqR2ZUV2ttbVFiQ085Nkd2clVfVl9kYVRPRE1ZczQwWWlicDF3VFBKY2fSAWNBVV95cUxQRmoyckJCblZ1eWtfSlNEU2hIYVdhYmQ2blN5VEo5NENpajJ1MXNHc2ZRYXZHdEFLQUlVV09jd2RjZ1pDS2daaG1PZ3lhUjdydnN5c1FMQ3Q0bi00eHhtMmpDQzg?oc=5",
-              "source": "채널A",
-              "publishedAt": "2026-12-17T08:10:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "중국 상무부 \"미중 무역 휴전 합의 연장할 것\"",
-              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1HSm0zcm9RNW93V0RqR3lPOWJBU29hV3BZSzBtWlp4c0IzLU1GMlk1bzdSUV9hd01FekVEZGlIRWZOS01wNjRBYW5DYy1LMEFsNWlDeEhGaTlHS194Z056SjVJV2xWWFE0Z054QXVhakpSUQ?oc=5",
-              "source": "스페셜타임스",
-              "publishedAt": "2026-12-17T08:07:20.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "중국 “미중 무역휴전 연장할 것…양국 기업에 양호한 환경 제공”",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5OVUR2UTRBNDNETDNwMGxMcS0wOTRaRThyR1lPV3ZrYzNKU2FDcUExTGpoendySy1mNHVicXFpdnRpcjZ6RWxTWEJkdWZ6eDhMZlVTb3B5V1NpYkE?oc=5",
-              "source": "KBS 뉴스",
-              "publishedAt": "2026-12-17T07:25:00.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
           "title": "北, 日핵잠 추진에 \"위험천만한 전쟁도박…표적지역만 늘 것\"",
           "summary": "",
           "whyItMatters": "",
@@ -510,81 +436,6 @@
           ]
         },
         {
-          "title": "중국, 미중 무역전쟁 휴전 추가 연장 방침…내년 1월10일 만료",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "중국, 미중 무역 휴전 추가 연장 추진…내년 1월 만료 예정",
-              "source": "국제뉴스"
-            },
-            {
-              "title": "미중 무역휴전 1월 10일 만료 앞두고 중국 “추가 연장”",
-              "source": "재경일보"
-            }
-          ],
-          "span": "12.17~12.18",
-          "days": 2,
-          "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
-          "articles": [
-            {
-              "title": "중국, 미중 무역 휴전 추가 연장 추진…내년 1월 만료 예정",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwTWdnczZnV09nY0xPbkh1OTZBOXRudTNUWGhYMjV4VlV2VHB3VzlTUmpubFJmNWZzX2hFOHlENkc4MzExamhzZUFrUlgzZnVlM1dvT2Z3SWEtUFM0SU8yZVZ6cHd2WEx5LTBXNjNB?oc=5",
-              "source": "국제뉴스",
-              "publishedAt": "2026-12-17T17:59:13.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "중국, 미중 무역전쟁 휴전 추가 연장 방침…내년 1월10일 만료",
-              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9DNExCcEptUXZZbTZYXzgwMFBDLXl4Q1RTbURRTmR5YjNpeGVTbTZ2aWhRSDdtcEcxeGNVOW9seV80R1JIVWhWYjF0dmY5ZXV4cEhfVjRYdEVzaFgwUnk4RG1qdHdQVGtxZU1IS0dhcw?oc=5",
-              "source": "전남일보|진일보",
-              "publishedAt": "2026-12-17T08:45:39.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "미중 무역휴전 1월 10일 만료 앞두고 중국 “추가 연장”",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBIZ25IbGd1amFqSjlybEJfN3lHTFNhdzlmS0VNS245SS1SVThnVmpxNTNWY0xHMWhCbWRiWXZaLXNUeUx1SUtDb0VsWQ?oc=5",
-              "source": "재경일보",
-              "publishedAt": "2026-12-17T07:54:26.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "美·中 무역휴전 연장, 만료 시한 전 합의될 듯",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "정상회담 하루 뒤…\"美中 무역휴전 연장\"",
-              "source": "한국경제"
-            }
-          ],
-          "span": "12.17~12.20",
-          "days": 2,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "美·中 무역휴전 연장, 만료 시한 전 합의될 듯",
-              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9hVkwyOVY3NlRXUWltblN1LTVHaE5IYlpJM25ZNEMyUG4wQ1U2RjlvVGpaenVGQXJTdi0tR09pVWxMRzVnbFBvRVA0OGRoNDRtNnlBVm0xc2F6WGNWV2tySDBBQ290WGFSTkdBUFJZMDVjQdIBdkFVX3lxTFBJMVVyT2VyNmhXQk9LMHF3eDgtX1lwajZIcnBMT0E5MlNLRHdsbGFsOG05YU9jLU4wOEpIQi13RVNEZnlzQVpaQkFPeWFFR0tUYU9fRmFWa3FqbTVhRnpINmd1dDlEUF9kVWFITWEzMUprN3pQdkE?oc=5",
-              "source": "포춘코리아",
-              "publishedAt": "2026-12-19T23:48:28.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "정상회담 하루 뒤…\"美中 무역휴전 연장\"",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1YTF9BalBsMFZlLUxGMldQSWI0VjA0TkFObUVoWWdpNnZ6SW9VZVViYkhfT29pVWFGNmRSdzB6ZElsdDBPcnNWRnpQMHZmUVN1VHJoano1V2xJdw?oc=5",
-              "source": "한국경제",
-              "publishedAt": "2026-12-17T09:07:11.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
           "title": "트럼프, 미중 무역휴전 연장 여부에 \"중국에 몇 가지 요구\"",
           "summary": "",
           "whyItMatters": "",
@@ -615,6 +466,90 @@
               "kind": "news"
             }
           ]
+        },
+        {
+          "title": "북, 일 ‘핵잠 도입’ 검토에 “위험천만 전쟁도박…침략국가로 부상”",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "'핵잠 추진' 北, 日 도입 검토 비난…\"위험천만 전쟁도박\"",
+              "source": "이데일리"
+            }
+          ],
+          "span": "12.18",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "북, 일 ‘핵잠 도입’ 검토에 “위험천만 전쟁도박…침략국가로 부상”",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5WSXlXa1VSb2thV1ExLW9JeVdhQ3BnSHNUWDlaMFpucnFxRUd1QXU2N0E4V0xYS3YtRWhwdy1oWEYxd0VpQWZBdVlnX2lsLUpPdkhxaWl0TEgxd1lIOVNkMk1GMXZYTy01bmJuWVlXX0kwNHVR?oc=5",
+              "source": "한겨레",
+              "publishedAt": "2026-12-18T01:05:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "'핵잠 추진' 北, 日 도입 검토 비난…\"위험천만 전쟁도박\"",
+              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMjd6eWZPNDZxMVJTaV9tbW9tWWdKRXc2YThRYS1ZcmZvY0Q4dFVnMWEyeXNLdFVyNFNEQzZ6Ul92NFNMT1R3RGVRWUhxVl9sSHJscmVCTENfQll6bUoxalFOTmthaFdScVhHSjVOWC1pWkZsS3FwbmRPYjJfWHpHbw?oc=5",
+              "source": "이데일리",
+              "publishedAt": "2026-12-18T00:20:08.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "중국, 미중 무역 휴전 추가 연장 추진…내년 1월 만료 예정",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "중국, 미중 무역전쟁 휴전 추가 연장 방침…내년 1월10일 만료",
+              "source": "전남일보|진일보"
+            }
+          ],
+          "span": "12.17~12.18",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "중국, 미중 무역 휴전 추가 연장 추진…내년 1월 만료 예정",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwTWdnczZnV09nY0xPbkh1OTZBOXRudTNUWGhYMjV4VlV2VHB3VzlTUmpubFJmNWZzX2hFOHlENkc4MzExamhzZUFrUlgzZnVlM1dvT2Z3SWEtUFM0SU8yZVZ6cHd2WEx5LTBXNjNB?oc=5",
+              "source": "국제뉴스",
+              "publishedAt": "2026-12-17T17:59:13.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "중국, 미중 무역전쟁 휴전 추가 연장 방침…내년 1월10일 만료",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9DNExCcEptUXZZbTZYXzgwMFBDLXl4Q1RTbURRTmR5YjNpeGVTbTZ2aWhRSDdtcEcxeGNVOW9seV80R1JIVWhWYjF0dmY5ZXV4cEhfVjRYdEVzaFgwUnk4RG1qdHdQVGtxZU1IS0dhcw?oc=5",
+              "source": "전남일보|진일보",
+              "publishedAt": "2026-12-17T08:45:39.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "이란 전쟁에 엇갈린 러시아·중국 이해관계…종전 시점이 협력 변수",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "12.24",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 1,
+          "articles": [
+            {
+              "title": "이란 전쟁에 엇갈린 러시아·중국 이해관계…종전 시점이 협력 변수",
+              "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB0clZ5eEZNTzZyYUw0YjlIOTBvQWlxVmVvYTBSeEN5ZmtsNHRnSkJMN0lDSEFiS0x1bVVkZENrZjRTU1lHYzlHYkhHcmptVm92VnRuOGhGMNIBXEFVX3lxTE1EVlV3eUdwMkc4amk4Rm56aWMtbjJSOUs0cTJmR2QyRVhkMzVsenpFRFA2UFNCbHNPYTZkOW1QZk9Pam41OUVBNEtGNV9xNlU0M1VNOWk0M3VVYXAw?oc=5",
+              "source": "토큰포스트",
+              "publishedAt": "2026-12-23T17:08:54.000Z",
+              "kind": "news"
+            }
+          ]
         }
       ]
     },
@@ -623,102 +558,95 @@
       "summary": "",
       "keywords": [
         {
-          "word": "트럼프",
-          "count": 23
-        },
-        {
           "word": "반도체",
-          "count": 17
+          "count": 22
         },
         {
-          "word": "다카이치",
-          "count": 11
-        },
-        {
-          "word": "발언",
-          "count": 10
-        },
-        {
-          "word": "시진핑",
-          "count": 9
+          "word": "트럼프",
+          "count": 13
         },
         {
           "word": "반발",
-          "count": 8
+          "count": 11
         },
         {
           "word": "미국",
+          "count": 10
+        },
+        {
+          "word": "통과",
+          "count": 9
+        },
+        {
+          "word": "수출",
           "count": 8
         },
         {
-          "word": "중국산",
-          "count": 6
+          "word": "시진핑",
+          "count": 8
+        },
+        {
+          "word": "다카이치",
+          "count": 7
         }
       ],
       "items": [
         {
-          "title": "대만, 트럼프 ’반도체 생산지 대만·중국 혼용’ 발언에 반발",
+          "title": "미 의회, 대중 첨단 AI칩 수출통제법 가결‥트럼프 서명만 남아",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "대만, 트럼프 ‘반도체 생산지 중국산’ 발언에 반발",
-              "source": "Chosunbiz"
-            },
-            {
-              "title": "대만, 트럼프 '반도체 생산지 대만·중국 혼용' 발언에 공개 반발",
-              "source": "MBC 뉴스"
-            },
-            {
-              "title": "대만, 트럼프 '반도체 생산지 대만·중국 혼용' 발언에 반발",
+              "title": "美의회, 대중 첨단 AI칩 수출통제법 가결…中 대응조치 예고(종합)",
               "source": "연합뉴스"
+            },
+            {
+              "title": "美의회, 對中 AI칩 수출통제법 가결…中 \"단호한 조치\"",
+              "source": "티제이비"
+            },
+            {
+              "title": "대중국 첨단 AI칩 수출통제법 미 의회 통과…트럼프 서명만 남아",
+              "source": "SBS 뉴스"
             }
           ],
-          "span": "12.20~12.21",
-          "days": 2,
+          "span": "12.22",
+          "days": 1,
           "hasPress": false,
           "sourceCount": 4,
-          "articleCount": 5,
+          "articleCount": 4,
           "articles": [
             {
-              "title": "대만, 트럼프 ’반도체 생산지 대만·중국 혼용’ 발언에 반발",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1DazZjOUVCby1WRDJJZHJWN1JzaUZvbnBFYUV0TGJQbElwOXF1T0NBc01LUGF6QUxFZ3lmMFlxa2JQb2VwSGlIMmxSV0VHcG5nM0dQYkdSY2V5WHgzeU5SVnNDRTh5WTQ?oc=5",
-              "source": "연합뉴스TV",
-              "publishedAt": "2026-12-20T20:51:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "대만, 트럼프 ‘반도체 생산지 중국산’ 발언에 반발",
-              "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOc3NWRUhWeFpFekU5c2R6ZnRKNXpCMm9vbXE3ZDEtRzNGNDdjLXhGcnpfWGJPNHB4RzJtdGxNN0ptSG54bVYtNzg5ejJGV3BrVkxNbFZrVjRNTWpOUC1Da2ZfVzRnUlF6aTE5S3Mtb1BpdGhKRXVVTVNzTEJLd1BXZklDV2ptQkRPLVhMUjF5d3J1dVYzNEh3YWI2eUY0SVkxcEREYnRVTGVnSmVwSXlOeS1B0gGyAUFVX3lxTE5zc1ZFSFZ4WkV6RTlzZHpmdEo1ekIyb29tcTdkMS1HM0Y0N2MteEZyel9YYk80cHhHMm10bE03Sm1IbnhtVi03ODl6MkZXcGtWTE1sVmtWNE1Nak5QLUNrZl9XNGdSUXppMTlLcy1vUGl0aEpFdVVNU3NMQkt3UFdmSUNXam1CRE8tWExSMXl3cnV1VjM0SHdhYjZ5RjRJWTFwRERidFVMZWdKZXBJeU55LUE?oc=5",
-              "source": "Chosunbiz",
-              "publishedAt": "2026-12-20T07:46:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "대만, 트럼프 '반도체 생산지 대만·중국 혼용' 발언에 공개 반발",
-              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBUOE5sS2pPaFdJTGtLNmtEMzFBdW5KNUc3UmhNZ0Qxd0JGWVBHSjM0REM2VlZ3ZWUzWmgtQ2tlOGJVS2R5UVdEQ1RmRGdrREMxVWxpSFV4ME52TllTU3MtckVuV1NfTmVOSWdRblRYWEl6MTdVcFHSAXZBVV95cUxPTWF0d1ItT0pKOTlqYVFyUXRBR1lQQldKcFdfUkpSd1RjY3NJcENIMkdxVjhtNzJVOTlSS2JuV012Q0JLMld2OGx4Ni04el9tcU04cnRLVGZNVWFNS2FjeWI0ZWdHYzNZRUhRV2h2bGtuRkNPa25n?oc=5",
-              "source": "MBC 뉴스",
-              "publishedAt": "2026-12-20T07:23:51.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "대만, 트럼프 '반도체 생산지 대만·중국 혼용' 발언에 반발",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lbkY4US1TVGRsMEpDZXNscTdYa3hpa25Wa1JaU3YzY0kxVVB5cHpQZnUzeVNyYkFSU2xkVEszdlkzVW5iMWRMZUw1bjd0cFA2ZjhHb3luc0dfZUnSAWBBVV95cUxPNzVlcnQ5T3hIc0g0UWZFNXNyYnR1M0g5SGM2UHF3YWczSk1GbVZPTnVxNjRlZGNBdnJnZTRmZGFQMmpDd25xcEw5dXVVXzFoSEdmbkVHOTgzNXRMeHo5V00?oc=5",
+              "title": "美의회, 대중 첨단 AI칩 수출통제법 가결…中 대응조치 예고(종합)",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5SNEx2V0RuRUVZeTNyM1FfcFktaWd0UkdvMEllVkZTQ0tTQlBlek1ObkM1ak1kUlEyNDZpWnQ3cVBuSGVHbVh4aFpoYTU4V0lnMlhrTlQ1TEVYV0VjWTh3SNIBYEFVX3lxTE5SNEx2V0RuRUVZeTNyM1FfcFktaWd0UkdvMEllVkZTQ0tTQlBlek1ObkM1ak1kUlEyNDZpWnQ3cVBuSGVHbVh4aFpoYTU4V0lnMlhrTlQ1TEVYV0VjWTh3SA?oc=5",
               "source": "연합뉴스",
-              "publishedAt": "2026-12-20T07:06:08.000Z",
+              "publishedAt": "2026-12-22T01:44:53.000Z",
               "kind": "news"
             },
             {
-              "title": "트럼프 대만 반도체 ’중국산’ 발언…대만 공개 반발",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE11b0h0d1lTZXVncmxnZFktbjZha3dsWnRwZ0J4bXhuZmRIS0JLQUVOVjJMRlhORXVYWTNYci0yelNMVjNwQVZDSUNNU0ZBbFBfRzlTdXRhOU84dGJSdnpsblZTNnd1Rmc?oc=5",
-              "source": "연합뉴스TV",
-              "publishedAt": "2026-12-20T07:26:00.000Z",
+              "title": "미 의회, 대중 첨단 AI칩 수출통제법 가결‥트럼프 서명만 남아",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8wUjBSZExYTnBKOHlCRno5a3M2cDdqZnVweHlIMG9QSFZzODRJSG9EV3NVWWg1UlRMa2lkTGprY3R2d2E3VEY1czlxYWZrM3ZwRFFwal9IRmtLMEFwX1dGWmJBQUlhNEpfRURodk94MjNnUlRQWnfSAXZBVV95cUxQeENmOFZzWTdVRTlHSHJkR0JTc3RzM0xTRlV1SjE5N0lMa1lrUXdLWDJub19ZMFFUS3lGUUhkMXhFZENFb0hRd0R0U3IyZ2lORlJfYzBvM0k0YVROclJRN3lGWVhINGRFdG9ud0NBTzhuNE56Z05R?oc=5",
+              "source": "MBC 뉴스",
+              "publishedAt": "2026-12-22T00:46:26.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "美의회, 對中 AI칩 수출통제법 가결…中 \"단호한 조치\"",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9VNFQwemhHNXJqWnIwckUzNmZWbTdSTzlrcm91ZEdQQjBBcWdnSWRQSmVmYy1LZmdqOEFsVjBPX2lYUHdTRXFZWnZVNDVZRHVlMk1Hd2FGbjZJTEVkdzc3eDhkUmdJXzVjcUxwZ19UYw?oc=5",
+              "source": "티제이비",
+              "publishedAt": "2026-12-22T00:11:34.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "대중국 첨단 AI칩 수출통제법 미 의회 통과…트럼프 서명만 남아",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBSM3MwS0pydTJSQUozVTlhZm1LUGdBdmtNeXRnZGItQ3dVN01uUkh6TjlfVXZ5eU1hU0Z3RHN6ZEM1LXA5eWNma0I3Z3dnOU5Xbm5Kdm5sYXBMcVZRbm9aOUJxcXM2NkxtVlE?oc=5",
+              "source": "SBS 뉴스",
+              "publishedAt": "2026-12-21T23:32:14.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "\"日, G20서 다카이치 자리 시진핑 근처로 배치 美에 요청\"",
+          "title": "교도통신 “일본, G20서 다카이치 자리 시진핑 근처로 배치 요청”",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
@@ -743,7 +671,7 @@
           "articles": [
             {
               "title": "'90초 대화' 노렸나?...\"다카이치 자리, 시진핑 근처로\"",
-              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9LX3dzYTBzVzA3bmpGc0x0eEM4TkFvcWNFc1BYMkFRMEQxRGkzQm41SE9ndWp4OVlqTXFVZ0xwbnhpalBlSFNlcmhDS3g3QUlSUGVoUzJ2amc4OUtYSzZmVWZoMUhHd2F3NkJ0dWxuSElBWHhpOEE?oc=5",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1LNGd3S2lFVnZlSk5pYjh1LXhlRF9kdG5BNTM5QWppdjZrWk1pdmtRbUw2THQ0RGpfc2RXTU5KOWxtSVlLeFVBX2FZOXlwQTR3bzlGYURIQXNQT1NSU1E?oc=5",
               "source": "YTN",
               "publishedAt": "2026-12-21T08:09:00.000Z",
               "kind": "news"
@@ -763,182 +691,160 @@
               "kind": "news"
             },
             {
-              "title": "\"日, G20서 다카이치 자리 시진핑 근처로 배치 美에 요청\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DQk5acEdIeGhteUt1MmRBdXlXb29tQjgwa3BBNXg5dXZIX0Z0XzlycXA1S3M1M1UtNGN5QkZMd1JLVXgtM09Ycmc0V21IRmxwYmR6ckk3bUdEM2vSAWBBVV95cUxOekp3elFIQWR0WW5BdkMyNmUzdzRWRThDSnB6dHJUVzhHb3hKZl9taG52cVFfb294VmVKRWZqQ3NDMWNIeERPcVNjbkJjQ1JQTWtDV1BINWExb0RzdjQ1bE0?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-21T03:33:54.000Z",
+              "title": "교도통신 “일본, G20서 다카이치 자리 시진핑 근처로 배치 요청”",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90eEJGSDJLYVhqQXhQaVNuT0psZEZ1Y3VGX2tTdTY0QjNidmU2d3cyY0o5MG8weDhmUl9UVDgtZk4wR3BZd3VwYzNhOG1XcVVqVkJPNU5xUzlSR1k?oc=5",
+              "source": "KBS 뉴스",
+              "publishedAt": "2026-12-21T03:56:00.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "대만산 반도체를 중국산으로 부른 트럼프…대만 정부 공개 반발",
+          "title": "HL만도 베이징 법인, 중국 국가급 탄소제로공장 육성 대상 선정",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "트럼프 \"대만산 반도체는 중국산\"…발끈한 대만 \"대만은 대만\"",
-              "source": "JTBC"
+              "title": "HL만도 베이징 법인, 中 국가급 탄소제로공장 육성 대상 선정",
+              "source": "대한경제"
             },
             {
-              "title": "트럼프 ‘대만산은 중국산’ 발언에…대만 외교부 “대만은 대만”",
-              "source": "경향신문"
-            },
-            {
-              "title": "트럼프 대만산 반도체를 중국산으로 언급…대만 정부 이례적 반발",
-              "source": "전남일보|진일보"
+              "title": "HL만도 베이징 법인, 중국 정부 탄소제로공장 육성 대상으로 뽑혀",
+              "source": "뉴스락"
             }
           ],
-          "span": "12.20",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 4,
-          "articleCount": 4,
-          "articles": [
-            {
-              "title": "트럼프 \"대만산 반도체는 중국산\"…발끈한 대만 \"대만은 대만\"",
-              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBMN0lxYktScV9QdHVvU29xVlNjZ1RvdWdnMDQ2eWg5Rlo3UUs4aElBZlhLRjlVdUhFY3I3RHJNN21NUEpUNXByZDJqcnpqOTdFQVJneQ?oc=5",
-              "source": "JTBC",
-              "publishedAt": "2026-12-20T12:30:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "트럼프 ‘대만산은 중국산’ 발언에…대만 외교부 “대만은 대만”",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xVmhwUUlKcFJSQ1BiQTU0Q1lVdWtGeE4yeG1GN1VYRTlFV21falJOQlhBc3pUOWVoU3I2YmZ1RDQtUDBoXzFLYjJ6RnNhbGVBZU1ibVVnMGkxUdIBX0FVX3lxTE5VZTVzZ0p6eWtJZk9mX1h1ZE95ZXBFT29fVWxGTTNmOWJ3NHFrTmdMakM2SGp4THQxb1RSM3RRTURTaHdjd0VlUkw2bVZTUWh5VURrRldlTHFDZEZzTmNB?oc=5",
-              "source": "경향신문",
-              "publishedAt": "2026-12-20T09:09:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "트럼프 대만산 반도체를 중국산으로 언급…대만 정부 이례적 반발",
-              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5FVjdpTzgzRFlueFZWejdJVlNrMTZIcHlVdTZrUGkyWUdhVmVEZ3N3Zk1HLTZ5N21SWGJ2ejRvcWR3SWg5U1ROT29oSlBqNUtiSVItWlgzVWN6SGVXYUpFSU80UExjMUhsbXNJaXB3cw?oc=5",
-              "source": "전남일보|진일보",
-              "publishedAt": "2026-12-20T07:42:43.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "대만산 반도체를 중국산으로 부른 트럼프…대만 정부 공개 반발",
-              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNN0o3QlU1RUJzZXR3cTNWVlNlQUtuS0NEZ0F5WldzQjJlNGpjY0FQT25Qam9hR3BPQUVSX25sUHhLOUJIZ0JFS0pPa3JjWUlaMEY1dFhtdEpQQ0xDbWJsNldQRUFKODRiYVJZLUhLQ1VYTXYzS2x4WFBDSEM1RlZKUmlB?oc=5",
-              "source": "글로벌이코노믹",
-              "publishedAt": "2026-12-20T07:18:47.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "美의회, 대중 첨단 AI칩 수출통제법 가결…中 대응조치 예고(종합)",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "미 의회, 대중 첨단 AI칩 수출통제법 가결‥트럼프 서명만 남아",
-              "source": "MBC 뉴스"
-            },
-            {
-              "title": "美의회, 對中 AI칩 수출통제법 가결…中 \"단호한 조치\"",
-              "source": "티제이비"
-            }
-          ],
-          "span": "12.22",
+          "span": "12.23",
           "days": 1,
           "hasPress": false,
           "sourceCount": 3,
           "articleCount": 3,
           "articles": [
             {
-              "title": "美의회, 대중 첨단 AI칩 수출통제법 가결…中 대응조치 예고(종합)",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1VZnNaS0ppTld3cEtJUjRKNFlXWjlPYkRCSG5sekllajNOMzdfTTUtVFhkT3I3cG1sVzdWaW1mYzRDQy0zUHQ4QnNzZU5Ga0U2amF3bl9FMFFLS1nSAWBBVV95cUxOUjRMdldEbkVFWXkzcjNRX3BZLWlndFJHbzBJZVZGU0NLU0JQZXpNTm5DNWpNZFJRMjQ2aVp0N3FQbkhlR21YeGhaaGE1OFdJZzJYa05UNUxFWFdFY1k4d0g?oc=5",
+              "title": "HL만도 베이징 법인, 中 국가급 탄소제로공장 육성 대상 선정",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAzbmJXUE5aX1l1XzByaU9WSkNkU1QyUFgzLV9UMl9XR055UTluay1FUHJnMjY2eTFrRzlRUm9CdVYyTUJxczM5cWx3TFBfVGQ5eFdxM0hpV2RLRXNiYWxPcm1TRG5ZVnktRFA4VkkwcTllbEZh?oc=5",
+              "source": "대한경제",
+              "publishedAt": "2026-12-23T14:53:14.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "HL만도 베이징 법인, 중국 정부 탄소제로공장 육성 대상으로 뽑혀",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBPaVJUMjJXb3B1cXZPbDdZVXNVeGFocjBKZU5GcDhrM2cwLTdXWWtFMkI3LXVXTURid2l1TVB2V2ZVS282RzJZVEhPenZTVFp0eXJ3UUltMFdwcWNMUXZJeElvRWwwU1VPRWtSTw?oc=5",
+              "source": "뉴스락",
+              "publishedAt": "2026-12-23T07:37:44.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "HL만도 베이징 법인, 중국 국가급 탄소제로공장 육성 대상 선정",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkY1hxcUJ3dVlqdVphaWtwY0w4NHduQ3VTV2g1QlNja255SzMtajZjNEJlMlpTX0c1RmphcE9WMUZIWDB1WF9mRHlRQldnR2ViSWRkdTRFSnNneTjSAWBBVV95cUxQakpTTExMR0ZMV2pZYzF0QmY0amdJa3Z6RU56NnNWSEMwQ19icjBFeGRLdGM3R2M5UXM2QUJrNEhHT21kbkxmZGdUWnUzUUJ3TThrUXZkNVhGbjJmNXBRbzM?oc=5",
               "source": "연합뉴스",
-              "publishedAt": "2026-12-22T01:44:53.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "미 의회, 대중 첨단 AI칩 수출통제법 가결‥트럼프 서명만 남아",
-              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8wUjBSZExYTnBKOHlCRno5a3M2cDdqZnVweHlIMG9QSFZzODRJSG9EV3NVWWg1UlRMa2lkTGprY3R2d2E3VEY1czlxYWZrM3ZwRFFwal9IRmtLMEFwX1dGWmJBQUlhNEpfRURodk94MjNnUlRQWnc?oc=5",
-              "source": "MBC 뉴스",
-              "publishedAt": "2026-12-22T00:46:26.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "美의회, 對中 AI칩 수출통제법 가결…中 \"단호한 조치\"",
-              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE91a2dESVdzaE5sTV9rZDdXOGxOdjhESDB0X0ZHc3dMVXE4N1JlNmFtV05NQkVYSEJVcjlLUG42MWlsUkNDWm5EamRPeHVlSXpPZjVEcGg5NjFQWkVLOVI5UHVB?oc=5",
-              "source": "티제이비",
-              "publishedAt": "2026-12-22T00:11:34.000Z",
+              "publishedAt": "2026-12-23T06:21:37.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "전남광주시의회, 일본 사이타마서 행정통합·에너지 사례 살펴",
+          "title": "대만, 트럼프 ’반도체 생산지 대만·중국 혼용’ 발언에 반발",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "전남광주시의회, 일본 사이타마서 행정통합·균형발전 모색",
-              "source": "전남일보|진일보"
+              "title": "대만, 트럼프 '반도체 생산지 대만·중국 혼용' 발언에 공개 반발",
+              "source": "MBC 뉴스"
             },
             {
-              "title": "전남광주시의회, 일본 사이타마시 행정통합 사례 연수",
+              "title": "대만, 트럼프 '반도체 생산지 대만·중국 혼용' 발언에 반발",
               "source": "연합뉴스"
             }
           ],
-          "span": "12.21~12.22",
+          "span": "12.20~12.21",
           "days": 2,
           "hasPress": false,
           "sourceCount": 3,
           "articleCount": 3,
           "articles": [
             {
-              "title": "전남광주시의회, 일본 사이타마서 행정통합·균형발전 모색",
-              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HRzg0OENTZllZaWpjZkIwVmV2dW90MmZaVjU3dzNHQzB1Szc4XzdNSjVfNFZ0M3RKcUxSTVN5T3ZEOGpFMHctYUM0WEZ2U29VM3dVN0ZyNWJqX1htVm92eFY2LWZrQnlWYzJWdURhaw?oc=5",
-              "source": "전남일보|진일보",
-              "publishedAt": "2026-12-22T01:07:30.000Z",
+              "title": "대만, 트럼프 ’반도체 생산지 대만·중국 혼용’ 발언에 반발",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1DazZjOUVCby1WRDJJZHJWN1JzaUZvbnBFYUV0TGJQbElwOXF1T0NBc01LUGF6QUxFZ3lmMFlxa2JQb2VwSGlIMmxSV0VHcG5nM0dQYkdSY2V5WHgzeU5SVnNDRTh5WTQ?oc=5",
+              "source": "연합뉴스TV",
+              "publishedAt": "2026-12-20T20:51:00.000Z",
               "kind": "news"
             },
             {
-              "title": "전남광주시의회, 일본 사이타마서 행정통합·에너지 사례 살펴",
-              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBhU1dHSWFUVmMzRTU1UHdEa08zb2RnZzVhM1ZfSFU1TmNydm5iUkpiMnJCVzQ2ay10VVVMeDhhR0wxdjc5NUdNcHRfOVA2NWM1blBSTnR5RFo3OTJBNjBndjZLNnJkUFZPU0U0c2k3WExHNEpoS2fSAXZBVV95cUxQYVNXR0lhVFZjM0U1NVB3RGtPM29kZ2c1YTNWX0hVNU5jcnZuYlJKYjJyQlc0NmstdFVVTHg4YUdMMXY3OTVHTXB0XzlQNjVjNW5QUk50eURaNzkyQTYwZ3Y2SzZyZFBWT1NFNHNpN1hMRzRKaEtn?oc=5",
-              "source": "LG헬로비전",
-              "publishedAt": "2026-12-21T08:49:41.000Z",
+              "title": "대만, 트럼프 '반도체 생산지 대만·중국 혼용' 발언에 공개 반발",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBUOE5sS2pPaFdJTGtLNmtEMzFBdW5KNUc3UmhNZ0Qxd0JGWVBHSjM0REM2VlZ3ZWUzWmgtQ2tlOGJVS2R5UVdEQ1RmRGdrREMxVWxpSFV4ME52TllTU3MtckVuV1NfTmVOSWdRblRYWEl6MTdVcFHSAXZBVV95cUxPTWF0d1ItT0pKOTlqYVFyUXRBR1lQQldKcFdfUkpSd1RjY3NJcENIMkdxVjhtNzJVOTlSS2JuV012Q0JLMld2OGx4Ni04el9tcU04cnRLVGZNVWFNS2FjeWI0ZWdHYzNZRUhRV2h2bGtuRkNPa25n?oc=5",
+              "source": "MBC 뉴스",
+              "publishedAt": "2026-12-20T07:23:51.000Z",
               "kind": "news"
             },
             {
-              "title": "전남광주시의회, 일본 사이타마시 행정통합 사례 연수",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTU3djenVBTXRqSXZzNENNdEZickJBOEU3QUxneVFRb3FMQllnNTZlMkVqeGxaWmtUQUNrY2tFUUJFUWRpM2lMVzQ1eEN4cS14UHdydkc0Ykp4UTjSAWBBVV95cUxOVGNZbmJkUTVrWkdwWUpGdjN0dVJvbURLWm9faF9nakMxeVc4ajJkcXNwOXZnOVBXUVIxWERzYUY1alhqdlgxV3ptbWtwZ3hjUXJuU3pXZDNuTGRlQlYzTHo?oc=5",
+              "title": "대만, 트럼프 '반도체 생산지 대만·중국 혼용' 발언에 반발",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lbkY4US1TVGRsMEpDZXNscTdYa3hpa25Wa1JaU3YzY0kxVVB5cHpQZnUzeVNyYkFSU2xkVEszdlkzVW5iMWRMZUw1bjd0cFA2ZjhHb3luc0dfZUnSAWBBVV95cUxPNzVlcnQ5T3hIc0g0UWZFNXNyYnR1M0g5SGM2UHF3YWczSk1GbVZPTnVxNjRlZGNBdnJnZTRmZGFQMmpDd25xcEw5dXVVXzFoSEdmbkVHOTgzNXRMeHo5V00?oc=5",
               "source": "연합뉴스",
-              "publishedAt": "2026-12-21T07:39:07.000Z",
+              "publishedAt": "2026-12-20T07:06:08.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "중국, 2년 만에 일본 기업인 베이징 포럼 초청…중일관계 변화 주목",
+          "title": "전남광주통합특별시의회, 일본 사가현의회와 지방외교 협력 확대 > 뉴스",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "中, 2년 만에 日 기업인 베이징 포럼 초청…日재계 \"좋은 징조\"",
+              "title": "전남광주시의회, 일본 사가현의회와 교류협력",
               "source": "연합뉴스"
             }
           ],
-          "span": "12.22",
+          "span": "12.23",
           "days": 1,
           "hasPress": false,
           "sourceCount": 2,
           "articleCount": 2,
           "articles": [
             {
-              "title": "중국, 2년 만에 일본 기업인 베이징 포럼 초청…중일관계 변화 주목",
-              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9LeGUwNmpfNW5UMlg1SERzLTBOa2xURkVPSXpYRGdQek1rMV9PU0EzVFVQRjNmekZLT3l1aFljLUVUWTEtMkt3QkY5Ym9XWU1oVzdvbTU1dW5GZHJSWFpJY3BPbDV2V1BrQURKOEhZUQ?oc=5",
-              "source": "전남일보|진일보",
-              "publishedAt": "2026-12-22T06:22:19.000Z",
+              "title": "전남광주통합특별시의회, 일본 사가현의회와 지방외교 협력 확대 > 뉴스",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8xSk9wRG5nUDgxNWwwZ21nNWtwdDNibHZQdzk0czlUY3BxOElXWllnOEtURlI0SlJqbmZLYUFVYW1hd083dmIzSkpnSQ?oc=5",
+              "source": "더코리아",
+              "publishedAt": "2026-12-23T12:58:01.000Z",
               "kind": "news"
             },
             {
-              "title": "中, 2년 만에 日 기업인 베이징 포럼 초청…日재계 \"좋은 징조\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yYjlkSS1XZTR3Q1lVbHU3b2gyWjdEdkNwalhkOXFHdVVYdjNPSGFDbDZjMktpTnctTWliNERmVVgzanphMlNQckVBeXpJMGdQZ2VfRHZGS3VmLTDSAWBBVV95cUxPeS1xNEJ6YWVfeERNX1VPMURwVThpT1lLcjk3Tlh4R2V2N1lvUjI4Zk5EdENFc3RtSXBmOThlcjZvM2dTeks4a3FZZnB4bjlaeWotNHljM29TTFRRMTA4bl8?oc=5",
+              "title": "전남광주시의회, 일본 사가현의회와 교류협력",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CcXR4X3ZsQVZjWTUyX0JaNVhNVVNCVDZGUUhXYVJ3YlFwZXNraG5aX29LOW95cmMxc0EyYl9LVXZ1U1V6ME9vRE9YTjhCYXc2WjUzMmlIZWt0VGfSAWBBVV95cUxNUEhlX3ROalZFeTJuV1ZETk5Cc0NWVmlPd0VlNU1rUUVHZW1fX3lUMXVjMTNIT29QSThzX0hjbC1ubTdLLWZpUHpJQ3h2UThnLVNsaFlXSmktdzFVUC1uak4?oc=5",
               "source": "연합뉴스",
-              "publishedAt": "2026-12-22T06:04:14.000Z",
+              "publishedAt": "2026-12-23T08:12:27.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "전남광주시의회, 일본 지방정부와 교류 확대…해상풍력·행정통합 정책 살펴",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "전남광주통합시의회, 일본 해상풍력 정책 교류",
+              "source": "연합뉴스"
+            }
+          ],
+          "span": "12.23",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "전남광주시의회, 일본 지방정부와 교류 확대…해상풍력·행정통합 정책 살펴",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB3NjBHNTJqc0tLWHF4YkRQSkpqbVg1SUhXblpyYUtVMUEyUGtua3NwM2t1S3RnODNhcnNUUFAzMm9mMnA2LVRvMVltZ0UtU29fbVFlWTRZelZfeWRsNVQzaUtUdEtDVF83?oc=5",
+              "source": "녹색경제신문",
+              "publishedAt": "2026-12-23T08:57:56.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "전남광주통합시의회, 일본 해상풍력 정책 교류",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE84RGVqVXdDdUczTTF5NEZ2MzBrUUVSQXFHT2JZbmxfUmR3a2xvckpmTFp4T0swY2tYM3JoNzhqME9OWXRZNkFCZ0w2YmtZSjhIc0xyTWtJbXVKVk3SAWBBVV95cUxQaHM1NUpma1ZiVE9UYjJEREpjRkI5N2ttVkNqQlpEZXZDR3NWcTF5THQ2SnpiTXQ3enpsbWhUWmhfN1NGeS02Zkp2NXBCNmRJbDJFWlJtZkswZHFZS0MzVVg?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-23T00:06:28.000Z",
               "kind": "news"
             }
           ]

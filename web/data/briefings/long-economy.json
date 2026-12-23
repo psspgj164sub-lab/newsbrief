@@ -11,7 +11,7 @@
     "monthsAvailable": 36,
     "monthsTotal": 36
   },
-  "updatedAt": "2026-12-22T21:04:49.006Z",
+  "updatedAt": "2026-12-23T21:01:29.156Z",
   "trends": {
     "months": [
       "2024-01",
@@ -54,47 +54,6 @@
     "unit": "기사 100건당 언급",
     "series": [
       {
-        "word": "최대",
-        "values": [
-          0,
-          2.4,
-          2.6,
-          4.1,
-          4.8,
-          2,
-          2.9,
-          5,
-          0,
-          3.7,
-          4.3,
-          2.2,
-          16.3,
-          3.7,
-          0,
-          0,
-          2.5,
-          0,
-          5.3,
-          2.8,
-          2.7,
-          6,
-          13.1,
-          7.1,
-          4.1,
-          6.4,
-          11.4,
-          3.1,
-          0,
-          5.4,
-          2.2,
-          3.4,
-          9.9,
-          3.6,
-          8,
-          6.7
-        ]
-      },
-      {
         "word": "달러",
         "values": [
           9.5,
@@ -132,7 +91,48 @@
           12.9,
           6.6,
           9.5,
-          5.7
+          4.1
+        ]
+      },
+      {
+        "word": "최대",
+        "values": [
+          0,
+          2.4,
+          2.6,
+          4.1,
+          4.8,
+          2,
+          2.9,
+          5,
+          0,
+          3.7,
+          4.3,
+          2.2,
+          16.3,
+          3.7,
+          0,
+          0,
+          2.5,
+          0,
+          5.3,
+          2.8,
+          2.7,
+          6,
+          13.1,
+          7.1,
+          4.1,
+          6.4,
+          11.4,
+          3.1,
+          0,
+          5.4,
+          2.2,
+          3.4,
+          9.9,
+          3.6,
+          8,
+          0
         ]
       },
       {
@@ -173,7 +173,7 @@
           10.9,
           0,
           7,
-          5.1
+          0
         ]
       },
       {
@@ -214,89 +214,7 @@
           6.4,
           7.1,
           4.5,
-          8.8
-        ]
-      },
-      {
-        "word": "돌파",
-        "values": [
-          0,
-          0,
-          0,
-          2.7,
-          0,
-          1.5,
-          0,
-          0,
-          0,
-          0,
-          0,
-          2.6,
-          3.3,
-          0,
-          0,
-          0,
-          0,
-          6,
-          2.1,
-          2,
-          2.7,
-          12,
-          5.7,
-          3.6,
-          2.7,
-          6.4,
-          4.8,
-          6.1,
-          10,
-          3.6,
-          2.9,
-          0,
-          7.9,
-          0,
-          6,
-          3
-        ]
-      },
-      {
-        "word": "한국",
-        "values": [
-          0,
-          3.3,
-          3.4,
-          4.1,
-          3,
-          5.1,
-          5.4,
-          2.1,
-          2.1,
-          3.2,
-          4.7,
-          7.8,
-          6.5,
-          4.9,
-          0,
-          0,
-          2.5,
-          2.4,
-          2.7,
-          2.8,
-          3.4,
-          0,
-          3.3,
-          2.1,
-          6.8,
-          0,
-          2.2,
-          3.9,
-          0,
-          0,
-          0,
-          1.9,
-          3,
-          2.5,
-          0,
-          1.7
+          12.8
         ]
       },
       {
@@ -337,75 +255,157 @@
           10.9,
           8.6,
           4,
-          8.8
+          19.4
         ]
       },
       {
-        "word": "삼성전자",
+        "word": "한국",
         "values": [
-          16.7,
           0,
-          0,
-          6.1,
-          0,
-          0,
-          3.8,
-          0,
-          1.7,
-          0,
-          3,
-          0,
-          0,
-          0,
-          0,
+          3.3,
+          3.4,
           4.1,
+          3,
+          5.1,
+          5.4,
+          2.1,
+          2.1,
+          3.2,
+          4.7,
+          7.8,
+          6.5,
+          4.9,
           0,
+          0,
+          2.5,
+          2.4,
+          2.7,
+          2.8,
+          3.4,
+          0,
+          3.3,
+          2.1,
+          6.8,
+          0,
+          2.2,
+          3.9,
+          0,
+          0,
+          0,
+          1.9,
+          3,
+          2.5,
+          0,
+          0
+        ]
+      },
+      {
+        "word": "돌파",
+        "values": [
+          0,
+          0,
+          0,
+          2.7,
+          0,
+          1.5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2.6,
+          3.3,
+          0,
+          0,
+          0,
+          0,
+          6,
+          2.1,
+          2,
+          2.7,
+          12,
+          5.7,
+          3.6,
+          2.7,
+          6.4,
+          4.8,
+          6.1,
+          10,
+          3.6,
+          2.9,
+          0,
+          7.9,
+          0,
+          6,
+          0
+        ]
+      },
+      {
+        "word": "한은",
+        "values": [
+          0,
+          2.9,
+          2.6,
+          4.7,
+          3.6,
+          2.5,
+          1.7,
+          5,
+          3.4,
+          3.7,
+          5.1,
+          0,
+          0,
+          0,
+          1.8,
+          0,
+          1.9,
+          0,
+          0,
+          2,
+          1.9,
+          0,
+          2.5,
           0,
           4.8,
           0,
-          1.9,
-          16,
-          0,
-          2.1,
-          2.7,
-          0,
-          1.8,
+          2.2,
           2.6,
-          3.1,
+          2.3,
           0,
           3.7,
-          2.6,
+          9,
           0,
-          3,
           2.5,
-          2
+          2,
+          15.8
         ]
       }
     ],
     "rising": [
       {
         "word": "하락",
-        "change": 525
-      },
-      {
-        "word": "달러",
-        "change": 137
-      },
-      {
-        "word": "급락",
-        "change": 1207
-      },
-      {
-        "word": "돌파",
-        "change": 686
+        "change": 626
       },
       {
         "word": "마감",
         "change": null
       },
       {
-        "word": "역대",
-        "change": 231
+        "word": "달러",
+        "change": 132
+      },
+      {
+        "word": "급락",
+        "change": 1217
+      },
+      {
+        "word": "돌파",
+        "change": 641
+      },
+      {
+        "word": "코스닥",
+        "change": 452
       }
     ],
     "falling": [
@@ -414,12 +414,12 @@
         "change": -90
       },
       {
-        "word": "일본",
-        "change": -92
+        "word": "한국",
+        "change": -54
       },
       {
-        "word": "한국",
-        "change": -50
+        "word": "일본",
+        "change": -92
       },
       {
         "word": "시장",
@@ -428,11 +428,11 @@
     ]
   },
   "stats": {
-    "articles": 6036
+    "articles": 5935
   },
   "ai": false,
   "headline": "최근 3년 경제: 「삼성전자, 2025년 3분기 잠정실적 발표 – 삼성전자 뉴스룸」",
-  "overview": "2024.01부터 2026.12까지 36개월치 경제 기사 6,036건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「삼성전자, 2025년 3분기 잠정실적 발표 – 삼성전자 뉴스룸」(7개월), 「한은, 기준금리 연 3%로 인상...2회 연속 인상」(5개월), 「2024년 물류기업 경영실적 분석」(5개월)입니다. 기간 후반으로 갈수록 하락, 달러, 급락, 돌파 언급은 늘고, 인하, 일본, 한국 언급은 줄었습니다.",
+  "overview": "2024.01부터 2026.12까지 36개월치 경제 기사 5,935건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「삼성전자, 2025년 3분기 잠정실적 발표 – 삼성전자 뉴스룸」(7개월), 「한은, 기준금리 연 3%로 인상...2회 연속 인상」(5개월), 「2024년 물류기업 경영실적 분석」(5개월)입니다. 기간 후반으로 갈수록 하락, 마감, 달러, 급락 언급은 늘고, 인하, 한국, 일본 언급은 줄었습니다.",
   "keyPoints": [],
   "issues": [
     {
@@ -709,69 +709,6 @@
       "whyItMatters": ""
     },
     {
-      "title": "11월 수출 1,217억 달러…역대 최대 실적 경신",
-      "span": "2025.01~2026.12",
-      "monthCount": 4,
-      "articleCount": 16,
-      "summary": "",
-      "headlines": [
-        {
-          "title": "11월 수출 1,217억 달러…역대 최대 실적 경신",
-          "source": "2026.12"
-        },
-        {
-          "title": "인천 수출 600억달러 돌파···올해 역대 최대 실적 눈앞",
-          "source": "2026.12"
-        },
-        {
-          "title": "K-푸드+ 수출 120억 달러 돌파…역대 최고 실적 경신",
-          "source": "2026.11"
-        },
-        {
-          "title": "K-콘텐츠, 매출 157조·수출 140억달러 돌파… 역대 최고 실적 경신",
-          "source": "2026.02"
-        }
-      ],
-      "articles": [
-        {
-          "title": "인천, 11월 수출 17.5%↑… 연간 ‘역대 최대’ 실적 경신 초읽기",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4yRm52cGJjVl9CZkpHaEtBWGo1VC1RdFp5TmtZQmhyTkFmYkREbTZ2azV5ZWlTUVBKZVptbjJPcVlWdmpwV0NqZU0yMGFzRGh2NEpCdmR3?oc=5",
-          "source": "헤럴드경제",
-          "publishedAt": "2026-12-22T07:57:00.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "인천 수출 600억달러 돌파···올해 역대 최대 실적 눈앞",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9oamZEc183ejB5VkttTlRSSVM0THdyRkg2b3FYYjlBVjh4WE5BU0xXOExQdDhJZGpNcUhieGZxdnMtS0lwTUV2V19weWlTOUFwZmh1ME5PenlhR1habFlRcHBpRnkzMlVERmxQMzUtZGI?oc=5",
-          "source": "인천투데이",
-          "publishedAt": "2026-12-22T06:44:56.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "수출 연 1조달러 돌파…K-푸드도 역대최고 실적",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wNEtOc3F1eWk0em1HZU5IS04zYlVEbHpjVFBPNENQRUxaMS1paTB6cXRhOXNNdW5ZVHhPa0t5d1V2bVdiLWF6WGlxY3NHS3YwTTFpV3hpM2lZZw?oc=5",
-          "source": "농민신문",
-          "publishedAt": "2026-11-21T08:00:00.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "K-콘텐츠, 매출 157조·수출 140억달러 돌파… 역대 최고 실적 경신",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9MWXFGY1dIV0dnSngzTU5yRERjdS1Lc1JjNUFhLVVtWWhLUmROb1YzdkpaWW83MHJyTVFwbHdMdjY0cWZLZzdHeThEZTAyTXJpaUFNRzQ0V1hGbWRtckkwdmlMZUZNeGJQdkE?oc=5",
-          "source": "파이낸스스코프",
-          "publishedAt": "2026-02-27T08:00:00.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "지난해 화장품 수출액 ‘사상 최대’ 실적…전년비 20.6%↑",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5CU0Nhc3dWUnpGaVhJN0VTNDk2SEQwdjdIbGRxUkdWLXBqeU40UnFxd0V1akNQMHRnREtXbml1UEpSWjVpRXgyckFnMTVwQ3ZlSW5ja1daQUsyamlmaHFYSFZrYmc3UFhyRGMtag?oc=5",
-          "source": "대한민국 정책브리핑",
-          "publishedAt": "2025-01-06T08:00:00.000Z",
-          "kind": "news"
-        }
-      ],
-      "whyItMatters": ""
-    },
-    {
       "title": "기준금리 변동 추이",
       "span": "2024.07~2025.08",
       "monthCount": 4,
@@ -873,6 +810,51 @@
       "whyItMatters": ""
     },
     {
+      "title": "작년 화장품 수출액 100억달러 돌파…사상 최대 실적",
+      "span": "2025.01~2026.09",
+      "monthCount": 3,
+      "articleCount": 7,
+      "summary": "",
+      "headlines": [
+        {
+          "title": "8월 수출도 900억달러 돌파…1조 고지 보인다",
+          "source": "2026.09"
+        },
+        {
+          "title": "6월 수출, 사상 첫 1000억 달러 돌파…전 세계서 4번째",
+          "source": "2026.07"
+        },
+        {
+          "title": "작년 화장품 수출액 100억달러 돌파…사상 최대 실적",
+          "source": "2025.01"
+        }
+      ],
+      "articles": [
+        {
+          "title": "8월 수출도 900억달러 돌파…1조 고지 보인다",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE14MkpfdnNra19aV1U2bFJHbGhDRW1hUXFGRnk1VEdvUnEwR1JzbmR0aVd3YXVUaUZqZFBueUN5Z082c0pqOUpBbXJrWTZaSGVEanVCUzd6aEYxdUVyVGV2LWwyb29QbEtaNVhSSVVpcDc5OXM?oc=5",
+          "source": "마켓인",
+          "publishedAt": "2026-09-02T07:00:00.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "6월 수출, 사상 첫 1000억 달러 돌파…전 세계서 4번째",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TU2JIRVZjUDB6NHBjUjBDWG5UX3VRR29KQUhWQWV5SzNFNHN3OERFd01LVG9LYWdLQVJLa05VeEZZWnh1azhIOFhrRXhNbF9MRmp4YUZHWmtqdGk4Rm9hd1otOEIzc1I5NzN6Qw?oc=5",
+          "source": "대한민국 정책브리핑",
+          "publishedAt": "2026-07-01T07:00:00.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "지난해 화장품 수출액 ‘사상 최대’ 실적…전년비 20.6%↑",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5CU0Nhc3dWUnpGaVhJN0VTNDk2SEQwdjdIbGRxUkdWLXBqeU40UnFxd0V1akNQMHRnREtXbml1UEpSWjVpRXgyckFnMTVwQ3ZlSW5ja1daQUsyamlmaHFYSFZrYmc3UFhyRGMtag?oc=5",
+          "source": "대한민국 정책브리핑",
+          "publishedAt": "2025-01-06T08:00:00.000Z",
+          "kind": "news"
+        }
+      ],
+      "whyItMatters": ""
+    },
+    {
       "title": "2024년 상반기 KB 상업용 부동산시장 리뷰",
       "span": "2024.06~2025.09",
       "monthCount": 3,
@@ -964,8 +946,8 @@
       "event": "8월 수출 983억달러로 역대 3위…반도체 사상 최대"
     },
     {
-      "date": "2026.10",
-      "event": "원/달러 환율 1,310원대 근접…명목실효환율 2년만에 최고"
+      "date": "2026.12",
+      "event": "한은 \"금리 0.75%p 인상 시 서울 아파트값 11.3% 하락 효과\""
     }
   ],
   "outlook": ""

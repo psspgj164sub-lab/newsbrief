@@ -2,14 +2,14 @@
   "region": "northAmerica",
   "label": "북미",
   "range": {
-    "from": "2026-12-17",
-    "to": "2026-12-23"
+    "from": "2026-12-18",
+    "to": "2026-12-24"
   },
-  "updatedAt": "2026-12-22T21:04:50.331Z",
+  "updatedAt": "2026-12-23T21:01:30.474Z",
   "ai": false,
-  "overview": "최근 1주 북미 관련 국내 언론 기사 264건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 전쟁·안보 분야의 「이란 \"미국이 영공 침범\"…쿠웨이트 미군 기지 공격」(기사 5건)입니다.",
+  "overview": "최근 1주 북미 관련 국내 언론 기사 188건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 0개 이슈). 가장 많이 보도된 이슈는 경제 분야의 「통상본부장, 美 USTR 대표 만나 “15% 관세합의 유지해야”」(기사 4건)입니다.",
   "stats": {
-    "articles": 264
+    "articles": 188
   },
   "themes": {
     "economy": {
@@ -18,34 +18,34 @@
       "keywords": [
         {
           "word": "상승",
-          "count": 13
-        },
-        {
-          "word": "트럼프",
-          "count": 10
-        },
-        {
-          "word": "한국",
-          "count": 8
-        },
-        {
-          "word": "산타랠리",
-          "count": 8
-        },
-        {
-          "word": "AI",
-          "count": 7
-        },
-        {
-          "word": "무역적자",
-          "count": 7
-        },
-        {
-          "word": "반도체",
-          "count": 7
+          "count": 15
         },
         {
           "word": "하락",
+          "count": 13
+        },
+        {
+          "word": "AI",
+          "count": 8
+        },
+        {
+          "word": "인상",
+          "count": 8
+        },
+        {
+          "word": "반도체",
+          "count": 8
+        },
+        {
+          "word": "지표",
+          "count": 8
+        },
+        {
+          "word": "코스피",
+          "count": 7
+        },
+        {
+          "word": "산타랠리",
           "count": 7
         }
       ],
@@ -105,44 +105,65 @@
           ]
         },
         {
-          "title": "트럼프, 무연탄 수입에 100% 관세…한국엔 15% 상한 유지",
+          "title": "백악관 무역고문 \"관세, 한·중·일 등 보호주의 맞선 방어 수단\"",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "트럼프, 무연탄 수입에 100% 관세···중국 겨냥? 한국은 15% 상한 유지",
-              "source": "경향신문"
-            },
-            {
-              "title": "미국, 수입 무연탄에 100% 관세…한국 등엔 15% 상한 적용",
-              "source": "파이낸스스코프"
+              "title": "백악관 무역고문 \"관세, 한중일 등 보호주의 맞선 美방어수단\"",
+              "source": "연합뉴스"
             }
           ],
-          "span": "12.22",
+          "span": "12.24",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
+          "sourceCount": 2,
+          "articleCount": 2,
           "articles": [
             {
-              "title": "트럼프, 무연탄 수입에 100% 관세···중국 겨냥? 한국은 15% 상한 유지",
-              "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ON0J4V29BRlhmOTJITnV6eGhIeko5ckNrYkFPdk9SMUhOR0tPWVRfOGFQNW96OTNHMXp4NWxJN2tNUXJGVEYyX2c3OHc0c3J0bThOMUtLMEVVd204S1E40gFfQVVfeXFMTU43QnhXb0FGWGY5MkhOdXp4aEh6SjlyQ2tiQU92T1IxSE5HS09ZVF84YVA1b3o5M0cxeng1bEk3a01RckZURjJfZzc4dzRzcnRtOE4xS0swRVV3bThLUTg?oc=5",
-              "source": "경향신문",
-              "publishedAt": "2026-12-22T01:31:00.000Z",
+              "title": "백악관 무역고문 \"관세, 한·중·일 등 보호주의 맞선 방어 수단\"",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1fT3E1WXI0S2JKMUlYZzZ6eTRvMktQbU1NaldyeUprU0VnS3pfaTdrS29oYTJFVjhVemtOMGdXVnNvTVJIb2ZFT2xreEE5V2dEeTN3NTJfcDZlVFhzWWFocDNRUVp2UEVZOXU4Xy1IeDVKOHBTOGfSAXZBVV95cUxOc3l3YTZxczE2d0FVMTJsYmNSTWgyUTdMQ3hEYy1ZZUZva2lUV1RqaHBodFhqMWFUMkYzQmFIOFM0UDJsRmszUDFYTUtiRWZZNHYxQ0NSRm1uR0gzS0lTc0pLMGF0cTF0ZVJ0emVDOWZrXzZodGln?oc=5",
+              "source": "MBC 뉴스",
+              "publishedAt": "2026-12-23T20:32:45.000Z",
               "kind": "news"
             },
             {
-              "title": "미국, 수입 무연탄에 100% 관세…한국 등엔 15% 상한 적용",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBabUpMLTJTZDZtcW11a05DWmo1VjJxeDItT1pEd0NhaUhDOFZjc3FvbDNnWHhldnVWZkVUN2dmSm4yVnN5UGpTWGhxT1VOaVhLVW1Ia0ZpZnh6LVNKLXVFX2V4R19EQ3RFSEE?oc=5",
-              "source": "파이낸스스코프",
-              "publishedAt": "2026-12-21T22:56:00.000Z",
+              "title": "백악관 무역고문 \"관세, 한중일 등 보호주의 맞선 美방어수단\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9STzJ0V3pINm5nOUhKa1ByVG5HbzMxeEZwS01WMW9aVU1XaWRpN3QzUUlzaHlCTWoyQlloWGhjMlBraVI2dnJZZnUyeElxUzVVSzF3X1I5VDU3ODjSAWBBVV95cUxOVEhNSHlMLVNSVHYtcHZfbFlmUmlrczYyRHhISl91dnBtc1NNS1RxbkdOdDAyVUVkZXZCWlBnWUF2dVZHYnlCcktDSE44TGhWMEYzcksteUp1TVBPc09PajE?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-23T20:23:17.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "미 11월 PCE 물가 3.8%↑ 3년 만에 최고치‥금리 인상 전망 커져",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "美 11월 PCE 물가 3.8%↑…근원물가 3년만에 최고(종합)",
+              "source": "연합뉴스"
+            }
+          ],
+          "span": "12.23~12.24",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "미 11월 PCE 물가 3.8%↑ 3년 만에 최고치‥금리 인상 전망 커져",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxU1lkWU5rbThjSmFzRUFIRk9GRHpBM1QzQ1NlTk9UYmJrUnA4eElhcFNjeUNIcWJBVU9TTXpKVFlfd2hkN0V1VVBwaXRWekxiSi1fbUkzNGxpMVZMMHp6MVNhbGJDTmFUdnJFQW5jQ0FmaHdpYUHSAXZBVV95cUxOQ25KVW9sTXZRNjZVa3FFSzdlby02Yms5ZVdaVklkRExhRTkyM0p5NkYwcVc5aDRvZ0FCaXFFTWlsYlhuc0NhcmE3V2hGVVN1V3lwcWltOVFYQ0pHSy1vUlhWOG5EdmI1MjRHUks2YlBTcE53M2FR?oc=5",
+              "source": "MBC 뉴스",
+              "publishedAt": "2026-12-23T15:12:02.000Z",
               "kind": "news"
             },
             {
-              "title": "트럼프, 무연탄 수입에 100% 관세…한국엔 15% 상한 유지",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1idjdDanhLWHNucEJZUFAtcTBvUnFLelVYMUJKOWtDOERPal9yMHg4akQ2QzFmSGtKZEhvMTl0QVF1c0Jwb2o4Z2x5RkN2bzRrUFFaMVQxWEJCODdhbTVyZkVUVzZTRWljZk82UWl4OFkzQ181?oc=5",
-              "source": "연합뉴스 한민족센터",
-              "publishedAt": "2026-12-21T21:57:33.000Z",
+              "title": "美 11월 PCE 물가 3.8%↑…근원물가 3년만에 최고(종합)",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oQ3hWZzdVOWpiVnVjMlcwLXNZbVoxQmtjdHozTXRSV2c5YVh0Q1BnbmdWUmJTOEdnODBjbDcwRjdPYWxqUktKc2cxdkMxd2h1emUtQktWbDVmemPSAWBBVV95cUxPeFBJY0pnRTZsMXRma1ZESlNpMTFXcnRydzRkeGJxb3laUEp0aDQ3NkhJUkd1bjUxU1RybU0xalBZS3oxLThuQlBNbXlDUTlhOW1paWlWM0VxTjlkblNaSHg?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-23T14:52:06.000Z",
               "kind": "news"
             }
           ]
@@ -180,6 +201,38 @@
           ]
         },
         {
+          "title": "트럼프, 무연탄 수입에 100% 관세···중국 겨냥? 한국은 15% 상한 유지",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "미국, 수입 무연탄에 100% 관세…한국 등엔 15% 상한 적용",
+              "source": "파이낸스스코프"
+            }
+          ],
+          "span": "12.22",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "트럼프, 무연탄 수입에 100% 관세···중국 겨냥? 한국은 15% 상한 유지",
+              "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ON0J4V29BRlhmOTJITnV6eGhIeko5ckNrYkFPdk9SMUhOR0tPWVRfOGFQNW96OTNHMXp4NWxJN2tNUXJGVEYyX2c3OHc0c3J0bThOMUtLMEVVd204S1E40gFfQVVfeXFMTU43QnhXb0FGWGY5MkhOdXp4aEh6SjlyQ2tiQU92T1IxSE5HS09ZVF84YVA1b3o5M0cxeng1bEk3a01RckZURjJfZzc4dzRzcnRtOE4xS0swRVV3bThLUTg?oc=5",
+              "source": "경향신문",
+              "publishedAt": "2026-12-22T01:31:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "미국, 수입 무연탄에 100% 관세…한국 등엔 15% 상한 적용",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBabUpMLTJTZDZtcW11a05DWmo1VjJxeDItT1pEd0NhaUhDOFZjc3FvbDNnWHhldnVWZkVUN2dmSm4yVnN5UGpTWGhxT1VOaVhLVW1Ia0ZpZnh6LVNKLXVFX2V4R19EQ3RFSEE?oc=5",
+              "source": "파이낸스스코프",
+              "publishedAt": "2026-12-21T22:56:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
           "title": "뉴욕증시 나흘째 상승, 10년물 국채 금리 5% 돌파",
           "summary": "",
           "whyItMatters": "",
@@ -210,70 +263,6 @@
               "kind": "news"
             }
           ]
-        },
-        {
-          "title": "한은 내년 미국 물가 오름세 둔화…연준 목표치 상당기간 웃돌 것",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "한은 \"내년 美물가 오름세 둔화…연준 목표치 상당기간 웃돌 것\"",
-              "source": "연합뉴스"
-            }
-          ],
-          "span": "12.22",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "한은 내년 미국 물가 오름세 둔화…연준 목표치 상당기간 웃돌 것",
-              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5QeS1hdC1JS3NDV3lnbFhlQWZqVWV1alFFa2hVZHNBWkVGZjU5TnlBS1BIVWY0VU1DQnFBWHl2MWpWaks3NkRQWl8yT2NuU2NUMDJVQi1EcTLSAVhBVV95cUxOUHktYXQtSUtzQ1d5Z2xYZUFmalVldWpRRWtoVWRzQVpFRmY1OU55QUtQSFVmNFVNQ0JxQVh5djFqVmpLNzZEUFpfMk9jblNjVDAyVUItRHEy?oc=5",
-              "source": "SBS Biz",
-              "publishedAt": "2026-12-21T19:15:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "한은 \"내년 美물가 오름세 둔화…연준 목표치 상당기간 웃돌 것\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40VUNNaDI2X0ZtZkVkTW5iT2pQYlNfdlE4dXg3VDVuckE3bG93MEI5aXZ6UnRBNk5Ed2JLbXNMT1hsdEk0UzVwTDIzUGU1cmRBbWw5VFpqWmR2TUnSAWBBVV95cUxNT1FmWHAwWWxBUm9zNW56akJNbnB3VFdmNzFMYjZvd2lQTWw5QUZBNzd6dUZnUUUtQk54dlBDQzh6Q29JRGEtMnYwXzlvYWZLdkZwWWRITDFRNzZFOGtFQi0?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-21T18:49:02.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "SC제일은행 \"내년 글로벌 증시 상승세 지속…미국 주식 선호\"",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "SC제일은행 “내년 글로벌 증시 상승 지속…미국·아시아 주식 비중확대”",
-              "source": "에너지경제신문"
-            }
-          ],
-          "span": "12.21",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "SC제일은행 \"내년 글로벌 증시 상승세 지속…미국 주식 선호\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lVHh4YThkREg0WndjNHF0ckNoNXFpamtpdU5VOENGdGhIVFJPTEFndFZoUzl0eEZJSmhPSkRrU19JeWpZUDA5SmllNFFGYzJiTzBvclhiS1RtNjTSAWBBVV95cUxPWWdwcnhueHVWSmxWa29SbWVkS1pQNWlxeXBBbkxyZURGQ2laNWhqLXMtTlRQb1ZqNDdZeldZQ2FWUFFFal9ibHlEZUV2MTVSRTlWRmp2M25idFlZVzJiNkQ?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-21T07:44:06.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "SC제일은행 “내년 글로벌 증시 상승 지속…미국·아시아 주식 비중확대”",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJcjY1WmpETTZ5c1J5M0lla1d4aWZjUGNMXzJEV1BQNWt2Ry15a2Fwb2duUW1NUU5oN2xGX1kxa2hqTTJGdlU5QXRMSmlKWnVuOWpUVThTc0ZrWXc?oc=5",
-              "source": "에너지경제신문",
-              "publishedAt": "2026-12-21T05:47:24.000Z",
-              "kind": "news"
-            }
-          ]
         }
       ]
     },
@@ -283,34 +272,34 @@
       "keywords": [
         {
           "word": "이란",
-          "count": 18
+          "count": 21
+        },
+        {
+          "word": "트럼프",
+          "count": 12
         },
         {
           "word": "쿠바",
-          "count": 11
+          "count": 10
         },
         {
           "word": "공격",
           "count": 8
         },
         {
-          "word": "쿠웨이트",
-          "count": 7
+          "word": "이스라엘",
+          "count": 8
         },
         {
-          "word": "기지",
+          "word": "총리",
+          "count": 6
+        },
+        {
+          "word": "쿠웨이트",
           "count": 6
         },
         {
           "word": "네타냐후",
-          "count": 5
-        },
-        {
-          "word": "트럼프",
-          "count": 5
-        },
-        {
-          "word": "의회",
           "count": 5
         }
       ],
@@ -321,8 +310,8 @@
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "이란 “미국이 영공 침범”…쿠웨이트 미군 기지·패트리엇 공격",
-              "source": "공감신문"
+              "title": "이란 \"미군 쿠웨이트 방공 체계 공격…미국이 영공 침범\"",
+              "source": "머니투데이"
             },
             {
               "title": "이란 \"미국 영공 침범\" 주장…쿠웨이트 미군 기지 미사일 공격",
@@ -336,14 +325,14 @@
           "span": "12.22",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 5,
-          "articleCount": 5,
+          "sourceCount": 4,
+          "articleCount": 4,
           "articles": [
             {
-              "title": "이란 “미국이 영공 침범”…쿠웨이트 미군 기지·패트리엇 공격",
-              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55aTQ5RDN3LTM2SVY1OXFnZVpON0FBVF9RTTc5ZmZLNHlNZ2J6SWlSaldUSzJGcXVpbUFHa2JlQWJDOFdVMDlTR3Rqc0dhaDN4ZUpCOHhRdjFqT2RrbE9BQ28xR0FJVUUw?oc=5",
-              "source": "공감신문",
-              "publishedAt": "2026-12-22T09:39:31.000Z",
+              "title": "이란 \"미군 쿠웨이트 방공 체계 공격…미국이 영공 침범\"",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE93bGwwN0hqZTdFR3ZQLTNiRUlYam42Tnd4RVo0b0VRR0JMOC1mdXFOQmtUXzBSUU1jQ0JvcXVSUklpM1htUUc2VC1OdVFiUWtFbW5RWG5XVDVEVUtqZmNYcDJ2WVNmWU9F0gFuQVVfeXFMTnR2aTFNamU2THFPYXFwckk0S1hEWWZBYWR4Z0RJZHZmZjBmVkU2Z3NWdmhQdjhJSlFaQ2F4a2VEQ1MtQzhOX20tVmJVU2hDMXJHMFY0dUlRT2xfMTJqbXA0aUdGemJCY01yaC12cXc?oc=5",
+              "source": "머니투데이",
+              "publishedAt": "2026-12-22T00:09:52.000Z",
               "kind": "news"
             },
             {
@@ -365,13 +354,6 @@
               "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQVRFeHhINDUybGhBOEtYSDU1bHpJVXlLcTMtdjd5TVJyU0RFbjYtYTJ2VmNZamFwT0RtOXBrSnNIemdLZUVVZ2xGR3V3V0VMYjIycWNmSkdiMlp3SzNCMlU5ZTNYRDFHYW8zRXpBX2hLY2x5Nk1pV3Fodi1zZFgySQ?oc=5",
               "source": "이데일리",
               "publishedAt": "2026-12-21T23:34:09.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "이란 \"미국이 영공 침범…미군 쿠웨이트 기지 공격\"",
-              "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1MeDFubndEYjdqVndsV0xlVTRvZ084TkN1Q1pfZGxkcTFCZ05aS1FlN1dUNFBwdmkzTGJ5bWoyX1hSNDVVQ2Vhek0wNndISjBPcnNsc01SSmNoNjlCUDltTVY5UFV1VU1mMkNoYkxBVkExV3VJMi1jMmY1UQ?oc=5",
-              "source": "부산일보",
-              "publishedAt": "2026-12-21T23:32:49.000Z",
               "kind": "news"
             }
           ]
@@ -420,7 +402,7 @@
           ]
         },
         {
-          "title": "미국, 사우디아라비아에 미사일 경고 위성 판매 거래 승인",
+          "title": "미국, 사우디에 약 16조 원 규모 미사일 경보 위성 판매 추진",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
@@ -429,17 +411,17 @@
               "source": "KBS 뉴스"
             }
           ],
-          "span": "12.22",
-          "days": 1,
+          "span": "12.22~12.24",
+          "days": 2,
           "hasPress": false,
           "sourceCount": 2,
           "articleCount": 2,
           "articles": [
             {
-              "title": "미국, 사우디아라비아에 미사일 경고 위성 판매 거래 승인",
-              "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcnkzZ3NZajFsczVELW1MYzZIcnVKRjhjMFpKYkdKUEVodFR3T3pSZ2hKUXFvdFhZY3NkeUlaWlBldXphZzNSZmFhdXl3UUZadWNiMUVyNVlqbFlsX1Z3S3N0RDM3ZmF4eWktekFpTDBmWHhMWWxYeXVlZGw2bE5lNGdIcXpYS0R6emlBVFhrcWhDQ21hU19SUFZnelV1RTBGbTEzejRMczgwLVk?oc=5",
-              "source": "Laodong.vn",
-              "publishedAt": "2026-12-22T08:49:28.000Z",
+              "title": "미국, 사우디에 약 16조 원 규모 미사일 경보 위성 판매 추진",
+              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMHZydGh4Z0JLODNxWDB4OHl0NEM5Y1M2TUVXMXh5MzJLaHA3dzhJNm1sNTFMcGUyS3FLU05ueHJkY2lhcXhLTk9LeUcxYWpSR2JrZE1hSFVmWC02OExieVY0TXF2TVVZaGxBQkNnMElFUFNUaEllblJYVTQzd2U4R0tR?oc=5",
+              "source": "글로벌이코노믹",
+              "publishedAt": "2026-12-23T18:32:39.000Z",
               "kind": "news"
             },
             {
@@ -447,6 +429,70 @@
               "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9nYnp5LWQ5MXNkUlhTblloNHZ5dzBrSjR6Smh4Vm0tLTVjQlFkOVNjNXFzSk93VWVQMnl3eXlZOUxXd0FDZnlIOWViSXVMVjVsVG9HQmR3UEhadlk?oc=5",
               "source": "KBS 뉴스",
               "publishedAt": "2026-12-22T01:54:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "미사일은 빗나갔는데, 美는 움찔…中이 우주에서 쏜 한 발 [디브리핑]",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "미사일은 빗나갔는데, 미국 `움찔`…중국이 우주에서 쏜 한 발 [디브리핑]",
+              "source": "헤럴드경제 미주판"
+            }
+          ],
+          "span": "12.23",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "미사일은 빗나갔는데, 美는 움찔…中이 우주에서 쏜 한 발 [디브리핑]",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5uMnpZUXl3a1NCMjhHbzBfaDVhcmJXa3EwZFVLenhJOHFEc05ISkwyVDFOelIxdDQtanh0Qnd1amczVVd6Nl9NQkpTSFVESWw5NnRMeE53?oc=5",
+              "source": "헤럴드경제",
+              "publishedAt": "2026-12-23T10:00:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "미사일은 빗나갔는데, 미국 `움찔`…중국이 우주에서 쏜 한 발 [디브리핑]",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qSEx2NHZndERqQ2x2UmJwMVU4cGlNb3JfY2FCWjFvYWxaeFExVDNGeVV3Rl9CY0IzS3lmRWF1Y01tOWlTVkotTXdqTWVkWFJQcUQ1SHZWNWhXQ2p2Q0g2UQ?oc=5",
+              "source": "헤럴드경제 미주판",
+              "publishedAt": "2026-12-22T17:00:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "미국 의회, '사망·전쟁' 관련 베팅 금지 법안 통과",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "미국 의회, 전쟁·죽음 관련 예측 시장 베팅 금지 법안 통과",
+              "source": "TradingView"
+            }
+          ],
+          "span": "12.22~12.23",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "미국 의회, '사망·전쟁' 관련 베팅 금지 법안 통과",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE41Ump5aVNRRk9IbklSVGlwZ3lYV0hPTWhHU2hSNjNmV3NnRTk1Z0tfMFBvT09tT0ZoQ2RsWHl1VHJBQ25wOEpqMXM0QWtEbE4taVFKY1UyQ2E4VUNZZGfSAWNBVV95cUxOaDk0NjNiZWFZQnU3bkY4THoxbkJlTk5jX285cDdfbERxZkJSUU5GNXFVNDlnaVlHOW1GaTZGdENIc0JuMGdLSzVjeUM0RWdkSkdvNU0zYlV0QloycTBEcGlFdmc?oc=5",
+              "source": "BBC",
+              "publishedAt": "2026-12-23T02:37:20.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "미국 의회, 전쟁·죽음 관련 예측 시장 베팅 금지 법안 통과",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBZd0wxSGNpR3lrenE4UVUzWlhKenZJR3NWVlBQZ3BkQ3l4OEZoZjRMZWFhRENNVHhQRThsQnpaNVh1NDNYcVhSaVhLOEZNVlliSFZMRDlhZ1h3Mk5oUDhyaWVhaXhHSkluYXdxTnZZcw?oc=5",
+              "source": "TradingView",
+              "publishedAt": "2026-12-21T21:40:33.000Z",
               "kind": "news"
             }
           ]
@@ -484,349 +530,14 @@
               "kind": "news"
             }
           ]
-        },
-        {
-          "title": "쿠바 공습 전초전? 미국 “카리브해 마약 밀매선 폭격”…3명 사망 [현장영상]",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "12.20~12.21",
-          "days": 2,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "쿠바 공습 전초전? 미국 “카리브해 마약 밀매선 폭격”…3명 사망 [현장영상]",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE10WDZIR25vZ1hueEJ1Q01yakVta29CcFc0SnZnTE04VXF0WnFLVXB0RHVSSElBLTh2MkllcnZXTHBzZVBxdmVFM1RiQ21CdWdnaEtYMl9HbUJWazkyNkHSAWNBVV95cUxNeXd2N1FUZk84TGVZYktlTVA2aHpyNTN1ZnRsNm1FSTVhb2tWMVkyTkdjWEp3YUR4Mlc1MmU4NUJCMnFLek12MTF6bVFjb3hPWlkxUTlSUW5QWjI4MW1CTE9sSGs?oc=5",
-              "source": "채널A",
-              "publishedAt": "2026-12-20T22:00:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "쿠바 공습 전초전? 미국 “카리브해 마약 밀매선 폭격”…3명 사망 [현장영상] / 채널A",
-              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE52cFliTC1pVnhEVWtTOFFxZnJHYWdYalNoVmNkSmpxY09KN3JTdnNuZDc5U3BPMzlpOWNSaHdYc0RCVm95RVFlczM5a1lwNVh0ZHo3TEdYSXZwTmtHVUY1VDdOa0NQMUJkUWQ4RGJTQ08?oc=5",
-              "source": "채널A",
-              "publishedAt": "2026-12-20T05:54:00.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "이란은 미국의 이라크 공습으로 3명이 사망하자 보복을 다짐했다.",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "12.23",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 1,
-          "articles": [
-            {
-              "title": "이란은 미국의 이라크 공습으로 3명이 사망하자 보복을 다짐했다.",
-              "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORFRleTRxaEdFOHBERWpaeUZpZDFzdW1EbDZaaWFJT21PMldlSFpJd09QMExfcnhMdjgzMjVjOFM0Q29iQmxGN1ljTXNMQWZQR09BbUNJOUZUT3BtSnRyZXMwYms1TnZDMElOaklhWXBKeFN5bWVDUXJxVEJVeURWUURQNlo3WDMweEZ5TVNXeEFSbnptX2NjZFIxaw?oc=5",
-              "source": "Vietnam.vn",
-              "publishedAt": "2026-12-22T16:09:59.000Z",
-              "kind": "news"
-            }
-          ]
         }
       ]
     },
     "politics": {
       "label": "정치",
       "summary": "",
-      "keywords": [
-        {
-          "word": "트럼프",
-          "count": 51
-        },
-        {
-          "word": "반도체",
-          "count": 13
-        },
-        {
-          "word": "한국",
-          "count": 10
-        },
-        {
-          "word": "통과",
-          "count": 8
-        },
-        {
-          "word": "수출",
-          "count": 7
-        },
-        {
-          "word": "스스",
-          "count": 7
-        },
-        {
-          "word": "방어",
-          "count": 7
-        },
-        {
-          "word": "핵잠",
-          "count": 6
-        }
-      ],
-      "items": [
-        {
-          "title": "한미정상, 조선협력 공감대…이 대통령 핵잠·원자력 논의가속 당부",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "한미 정상, 조선협력 의지 재확인…이 대통령 \"핵잠·원자력 협의 가속\" 당부",
-              "source": "대한민국 정책브리핑"
-            },
-            {
-              "title": "李대통령 핵잠·원자력 논의가속 당부…靑 \"내년초 실무협의 진전\"(종합)",
-              "source": "연합뉴스"
-            }
-          ],
-          "span": "12.19",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 4,
-          "articles": [
-            {
-              "title": "한미 정상, 조선협력 의지 재확인…이 대통령 \"핵잠·원자력 협의 가속\" 당부",
-              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1PUVVmU2VJalpuX3pONVVfVDEyeHBUR0g3Ml8tSk1PNjd4TnlTY1ZYTV9yeW1aSFZoZVY2alVPVkxkTlpWbEpsc1RwOXRneVN1M0VaZVpsdDF3WlRkamlvYW9zczZQM3ltdWxRVQ?oc=5",
-              "source": "대한민국 정책브리핑",
-              "publishedAt": "2026-12-19T08:21:22.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "李대통령 핵잠·원자력 논의가속 당부…靑 \"내년초 실무협의 진전\"(종합)",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE10cVJfS3NUb1JSX3JhUlhjZnQ4RTlXSmRsVVFFRmdlel94RmxjdF9iZHVvcy1leWFOVmpHdHc0VDNzaUV5MXRNR1FCdzhqZVJHeGxMdFl6aVp4RknSAWBBVV95cUxQQktPSjlQck14Q0ZjU1liNllBSzJhYkpYdVNrdENVcUJTVFUxWUpMRTR6dXdFRDRTX1hYS0k2X0YyTzNvSjFvZGZXYm1uYi1XWGpidVByMVF3VkxDMzBaN2Q?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-19T06:21:46.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "한미정상, 조선협력 공감대…이 대통령 핵잠·원자력 논의가속 당부",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JUGRrdXI2OWlLQnJOYkotcmxIbW0xSFNmaG1uWXhlSkEwd3pNZTZSZlFuczJVQTVxamRrSGZLWkt6dnU1OG1YSkJVVTdmOVZ2eXZJTEdaLXozb1FlcExzTldUV3ZYR0k?oc=5",
-              "source": "연합뉴스TV",
-              "publishedAt": "2026-12-19T03:49:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "韓美정상, 조선협력 공감대…李대통령 핵잠·원자력 논의가속 당부",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nR21oTWxiYlVLSzdEeEF5d09SM01VbHFoampCbFNzU1JwcFJBYkpuSDJ2SFVTb2JpQjEzelNMUDhSUnNQOE13LUNXV0hBSXlJNnowNlJjNEtvYlXSAWBBVV95cUxOdHFjbUlxUmZzN1BkX1VtNUwtdk5vWGVQZnBjRUtzelFaVDJCN2RJUWJDWHYwZnFlWEJQTWF1bWh0U3AyU0l1OFdicHJyNXlJUmx3aGZjV2ROTXNtbUhkOEI?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-19T03:46:05.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "미국 반도체 수출 통제 강화…정부·업계 대응 논의",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "미국 반도체 수출통제법에…정부-업계 대응전략 논의",
-              "source": "KBS 뉴스"
-            },
-            {
-              "title": "미국 반도체 수출통제 강화에…산업부, 업계와 대응전략 논의",
-              "source": "연합뉴스"
-            }
-          ],
-          "span": "12.22~12.23",
-          "days": 2,
-          "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
-          "articles": [
-            {
-              "title": "미국 반도체 수출 통제 강화…정부·업계 대응 논의",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBFUFB4djE4YkFReGo0dHR4THY4UTZkcHhrd05hbWdUczFjaDhNbWJ6VlN6Yk5ZVlExNmVyNm1NWUNOdmVDQ0gtallnb2dyZUlzR2dFMWdwR3c4UnRoYWpERV8wc3NyRmM?oc=5",
-              "source": "연합뉴스TV",
-              "publishedAt": "2026-12-22T20:32:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "미국 반도체 수출통제법에…정부-업계 대응전략 논의",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBRUFFvRkFzb29rajV4Mlc1LVM2b014M2ttUGNwQkVXcWJfanl1cmdTZC1xVUU5eHctM0lYRWZpNFlWbHJXZUVTSmNPbkJmdXBaWkZSSWIyMVY5eE0?oc=5",
-              "source": "KBS 뉴스",
-              "publishedAt": "2026-12-22T06:09:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "미국 반도체 수출통제 강화에…산업부, 업계와 대응전략 논의",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XNmdOOWFKZDJpS0hyN1BkcU1YbHRYNW53Z3RsNGhxNVlTak9vSERiZkUwQmFqa0FTNHVCSmVVcHk4bk82NmpjZnhNNjM0dXBQUmhxNDFzZ3VvR1XSAWBBVV95cUxQMzR6TWs0ZWI3SkpEWFRzVnVPdlktdzVRd0p0bjhuZzBRZnpuV1d6Yks2ZC1oV1Q0YmF2ajhvMVpqdFBYdkNOS203NDJEOXFybzR4RW96bGRwZzAtMlAtVjI?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-22T05:39:01.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "美의회, 대중 첨단 AI칩 수출통제법 가결…中 대응조치 예고(종합)",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "미국, 대중국 AI 칩 수출 통제법 가결...한국 영향은?",
-              "source": "YTN"
-            },
-            {
-              "title": "미 의회, 대중 첨단 AI칩 수출통제법 가결‥트럼프 서명만 남아",
-              "source": "MBC 뉴스"
-            }
-          ],
-          "span": "12.22",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
-          "articles": [
-            {
-              "title": "미국, 대중국 AI 칩 수출 통제법 가결...한국 영향은?",
-              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBaNlZfVlJlUE1GcU5EcnVfM1dwRlhMMTczR2F1UmFMSEg5YUxickhIc1ZmQ3NQLVlITnQxNlhmWkFKVkF5TkhCMHhmY3dOSTh0djhUR0ZwNU9GMVcxczlnLTMydEZZWEFkcnZvamZvQ0ZaWkM0YlE?oc=5",
-              "source": "YTN",
-              "publishedAt": "2026-12-22T01:50:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "美의회, 대중 첨단 AI칩 수출통제법 가결…中 대응조치 예고(종합)",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1VZnNaS0ppTld3cEtJUjRKNFlXWjlPYkRCSG5sekllajNOMzdfTTUtVFhkT3I3cG1sVzdWaW1mYzRDQy0zUHQ4QnNzZU5Ga0U2amF3bl9FMFFLS1nSAWBBVV95cUxOUjRMdldEbkVFWXkzcjNRX3BZLWlndFJHbzBJZVZGU0NLU0JQZXpNTm5DNWpNZFJRMjQ2aVp0N3FQbkhlR21YeGhaaGE1OFdJZzJYa05UNUxFWFdFY1k4d0g?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-22T01:44:53.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "미 의회, 대중 첨단 AI칩 수출통제법 가결‥트럼프 서명만 남아",
-              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8wUjBSZExYTnBKOHlCRno5a3M2cDdqZnVweHlIMG9QSFZzODRJSG9EV3NVWWg1UlRMa2lkTGprY3R2d2E3VEY1czlxYWZrM3ZwRFFwal9IRmtLMEFwX1dGWmJBQUlhNEpfRURodk94MjNnUlRQWnc?oc=5",
-              "source": "MBC 뉴스",
-              "publishedAt": "2026-12-22T00:46:26.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "이 대통령, 미국·페루 순방 마치고 귀국",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "이 대통령, 미국·페루 순방 마치고 귀국…올해 정상외교 마무리",
-              "source": "KBS 뉴스"
-            },
-            {
-              "title": "이 대통령, 미국·페루 순방 뒤 귀국길",
-              "source": "매일노동뉴스"
-            }
-          ],
-          "span": "12.21",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
-          "articles": [
-            {
-              "title": "이 대통령, 미국·페루 순방 마치고 귀국",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kU1ZVYVFJNi0zTDFDWU5nYzVjZngtN3l3UTZvRnh1NnNBRi1uSFJWRGFvYjdBbjVUWktqaGFfQ1lnN0hVN1hwWWdsQ000YlNrai1hVDREQVljdw?oc=5",
-              "source": "경북매일",
-              "publishedAt": "2026-12-20T22:23:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "이 대통령, 미국·페루 순방 마치고 귀국…올해 정상외교 마무리",
-              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9YSTVjUEk3NFlpaVdXY3ZWUmJLd085NlhSOFJmcWl0N2s1bkdLR1lEaHdXMEhEbXZ6NkJVT3Fvai03eXNweUJUS1BRVV91TFR1Rm04RnFVazJtTWtvVk5xbnhqSzJNZw?oc=5",
-              "source": "KBS 뉴스",
-              "publishedAt": "2026-12-20T22:03:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "이 대통령, 미국·페루 순방 뒤 귀국길",
-              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wUkZrV3JQNHMyQXI2YU5DdXF0SGZxSUhYVDZEWElrR2xETVByUkRhUFB4ZFl1WTRPeVh2UXlVNmFmSlhXRUpFSS1fT0p0dmlWUDgyeTV6MmQyS25RQ0oyZ0l0Mk5fM25oZ21ESHpMSDU?oc=5",
-              "source": "매일노동뉴스",
-              "publishedAt": "2026-12-20T21:30:04.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "이 대통령 \"스스로 방어\"…트럼프 \"적자 지속시 미군철수\"",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "트럼프 “주한미군 철수할 수도”…李대통령 “우리 스스로 방어”",
-              "source": "주간조선"
-            },
-            {
-              "title": "李대통령, 전작권 \"스스로 방어\"…트럼프 \"적자지속되면 미군철수\"(종합2보)",
-              "source": "연합뉴스"
-            }
-          ],
-          "span": "12.19",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
-          "articles": [
-            {
-              "title": "이 대통령 \"스스로 방어\"…트럼프 \"적자 지속시 미군철수\"",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBERjZOQTNiUnp6N1pWaVJ3UGktR3VNRGxjSURSNTlZalA4dzlYOVRIMG04cjNCaDBLVFN4emtFNEd0Um1yNVVNVXh2RmwwSTJfcHJKSDFMRTV5eVVvdDJQYTdNZlJzRUk?oc=5",
-              "source": "연합뉴스TV",
-              "publishedAt": "2026-12-19T09:12:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "트럼프 “주한미군 철수할 수도”…李대통령 “우리 스스로 방어”",
-              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBpZi1LY0Y1ODE1cldLRFVfbXBLRjNyVXpVSGNaZGpIYkZvQ2ZqNEV1Ui02d0hrS2J4RXljbUlFek0wUlhEdWhuN1lwTHZyVWQ3c2RVMGMxbVFHUXR3akQzWEJQR1pOTnJQbjRr?oc=5",
-              "source": "주간조선",
-              "publishedAt": "2026-12-19T00:01:20.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "李대통령, 전작권 \"스스로 방어\"…트럼프 \"적자지속되면 미군철수\"(종합2보)",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82R1pNcEdSTFhHUWNBQ2VRQnNMWTJ5NnRKTmtleFN4ZGhpMi1kbS1RV1RHanplVEsyekxmYV9Md3E5cWMyRmFaWlh0LWlUSjNnS2JSVjMxT2p5Uk3SAWBBVV95cUxNWHNjSHFNYzc3cjVMTjJ1VFp6di1TS2RhNFpId0xzaWlrYm9ITThXZlBrQjh6VXZNZXJYVXFlNVRMQnBhRzZURjRpdFVQTEtqMEFuOWNhMzJUcGg5Q1NoMDQ?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-18T23:53:45.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "미 의회, 인공지능 반도체 등 수출통제 강화법 통과…한국 기업도 영향",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "미 의회, 대중국 ‘수출 통제 강화법’ 통과…한국 기업 수출 영향?",
-              "source": "KBS 뉴스"
-            }
-          ],
-          "span": "12.22~12.23",
-          "days": 2,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "미 의회, 인공지능 반도체 등 수출통제 강화법 통과…한국 기업도 영향",
-              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zLUlfSjBGWHo3X3NnMzYxakRtanowQmR1dkUxZUpMa2ktdy1peFVYY2xqWUFuZWZrZUJ0WC1yYjgzSVVRWTUtbFBxNWRMXzF30gFTQVVfeXFMUGVmSXlFMU1STGZFZTk4d0FzVWhXVGxuQUJjR3hyOUNRY2xjandvb2dfZXVmT3NJcFV5UW5DUFNuWWJZa2RHSmVsb0xva2k4Q2g4OE0?oc=5",
-              "source": "VOA 한국어 홈페이지",
-              "publishedAt": "2026-12-22T15:29:09.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "미 의회, 대중국 ‘수출 통제 강화법’ 통과…한국 기업 수출 영향?",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PZVd1Z3U4MW9MTno5dGhyYU1ZbV9MeHY0MTh6Vm5YRWdFZnphYWZzSzhKMHVyUVB2aE1UZmtHNm1tUWFBbUZsQVB4bEQyWHhXbV9PQ3lNX2J6NUE?oc=5",
-              "source": "KBS 뉴스",
-              "publishedAt": "2026-12-21T22:13:00.000Z",
-              "kind": "news"
-            }
-          ]
-        }
-      ]
+      "keywords": [],
+      "items": []
     }
   }
 }

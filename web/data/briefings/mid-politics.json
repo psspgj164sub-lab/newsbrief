@@ -11,7 +11,7 @@
     "monthsAvailable": 6,
     "monthsTotal": 6
   },
-  "updatedAt": "2026-12-22T21:04:48.911Z",
+  "updatedAt": "2026-12-23T21:01:29.049Z",
   "trends": {
     "months": [
       "2026-07",
@@ -31,7 +31,7 @@
           5.9,
           7,
           8.3,
-          4.8
+          3.8
         ]
       },
       {
@@ -42,7 +42,7 @@
           0,
           8.1,
           16.7,
-          20.4
+          17.4
         ]
       },
       {
@@ -53,7 +53,7 @@
           3,
           2.2,
           2.6,
-          3.1
+          2.8
         ]
       },
       {
@@ -75,29 +75,7 @@
           0,
           5.2,
           3.1,
-          3.4
-        ]
-      },
-      {
-        "word": "반대",
-        "values": [
-          0,
-          0,
-          0,
-          0,
-          10.9,
-          5.8
-        ]
-      },
-      {
-        "word": "대법원장",
-        "values": [
-          0,
-          0,
-          0,
-          2.2,
-          4.2,
-          10.2
+          2.4
         ]
       },
       {
@@ -109,6 +87,28 @@
           0,
           4.2,
           0
+        ]
+      },
+      {
+        "word": "대법원장",
+        "values": [
+          0,
+          0,
+          0,
+          2.2,
+          4.2,
+          9.1
+        ]
+      },
+      {
+        "word": "반대",
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          10.9,
+          2.4
         ]
       }
     ],
@@ -122,19 +122,19 @@
         "change": null
       },
       {
-        "word": "대법원장",
-        "change": null
-      },
-      {
         "word": "규탄",
         "change": null
       },
       {
-        "word": "탄핵소추",
+        "word": "대법원장",
         "change": null
       },
       {
-        "word": "김정",
+        "word": "대학생",
+        "change": null
+      },
+      {
+        "word": "탄핵소추",
         "change": null
       }
     ],
@@ -145,7 +145,7 @@
       },
       {
         "word": "대통령",
-        "change": -45
+        "change": -49
       },
       {
         "word": "의혹",
@@ -158,31 +158,42 @@
     ]
   },
   "stats": {
-    "articles": 1254
+    "articles": 1247
   },
   "ai": false,
-  "headline": "최근 6개월 정치: 「서울대 학생총회서 대법원장 탄핵소추 규탄 결의안 가결」",
-  "overview": "2026.07부터 2026.12까지 6개월치 정치 기사 1,254건을 월별로 묶어 이었습니다. 기간 후반으로 갈수록 조희대, 반대, 대법원장, 규탄 언급은 늘고, 종합특검, 대통령, 의혹 언급은 줄었습니다.",
+  "headline": "최근 6개월 정치: 「이화여대 학생총회서 대법원장 탄핵소추 규탄 결의안 가결」",
+  "overview": "2026.07부터 2026.12까지 6개월치 정치 기사 1,247건을 월별로 묶어 이었습니다. 기간 후반으로 갈수록 조희대, 반대, 규탄, 대법원장 언급은 늘고, 종합특검, 대통령, 의혹 언급은 줄었습니다.",
   "keyPoints": [],
   "issues": [
     {
-      "title": "서울대 학생총회서 대법원장 탄핵소추 규탄 결의안 가결",
+      "title": "이화여대 학생총회서 대법원장 탄핵소추 규탄 결의안 가결",
       "span": "2026.12",
       "monthCount": 1,
-      "articleCount": 18,
+      "articleCount": 19,
       "summary": "",
       "headlines": [
         {
-          "title": "서울대 학생총회서 대법원장 탄핵소추 규탄 결의안 가결",
+          "title": "이화여대 학생총회서 대법원장 탄핵소추 규탄 결의안 가결",
+          "source": "2026.12"
+        },
+        {
+          "title": "고려대·서울대 이어 연세대도 '대법원장 탄핵규탄' 학생총회 연다",
           "source": "2026.12"
         }
       ],
       "articles": [
         {
-          "title": "서울대·서강대 이어 경희대·단국대도 曺탄핵소추 규탄 결의(종합2보)",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nU1h0TGd2aHpRa0M1WkV2NjZtOUt0ZUxESVcxXzFUOUtrOXZzWTg2c1pMOU1XVWJkejd0YWtYTWs5VmVKRXhXOHZ0Zk1aWVhKd1VmdjhqQ1JxSjTSAWBBVV95cUxQeklMZ0w4RzExTXJtb3FET1l2c0pZU0tUVEs2V28xVng4YThoNTk4OU5fU0xXMkNJNDlDVklGOGtmbzRDQW5IcUF0SVpKQnN3OXMyTE45Q0tONzJzRmF5U0M?oc=5",
+          "title": "아주대·경기대 학생총회, '曺탄핵소추 규탄' 결의안 가결(종합)",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HWGJsejZfTGRTU3lXbWI2cDJrSldFbW1RYmlhQUtMeThTUTdVYllJMkE5ZWJObmdVRlc3dkdrcUsyd3JGcmNMYXQzN0N4d01vQjB5c0tWVHJ5eDTSAWBBVV95cUxNVGhEYTBiaXhHUV81NkFFQVhCMEtkMXF2ZjdLV3RpQ2dOZXNDMnp5SllkRUFtZ2FHeUVvNUhNNjhkbmxFcHlPcG1QRjBrZ2pRaUVBOUFBcVF4MFpBbHFCN1k?oc=5",
           "source": "연합뉴스",
-          "publishedAt": "2026-12-22T19:07:33.000Z",
+          "publishedAt": "2026-12-23T16:42:16.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "연세대 밤샘 학생총회…대법원장 탄핵 규탄 대학가 확산",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE44eXY2LXBDSm5QRWV6cm43c05PSFNQM0FYODN6Ym9CQU53a1NndmgxZmx5UTU4a1ZTbkJkbDR4dGl0RmFfTlNhUWNWS3ExN0hrREdXUGJub1JQUDEyVkJEM0Y0QWNzUQ?oc=5",
+          "source": "KBS 뉴스",
+          "publishedAt": "2026-12-22T03:02:00.000Z",
           "kind": "news"
         }
       ],
@@ -217,40 +228,6 @@
           "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9veUEySUdFeWtiUXRmamQ1czU1eTBuRnVnLTZOZlpISUdNVHNqN0xZQ2xNYm1LdmUyRWVQT3FhMjZwNFZOOEtRWVhwVDVCdXk4NGVmVUZiSGhqalk?oc=5",
           "source": "KBS 뉴스",
           "publishedAt": "2026-11-30T21:17:00.000Z",
-          "kind": "news"
-        }
-      ],
-      "whyItMatters": ""
-    },
-    {
-      "title": "국회 탄핵소추단, 조희대 측 ’소추권 남용’ 주장에 “터무니없어“",
-      "span": "2026.12",
-      "monthCount": 1,
-      "articleCount": 9,
-      "summary": "",
-      "headlines": [
-        {
-          "title": "국회 탄핵소추단, 조희대 측 ’소추권 남용’ 주장에 “터무니없어“",
-          "source": "2026.12"
-        },
-        {
-          "title": "국회 탄핵소추단, 대법관 증인 신청…조희대 측 \"위헌적\"",
-          "source": "2026.12"
-        }
-      ],
-      "articles": [
-        {
-          "title": "국회 탄핵소추단 \"소추권 남용 주장, 터무니없어\"",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8ySzIyc1NqcGV4SXZ4bVpNWTY0U2dCTEpadjBNOXg5Snlna2RDYmwwNjlYQ0E0THpsSU94Y3F5NEMyS0ZNSml4MlFNNkFJb2ZZU0FkN0R0MnphYi13ZUhCc1NKTlE5SFk?oc=5",
-          "source": "연합뉴스TV",
-          "publishedAt": "2026-12-21T20:24:00.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "국회 탄핵소추단, 대법관 증인 신청…조희대 측 \"위헌적\"",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wWWM5OER5aTlDa04wT2R6bi1VdHhmUXZSWUVJWnNIdDdsS2IzeXhkM2Y0eVF3M0JwLVhkbXRmTDdzSGVPT3Z6djBTVzBOdGZFREpRV2pfSzdUUjJRRVpXdnM0dnMzVFk?oc=5",
-          "source": "연합뉴스TV",
-          "publishedAt": "2026-12-22T11:51:00.000Z",
           "kind": "news"
         }
       ],
@@ -347,6 +324,29 @@
         }
       ],
       "whyItMatters": ""
+    },
+    {
+      "title": "국회 탄핵소추단, 조희대 측 ’소추권 남용’ 주장에 “터무니없어“",
+      "span": "2026.12",
+      "monthCount": 1,
+      "articleCount": 5,
+      "summary": "",
+      "headlines": [
+        {
+          "title": "국회 탄핵소추단, 조희대 측 ’소추권 남용’ 주장에 “터무니없어“",
+          "source": "2026.12"
+        }
+      ],
+      "articles": [
+        {
+          "title": "국회 탄핵소추단 \"소추권 남용 주장, 터무니없어\"",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8ySzIyc1NqcGV4SXZ4bVpNWTY0U2dCTEpadjBNOXg5Snlna2RDYmwwNjlYQ0E0THpsSU94Y3F5NEMyS0ZNSml4MlFNNkFJb2ZZU0FkN0R0MnphYi13ZUhCc1NKTlE5SFk?oc=5",
+          "source": "연합뉴스TV",
+          "publishedAt": "2026-12-21T20:24:00.000Z",
+          "kind": "news"
+        }
+      ],
+      "whyItMatters": ""
     }
   ],
   "timeline": [
@@ -372,7 +372,7 @@
     },
     {
       "date": "2026.12",
-      "event": "서울대 학생총회서 대법원장 탄핵소추 규탄 결의안 가결"
+      "event": "이화여대 학생총회서 대법원장 탄핵소추 규탄 결의안 가결"
     }
   ],
   "outlook": ""
