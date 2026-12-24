@@ -2,33 +2,738 @@
   "region": "africa",
   "label": "아프리카",
   "range": {
-    "from": "2026-12-18",
-    "to": "2026-12-24"
+    "from": "2026-12-19",
+    "to": "2026-12-25"
   },
-  "updatedAt": "2026-12-23T21:01:33.948Z",
+  "updatedAt": "2026-12-24T21:00:11.093Z",
   "ai": false,
-  "overview": "",
+  "overview": "최근 1주 아프리카 관련 국내 언론 기사 164건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 경제 분야의 「백악관 무역고문 \"관세, 한·중·일 등 보호주의 맞선 방어 수단\"」(기사 10건)입니다.",
   "stats": {
-    "articles": 0
+    "articles": 164
   },
   "themes": {
     "economy": {
       "label": "경제",
       "summary": "",
-      "keywords": [],
-      "items": []
+      "keywords": [
+        {
+          "word": "무역고문",
+          "count": 11
+        },
+        {
+          "word": "백악관",
+          "count": 10
+        },
+        {
+          "word": "마감",
+          "count": 10
+        },
+        {
+          "word": "한중일",
+          "count": 8
+        },
+        {
+          "word": "보호주의",
+          "count": 8
+        },
+        {
+          "word": "방어수단",
+          "count": 8
+        },
+        {
+          "word": "엘리스그룹",
+          "count": 6
+        },
+        {
+          "word": "상승",
+          "count": 6
+        }
+      ],
+      "items": [
+        {
+          "title": "백악관 무역고문 \"관세, 한·중·일 등 보호주의 맞선 방어 수단\"",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "백악관 무역고문 \"관세, 한중일 보호주의 맞설 방어수단\"",
+              "source": "연합뉴스 한민족센터"
+            },
+            {
+              "title": "백악관 무역고문 \"관세는 한중일 등 보호주의의 유일한 방어수단\"",
+              "source": "뉴스핌"
+            },
+            {
+              "title": "백악관 무역고문 “관세는 트럼프 최대 유산⋯한국 등 보호주의 맞설 수단”",
+              "source": "이투데이"
+            }
+          ],
+          "span": "12.24",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 10,
+          "articleCount": 10,
+          "articles": [
+            {
+              "title": "백악관 무역고문 \"관세, 한중일 보호주의 맞설 방어수단\"",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE42RVZnQVhmUWNPdU9ZLTNvc0xiVG01eHBrdDBETTZ5OEVENFoyYUphUGkxMDRRTlp1Q3JqWFJKMFA4eXl2bVE3NW9rcjVFblgxSzBDYmNiQ1pPcTJlYldXUlhnajBkZ1otVHFhNXhBLXdlWjE4?oc=5",
+              "source": "연합뉴스 한민족센터",
+              "publishedAt": "2026-12-24T01:51:32.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "백악관 무역고문 \"관세는 한중일 등 보호주의의 유일한 방어수단\"",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5XVVdKdlJvekc2Mi1SUUJCdThOb3ppZHdfU2FRdUdhaVRpclBKRGNfN0o3WHNSMV81MkVSMDJndHY0c2RUNXFQdW8wX3haOU1OQ1N1WjY4alBWVXZQ?oc=5",
+              "source": "뉴스핌",
+              "publishedAt": "2026-12-23T23:49:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "백악관 무역고문 “관세는 트럼프 최대 유산⋯한국 등 보호주의 맞설 수단”",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ZcF9TZkpQRHczR2o3clNmeEpPS3U1Q203OVpNZjUxR0ExWDR5RDZxSldUWl92WmZSSjl2NFlyeDUzUnlESzZDR3JXczFGM3hoTExkbg?oc=5",
+              "source": "이투데이",
+              "publishedAt": "2026-12-23T22:16:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "백악관 무역고문 \"관세, 한중일 등 보호주의 맞선 미 방어수단\"",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1BQWV3ZVFFT05uMU1YY3NYdUhMRUk0aFdReDQzRDVqaWNRXzNESzlqRnNnLTFUMVRGUzFDQ25vTFpLWV8yaGd0MFdMMmRaYklETWozNnNjOHBfNUsxcE1XdEMzM2R1TzA?oc=5",
+              "source": "연합뉴스TV",
+              "publishedAt": "2026-12-23T21:34:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "백악관 무역고문 \"관세, 한중일 등 보호주의 맞설 美 유일한 방어수단\"",
+              "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xcG5SOGExZVZmcWZxWGsxcVlocDV4NkdIVk5aLUVreFNZN240bzFOSmpaUksxcmg2a29wcmhHcHpYMmtOQVlXMnJqNG1Ya0JYRVF4R0N4bHRmeTRCTlM0?oc=5",
+              "source": "조세일보",
+              "publishedAt": "2026-12-23T21:22:21.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "백악관 무역고문 \"트럼프 최대유산은 관세…한중일 맞설 수단\"",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1NRkVnWE9TaUFXRWxOell5V2N6X1RvX1ROQU5UQkNQaFI4R3ZCcDNjakFLRzJNRy0yeEU4STh4eUU2aUs0SnowLUMzZ1J6SkJta3YtM1VsVF9oc05RbUxRZNIBeEFVX3lxTE9ocDVSM3lSWkJOdGFzME15cFhMajNRZkI5RXRqa0daMkNvMW85UGFOemJtY3BEZ1Jfa0xpeEJmSXZ3Y0prbnNGWmM0NHNIOEhBX1pCWDljRUI2d3ZqR2I4Y2FyV0wtQ2VFU3VrYXR4bDNzM3NzbGF1Zg?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-12-23T21:05:30.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "엘리스그룹, ‘세네갈 AI 전환센터 구축’ 사업 수주…아프리카 AI 사업 확대",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "엘리스그룹, 세네갈 AI 전환센터 구축 사업 수주",
+              "source": "이데일리"
+            },
+            {
+              "title": "엘리스그룹, 세네갈 AI 전환센터 구축 사업 수주…아프리카 AX 시장 공략",
+              "source": "테크월드"
+            },
+            {
+              "title": "엘리스그룹, 세네갈 AI 전환센터 구축 사업 수주…아프리카 공략 확대",
+              "source": "지디넷코리아"
+            }
+          ],
+          "span": "12.22",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 5,
+          "articleCount": 5,
+          "articles": [
+            {
+              "title": "엘리스그룹, 세네갈 AI 전환센터 구축 사업 수주",
+              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQd0doOTF0RDAxODJPWmFYelhWdHNpajJRSzl6UGhkVVpOdngyZFowZWgyZkJjMnFCVGYwTW56N3NVaFZ6eFJPTW9DQWVfVGdib2IzRm9XMUxWOU5Rb2JVZlZzTHMzTjFDTlhYdW85TXNZU0l2elZORVFfMDRtMVlUdw?oc=5",
+              "source": "이데일리",
+              "publishedAt": "2026-12-22T09:05:17.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "엘리스그룹, 세네갈 AI 전환센터 구축 사업 수주…아프리카 AX 시장 공략",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1CcXFPWGsxckdmMW9mWU9uMHRWbnJzRlFKajJHSzJhOU1oT1FpMWh5RTlaSUI5SnkwN3RYaWxQeWphZHAwQjRiN29Fb2dBbUQza2hpaUV3ZVpvZkZKVWxDWHkzZHJ1ZEll?oc=5",
+              "source": "테크월드",
+              "publishedAt": "2026-12-22T08:30:54.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "엘리스그룹, 세네갈 AI 전환센터 구축 사업 수주…아프리카 공략 확대",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LaUd1NUtqWTJQcW0taW1fMmNhbG05VEZ6YWdZNXFER3pBUVVOVFhZTkxSSEFsYU11ZmR5RVNyd2NXX1Z2ZC1qc2syZ2REMTRyYk5BZkNB?oc=5",
+              "source": "지디넷코리아",
+              "publishedAt": "2026-12-22T05:18:25.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "엘리스그룹, ‘세네갈 AI 전환센터 구축’ 사업 수주…아프리카 AI 사업 확대",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9tQjRXTUxfTUdxRE92VHZ5bmJ3NklkSXFkMWJWM0kyQzZ4S2lSSGRUVTRua0dGWWhTYUVWQmZBMy1PZVpGQ3EyRFEtZ3hlcXVvV3I4NldIQ1FUTVdiRDBienVUVFZ6UFRT?oc=5",
+              "source": "아이티데일리",
+              "publishedAt": "2026-12-22T01:38:29.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "엘리스그룹, 세네갈서 AI 인재 키운다…아프리카 사업 확대",
+              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1IRS1tM2dKRkdmbnZkcFpCMENES0FXZ29LbTA0OXEtQUc5ZWNQMXJYdFNzMTkyVDlpbG1EWjhPMDRYVDlDc1owTnF4bmVwQmxsX2fSAVNBVV95cUxOal9HUGVqRkFYNDZDTktvakVhOUxUampMUUlpeXQwa1ZHVm5XMjFUQVNkcmVQa1J1M0FqZ2hmaTlPbmFsbWdINjFjUTlOcUVmeEt6cw?oc=5",
+              "source": "서울경제",
+              "publishedAt": "2026-12-22T00:00:49.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "산람, 요하네스버그 증시서 1.14% 상승 마감",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "12.23~12.24",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "산람, 요하네스버그 증시서 1.14% 상승 마감",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5MUk12MHNjSmVQMjl4ellKaElOMmRzOThkQWlycTNZQmxvNHRWSVBHbTdkOTF0eVJCbkl4cVc2aU5IZ2VKeTJ4UTVMZw?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-12-23T16:59:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "남아공 스탠다드뱅크 주가, 요하네스버그 증시서 1.34% 상승 마감",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE84V0drR2w2d1V3c1A5THpCenR0Nzl3b3JaNGoyY2tfSk5UWE1NV3c1RDFRQXEtdEpuMW9kMkx6M2Jkb01hWlNSY0dRdw?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-12-23T16:35:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "남아공 요하네스버그 증시서 하락 마감",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1oNElWQWgteVp5MnBld05BRHlnNUJjMy12X1IwVXV1M2ZNRkc2c1lLa1VuQ1AxR2ROSGdxNEM1c3RIU1N4bHlJNVV3aw?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-12-23T04:47:06.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "남아공 증시서 앵글로아메리칸 주가 2.05% 하락 마감",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "12.22~12.23",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "남아공 증시 앵글로아메리칸, 2%대 하락하며 마감",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5tMDJqRzl2YWRWT0VueEJReG5VTkg4Q3ctcXF5RnJPNV9wNGdBNTYxM0h2eTc2UHRRVjFiY0g1X2hpTzMzeGhiczc0dw?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-12-23T04:40:07.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "남아공 증시서 앵글로아메리칸 주가 2.05% 하락 마감",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5PLUM2aUZxM3RLbVB2ODRYZ2lhdHZkRjZpX042NGpoY3A4eTRHQzItU2kydVM2RlFlYk1XVXkzcHdfYmNVMmFYRmZoOA?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-12-22T15:30:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "남아공 증시서 앵글로 아메리칸 주가 4.39% 하락 마감",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5hbWhjY0FKRjdSTUxBV3Blekg4WGZXaFQ5a3dIWEtKNHlCOElfNS1zX1BtWVh1cVgybXNoQi1zZXFOMElNNlFxdGZjNA?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-12-21T15:30:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "MTN 그룹 주가 1.04% 상승 마감",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "12.22~12.24",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "MTN 그룹 주가 1.04% 상승 마감",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0yeXlPSkZ3djNtcUZKSVdrWnJVekpwYTFMcjhtdF9sUjRKQXRORWZSWnZidnlUcTZSNjFYeDl6TVRac3FsMFJ0RnhlOA?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-12-23T17:23:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "압사그룹 주가 1.67% 상승 마감",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9taUVlc2ZzUzlIRTBjczFpTjJWbXNmNS1YYTVvempFRGlaWFBQU01INF81Y1NYeWQwM1ZKRTEydWVWVC1DcEJKd2NCVQ?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-12-21T15:55:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "에티오피아 섬유산업 ‘비상’…인도·EU FTA에 수출 경쟁력 위협",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "12.25",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 1,
+          "articles": [
+            {
+              "title": "에티오피아 섬유산업 ‘비상’…인도·EU FTA에 수출 경쟁력 위협",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GMFNnZDE4NE1zaTBiSXNuMHJhcG82YjQwTjhLY0YzT25tODZibGUtNUFfXzhNVktBYmpKRTVGREJ4TXhlMVZEWERRdm5obXNpUlV2cXZ2UjNlNDhQSzdmM1NvelJhUkNC?oc=5",
+              "source": "국제통상신문",
+              "publishedAt": "2026-12-24T16:08:00.000Z",
+              "kind": "news"
+            }
+          ]
+        }
+      ]
     },
     "war": {
       "label": "전쟁·안보",
       "summary": "",
-      "keywords": [],
-      "items": []
+      "keywords": [
+        {
+          "word": "러시아",
+          "count": 8
+        },
+        {
+          "word": "우크라",
+          "count": 6
+        },
+        {
+          "word": "드론",
+          "count": 6
+        },
+        {
+          "word": "이란",
+          "count": 5
+        },
+        {
+          "word": "지원",
+          "count": 4
+        },
+        {
+          "word": "유럽",
+          "count": 4
+        },
+        {
+          "word": "트럼프",
+          "count": 4
+        },
+        {
+          "word": "모든",
+          "count": 3
+        }
+      ],
+      "items": [
+        {
+          "title": "국경없는의사회, 수단 시장·축구장 드론 공격 규탄…최소 43명 사망",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "국경없는의사회 “민간인 공격 중단하라”…수단 드론 공습에 아동 등 43명 사망",
+              "source": "한국NGO신문"
+            }
+          ],
+          "span": "12.22",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "국경없는의사회, 수단 시장·축구장 드론 공격 규탄…최소 43명 사망",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5QVkh0cjA2UUZJdW5yOGhEUUc5d2hiR3k0b0FmanJveUFhM2p5VEtVRVFZZXdqZHIxdjJGTThhYV9FamRhY2J4N3RZaFJsVDNPelByYnU0bm0zZw?oc=5",
+              "source": "파이낸셜뉴스",
+              "publishedAt": "2026-12-22T06:07:01.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "국경없는의사회 “민간인 공격 중단하라”…수단 드론 공습에 아동 등 43명 사망",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5FMDNiQ2JiVnI2UjVQN1dRZVRzLUNuU0dnUFNxQ0RtYlB6eDhoU09OekJ5VE1VeVpHWVlHb1J0MFlMTEQzeGZWNkt4XzhGQWs3bjZKdmp1YkpMQlJOY01pVEtERmcxWUt4?oc=5",
+              "source": "한국NGO신문",
+              "publishedAt": "2026-12-22T05:49:56.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "“우크라, 아프리카서 러시아 겨냥 반군 지원···우방 유럽도 우려”",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "\"우크라, 아프리카서 러시아 겨냥 반군 지원…우방 유럽도 우려\"",
+              "source": "연합뉴스"
+            }
+          ],
+          "span": "12.22",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "“우크라, 아프리카서 러시아 겨냥 반군 지원···우방 유럽도 우려”",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00Z1I1ZkRKSHNVSmRxajRMNTRxbV8xVmVyYTZ4SGNScU5Zd0JWWVgtZUJYVUZPWkJCb256ZjBpOW11NW51NzVBVmZ6bFk4V0Y0eGtzd2U0QzhYUdIBX0FVX3lxTFBTb0p3bENZOWRDUHd6MUdzMDZvRnpIeGdjN3pLQjNIRGhNQ2xkMTRQU2VZanlGbGxIMDVYQmdfNU5WZmkzWDl0U3k5bFJkbEtrLXU2WWNWbHNFNnVtVXc4?oc=5",
+              "source": "경향신문",
+              "publishedAt": "2026-12-22T05:30:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "\"우크라, 아프리카서 러시아 겨냥 반군 지원…우방 유럽도 우려\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YUklVMkU3SGFrMlU3SXRhbXQzRk03WHBRMWZHUHFWeW9yaDlEVEduQUJSY2llX29qRDNkWlRpakdlRjdjUURDWWVoVmk4d3JWOTJZcm1XTmZPMW_SAWBBVV95cUxQb1pzV1B1N2wwOEJGLTdPX290N2poYU93aFRsenJaWHNVckdBMkYyekI3YmNfdV9WQWp4SVYyd3lEaDNaQUl6SG4wSVVtY1RUVVhxNDdXSkxxcUkybmtlVHg?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-22T02:25:09.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "나토는 러시아-우크라이나 분쟁에서 교훈을 얻었다.",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "12.24",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 1,
+          "articles": [
+            {
+              "title": "나토는 러시아-우크라이나 분쟁에서 교훈을 얻었다.",
+              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5MYjE1MGdjQkVUZnotWkxqNlVrY2FObmJpeGdTUUZYOW90U20tQk5Ba0VkVkhaZkZJSl9RY2xVZ0xORFRKN0ZlSzZ6RDQ2Qmk0eXNBLVpXdmM0LWZkV0k3cGwxa2d1bV80N3R2cHQtRTR5OERYQTJ1VQ?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-24T13:00:42.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "트럼프, 쿠바 정권 압박 검토…드론 타격·병력 증원까지",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "12.24",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 1,
+          "articles": [
+            {
+              "title": "트럼프, 쿠바 정권 압박 검토…드론 타격·병력 증원까지",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBhZkNrekdBSmpDNkJtalE3eW9jaVp6c1l5dHBoOW51OU5CcmpjS1hsUEtfWDA3TFMySXh3aFhucEVLS1NnRk9oS0lYRQ?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-12-24T09:46:05.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "\"北 대러 무기 공급 감소…드론 확산에 탄약 수요 변화\"",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "12.24",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 1,
+          "articles": [
+            {
+              "title": "\"北 대러 무기 공급 감소…드론 확산에 탄약 수요 변화\"",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Tcnc5T0xxWDlnUWkyaERiNlNsRGNSaG1fUXF6N1gzR3AteHRVNDloLUx5UU5JMU00TDAydkRJa1JlYnhZVmxpc19RYVhHT0ZwY2hSTjYtb29ubmNsLVBuLdIBeEFVX3lxTE9lWWxuRUotc2xkMHBKQkRpRFJuelJOYmxjNzUySDhDRDhHLXlVMFljS29yOUx2eWlBc2R4OU82WFFnV2J5d2dKMFRMbnBiSXVzSnp2aUFpUHpEdjRQeVQwNlhHZGY5Ul9ISXFXQXJMdTRrUlBfaF9IUA?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-12-24T09:01:13.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "수단에서 쫄리 이름 하나로 모든 길 열고 전쟁의 땅에서 희망 남긴 이야기↗",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "12.24",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 1,
+          "articles": [
+            {
+              "title": "수단에서 쫄리 이름 하나로 모든 길 열고 전쟁의 땅에서 희망 남긴 이야기↗",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8yNEx4YjlZbmZ6OVlBQ2c2dGE3MHhGRDRrVnhxbWVjV0J5UzJ4N1NOUWk3SkFhSmZoWmVMbzY4Q28yQ2ZuTHhSUzM3bzZHUmY3cHhzaUNGQWpsc01xZTFETWQxMFU2RFh1bmFoYVhTRXpqbG8?oc=5",
+              "source": "programs.sbs.co.kr",
+              "publishedAt": "2026-12-24T08:00:00.000Z",
+              "kind": "news"
+            }
+          ]
+        }
+      ]
     },
     "politics": {
       "label": "정치",
       "summary": "",
-      "keywords": [],
-      "items": []
+      "keywords": [
+        {
+          "word": "백악관",
+          "count": 8
+        },
+        {
+          "word": "무역고문",
+          "count": 8
+        },
+        {
+          "word": "관세",
+          "count": 8
+        },
+        {
+          "word": "한중일",
+          "count": 7
+        },
+        {
+          "word": "보호주의",
+          "count": 7
+        },
+        {
+          "word": "모든",
+          "count": 7
+        },
+        {
+          "word": "방어수단",
+          "count": 6
+        },
+        {
+          "word": "노조",
+          "count": 6
+        }
+      ],
+      "items": [
+        {
+          "title": "백악관 무역고문 관세, 한중일 등 보호주의 맞선 美방어수단",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "백악관 무역고문 \"관세, 한중일 보호주의 맞설 방어수단\"",
+              "source": "연합뉴스TV"
+            },
+            {
+              "title": "백악관 무역고문 “관세는 트럼프 최대 유산⋯한국 등 보호주의 맞설 수단”",
+              "source": "이투데이"
+            },
+            {
+              "title": "백악관 무역고문 \"관세, 한중일 등 보호주의 맞설 美 유일한 방어수단\"",
+              "source": "조세일보"
+            }
+          ],
+          "span": "12.24",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 7,
+          "articleCount": 8,
+          "articles": [
+            {
+              "title": "백악관 무역고문 \"관세, 한중일 보호주의 맞설 방어수단\"",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9aOTNLaFlxbmtrVmh5RWN5UG92ajJUMTlOc0JzWEZhbklBNEl5eVA4TUQ0VnM2MTRVbUVsRnVIVzhUQlpBcXkzcDJJb3BBMUdJa3gwanRfb1ZESFBRNER5dGx5M0cxRk0?oc=5",
+              "source": "연합뉴스TV",
+              "publishedAt": "2026-12-24T01:51:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "백악관 무역고문 “관세는 트럼프 최대 유산⋯한국 등 보호주의 맞설 수단”",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ZcF9TZkpQRHczR2o3clNmeEpPS3U1Q203OVpNZjUxR0ExWDR5RDZxSldUWl92WmZSSjl2NFlyeDUzUnlESzZDR3JXczFGM3hoTExkbg?oc=5",
+              "source": "이투데이",
+              "publishedAt": "2026-12-23T22:16:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "백악관 무역고문 \"관세, 한중일 등 보호주의 맞설 美 유일한 방어수단\"",
+              "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xcG5SOGExZVZmcWZxWGsxcVlocDV4NkdIVk5aLUVreFNZN240bzFOSmpaUksxcmg2a29wcmhHcHpYMmtOQVlXMnJqNG1Ya0JYRVF4R0N4bHRmeTRCTlM0?oc=5",
+              "source": "조세일보",
+              "publishedAt": "2026-12-23T21:22:21.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "백악관 무역고문 \"트럼프 최대유산은 관세…한중일 맞설 수단\"",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1NRkVnWE9TaUFXRWxOell5V2N6X1RvX1ROQU5UQkNQaFI4R3ZCcDNjakFLRzJNRy0yeEU4STh4eUU2aUs0SnowLUMzZ1J6SkJta3YtM1VsVF9oc05RbUxRZNIBeEFVX3lxTE9ocDVSM3lSWkJOdGFzME15cFhMajNRZkI5RXRqa0daMkNvMW85UGFOemJtY3BEZ1Jfa0xpeEJmSXZ3Y0prbnNGWmM0NHNIOEhBX1pCWDljRUI2d3ZqR2I4Y2FyV0wtQ2VFU3VrYXR4bDNzM3NzbGF1Zg?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-12-23T21:05:30.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "백악관 무역고문 “관세는 한중일 보호주의 맞서는 유일한 방어수단”",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBUMEVfaVRnZHUwS0gxSk1xQlFnRUE1YmstbHlmeGlXQ2dISzRrRGN1SHBNM3AxcmhMVzRJT3RxdG5qNzY1YUgwZzV5M28tNkFTM0cwLU9R?oc=5",
+              "source": "헤럴드경제",
+              "publishedAt": "2026-12-23T20:57:15.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "백악관 무역고문 관세, 한중일 등 보호주의 맞선 美방어수단",
+              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5vSS03OWxiY3R1NWdNb3FWOE5FTmt1cU5INnN0UFNhSEsycjNkYkE3VjdLa3JfUkF0SWpiV2lLb1lMUVhpYzhqRlZURnpTZUdjR292YXVpOGbSAVhBVV95cUxOb0ktNzlsYmN0dTVnTW9xVjhORU5rdXFOSDZzdFBTYUhLMnIzZGJBN1Y3S2tyX1JBdElqYldpS29ZTFFYaWM4akZWVEZ6U2VHY0dvdmF1aThm?oc=5",
+              "source": "SBS Biz",
+              "publishedAt": "2026-12-23T20:57:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "나이지리아, 니제르 추방 유목민 2만명 유입에 국경 일부 폐쇄",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "나이지리아, 아랍계 유목민 대거 유입에 니제르 국경 일부 폐쇄",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "나이지리아, 니제르 국경 일부 긴급 폐쇄…추방 아랍계 2만 명 유입에 비상",
+              "source": "제민일보"
+            }
+          ],
+          "span": "12.22~12.23",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "나이지리아, 니제르 추방 유목민 2만명 유입에 국경 일부 폐쇄",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE01SVFfZjlwR0RsbklPQzM3anF1aE1MakRXWGxqVDJGOURYSmYxdnF6aEI0azByNU8tZjIxdC0tNHdtR2dtTXdPMnlBREN4YzZMQXp6M3ZlOXdjd0xjbzdrT28wcVY?oc=5",
+              "source": "Dosya Haber",
+              "publishedAt": "2026-12-22T18:22:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "나이지리아, 아랍계 유목민 대거 유입에 니제르 국경 일부 폐쇄",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Odng4ejc1SHNmZU1tY0h2OGJDbDdJbElLVUhpVGVqQ0VDQXFST0RoekdZT1NxaTdDMFUxUlpLSGlYNWpudnZJY0JzQW1wSFNPN2EtNlk1UW1BeVHSAWBBVV95cUxOcVlTMkZCNXVWR1ZnaUczNjdkdm5mdE9nRXRNWVlZTmVNLUxQamFpbDdidEl3VHRxeGp0Z3RSX1Iyc3dLQ2dRWkRNelhfNGZiQzh0ejNqTENIOE1rLTBCcS0?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-22T17:55:44.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "나이지리아, 니제르 국경 일부 긴급 폐쇄…추방 아랍계 2만 명 유입에 비상",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zTm5abVhDb1JxYlNfeUZNMnVqNnUzTTVPVHRiVkJhSktZWmpveGJSendDb0JLLUZ4a0NkTkJ1ZWZGbTVwdldKR1Y0MDhadHNXYTd1OTlmTUdWMTBoV0ZJTDBRN0JmdDA?oc=5",
+              "source": "제민일보",
+              "publishedAt": "2026-12-22T12:47:50.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "李대통령 \"기득권 저항·부당한 압력에 주저 말고 정책 수단 과감히 발굴\"",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "李대통령 \"기득권 저항·부당 압력에 주저말고 창의적 정책수단 꿋꿋이 추진\"",
+              "source": "머니투데이"
+            }
+          ],
+          "span": "12.24",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "李대통령 \"기득권 저항·부당한 압력에 주저 말고 정책 수단 과감히 발굴\"",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1EZW40MDl0TmJMRXVhcEtPWF9uNC14SzFhOEd1dzhDcF9Pc3A0LTdrMTVzbjNiNWNCaVJmc1pxczZHRHBiTnhIalJkd3l6ZTA3UWRGdzAtTy1zZw?oc=5",
+              "source": "아주경제",
+              "publishedAt": "2026-12-24T05:15:48.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "李대통령 \"기득권 저항·부당 압력에 주저말고 창의적 정책수단 꿋꿋이 추진\"",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDMFBQRWNlUVNHX1J0SmJaS1pWT1VqdmJLNjNjTTBNeF92YW5ZY2NmYlNQMVJrNG9iVDRWb215SHd3LWVTT1BFTkwxcmlvakxqcjJyb21LV0RHclRVSHhmZzBBdnBBQl9raGxXWNIBckFVX3lxTE9UTE0wNk5VT2hrNTh5THJBVUV3STR6UXhtcmVLZ2lsTlBQYlN5NzZ2RklJWGxuY1JrSHFaR1ZYNGtSWF9ZTHd0cGJrWWs0amphRHE3NF9FbXZxT2lUMXVuME8zSWN0NjZoUDBGbFRPdHc3Zw?oc=5",
+              "source": "머니투데이",
+              "publishedAt": "2026-12-24T05:04:42.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "한은 노조, 지방이전 발표 하루 전 정부에 대화 촉구…\"모든 수단 동원해 저지\"",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "한은 노조, 지방 이전 발표 하루 앞두고 \"모든 수단 동원해 저지\"",
+              "source": "뉴스1"
+            }
+          ],
+          "span": "12.22",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "한은 노조, 지방이전 발표 하루 전 정부에 대화 촉구…\"모든 수단 동원해 저지\"",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qNlItdUpOd2NlNDYzMFRJUzlhYnNucjIyM3VEUVk3TU9KZ2RlMVNiaU9VLW55Z0pLSmF4UjUyR01PRDJwM1FuTkdNYXpKbGlCbmRWZ0JsTE9iZw?oc=5",
+              "source": "아주경제",
+              "publishedAt": "2026-12-22T08:59:58.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "한은 노조, 지방 이전 발표 하루 앞두고 \"모든 수단 동원해 저지\"",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE95YzhldVhSWTFqVmxuT0hsbWUzYURkTnQ2Q2E4RXVPNzBGVDNhUU5wWTBBRHkzMGd3QWJoTUtCNVRfdzVCaG5HXzBPb2MyQmpELUU1ag?oc=5",
+              "source": "뉴스1",
+              "publishedAt": "2026-12-22T08:14:31.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "부르키나파소 지도자, 서방에 경고: '아프리카를 내버려 두라'",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "12.24",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 1,
+          "articles": [
+            {
+              "title": "부르키나파소 지도자, 서방에 경고: '아프리카를 내버려 두라'",
+              "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZ21zdUVKcDkwaEtvYWNjYkY0UWhnRC1sSTRuV2FrUGxNQTJCZ0hLTXpKelQ0Y3VJaHFmRU1neTIwOFludWV3QWhRck5obkdfNFNWUDRsR2dTREUtZlhzNllMRlpHeUZUSmV6YWtFWDJvaEcwNm55Y1ctZlZHYTBqRnduSHc1Y3ZaTXlLdXdibTA?oc=5",
+              "source": "Vietnam.vn",
+              "publishedAt": "2026-12-24T13:08:57.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "이재명 대통령, 체감 민생 앞당길 정책 수단 주문",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "12.24",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 1,
+          "articles": [
+            {
+              "title": "이재명 대통령, 체감 민생 앞당길 정책 수단 주문",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBlNGNvTXE0NS03ZS1zN0NManV3Ulh6YUZjeXdSU0JtNVNzTHRkS2hlRmY2RF9XUkUyQXRTSDJXMEZJN25TaEg1YW05VQ?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-12-24T10:10:18.000Z",
+              "kind": "news"
+            }
+          ]
+        }
+      ]
     }
   }
 }

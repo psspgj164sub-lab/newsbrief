@@ -2,14 +2,14 @@
   "region": "middleEast",
   "label": "중동",
   "range": {
-    "from": "2026-12-18",
-    "to": "2026-12-24"
+    "from": "2026-12-19",
+    "to": "2026-12-25"
   },
-  "updatedAt": "2026-12-23T21:01:31.618Z",
+  "updatedAt": "2026-12-24T21:00:08.821Z",
   "ai": false,
-  "overview": "최근 1주 중동 관련 국내 언론 기사 166건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 0개, 정치 6개 이슈). 가장 많이 보도된 이슈는 정치 분야의 「트럼프, 이스라엘 신임 총리와 첫 회담…\"이란전 당장 계획 없어\"」(기사 20건)입니다.",
+  "overview": "최근 1주 중동 관련 국내 언론 기사 266건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 정치 분야의 「트럼프, 이스라엘 신임 총리와 첫 회담…\"이란전 당장 계획 없어\"」(기사 15건)입니다.",
   "stats": {
-    "articles": 166
+    "articles": 266
   },
   "themes": {
     "economy": {
@@ -18,22 +18,22 @@
       "keywords": [
         {
           "word": "미국",
-          "count": 13
+          "count": 11
         },
         {
           "word": "전쟁",
-          "count": 9
+          "count": 7
+        },
+        {
+          "word": "에너지",
+          "count": 7
         },
         {
           "word": "공격",
           "count": 7
         },
         {
-          "word": "급등",
-          "count": 6
-        },
-        {
-          "word": "에너지",
+          "word": "유가",
           "count": 6
         },
         {
@@ -41,12 +41,12 @@
           "count": 6
         },
         {
-          "word": "하락",
+          "word": "AI",
           "count": 5
         },
         {
-          "word": "국제유가",
-          "count": 4
+          "word": "하락",
+          "count": 5
         }
       ],
       "items": [
@@ -133,6 +133,38 @@
           ]
         },
         {
+          "title": "비트코인, 4만5000달러선 하회…이란 美 해상봉쇄 돌파 예고",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "비트코인 4만5000달러선 위태…이란 봉쇄 돌파 경고에 유가·금리 '이중 압박'",
+              "source": "디지털투데이"
+            }
+          ],
+          "span": "12.22",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "비트코인, 4만5000달러선 하회…이란 美 해상봉쇄 돌파 예고",
+              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1oWHAwZ0xmU2JQeDdRSHdrYkF2UHlGVG5KYTRiTVpxa0lXZTlHQzF1ZGJKYXNaN0xaQ3JyYTlhVkhaV2U2TnlNS3ZlbHhfZjk5?oc=5",
+              "source": "블루밍비트",
+              "publishedAt": "2026-12-21T23:43:51.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "비트코인 4만5000달러선 위태…이란 봉쇄 돌파 경고에 유가·금리 '이중 압박'",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Ua0lzN3UxcGY1bnI0STI5U3RJUXNqS0UwZEI5Ri0xdXB1MDEwbzZWcjFwU3EwRFpSclhVUE9ZT09OVEVsUU9GR0FjTEpVUGhlMlRNTkVPQ2RPZi1IYW1rMWN6NlVvMHpwWkFPdFRlMy1oUDA?oc=5",
+              "source": "디지털투데이",
+              "publishedAt": "2026-12-21T23:30:14.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
           "title": "전쟁 장기화 이란 경제 10.8% 역성장…에너지난도 심화",
           "summary": "",
           "whyItMatters": "",
@@ -165,38 +197,6 @@
           ]
         },
         {
-          "title": "중동 유조선 피격에…국제유가 4% 넘게 급등",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "국제유가, 중동 유조선 피격에 3% 안팎 급등",
-              "source": "헤럴드경제"
-            }
-          ],
-          "span": "12.17~12.18",
-          "days": 2,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "중동 유조선 피격에…국제유가 4% 넘게 급등",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kMEtyY3V1UlRKMG1UeWNFUUpGdFRGMlhKei1mTk84bGhrdElWa2ctMi1tM3Mxd2RKTVl5UlVuaHEyVlQxeENtd1F2Y20xSVFkN1hkd1JpNjItdw?oc=5",
-              "source": "한국경제",
-              "publishedAt": "2026-12-17T22:21:33.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "국제유가, 중동 유조선 피격에 3% 안팎 급등",
-              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1EY0ZYWWF3X3h2T2FqcEx6NDdKMk1vV0R4d0xyTkw1STZzQnpnbGl0Q1p5S29sQzBaa2hQN0tkSE1PM01jYjRqV3pwQmdraUsweHQyVFRB?oc=5",
-              "source": "헤럴드경제",
-              "publishedAt": "2026-12-16T21:18:17.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
           "title": "사볼라그룹, 사우디 증시서 3.41% 하락 마감",
           "summary": "",
           "whyItMatters": "",
@@ -224,7 +224,7 @@
           ]
         },
         {
-          "title": "유럽증시, \"이란 당장 공격 안 해\" 트럼프 발언에 따른 유가 하락과 함께 일제히 상승",
+          "title": "세계경제 흔든 美·이란 전쟁에 AI 위협까지 [2026 글로벌 10대 뉴스]",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
@@ -235,10 +235,10 @@
           "articleCount": 1,
           "articles": [
             {
-              "title": "유럽증시, \"이란 당장 공격 안 해\" 트럼프 발언에 따른 유가 하락과 함께 일제히 상승",
-              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB0OXdZRHBDVG83TmJ1eU5nR0dJVmRHZWVBcjJROEw4a2VnQzJDT2xKdUppbXNyb3JzbU5fSG1EbGEycThOemtVNy03RkhTaDU3Z0ZsN1MzMnNNbl85?oc=5",
-              "source": "뉴스핌",
-              "publishedAt": "2026-12-23T18:43:00.000Z",
+              "title": "세계경제 흔든 美·이란 전쟁에 AI 위협까지 [2026 글로벌 10대 뉴스]",
+              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1zcjlDcm5IRzZIYXFRZTM4VG9peVBnT015NmNjNFZPTHhNWTZoUUc4ZEFXWkpBRnNsVUxkNkU0cjdHQ1prRkFmUm1oUTFhX3NHMVHSAVNBVV95cUxNdkhEYkswREl0SUhjNkhDOENYeTFBQU1BRWpVMmNtUE1BSFA4bEJLUnZaQV81YmhrS3lwNUU0Xzd0WnVHd0RyUmdOTHFtZ0I0clZxSQ?oc=5",
+              "source": "서울경제",
+              "publishedAt": "2026-12-24T08:49:51.000Z",
               "kind": "news"
             }
           ]
@@ -248,117 +248,111 @@
     "war": {
       "label": "전쟁·안보",
       "summary": "",
-      "keywords": [],
-      "items": []
-    },
-    "politics": {
-      "label": "정치",
-      "summary": "",
       "keywords": [
         {
           "word": "트럼프",
-          "count": 57
+          "count": 38
         },
         {
           "word": "아이젠코트",
-          "count": 31
+          "count": 28
         },
         {
-          "word": "회담",
-          "count": 27
+          "word": "총리",
+          "count": 20
         },
         {
           "word": "네타냐후",
-          "count": 25
+          "count": 16
+        },
+        {
+          "word": "회담",
+          "count": 16
         },
         {
           "word": "공격",
-          "count": 18
-        },
-        {
-          "word": "계획",
-          "count": 16
+          "count": 14
         },
         {
           "word": "당장",
-          "count": 16
+          "count": 13
         },
         {
-          "word": "없어",
-          "count": 15
+          "word": "계획",
+          "count": 13
         }
       ],
       "items": [
         {
-          "title": "트럼프, 이스라엘 신임 총리와 첫 회담…\"이란전 당장 계획 없어\"",
+          "title": "트럼프, 이스라엘 신임 총리와 첫 회담…이란 군사행동 당장 계획없어",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "트럼프 대통령, 이스라엘 총리와 회담 이란 관련 \"당장 계획 없어\"",
-              "source": "NHKニュース"
+              "title": "트럼프, 이스라엘 신임 총리와 회담…\"당장 이란 관련 추가 군사 행동 계획 없어\"",
+              "source": "매일신문"
             },
             {
-              "title": "트럼프·아이젠코트 첫 회담… “이란전 당장 계획 없어”",
-              "source": "부산일보"
+              "title": "트럼프, 이스라엘 신임 총리 회담…\"이란 추가 공격 계획 없어\"",
+              "source": "매일일보"
             },
             {
-              "title": "아이젠코트 만난 트럼프 \"이란 공격 계획? 당장은 없다\"",
-              "source": "한국일보"
+              "title": "트럼프 “이란 당장 공격 계획 없다”…이스라엘 신임 총리와 첫 회동",
+              "source": "이데일리"
             }
           ],
-          "span": "12.23",
-          "days": 1,
+          "span": "12.22~12.23",
+          "days": 2,
           "hasPress": false,
-          "sourceCount": 18,
-          "articleCount": 20,
+          "sourceCount": 9,
+          "articleCount": 12,
           "articles": [
-            {
-              "title": "트럼프 대통령, 이스라엘 총리와 회담 이란 관련 \"당장 계획 없어\"",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBLZnY0eHBoSjlhUGRUaVVzQVduc3NZTTdhenhkX3JyWkllVHAxX1lpdEM2empxWjFHcmdpaFZhcVA1Z2FSYmVwT2J6WXhiMzZJMzB0RGt3eFhhZjRhdDVMSEtKTnNudHc?oc=5",
-              "source": "NHKニュース",
-              "publishedAt": "2026-12-23T10:18:10.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "트럼프·아이젠코트 첫 회담… “이란전 당장 계획 없어”",
-              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE81dTctcXd3S0pZY0hocWZlQktneUlVbXdPY1R6ODZwMG5wUmRBNlhKRWRtN09FSzIzajFsRVBmQnIwSWZGV0JKeWJVRVhjMGxrbThQZGlGeHpjdmN4MVg5eHh4Z0FGNVZCOV95VUVPR3cwdw?oc=5",
-              "source": "부산일보",
-              "publishedAt": "2026-12-23T08:55:50.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "아이젠코트 만난 트럼프 \"이란 공격 계획? 당장은 없다\"",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE84MlhtVlJvdmNsRTk2cW1xdFI4V0w2ajc2TUw4WHJSUEp1dktzUTREcmQwUTFXQXRwZFBEMXVIZXM0R1NCNzVJQmxfTEVsUWFJOThETGI3dGFmSkRCUWJYdmJZN21tenhuREhHNE9B0gFzQVVfeXFMUFBRNHNqOGYxT3g1RmtXcXZtUlNVOVI0SzBwb0ZyT2ZNejFacnJxLXBYVWdpOUVscmhRbjhlR3dqRGFaLXV4YThmX1IzY0FjUUU0V3hHMWswMEViZ0VOZmUyRHA2MXV2VkxENmN1U2E3bDlmaw?oc=5",
-              "source": "한국일보",
-              "publishedAt": "2026-12-23T08:47:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "트럼프, 이스라엘 신임 총리 회담…이란전 관련 \"당장 계획없어\"",
-              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9jOGxMdGY4Um81SHZkUFFsLWdHZ0ZiUDl3UVRwdGs5YjZCaG5NeV96d0hKU0hfc1B6Z3NkaGR2Y2p6R0ZqR2phVGNIY0FxV3Z2RGNGajIzNkNCeTA0M1lQTUc5eFhTZnZhOF9PUy1fQnrSAXBBVV95cUxPYzhsTHRmOFJvNUh2ZFBRbC1nR2dGYlA5d1FUcHRrOWI2QmhuTXlfendISlNIX3NQemdzZGhkdmNqekdGakdqYVRjSGNBcVd2dkRjRmoyMzZDQnkwNDNZUE1HOXhYU2Z2YThfT1MtX0J6?oc=5",
-              "source": "글로벌경제신문",
-              "publishedAt": "2026-12-23T07:33:34.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "아이젠코트, 취임 12일 만에 트럼프 만나···”이란 공격 당장 없다”",
-              "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtaXl2eC1ZcFlna2h3SDVNSE5oZXItZ2t3WUNPbFdBQkFEUHpSc202RjVYWWthTDFSWWluLTMtSzBEd0dIWUp6Uks0c3labXd2VjFqS2s4LVVpWWc0VFdN0gFfQVVfeXFMUG1peXZ4LVlwWWdraHdINU1ITmhlci1na3dZQ09sV0FCQURQelJzbTZGNVhZa2FMMVJZaW4tMy1LMER3R0hZSnpSSzRzeVptd3ZWMWpLazgtVWlZZzRUV00?oc=5",
-              "source": "경향신문",
-              "publishedAt": "2026-12-23T06:22:00.000Z",
-              "kind": "news"
-            },
             {
               "title": "트럼프, 이스라엘 신임 총리와 회담…\"당장 이란 관련 추가 군사 행동 계획 없어\"",
               "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1DOVNET283UUxhQm1PWUpoUHNsdmdqR3BXcmdvTE5HcG81Z0hjSHRQNWwzTWFsTzJIc09nTlQ3X0xfVXdvS25kVkxickQwU3V6NGsya2E0UTQ0NWkyZlRwckln?oc=5",
               "source": "매일신문",
               "publishedAt": "2026-12-23T06:02:17.000Z",
               "kind": "news"
+            },
+            {
+              "title": "트럼프, 이스라엘 신임 총리 회담…\"이란 추가 공격 계획 없어\"",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1qelVOSWs2YzVXNUNfS0VNS0hjMVZFUVppOUxnSE41ald5Q0RKR1NKSzhKc0pGVmp6MHB0eW4ybS1UMnlaTC1YcWQzdm9Cdm5ZTF9DWktsWGRkbHNpZzRWam1fMjc?oc=5",
+              "source": "매일일보",
+              "publishedAt": "2026-12-23T02:51:33.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프 “이란 당장 공격 계획 없다”…이스라엘 신임 총리와 첫 회동",
+              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcUJMd1RjNVBUZVdFTTduWjc5cmZTMVotdHdQU0ZOQzNTeHhVVk1yOHNiTUYwSWZsWFRzWlZvREFOUnR1QnY3WE5mckk2dFJwczRITldZblhVZUFhQmJDcy0tNDBPaDJMbW56emd0aDJkTklIN1VCMFZlWVZaUHpSaw?oc=5",
+              "source": "이데일리",
+              "publishedAt": "2026-12-23T02:36:21.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프 “이란 추가 공격 당장 계획 없어”…이스라엘 새 총리와 첫 회담",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NNUUwVGM5QWt1bk1iVG5QQ1VnMHNHblp5YmcyeWpKUXEwZnBBTjR6SVlhMnhVZXpTam9wOEdsa0l3WWVYbUQyTVV5N2tab0lJMWxiQzJIb0ZEM3JrODFNYWNDYUU?oc=5",
+              "source": "디지털데일리",
+              "publishedAt": "2026-12-23T01:38:14.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프, 이스라엘 신임 총리와 첫 회동…“이란에 즉각 행동 계획 없어”",
+              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBEeGtianNuTWRvQmFjdE1sR05abG9pYnpTWXRzbzFMdF9uUWRqbVNxSzBHdjBJRTh5LTJhbTdSaVRtd1hueno1VVVmdV83bnRf0gFTQVVfeXFMTURZNnBMX3JwUklLaTVLX19YY1BoaGVMTlI5UDdEUjB5d0N3UHJCa2luT2RlSjlGc3NibEI5QUd2cE1HazVxTXNINjZVUDhBd2pNWnM?oc=5",
+              "source": "VOA 한국어 홈페이지",
+              "publishedAt": "2026-12-23T00:54:30.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프, 이스라엘 신임 총리와 첫 회담…이란 군사행동 당장 계획없어",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4ya3VQdm52RlNiTmdxNXJwcWxfZlI2OFFXNGpHT3lwMlctclA4VFpRcDM0WFBrakdsM01Pc0xHQW56MkJYTzZaX3dWVzc2RTRuWjRqNGdNaGxubzRHMHAxQmgxNC1WUWtvMmF1NGRNdWxSWGM?oc=5",
+              "source": "스페셜타임스",
+              "publishedAt": "2026-12-23T00:27:25.000Z",
+              "kind": "news"
             }
           ]
         },
         {
-          "title": "네타냐후 \"미국 없이 이란 공습 준비…아이젠코트 총리가 취소\"",
+          "title": "네타냐후 \"미국 없이도 이란 공습 준비…아이젠코트 총리가 취소\"",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
@@ -371,15 +365,15 @@
               "source": "조선일보"
             },
             {
-              "title": "네타냐후 “미국 없이 대이란 공격 준비”···아이젠코트-트럼프 첫 회담 앞두고 진실 공방",
-              "source": "경향신문"
+              "title": "네타냐후 \"퇴임 직전 이란 공습 준비\"…아이젠코트 정부는 전면 부인",
+              "source": "더팩트"
             }
           ],
           "span": "12.22~12.23",
           "days": 2,
           "hasPress": false,
-          "sourceCount": 7,
-          "articleCount": 7,
+          "sourceCount": 10,
+          "articleCount": 10,
           "articles": [
             {
               "title": "네타냐후 “美 없이 이란 공습 준비, 아이젠코트가 취소” 진실 공방",
@@ -396,17 +390,612 @@
               "kind": "news"
             },
             {
-              "title": "네타냐후 “미국 없이 대이란 공격 준비”···아이젠코트-트럼프 첫 회담 앞두고 진실 공방",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13UHBub3Q0QnU4RmxiT0tBLW5fTjRaYmd3WlVaY2lab0lRSERRSDRtQ3U3VkNpdGdELWxkQzhmbmVqTzhscy1wa2ZuN2U0VE1UYXBrcDZEdzZXUdIBX0FVX3lxTE00cFZJSEV0VDY2dm1CR3BJUy1xYWlQTkVVWHd6X1BfVTU3UmcwUElMcXE5WUUzZlNBTUIyZV96clQ3Z3dhVmpCbkdIQThkcmdBLUZDQ0ctTmFTblAxZjVz?oc=5",
-              "source": "경향신문",
-              "publishedAt": "2026-12-22T07:24:00.000Z",
+              "title": "네타냐후 \"퇴임 직전 이란 공습 준비\"…아이젠코트 정부는 전면 부인",
+              "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5OeWhXUzFyaGJGeE13WjNqYjROU181NjFsc1haWE5kb1lVRFRfMktaa3BqQjdjdE0yTi1qanhKR3pldWFtTHd4dWI1NmF0alk1elJoYkZyMNIBUkFVX3lxTE9ibl81R3JFUkJSdEs0dW9zbFdkbTU3ZFRIc3VwNWZXd19adHVFREFqQ0J2Y2R5OE1SUURiTFJOcUhoWlBWNkdJbTNRN2VONW84VXc?oc=5",
+              "source": "더팩트",
+              "publishedAt": "2026-12-22T01:42:49.000Z",
               "kind": "news"
             },
             {
-              "title": "아이젠코트-트럼프 회담 앞두고…네타냐후 “美 없이 이란 공격 지시”",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8xd2VFeFBuNzd4bHI1N1A4XzR3c2ZZZ0xReXpGbFdDSUZTNzgzSlFVcHZBZEJITFdyV3hPVi1mVkN6dWJCcmxDanFJRTZiQm9wR0FyV05yMmYydEpla2JMMHRVY3VwREE2QUU4UVhn?oc=5",
+              "title": "네타냐후 “아이젠코트가 이란 공습 준비 취소” 주장…총리실 “중단한 적 없다”",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8zbFF1Z0hSSUU3N2xrNU1fcEU4azM2emt4OEpBdUQzRG13UzFmenBFeTVPUkdDUjZFWElBRWJVQUtsbG5Ja3hkdk5WNUFIS1VGa29Ic21n?oc=5",
+              "source": "위키트리",
+              "publishedAt": "2026-12-22T01:31:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "네타냐후 \"미국 없이도 이란 공습 준비…아이젠코트 총리가 취소\"",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE93UVNYbHAzel9JcGVSNWxXdEZ2TXVhY0V2NEF4eVRQVGdsSDc0UUpGdnluRDE1Yi0wOXU5b1ZuZVhDeW5HYWQxVjBwMm9FRW9LUldMbmNBNy03ekZTcDdRMlhHV0Fsb1l1NVE?oc=5",
+              "source": "SBS 뉴스",
+              "publishedAt": "2026-12-21T22:08:07.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "네타냐후 “미국 없이도 이란 공습 준비”…내일 미국과 회담",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sQnQ3bkVHUDhkN2tsbVNmdG9sdVVOa1VyamRQSGx5ZXdJWmdFUS0wOEw1U1FtQkxCdUkwODBCT2s2cEMwcVRSd3lFQWt1cnRTdTZ5ME9ZLWNLdFk?oc=5",
+              "source": "KBS 뉴스",
+              "publishedAt": "2026-12-21T21:32:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "트럼프·아이젠코트 첫 정상회담 \"이란 추가 공격 당장 계획 없어\"",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "트럼프·아이젠코트 첫 정상회담...\"당장 이란 추가 공격 없어\"",
+              "source": "YTN"
+            },
+            {
+              "title": "트럼프·아이젠코트 첫 회담… “이란전 당장 계획 없어”",
+              "source": "부산일보"
+            },
+            {
+              "title": "트럼프 \"이란에 당장 새 군사행동 계획 없다\"…아이젠코트와 첫 회담",
+              "source": "더팩트"
+            }
+          ],
+          "span": "12.22~12.24",
+          "days": 3,
+          "hasPress": false,
+          "sourceCount": 6,
+          "articleCount": 9,
+          "articles": [
+            {
+              "title": "트럼프·아이젠코트 첫 정상회담 \"이란 추가 공격 당장 계획 없어\"",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1neFdYX2ZQMFZlcTl4LTNhak9CNEoyV1ZNY1N5Ui1wYTd0MHFLYXd6c1FtdWNVUXZBcHNKcDVDSF8xREw0VHpVc0FKdGtLYzhmT3phSzR4azluUXdkRVNGZEQydnhtWXVVQkh1bUxLUQ?oc=5",
+              "source": "전남일보|진일보",
+              "publishedAt": "2026-12-23T22:53:40.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프·아이젠코트 첫 정상회담...\"당장 이란 추가 공격 없어\"",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5oOHBPbkF5Q0ctUkJBRUx4c1RXUVd2dkl0bE05UG03WmE2YWV6VTBqbDQxTXRodng4ODN5Z21HVWg0QTcwaWg5VTI4VFQ0N21DZ2Q3ZzVzOEthMnJreGc?oc=5",
+              "source": "YTN",
+              "publishedAt": "2026-12-23T15:21:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프·아이젠코트 첫 회담… “이란전 당장 계획 없어”",
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE81dTctcXd3S0pZY0hocWZlQktneUlVbXdPY1R6ODZwMG5wUmRBNlhKRWRtN09FSzIzajFsRVBmQnIwSWZGV0JKeWJVRVhjMGxrbThQZGlGeHpjdmN4MVg5eHh4Z0FGNVZCOV95VUVPR3cwdw?oc=5",
+              "source": "부산일보",
+              "publishedAt": "2026-12-23T08:55:50.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프 \"이란에 당장 새 군사행동 계획 없다\"…아이젠코트와 첫 회담",
+              "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9pLWhxd0hiMy1XODFzSXZhVHVfSHJwcUJrYXQ3eHpuRXYwWWctOEFCS3lHaFozS0dwVzFhZUdzUmJYYi1YWTEyejFzLVNRQUNoTENsaFBGb9IBUkFVX3lxTE11MDk0Q25meDVQcWNfWGxZNVFKT3NzU25JOGR2cnlxeVRBWkRiU2tab2xHWjM1OGJkY3pfbGxaNGFJZi11aEZVOVd1LW5RS01aN1E?oc=5",
+              "source": "더팩트",
+              "publishedAt": "2026-12-23T02:46:35.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프·아이젠코트 첫 정상회담…“당장 이란 공격 계획 없어”",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE80NFg4Ti1PRklidXJlSnRGSm1uUy1zcDE5TU9Cd0h5UmtKN1JlOVEwSUdrd1pkbjR6WndXZzQ4S0laMGdGY01iZnZ1cVFHUVlCWWNtckVn?oc=5",
+              "source": "뉴스21 통신",
+              "publishedAt": "2026-12-23T01:44:24.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프-아이젠코트 첫 대면회담...\"이란 공격 즉각적인 계획 없어\"",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9MY3JzVk1la2tQU245Q1JoZXo1SWZxQnh2UktJSkNKNVJIb2JwUVl3YTdQb1hRb19mYkw5aUd2NzFIMXhWOHM3cTJtMmFwS1QwRGFJR1RJbXctUklwZHNjS0I1cVNnbGFsSzJN?oc=5",
+              "source": "SPN 서울평양뉴스",
+              "publishedAt": "2026-12-23T01:39:15.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "美, 사우디에 미사일경보·위성통신 체계 판매 승인…후티 대응 지원",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "美, 사우디에 120억 달러 미사일경보·위성통신 승인…경쟁입찰",
+              "source": "https://www.sisaworld.kr/"
+            },
+            {
+              "title": "미, 사우디에 위성 탄도미사일 경보시스템 판매 승인",
+              "source": "MBC 뉴스"
+            }
+          ],
+          "span": "12.22~12.24",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "美, 사우디에 120억 달러 미사일경보·위성통신 승인…경쟁입찰",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAtVXpFdk5OQ19sOWtwLTFUbGRkLVlvVEdiVjdRLUVRVmFiTGJsWHlXTzFla01RYnptbVp1WmU0TzN2cXA1WGtEZGZQZ2VGM0t6d2JhOHp6YkstRWloV3p0TFBDeUhKcXVLZ1E?oc=5",
+              "source": "https://www.sisaworld.kr/",
+              "publishedAt": "2026-12-24T12:34:30.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "美, 사우디에 미사일경보·위성통신 체계 판매 승인…후티 대응 지원",
+              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5obGZ0Z0JjbHNna3hpUUpIdzJxdGpmNS1lanY2T0praVlwbkFJWmYtU2hIMHFudWRVdmFXNTF6YWFPMlV0cHFYVUxNcEVoSXZweTF5aVo4dG0?oc=5",
+              "source": "뉴스1",
+              "publishedAt": "2026-12-22T03:31:26.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "미, 사우디에 위성 탄도미사일 경보시스템 판매 승인",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1HeXhENmdrY21ReXZ5SGRqQnVncGFBMzdHYWd0MmNxNHJ1WG51TTBUcmdsenlrRUJCazVndDMwcFlJeGdLbkNFdkxSdkppbU4tb3k3Y1NBY1NpVGh4NVN1Zkd4a0ZEVGVjY1ZKR3Y1VlZURHBIQmfSAXZBVV95cUxQUmo1UFlGQ1lOQmhpNks2dFpkSXo5VEFGVGV4YkVSRVd0WFR2Q3R2aEJES043ak5ETXlsd05hUUQ1eDQzRXZaZ1Iza0tMVTJVTG1wa2dOUVM3S3BOb1hpMG9td1dOZXczaExmb19lT0owUXg3a29R?oc=5",
+              "source": "MBC 뉴스",
+              "publishedAt": "2026-12-22T02:05:04.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "이란 \"미국이 영공 침범…쿠웨이트 미군기지 공격\"",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "이란 “美 영공 침범”…쿠웨이트 미군 패트리엇 겨냥해 미사일 발사",
+              "source": "OBC 뉴스"
+            }
+          ],
+          "span": "12.22~12.23",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "이란 \"미국이 영공 침범…쿠웨이트 미군기지 공격\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YYVF3andrWkdGV01nd0liNXF0SHFhMjJNeFNSdXhiMjhZOTlNOGpuUnVTNWdvUmhrOThpUHpFN2FVc0t1U0E0aGItY01lZDltRHVpTnM5OXBpM0HSAWBBVV95cUxQX3N4Z2d0aVF6U3RpQ2lHN2k4QV9kQWZJVTJ2dkU2dExndnphN2E0czNmLUhVd3h6cXA4dzl3eWtySnAyNG9FajJJdVdodWJ2cTRlN0gxWWdOOW90ejlNWFg?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-22T20:34:01.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "이란 “美 영공 침범”…쿠웨이트 미군 패트리엇 겨냥해 미사일 발사",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBkOUpDcHc1SkdDWm5KcThfYzgtRDJlTWp1ZWZUUVBCdVQ1NUZqWHkzTTZMME5INjdqQmNxT1pEc3pTOXZBWnFwaTdaZFRpMmttZGZYZmxoT3M2N01vRUQtUl9SbkE5YUkyeWc?oc=5",
+              "source": "OBC 뉴스",
+              "publishedAt": "2026-12-22T02:50:51.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "이란 \"미국이 영공 침범해…미군 쿠웨이트 기지 공격\"(종합)",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCdUVyNmx2YmFUaGVMNHlMZm9ycFhLU0RRQmVmUlJ0TVpQSEFlMEtjZWNrM1l2aFhJS1dSQm9sMnl0Tkxnd0tzTmpCYmhiYmZta3U0Yi1iTWh2T2fSAWBBVV95cUxOMW5xQmZRVzV2V0JncG9yNEh0UVV0T3ZFX01IUm1GUVd2WTdrOEdVZUlBalZJazl2NVlacW5KRGNtUV9nTW9QZEJsMTVzSHUzTlVUcHVLVW5oYUpKbHBRaTM?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-21T23:38:47.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "이스라엘 새 총리, 트럼프와 이란 공동 대응 합의…군사원조 중단엔 우려",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "트럼프, 이스라엘 새 총리에 “군사원조 더는 필요 없어”…이란 공격도 ‘NO’",
+              "source": "이데일리"
+            }
+          ],
+          "span": "12.23",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "이스라엘 새 총리, 트럼프와 이란 공동 대응 합의…군사원조 중단엔 우려",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1rYzFSVnVES2drcGNBdFhaU0FRdzZlQkVPX01IN0k0Qm12cy1Xd0o4ejBFa2s3c0V1YUh1QnVQb2t0enp5UE1BZlNrTjF4dkZ5dFdLaURWYlFUTE56d0phWFpxY2psWWJsYnc?oc=5",
+              "source": "https://www.sisaworld.kr/",
+              "publishedAt": "2026-12-23T13:26:05.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프, 이스라엘 새 총리에 “군사원조 더는 필요 없어”…이란 공격도 ‘NO’",
+              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbXYySU5VTy1lUjhVY1BCeGtvakFna09XWGVUUy1iN3BZLWhXUGxzVGxMSHFKaDA3dVVVbDhpLVgtc2ttTVhNVC1CUGxHc3B2MHpmRmlYazdhTkFvbnJOLS05ZUJrd19NTHlsYmlpTW9fMm5Ic1g3M2VuSFJuTGY4WQ?oc=5",
+              "source": "이데일리",
+              "publishedAt": "2026-12-23T05:54:52.000Z",
+              "kind": "news"
+            }
+          ]
+        }
+      ]
+    },
+    "politics": {
+      "label": "정치",
+      "summary": "",
+      "keywords": [
+        {
+          "word": "트럼프",
+          "count": 59
+        },
+        {
+          "word": "아이젠코트",
+          "count": 30
+        },
+        {
+          "word": "회담",
+          "count": 24
+        },
+        {
+          "word": "공격",
+          "count": 23
+        },
+        {
+          "word": "당장",
+          "count": 22
+        },
+        {
+          "word": "계획",
+          "count": 20
+        },
+        {
+          "word": "없어",
+          "count": 18
+        },
+        {
+          "word": "네타냐후",
+          "count": 18
+        }
+      ],
+      "items": [
+        {
+          "title": "트럼프, 이스라엘 신임 총리와 첫 회담…\"이란전 당장 계획 없어\"",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "트럼프 대통령, 이스라엘 총리와 회담 이란 관련 \"당장 계획 없어\"",
+              "source": "NHKニュース"
+            },
+            {
+              "title": "트럼프, 이스라엘 신임 총리 회담…이란전 관련 \"당장 계획없어\"",
+              "source": "글로벌경제신문"
+            },
+            {
+              "title": "트럼프, 이스라엘 신임 총리와 회담…\"당장 이란 관련 추가 군사 행동 계획 없어\"",
+              "source": "매일신문"
+            }
+          ],
+          "span": "12.23",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 14,
+          "articleCount": 15,
+          "articles": [
+            {
+              "title": "트럼프 대통령, 이스라엘 총리와 회담 이란 관련 \"당장 계획 없어\"",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBLZnY0eHBoSjlhUGRUaVVzQVduc3NZTTdhenhkX3JyWkllVHAxX1lpdEM2empxWjFHcmdpaFZhcVA1Z2FSYmVwT2J6WXhiMzZJMzB0RGt3eFhhZjRhdDVMSEtKTnNudHc?oc=5",
+              "source": "NHKニュース",
+              "publishedAt": "2026-12-23T10:18:10.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프, 이스라엘 신임 총리 회담…이란전 관련 \"당장 계획없어\"",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9jOGxMdGY4Um81SHZkUFFsLWdHZ0ZiUDl3UVRwdGs5YjZCaG5NeV96d0hKU0hfc1B6Z3NkaGR2Y2p6R0ZqR2phVGNIY0FxV3Z2RGNGajIzNkNCeTA0M1lQTUc5eFhTZnZhOF9PUy1fQnrSAXBBVV95cUxPYzhsTHRmOFJvNUh2ZFBRbC1nR2dGYlA5d1FUcHRrOWI2QmhuTXlfendISlNIX3NQemdzZGhkdmNqekdGakdqYVRjSGNBcVd2dkRjRmoyMzZDQnkwNDNZUE1HOXhYU2Z2YThfT1MtX0J6?oc=5",
+              "source": "글로벌경제신문",
+              "publishedAt": "2026-12-23T07:33:34.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프, 이스라엘 신임 총리와 회담…\"당장 이란 관련 추가 군사 행동 계획 없어\"",
+              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1DOVNET283UUxhQm1PWUpoUHNsdmdqR3BXcmdvTE5HcG81Z0hjSHRQNWwzTWFsTzJIc09nTlQ3X0xfVXdvS25kVkxickQwU3V6NGsya2E0UTQ0NWkyZlRwckln?oc=5",
+              "source": "매일신문",
+              "publishedAt": "2026-12-23T06:02:17.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프, 이스라엘 신임 총리와 첫 회담…\"이란전 당장 계획 없어\"",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QNVdqY0E0R002VDMyWDZsU1lwWVk0MFE3NW5xNTh5Y1dLdlNDWkRWaEN1TlZla1dQSXNfNk5yVVJWYk85OGpnd0dESXotZUFJbjRISlV5c1JIQQ?oc=5",
+              "source": "파이낸셜뉴스",
+              "publishedAt": "2026-12-23T05:29:03.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프, 이스라엘 신임 총리 회담…\"이란 추가 공격 계획 없어\"",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1qelVOSWs2YzVXNUNfS0VNS0hjMVZFUVppOUxnSE41ald5Q0RKR1NKSzhKc0pGVmp6MHB0eW4ybS1UMnlaTC1YcWQzdm9Cdm5ZTF9DWktsWGRkbHNpZzRWam1fMjc?oc=5",
+              "source": "매일일보",
+              "publishedAt": "2026-12-23T02:51:33.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프 “이란 당장 공격 계획 없다”…이스라엘 신임 총리와 첫 회동",
+              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcUJMd1RjNVBUZVdFTTduWjc5cmZTMVotdHdQU0ZOQzNTeHhVVk1yOHNiTUYwSWZsWFRzWlZvREFOUnR1QnY3WE5mckk2dFJwczRITldZblhVZUFhQmJDcy0tNDBPaDJMbW56emd0aDJkTklIN1VCMFZlWVZaUHpSaw?oc=5",
+              "source": "이데일리",
+              "publishedAt": "2026-12-23T02:36:21.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "국제유가, 트럼프 '당장 이란 공격 계획없다' 발언에 3%대 급락",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "국제유가, 트럼프 `당장 이란 공격 계획없다` 발언에 3％대 급락",
+              "source": "서울특별시 미디어재단 TBS"
+            },
+            {
+              "title": "트럼프 \"당장 이란 공격 계획 없다\" 발언에 국제유가 급락",
+              "source": "YTN"
+            },
+            {
+              "title": "트럼프 \"이란 즉각 행동 계획 없어\" 발언에 국제 유가 3% 하락",
+              "source": "VOA 한국어 홈페이지"
+            }
+          ],
+          "span": "12.23~12.24",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 8,
+          "articleCount": 8,
+          "articles": [
+            {
+              "title": "국제유가, 트럼프 `당장 이란 공격 계획없다` 발언에 3％대 급락",
+              "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQlBjbTE1YkV1U2szX1NyMENobG1taG8xWFAxX2hlNzVVZUZWUGpLcHpuMlZJWEMzUzNRSDhhV2lwSXFPS3d1R1hHS09fNkVvNFZGWkV6Um8wUE1zdmVsTHF5QXZUVkNoSFlCVjRJVG9idkFlckJLMFhOeWlIZmZjUTN1UUtyT1F4?oc=5",
+              "source": "서울특별시 미디어재단 TBS",
+              "publishedAt": "2026-12-24T02:34:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프 \"당장 이란 공격 계획 없다\" 발언에 국제유가 급락",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02aFFrMjNPeXFvb1JRNzNLeDZLSHJSRmxzVG4xWnkwTmw4UkQ5enBibUdmRTkzazRXREJwUVc4UDR5TUxORzdCNUd5aExrZ3JsanE0TGVPaTFHb2k5MVVFNm1xbllSMXQxbVByc3pEWG9TamwtbHc?oc=5",
+              "source": "YTN",
+              "publishedAt": "2026-12-23T21:23:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "국제유가, 트럼프 '당장 이란 공격 계획없다' 발언에 3%대 급락",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vRlBjVGg2SlhrUWoxQVFNZ3RrakpNY253dmIwZTlkNEtLTjhJQkV6a1FwZkxiWDJ2MmZBNVozWTkxWVVnOXp2d0RpNXY2a2Zybm85SktfUldWOGvSAWBBVV95cUxQbVVyX0NiV0VlcW1qRWsyZzdaUUU5dXVraktaUTlIR0EyRy1iXzZoaENzYVN4NjA4ajN4MVlRMWNRSW54SXlBWURMS3l4RFZSSzlHdlFSTTg0TEVnRURIZGI?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-23T20:42:32.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프 \"이란 즉각 행동 계획 없어\" 발언에 국제 유가 3% 하락",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5vTHBBanprV3dESGFZTnVwbFozdzRqLWswdTdEdmlXZVlnVUJhYlZpejJPckNETkJ3WHRHYjRhVUhfbG1HbzZ4V3Y2VVNQdlhJSWNWczFTRzFESmM10gFfQVVfeXFMT1U5SnJFRW9hTTlxNkF2TkR1NGhwMmc4YTBiNXlDUVlzUEtyNkc3dy1ZT0hkMzl5RDlkdkVLNFRPZnlaV2JQSWs5WkpSVnFtdVI5Nm9nOEFBLVd2YXphRk0?oc=5",
+              "source": "VOA 한국어 홈페이지",
+              "publishedAt": "2026-12-23T16:41:09.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "이스라엘 새 총리 만난 트럼프 \"당장 이란 공격계획 없어\"",
+              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1dFNFcF9jdmg3eTNTaUh0VXV2WmUtRHlTYXoxMjNMdlF2Vk5QYmxNcmRhdDd1Tnl3ZlhrMDZDN1JSREUwYVNIR2k0TnNnZ2Zfemc?oc=5",
+              "source": "매일경제",
+              "publishedAt": "2026-12-23T08:46:18.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프, 이스라엘 새 총리와 첫 회담⋯“이란 추가 공격 당장 계획 없어”",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBlQnpQbkNHUlRYX0N3bzNpeFljdHBnaGt3UFdUdTZ5V0lmVy1IVVY1YUo0Z0UyazNaNXRJOEJMUGFzTUNySDdpWVU5WkFsWVZZQWNRag?oc=5",
+              "source": "이투데이",
+              "publishedAt": "2026-12-23T06:19:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "트럼프·아이젠코트 첫 정상회담 \"이란 추가 공격 당장 계획 없어\"",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "트럼프·아이젠코트 첫 회담… “이란전 당장 계획 없어”",
+              "source": "부산일보"
+            },
+            {
+              "title": "미-이스라엘 정상회담‥\"이란 공격 당장 계획 없어\"",
+              "source": "MBC 뉴스"
+            },
+            {
+              "title": "트럼프·아이젠코트 첫 정상회담…“당장 이란 공격 계획 없어”",
+              "source": "뉴스21 통신"
+            }
+          ],
+          "span": "12.23~12.24",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 7,
+          "articleCount": 7,
+          "articles": [
+            {
+              "title": "트럼프·아이젠코트 첫 정상회담 \"이란 추가 공격 당장 계획 없어\"",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1neFdYX2ZQMFZlcTl4LTNhak9CNEoyV1ZNY1N5Ui1wYTd0MHFLYXd6c1FtdWNVUXZBcHNKcDVDSF8xREw0VHpVc0FKdGtLYzhmT3phSzR4azluUXdkRVNGZEQydnhtWXVVQkh1bUxLUQ?oc=5",
+              "source": "전남일보|진일보",
+              "publishedAt": "2026-12-23T22:53:40.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프·아이젠코트 첫 회담… “이란전 당장 계획 없어”",
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE81dTctcXd3S0pZY0hocWZlQktneUlVbXdPY1R6ODZwMG5wUmRBNlhKRWRtN09FSzIzajFsRVBmQnIwSWZGV0JKeWJVRVhjMGxrbThQZGlGeHpjdmN4MVg5eHh4Z0FGNVZCOV95VUVPR3cwdw?oc=5",
+              "source": "부산일보",
+              "publishedAt": "2026-12-23T08:55:50.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "미-이스라엘 정상회담‥\"이란 공격 당장 계획 없어\"",
+              "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE54SFpUdk9RaXFZRS1UMVpDVEh0TzV2eHF1MEdKb0s5Y3BVeC1tZFZpS292aV9ad2tUOXIwcnJrZzg4X05QazY1QTQwLUlxYzllSUdVRGM2T2FTbXl3WGdrOHhJSHhyUEhpOXBnbHp3TmlhM2tqamM0Nktn0gF6QVVfeXFMTklHX2d5em0yYjBHaGtjQ2c5UEU5SHgtN1ptM1pWMHZGV1pSaTdranhPVVU4T2FlOGtLR3JHVkIzTWoyN094Y1pYbXZnZ0F2Y245NlEyd0t0eUZremxwRzVldjkxa1Iya0pNUG1FeUh0MmZ6QkJKbjZoY0E?oc=5",
+              "source": "MBC 뉴스",
+              "publishedAt": "2026-12-23T06:29:40.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프·아이젠코트 첫 정상회담…“당장 이란 공격 계획 없어”",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE80NFg4Ti1PRklidXJlSnRGSm1uUy1zcDE5TU9Cd0h5UmtKN1JlOVEwSUdrd1pkbjR6WndXZzQ4S0laMGdGY01iZnZ1cVFHUVlCWWNtckVn?oc=5",
+              "source": "뉴스21 통신",
+              "publishedAt": "2026-12-23T01:44:24.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프-아이젠코트 첫 대면회담...\"이란 공격 즉각적인 계획 없어\"",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9MY3JzVk1la2tQU245Q1JoZXo1SWZxQnh2UktJSkNKNVJIb2JwUVl3YTdQb1hRb19mYkw5aUd2NzFIMXhWOHM3cTJtMmFwS1QwRGFJR1RJbXctUklwZHNjS0I1cVNnbGFsSzJN?oc=5",
+              "source": "SPN 서울평양뉴스",
+              "publishedAt": "2026-12-23T01:39:15.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프-아이젠코트, 첫 회담…“이란 공격, 당장 계획 없어”",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5seEhQaUJneGlHQjZ5RU1VQmpDRmdmc244bTllMC1seUhTb0stbEN4Wm5EMkE2OVdwS2RtelV4Y0ZHOFVscElsM0ptaTZOQVh4ZUZhSEYtenlTR0k?oc=5",
+              "source": "KBS 뉴스",
+              "publishedAt": "2026-12-23T00:39:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "트럼프, 이스라엘 새 총리와 첫 회담...이란·가자지구 문제 논의",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "아이젠코트 이스라엘 총리 트럼프와 첫 회담…이란·하마스 논의",
+              "source": "뉴스웍스"
+            },
+            {
+              "title": "트럼프, 이스라엘 새 총리와 첫 회담… 이란 대응·가자 평화안 등 논의 : 국제",
+              "source": "크리스천투데이"
+            },
+            {
+              "title": "트럼프, 아이젠코트 이스라엘 총리와 첫 회담…“이란 즉각 공격 계획 없다”",
+              "source": "아시아투데이"
+            }
+          ],
+          "span": "12.22~12.24",
+          "days": 3,
+          "hasPress": false,
+          "sourceCount": 6,
+          "articleCount": 6,
+          "articles": [
+            {
+              "title": "아이젠코트 이스라엘 총리 트럼프와 첫 회담…이란·하마스 논의",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1hRlNTbWVvWkIxRzFfU3pJYXFzREw5YXp6cm9hblk0enlPQUhnUHh5Z1pHMG5sNzV5eV9KMldBN0MtM29YRWRTTHhvNGdYcFhXQlhFajItT1F2S05WZ0hnaVBCRHVDTmd2VGVza291QdIBc0FVX3lxTE9PSXJrcEc2TjV3V0RZdWtxN0x6aVl3Tng1WlNFT1F6LXQ1OFhCVTlvYllxVm1TMDN5c21UOWhaRkFqRHgwSUR3cUZ5N3pFN0c0Um1GbGdWajJ1RDhMcm16a1JfM2RmS1BzUUh0OUNpaUk3VEk?oc=5",
+              "source": "뉴스웍스",
+              "publishedAt": "2026-12-24T02:19:55.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프, 이스라엘 새 총리와 첫 회담… 이란 대응·가자 평화안 등 논의 : 국제",
+              "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1za1NkQmxhMEV0cl80eTU1OFZwZk1NRkVaeHd0SUstMUMta24xV3dCR1NzUFN4d1NkMjRJdEhaRUtmRkFqUVExTk5kNHZNWnJtTFdTc3hiYw?oc=5",
+              "source": "크리스천투데이",
+              "publishedAt": "2026-12-23T07:56:20.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프, 아이젠코트 이스라엘 총리와 첫 회담…“이란 즉각 공격 계획 없다”",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1QNml0RDFjT21jVVlCQ0dObFNXQVBZNDdpVm5lbmgxbWd5OUVsUlBkdGl2TktYUHMyTmxKRGprSklxZjBkVGhkNTU4OHNibXB0R2syUEJJMnBfZ2Y5VGphQ3ZSRFFzY0xNVGVlVkpn?oc=5",
               "source": "아시아투데이",
-              "publishedAt": "2026-12-22T04:45:11.000Z",
+              "publishedAt": "2026-12-23T05:12:23.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프, 이스라엘 새 총리와 첫 회담...이란·가자지구 문제 논의",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ybldtRjltckh1LXRJdkpZM0lxcmdnaFZJUTFoN2xMd05NWlY1SVc1Q3ZzRUI0NldwTXpnVXAwVER1WkRIT0ZEa0daazR2c2g5OGoyU0MxSFF0dU80T29BbA?oc=5",
+              "source": "KBC광주방송",
+              "publishedAt": "2026-12-23T00:21:09.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "아이젠코트, 트럼프와 첫 회담 위해 미국행… \"이란 핵 대응 집중\"",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1XR2NKaGlJOWFJNEcwWTdWUWZQelBJQzM1enVhWkVvN1VTN3V4X1pzcWhLVVFyZ0U4RGZpMVdwblhDbGROQ3R1dVZjQlJoZEdzUUtLcVhCV2pJUkg1ME1CQ0V0UFNmWGFHRnk5UzFn0gFzQVVfeXFMTjd0X1I0a1hCamZTRXZ6d0VrSDJNM0N0akNYQk9aZzRaUGo4UDF3alhRMTNhUjRRaGJhR1NVLUNNTXhoWnpnYV9MQXVIdzM4NVEwckxJT25XWlFrNlc0dWhXclJpeXd6TzdWcU4ySE9VWlZ4RQ?oc=5",
+              "source": "한국일보",
+              "publishedAt": "2026-12-22T08:52:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프, 이스라엘 새 총리와 첫 대면…이란 전쟁 대응 논의",
+              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdlBUUzFjZnJ6ZVoyWWFWZF9kTXhZOTFWUGUwZ0ZzMkZJRVVEeUdfbHQyNGdvUkh6blZzY3lMZmFLaTJWV2ZOMl9MMk1OUEs1MTA4cjhGeGUzTXB1cGdiZHBZNFRuN0taU2lteGNOaUwyM2NDbWhUbWkzWnBxU1NlMw?oc=5",
+              "source": "이데일리",
+              "publishedAt": "2026-12-22T02:38:10.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "트럼프 \"이란 타격 급한일 아냐\"…아이젠코트 만난뒤 신중 기류",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "트럼프 \"이란 타격 급한 일 아냐\"‥아이젠코트 만난 뒤 신중 기류",
+              "source": "MBC 뉴스"
+            },
+            {
+              "title": "아이젠코트 만난 트럼프 \"이란 공격 계획? 당장은 없다\"",
+              "source": "한국일보"
+            },
+            {
+              "title": "아이젠코트, 취임 12일 만에 트럼프 만나···”이란 공격 당장 없다”",
+              "source": "경향신문"
+            }
+          ],
+          "span": "12.23~12.24",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 4,
+          "articleCount": 4,
+          "articles": [
+            {
+              "title": "트럼프 \"이란 타격 급한 일 아냐\"‥아이젠코트 만난 뒤 신중 기류",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XY0tNNjktOGJiS25lWkhRNUVyclNCMEY3cDk4T3BwU3JBRjNnZGlJc3VUNGtNa0RPTWVpNDJHOVRYTHVHbE93VlhMNzdoZW1mZVNlV3paUnZkNFZLdjRPamRNaHNzc2JpemdMUGJHbzNrd0lyZFHSAXZBVV95cUxOZEF6NUpiZTd3VV9WZEdoQ2JjemtsbVZpaktKdFlCMi1sN01PSFNteUxyb2p0VGZ0TUdJYnIyM1NobThaZldyVEZMWGNWT3Bra2d6N1ZxNkt4aDJpQzkyanRkZ2pMYzBWSmdKNTBTeU1WUWN0LWxB?oc=5",
+              "source": "MBC 뉴스",
+              "publishedAt": "2026-12-24T07:56:36.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프 \"이란 타격 급한일 아냐\"…아이젠코트 만난뒤 신중 기류",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TSl8zTUVvUS1vd2RQYTM5cld5RkFNbzZEbVRVa3F2Sk0zYmlsaGhrU1dMQV91RlNmWk1vSUtmOUFTWGh4cFZkaGhIcU80Nm5CdnpWMUhpRW5KYkXSAWBBVV95cUxQTmJhbFpMTVE2c3BKaWxEY1lHaTdqQU45MVF1c203YWU4X2hIVXNvRml2VVhleVJFTG1SelBSY0FPZjZMU3AxVTNtYXJVclVzNFUwdVluNEstT0FCV1N3SkY?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-24T07:02:04.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "아이젠코트 만난 트럼프 \"이란 공격 계획? 당장은 없다\"",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE84MlhtVlJvdmNsRTk2cW1xdFI4V0w2ajc2TUw4WHJSUEp1dktzUTREcmQwUTFXQXRwZFBEMXVIZXM0R1NCNzVJQmxfTEVsUWFJOThETGI3dGFmSkRCUWJYdmJZN21tenhuREhHNE9B0gFzQVVfeXFMUFBRNHNqOGYxT3g1RmtXcXZtUlNVOVI0SzBwb0ZyT2ZNejFacnJxLXBYVWdpOUVscmhRbjhlR3dqRGFaLXV4YThmX1IzY0FjUUU0V3hHMWswMEViZ0VOZmUyRHA2MXV2VkxENmN1U2E3bDlmaw?oc=5",
+              "source": "한국일보",
+              "publishedAt": "2026-12-23T08:47:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "아이젠코트, 취임 12일 만에 트럼프 만나···”이란 공격 당장 없다”",
+              "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtaXl2eC1ZcFlna2h3SDVNSE5oZXItZ2t3WUNPbFdBQkFEUHpSc202RjVYWWthTDFSWWluLTMtSzBEd0dIWUp6Uks0c3labXd2VjFqS2s4LVVpWWc0VFdN0gFfQVVfeXFMUG1peXZ4LVlwWWdraHdINU1ITmhlci1na3dZQ09sV0FCQURQelJzbTZGNVhZa2FMMVJZaW4tMy1LMER3R0hZSnpSSzRzeVptd3ZWMWpLazgtVWlZZzRUV00?oc=5",
+              "source": "경향신문",
+              "publishedAt": "2026-12-23T06:22:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "네타냐후 \"퇴임 직전 이란 공격 준비…새 정부가 취소\" 주장",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "네타냐후 \"퇴임 전 이란 공습 준비, 새 총리가 취소\"",
+              "source": "조선일보"
+            },
+            {
+              "title": "네타냐후 \"미국 없이 이란 공습 준비…아이젠코트 총리가 취소\"",
+              "source": "연합뉴스TV"
+            },
+            {
+              "title": "네타냐후 \"퇴임 직전 이란 공격 지시…새 정부가 취소\"",
+              "source": "뉴시스"
+            }
+          ],
+          "span": "12.22~12.23",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 4,
+          "articleCount": 4,
+          "articles": [
+            {
+              "title": "네타냐후 \"퇴임 전 이란 공습 준비, 새 총리가 취소\"",
+              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUU9ETl9uNF9Cc01OZEFTRjNTN2lzYU9GeXhNN05adkZyNHRtLXc2MmV3eWZTU1hlckg3Q2FRZW1FMGpBQVRWS1lwTTc0a0RtT21Scy1qUTZPTHZsX1ZvT3g3TEEtZDIyZklhWTM2VW52dy12aFpNM3ZOWUpnNUZ6LWVKblRROGItdnpNRzBoT0steHZsdzM4d2RiWGZxUQ?oc=5",
+              "source": "조선일보",
+              "publishedAt": "2026-12-22T15:42:30.000Z",
               "kind": "news"
             },
             {
@@ -422,238 +1011,12 @@
               "source": "연합뉴스TV",
               "publishedAt": "2026-12-21T20:59:00.000Z",
               "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "트럼프 \"아이젠코트와 네타냐후, 이란 문제선 쌍둥이 같아\"",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "트럼프 “아이젠코트·네타냐후, 이란 문제에 ‘쌍둥이’”",
-              "source": "KBS 뉴스"
             },
             {
-              "title": "트럼프 \"아이젠코트와 네타냐후, 이란 문제선 '쌍둥이' 같아\"",
-              "source": "연합뉴스"
-            },
-            {
-              "title": "네타냐후 떠난 이란전 향방은…트럼프·아이젠코트 첫 정상회담",
-              "source": "중앙일보"
-            }
-          ],
-          "span": "12.23~12.24",
-          "days": 2,
-          "hasPress": false,
-          "sourceCount": 6,
-          "articleCount": 6,
-          "articles": [
-            {
-              "title": "트럼프 \"아이젠코트와 네타냐후, 이란 문제선 쌍둥이 같아\"",
-              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9SaG80T25zTmpodHVEZXFHRDByMTI5dFVHZGN1MFlFWW1wdW1nc0ttQ2lkLW1maUp5YU95ZlNhaXRUd01ZS1o5TXlPZWVaSU80clJVQmZGeTZfNTdnTk00aHA5MUtUbWJaQWY1cUpFdEJvUTBpZXfSAXZBVV95cUxPcURLTUg4MmpZOGp6SkF3Q19TeF81MDhSODByTWdYcENVVmFWbGx5THNTTVlGamRXZXVxWE9DS2tfSUNSaWR4S1pUUDBqaDZCOTlldV9VT0RpSFBFcldFb2tad0hyN0VWWThpZFJNQzY2Zkp3Vk9R?oc=5",
-              "source": "MBC 뉴스",
-              "publishedAt": "2026-12-23T20:24:39.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "트럼프 “아이젠코트·네타냐후, 이란 문제에 ‘쌍둥이’”",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YMDhyYnpaWWJiTmxsQUFEMmY1ZXVYRk5UTTU2US1lbzJta1VFTkxDODUyUnlDMWVKU2s1dDFBQ25uZ3JiZFlKX2NHWklDQ2ZOaThwbERwMEpEU1E?oc=5",
-              "source": "KBS 뉴스",
-              "publishedAt": "2026-12-23T19:41:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "트럼프 \"아이젠코트와 네타냐후, 이란 문제선 '쌍둥이' 같아\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sY1UteFdaUk40VF9KUjFzb3lPbWMyTUlxc2hUQ0lDdkRwam1qOE1OZGoxMWtVN0tJb1A1bExkcXFKOEdES2NxN2EyUEQ4X0lKRmhXNXN0M0dONm_SAWBBVV95cUxOODUzYWxjanh1bVdieGY4SlBxRDItdmI4ZTFBU3dVdWZmaVUyWDlRa2RWWEZpekNrUGs2WkxJdXpleUtHMERzZEJMZW45YlliX0NZTEVhSE96NWxUaEtZMlo?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-23T19:32:30.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "네타냐후 떠난 이란전 향방은…트럼프·아이젠코트 첫 정상회담",
-              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4cEtFZ3lJN1llOEVpVUhzOXhST3RsdzBYT3djUENCcWNPWmQwNDF4czNGeGZidi0zMUVrZG8xMTdCREFUVnNKYzBJZHl6VU95NTNCb1F3?oc=5",
-              "source": "중앙일보",
-              "publishedAt": "2026-12-22T23:05:42.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "트럼프, 아이젠코트와 첫 정상회담…'이란 해법' 논의",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5JYTBMSVFuQ1VIbFctdTk0cGt2YV95UFVXVDFqMDQ1QXNoZzJFN2N2ZkpENGl0blI2VWxRR3g2X3FXQlpoRUFZU1R2NVZLN21kbTY4X1kwRW9objBaRWRYcFJyb0NzUlo3cENwWk80SFRYR0Fs?oc=5",
-              "source": "연합뉴스 한민족센터",
-              "publishedAt": "2026-12-22T22:41:56.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "트럼프, 아이젠코트와 첫 정상회담…’이란 해법’ 논의",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE51NHluSXl0WnhmcGpNYlNrRVNGSktaQUU2Q1RPbGhtejJvcnVLV1JkcUlPRE1YRjRENmd3T2drdFRzX213M1NNZExKSlUweXB0SlN1UXYwMjhybFkzUy0yb0EzRjEwOTA?oc=5",
-              "source": "연합뉴스TV",
-              "publishedAt": "2026-12-22T22:41:00.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "트럼프, 이스라엘 새 총리와 첫 회담...이란·가자지구 문제 논의",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "트럼프, 이스라엘 새 총리와 첫 회담… 이란 대응·가자 평화안 등 논의 : 국제",
-              "source": "크리스천투데이"
-            },
-            {
-              "title": "트럼프, 이 새총리와 첫 회담… “이란공습 당장은 없어”",
-              "source": "문화일보"
-            },
-            {
-              "title": "트럼프, 이스라엘 아이젠코트 신임 총리와 첫 회담…관계 새 국면",
-              "source": "뉴스핌"
-            }
-          ],
-          "span": "12.22~12.23",
-          "days": 2,
-          "hasPress": false,
-          "sourceCount": 5,
-          "articleCount": 5,
-          "articles": [
-            {
-              "title": "트럼프, 이스라엘 새 총리와 첫 회담… 이란 대응·가자 평화안 등 논의 : 국제",
-              "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1za1NkQmxhMEV0cl80eTU1OFZwZk1NRkVaeHd0SUstMUMta24xV3dCR1NzUFN4d1NkMjRJdEhaRUtmRkFqUVExTk5kNHZNWnJtTFdTc3hiYw?oc=5",
-              "source": "크리스천투데이",
-              "publishedAt": "2026-12-23T07:56:20.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "트럼프, 이 새총리와 첫 회담… “이란공습 당장은 없어”",
-              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9QamJTYTFlZDVpUWJOTmNQTnVaUThDRk1QWTg3Tkh4akd4WlpRU3Q4RWwyeXpuX2w1d3BVQVgtZmZZVDQ5SF9GVktGdEtoc2kw?oc=5",
-              "source": "문화일보",
-              "publishedAt": "2026-12-23T02:34:44.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "트럼프, 이스라엘 새 총리와 첫 회담...이란·가자지구 문제 논의",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ybldtRjltckh1LXRJdkpZM0lxcmdnaFZJUTFoN2xMd05NWlY1SVc1Q3ZzRUI0NldwTXpnVXAwVER1WkRIT0ZEa0daazR2c2g5OGoyU0MxSFF0dU80T29BbA?oc=5",
-              "source": "KBC광주방송",
-              "publishedAt": "2026-12-23T00:21:09.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "트럼프, 이스라엘 아이젠코트 신임 총리와 첫 회담…관계 새 국면",
-              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE56MTg3Q2VlcmZuVFdVcWlMZ203MjhKeV9PdzNheUx0LXA4SlVSX3dyay1DTkFVbWlwS21MOFo5eDNSbkJ0bzBNc2NSdXpKaEtMWUV2czdobW80VE1x?oc=5",
-              "source": "뉴스핌",
-              "publishedAt": "2026-12-22T23:34:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "트럼프, 이스라엘 새 총리와 첫 대면…이란 전쟁 대응 논의",
-              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdlBUUzFjZnJ6ZVoyWWFWZF9kTXhZOTFWUGUwZ0ZzMkZJRVVEeUdfbHQyNGdvUkh6blZzY3lMZmFLaTJWV2ZOMl9MMk1OUEs1MTA4cjhGeGUzTXB1cGdiZHBZNFRuN0taU2lteGNOaUwyM2NDbWhUbWkzWnBxU1NlMw?oc=5",
-              "source": "이데일리",
-              "publishedAt": "2026-12-22T02:38:10.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "이스라엘 새 총리 만난 트럼프 \"당장 이란 공격계획 없어\"",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "미-이스라엘 정상회담‥\"이란 공격 당장 계획 없어\"",
-              "source": "MBC 뉴스"
-            },
-            {
-              "title": "트럼프, 이스라엘 새 총리에 “군사원조 더는 필요 없어”…이란 공격도 ‘NO’",
-              "source": "이데일리"
-            },
-            {
-              "title": "트럼프 “이란 추가 공격 당장 계획 없어”…이스라엘 새 총리와 첫 회담",
-              "source": "디지털데일리"
-            }
-          ],
-          "span": "12.23",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 4,
-          "articleCount": 5,
-          "articles": [
-            {
-              "title": "이스라엘 새 총리 만난 트럼프…“군사 원조 그만할 것” 재확인",
-              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1QUUp0R0IxRXByNlZYOW5aSUFtd0h5eldkRVVmRkFIcERzTjJXUl9aZEhjZVdwUVZUVnpnYzhSemJIZU9jM1ZLNndpcnh6NTBXV1E?oc=5",
-              "source": "매일경제",
-              "publishedAt": "2026-12-23T12:11:17.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "미-이스라엘 정상회담‥\"이란 공격 당장 계획 없어\"",
-              "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE54SFpUdk9RaXFZRS1UMVpDVEh0TzV2eHF1MEdKb0s5Y3BVeC1tZFZpS292aV9ad2tUOXIwcnJrZzg4X05QazY1QTQwLUlxYzllSUdVRGM2T2FTbXl3WGdrOHhJSHhyUEhpOXBnbHp3TmlhM2tqamM0Nktn0gF6QVVfeXFMTklHX2d5em0yYjBHaGtjQ2c5UEU5SHgtN1ptM1pWMHZGV1pSaTdranhPVVU4T2FlOGtLR3JHVkIzTWoyN094Y1pYbXZnZ0F2Y245NlEyd0t0eUZremxwRzVldjkxa1Iya0pNUG1FeUh0MmZ6QkJKbjZoY0E?oc=5",
-              "source": "MBC 뉴스",
-              "publishedAt": "2026-12-23T06:29:40.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "트럼프, 이스라엘 새 총리에 “군사원조 더는 필요 없어”…이란 공격도 ‘NO’",
-              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbXYySU5VTy1lUjhVY1BCeGtvakFna09XWGVUUy1iN3BZLWhXUGxzVGxMSHFKaDA3dVVVbDhpLVgtc2ttTVhNVC1CUGxHc3B2MHpmRmlYazdhTkFvbnJOLS05ZUJrd19NTHlsYmlpTW9fMm5Ic1g3M2VuSFJuTGY4WQ?oc=5",
-              "source": "이데일리",
-              "publishedAt": "2026-12-23T05:54:52.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "트럼프 “이란 추가 공격 당장 계획 없어”…이스라엘 새 총리와 첫 회담",
-              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NNUUwVGM5QWt1bk1iVG5QQ1VnMHNHblp5YmcyeWpKUXEwZnBBTjR6SVlhMnhVZXpTam9wOEdsa0l3WWVYbUQyTVV5N2tab0lJMWxiQzJIb0ZEM3JrODFNYWNDYUU?oc=5",
-              "source": "디지털데일리",
-              "publishedAt": "2026-12-23T01:38:14.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "이스라엘 새 총리 만난 트럼프 \"당장 이란 공격계획 없어\"",
-              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1dFNFcF9jdmg3eTNTaUh0VXV2WmUtRHlTYXoxMjNMdlF2Vk5QYmxNcmRhdDd1Tnl3ZlhrMDZDN1JSREUwYVNIR2k0TnNnZ2Zfemc?oc=5",
-              "source": "매일경제",
-              "publishedAt": "2026-12-23T08:46:18.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "아이젠코트, 트럼프에 '하마스 로켓'으로 만든 올리브나무 조형물 선물",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "이스라엘 총리, 트럼프에 '하마스 로켓'으로 만든 조형물 선물",
-              "source": "news.sbs.co.kr"
-            },
-            {
-              "title": "아이젠코트, 트럼프에 '하마스 로켓' 올리브나무 조형물 선물",
-              "source": "연합뉴스"
-            }
-          ],
-          "span": "12.23",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
-          "articles": [
-            {
-              "title": "이스라엘 총리, 트럼프에 '하마스 로켓'으로 만든 조형물 선물",
-              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE42T0UzUmlkbkotbEZENjZIVW1wODhFck45SENrYWU1THJ4UWhQblJ4V3ZfWXpzRjVEcUNYMzFMWm5NWlE1QmtMUFV2MmpxUklkRl8xczE0RDdEVV9EUGRTQ0ZXS2pQdw?oc=5",
-              "source": "news.sbs.co.kr",
-              "publishedAt": "2026-12-22T22:03:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "아이젠코트, 트럼프에 '하마스 로켓'으로 만든 올리브나무 조형물 선물",
-              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00dmYxZTFRSHFXVE9pUlU4bXdQMWRNV0N5WldQVlotU0g0cjBHX1M5UlBBTUliZ2Y2SkFUNUFiYWhsbUpsX0dFTURkWEJNX2VuZDRFdFpuMVVGallxNmhwanp3TXFZc21WUmtsS1VWNmNILUNfdmc?oc=5",
-              "source": "YTN",
-              "publishedAt": "2026-12-22T21:57:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "아이젠코트, 트럼프에 '하마스 로켓' 올리브나무 조형물 선물",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PbnoxMWJfV2dZZmZHRUx0VmRsdGIyVkQzU3dhMmR5dzNrbGdxekZiVVI4OEM5S2hESjZ3dkt2V2pTb3hkRHRSSTVtWkJPTFUtVHJQMnRoNjRwLUHSAWBBVV95cUxOMzhlLUxJcjVldVh0SG92eGpwZ0Y0MXFEM0R5eVBBMlU2Y2VNaU5HWWZVN2RXb0xmTVNQYm9NMDRuZW1WOE1OTmxVdURISkhGSWNoZG55RUo1TzhTVTE0bEk?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-22T19:09:09.000Z",
+              "title": "네타냐후 \"퇴임 직전 이란 공격 지시…새 정부가 취소\"",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5PQ0UtQzN0YjJmcngyTWFTaUdLSlY0VWVIMnlmclhhdkJFSFQxS0lUUnhPNDMyRGQyUy1MOEk0MEtpM1Z6Y1dEWFFnOTh2Y3VuSE0xOEx2QzVPNHdrWV8xWtIBeEFVX3lxTFBrd1EwT0NuMUwza2VwRTViYmZGZ2hKZmRVSXhKdk85WnV0RDA3emJieG93TTJVQ245cm5ydGNxZTRla3NCYWJGUENYdmY0NWRCbmxKT3laUHp0empqbklpZ29rTFFSU2JoWndFeWMzTEliMWF4LW5qcg?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-12-21T20:37:12.000Z",
               "kind": "news"
             }
           ]

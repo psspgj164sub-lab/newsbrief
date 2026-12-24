@@ -4,83 +4,75 @@
   "category": "economy",
   "categoryLabel": "경제",
   "range": {
-    "from": "2026-12-18",
-    "to": "2026-12-24"
+    "from": "2026-12-19",
+    "to": "2026-12-25"
   },
-  "updatedAt": "2026-12-23T21:01:28.530Z",
+  "updatedAt": "2026-12-24T21:00:05.478Z",
   "ai": false,
-  "headline": "한국은행 세종으로…공공기관 174곳 지방 이전",
-  "overview": "최근 1주 경제 분야 기사 349건(139개 매체)을 같은 사건끼리 묶었습니다. 가장 많이 보도된 이슈는 「한국은행 세종으로…공공기관 174곳 지방 이전」(기사 15건·매체 10곳), 「한은 \"금리 0.75%p 올리면 서울 아파트값 11.3% 하락 효과\"」(기사 9건·매체 8곳), 「이 대통령, 부동산 불법투기 대책회의 주재… 부동산감독원 설립 논의」(기사 7건·매체 7곳)입니다. 자주 등장한 키워드는 한은, 세종, 하락, 서울, 지방입니다.",
+  "headline": "공공기관 174곳 지방 이전‥한국은행 세종행",
+  "overview": "최근 1주 경제 분야 기사 355건(139개 매체)을 같은 사건끼리 묶었습니다. 가장 많이 보도된 이슈는 「공공기관 174곳 지방 이전‥한국은행 세종행」(기사 15건·매체 9곳), 「한은 \"금리 0.75%p 올리면 서울 아파트값 11.3% 하락 효과\"」(기사 11건·매체 7곳), 「코스피 0.44% 상승 마감…코스닥은 0.45% 하락」(기사 7건·매체 4곳)입니다. 자주 등장한 키워드는 한은, 상승, 세종, 서울, 하락입니다.",
   "keyPoints": [],
   "keywords": [
     {
       "word": "한은",
-      "count": 45
+      "count": 42
+    },
+    {
+      "word": "상승",
+      "count": 34
     },
     {
       "word": "세종",
-      "count": 33
-    },
-    {
-      "word": "하락",
       "count": 31
     },
     {
       "word": "서울",
-      "count": 25
+      "count": 27
     },
     {
-      "word": "지방",
-      "count": 20
+      "word": "하락",
+      "count": 27
     },
     {
       "word": "마감",
-      "count": 20
+      "count": 22
+    },
+    {
+      "word": "AI",
+      "count": 17
+    },
+    {
+      "word": "코스닥",
+      "count": 17
     },
     {
       "word": "공공기관",
-      "count": 19
-    },
-    {
-      "word": "상승",
-      "count": 16
-    },
-    {
-      "word": "외국인",
       "count": 15
+    },
+    {
+      "word": "지방",
+      "count": 14
+    },
+    {
+      "word": "정부",
+      "count": 14
+    },
+    {
+      "word": "기관",
+      "count": 14
+    },
+    {
+      "word": "최대",
+      "count": 14
     },
     {
       "word": "달러",
       "count": 14
-    },
-    {
-      "word": "AI",
-      "count": 13
-    },
-    {
-      "word": "최대",
-      "count": 13
-    },
-    {
-      "word": "반등",
-      "count": 13
-    },
-    {
-      "word": "인상",
-      "count": 12
     }
   ],
   "rising": [
     {
-      "word": "공공기관",
-      "change": null
-    },
-    {
-      "word": "하락",
-      "change": 122
-    },
-    {
-      "word": "역대",
+      "word": "정부",
       "change": null
     },
     {
@@ -88,17 +80,25 @@
       "change": null
     },
     {
-      "word": "효과",
+      "word": "세종",
+      "change": 90
+    },
+    {
+      "word": "코스닥",
+      "change": 225
+    },
+    {
+      "word": "인상",
       "change": null
     },
     {
-      "word": "불법투기",
+      "word": "효과",
       "change": null
     }
   ],
   "issues": [
     {
-      "title": "한국은행 세종으로…공공기관 174곳 지방 이전",
+      "title": "공공기관 174곳 지방 이전‥한국은행 세종행",
       "summary": "",
       "whyItMatters": "",
       "headlines": [
@@ -107,18 +107,18 @@
           "source": "KBS 뉴스"
         },
         {
-          "title": "한국은행 세종으로, 농협은 전북행‥\"174개 기관 이전\"",
-          "source": "MBC 뉴스"
-        },
-        {
           "title": "한국은행 세종·농협 전북·마사회 경북으로…공공기관 174곳 지방이전 확정",
           "source": "뉴스인스페이스"
+        },
+        {
+          "title": "\"한국은행은 세종, 산은과 금감원 잔류\"…지방이전 174곳 발표",
+          "source": "코리아리포트"
         }
       ],
-      "span": "12.23",
-      "days": 1,
+      "span": "12.23~12.24",
+      "days": 2,
       "hasPress": true,
-      "sourceCount": 10,
+      "sourceCount": 9,
       "articleCount": 15,
       "articles": [
         {
@@ -129,38 +129,38 @@
           "kind": "press"
         },
         {
+          "title": "\"공공기관 174곳 이전\"‥한국은행 세종으로",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4wUllmc21yWDlaS0FDRXVYdlZTTEZ5SEFtMEF3U1hWZHhXNG9HUTlBajdGbHphT3FCWFgzUFZhRFREZ1dlMEhpWXJocV9LaDJBcGVvMTltdmN1Y0wtbzg1QWJ3WGxzVmE2TFAzNDVyMUxDOWUwcHNiZzdHZ9IBe0FVX3lxTE9aZXppemhZRFEwV2plQmdHLVpTR0dPZnotRC1uWHJxdV9MdExpUFJvb3V2UHJhX3hrRTduSGw0WDdwQ2FzSTZLT1U0NEhQQ3JfQ1BQNjhJZHJCUmNDZGstNExWVXhxdGNKQWcybmZ2MDBMVDd4LU5xaEtNbw?oc=5",
+          "source": "MBC 뉴스",
+          "publishedAt": "2026-12-23T21:09:17.000Z",
+          "kind": "news"
+        },
+        {
           "title": "한국은행 세종으로, 농협은 전북…174개 공공기관 이전 발표",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE95WVY5WjF1ZDBFREliZFZmTTVJRWJPZ2liTHpWZndVSVhqSDJ2UWVVRmJSNkZCTjdxVjB0bUVxcTdFWWkwRmhHQlVLQmtQMTBFNkJEcjBWU1pOTV9iLVpKcGdudUppUQ?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ncGdWOUcxOTFZMG96R1RlNVRNTnE0Z0wtT08wWlVXY0NfdWRuejAydHhfajI1ZUhKVjdvVHUyU0tvTFF0Yklxa0VjTUFUQlk1U3lrZ1VrU0VvTVE?oc=5",
           "source": "KBS 뉴스",
           "publishedAt": "2026-12-23T12:16:00.000Z",
           "kind": "news"
-        },
-        {
-          "title": "한국은행 세종으로, 농협은 전북행‥\"174개 기관 이전\"",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0wTFZrQjFKZUZaUWxYdVBsMnFYal9XVVM2blZvamprNU9LdGFfR3Zpa1VsdUdiRHROdUJVQWUyWnJ3Wk1QeDFkUGR5Z21Xem1kZXQ3TUJWZmZmUmp3VXFuSXpsNWtoLS1NYk8yaWpMckpJMTBpQU1ScFp30gF6QVVfeXFMT2x4bnRYaVdLS19mOTk4V2tKSHFJZGlsOHEwcXNyNm5DaUp1MUNBYzFFMDc2cWo1eTdyeVpFaVBjVEMtaFlhUzFTOWZ0M0JFY0FMaHR1N19JQ1k3Z09Wb1BwcDhzOTlBTDJUNUZzOVRQVU1mbk1GcGdoZ0E?oc=5",
-          "source": "MBC 뉴스",
-          "publishedAt": "2026-12-23T10:46:50.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "한국은행 세종으로…공공기관 174곳 지방 이전",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBtYTE0aFcxVEdCMTlqdTR3cmZ1MDVRUUMtTmVtMExTRWt5M0dIQ2MtTFd3LWNOeGJlb1gtVFUtUEpSLXU1UVAwcWQwTmZJT2w4NTFQcldqUlNTeV9BMW1qT2hWemdBLUk?oc=5",
-          "source": "연합뉴스TV",
-          "publishedAt": "2026-12-23T04:03:00.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "수도권 공공기관 174곳 지방 이전…한국은행은 세종으로",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CQ0NZUFc2WWVISmdWeGg4OHlUOGFJaTAxOVRrVkpBUVRlUWs0bVNHZUVlZFVNQU92QTNsQVl4UlptOHl4NzVqMDNyWkp0Y254SWd4SEczLTVnamc3UlFHa9IBZkFVX3lxTE4tRlFyeDVlb2o1azk2cTctYWYxeXRJY19od3U3dmR5VHlWUTBoaDR3MGk5c1FwckZrVkFfMkJNNWItSGJ0Y2Q2bFlxa1lEZWNraXhJeVd4Z3BTU29mWHdsajFxal9Ndw?oc=5",
-          "source": "토큰포스트",
-          "publishedAt": "2026-12-23T03:48:51.000Z",
-          "kind": "press"
         },
         {
           "title": "\"한국은행은 세종, 산은과 금감원 잔류\"…지방이전 174곳 발표",
           "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBlVmJDUS05b2NTbFlacFVzbmVtSEhfNlk3bW04ckdfbjQ0aGNaOUNSblB4UDdDSUF1bjJRTDdPXy1jb1J1YnhkYU5HaEFsRXhlOW9QeHlOWVF0RzVjM1FwSGhZSUFteTl2bE1mclBBcnk?oc=5",
           "source": "코리아리포트",
           "publishedAt": "2026-12-23T03:17:37.000Z",
+          "kind": "press"
+        },
+        {
+          "title": "2차 공공기관 174개 이전 발표…한국은행→세종, 농협→전북, 코트라→부산, 금감원·국책은행 서울잔류",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5GWG5hS3JqNVVDSl9rMDB2SFhkdk1FYV9jYmh6VFBBZHlyN05wUERCSjlwQzgzUjBLdnlHWjAyb3JxMzBvQ0gyRnpGTHRvcnJkN3JGRlR4eHdXRkhtWndneXpDRnJ4YnlNZWVCRm1B?oc=5",
+          "source": "폴리뉴스 Polinews",
+          "publishedAt": "2026-12-23T02:13:19.000Z",
+          "kind": "press"
+        },
+        {
+          "title": "정부, 2차 공공기관 이전 계획 발표…174곳 지방 이전 확정",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GdXYycUc5czNmVlhJd1NyZ1h1MnEtZmRyNXZIX1VVUnJNbzJ1TWs5N1o4X3M2NWViLXIyYlF6QU9NTW9MUk9sWXNMLXNxSHVHbXpwS2V2Tzhla3FtV1RmQWwwWEF1MWRDWGhjbtIBcEFVX3lxTE9ieFhUdDZxcHZmc1Z5MFpVNldGSHJGZlNNeUFHVzNyUmxmdzF3OVliZDNKbUxFQzN3SXpzMktEWEhWT0Y3MFdGQndqMENaMzByOWRXSURUY3h5eWxiWDBaZ3hBTUc5cW81M2NUc091dHI?oc=5",
+          "source": "전기신문",
+          "publishedAt": "2026-12-23T01:42:05.000Z",
           "kind": "press"
         }
       ]
@@ -171,64 +171,132 @@
       "whyItMatters": "",
       "headlines": [
         {
-          "title": "한은 “올해 금리인상으로 2년뒤 서울 집값 11.3% 하락 효과”",
-          "source": "동아일보"
+          "title": "“금리 0.75%P 올리면 서울 아파트 10% 내린다”",
+          "source": "경향신문"
         },
         {
-          "title": "한은 “금리 0.75%p 인상시 서울 집값 11.3% 하락 효과”",
-          "source": "대한경제"
+          "title": "\"금리 0.75%P 오를땐 서울 집값 11% 뚝\"",
+          "source": "매일경제"
         },
         {
-          "title": "한은 “금리 0.75%p 올리면 서울 집값 11.3% 하락 효과”",
-          "source": "중앙일보"
+          "title": "금리 올리면 집값 잡힌다?…한은 \"0.75%p 인상 시 서울 아파트값 11.3% 하락 효과\"",
+          "source": "매일경제 마켓"
         }
       ],
       "span": "12.23~12.24",
       "days": 2,
       "hasPress": false,
-      "sourceCount": 8,
-      "articleCount": 9,
+      "sourceCount": 7,
+      "articleCount": 11,
       "articles": [
         {
-          "title": "한은 “올해 금리인상으로 2년뒤 서울 집값 11.3% 하락 효과”",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4waHlCWFBoWU9Yd1VwSUp4aS15ZUQ0SDFNWWpfaG1VMFlPTXlCT3A0WlRxa3dpaFYwNWw2Zi00aGdnellLTHB0c2ZmR3FVRGhWV0NxRF8wWDhYNllxUlk5bm9sVlVfajNXYWNWSUl1bk9kcnhsdmfSAWZBVV95cUxPTnRwZE55SUU0XzRzN1RxV0ZWeWZSMWF0N05tc3Z6cEMwUUNSLVhHb0hQR3N6d1dTZlpUTFJ5Q3Fud0VZNkZmNkJuMmlnUEZfZWxVc01BMExZYWxvdUlqZTQwbnpDb1E?oc=5",
-          "source": "동아일보",
-          "publishedAt": "2026-12-23T15:30:00.000Z",
+          "title": "\"금리 0.75%p 오르면 서울 아파트값 11% 하락\"",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE90S2FiZkdLMnAycXBfa01mblZ3aF9JTDJPZWFSY04zTDRTUXlUV1dxOGZfR2xuUzNqOGtVN1F2V2FwY25YMl9PeDQ2eWhQZHNvSU5YZWlsMjRFdW9LQXVIdmxTNldZMHFha2o3eGVtTHlyWVdwV24wVTAwSdIBe0FVX3lxTE5LdzYycVlDbF9ybm5DcUJaS1U2WXdST3ZiY24zTlhyLWM0Ymc0MjlVOEFLNmNzR043WVpYODk1V19hNVN6c1ZNc21ud294NVV0Zk5CZklOUm1NWDZyMGNlcF9mMm1ueGJzeTl6Y0pTcERsMGkwaTJwX1lpVQ?oc=5",
+          "source": "MBC 뉴스",
+          "publishedAt": "2026-12-23T21:47:05.000Z",
           "kind": "news"
         },
         {
-          "title": "금리 0.75%p 올리면‥\"서울 집값 11.3% 하락 효과\"",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9GWHl6VVFjQmtKU09aQUJLNmJlSzZSdnpveF8wYURoWDY5QU9ITDA1bjFDYldrS0Q0NGczQTlLenpPNTRwMm1DaG9uUDZKOVhRalJIcTc3QWw0dnNwQzNZSGdSSGh0Y1AwdzhLWXllOENCYkJIQXpiTVZn0gF6QVVfeXFMTnZhU0V6QUN5NG5ZVHc1cUgyUFRfd0N3bXhyR0pNVHhock1kLW9NWlhTRGtPLUxYUURqMkJMdXZna2NJNDFYU0p0ZmxSUUtkTGZwRWJ0SXAwODRCb3VZalI5Qlo1bjZlX3BOcFZLWXFEbWFnYnJscjZ3OWc?oc=5",
-          "source": "MBC 뉴스",
-          "publishedAt": "2026-12-23T08:04:18.000Z",
+          "title": "“금리 0.75%P 올리면 서울 아파트 10% 내린다”",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTNXZKZHczYmNGcWt5U3hXcHNiS2dhQkNzZWlGaWxkaUwtOEw4djFiSlBrZXVGY0dkMlpYT1N0WGhQOFpxU3VWQW9MTTROXzdqWktnclEtcjBPUdIBX0FVX3lxTFBBNkk4aW5oTjhMWU5RNXN4bk4tSlJoUk9JSF9oc3N0SEttSWRKSWpPMUx5aC1wQ1VsRVFOTUlSZDM0MlRfMktsTVZfV2Jsb0RDYTQzbXFFeFNkUUZldDlR?oc=5",
+          "source": "경향신문",
+          "publishedAt": "2026-12-23T11:21:00.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "\"금리 0.75%P 오를땐 서울 집값 11% 뚝\"",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9kZ2hjRXlLcFczOGxoVlBXTDVfT0p3R3I5YkpNc0ctOG9YVm9ORmw5QklScHNuSHZpSnNPRGcydVFIT0dwdHFGc19qcWxnNElSNFI4LQ?oc=5",
+          "source": "매일경제",
+          "publishedAt": "2026-12-23T08:33:36.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "금리 올리면 집값 잡힌다?…한은 \"0.75%p 인상 시 서울 아파트값 11.3% 하락 효과\"",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ZRHU5REF0RTczWVVUQWpkTFhKT3ZLTkVONlRFNDQwdUQtUjBUTnlGMWpSa2N1ZmlMWXZvTG0yWXpXSVZrTUo3RWdrZ19pVzU5T3c?oc=5",
+          "source": "매일경제 마켓",
+          "publishedAt": "2026-12-23T07:58:17.000Z",
           "kind": "news"
         },
         {
           "title": "한은 “금리 0.75%p 인상시 서울 집값 11.3% 하락 효과”",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFByREp4OUF4amFBblMxSTJWdDdhYmhEd25CZ1lWTXdYZ214TWt4TUtXNFR1a0R0cjFRWlVPeVhLRVdZY0JVcEdyZWZnMHVBTXIza3p5aFQ4RFRORTVDVllfczRjcVpSVVowdGw4aUtpYzE5eWQ5?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5QSDRNNzhPa2NpRHNBWEpKaGV6Y0pibmJxN3o3YUZRYmxSdFhSeVBmdmFUVWFXbkQ4dzlOa19xRE9JS05QNUZVTDlrWnBZaVRMY1hxcWJmZGlJVjBnY1RQT2xuSUUzZklBejZIMktiU3pVREU?oc=5",
           "source": "대한경제",
           "publishedAt": "2026-12-23T06:41:24.000Z",
           "kind": "news"
         },
         {
-          "title": "한은 “금리 0.75%p 올리면 서울 집값 11.3% 하락 효과”",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE05NThLNjBRV1U4NzZvRGl4SU5CUHMxYm1hX1ZFc191WFZjaUhNMXJQczBBd3B5SlFRazRhdHZFQkxxQlBGUngxTVlFbXc2dVMtTk4taXRR?oc=5",
-          "source": "중앙일보",
-          "publishedAt": "2026-12-23T04:16:34.000Z",
+          "title": "한은 \"금리 0.75%p 인상하면 서울 아파트값 11.3% 하락 효과\"",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1paUhRakZwVGVTd2tEZVp5ZUhwbGtfUUdndEhXWEluSkV2LXNwWnk1SWV4SU9TSWlSeWpsdzFCTHFwOUZvSnlPTnZTMWVmQzl1ZjVrenNpNU5QTU3SAWBBVV95cUxOZDJEbVdqYk1YdHA0SW5KenBFMEwtdzBMN1BvblBjMGkwaU4xMDlJNWhFcjg1T3pyVTBWNHBTaGFQNUQzRDd2dGlUZ0ZIdE1GbzI5a0RnbmRsREtPVjNLM2o?oc=5",
+          "source": "연합뉴스",
+          "publishedAt": "2026-12-23T02:32:37.000Z",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "title": "코스피 0.44% 상승 마감…코스닥은 0.45% 하락",
+      "summary": "",
+      "whyItMatters": "",
+      "headlines": [
+        {
+          "title": "코스피, 기관 매수에 0.44% 상승...코스닥은 0.45% 하락",
+          "source": "한양경제"
+        },
+        {
+          "title": "코스피 0.4% 상승 마감",
+          "source": "연합뉴스"
+        },
+        {
+          "title": "코스피, 0.44% 오른 5,246.43에 마감…코스닥은 0.45% 하락",
+          "source": "연합뉴스TV"
+        }
+      ],
+      "span": "12.23~12.24",
+      "days": 2,
+      "hasPress": false,
+      "sourceCount": 4,
+      "articleCount": 7,
+      "articles": [
+        {
+          "title": "코스피, 기관 매수에 0.44% 상승...코스닥은 0.45% 하락",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1pUjBXc2IwX0ZFakdzN1RSQmd0NXF4dC1vRlFBUGg0M21hNnVKcUhtNy1jTGxPekYtSUQ3MmE2YkhVQjdNYkFMY09FSlhCVS1McmZLMW9YdGVzTzhHVzFYRm12a2ZHWmFZYzMwZEIxX0ViQQ?oc=5",
+          "source": "한양경제",
+          "publishedAt": "2026-12-24T08:04:33.000Z",
           "kind": "news"
         },
         {
-          "title": "\"금리 0.75%P 인상 시 서울 아파트값 2년 뒤 11.3% 하락\"",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Nei12TDFxNGNwM0pHTGljUGxnWXk0Y3RpM0o0U2JYWFEyZlZCVDdIM2RfQi1OTGN6cUxMZ01xeUlIUFpCZzlWSGNfanM5NXByLUpMSGdVUFZOWndTaDNjemNEcndvZ1E?oc=5",
+          "title": "코스피 0.44% 상승 마감…코스닥은 0.45% 하락",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFByRXRUU0FuWTFmaDFOVDBEYkd5aHluWEs0NEowNXV6S0psTzBwOUkwckUzSGpSVWR5LTVINGcxNUVTbkpFLV96Rl94aHRoYmxMY2xrcnZxcjZPUENkNUdoa2RTOGE0dw?oc=5",
+          "source": "KBS 뉴스",
+          "publishedAt": "2026-12-24T07:26:00.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "코스피 0.4% 상승 마감",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1OZ0w3cUxnQlNWbm9hS3NGX1FWUXVOb1lFeUFVZHRnY3A4N3l3ZUlFTHJHUVZNLUFoSTVMeHE3R2xxMUN3VEk0RTNObnNJVFZQTnd4SVZGNDR6c1XSAWBBVV95cUxPTHFfcFRWaVF5SFNoMUxYM1VtUk5PWlljdFRLempVZ0RWYXJZaG8xbUsyTS14SHV5dy13a0hGWmFWN095eGd0MWFGVVpnRjI3c01TbU90YmpNZG51c3dWZHg?oc=5",
+          "source": "연합뉴스",
+          "publishedAt": "2026-12-24T06:47:33.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "코스피, 0.44% 오른 5,246.43에 마감…코스닥은 0.45% 하락",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9PRTFYNWJ0em5YeXB1SHlEQWVCVDVDRUlOVkUzNjdsS3pwNy0yOC1PQ09vLVFCM1dDMzZER09tV2JpeFZVZE1UVE5ZNlRrMEdHcFZzcVhGZUtTOElEZEtybm1DVjFWdms?oc=5",
           "source": "연합뉴스TV",
-          "publishedAt": "2026-12-23T02:44:00.000Z",
+          "publishedAt": "2026-12-24T06:34:00.000Z",
           "kind": "news"
         },
         {
-          "title": "한은 “금리 0.75%p 인상하면 2년 뒤 서울 아파트값 11.3% 하락 효과”",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBiMWFpZmN2NGJZcFNTVXVad1ZFT0loeWNyQk9VM3JiNExYQ2d3LTdRNV9OLTBnWEpWemMwX0Zrd3V1THRBczluNkpUZ3dCQzlJdWUxNA?oc=5",
-          "source": "매일경제",
-          "publishedAt": "2026-12-23T02:11:51.000Z",
+          "title": "코스피, 0.97% 상승 마감…기관 9천억 매수",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBuZ0ZHR3dxeDIySURLVC1jOE81Y1VlRmpqWVJ6TVN5RVJVQWIxcnJsZXhnbEVRSVROSEc4dFlKa2theHdpM0ZIeHhiZ250dWRnOGVTVm9zSFNCTF8wZEdmeFhGMEJYaHc?oc=5",
+          "source": "연합뉴스TV",
+          "publishedAt": "2026-12-23T20:23:00.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "코스피, 상승 마감",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zTmJVY3ZVdVpLZ3dNaUM5dU5qVXFseEtXQWcyaHpIR0U3REFSVkJtemZocTlBWS1wY0hNdVlFU0dMTWd4dEFoNjVuYnpWOHNOUkNubHdQcUxabjjSAWBBVV95cUxOd1Y3dXM2UEpSdUZsQks3LWpjN0FHbXgtNV8tS3B1YlZ1RExQaHJyUi02ODlYX01zNkZYVG5tU28xQ0tyem0welVBd0plalR2X2NsN1Fmd3RsbGFJNTJJNGk?oc=5",
+          "source": "연합뉴스",
+          "publishedAt": "2026-12-23T06:45:27.000Z",
           "kind": "news"
         }
       ]
@@ -243,39 +311,25 @@
           "source": "대한민국 청와대"
         },
         {
-          "title": "이 대통령 \"부동산 불법투기 대응 강화\"…대책회의 주재",
-          "source": "JTBC"
+          "title": "​이 대통령, ‘부동산 불법투기 대책회의’ 주재…부동산감독원 설립 논의",
+          "source": "KBS 뉴스"
         },
         {
-          "title": "이 대통령, 부동산 불법투기 대책회의 열어 '부동산감독원 설립' 논의",
-          "source": "뉴스토마토"
+          "title": "이 대통령, 부동산 불법투기 대책회의 주재…부동산감독원 설립 방안 논의",
+          "source": "연합뉴스TV"
         }
       ],
       "span": "12.23",
       "days": 1,
       "hasPress": false,
-      "sourceCount": 7,
-      "articleCount": 7,
+      "sourceCount": 5,
+      "articleCount": 5,
       "articles": [
         {
           "title": "부동산 불법투기 대책회의",
           "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBPRmJuU3JzSkw2eWxfOFo5andxcXVmS21wbTlqU051Z3NrbW80elhOel96Z0Nvak9wam1VOGdqUmZKaFdXdTQwN2tPdFFqeTFrc0U4b2dXY1hfNkFxTUVDdUlTQQ?oc=5",
           "source": "대한민국 청와대",
           "publishedAt": "2026-12-23T13:39:13.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "이 대통령 \"부동산 불법투기 대응 강화\"…대책회의 주재",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE80VnJVNHVGZ2wwZWU3d1JCRU53SDdfRUZQMlViVUpVRUliYjhOeXRLaG9FRnBid3Nwa1dVU3JaYkh0em1ocFRiVnhjOWpSbDlHUThsbg?oc=5",
-          "source": "JTBC",
-          "publishedAt": "2026-12-23T10:57:00.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "이 대통령, 부동산 불법투기 대책회의 열어 '부동산감독원 설립' 논의",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5kS0lGUWtBWlh1ZThuR0RmYVJLczhsa3dIak5OV3d1VXRzVEJ3X0c2VXJlQnB2OUg4UUExV3hUM2kzdTlXdjg2YW5CNTZqamZ0eFNKRFBtVHd2b0JVVC1vdg?oc=5",
-          "source": "뉴스토마토",
-          "publishedAt": "2026-12-23T10:44:25.000Z",
           "kind": "news"
         },
         {
@@ -297,6 +351,138 @@
           "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBSaVVTa0NfMUFxWWFxY3ZCYzhFdHVxUjJCUFRxTkEwZjdUREJlWjBuX0Q4RGJHazRtRC1nZjRsVjBJNi1zTkhvNUtkS2VuNzNybHJVMXFITnF1dHdBUEp0ekQ3aXQzMDNPV3UxRk0zN2pFY1MxUVFXaVpn0gF6QVVfeXFMTUMySE8tT3RNaTFYcHJNSXZLTjU5S3UtYnNnNUdjQ1NNdjd4X19Jc1picVpYa0UtVG9WZUZjTXNyQTF4QjlKUnJ6SWkwbzdRRHFQOFFEbF9HYmpFdUc5V25jYjRYY1BSTERHWTB6Q3VieU1yQlJNM2VnckE?oc=5",
           "source": "MBC 뉴스",
           "publishedAt": "2026-12-23T10:18:03.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "이 대통령, 부동산 불법투기 대책회의 주재… 부동산감독원 설립 논의",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9hZXVkaVNzVHVYaGN1QnZvRnh4Nm90Ml8yMk84N1B0SWhOaVhhc2hNYmYyYzdXSThwZzdZY1BkbjFHWkVKZFR0Z2JxcWUwNEVvOHdUY3gxNnNpMnQ2YkhlaDNqdzVWZjdCNm83QlVGQ1JVSEXSAXNBVV95cUxPYWV1ZGlTc1R1WGhjdUJ2b0Z4eDZvdDJfMjJPODdQdEloTmlYYXNoTWJmMmM3V0k4cGc3WWNQZG4xR1pFSmRUdGdicXFlMDRFbzh3VGN4MTZzaTJ0NmJIZWgzanc1VmY3QjZvN0JVRkNSVUhF?oc=5",
+          "source": "한국일보",
+          "publishedAt": "2026-12-23T10:10:00.000Z",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "title": "美 11월 PCE 물가 3.8%↑…근원물가 3년만에 최고(종합)",
+      "summary": "",
+      "whyItMatters": "",
+      "headlines": [
+        {
+          "title": "미 물가 상승률 3년 만에 최고‥\"금리인상 압박\"",
+          "source": "MBC 뉴스"
+        },
+        {
+          "title": "美 물가 3년 만에 최고…\"금리 인상 탄력\"",
+          "source": "연합뉴스TV"
+        }
+      ],
+      "span": "12.23~12.24",
+      "days": 2,
+      "hasPress": false,
+      "sourceCount": 3,
+      "articleCount": 7,
+      "articles": [
+        {
+          "title": "미 물가 상승률 3년 만에 최고‥\"금리인상 압박\"",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5CNjB1cld2ekR4UndjdWZKWThIZjItcWpxTEkxZVk5Nml5V0EwR3pUWXd5UlZta29Ua2dyWVRIUURhSEZwaXRPN0xyR1VNcS0wMlRDcGhHNWc1Y3BFZXNJRFlrMHplVHN3Q1k1VFFSNnQ4dmFKeXNGYjF30gF6QVVfeXFMUE5tNGRtSllGVjBDZ2g1RjdlSEFqMnNMWlFJZG1rcVVwWFZGUk9oRHNVQW5lTFZ3SUpTam5hbUg4RTJiczBTYUk1TEk3cHgwUXZlcG5wNmxzUVk2MThob20xVlZYc3RJUDFtZFRWQWM1YlF4Z3pOTUpOdHc?oc=5",
+          "source": "MBC 뉴스",
+          "publishedAt": "2026-12-24T03:18:20.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "美 물가 3년 만에 최고…\"금리 인상 탄력\"",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9GZ0YtZFFaazkzMS0wMlBsR2M4Y2EwaS1IeDUxMUVjSDBRbnRiV0F2R0tIaWpWYU4weG1ES1pxbzhfRzhNNDVxRmczSWNfcUtXeS1xUFdPMHBZc2FBUEZMWV8xMzcyU3c?oc=5",
+          "source": "연합뉴스TV",
+          "publishedAt": "2026-12-24T01:55:00.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "美 11월 PCE 물가 3.8%↑…근원물가 3년만에 최고(종합)",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oQ3hWZzdVOWpiVnVjMlcwLXNZbVoxQmtjdHozTXRSV2c5YVh0Q1BnbmdWUmJTOEdnODBjbDcwRjdPYWxqUktKc2cxdkMxd2h1emUtQktWbDVmemPSAWBBVV95cUxPeFBJY0pnRTZsMXRma1ZESlNpMTFXcnRydzRkeGJxb3laUEp0aDQ3NkhJUkd1bjUxU1RybU0xalBZS3oxLThuQlBNbXlDUTlhOW1paWlWM0VxTjlkblNaSHg?oc=5",
+          "source": "연합뉴스",
+          "publishedAt": "2026-12-23T14:52:06.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "미 물가 상승률 3년 만에 최고치‥\"금리인상 압박\"",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA0dUxBcWRHQlQ0UlVtSm96WVpOU2o4bmtaeEtLZl9QSDJTUVhCWDlPMGlTN01PLUp6V211alh1LWZnZXRPVjl5eXVfUV9BM2IzWWJCdjdWNjRweGZHYkVKYlNfdThyZGtxQ1Q2MnBHSFB1bDI1U3FHdtIBeEFVX3lxTE1JYWUxamI2c2R5M3pwTml2NzI4bDY2QkNGRGZ6aGhxMVpjaUl5MnVnRng2d25uLWVjdS1oOC1scmhzX1lReGJHaFEtcWtQM3N1UVU1QXBjMEZ3SnFjaTFsQmpBMlZiOFRxVUg4V0JVLVNVZDFFNTNYLQ?oc=5",
+          "source": "MBC 뉴스",
+          "publishedAt": "2026-12-24T00:38:53.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "미 11월 PCE 물가 3.8%↑ 3년 만에 최고치‥금리 인상 전망 커져",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxU1lkWU5rbThjSmFzRUFIRk9GRHpBM1QzQ1NlTk9UYmJrUnA4eElhcFNjeUNIcWJBVU9TTXpKVFlfd2hkN0V1VVBwaXRWekxiSi1fbUkzNGxpMVZMMHp6MVNhbGJDTmFUdnJFQW5jQ0FmaHdpYUHSAXZBVV95cUxOQ25KVW9sTXZRNjZVa3FFSzdlby02Yms5ZVdaVklkRExhRTkyM0p5NkYwcVc5aDRvZ0FCaXFFTWlsYlhuc0NhcmE3V2hGVVN1V3lwcWltOVFYQ0pHSy1vUlhWOG5EdmI1MjRHUks2YlBTcE53M2FR?oc=5",
+          "source": "MBC 뉴스",
+          "publishedAt": "2026-12-23T15:12:02.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "미 11월 PCE 물가 전년 대비 3.8%↑‥근원물가는 3.4%↑",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE41QlB2Tl9FMUhHOGpKd3FIT3lCSW5BUmFyNG14S1dhVHA0c3B2TU9kdlFnaloycHZfS1ZNcldCanVtaDJfanY3NDB1ZlNLdXd6YmkxTDc1Yy1nTG1NSEMwNk16LUw4eVpkbm5OVG5RbjJKYnJhTnfSAXZBVV95cUxNN0RDYkRiV3RzZGFBS3NES2VsM0sxYVNjb2hua2cyZ1E1Ry1RMkQwNVJyclVUalVlc1hrZE02T1BQUWxqdngwWHhZOFQ5LVN4NjgwZGVJY1ViNEVaZHQtN0NoR19iVG93UmJQczFxR0MyWjFmZVRn?oc=5",
+          "source": "MBC 뉴스",
+          "publishedAt": "2026-12-23T13:49:26.000Z",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "title": "코스피, 성탄연휴 앞두고 0.4% 상승 마감…코스닥은 하락",
+      "summary": "",
+      "whyItMatters": "",
+      "headlines": [
+        {
+          "title": "코스피, 크리스마스 연휴 앞두고 소폭 상승 마감…코스닥은 하락",
+          "source": "더나은미래"
+        },
+        {
+          "title": "코스피, 기관 매수세에 소폭 상승 마감‥코스닥은 하락",
+          "source": "MBC 뉴스"
+        },
+        {
+          "title": "코스피, 기관 매수세에 1% 상승 마감…미래기금 투자 개시",
+          "source": "KBS 뉴스"
+        }
+      ],
+      "span": "12.23~12.24",
+      "days": 2,
+      "hasPress": false,
+      "sourceCount": 4,
+      "articleCount": 5,
+      "articles": [
+        {
+          "title": "코스피, 크리스마스 연휴 앞두고 소폭 상승 마감…코스닥은 하락",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yYmd1bGdaZU5GSG1CS0NOZWswbmkwVl95UXlnRnliWVFzdTlkVkJRZC1qSHFaWlNvOWttbDZUZ2JVdVdnTG5VRWRSVW5hWjhJbXc?oc=5",
+          "source": "더나은미래",
+          "publishedAt": "2026-12-24T07:53:00.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "코스피, 기관 매수세에 소폭 상승 마감‥코스닥은 하락",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56bm8xQzJZakRRUzhEUTZPQVBBZGxSY0dkT1lZOVZRT25Yak5MRXlRSG5TelFVRG8yTHVEc0I3QjVaZlVLMEpCa2VPVW5sYmQ2RVdmQXFGNUM3d1YzR0k3UEM1aUxHLUd2MFliOVAzT2ROa0hpLVHSAXZBVV95cUxOSjhmcVY0dlRQdnpSOHRMb2ZoLVBWSzZ3T2xCRDJvUEVLZ0t6R2MxZG1ZSTIwb1BpVWZPcG1TLTY3T2k3NG9aTTRmTDFRcWtsUGgzZWwzMC05amtHQzF6WFB1X3RQVU5jUE9vcHZQN3FyQWY3WnZB?oc=5",
+          "source": "MBC 뉴스",
+          "publishedAt": "2026-12-24T06:50:47.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "코스피, 성탄연휴 앞두고 0.4% 상승 마감…코스닥은 하락",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9YcjlUOHdaUkhhWWg5WmN0Nmt3cjJ1amxJc0lwWTJydGIyeWlMR1JMY2YwcmxRT29XTThWUUpoeHJoWXpVbXQ0MkRMSDRIV1VROXA4WkxYaW5pVTjSAWBBVV95cUxNeE5IMmsySTBkeWlYZXR1cG53Wll3NXZ6UXBTQVRuZ3lyUEx4aU1XbXM3YV9BTDlxTUxVbFNXOEYtV2pTUDVnUDlVLUFneXlfemlHWEYyQ3I3TUlhamMwWXQ?oc=5",
+          "source": "연합뉴스",
+          "publishedAt": "2026-12-24T06:35:37.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "코스피, 기관 매수세에 1% 상승 마감…미래기금 투자 개시",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1xTzZ5WGJtYV9ZZ3BiaGJQTzhMckZzdVd2WVdLSjBscVZ2b2tfdjhJOVphdTI3TzNXS0k4a1pZUzNlUVBFaEtMZDh6S1VRTldIbHZIVy14azVrUFdBYUZxM3Q2TFRRQQ?oc=5",
+          "source": "KBS 뉴스",
+          "publishedAt": "2026-12-23T06:58:00.000Z",
+          "kind": "news"
+        },
+        {
+          "title": "코스피, 성탄연휴 앞두고 1%안팎 강세…코스닥는 약세 전환",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RMUdhZkZaQzB5WmdTNTFKVVVfc05WQmZxWFFxVFMxUk5OeVktQ2QtQVBIRjh0UUVGRjhMV3hHLWptNC1IMGRjS1dBakZpT2FZa0tva050YXprYUnSAWBBVV95cUxQX1dKR3lzRGxXWEkwUjNUeEl0WUx1Q21saTl3WEFyRGVyaExraDBYVWZJMGJfOElPTlYzd1FvVFZpUzkwOWxqeEZuV3dONGRLR3ZHWFpVSU1zanotQTNhM2Y?oc=5",
+          "source": "연합뉴스",
+          "publishedAt": "2026-12-24T02:24:42.000Z",
           "kind": "news"
         }
       ]
@@ -356,44 +542,44 @@
       ]
     },
     {
-      "title": "반도체 호황에 기업실적 개선…업종별 양극화",
+      "title": "자산 불평등 요인 94%가 부동산…청년도 '자가 보유' 격차 뚜렷",
       "summary": "",
       "whyItMatters": "",
       "headlines": [
         {
-          "title": "AI·반도체 호황에 기업 실적 개선...업종별 양극화·장기 한계기업 증가",
-          "source": "M이코노미뉴스"
+          "title": "자산 불평등 요인 94%가 부동산…청년 격차 뚜렷",
+          "source": "연합뉴스TV"
         },
         {
-          "title": "반도체 호황에 기업실적 개선…양극화·한계기업은 증가",
-          "source": "SBS Biz"
+          "title": "자산 불평등 요인 94%는 부동산…청년층 내 집 보유 격차도 커져",
+          "source": "KBS 뉴스"
         }
       ],
-      "span": "12.23",
+      "span": "12.24",
       "days": 1,
       "hasPress": false,
       "sourceCount": 3,
       "articleCount": 3,
       "articles": [
         {
-          "title": "반도체 호황에 기업실적 개선…업종별 양극화",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE55bXVqdTZUNHdhbDRFT2xWVldXRjNMN1NybTBuNkxoRUlWOXFST2pJUFAzMDFEUW5JRFlBdFc3bTJ1aEJqVFJBalRwSUlvSDJDc2pvMDlKV2dUWEpyTFc1LTNPZ3pSLXhybThiQUduQmM?oc=5",
-          "source": "충청일보",
-          "publishedAt": "2026-12-23T07:38:28.000Z",
+          "title": "자산 불평등 요인 94%가 부동산…청년 격차 뚜렷",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pN2RzWjFTOE5IaFgxSmVUa2pUeUxKRWg3ZEowZ1RfdERMWGd2SE5VUk13ZmhVVnZzWWRScnY1Q0owWkVnRHBaY2hNNjhrMnRJVFJmRkk4UnNQcXVWN1E5cEFOY0dlWlU?oc=5",
+          "source": "연합뉴스TV",
+          "publishedAt": "2026-12-24T08:26:00.000Z",
           "kind": "news"
         },
         {
-          "title": "AI·반도체 호황에 기업 실적 개선...업종별 양극화·장기 한계기업 증가",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Xb3ZBS2dack1jb1VzZjVOV2kwdjFlYnFoWFJNazFNZGEzMFRBUU1yTVdWYlRRWG1TWExQTlhtX3lKTldINjdpc0RtQ2loOFVfNUhpb1JQTHBiMVcyV09TOGI0SWdFRTA?oc=5",
-          "source": "M이코노미뉴스",
-          "publishedAt": "2026-12-23T02:20:16.000Z",
+          "title": "자산 불평등 요인 94%는 부동산…청년층 내 집 보유 격차도 커져",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9idDd4T2FmWXhEcm9IU1Vpcjc0SzFIUGpNSnBQNWhWUE4yR1lGclBheDdsLWVNOUNNSGt1b2YtZ2tEc2VqYkhvOVE0cy0xWXlHOXJ4dkZka0NzVWc?oc=5",
+          "source": "KBS 뉴스",
+          "publishedAt": "2026-12-24T05:04:00.000Z",
           "kind": "news"
         },
         {
-          "title": "반도체 호황에 기업실적 개선…양극화·한계기업은 증가",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1lQVVhTXFTaXBST0ZTMEdJVWVQeUk5a016bGVORTFBN2pDZDl5NXY4aWk1UjJ0ZFNObS03amtKTk5nUTJBZ0J1WEtNcXhsODBJcWlV0gFYQVVfeXFMTndfdWtrYUswOEp6WXpjdXNKS3p6SGFiOFFHTXRsZGhoRnA4Y1J5VjhJS01wT0lRTUlSWTdpNjMzdzdPemFNemtzYzlCYTFyY24wTTVVUEhFQw?oc=5",
-          "source": "SBS Biz",
-          "publishedAt": "2026-12-23T02:18:00.000Z",
+          "title": "자산 불평등 요인 94%가 부동산…청년도 '자가 보유' 격차 뚜렷",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5id3djVmV6R0VQQjJOQVJ5bU9sNFI3X3VRbVlRY2xHM3VQV085N1hld20yYm1XbnphT1c2dlJ0YWdzU1VJMFQzcEZlOFY2dkIwemhxc1NBOTNBajjSAWBBVV95cUxNY1I0b0xpXzc2V1pYMG1hdUpwU0VmYlI4TV83SmlRMWRfcXBQLTY1YXgteWQ2Z2xKZ1pkVTF1SkdEYy1jbTRlTkJSZVZKTzROWXVDNmdzeWJxNlRRWWJzalY?oc=5",
+          "source": "연합뉴스",
+          "publishedAt": "2026-12-24T03:00:00.000Z",
           "kind": "news"
         }
       ]
@@ -442,150 +628,47 @@
       ]
     },
     {
-      "title": "美 11월 PCE 물가 전년 대비 3.8%↑…근원물가는 3.4%↑",
+      "title": "뉴욕증시, 일제히 상승 마감…'산타랠리' 기대감(종합)",
       "summary": "",
       "whyItMatters": "",
       "headlines": [
         {
-          "title": "미 11월 PCE 물가 3.8%↑ 3년 만에 최고치‥금리 인상 전망 커져",
-          "source": "MBC 뉴스"
+          "title": "뉴욕증시 하루 만에 반등…’산타랠리’ 기대감",
+          "source": "연합뉴스TV"
         }
       ],
-      "span": "12.23~12.24",
-      "days": 2,
+      "span": "12.22~12.25",
+      "days": 3,
       "hasPress": false,
       "sourceCount": 2,
       "articleCount": 4,
       "articles": [
         {
-          "title": "미 11월 PCE 물가 3.8%↑ 3년 만에 최고치‥금리 인상 전망 커져",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxU1lkWU5rbThjSmFzRUFIRk9GRHpBM1QzQ1NlTk9UYmJrUnA4eElhcFNjeUNIcWJBVU9TTXpKVFlfd2hkN0V1VVBwaXRWekxiSi1fbUkzNGxpMVZMMHp6MVNhbGJDTmFUdnJFQW5jQ0FmaHdpYUHSAXZBVV95cUxOQ25KVW9sTXZRNjZVa3FFSzdlby02Yms5ZVdaVklkRExhRTkyM0p5NkYwcVc5aDRvZ0FCaXFFTWlsYlhuc0NhcmE3V2hGVVN1V3lwcWltOVFYQ0pHSy1vUlhWOG5EdmI1MjRHUks2YlBTcE53M2FR?oc=5",
-          "source": "MBC 뉴스",
-          "publishedAt": "2026-12-23T15:12:02.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "美 11월 PCE 물가 3.8%↑…근원물가 3년만에 최고(종합)",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oQ3hWZzdVOWpiVnVjMlcwLXNZbVoxQmtjdHozTXRSV2c5YVh0Q1BnbmdWUmJTOEdnODBjbDcwRjdPYWxqUktKc2cxdkMxd2h1emUtQktWbDVmemPSAWBBVV95cUxPeFBJY0pnRTZsMXRma1ZESlNpMTFXcnRydzRkeGJxb3laUEp0aDQ3NkhJUkd1bjUxU1RybU0xalBZS3oxLThuQlBNbXlDUTlhOW1paWlWM0VxTjlkblNaSHg?oc=5",
+          "title": "뉴욕증시, 일제히 상승 마감…'산타랠리' 기대감(종합)",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUMlF3MjJiZUxqc2JDMmZoRnJkejJqRVEtNmRzX3BkQWF5ZW5IRGxFbzNod1M3RG5sWlliMDFPN21CMUJkamNEenVxcW40UXQybkl4eFR1NkFsekXSAWBBVV95cUxNeEY0aE5LcXc5RGpDck4wREhlSnFGb3Axdk9ENEd3cFRST1RzUnpRQjFkZHN2alhhTEVDVURDZC1kT1FiRldoMG5HX3h3RnJ6c0htRm9DcWNLd3pwbGlRYm4?oc=5",
           "source": "연합뉴스",
-          "publishedAt": "2026-12-23T14:52:06.000Z",
+          "publishedAt": "2026-12-24T19:29:27.000Z",
           "kind": "news"
         },
         {
-          "title": "미 11월 PCE 물가 전년 대비 3.8%↑‥근원물가는 3.4%↑",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE41QlB2Tl9FMUhHOGpKd3FIT3lCSW5BUmFyNG14S1dhVHA0c3B2TU9kdlFnaloycHZfS1ZNcldCanVtaDJfanY3NDB1ZlNLdXd6YmkxTDc1Yy1nTG1NSEMwNk16LUw4eVpkbm5OVG5RbjJKYnJhTnfSAXZBVV95cUxNN0RDYkRiV3RzZGFBS3NES2VsM0sxYVNjb2hua2cyZ1E1Ry1RMkQwNVJyclVUalVlc1hrZE02T1BQUWxqdngwWHhZOFQ5LVN4NjgwZGVJY1ViNEVaZHQtN0NoR19iVG93UmJQczFxR0MyWjFmZVRn?oc=5",
-          "source": "MBC 뉴스",
-          "publishedAt": "2026-12-23T13:49:26.000Z",
-          "kind": "news"
-        },
-        {
-          "title": "美 11월 PCE 물가 전년 대비 3.8%↑…근원물가는 3.4%↑",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04Vzd2SWhNZ212c2JzdkVfV1d3dTNwVWFFYnU2RlRHSjB5cWlRY1d1Q0dOblZTQUNVY2FnejhNVkFWSmFWcE5sUUpDSjNlQ2JIeWRWVFAxQi1ld2vSAWBBVV95cUxNSWRDcnh1VDUybFE0cEt4QmZ4S01TUmF1enpSTHkxLUJuX3lELXhSemM2V0xLNGlFRldxZXBBbXhXMC05V0V2TkRZeDJHdFlyUXhITElKaS1YZ1RaN1phNjk?oc=5",
-          "source": "연합뉴스",
-          "publishedAt": "2026-12-23T13:41:09.000Z",
-          "kind": "news"
-        }
-      ]
-    },
-    {
-      "title": "세종시, 한국은행 등 27개 기관 세종행·7449명 이전…행정수도 특별법 제정 요청",
-      "summary": "",
-      "whyItMatters": "",
-      "headlines": [
-        {
-          "title": "세종시, 한국은행 등 27개 기관 이전 환영",
-          "source": "굿뉴스365"
-        }
-      ],
-      "span": "12.23",
-      "days": 1,
-      "hasPress": true,
-      "sourceCount": 2,
-      "articleCount": 2,
-      "articles": [
-        {
-          "title": "세종시, 한국은행 등 27개 기관 세종행·7449명 이전…행정수도 특별법 제정 요청",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1XWmxObzhUTHZmM3hvQjlfUzBFbnNHYnowcEpQTURGRTVJVFg0dkNCeGtxYmo4ZE9CTkx2RkI1em9KODZ0ckI3bGlkSWhXS1NOeWtrR2p5eEJBcmJuU3ZLQ0RBS2x5QTcyaVE?oc=5",
-          "source": "천지일보",
-          "publishedAt": "2026-12-23T04:19:17.000Z",
-          "kind": "press"
-        },
-        {
-          "title": "세종시, 한국은행 등 27개 기관 이전 환영",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5JMW5Od1lxcHgxRzF5NWpqcjZzVjEzeFBwZnpXaXlTVUliZVhCVDZvZWlXNnBfQUI5em81VDVXcl9zb3BBZ28ycThNSUszX2Y0RjE3VVZIemhCbk9wNjNVa1FVdWV5V2ltN3RrazFfai1oSXBTb3Vv?oc=5",
-          "source": "굿뉴스365",
-          "publishedAt": "2026-12-23T01:25:00.000Z",
-          "kind": "press"
-        }
-      ]
-    },
-    {
-      "title": "한국은행 세종 이전에 노조 강력 반발…삭발식·청와대 행진 예고",
-      "summary": "",
-      "whyItMatters": "",
-      "headlines": [
-        {
-          "title": "한은 노조, 세종 이전 발표에 반발…삭발식·청와대 행진(종합)",
-          "source": "연합뉴스"
-        }
-      ],
-      "span": "12.23",
-      "days": 1,
-      "hasPress": true,
-      "sourceCount": 2,
-      "articleCount": 2,
-      "articles": [
-        {
-          "title": "한국은행 세종 이전에 노조 강력 반발…삭발식·청와대 행진 예고",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1LcFJkRHBFQzJNbGhkZUNUeThZUlBTVGk1T1pGWEJsRTllWFJCUlZoMmc3cWJaWTJIeUZFdFRWUDVHM3pTSWYyb18wVE1fMExhVjVVODZncndXemRzSzM5RmJVMEg1RmEx?oc=5",
-          "source": "키즈맘",
-          "publishedAt": "2026-12-23T02:01:44.000Z",
-          "kind": "press"
-        },
-        {
-          "title": "한은 노조, 세종 이전 발표에 반발…삭발식·청와대 행진(종합)",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1OcDg2ZmI0OUhwQjVKWkI5Sk1MbGxuYkxaWk54aXhUc3Blcy1pd1BHZWZIMDBWRGZkUzBnVXBkNERqd3ViWlZESVllWllWbzlhU18wN182R0xoOEXSAWBBVV95cUxPVDZMVU8xVUFsRWYtejlBQUVwSllvYnB5TnJxM2ExaHp5YjZaLVFnZlRHNHhreGU1M1lXTUk3MkdnSjFaWmw4NHNjN2NYdjhLOTRkYkRSaHJJQVNvNEQxLTY?oc=5",
-          "source": "연합뉴스",
-          "publishedAt": "2026-12-23T01:59:20.000Z",
-          "kind": "news"
-        }
-      ]
-    },
-    {
-      "title": "코스피, 2%대 하락 마감…美반도체 수출통제법 불똥 우려(종합)",
-      "summary": "",
-      "whyItMatters": "",
-      "headlines": [
-        {
-          "title": "코스피, 2%대 하락 마감…반도체주 일제히 약세",
-          "source": "연합뉴스TV"
-        }
-      ],
-      "span": "12.21~12.22",
-      "days": 2,
-      "hasPress": false,
-      "sourceCount": 2,
-      "articleCount": 3,
-      "articles": [
-        {
-          "title": "코스피, 2%대 하락 마감…반도체주 일제히 약세",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02VXFtWEpOc3FoZnFUUWRzb2RIdFJIdGxaSnhPOEJNd3ByY3VpTmJxX19OYVJWMmpGRmttcUo4YWdVWm1zeWpoNmdrSWVGbGE4VVBta1NvOUl0MGVKVERkQkNwVXBYLXM?oc=5",
+          "title": "뉴욕증시 하루 만에 반등…’산타랠리’ 기대감",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBJSmp6Rmd6bnA1ZXh4a2xrWDBNMzRpbXNiaGhCMXlXV0g5bksxNUtuSE1uYkZZelJnOTRMZGtvMXQ4dkRCYUdEbmNFSlR0ZzBDYXBqdDNjRlpOMHJpazhfb1J0VUtyXzA?oc=5",
           "source": "연합뉴스TV",
-          "publishedAt": "2026-12-22T11:24:00.000Z",
+          "publishedAt": "2026-12-23T21:45:00.000Z",
           "kind": "news"
         },
         {
-          "title": "코스피, 2%대 하락 마감…美반도체 수출통제법 불똥 우려(종합)",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9veUw0bHhISER3V1F2cEJGaHdMbG9rUGR0ZDg2N25XLWNJZ3ZCTDlrMzRRaTRvQTJwaFhMQnlzbUY1cjNybnVmTW0wY2FwSENKTTQwQzdWOWthdms?oc=5",
+          "title": "뉴욕증시, 일제히 상승 마감…'산타랠리' 기대감",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZVjhGZHpHZWxGeXppVlpudnQydkxWd2lpdm5qdVBmc1JvTHliaVBkbFVyUERNU0p1a09maDRCbHRfUmtlTFlPX3AzOWVOUUF5SWFuTlQtZjk1UjjSAWBBVV95cUxQdnQxaFF6WFB4OUppb1d4cDY1Rjc4MC05bzBWN0hJVzNoZVgtOHlJN0UxUTdtbWZxTExmSjI0VThWTUt1dUd0eVJaT19wUTNiT2FSaHZuT2h0dGlEWTF4VVo?oc=5",
           "source": "연합뉴스",
-          "publishedAt": "2026-12-22T07:12:15.000Z",
+          "publishedAt": "2026-12-24T18:20:24.000Z",
           "kind": "news"
         },
         {
-          "title": "美 반도체 수출통제법 통과…코스피 불확실성 지속",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WSms4cmx4X25CWGJiaTE5bS1fU0cyX0VkczdUVEw1N0tOeTRIbDhSVlVybHJCTlJGcFY1UGQtRlFsdmpEU3VIYVNKdmJ1WE1mUkY1R1J6Q3lGYzjSAWBBVV95cUxQMnhMcFVybEVuWUJHWkZ1M2lqTG5wVjdwZ1NHWk90N0Z4dDFUdTh3TWhTMkZlOGgzWFY5SEY5bUdMN1R3U3FHR2loaWlpRUk0M3JtMUE3Zk5DTW1qdnpkRDk?oc=5",
+          "title": "뉴욕증시, 기술주 강세에 나흘 연속 상승…'산타 랠리' 기대(종합)",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5obzZ5azdqSGh0bjd0aGZLUUJsUThYWG1Gb1MzN0w4N1ZLelFMNTBLeXNoeWZ6RWRtSk5DYy10TnBoYTZQQmQ2VXh4dUVTMmxKWEpYdGJNQjRObjDSAWBBVV95cUxQaXdfRTFxdVVoLUZyMlVYRHpUQWVTNzEwNTl1NjhqbDZxQUF2S1BuQ21Pald0U3luQTJhMDhkZ1N3T1BRenNvMEUwNjA4UGZDYWEtcmdmNHM1OFpMdWMyb2Q?oc=5",
           "source": "연합뉴스",
-          "publishedAt": "2026-12-20T23:16:17.000Z",
+          "publishedAt": "2026-12-21T22:02:36.000Z",
           "kind": "news"
         }
       ]
@@ -593,8 +676,8 @@
   ],
   "timeline": [
     {
-      "date": "12.17",
-      "event": "‘전 직원’이 지방이전 반대 목소리···한국은행은 반드시 서울에 남아야 할까?"
+      "date": "12.20",
+      "event": "지방 이전 반대 목소리 높이는 한국은행 직원들"
     },
     {
       "date": "12.21",
@@ -606,98 +689,102 @@
     },
     {
       "date": "12.23",
-      "event": "한국은행 세종으로…공공기관 174곳 지방 이전"
+      "event": "공공기관 174곳 지방 이전‥한국은행 세종행"
+    },
+    {
+      "date": "12.24",
+      "event": "자산 불평등 요인 94%가 부동산…청년도 '자가 보유' 격차 뚜렷"
     }
   ],
   "outlook": "",
   "press": [
     {
-      "title": "세종 정가, 제2차 공공기관 지방 이전 27개 기관 이전 결정 일제히 환영",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9jVUtTd2N5RVhGU1dDa1BNZEExSHNqd2ZXMlluZlJ6eFctaW5wV3lKNWJwZ3o3RU9fVzN6U3VZN1FlOXczTlpZaFo0R09MZ053WXp0clZIX2VTcnVNQjdxZmMzMmRySGhxU0E?oc=5",
-      "source": "뉴스티앤티",
-      "publishedAt": "2026-12-23T16:51:14.000Z",
+      "title": "한은 지방이전 논란에…국토부 \"전수조사 때부터 검토 대상\"",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWTRzMktLYzhxN1kwUU5OeU92Qy1CT0VUaWhMOEI1UWlyVTgwLTFVMEJoaU5zV1lLVDRXVzdpQUhHdkNQeHIwTVhHV080Ti1CLXZ1QVh5a21OLTJleTA5SGI2NjQ2UjhGeWJFU2NZR281dlhjX1JoTmNtcXVTUVA5Sw?oc=5",
+      "source": "이데일리",
+      "publishedAt": "2026-12-24T12:09:04.000Z",
       "kind": "press"
     },
     {
-      "title": "회계사 수습 대란·AI 전환·감리주기 단축…올해 회계업계 10대 뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvR3Q3dlhHQVBOSm5vcmc4c3hPTndpY0FzS0lWVnBhX3ZtUjlSWHVnWGpmeHNoc2FQNVEwT3R1YzdfZVBvZVc4RXAxQl9ZQnRDVkE?oc=5",
-      "source": "매일경제 마켓",
-      "publishedAt": "2026-12-23T15:17:47.000Z",
+      "title": "한국은행 세종, 산업은행 서울…정부 “기관별 기능 고려했다”",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE43VURrVldVa2FlSEhaN0xvcGVuR1R2aHU5QUpWQXNHTGJOSkxsRktxU3F4UzJWRG10cndxV1JfQnoyRzVpVlBTcURqaXp3ZGNEb1RzYmY3SUpLMlVOVWluYmpoU1lvT0NUVnBQY19qa9IBc0FVX3lxTE4yRnJMaVNnbHFkZm14Y01aQVBQOXJ3M1ZjX255LXZ3R091R3NjQXFqMWhCMkNhTlFaa0ZhN2RPUnZPVDNSWThPN3VGY2NyMUt1blVNZHFBdTQzR21SU3NoMGdybXc1RlpDVUx0bjlKUmJhenM?oc=5",
+      "source": "대전일보",
+      "publishedAt": "2026-12-24T10:10:00.000Z",
       "kind": "press"
     },
     {
-      "title": "한국은행 세종 이전 갈등…노조, 집단행동·법적 대응 예고",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1pY3ctQjd3bm94UmpXb0JCRTRXM1RqRzBzMU4xbW12M01fOGt6eUpJYUJEY2JfOWh4M2F5R1psdldUOHl4OUowZ3czRWVGZ2NqWHhqNFFRZWx5NDVVR3d3NWt1RGRsR2g1ZVJwQWVB?oc=5",
+      "title": "새도약기금, 대부업권 매입가 현실화…대형 3사 1조원 매각 의사",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1wV0pmeFFFRjlSRnhMcm9jd0hzM25zX05HSnl6cjJEaWxOdVFEOUxtNkd6ejdlNGlzbGFqRTlSUENHTTdNOV9jLWxORDM0bmdadWcxTEswZXJUSGJsRjlZcUpPSlRVZGRSNVE?oc=5",
+      "source": "https://www.sisaworld.kr/",
+      "publishedAt": "2026-12-24T09:20:52.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "李대통령, 한은 세종 이전 반발에 \"독립성, 소재지와 무관\"",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Rdmpqc2VMS0diNlFjMzhxdlA3XzVRdkFmUTFrMU5mNkloSnRleDZkc0dsdHNuc2p5MDg5THV1T0hkWXF3T2FldWNmNWxvbWh0b0tjdloxdkdnQjhjc1E?oc=5",
+      "source": "뉴스톱",
+      "publishedAt": "2026-12-24T08:42:21.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "금융위원회 인사보도(금정국장)",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5QanZ1MFd2dW5BYm1HYlkyZTNnMHpFRFQxQjBTd21sVFBUYm1NSHh6b0tSY3VXZ2tIZVdFQkhDLUw3VkR4WGtXSG5NZUQxdEhlWDN0dlN6M2pVSmNrVDVBS2FR?oc=5",
+      "source": "서울Pn",
+      "publishedAt": "2026-12-24T08:01:28.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "금융위원회",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5oQzA2dHI2eVR6dldfVHZhTl9Uc3RUcFFtYldfRDd2eW9KS3FwRUZCSHB4RW5PMVg0SkZDMjRJbWNwNmNrVldkRG1NN0RsVmluTXpoVHVNNjR6dk9kZmlkV2cta1oxZ2JhbUI1bmFR?oc=5",
+      "source": "아시아투데이",
+      "publishedAt": "2026-12-24T07:30:16.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "국토교통부",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rRDZTMWN1dVFxODljV3FXdUVESFhBVlRDblZVR0d0bnV1TVAwSUp2X3dLY2RLTVRJcDJWM0xYWGpLRlBJbDJRUjJhVE9LLVJYczNPSEFuTXpNTldteVNBTkFiZ2hibHfSAWtBVV95cUxNQTJLLVpVOWpxbUc2eE5PUnFBN1J4SUM3Qk85S3ZId1lZRDFlOXdSbGtSbGRMSGJIQXRvSGptcTZxZnBfN25rSlJhMURKVndTQkdGbkdObDh1b3l5NVU4dTFkWkhoazd1ZjRRSQ?oc=5",
+      "source": "이투뉴스",
+      "publishedAt": "2026-12-24T06:25:21.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "금융위, 새도약기금 대부업권 채권 매입가 상향",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5URG9CUDZTbEVQWGlIRnY3RGZRTDdTTmU2ZXhmcHI5ZkhlaHR5ZGRfNy1EM3Q0cVpIMGwyU1FHa0NMeXlmc0prbHJQZkJXT2htcHQ5LXFLNNIBXEFVX3lxTE1WOC14MXM3YXFLbjdJZWxaZGx0YVphWHRuRWdleVNTY25UZG9nc194cko5bmdfTTRRRXphVkpzRi11VTlDaTdaN01Xajc1cEZIbzdBVEZrcWc4Qmti?oc=5",
+      "source": "토큰포스트",
+      "publishedAt": "2026-12-24T06:11:41.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "금융위, 새도약기금 매입가 상향…3곳 1조원 매각 의사",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE11d0FlNzBTVVRzSUN6QXlzeVNVQ2NhSUp6WjZxRzNyTkVlTUNFZWJYYW5yeUxBQWIyTmcxTENncHA0VFJyaUJ2Y3pqMlRhUEZidk1LcGh30gFbQVVfeXFMUDRoNW1lMmtVaGtyUHVMdVBrSjYxOWdkaHdPdGRMTjNkTENORlA4U1U0dEtHQzBZYjBSd1ctU1VvWFQ2bFYtaFBCT1BMRUpPNUMwSHlTUmFBY2xnRQ?oc=5",
+      "source": "토큰포스트",
+      "publishedAt": "2026-12-24T05:34:13.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "금감원, 소규모 ETF 상장폐지 기준 강화...구체적 방안 미확정",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0zalIxbDRrOFNSNnU1U0FZOU1PNTV2LWp5YWJSYTBnZDNxckl3VzJjN0NFQ0lYM0ZYQ2lGQkh6SUgzR2hSdFVVRWxCTHptR3ZqbFVBd0dKVWtJdjBkSExyS1ZIMDRXRXdHLURDalVB?oc=5",
       "source": "뉴스후플러스",
-      "publishedAt": "2026-12-23T08:20:00.000Z",
+      "publishedAt": "2026-12-24T05:20:00.000Z",
       "kind": "press"
     },
     {
-      "title": "한국은행, 세종 이전 대상 포함…본점 이전엔 법 개정 필요",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LNkFjcnoyZE1yLTZLdThfSzRhcmM2ckFYMnI5UzVZdnpFMHdhblluTlpzd1lLNFVGRE9Ybk92aURwbC0xSE5oUHEyOUtrSFVtYjNYa29n0gFbQVVfeXFMUFJVVG4xMEdTWHNmVzh2eHY0VlZGTWlTUGgyS3dEemM1M295dXgyMk95eDBob1FGQWd0LUtRTlZvYURFU2RYZkl6YUEtRnVTSklLUlZKenBVazFfSQ?oc=5",
-      "source": "토큰포스트",
-      "publishedAt": "2026-12-23T07:37:56.000Z",
+      "title": "재정경제부, 2027년 1월 개인투자용 국채 2,800억 원 발행 계획 발표",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jQnhOOTR5MC1fMEZCX3E3M1p5Q0hueVNXSE5lSlplczdjbnZILXhxZC1TTXNmbHYzU3Y5ZVBJYWFzNG9OSUVkWHg0endWT2lTRFJwdHRiRzR6T24t?oc=5",
+      "source": "피디언뉴스",
+      "publishedAt": "2026-12-24T03:05:28.000Z",
       "kind": "press"
     },
     {
-      "title": "전남광주통합특별시 북구, 주거복지 우수 기관 선정…국토교통부 장관상 수상",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1FcFpsRU13OGc4SUtadk5UUzcwaFNLb0ZvMUp1OGFMcWRPRDBrYjB6TktFbGR1TUtmQXMyVy1fdU9RdHhmZEpfNEJXQm90V2h2LWdWb3dGY21udWc?oc=5",
-      "source": "연합뉴스",
-      "publishedAt": "2026-12-23T06:28:10.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "한국은행 노조위원장, 공공기관 지방이전 계획 자료 찢으며 항의",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04R3dPSllsUFVKRWhZc1Q5NkVSdDhBSWE5bmlVQzFGTGpnX2hfejZCbXlGN1lJM0YyRDBTS2V3dmdtb3BHaWZMMGM1SGRNamJmZVJCN2JDckJfdGtNSVlYNUNtMHU1bWtWMnpMcw?oc=5",
+      "title": "이억원 금융위원장, 제4회 금융위人상 시상식서 직원 격려",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4tbEtFRjdVSkpJVWZibHM5S2w0SDBmT0ZqTVpDNm0xeDdQNWpJc3A1M1Rqd3B5bUhsR3JvUDhMV2Y2MEJObXE4VzBleTdDR1VVYWhrU0xUTDFyWFVrLWpGSnk1czMyLVk?oc=5",
       "source": "파이낸스투데이",
-      "publishedAt": "2026-12-23T05:56:32.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "한은 '세종 이전' 결정에 노조 '전쟁 선포', \"5년짜리 정부가 나라 망신 시킨다\"",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9hR0dCODJISlRHX3lVWnhLV3pmRFVXSW43M0p6eUtvR3FLcy1aYnpWOWVib0t3ZU1famVqWUE5Ykhic1NNNHhBbkljcWpuZk42TWZZa180Zk56U3ZxOTctS0x4T19RQnR3NE1qeTFXTWdUSkU?oc=5",
-      "source": "비즈니스포스트",
-      "publishedAt": "2026-12-23T05:11:15.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "세종시, 한국은행 등 27개 기관 세종행·7449명 이전…행정수도 특별법 제정 요청",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1XWmxObzhUTHZmM3hvQjlfUzBFbnNHYnowcEpQTURGRTVJVFg0dkNCeGtxYmo4ZE9CTkx2RkI1em9KODZ0ckI3bGlkSWhXS1NOeWtrR2p5eEJBcmJuU3ZLQ0RBS2x5QTcyaVE?oc=5",
-      "source": "천지일보",
-      "publishedAt": "2026-12-23T04:19:17.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "2026년도 의안 제42호 - 「금융안정보고서(2026년 12월)」(안)",
-      "link": "https://www.bok.or.kr/portal/bbs/P0000093/view.do?nttId=11068136&menuNo=200789",
-      "source": "한국은행",
-      "publishedAt": "2026-12-23T04:00:00.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "한국은행·농협·수협 줄줄이 지방으로…금융권 '당혹'",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE96RzN3RWN2ckZ0ZTlnQzBTNFRhUkZ6OVZOVUhkRmp4a29jQlhsQUhZS1k3Y0FReFBIUjV5V3hyXzgtNXB2QVhHVTVsR3ktdDFlVVBXRWN3TExnM19iTlV4MHdNVDVaTlpzZG5GSS0wUdIBckFVX3lxTE5NMXpBVDVjQmJZNURfV0htTFBKYlZhMVQtZW9oVmNuNF9zazhFcExSRVlzbW1KUnVYb0hwclk5WnFOUzA0eHBVdmRLbHlrb29LLXFMZWtfQkVUZ3VyMlVQOG5pNC1FbWNRR01uOFY3eGViQQ?oc=5",
-      "source": "팝콘뉴스",
-      "publishedAt": "2026-12-23T04:00:00.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "한국은행 세종·농협 전북·마사회 경북으로…공공기관 174곳 지방이전 확정",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9kM09BeERPR0lWdlZobDJMWDltTEY3c05UWURjSzJjLUMxWVU4bFJLTFVwNl9mdDB3a3NuNkI5TEE2NENNalJoMVF6NnE0SXNvLXUyLUd2ZTU3QXJrTVZBel96dV9kS0ZvMFVv?oc=5",
-      "source": "뉴스인스페이스",
-      "publishedAt": "2026-12-23T03:51:23.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "수도권 공공기관 174곳 지방 이전…한국은행은 세종으로",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CQ0NZUFc2WWVISmdWeGg4OHlUOGFJaTAxOVRrVkpBUVRlUWs0bVNHZUVlZFVNQU92QTNsQVl4UlptOHl4NzVqMDNyWkp0Y254SWd4SEczLTVnamc3UlFHa9IBZkFVX3lxTE4tRlFyeDVlb2o1azk2cTctYWYxeXRJY19od3U3dmR5VHlWUTBoaDR3MGk5c1FwckZrVkFfMkJNNWItSGJ0Y2Q2bFlxa1lEZWNraXhJeVd4Z3BTU29mWHdsajFxal9Ndw?oc=5",
-      "source": "토큰포스트",
-      "publishedAt": "2026-12-23T03:48:51.000Z",
+      "publishedAt": "2026-12-24T02:33:23.000Z",
       "kind": "press"
     }
   ],
   "stats": {
-    "articles": 349,
+    "articles": 355,
     "sources": 139
   }
 }
