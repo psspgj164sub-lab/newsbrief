@@ -2,14 +2,14 @@
   "region": "eastAsia",
   "label": "동아시아",
   "range": {
-    "from": "2026-12-19",
-    "to": "2026-12-25"
+    "from": "2026-12-20",
+    "to": "2026-12-26"
   },
-  "updatedAt": "2026-12-24T21:00:09.972Z",
+  "updatedAt": "2026-12-25T20:58:13.121Z",
   "ai": false,
-  "overview": "최근 1주 동아시아 관련 국내 언론 기사 277건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 전쟁·안보 분야의 「미 재무 “중국과 무역휴전 내년 7월10일까지 6개월 연장”」(기사 25건)입니다.",
+  "overview": "최근 1주 동아시아 관련 국내 언론 기사 282건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 전쟁·안보 분야의 「중국도 미국과 무역휴전 6개월 연장 확인」(기사 38건)입니다.",
   "stats": {
-    "articles": 277
+    "articles": 282
   },
   "themes": {
     "economy": {
@@ -18,50 +18,118 @@
       "keywords": [
         {
           "word": "연장",
-          "count": 44
-        },
-        {
-          "word": "휴전",
-          "count": 26
+          "count": 46
         },
         {
           "word": "무역휴전",
-          "count": 22
+          "count": 25
         },
         {
-          "word": "반도체",
-          "count": 16
+          "word": "휴전",
+          "count": 24
         },
         {
           "word": "트럼프",
+          "count": 17
+        },
+        {
+          "word": "미국",
           "count": 15
         },
         {
           "word": "합의",
-          "count": 13
+          "count": 15
         },
         {
-          "word": "미국",
-          "count": 12
+          "word": "반도체",
+          "count": 14
         },
         {
           "word": "미중",
-          "count": 10
+          "count": 9
         }
       ],
       "items": [
         {
-          "title": "미·중 ‘무역 휴전’ 6개월 연장",
+          "title": "미 재무 \"중국과 무역휴전 내년 7월 10일까지 6개월 연장 합의\"",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "무역 휴전 6개월 연장‥트럼프는 진퇴양난 왜?",
-              "source": "MBC 뉴스"
-            },
-            {
               "title": "미국, 중국과 무역 휴전 6개월 연장 합의…반도체주 상승",
               "source": "매일신문"
+            },
+            {
+              "title": "미국·중국, 무역전쟁 휴전 6개월 연장 합의",
+              "source": "VOV5.VN"
+            },
+            {
+              "title": "미중 무역전쟁 휴전 6개월 연장…미국·중국 관세 갈등 숨 고르기",
+              "source": "BBC"
+            }
+          ],
+          "span": "12.24",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 15,
+          "articleCount": 16,
+          "articles": [
+            {
+              "title": "미국, 중국과 무역 휴전 6개월 연장 합의…반도체주 상승",
+              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9PN3pqR2x2VkhtaHJkYlltTGJyQk9nWXd0b2VvU0hfbTIwMExLU1V1N1BzNVRXaTk4U1M1QVRHeGJBckNFNXBuU0ZqRmFONjVWeFFaTmVxcmE2THd3azJPMEpn?oc=5",
+              "source": "매일신문",
+              "publishedAt": "2026-12-24T09:54:51.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "미국·중국, 무역전쟁 휴전 6개월 연장 합의",
+              "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUDJsWGlQXzZvanlselMtMmNDSk1RWXZ0aTdEV0dscldfUkZLbU94TlRJNVFFXzlQVzNoVGF3eURuTTVFV2FaTi16b3lhcUt4YWhScVhpN0FDaUlkeklKS1o4SXBZNHExTlJvOGkzYzRfelNPN0ZqeXhSTTRuN0dFblBPRWpVazFrcEowdzkxRE1ZaUhPRWQ3cnRmUWpHcUR1MTJZaGkzakxZR0U?oc=5",
+              "source": "VOV5.VN",
+              "publishedAt": "2026-12-24T07:24:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "미중 무역전쟁 휴전 6개월 연장…미국·중국 관세 갈등 숨 고르기",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5PMU05OFFBZ3FIT0wxaFFrakJzb2JMSVVXZG8zZHdNcVFzS0h2MkJwMHJPZHVOUUh1S1pOTGc3M2swVlN3Vm5MUXBBRVotcERvOThqTkN5RUdCXzZwN3fSAWNBVV95cUxPMXpJLTNZbUJscV9tQTdWU0xWRlRTdjhlUmI0MTFfSkludmN4Q001ZWk0RGhueDJKcWF0a0YzUjduN1hIeFlQQ3NqOUpneWV0a0Y5ZXpleFBMbnBrdEZVc0FmcnM?oc=5",
+              "source": "BBC",
+              "publishedAt": "2026-12-24T02:24:37.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "미국과 중국, 무역 휴전 6개월 추가 연장 합의",
+              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE56c2VTUUNNb1laUXVkbFJQOU5hUVpKaXBfUUhKdmV3QlQ1dElQMzZkSVQtQ0RmVV9YN0ZQTC1YTmVUV0JYXzNZNU82aEZiRml00gFTQVVfeXFMTjJOdkViREFUbWFYMDZyelUtSUFuek9aSTdVdTVfSHJ4bGxHUVdrZTd6UVNKdjVuR0pFNEpUTF9aeVZWY3U5cldibmc2QlVfZWFuV2c?oc=5",
+              "source": "VOA 한국어 홈페이지",
+              "publishedAt": "2026-12-23T23:26:29.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "美 \"중국과 무역휴전 6개월 연장 합의\"",
+              "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaC1mNEpVbGFPaGwtUUctWUQ4Um5qcHk0WERCYU1lamE2eVhWRWNlOXBBYUZTQW9LOWZQVENvVUE3eEEySDYxX21KLVZ0MklzUEZkemk2eThnNHlmenB0QzU4RmNoenhUeGJJVGRrUHJOZWdvSThyYmpJZWpvdE1BQzFhdmlMX0FEdFk0TjR3?oc=5",
+              "source": "국제신문",
+              "publishedAt": "2026-12-23T23:18:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "美 \"중국과 '무역휴전' 내년 7월까지 6개월 연장 합의\"",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1SN0FST1dDTFZ0ZWNWc0h3TVhRZGtNWURGOTJyNDlFa2NoS1JlX093alAzTWJxTHFFU2FDSTA5TXVoeU5oOE5lWGVLUQ?oc=5",
+              "source": "아이뉴스24",
+              "publishedAt": "2026-12-23T22:40:16.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "美 \"중국과 무역 휴전 6개월 연장\"…내년 7월 10일까지",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "트럼프·시진핑, 미·중 무역 휴전 6개월 연장",
+              "source": "포춘코리아"
+            },
+            {
+              "title": "무역 휴전 6개월 연장‥트럼프는 진퇴양난 왜?",
+              "source": "MBC 뉴스"
             },
             {
               "title": "미중 무역 휴전 6개월 연장…트럼프, 반도체 수출통제법 거부권 시사",
@@ -71,28 +139,21 @@
           "span": "12.24~12.25",
           "days": 2,
           "hasPress": false,
-          "sourceCount": 16,
-          "articleCount": 20,
+          "sourceCount": 12,
+          "articleCount": 16,
           "articles": [
+            {
+              "title": "트럼프·시진핑, 미·중 무역 휴전 6개월 연장",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zZE5DenRuSEZNVHpsX3ktRGRzekY1TlNweV9leXEydl9neVVPb2xwMDBsbjhKNVJPMVBhRnd0Zjk3MEc2ZFJQck9lX0NiVkZWNnFlaFNQTzNGUjRTRkgwekEzU0ZSSVN2OW9nRlhEOXotRmdNZ2fSAXZBVV95cUxPc2ROQ3p0bkhGTVR6bF95LURkc3pGNU5TcHlfZXlxMnZfZ3lVT29scDAwbG44SjVSTzFQYUZ3dGY5NzBHNmRSUHJPZV9DYlZGVjZxZWhTUE8zRlI0U0ZIMHpBM1NGUklTdjlvZ0ZYRDl6LUZnTWdn?oc=5",
+              "source": "포춘코리아",
+              "publishedAt": "2026-12-25T03:31:42.000Z",
+              "kind": "news"
+            },
             {
               "title": "무역 휴전 6개월 연장‥트럼프는 진퇴양난 왜?",
               "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9Ub3ltLUxxTXVOUTVzNVBUVnYwUW5leWFaOUtMUkNja0xial9oR0pnVUZaNDBOU05lR3ZpbFdvYTBnLVR4ZHI1MU9NT1lpU2R2WkhlSHNDbFUtOXE4Qk02ZmpNTTdJUEtKOVNTTzViaE1MU2FKbWlPTzN30gF6QVVfeXFMTURUZHBRYzV1NmNoTWdFbmlkVkFtSF9FOE51MmlJOVJBUzhjQUZEU3VfZG5KZDVWcDJUVGRDR3prbWtST1c4UUNSRG91RDV3OEEyQm16Q3pNa0puR0M5VU9tVlhXV3o4bXBRa0RnelRYR0dvLW9hVVBoRGc?oc=5",
               "source": "MBC 뉴스",
               "publishedAt": "2026-12-24T15:40:27.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "미·중 ‘무역 휴전’ 6개월 연장",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE15N3NyeFJicnZkeE5KeVowczF2RlF3QVp6cHBQNFVTZndJOXlITVFFYjcwN013MUdRWFh5QWhKVEE3MHhnc1MtSXY2Skh0bGFJaTJoQUtiMkJJQdIBX0FVX3lxTE9zQ3NIWkUydlloclRmcUhXVkt6a3NzREo1ZjFJeFoxakY3bU45X3pqQjEwVi1VSTlfY3FLMVdGemtKc0lPVVFKWUFQZlNrTWpnTllrNFZvNzBlaFVVamJB?oc=5",
-              "source": "경향신문",
-              "publishedAt": "2026-12-24T12:37:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "미국, 중국과 무역 휴전 6개월 연장 합의…반도체주 상승",
-              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9PN3pqR2x2VkhtaHJkYlltTGJyQk9nWXd0b2VvU0hfbTIwMExLU1V1N1BzNVRXaTk4U1M1QVRHeGJBckNFNXBuU0ZqRmFONjVWeFFaTmVxcmE2THd3azJPMEpn?oc=5",
-              "source": "매일신문",
-              "publishedAt": "2026-12-24T09:54:51.000Z",
               "kind": "news"
             },
             {
@@ -103,85 +164,24 @@
               "kind": "news"
             },
             {
-              "title": "미국·중국, 무역전쟁 휴전 6개월 연장 합의",
-              "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWlNSNWxQcUpGZmg1LTktcGdwR0VnVTlyY0xnb1l3bndQbm1vbnE1NFhxRGY2RDNSSk9aRzRySVBqSmpxcXhydFZVMzJ5ZEt2N0tNcU9xcXcwVi1FcFpfY2lRMHdCR1dzSTN3RVdhSGVfQUc2amFBLWVZVDRwZjBrMU9PRjVTYUJQbFUzRGF0MG81Tlg3RDAxcnBRX1liTHNpcHhRRm9kbkM?oc=5",
-              "source": "VOV5.VN",
-              "publishedAt": "2026-12-24T07:24:00.000Z",
-              "kind": "news"
-            },
-            {
               "title": "중국도 미·중 무역휴전 6개월 연장 확인…내년 7월 10일까지",
               "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pUHFKVXlPbW9hdUU5UkJXLV9lVEVYQWE5WkZ3YmlLQ0ZaTW42NGV3NVEza3o3UkhTTzA1dC1TUW4weEtLNHcyOFFpWDhWTzY4bklrd3ROWFk?oc=5",
               "source": "포커스타임즈",
               "publishedAt": "2026-12-24T06:34:15.000Z",
               "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "미 재무 \"중국과 무역휴전 내년 7월 10일까지 6개월 연장 합의\"",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "미국-중국, 무역 휴전 내년 7월 10일까지 6개월 연장",
-              "source": "베이비타임즈"
             },
             {
-              "title": "美 \"중국과 무역 휴전 6개월 연장\"…내년 7월 10일까지",
-              "source": "뉴스웍스"
-            },
-            {
-              "title": "美 \"중국과 무역휴전 내년 7월 10일까지 6개월 연장 합의\"",
-              "source": "글로벌경제신문"
-            }
-          ],
-          "span": "12.24",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 12,
-          "articleCount": 13,
-          "articles": [
-            {
-              "title": "미·중, 무역휴전 연장 합의‥내년 7월 10일까지",
-              "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9pbG1jU1hEamJxTDlyUTN2RENRRmRWNTZMdUZzOU0xT0Z4clV5eUJKN3QwWGtCVHZhR1hnSFVzUkFZVVVCWVBSb3JnQmVWNjNrU1l6QjhxVHJGM3dIX1ZZajc0SmFpYXJmd1N5dkxPQWxKM1Jobzgwa0t30gF6QVVfeXFMTVhNQTNkajQ5VHNPT1hXeEp2QjIxWkNaSzNjRnJubEM0QTVWbnV4QmFtUHhVVXBUUEhYcVNiMnhqa2VUUVF4cjFHM2pCV0pFNUphb0N2VnMtT1JNNUVtaC1TRTAwNWRnSTFMTlpZUDMxdkNxLWJnVk5GM0E?oc=5",
-              "source": "MBC 뉴스",
-              "publishedAt": "2026-12-24T03:19:02.000Z",
+              "title": "美中, 무역휴전 6개월 연장…반도체·희토류 갈등은 여전(종합2보)",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHY3JkTVVqeVp1MnNDQ0F1eUFyUTRnVXNTZXZPX3BHYVpoLXdVLXpicjNfZmJoVkpJWVlRa0tjM2ZRS3Vqd0VxRHNpSUZUQkd6SEFza1FFMmlVUDjSAWBBVV95cUxNQjhHZXFMYjAyZVFQb1NBVi1qeUlLUjczVUlGN09MSERQcURUTlB1eWxTNUlxYWY0bFdiOWptZTdzN3NzMXZEOENzWVdfcW9Pb09uUEhzckhpd0V3NVZGbTg?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-24T05:29:50.000Z",
               "kind": "news"
             },
             {
               "title": "미국-중국, 무역 휴전 내년 7월 10일까지 6개월 연장",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1SMXg1Q0lpSXVZRkp5em1qLTE0eW1lS2xVYm9YczZ4WlRYaWFJcElmVURPSHUtV3hqSjZjQWVDaDZMTGI4Sy0yV01seEpTUHliWjBCTGlDYW43WVp4alA3VGx4bkp1VE5wV3B5cDVn?oc=5",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40ZWZzVldDNW1uWXRuUWFFQU9KUlhxV3FvQlY1enpiUkxFTDF3MnlnTHpCeG5oNm1FRmZoMGtGejJqVnVick5Id3pZVHRFUVdENktFWV85bG83QWxraWJxemNzVG9NODU4dGhGaA?oc=5",
               "source": "베이비타임즈",
               "publishedAt": "2026-12-24T02:10:43.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "美 \"중국과 무역 휴전 6개월 연장\"…내년 7월 10일까지",
-              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KczYydmtBZ0NnRkpZcjRRdEZWT0kxb2JadEdtTml4WFZkWFdGZG51ekJGbGRnd3ZDb2xfYzlTdWVMQUxibUdIWm9SR2ZIUFQtT2dmampUTjloamVNYWV2X215Y2V2Vk9GUmVubWc4c9IBc0FVX3lxTFBYeXZuYWRjUmVocXhMbjhQVnFBVDNxaHVwdy02R2M0Zm5fUGlYclNULWFsUldybUFfQ1pjM1ByMXRfMUl0UGd0dDJnMlNyckV3c0kyTTBkcWJYR01HNXhVTFR4WHhVaXBOWS0xZ2dkd0NERFk?oc=5",
-              "source": "뉴스웍스",
-              "publishedAt": "2026-12-24T00:20:31.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "美 \"중국과 무역휴전 내년 7월 10일까지 6개월 연장 합의\"",
-              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1CQmJoS1FlWlNyUjFOUHBfVE1RdGJ5bHlMcTV0UzAwNFdZaW5GbTVFZzViYnJpWUUtbkk4T1hHVkpBQmlnYy16dTVBYzNMMDgtYWVRTHp2YlBIMl9Hd2t4YzZtZU5yMFo5LVJaOFdVR2PSAXBBVV95cUxNQkJiaEtRZVpTclIxTlBwX1RNUXRieWx5THE1dFMwMDRXWWluRm01RWc1YmJyaVlFLW5JOE9YR1ZKQUJpZ2MtenU1QWMzTDA4LWFlUUx6dmJQSDJfR3dreGM2bWVOcjBaOS1SWjhXVUdj?oc=5",
-              "source": "글로벌경제신문",
-              "publishedAt": "2026-12-23T23:27:43.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "美 \"중국과 '무역휴전' 내년 7월까지 6개월 연장 합의\"",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1SN0FST1dDTFZ0ZWNWc0h3TVhRZGtNWURGOTJyNDlFa2NoS1JlX093alAzTWJxTHFFU2FDSTA5TXVoeU5oOE5lWGVLUQ?oc=5",
-              "source": "아이뉴스24",
-              "publishedAt": "2026-12-23T22:40:16.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "미 재무 “중국과 무역휴전 내년 7월10일까지 6개월 연장”",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9PS2xiYnFmM2hhelVFa3ZwT2JTZk9rVEdJcVo2OXFHT3dwSnBkdk1zZXNYeWQ3LWpLZjZqT0hFQzItRDRBLWwzVDFTcWFvUmRuME5MODZBSU5VUdIBX0FVX3lxTE96eGJuMFpMc0xvYWJQdTk4Y1pqUE1lY1lMc0dnLW5WbnFSdm83WDY4QUhXRVRjb0VUUzM3MDJwanFIYWdheWpLZDhZOHZZemNUeHhqV2NOZWl3QWtUcDZr?oc=5",
-              "source": "경향신문",
-              "publishedAt": "2026-12-23T22:14:00.000Z",
               "kind": "news"
             }
           ]
@@ -200,15 +200,15 @@
               "source": "연합뉴스"
             },
             {
-              "title": "일본은행 총재 “AI발 물가 압력 주목”…추가 금리 인상 시사",
-              "source": "뉴시스"
+              "title": "BOJ 총재 \"AI發 경제·물가 영향, 금리 인상 시기·속도 판단 변수\"(상보)",
+              "source": "연합인포맥스"
             }
           ],
           "span": "12.24",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 5,
-          "articleCount": 5,
+          "sourceCount": 4,
+          "articleCount": 4,
           "articles": [
             {
               "title": "일본은행 총재 \"AI 동향, 금리인상 시기·속도 결정에 중요 변수\"",
@@ -232,13 +232,6 @@
               "kind": "news"
             },
             {
-              "title": "일본은행 총재 “AI발 물가 압력 주목”…추가 금리 인상 시사",
-              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE84NS1LMUEyY3djbGdDUlllRU8wN2U5RGVwUldKWnB5b1pHMi1JMllrVENiSFZ4MWd4MXJjTmpjMmxhTjFCb05wU1AyNHYzdUU5ZnlYUFp0RmtOeFhST3RfNzBlUzhTZzd6X0sweXJ2NTN0REl6T00wYdIBeEFVX3lxTE84NS1LMUEyY3djbGdDUlllRU8wN2U5RGVwUldKWnB5b1pHMi1JMllrVENiSFZ4MWd4MXJjTmpjMmxhTjFCb05wU1AyNHYzdUU5ZnlYUFp0RmtOeFhST3RfNzBlUzhTZzd6X0sweXJ2NTN0REl6T00wYQ?oc=5",
-              "source": "뉴시스",
-              "publishedAt": "2026-12-24T06:41:58.000Z",
-              "kind": "news"
-            },
-            {
               "title": "BOJ 총재 \"AI發 경제·물가 영향, 금리 인상 시기·속도 판단 변수\"(상보)",
               "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5SZFJHalpLU2tISy1JeUFOZGFqbFpmd0xjcG9Fc01VY1c0bDJxdV9fNGJtc1l0ZWlkcHdEanVZNnVXU0YxTHE3Tkx1cTl1ekdmUkxaM3VSMXJ4MFpWNUJZUUVOcXlBTjZ5Tm4zYnB1bE8?oc=5",
               "source": "연합인포맥스",
@@ -259,17 +252,13 @@
             {
               "title": "중국 외교부 “미국 반도체법안, 미중 무역합의 심각 위배”",
               "source": "KBS 뉴스"
-            },
-            {
-              "title": "\"美반도체법안, 미중 무역합의 위배…시행말아야\" ...중국 외교부 경고",
-              "source": "파이낸셜뉴스"
             }
           ],
           "span": "12.24",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 4,
-          "articleCount": 4,
+          "sourceCount": 3,
+          "articleCount": 3,
           "articles": [
             {
               "title": "中 외교부 \"美 반도체법안, 미중 무역 합의 심각 위배‥시행말아야\"",
@@ -283,13 +272,6 @@
               "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HSDBFSXlyd1BfZ0JNSk4xTzI5VjhIUW9KQWpSMGJvNjVhMG0xZzRvbFZRTEptcHl1NFlfc2NwblBRMHVhQkRVWFVtNDdPb1RLeHZsaXVDN2xoWFE?oc=5",
               "source": "KBS 뉴스",
               "publishedAt": "2026-12-24T09:03:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "\"美반도체법안, 미중 무역합의 위배…시행말아야\" ...중국 외교부 경고",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QOGNJcGp4ellORXZlei1wbXFOVy1HUFR0WnpQRjVzYkN6dmlTTkFYZVZEUVRyOXBfYV9QdG9ZNGNrejFOT0dZVkZ0T3M0MERzd25IZFlnRTRldw?oc=5",
-              "source": "파이낸셜뉴스",
-              "publishedAt": "2026-12-24T08:26:16.000Z",
               "kind": "news"
             },
             {
@@ -313,17 +295,13 @@
             {
               "title": "트럼프 “중국, 무역 휴전 6개월 연장 동의…추가 긴장 고조 없을 것”",
               "source": "채널A"
-            },
-            {
-              "title": "트럼프 \"중국과 무역 휴전 6개월 연장...추가 긴장 고조 없을 것\"",
-              "source": "YTN"
             }
           ],
           "span": "12.24",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 4,
-          "articleCount": 4,
+          "sourceCount": 3,
+          "articleCount": 3,
           "articles": [
             {
               "title": "트럼프 \"무역휴전 연장으로 미중 추가 긴장 고조 피할 것\"",
@@ -344,13 +322,6 @@
               "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB2ZzVHT0gyZDZ0WU9RSUh2NjZGSXZCNjhvV2FnREtVS2RaQlp4WHNLMW9oOUdtQ1ZNUkhsbmtxZE5vSTY0RmpMWDhPbkZrS2luQ0UwcUxXRTlXWlJCM1HSAWNBVV95cUxOd2YtNGFvRU52ZXRPNUJsV25jdmlVQWwteUx2elJqOWxxXzRoMXczMDVqWGxWMWpXNjNBdTlVb0I5c2I3clJQWTJ0S0UwenYzVmlCNUJDdVpybVp1WkF4cHprQTA?oc=5",
               "source": "채널A",
               "publishedAt": "2026-12-23T22:44:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "트럼프 \"중국과 무역 휴전 6개월 연장...추가 긴장 고조 없을 것\"",
-              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1oNUExbjU3TDZJeXlaS2xWbE5sQUFzV2lNSjdWT05qTUVHT2VrM0d3MTdQZ3NHem1uRmx2dDBSZXo5dy01MUdrbFZDWllTUkVrWk1OV3J6S0NEZXh6NnhuWWpjSzBNMXZUbjV5ZEJRQQ?oc=5",
-              "source": "YTN",
-              "publishedAt": "2026-12-23T22:31:00.000Z",
               "kind": "news"
             }
           ]
@@ -384,7 +355,7 @@
             },
             {
               "title": "트럼프, 반도체 수출 통제법에 “대규모 무역전쟁 우려”…거부권 시사",
-              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1xQXJGTUc0TmhzdnhTblZiRzNTZjFJVVc1WUJmOVpTUElEUklwMk1hcVE3dTl5UWNhV29sc0RmNHRoaWNaMHQyUF92X3RGWThlMUxPZ2VULW5HSk1pMlRxMEJHLTRWZw?oc=5",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81ZnpmcV9aQld4bzVjV18ycldYZmJTNnZBendkaHpydUwyUzZRNlRldUFVR3RYYnpZYmxrSHpaOTg1UllMWnRBem1Ya0hGeEFMZnFaNzZQSWZSZFU?oc=5",
               "source": "KBS 뉴스",
               "publishedAt": "2026-12-23T21:21:00.000Z",
               "kind": "news"
@@ -406,130 +377,83 @@
       "keywords": [
         {
           "word": "연장",
-          "count": 60
+          "count": 62
         },
         {
           "word": "무역휴전",
-          "count": 36
+          "count": 38
         },
         {
           "word": "무역",
-          "count": 26
+          "count": 27
         },
         {
           "word": "합의",
-          "count": 19
-        },
-        {
-          "word": "미국",
-          "count": 18
+          "count": 20
         },
         {
           "word": "트럼프",
           "count": 18
         },
         {
-          "word": "반도체",
-          "count": 13
+          "word": "미국",
+          "count": 16
         },
         {
-          "word": "재무",
-          "count": 9
+          "word": "반도체",
+          "count": 15
+        },
+        {
+          "word": "미중",
+          "count": 10
         }
       ],
       "items": [
         {
-          "title": "미 재무 “중국과 무역휴전 내년 7월10일까지 6개월 연장”",
+          "title": "중국도 미국과 무역휴전 6개월 연장 확인",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "미국-중국, 무역 휴전 합의 2027년 7월 10일까지 연장",
-              "source": "IDNFinancials"
+              "title": "미중 무역 휴전 6개월 연장…반도체 규제에 중국 반발",
+              "source": "인터내셔널포커스"
             },
             {
-              "title": "중국도 미·중 무역휴전 6개월 연장 확인…내년 7월 10일까지",
-              "source": "포커스타임즈"
+              "title": "트럼프·시진핑, 미·중 무역 휴전 6개월 연장",
+              "source": "포춘코리아"
             },
             {
-              "title": "美 이어 중국도 \"무역휴전 내년 7월까지 연장\"",
-              "source": "노컷뉴스"
+              "title": "미중, 반도체 갈등에도 무역휴전 6개월 연장 합의",
+              "source": "블로터"
             }
           ],
-          "span": "12.24",
-          "days": 1,
+          "span": "12.24~12.25",
+          "days": 2,
           "hasPress": false,
-          "sourceCount": 25,
-          "articleCount": 25,
+          "sourceCount": 35,
+          "articleCount": 38,
           "articles": [
             {
-              "title": "미국-중국, 무역 휴전 합의 2027년 7월 10일까지 연장",
-              "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPWkVua2o5Wjl6SFMxeTBfQ3c0X0xSU3ZYX1hFQV90QVlkMzliNEVsZ0Q4U1pocnN0eWE0YVg2WFRleFA5NXd2dXhyN2UtcDI2ak5WZ2JEWUk0QTJFRlRVTFRsTEVwMDZsVjN5dFNCNTNPSEhpd05JTFUxbXRZZjhtX0JFcEVnRkVPa3lrVVlQcS1iR0xNYjBRWVU0UFFvMFMzX3lYQWRaRnB6NDA2eEhpSy1mSGJmNm5teEE1N0hqd1RsOFBvTU9XYjR4SFVtQS1DWEZVVFUxMGVJNHFvbXY0SWxPUzBBVm12UG5Kbi00RC0tdjU4UTN4YWdLVHJ5UHZ2Z3ZMTVNXRHdIbTNNZmRsbVIweDJTeTVuRThKV2g0a2tQeE9tLV9kTnpMQTRMMmRmelJVZEtpOA?oc=5",
-              "source": "IDNFinancials",
-              "publishedAt": "2026-12-24T12:00:00.000Z",
+              "title": "미중 무역 휴전 6개월 연장…반도체 규제에 중국 반발",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9DT0VNVnNobWNBTEs0LWZ3bXl6SDJuZTVZcWdGVVZudTktV0swckxNWEVxNGRUSXp2bHFHMUE5dDBmRVdFZU9OLVZDRE5ZNWl3WVNKc0V3?oc=5",
+              "source": "인터내셔널포커스",
+              "publishedAt": "2026-12-25T03:28:31.000Z",
               "kind": "news"
             },
             {
-              "title": "중국도 미·중 무역휴전 6개월 연장 확인…내년 7월 10일까지",
-              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pUHFKVXlPbW9hdUU5UkJXLV9lVEVYQWE5WkZ3YmlLQ0ZaTW42NGV3NVEza3o3UkhTTzA1dC1TUW4weEtLNHcyOFFpWDhWTzY4bklrd3ROWFk?oc=5",
-              "source": "포커스타임즈",
-              "publishedAt": "2026-12-24T06:34:15.000Z",
+              "title": "트럼프·시진핑, 미·중 무역 휴전 6개월 연장",
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1sTTdlc0Z1ckFYMnZiYTl6UW9qbGhCZ01qQ3V2SzEtZldXM0g1d2NTdUJQdU95U3FKSE9neWdvZU10QjQ0VHlNOEgtTnUtMVQ0QTR4ajhXQ2lyeGxnNE80WGFEdE1sdXZfNG9sYWFBVWFhd9IBdkFVX3lxTE9zZE5DenRuSEZNVHpsX3ktRGRzekY1TlNweV9leXEydl9neVVPb2xwMDBsbjhKNVJPMVBhRnd0Zjk3MEc2ZFJQck9lX0NiVkZWNnFlaFNQTzNGUjRTRkgwekEzU0ZSSVN2OW9nRlhEOXotRmdNZ2c?oc=5",
+              "source": "포춘코리아",
+              "publishedAt": "2026-12-25T03:23:02.000Z",
               "kind": "news"
             },
             {
-              "title": "美 이어 중국도 \"무역휴전 내년 7월까지 연장\"",
-              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5wOUxUOTZjNloyWE8xSnRZUE5kc25DSURqc1VFcGtmakd2NS02U0t1OVZkT0dCS0kwcmxkeXFJU01jdXZidHZOYWhaN0pTQVRta2RhMjRBT1o?oc=5",
-              "source": "노컷뉴스",
-              "publishedAt": "2026-12-24T05:27:54.000Z",
+              "title": "미중, 반도체 갈등에도 무역휴전 6개월 연장 합의",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE12QTVzdldIUFA1VjBKeWVhY3JYVmtRZ0djTEFMUXZVLWlRMTZucEhwOUx5UkxFR1FydjdTbktDVHZOak1yOHdNZlVoU01MRFE4NTI1T3MxM3k2bm9UR0dRbms5N2lRZVdx0gFsQVVfeXFMTzJNODhmWWNEOWFEa29MQmN5aXRHcUJMWlU2S1FBeFM2RUdVR1V6VmtFTHc1TW5IZTYxaVBmdUxidFhfODJGeUU1ei1hMXZkdFFrTVlDb0RJdG5FZEhCb2Y5MVdZZDFNRmkwazM3?oc=5",
+              "source": "블로터",
+              "publishedAt": "2026-12-24T16:00:23.000Z",
               "kind": "news"
             },
-            {
-              "title": "중국도 미와 무역휴전 6개월 연장 공식 확인...내년 7월 10일까지",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9GQl9DNzdSMHdGakdWek5xWGphUHFHdWdiY3pnSlR6SGNhNklDR1QwR3VFNmZOemxuTzIzZlQyVlF0QnFRaGw5LU1wWm9nLTRfSzVNTHZ0OHlxY3pXVHc?oc=5",
-              "source": "YTN",
-              "publishedAt": "2026-12-24T05:08:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "中도 미중 무역휴전 6개월 연장 공식 확인…\"건설적 소통 지속\"",
-              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5qX3VEeE92NWVFWGY2T21YYTQ3dDlkYTMyZmR0c3JjNlhrdTdCU0lVOWc2MWpBWHJjTlM1OVlmaGY1eVRtek1KNjdnVHNORUxBUm40NnQ5M1FjaUFkWkgtX056bEhueTRNX2w3WkpXeWNOR2xQTElBYtIBeEFVX3lxTE5qX3VEeE92NWVFWGY2T21YYTQ3dDlkYTMyZmR0c3JjNlhrdTdCU0lVOWc2MWpBWHJjTlM1OVlmaGY1eVRtek1KNjdnVHNORUxBUm40NnQ5M1FjaUFkWkgtX056bEhueTRNX2w3WkpXeWNOR2xQTElBYg?oc=5",
-              "source": "뉴시스",
-              "publishedAt": "2026-12-24T05:01:34.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "미국-중국, 무역 휴전 내년 7월 10일까지 6개월 연장",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1SMXg1Q0lpSXVZRkp5em1qLTE0eW1lS2xVYm9YczZ4WlRYaWFJcElmVURPSHUtV3hqSjZjQWVDaDZMTGI4Sy0yV01seEpTUHliWjBCTGlDYW43WVp4alA3VGx4bkp1VE5wV3B5cDVn?oc=5",
-              "source": "베이비타임즈",
-              "publishedAt": "2026-12-24T02:10:43.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "중국, 미국과 무역 휴전 6개월 연장 발표",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "미국, 중국과 무역 휴전 6개월 연장 합의…반도체주 상승",
-              "source": "매일신문"
-            },
-            {
-              "title": "미국·중국, 무역전쟁 휴전 6개월 연장 합의",
-              "source": "VOV5.VN"
-            },
-            {
-              "title": "美中, 무역 휴전 6개월 연장… 반도체·희토류 갈등은 '아슬아슬'",
-              "source": "한국일보"
-            }
-          ],
-          "span": "12.24",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 20,
-          "articleCount": 21,
-          "articles": [
             {
               "title": "미국, 중국과 무역 휴전 6개월 연장 합의…반도체주 상승",
               "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9PN3pqR2x2VkhtaHJkYlltTGJyQk9nWXd0b2VvU0hfbTIwMExLU1V1N1BzNVRXaTk4U1M1QVRHeGJBckNFNXBuU0ZqRmFONjVWeFFaTmVxcmE2THd3azJPMEpn?oc=5",
@@ -539,84 +463,113 @@
             },
             {
               "title": "미국·중국, 무역전쟁 휴전 6개월 연장 합의",
-              "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWlNSNWxQcUpGZmg1LTktcGdwR0VnVTlyY0xnb1l3bndQbm1vbnE1NFhxRGY2RDNSSk9aRzRySVBqSmpxcXhydFZVMzJ5ZEt2N0tNcU9xcXcwVi1FcFpfY2lRMHdCR1dzSTN3RVdhSGVfQUc2amFBLWVZVDRwZjBrMU9PRjVTYUJQbFUzRGF0MG81Tlg3RDAxcnBRX1liTHNpcHhRRm9kbkM?oc=5",
+              "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUDJsWGlQXzZvanlselMtMmNDSk1RWXZ0aTdEV0dscldfUkZLbU94TlRJNVFFXzlQVzNoVGF3eURuTTVFV2FaTi16b3lhcUt4YWhScVhpN0FDaUlkeklKS1o4SXBZNHExTlJvOGkzYzRfelNPN0ZqeXhSTTRuN0dFblBPRWpVazFrcEowdzkxRE1ZaUhPRWQ3cnRmUWpHcUR1MTJZaGkzakxZR0U?oc=5",
               "source": "VOV5.VN",
               "publishedAt": "2026-12-24T07:24:00.000Z",
               "kind": "news"
             },
             {
-              "title": "美中, 무역 휴전 6개월 연장… 반도체·희토류 갈등은 '아슬아슬'",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBEZHZ3NzczRjNxbzdmUHR5cnpFc2t2S2hyT3p6Z25kdk9hNGxmdEdicEhyMjBrbUZpRHZ3S2F0bFEtTXlHQzF3VHJjODNhaUwzd0pGRzRlM19WdHJ4RDhCVDZPdHdRblZZXzd1T0dB0gFzQVVfeXFMTnd5RllCZjAtZlB1RGZIZDU3STRGWExYNW9WRlJYWWpod0h4eEFRLURiU0pCRkJVbzJJOXhweUEyQ241NmM4TjFmMVJKYVZGcjRkSFN5QXJCVVRMZUJmY3p4a3paZnYtS2lVNFVaeEYtNG96cw?oc=5",
-              "source": "한국일보",
-              "publishedAt": "2026-12-24T06:16:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "중국, 미국과 무역 휴전 6개월 연장 발표",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vc1ZZd2xMRkNzb0FEdUktdUhfUVd1TVBFa01Rd0hVWEN2RWo1cGZFMURrRTVCdXNCcDhaREVJX20yczN0eWhrZmVPZml1YWs0U09ObXl5U0VJUQ?oc=5",
-              "source": "아주경제",
-              "publishedAt": "2026-12-24T06:06:33.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "미중 무역휴전 6개월 연장 발표... 반도체 갈등은 여전",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE12V2hRelpzamVXQmxaUVY5bEJyR3dCTnBwUXpsMDBhM04yVEhBUk5QWFZUMko4bFdvekV4TDJfRVo4dWtjYXVweDU1dndWWkluT29qZWFuanBHSjdMSnozWHFSajQwajBzMWplbHI4bUdKS2o40gF0QVVfeXFMTXZXaFF6WnNqZVdCbFpRVjlsQnJHd0JOcHBRemwwMGEzTjJUSEFSTlBYVlQySjhsV296RXhMMl9FWjh1a2NhdXB4NTV2d1ZaSW5Pb2plYW5qcEdKN0xKejNYcVJqNDBqMHMxamVscjhtR0pLajg?oc=5",
-              "source": "OhmyNews",
-              "publishedAt": "2026-12-24T05:35:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "美中, 무역휴전 6개월 연장…반도체·희토류 갈등은 여전(종합2보)",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHY3JkTVVqeVp1MnNDQ0F1eUFyUTRnVXNTZXZPX3BHYVpoLXdVLXpicjNfZmJoVkpJWVlRa0tjM2ZRS3Vqd0VxRHNpSUZUQkd6SEFza1FFMmlVUDjSAWBBVV95cUxNQjhHZXFMYjAyZVFQb1NBVi1qeUlLUjczVUlGN09MSERQcURUTlB1eWxTNUlxYWY0bFdiOWptZTdzN3NzMXZEOENzWVdfcW9Pb09uUEhzckhpd0V3NVZGbTg?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-24T05:29:50.000Z",
+              "title": "중국도 미·중 무역휴전 6개월 연장 확인…내년 7월 10일까지",
+              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pUHFKVXlPbW9hdUU5UkJXLV9lVEVYQWE5WkZ3YmlLQ0ZaTW42NGV3NVEza3o3UkhTTzA1dC1TUW4weEtLNHcyOFFpWDhWTzY4bklrd3ROWFk?oc=5",
+              "source": "포커스타임즈",
+              "publishedAt": "2026-12-24T06:34:15.000Z",
               "kind": "news"
             }
           ]
         },
         {
-          "title": "트럼프 “중국, 무역 휴전 6개월 연장 동의…추가 긴장 고조 없을 것”",
+          "title": "美재무 중국과 무역휴전 내년 7월10일까지 6개월 연장합의",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "트럼프 \"무역휴전 연장으로 미중 추가 긴장 고조 피할 것\"",
-              "source": "연합뉴스"
+              "title": "美·中 관세전쟁 확전 피했다…무역휴전 내년 7월까지 연장",
+              "source": "전자신문"
             },
             {
-              "title": "트럼프 \"中, 무역 휴전 6개월 연장 동의… 추가 긴장 고조 없을 것\"",
+              "title": "美·中 무역 휴전 내년 7월까지 6개월 연장… 반도체·희토류 전쟁 일단 피했다",
               "source": "조선일보"
             },
             {
-              "title": "트럼프 \"중국과 무역 휴전 6개월 연장...추가 긴장 고조 없을 것\"",
-              "source": "YTN"
+              "title": "美 재무 “중국과 무역휴전 내년 7월까지 6개월 연장”",
+              "source": "서울신문"
             }
           ],
-          "span": "12.18~12.24",
-          "days": 2,
+          "span": "12.24",
+          "days": 1,
           "hasPress": false,
-          "sourceCount": 5,
-          "articleCount": 6,
+          "sourceCount": 10,
+          "articleCount": 10,
           "articles": [
             {
-              "title": "트럼프 \"무역휴전 연장으로 미중 추가 긴장 고조 피할 것\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBDWGZNYVVUdUZfVlUwUUUtM19uR1dISlJRTXdRMUdGYU4xY1ExOWpSdkVBcWdMNlQ4LTUwM2pWVmV4WUJNSXA3NS11Z2tSclNNQm0wSWhnOW9pZ0HSAWBBVV95cUxNdU9wN2p0UlZqZHZ2VDlvTlhWTDdNNHVOeEFmalFfUUk5Snp2NDlIN3BqWW1jazhsVlhXY1hJbWFyR0VueXBad0x6VlVjaUdWNldmanNFV3AwTENyN19ENkI?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-23T22:46:35.000Z",
+              "title": "美·中 관세전쟁 확전 피했다…무역휴전 내년 7월까지 연장",
+              "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1pZ1ItV2RhSTBrZHIyZTlLemVDQlZjTzN5VFVtbEU4T2tCLWhGdlh4NHBsRjA5WFJ5cmo1YTNQM3M1ZURLZlRwa09NamZtZw?oc=5",
+              "source": "전자신문",
+              "publishedAt": "2026-12-24T00:30:16.000Z",
               "kind": "news"
             },
             {
-              "title": "트럼프 “중국, 무역 휴전 6개월 연장 동의…추가 긴장 고조 없을 것”",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB2ZzVHT0gyZDZ0WU9RSUh2NjZGSXZCNjhvV2FnREtVS2RaQlp4WHNLMW9oOUdtQ1ZNUkhsbmtxZE5vSTY0RmpMWDhPbkZrS2luQ0UwcUxXRTlXWlJCM1HSAWNBVV95cUxOd2YtNGFvRU52ZXRPNUJsV25jdmlVQWwteUx2elJqOWxxXzRoMXczMDVqWGxWMWpXNjNBdTlVb0I5c2I3clJQWTJ0S0UwenYzVmlCNUJDdVpybVp1WkF4cHprQTA?oc=5",
-              "source": "채널A",
-              "publishedAt": "2026-12-23T22:44:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "트럼프 \"中, 무역 휴전 6개월 연장 동의… 추가 긴장 고조 없을 것\"",
-              "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaGNnLU9TT2VSXzZ1SEgycHBDT2tad1RiVXVqMmctUXAyRzVUNEUyaHR4bEFCQ09IQlJWN3dXVXZYZXFHOEpxY3A0dVluZnJDLVNManQ0RlloUE1HbFJJa3dZWFdEYThseGF1Zlp3dDhTUjctTjQyRFJ0OEEwWnBYdFlOdEg?oc=5",
+              "title": "美·中 무역 휴전 내년 7월까지 6개월 연장… 반도체·희토류 전쟁 일단 피했다",
+              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxONGlGQ3h3eEo4TkpDemVpR0tWRi1HM3ZZVWhMeDNzdVg0Y0xsV1RIZ1c3aWloMWQxX0VuMUhUb0E4dlNrUDBsVXhWbjZxWUlZSUlKSWJwNHJnUl9vSndXTjdiUm81NWZVQmxJMDRFbGliSkRYa0lheHR5bk5HRmRmdmphZm5QNEVha1hTOTBmQTUzZVkwOFJ3bExlVmRRQQ?oc=5",
               "source": "조선일보",
-              "publishedAt": "2026-12-23T22:37:44.000Z",
+              "publishedAt": "2026-12-23T21:29:48.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "美 재무 “중국과 무역휴전 내년 7월까지 6개월 연장”",
+              "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBOWnZidl8tYUNSNFFINmlEb3hnNVpvN19vNzRQMVBqbmpZZVhfZmdjSkN4bEVyYkV2WjFza0tUYjJaN2VBV09aMHN4M1JINUpKaFV1aHBNOGhEZEtSV1oxem9rTjFzRHN2cTNXX0dTZ0xZWmtCU244?oc=5",
+              "source": "서울신문",
+              "publishedAt": "2026-12-23T21:28:42.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "미국 재무장관 \"중국과 무역휴전 내년 7월 10일까지 6개월 연장 합의\"",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE84NG5nUkdMVEtXdW9GSnpCTVNwR1N6Vjg3N1FkVFQ5d2lrQnBvSkRqcmdrWmQ5RXBLQ3YtZUFNWi1ubGxNVjBmbU05QnhLTVI3M1NFTENCUEdXdHBPU0NlcENPSUJsc2Ezc0E?oc=5",
+              "source": "SBS 뉴스",
+              "publishedAt": "2026-12-23T21:26:12.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "美 \"중국과 무역휴전 내년 7월 10일까지 6개월 연장 합의\"",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUZjRQdUp3aUlqNVNNb3hfTmVJVlBVZUd4elZkVVlMeFU2Wi05WjNSNldHdS1VWlIxYzlWc1AtcDhFYW04WXJ4TXZ0dzVxVDIwbzU1VU02ZU83UQ?oc=5",
+              "source": "아주경제",
+              "publishedAt": "2026-12-23T21:10:35.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "美재무 중국과 무역휴전 내년 7월10일까지 6개월 연장합의",
+              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE54bFNkZzlQOHNuR2V5UlpqREpCZEVHN1FjWFpKdk5EOWU4NHVYTU1NQjZJd1p1OW9VM21RVlR6U0g3VVFYLVV3a3FIY1VfdUlvZW5R0gFYQVVfeXFMTnQ1eE16Y3RWUGdnejkzb1NUNnB4dkFKTVBVOXAxaTNRMm85cVBJV2ctZVphZklsY3Z3d1JuWjFFcmRkbUZYT1FTOC1mdWxaRW90Z3dGNmhHRg?oc=5",
+              "source": "SBS Biz",
+              "publishedAt": "2026-12-23T21:05:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "트럼프 \"중국과 무역 휴전 6개월 연장...추가 긴장 고조 없을 것\"",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "트럼프, 중국과 무역 휴전 6개월 연장…희토류·AI 반도체 갈등 속 합의 유지",
+              "source": "파이낸스투데이"
+            },
+            {
+              "title": "트럼프 \"미중 무역휴전 연장…추가 긴장고조 없을 것\"",
+              "source": "부산일보"
+            }
+          ],
+          "span": "12.24~12.25",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "트럼프, 중국과 무역 휴전 6개월 연장…희토류·AI 반도체 갈등 속 합의 유지",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UOTQ3QWRNbTZlVkFfNk1uSnpnVW1NVFVJalBJTnFmQndkanlNem5ZelBCNnVpcU5MdUlURGJseTRQcWdMWV9Yb0FETDFjZUttMldHeGJ0OW5IVHpycTFJLUpERmpaenE2VXJobg?oc=5",
+              "source": "파이낸스투데이",
+              "publishedAt": "2026-12-25T01:16:00.000Z",
               "kind": "news"
             },
             {
@@ -631,13 +584,6 @@
               "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9wYUZIUC1hV3dxSnprYnpVNjBLTkMzLW5fSThsekNjU3BGdEVmZjE0ZVNCSU1Bb2hIM0tjbzNYcnpWWkRqODhlN09yLUFmZ2tweko4SE9QZDhtb25fZlU3VWJVdFIydHRZOGc5WmdGelNkdU1o?oc=5",
               "source": "부산일보",
               "publishedAt": "2026-12-23T22:07:22.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "트럼프, 미중 무역휴전 연장에 \"올바른 합의하면 그럴 것\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vczJsb3hDd214ZWc4akFsWFFxVFRQaHpodzJnZGE0N29RTl9kOXZjTm5QaUZ0cE81OV9nQUFFVURYRDZhQ3FpREhrSWstazd4dzNIWUx4Wi1WLXfSAWBBVV95cUxPSGpsQlRteHZuRHBOVFNIX0dfU0lQSUgzc0tXR1cxVDZxUkxGd2NBUUk0ZmlEWHU3TE1VRkx3YS14WllwVVROUzVYM21SZnAxYkpuUDZyNUlaNUNyRmlSWTA?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-17T21:09:15.000Z",
               "kind": "news"
             }
           ]
@@ -707,21 +653,21 @@
           ]
         },
         {
-          "title": "성탄절 전날 가까스로 연장된 미·중 무역 휴전… \"일주일 전엔 결렬 위기\"",
+          "title": "하루만에 흔들린 美·中 무역 휴전",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
-          "span": "12.25",
+          "span": "12.26",
           "days": 1,
           "hasPress": false,
           "sourceCount": 1,
           "articleCount": 1,
           "articles": [
             {
-              "title": "성탄절 전날 가까스로 연장된 미·중 무역 휴전… \"일주일 전엔 결렬 위기\"",
-              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNURNNTdYREt6VHNWV1JYczRJakRCcnR1SWVXT1l4dHJXMHE4NHZhNDZWTng1VWFCNnVnUXJyQ3AtemItRE9iVmE0d3NUNXhHdkt3cHVvMGhOUUtIM2ZReXVlT1RMRlNWZXJUREdsSjhwY0NVMS1UNGpKcXZMTDd5N2xySTYtV2J0NEMxNEdZdWVjWnVweEpwWkVxMG5VQQ?oc=5",
+              "title": "하루만에 흔들린 美·中 무역 휴전",
+              "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORHhoVUpITDhuOGZfejlkdV9QanJLbjE2NEJzb0RIQlJmZjctZ04yOTdOQ2d1RC1lZkJhV2kyRzhVV3ZmbGNzT0lpV0wxZFJEc0FyWExXQ1pVdl9uY1E3ZnZicEtJUTJMNFNabVF1a1dTOXVsLVppRW9LNlU3UlBkeWlFQ0g?oc=5",
               "source": "조선일보",
-              "publishedAt": "2026-12-24T20:18:00.000Z",
+              "publishedAt": "2026-12-25T15:39:00.000Z",
               "kind": "news"
             }
           ]
@@ -738,31 +684,31 @@
         },
         {
           "word": "트럼프",
-          "count": 10
+          "count": 16
         },
         {
           "word": "수출",
+          "count": 9
+        },
+        {
+          "word": "AI",
+          "count": 9
+        },
+        {
+          "word": "수출통제",
           "count": 8
         },
         {
           "word": "통과",
-          "count": 8
-        },
-        {
-          "word": "미국",
           "count": 7
         },
         {
-          "word": "한국",
+          "word": "서명",
           "count": 7
         },
         {
-          "word": "수출통제",
-          "count": 7
-        },
-        {
-          "word": "다카이치",
-          "count": 7
+          "word": "연장",
+          "count": 6
         }
       ],
       "items": [
@@ -821,7 +767,50 @@
           ]
         },
         {
-          "title": "전남광주특별시의회, 일본 사가현의회와 지방의회 교류·협력 강화",
+          "title": "트럼프 “‘대중 반도체 수출통제법’ 서명할 것” … 중국은 '보복' 위협",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "트럼프, \"대중 반도체 수출통제법 서명할 것\"…中 “단호히 대응”",
+              "source": "SPN 서울평양뉴스"
+            },
+            {
+              "title": "트럼프, 대중국 반도체수출통제법 서명 선회-미중간 갈등 재격화 우려",
+              "source": "포커스온경제"
+            }
+          ],
+          "span": "12.25~12.26",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "트럼프 “‘대중 반도체 수출통제법’ 서명할 것” … 중국은 '보복' 위협",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4UVVmUWRScFY3LTNMX29pc3pWU0RhWnByZU0zbkoxMzNiVWVpY0JubDNGVTFsX3FSMlhidElzR3pTeDViaHJyNUdOb2M3ejlIZzBjYzlsMk0xYmtZNVc3dkg2dXRhc2dm0gFrQVVfeXFMT0huOXhZUWFsdjJ5WlNRVkFpbDBoY2JIRy1OcF84Y3pKQlREY1R5VTYxSENCclBIb3ZCVEpKYlhjMHFZZldHSUFZdFV2aDdnYXhUTE5obzNLamtaQ1FZZWxHeTFIY0JjUkpXbVU?oc=5",
+              "source": "VOA 한국어 홈페이지",
+              "publishedAt": "2026-12-25T19:07:47.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프, \"대중 반도체 수출통제법 서명할 것\"…中 “단호히 대응”",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1mNmUwTklYU0k4WmlQOTRoTndxWFdEWkluZ1lScnNqYzUtSmY1bDJnVndWRjVnTjVzSVlnaTc0alBDbHhtaFkwNW1OMUJramR3Uk9ucUNRTlFQbk4tUEpDWlF4dlAxR0RRX01v?oc=5",
+              "source": "SPN 서울평양뉴스",
+              "publishedAt": "2026-12-24T22:58:45.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프, 대중국 반도체수출통제법 서명 선회-미중간 갈등 재격화 우려",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sSmpEX0lLUzFjN0ljc1RidU04dDgxWHJYOWRCVUVqNmEwWlNWakllZWtVUF9IdkNSTEVmbWRLVTkzV0U3M1FrYjV0UkduVDZ1M3lhblc5SGU5SUtvVTVaMg?oc=5",
+              "source": "포커스온경제",
+              "publishedAt": "2026-12-24T22:45:06.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "전남광주통합특별시의회, 일본 사가현의회와 지방외교 협력 확대",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
@@ -834,24 +823,24 @@
               "source": "연합뉴스"
             }
           ],
-          "span": "12.23~12.24",
-          "days": 2,
+          "span": "12.23",
+          "days": 1,
           "hasPress": false,
           "sourceCount": 3,
           "articleCount": 3,
           "articles": [
             {
-              "title": "전남광주특별시의회, 일본 사가현의회와 지방의회 교류·협력 강화",
-              "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1TQ2tlVmR5S0loVTdUTzE3NlgzeXR0SGFrdXhNRWRwRnhTRF93elhNZHFkUWJtdERHX3BBU3RremZ3N3Nl?oc=5",
-              "source": "일등방송",
-              "publishedAt": "2026-12-24T08:44:00.000Z",
-              "kind": "news"
-            },
-            {
               "title": "전남광주통합특별시의회, 일본 사가현의회와 지방외교 협력 확대 > 뉴스",
               "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8xSk9wRG5nUDgxNWwwZ21nNWtwdDNibHZQdzk0czlUY3BxOElXWllnOEtURlI0SlJqbmZLYUFVYW1hd083dmIzSkpnSQ?oc=5",
               "source": "더코리아",
               "publishedAt": "2026-12-23T12:58:01.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "전남광주통합특별시의회, 일본 사가현의회와 지방외교 협력 확대",
+              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9USlpJTTJtdkw1eC1TOWU1bVRLdzV4bnlteTFkZFZ5LVZXa3FXcFFzcVJkazBZbkRpSmY0QVJsSlZrMVV5OFkyRHh3RzZCYWktakHSAVJBVV95cUxPVEpaSU0ybXZMNXgtUzllNW1US3c1eG55bXkxZGRWeS1WV2txV3BRc3FSZGswWW5EaUpmNEFSbEpWazFVeThZMkR4d0c2QmFpLWpB?oc=5",
+              "source": "프레스뉴스",
+              "publishedAt": "2026-12-23T08:40:03.000Z",
               "kind": "news"
             },
             {
@@ -864,140 +853,97 @@
           ]
         },
         {
-          "title": "日정부 150조엔 '슈퍼예산' 편성…국채 발행 40조엔 미만 억제",
+          "title": "트럼프·시진핑, 미·중 무역 휴전 6개월 연장",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "일본 정부 내년도 150조엔 '슈퍼예산' 편성",
-              "source": "매일경제TV"
-            },
-            {
-              "title": "日정부 150조엔 '슈퍼예산' 편성…\"국채 발행 40조엔 미만 억제\"",
-              "source": "연합뉴스"
+              "title": "미중 무역휴전 6개월 연장 발표... 반도체 갈등은 여전",
+              "source": "OhmyNews"
             }
           ],
-          "span": "12.23",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 3,
-          "articleCount": 3,
-          "articles": [
-            {
-              "title": "일본 정부 내년도 150조엔 '슈퍼예산' 편성",
-              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE43ZFFVZkc3WnB2dnNkRTJmNG9saU9hb0dkTzlJTTBNamNmWG42Qm8xZVoxRWRheWRaMFFUNktYYzV5a01pa2o2VDhlbGJQVWxFLWd6aGNpVFlNUkthNEN4LXVCdXpnZElORlRR?oc=5",
-              "source": "매일경제TV",
-              "publishedAt": "2026-12-23T08:09:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "日정부 150조엔 '슈퍼예산' 편성…국채 발행 40조엔 미만 억제",
-              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5CTDBtaTE1cnNZY2otUkpBRmtKb1dQQTdqdWc2bGZNMUhoT2lWVThYZGt1RnZqQ1FFeU9tSUszUUxVaDhnSnJ2TnExNGY3dVdyWTBmdzFCN1nSAVhBVV95cUxOQkwwbWkxNXJzWWNqLVJKQUZrSm9XUEE3anVnNmxmTTFIaE9pVlU4WGRrdUZ2akNRRXlPbUlLM1FMVWg4Z0pydk5xMTRmN3VXclkwZncxQjdZ?oc=5",
-              "source": "SBS Biz",
-              "publishedAt": "2026-12-23T05:31:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "日정부 150조엔 '슈퍼예산' 편성…\"국채 발행 40조엔 미만 억제\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQaXpzSXZOQnlOZmN5MEhSVHBPWk5EODNRSzJCQzJlMFpUbGxocTB1MzFGT242cURFU2NQZ3NHa3BaejJWTEpuZFcybHR6Z2hTbm53Y282aW9UbmPSAWBBVV95cUxOUWpxaUIxQVo2c3NBdWJzcXpvb0wwd3A1M2ZycDd5ZHZBOXZramwyT1BHT004Qzd3d1l0dVZHT1ZIb2ZrMWVuT2o4ajlaLWZTMlc4SVlQRmpZdmJwd0FMYm8?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-23T05:21:42.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "대만 'AI 보너스' 1인당 40만 원 현금 지급",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "대만, 1인당 40만원 'AI 보너스' 내달 지급 시작",
-              "source": "연합뉴스"
-            }
-          ],
-          "span": "12.24",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "대만 'AI 보너스' 1인당 40만 원 현금 지급",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9JNzVPa3NhREtudFZ0MnV5dFFxMWdXZ1cwVnBqSkl4WjVSTGFTTUhoVEJJb0JCRVlZVmp0UHBZNGlpdFVQekRjdmdqR0hTRVUxZjhXOExTbmRsZWxoejdpVw?oc=5",
-              "source": "KBC광주방송",
-              "publishedAt": "2026-12-24T06:26:34.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "대만, 1인당 40만원 'AI 보너스' 내달 지급 시작",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85WkNwdkEwVTJweVZLZ0ItWlRUS0hRNk13ZEdKVGd5Yzl6aTNiZlNKbkZqZHRBX0ZrOVl0OG1UR1BVeU9RRVI4UjFQVVJYdndMUHRxZVpCTzFkX1nSAWBBVV95cUxPUV9ERC1semVvQnZlQzBvcHVCektFcUh4LW90R1R6cGZ2X2daQUJWWXlucHhGT3ZZcjg5SHU2V1B4UW9ia0g1azQwU3kxR1pvNE5KLVRQZkJpU3BVYWt5bGk?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-24T05:58:48.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "일 언론 “주일미군 분담금 5년간 1조6000억엔대로 합의”",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "\"미일, 주일미군 일본 측 분담금1조6000억엔대 큰틀 합의…대폭 증액\"",
-              "source": "뉴시스"
-            }
-          ],
-          "span": "12.23",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "일 언론 “주일미군 분담금 5년간 1조6000억엔대로 합의”",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yRmRfU3M4ZldXQ2NMNG0yTHM5VnZ6NzVHVmc0VXJCS3Z3ZGVUQWM4b1VmUElJeVNSeC15dDFSTjl0ZHlmbmZrUkplTWN1OXJBUTNOSTZRWThEQdIBX0FVX3lxTE9yVkZIOVctdFpJMldEc1NvSWtaekFneDA0bFVwa3B0NTFMWUlNdXdHWVgwS0h1U041ZEJoSWE4elp0MEs4SzJvLWQ5SS14UGdUbjg4SV9PcHQ3YmdCUnJJ?oc=5",
-              "source": "경향신문",
-              "publishedAt": "2026-12-23T01:42:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "\"미일, 주일미군 일본 측 분담금1조6000억엔대 큰틀 합의…대폭 증액\"",
-              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBuWnJ0dVpIaW40SmQxZVVHb0RvUkFZNHJrcGxHY3hKQjNGQVJtMFNzYWVsQ09Ba1BGVXpIYkJod3ZKVE9iMGtCR1JPM2UtLW1CSFlBMHd0SUNJYnNXX3huaHVMRlN1eEVTa2k3WHpvblN3MkVpYnhfNtIBeEFVX3lxTFBuWnJ0dVpIaW40SmQxZVVHb0RvUkFZNHJrcGxHY3hKQjNGQVJtMFNzYWVsQ09Ba1BGVXpIYkJod3ZKVE9iMGtCR1JPM2UtLW1CSFlBMHd0SUNJYnNXX3huaHVMRlN1eEVTa2k3WHpvblN3MkVpYnhfNg?oc=5",
-              "source": "뉴시스",
-              "publishedAt": "2026-12-23T01:09:29.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "미 의회, 인공지능 반도체 등 수출통제 강화법 통과…한국 기업도 영향",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "미 의회, 대중국 ‘수출 통제 강화법’ 통과…한국 기업 수출 영향?",
-              "source": "KBS 뉴스"
-            }
-          ],
-          "span": "12.22~12.23",
+          "span": "12.24~12.25",
           "days": 2,
           "hasPress": false,
           "sourceCount": 2,
           "articleCount": 2,
           "articles": [
             {
-              "title": "미 의회, 인공지능 반도체 등 수출통제 강화법 통과…한국 기업도 영향",
-              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zLUlfSjBGWHo3X3NnMzYxakRtanowQmR1dkUxZUpMa2ktdy1peFVYY2xqWUFuZWZrZUJ0WC1yYjgzSVVRWTUtbFBxNWRMXzF30gFTQVVfeXFMUGVmSXlFMU1STGZFZTk4d0FzVWhXVGxuQUJjR3hyOUNRY2xjandvb2dfZXVmT3NJcFV5UW5DUFNuWWJZa2RHSmVsb0xva2k4Q2g4OE0?oc=5",
-              "source": "VOA 한국어 홈페이지",
-              "publishedAt": "2026-12-22T15:29:09.000Z",
+              "title": "트럼프·시진핑, 미·중 무역 휴전 6개월 연장",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zZE5DenRuSEZNVHpsX3ktRGRzekY1TlNweV9leXEydl9neVVPb2xwMDBsbjhKNVJPMVBhRnd0Zjk3MEc2ZFJQck9lX0NiVkZWNnFlaFNQTzNGUjRTRkgwekEzU0ZSSVN2OW9nRlhEOXotRmdNZ2fSAXZBVV95cUxPc2ROQ3p0bkhGTVR6bF95LURkc3pGNU5TcHlfZXlxMnZfZ3lVT29scDAwbG44SjVSTzFQYUZ3dGY5NzBHNmRSUHJPZV9DYlZGVjZxZWhTUE8zRlI0U0ZIMHpBM1NGUklTdjlvZ0ZYRDl6LUZnTWdn?oc=5",
+              "source": "포춘코리아",
+              "publishedAt": "2026-12-25T03:31:42.000Z",
               "kind": "news"
             },
             {
-              "title": "미 의회, 대중국 ‘수출 통제 강화법’ 통과…한국 기업 수출 영향?",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PZVd1Z3U4MW9MTno5dGhyYU1ZbV9MeHY0MTh6Vm5YRWdFZnphYWZzSzhKMHVyUVB2aE1UZmtHNm1tUWFBbUZsQVB4bEQyWHhXbV9PQ3lNX2J6NUE?oc=5",
-              "source": "KBS 뉴스",
-              "publishedAt": "2026-12-21T22:13:00.000Z",
+              "title": "미중 무역휴전 6개월 연장 발표... 반도체 갈등은 여전",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE12V2hRelpzamVXQmxaUVY5bEJyR3dCTnBwUXpsMDBhM04yVEhBUk5QWFZUMko4bFdvekV4TDJfRVo4dWtjYXVweDU1dndWWkluT29qZWFuanBHSjdMSnozWHFSajQwajBzMWplbHI4bUdKS2o40gF0QVVfeXFMTXZXaFF6WnNqZVdCbFpRVjlsQnJHd0JOcHBRemwwMGEzTjJUSEFSTlBYVlQySjhsV296RXhMMl9FWjh1a2NhdXB4NTV2d1ZaSW5Pb2plYW5qcEdKN0xKejNYcVJqNDBqMHMxamVscjhtR0pLajg?oc=5",
+              "source": "OhmyNews",
+              "publishedAt": "2026-12-24T05:35:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "美日, 5년간 주일미군 분담금 1조6천600억엔 합의…57% 증가",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "일 언론 “주일미군 분담금 5년간 1조6000억엔대로 합의”",
+              "source": "경향신문"
+            }
+          ],
+          "span": "12.23~12.25",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "美日, 5년간 주일미군 분담금 1조6천600억엔 합의…57% 증가",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ma29rY2tUaURZZ2hpc3Y4bzRjUVBTNzRVX2hsd3piZWxhWHVzRWYxTFFxWkJVbC1tT0tMOFNmNGpUcnhObzFVamVaWU9zc2VJaDNjVDU0eDNFRHfSAWBBVV95cUxOakhLS1l1VDdLM01sUnMwOElVY0xCYkk5UV9CbDk4U25NeGdQLTJkOUFYRTdNeDFVZFZHSmdYb2pBeG1hZ1FNVzUzUFQyX3dUUVpKTjNlY1VJbFctajExSUk?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-25T03:11:55.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "일 언론 “주일미군 분담금 5년간 1조6000억엔대로 합의”",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yRmRfU3M4ZldXQ2NMNG0yTHM5VnZ6NzVHVmc0VXJCS3Z3ZGVUQWM4b1VmUElJeVNSeC15dDFSTjl0ZHlmbmZrUkplTWN1OXJBUTNOSTZRWThEQdIBX0FVX3lxTE9yVkZIOVctdFpJMldEc1NvSWtaekFneDA0bFVwa3B0NTFMWUlNdXdHWVgwS0h1U041ZEJoSWE4elp0MEs4SzJvLWQ5SS14UGdUbjg4SV9PcHQ3YmdCUnJJ?oc=5",
+              "source": "경향신문",
+              "publishedAt": "2026-12-23T01:42:00.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "트럼프, 칩통제법 서명하겠다면서도 \"세부 사항 대통령에 달려\"",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "트럼프 \"칩통제법 세부사항 대통령에 달려\"…행정부 재량 시사",
+              "source": "연합뉴스"
+            }
+          ],
+          "span": "12.25",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "트럼프, 칩통제법 서명하겠다면서도 \"세부 사항 대통령에 달려\"",
+              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9NS1E3ODg3emhZMkZPYTRwZzI0TkN2d2ZGLTJoZ29NRFVNYll1WHFKSHljRFA2aDFnV0dJNThJeHlRTDdNTVJHU3BIZm5BLWtoVnR4TVdqeU9qbGdtQnVQMUVSYzdEYkpfenFtQ3gySXk5TFdIZGtiNdIBeEFVX3lxTE9NS1E3ODg3emhZMkZPYTRwZzI0TkN2d2ZGLTJoZ29NRFVNYll1WHFKSHljRFA2aDFnV0dJNThJeHlRTDdNTVJHU3BIZm5BLWtoVnR4TVdqeU9qbGdtQnVQMUVSYzdEYkpfenFtQ3gySXk5TFdIZGtiNQ?oc=5",
+              "source": "뉴시스",
+              "publishedAt": "2026-12-25T01:14:49.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프 \"칩통제법 세부사항 대통령에 달려\"…행정부 재량 시사",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zcGNvdTdTMS1jQ29OSFBtU3lxckxLWHpEQ3VFNXVOeWxub3ZlNEV1QWNENC1oSEdnNjhvLUVrenFHWUNHdXQ0WFAtMGQxekFkRzJXZnl1R3ZYWlHSAWBBVV95cUxNRkt0Y1gtREMtdzZ5TkdCUVhZMThuTUlaRTNJUzVsc1FOTi05ZTBuOGtqLVVQWWpWRnp2amwtV2EyUXd2RVIzUE13MkU1ZGtXZXB5ZzNpMUlQdzJlb0VtOFM?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-24T23:13:11.000Z",
               "kind": "news"
             }
           ]

@@ -11,7 +11,7 @@
     "monthsAvailable": 6,
     "monthsTotal": 6
   },
-  "updatedAt": "2026-12-24T21:00:06.046Z",
+  "updatedAt": "2026-12-25T20:58:09.185Z",
   "trends": {
     "months": [
       "2026-07",
@@ -31,7 +31,18 @@
           7.4,
           9.2,
           6,
-          2.4
+          2.8
+        ]
+      },
+      {
+        "word": "철도노조",
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          22.6,
+          4.1
         ]
       },
       {
@@ -53,17 +64,6 @@
           2.5,
           2.5,
           17.1,
-          3.8
-        ]
-      },
-      {
-        "word": "철도노조",
-        "values": [
-          0,
-          0,
-          0,
-          0,
-          22.6,
           3.1
         ]
       },
@@ -75,7 +75,7 @@
           4.9,
           3.7,
           3.2,
-          0
+          1.7
         ]
       },
       {
@@ -148,21 +148,21 @@
         "change": -100
       },
       {
-        "word": "hl만",
+        "word": "기업",
         "change": -100
       },
       {
-        "word": "하청노동자",
-        "change": -66
+        "word": "hl만",
+        "change": -100
       }
     ]
   },
   "stats": {
-    "articles": 1364
+    "articles": 1362
   },
   "ai": false,
   "headline": "최근 6개월 노동: 「2027년 최저임금 1만700원 확정」",
-  "overview": "2026.07부터 2026.12까지 6개월치 노동 기사 1,364건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「2027년 최저임금 1만700원 확정」(2개월), 「1년간 3명 이상 산재 사망 기업에 영업이익 5% 과징금」(2개월), 「김영훈 \"'노동자 끼임사망' HL만도 대표 중대재해법 입건\"」(2개월)입니다. 기간 후반으로 갈수록 철도노조, 총파업, 학교, 준법투쟁 언급은 늘고, 현대차, 포스코, hl만 언급은 줄었습니다.",
+  "overview": "2026.07부터 2026.12까지 6개월치 노동 기사 1,362건을 월별로 묶어 이었습니다. 여러 달 이어진 이슈는 「2027년 최저임금 1만700원 확정」(2개월), 「1년간 3명 이상 산재 사망 기업에 영업이익 5% 과징금」(2개월), 「김영훈 \"'노동자 끼임사망' HL만도 대표 중대재해법 입건\"」(2개월)입니다. 기간 후반으로 갈수록 철도노조, 총파업, 학교, 준법투쟁 언급은 늘고, 현대차, 포스코, 기업 언급은 줄었습니다.",
   "keyPoints": [],
   "issues": [
     {
@@ -369,14 +369,14 @@
       "whyItMatters": ""
     },
     {
-      "title": "중대재해 위험 신고하면 최대 500만 원 포상",
+      "title": "'중대재해 위험' 신고하면 5만∼500만원 포상금…내년 1월 시행",
       "span": "2026.12",
       "monthCount": 1,
       "articleCount": 16,
       "summary": "",
       "headlines": [
         {
-          "title": "중대재해 위험 신고하면 최대 500만 원 포상",
+          "title": "'중대재해 위험' 신고하면 5만∼500만원 포상금…내년 1월 시행",
           "source": "2026.12"
         },
         {
@@ -387,7 +387,7 @@
       "articles": [
         {
           "title": "고용부, 중대재해 위반 신고 시 최대 500만 원 포상…내년 1월 시행",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvc3lIaWoyc01IRjlaVDUyd29aVFh0VURyVkFwb0t3a0gxYVF4LVBfRVFTdHB0NDVIZDBFaFJGdWxhZEVLSk5NMG5sZFI1UEhfNTFKR0wteWxOcWM3TFFTV2Fyd1JXdlVUY2dJLQ?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE12eUE0N1RMNUJBMXUtT3h1WDE4T01LTUdIZUs4V0RtQldaUzNqcDJmYlMwU24zazlpTjhHTVZsa0Zqcjh2Y2ltMjg2RjVoT0RhSjA1U0xkWHJVRzJUQWg0OUFrak84YTg?oc=5",
           "source": "페로타임즈",
           "publishedAt": "2026-12-24T07:40:00.000Z",
           "kind": "news"
@@ -460,7 +460,7 @@
     },
     {
       "date": "2026.12",
-      "event": "중대재해 위험 신고하면 최대 500만 원 포상"
+      "event": "'중대재해 위험' 신고하면 5만∼500만원 포상금…내년 1월 시행"
     }
   ],
   "outlook": ""

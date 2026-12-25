@@ -2,14 +2,14 @@
   "region": "latinAmerica",
   "label": "중남미",
   "range": {
-    "from": "2026-12-19",
-    "to": "2026-12-25"
+    "from": "2026-12-20",
+    "to": "2026-12-26"
   },
-  "updatedAt": "2026-12-24T21:00:11.126Z",
+  "updatedAt": "2026-12-25T20:58:14.098Z",
   "ai": false,
-  "overview": "최근 1주 중남미 관련 국내 언론 기사 221건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 전쟁·안보 분야의 「트럼프, 외교정책 혹평한 NYT에 발끈…“그린란드·베네수엘라 얻었다”」(기사 5건)입니다.",
+  "overview": "최근 1주 중남미 관련 국내 언론 기사 214건을 주제별로 묶었습니다(경제 6개, 전쟁·안보 6개, 정치 6개 이슈). 가장 많이 보도된 이슈는 경제 분야의 「시지메드텍, 척추 고정장치 ‘이노버스’ 베네수엘라 등록」(기사 5건)입니다.",
   "stats": {
-    "articles": 221
+    "articles": 214
   },
   "themes": {
     "economy": {
@@ -18,7 +18,7 @@
       "keywords": [
         {
           "word": "상승",
-          "count": 10
+          "count": 11
         },
         {
           "word": "마감",
@@ -29,11 +29,7 @@
           "count": 7
         },
         {
-          "word": "페루",
-          "count": 6
-        },
-        {
-          "word": "인하",
+          "word": "시지메드텍",
           "count": 6
         },
         {
@@ -45,32 +41,58 @@
           "count": 5
         },
         {
-          "word": "미국",
-          "count": 4
+          "word": "수출",
+          "count": 5
+        },
+        {
+          "word": "척추",
+          "count": 5
         }
       ],
       "items": [
         {
-          "title": "시지메드텍, 척추 고정장치 ‘이노버스’ 베네수엘라 등록…중남미 시장 공략 확대",
+          "title": "시지메드텍, 척추 고정장치 ‘이노버스’ 베네수엘라 등록",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "시지메드텍, 척추 고정장치 ‘이노버스’ 베네수엘라 등록",
-              "source": "서울경제"
+              "title": "시지메드텍, 척추 임플란트 ‘이노버스’ 브라질 품목등록",
+              "source": "PRESS9"
+            },
+            {
+              "title": "시지메드텍, 척추 고정장치 ‘이노버스’ 브라질 품목등록…중남미 최대 시장서 제품군 확대",
+              "source": "내외뉴스통신"
+            },
+            {
+              "title": "시지메드텍, '이노버스' 베네수엘라 진출…중남미 영토 확장",
+              "source": "파이낸셜포스트"
             }
           ],
           "span": "12.22~12.24",
           "days": 2,
           "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 3,
+          "sourceCount": 4,
+          "articleCount": 5,
           "articles": [
+            {
+              "title": "시지메드텍, 척추 임플란트 ‘이노버스’ 브라질 품목등록",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE42X0Jtckx5OXZVQkswUXloOXQxVGNOTEVKTE9veHpvVmE5dGdJMjdEeE9EVk03U01tNEt4M1pQRXl2VHZtY2szeWtDd1dHelBONDQwNXJ3Rk1iYnNPb2tiVkpRUmZ0dw?oc=5",
+              "source": "PRESS9",
+              "publishedAt": "2026-12-24T07:45:04.000Z",
+              "kind": "news"
+            },
             {
               "title": "시지메드텍, 척추 고정장치 ‘이노버스’ 브라질 품목등록…중남미 최대 시장서 제품군 확대",
               "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBuUVlvRjNtYk1BLS1adTgydVRyaDZYLUhXcTYzQXV4dmhtM2xidnJycWZrOXVVWXc3SDlEaHhsRFZuTDd2ZWRFM2d1T3pjdkRST25aUEFnY0doX1Rkd2ZNNFVYTFZOSVJmalRKSWRn0gFwQVVfeXFMUGdhMnBKeHJPTlVzMkljQnN5aHBEU0NTLWk4bnN4TTVSTDdRczhtdUdrcnhQZGdIWHFhdWRfQmh3MlpoenhhZm9kVkFvWWxmM2dldHR1ZWJjclRMNFRrVlF1VHdROTU1VEtma2R4bEJkWA?oc=5",
               "source": "내외뉴스통신",
               "publishedAt": "2026-12-24T07:03:52.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "시지메드텍, '이노버스' 베네수엘라 진출…중남미 영토 확장",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9nQXd4dllXdU5IUFBPbE1QSHMwVGE2ZE9lZWpLNy03dWh4X3Myb0hNc0dpRHV2ZHZfNWtYZDU2b3NoVkxIc2RWcGp2UTdyUWxUZUdjQ2VRY1V6TWVudm16Mm81WFA3WVB3Y2FVOUhqb0R5U3JB?oc=5",
+              "source": "파이낸셜포스트",
+              "publishedAt": "2026-12-22T06:51:17.000Z",
               "kind": "news"
             },
             {
@@ -129,70 +151,6 @@
           ]
         },
         {
-          "title": "브라질 전 경제장관 게지스, 가상자산 금융범죄 혐의 입건",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "브라질 전 경제장관, 가상자산 사기 연루 혐의로 입건",
-              "source": "블루밍비트"
-            }
-          ],
-          "span": "12.24",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "브라질 전 경제장관 게지스, 가상자산 금융범죄 혐의 입건",
-              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Pa2ljYS0xRVdoZjJ6LThSRXlZcFVlUWFVS01DQ1JoOE9HTTkzVkRxdzBWY3hDVzIzU09JblpRSE9vVU9Xa05BMUN6MUtwLXpWZnRLNnMxVk7SAV5BVV95cUxOVXIxd1E5UWtzWVZKMTVWWnExdmZjbVp6aHNIb3JPb25rODhaQmRENTBrOEVuUzhrbTJxRTdCZmh2MnNfTll5cEczZjExXzRiN3pObjRqUTBXRUdYU2h3?oc=5",
-              "source": "토큰포스트",
-              "publishedAt": "2026-12-24T00:51:13.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "브라질 전 경제장관, 가상자산 사기 연루 혐의로 입건",
-              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9PRVU1U3lKVFBFcXRlNWNwZ1Znd3RiNTZFWFNoeVRnWWNTLVNzRDlqYzBtTk5XWmFXcE4wRkkwdnBsd2REZ19HYjFpbHd1RHYy?oc=5",
-              "source": "블루밍비트",
-              "publishedAt": "2026-12-23T17:51:27.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "라보뱅크, 브라질 금리 2027년 3월 인하 전망",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "브라질: 2027년 3월 셀릭 금리 인하 재개 전망 - 라보뱅크",
-              "source": "www.tmgm.com"
-            }
-          ],
-          "span": "12.22~12.23",
-          "days": 2,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "라보뱅크, 브라질 금리 2027년 3월 인하 전망",
-              "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6NDBLWXc5ZU5BWEZIQkEwV0JQNm4ycm9tNzJTT0lEbDB5azVYM1pzTmhxVDdpSlZuS2k2WkpfYXVoMVd3ZXZHa2ZodUxITnlhd1BlN0Nhb9IBXEFVX3lxTFBzZWN5Vk9sRFFDZ25FRlN2THF1czE0cmFXNXo2c0h5OU9iejYyOVlqQmFsY2FpNEJQM3o2czNBN2k4S1ZfYVhROER5SzRpVS1oWkIyZ0xic3ZGVTBp?oc=5",
-              "source": "토큰포스트",
-              "publishedAt": "2026-12-22T15:02:52.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "브라질: 2027년 3월 셀릭 금리 인하 재개 전망 - 라보뱅크",
-              "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZ0Z1M2I5b3FEWHRpSE83ODU2aWRpeUNlcGY4YkRKTkJsSE1qZlRnUENYN0ZKVFNxejE3VlNfWDBiWnpvTlU4UkdxVjNOcVpQd1RCRml1SkpFSjBiQWU5cm5FYXlOQ21FOVJMQjV2RUhBaFVRdnd5MG1tOTkzS1BYdjJuRU9FSTZkTEZKMmxlV2FtS2JQQ2w2R0oyenhSX0dnSU5HTU4tMFpQbVRPcTh1bFVDcmN3NHc4NEpHUURqN2NFdkxxMHBhN1JB?oc=5",
-              "source": "www.tmgm.com",
-              "publishedAt": "2026-12-22T13:23:50.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
           "title": "방코BBVA아르헨티나 3.91% 상승 마감",
           "summary": "",
           "whyItMatters": "",
@@ -227,21 +185,75 @@
           ]
         },
         {
-          "title": "멕시코 수출 44.3% 급증…美 데이터센터 투자에 ‘특수’",
+          "title": "그루포빔보, 멕시코 증시서 소폭 상승하며 마감",
           "summary": "",
           "whyItMatters": "",
           "headlines": [],
-          "span": "12.24",
+          "span": "12.25",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "그루포빔보, 멕시코 증시서 소폭 상승하며 마감",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8yTkg0QUZXM3VSUnhMUTZ0UW03aTlIUXM3eFRNMi13ZEZMUUVCaUZEQmRwYVg3M0loZXRZUWYydVAtU2g5Z2dtbmhHUQ?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-12-25T04:16:07.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "아르카콘티넨탈 멕시코 증시서 소폭 상승 마감",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE44REtiZXBzbm5DdDZzU0dLSmZubnZtODJNTFFxajFYTG02elhBZld3RVhDWDBZcHJ3RDBnZkxWRExPeDlwRXc0WWw4TQ?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-12-25T04:11:05.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "YPF 주가 3.27% 상승 마감, 아르헨티나 증시 흐름",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "12.22~12.23",
+          "days": 2,
+          "hasPress": false,
+          "sourceCount": 1,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "YPF 주가 3.27% 상승 마감, 아르헨티나 증시 흐름",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBOTDJ4S09Tc1kzNjhoeFdrY2ctVlR4V2pSV0NmMW85SE9taWlSaldJR0tmZTFmd0xsZzV3VTlTWXJhZV9sSXllb3VFWQ?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-12-23T05:39:06.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "아르헨티나 증시 YPF, 3.87% 상승하며 거래 마감",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE04VC1Qck96N1VETEkwM3c2S3FELU9uY1dqVENnZ0pGM1JtSjN2WlpxOHdPak90M3Blem1obzY4S0RaSWNtOWVpMnR3SQ?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-12-22T05:19:05.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "텔레콤아르헨티나 증시서 반등 4290페소 기록",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [],
+          "span": "12.25",
           "days": 1,
           "hasPress": false,
           "sourceCount": 1,
           "articleCount": 1,
           "articles": [
             {
-              "title": "멕시코 수출 44.3% 급증…美 데이터센터 투자에 ‘특수’",
-              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0ySENkR1dnYURzbHBqa0F6dDJIYTl6Y3lIdUtKTTRuOTUwZDA1M0FsOW5CcmVYSzFDSGR5WVR6NjlvcWxIX0w5bWZ2RmNEQWU5S1Nhb2xZdERXWkpPNC11b0dHdlhIUDNP?oc=5",
-              "source": "국제통상신문",
-              "publishedAt": "2026-12-24T14:44:47.000Z",
+              "title": "텔레콤아르헨티나 증시서 반등 4290페소 기록",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9FTmJNMHVpeEFnMlNPVUNldUlNdzVZZXFmTk02TF83Y1c3Q1pIbkRUVjZzYVctYUVyclQ0bldzUnVXREl0UWNzZENSQQ?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-12-25T04:48:06.000Z",
               "kind": "news"
             }
           ]
@@ -258,30 +270,30 @@
         },
         {
           "word": "트럼프",
-          "count": 19
-        },
-        {
-          "word": "NYT",
-          "count": 7
-        },
-        {
-          "word": "그린란드",
-          "count": 7
-        },
-        {
-          "word": "압박",
-          "count": 5
-        },
-        {
-          "word": "다음",
-          "count": 4
-        },
-        {
-          "word": "개입",
-          "count": 4
+          "count": 21
         },
         {
           "word": "이란",
+          "count": 5
+        },
+        {
+          "word": "저울질",
+          "count": 5
+        },
+        {
+          "word": "NYT",
+          "count": 5
+        },
+        {
+          "word": "대통령",
+          "count": 4
+        },
+        {
+          "word": "위협",
+          "count": 4
+        },
+        {
+          "word": "군사개입",
           "count": 4
         }
       ],
@@ -292,43 +304,25 @@
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "'정신승리' 트럼프, NYT 외교 성적표에 반발…\"그린란드·베네수 얻었다\"",
-              "source": "파이낸셜뉴스"
-            },
-            {
               "title": "트럼프 “그린란드·베네수엘라 얻었다”…NYT 외교 혹평에 정면 반박",
               "source": "글로벌이코노믹"
             },
             {
-              "title": "트럼프 “그린란드·베네수엘라 확보, 이란도 마무리”…외교 혹평 NYT 반박",
-              "source": "직썰"
+              "title": "트럼프, 외교정책 혹평 NYT에 발끈…\"그린란드·베네수 얻어\"",
+              "source": "연합뉴스"
             }
           ],
           "span": "12.23",
           "days": 1,
           "hasPress": false,
-          "sourceCount": 5,
-          "articleCount": 5,
+          "sourceCount": 3,
+          "articleCount": 3,
           "articles": [
-            {
-              "title": "'정신승리' 트럼프, NYT 외교 성적표에 반발…\"그린란드·베네수 얻었다\"",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE45RFNoRHhRdm8yeVBVWlFwcVdwa000YnJGVl9DRkxrdVcyNVl0bHkxTFNCY0tpQzhxbHA0eXpsMWpicThsUDBGTTZLcmJEWmwzR0ZGNWFvNmp3UQ?oc=5",
-              "source": "파이낸셜뉴스",
-              "publishedAt": "2026-12-23T01:44:28.000Z",
-              "kind": "news"
-            },
             {
               "title": "트럼프 “그린란드·베네수엘라 얻었다”…NYT 외교 혹평에 정면 반박",
               "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQd0ViRVFPMGcydWU5M2R2aVZaUU1nR1EyRzNNQUx3U3lYUDFsdm5idy1iQmpkSll1aVlfbGMyWXdJOUxOblYzeWxIeGNmUll0T3E2OTVqMWcwUzc1WU5vSnR2Q0ZsZjQ1b1BubVJJb1oycVk3Q0Rjd3FZS0Via1E3SDFR?oc=5",
               "source": "글로벌이코노믹",
               "publishedAt": "2026-12-23T01:04:57.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "트럼프 “그린란드·베네수엘라 확보, 이란도 마무리”…외교 혹평 NYT 반박",
-              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0xczhwYUk5SU5vZk1rWG50OWgzNEZlWTdZOXoyNFNWZXJNamlsSjZxdi1lVFJ6cE02Nm5sSkxPdUtsdUdXdmVKWVB2Mk5LMHpHNVdHVWFiWXhtTW5ieWlCbDhZTXdPT2lp0gFsQVVfeXFMTWczSzRFZjZrQjFYelYzY0h0dFFSSU1GZnZaeXc0OEVOYzJYN0NNdnhrT2w5VlBrb0JDUktKMF9QaUxOUlBaSDJ6R0VYTlcxZ3ROWWVQMklGSFlpUDRVQ3hyd0l0N2w2X3h6OTJB?oc=5",
-              "source": "직썰",
-              "publishedAt": "2026-12-22T22:40:26.000Z",
               "kind": "news"
             },
             {
@@ -348,33 +342,33 @@
           ]
         },
         {
-          "title": "美 언론 “쿠바 군사 압박 강화”…라울 카스트로 기습 체포는 당분간 배제",
+          "title": "'쿠바 공격' 저울질…\"쿠바 100만 준군사조직.美 본토 역공 위협도\"",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "美 언론 \"쿠바 군사 공격 계획 가속...카스트로 체포는 당분간 없을 것\"",
-              "source": "내외뉴스통신"
+              "title": "쿠바 준군사조직만 100만에 드론까지…\"美 본토 역공 위협도\"",
+              "source": "연합뉴스"
             }
           ],
-          "span": "12.23~12.25",
-          "days": 2,
+          "span": "12.25",
+          "days": 1,
           "hasPress": false,
           "sourceCount": 2,
           "articleCount": 2,
           "articles": [
             {
-              "title": "美 언론 “쿠바 군사 압박 강화”…라울 카스트로 기습 체포는 당분간 배제",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBzdkpuYkY5ZUJseHlHb21Xd3BSR3kzSk9GdWJhQkFab1RRNExhOVVOQU03WmlWY1JmXzN5Ny1aY01sYklSMlBoLWY3R1VIRENnT0g4SG9qSkNvOW93VjFfbXJiMHFScGhRWkl2bG130gFyQVVfeXFMT0dLb2YybHNWdDhueklYby1WNl84Rmx3T0tzTUE1LXQwMTA2ak5KREFVSnA1bUhnbVZHM2RReEUtR2NkcTZWTVhrUVh5dEdCbnBVQjRvbkZHRlg0RHd3UWItbTYycUJjQVloNnd3VnpnSzFB?oc=5",
-              "source": "뉴스아이이에스",
-              "publishedAt": "2026-12-24T15:09:07.000Z",
+              "title": "'쿠바 공격' 저울질…\"쿠바 100만 준군사조직.美 본토 역공 위협도\"",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBHVXpSb1hmSlBBanVfTTg4NmtIekRMUjkyMURQVE9vcUdTZVdmU0hNaVBBY0Q4ZUtPVVJNTGJtZVBTNjI1MXdjckh6TkQ1Y1k5a01mODdJQVpIQ2lm?oc=5",
+              "source": "티제이비",
+              "publishedAt": "2026-12-25T01:30:14.000Z",
               "kind": "news"
             },
             {
-              "title": "美 언론 \"쿠바 군사 공격 계획 가속...카스트로 체포는 당분간 없을 것\"",
-              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1PNXVnN3JKWWR6R2J6d1J1MFBmLXNZd0FoTll4djFRZHQyVkFHMUgzbXk4X0dMSHRfcFFRbE1Cbi03bHJOczhYQXlGUmFEUFRBc2h5MUJvV1RndDFZMTJuWHpZLTYtNDhVYm5Ubg?oc=5",
-              "source": "내외뉴스통신",
-              "publishedAt": "2026-12-23T13:47:08.000Z",
+              "title": "쿠바 준군사조직만 100만에 드론까지…\"美 본토 역공 위협도\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9NeThZSW15YjVSX0d2ckh6YUtGY1pZVDEwaTVJd0JjZ3dvR2l6dU02MEh6QTJKenVOVkRwWUd1N2dWejhDazNqOG5CeC13R1h5bmJGU2pwQjBkVEnSAWBBVV95cUxPdUFYRUp4bHFUbElQNW5vTTh2Q2x0SWdJcTFXMDJUNWVVWWZtSlRxdHpHcnR3SzRYc0phR3l2NWwtcHVHSmxla3FsdV9aYk56WV91c0V0X2V1QXFTR3FKUno?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-24T19:21:42.000Z",
               "kind": "news"
             }
           ]
@@ -412,33 +406,65 @@
           ]
         },
         {
-          "title": "마두로 다음은 쿠바인가… 美, 관타나모 병력 증강 추진에 상륙훈련까지",
+          "title": "무역휴전 연장 샅바 싸움…美, 中이익 대변 중남미 인사 비자 취소",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "이란 다음은 쿠바?…美, 관타나모 기지에 병력 증파 추진",
-              "source": "데일리안"
+              "title": "美, 中이익 대변 중남미 인사 비자 취소…\"中강압 용납 안돼\"",
+              "source": "연합뉴스"
             }
           ],
-          "span": "12.22~12.23",
-          "days": 2,
+          "span": "12.22",
+          "days": 1,
           "hasPress": false,
           "sourceCount": 2,
           "articleCount": 2,
           "articles": [
             {
-              "title": "마두로 다음은 쿠바인가… 美, 관타나모 병력 증강 추진에 상륙훈련까지",
-              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYUxXRWxYOXZybnJGdDN3SnVyMEdHbGY3Uk5ta3B2emNsTkM0OHNBcmNIdHlhbEkwSkF0d0U5aUxzTjRQaGljWHdJRjNiTmNBMEFGLXM5cXJESml0aVIxMTRGWmhOSzdtaHpfQXFYZ05OSGVXZm9pYmNyTGlDaWRxbWdWSXE0N1ppOHItSlV1eWM5eV9UZTlpWE9jbUc2dw?oc=5",
-              "source": "조선일보",
-              "publishedAt": "2026-12-22T23:15:33.000Z",
+              "title": "무역휴전 연장 샅바 싸움…美, 中이익 대변 중남미 인사 비자 취소",
+              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1OdmtrZUMxckw4ZzZNSXRFOUtBMXV3TWJxZXBtaVN4QktaYzdhdktQM1RIWEQ5d3NpbGtGTll1ZjlCaXZWUmJoMEFleXFTZEEzQ1hzTXN6RWHSAVhBVV95cUxNTnZra2VDMXJMOGc2TUl0RTlLQTF1d01icWVwbWlTeEJLWmM3YXZLUDNUSFhEOXdzaWxrRk5ZdWY5Qml2VlJiaDBBZXlxU2RBM0NYc01zekVh?oc=5",
+              "source": "SBS Biz",
+              "publishedAt": "2026-12-22T08:12:00.000Z",
               "kind": "news"
             },
             {
-              "title": "이란 다음은 쿠바?…美, 관타나모 기지에 병력 증파 추진",
-              "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOZWtselVmY0NoV0pMMFZRSnQ0SWRxdWVRWjhmc2tPVktreFNlcTEydkMtblBpZ0VMQTdyaWwwMXlwZlFSdm1sYXFBVURadFR6QVpRVThXMjgzblo4VjJ3b29UcWFhRGg0dk1OX3o1bmVhNnJpM08yRWpQcUVJTGtjc05FRm1QMTN1WmVEeDhMY21nenQ2NEt2a2JMZVN3SFRKNnpzQ09IenJCMWd3OHF6MWhwb3JPUnJnZ1dOY21DYkF0LU5qUy05aW1JN0Y5OGx1OFNLM3pWMTl2bUNZR2tJb0NMWm9kUS1jSWY4dFRuQmRCVUs5R2hha3kwdzJxTVpORUdhTVpHODUyYWhHRkFRckVYRDVtcElz?oc=5",
-              "source": "데일리안",
-              "publishedAt": "2026-12-22T06:24:00.000Z",
+              "title": "美, 中이익 대변 중남미 인사 비자 취소…\"中강압 용납 안돼\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE55SVhJMUFxem9Oa3g4cjJhUWJGWnEzQ2JSeEZ3NVR5blNpa1AtR1VkSGtzV3JMSTRDRng5YTYwRmgtSFJkbzI0RVZscE9QeEVyd3AyNFJZMHF2SEnSAWBBVV95cUxPdjJWSTlYR2hVYmVaTG0tZDhtaGlNdGIxTzhfeW5Kbm51R05FMTI3cGxiNmpBbXZselJqZmVicTNQY0hmMGUxVzR1emh3c2tUb1NfTkhSaUlkZ2tjV2QxQ3g?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-21T19:25:26.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "멕시코 대통령 \"美 쿠바 군사개입 반대…좋은 결과 없을 것\"",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "멕시코 대통령, 美 쿠바 군사 개입 반대…\"쿠바 미래는 국민이 결정\"",
+              "source": "뉴스1"
+            }
+          ],
+          "span": "12.22",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 2,
+          "articleCount": 2,
+          "articles": [
+            {
+              "title": "멕시코 대통령 \"美 쿠바 군사개입 반대…좋은 결과 없을 것\"",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9IUzczNld1dllTZE5FZE5MUEdYMmM1NU5LWThQY3NuSjItWldUTEJMb3docGZTQW1jbDZDdDdRYjllUE9NMFdaWUtabkxUY3gtLW4zNmxxQnBlR1BfOG5TSg?oc=5",
+              "source": "아시아경제",
+              "publishedAt": "2026-12-22T00:36:29.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "멕시코 대통령, 美 쿠바 군사 개입 반대…\"쿠바 미래는 국민이 결정\"",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Vel9YeU1QY0lZZW04R3dwNS1FYjFBTmxsbTh1VEdFaGZJQk5TQ3FJNVROZW5KYjluQ1pld2tCdDJvU2QzbnpCN2k1RkVnMGJXUXcxb3lha3NtTDNT?oc=5",
+              "source": "뉴스1",
+              "publishedAt": "2026-12-21T18:34:24.000Z",
               "kind": "news"
             }
           ]
@@ -469,26 +495,6 @@
               "kind": "news"
             }
           ]
-        },
-        {
-          "title": "쿠바 준군사조직만 100만에 드론까지…\"美 본토 역공 위협도\"",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [],
-          "span": "12.25",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 1,
-          "articleCount": 1,
-          "articles": [
-            {
-              "title": "쿠바 준군사조직만 100만에 드론까지…\"美 본토 역공 위협도\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9NeThZSW15YjVSX0d2ckh6YUtGY1pZVDEwaTVJd0JjZ3dvR2l6dU02MEh6QTJKenVOVkRwWUd1N2dWejhDazNqOG5CeC13R1h5bmJGU2pwQjBkVEnSAWBBVV95cUxPdUFYRUp4bHFUbElQNW5vTTh2Q2x0SWdJcTFXMDJUNWVVWWZtSlRxdHpHcnR3SzRYc0phR3l2NWwtcHVHSmxla3FsdV9aYk56WV91c0V0X2V1QXFTR3FKUno?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-24T19:21:42.000Z",
-              "kind": "news"
-            }
-          ]
         }
       ]
     },
@@ -498,18 +504,22 @@
       "keywords": [
         {
           "word": "트럼프",
-          "count": 23
+          "count": 27
         },
         {
           "word": "쿠바",
-          "count": 11
-        },
-        {
-          "word": "AI",
-          "count": 8
+          "count": 17
         },
         {
           "word": "경찰",
+          "count": 8
+        },
+        {
+          "word": "미국",
+          "count": 8
+        },
+        {
+          "word": "AI",
           "count": 7
         },
         {
@@ -521,11 +531,7 @@
           "count": 6
         },
         {
-          "word": "마두",
-          "count": 6
-        },
-        {
-          "word": "노을",
+          "word": "보우소나루",
           "count": 5
         }
       ],
@@ -545,7 +551,7 @@
             },
             {
               "title": "노을, 한-멕시코 AI·디지털정부 민관협력사절단 참가",
-              "source": "라포르시안"
+              "source": "약업닷컴"
             }
           ],
           "span": "12.22~12.23",
@@ -577,9 +583,9 @@
             },
             {
               "title": "노을, 한-멕시코 AI·디지털정부 민관협력사절단 참가",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAyYU5iN0tzbVltaHdDQndGcG0tbXpHekhhNEJKUmQzcEpWaldZNEVmMHQtaTNlakRHektsSFNqbmdISW1UbTd5SXhzLWo0ZWFZVWRCRm9CSXU2UC1pUWxVX1dkc0dna09TTlo1OEp3?oc=5",
-              "source": "라포르시안",
-              "publishedAt": "2026-12-22T00:35:51.000Z",
+              "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNS01kMXdad1N6YmpqVEJYY3JkaXFLeTloU3ZxQ3REbTBXUi1LQTZpOGVfZ2xISXZJMS00MzVzWV9kbUd5cWVtN1h1VndLZUdUdmVCbjhUUnBYQWNFZ3dpY183aFpKVDhsWm4tZXNQZ1RKcDYxZXhLVkRZdktNOGd2RC1FeTlUVW9OdDcyU1JSdw?oc=5",
+              "source": "약업닷컴",
+              "publishedAt": "2026-12-22T00:05:00.000Z",
               "kind": "news"
             },
             {
@@ -592,55 +598,98 @@
           ]
         },
         {
-          "title": "\"미군에 잡혀갈까 두려웠다\"…그린란드 총리 떨게 한 트럼프 위협 [지금이뉴스]",
+          "title": "브라질 경찰, 전 대선후보 보우소나루 자택·사무실 압수수색",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "“밤중에 미군에 잡혀갈까 두려웠다”…그린란드 총리, 올해 초 트럼프 강제 합병 위협 심경 고백",
-              "source": "https://www.sisaworld.kr/"
+              "title": "브라질 경찰, 전 대선후보 보우소나루 자택 등 압수수색",
+              "source": "MBC 뉴스"
             },
             {
-              "title": "그린란드 총리 \"마두로처럼 미군에 잡혀갈까봐 겁났다\"",
-              "source": "연합뉴스"
+              "title": "브라질 경찰, 전 대선후보 플라비우 보우소나루 자택·사무실 압수수색",
+              "source": "싱글리스트"
             },
             {
-              "title": "트럼프에 떤 그린란드 총리…\"미군이 잡아갈까봐 두려웠다\"",
+              "title": "브라질 경찰, 대선 불복 美도피 보우소나루 압수수색 영장",
               "source": "뉴스1"
             }
           ],
-          "span": "12.21~12.23",
+          "span": "12.22~12.23",
           "days": 2,
           "hasPress": false,
           "sourceCount": 4,
           "articleCount": 4,
           "articles": [
             {
-              "title": "\"미군에 잡혀갈까 두려웠다\"…그린란드 총리 떨게 한 트럼프 위협 [지금이뉴스]",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBtbFhRQXRzTGV3MVRtLUtvLTNoWmxFdm1CZHpCSVVoRTZyb1dnbFdGY09yQ0Fmc3JQWjA2OTNNRTBHMEJpcXA2RENhR2pNVExlai14QzdDcEVneW5fV0E?oc=5",
-              "source": "YTN",
-              "publishedAt": "2026-12-22T23:50:00.000Z",
+              "title": "브라질 경찰, 전 대선후보 보우소나루 자택 등 압수수색",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fS242UmtRWm5fRjNJNFpBZmpZRUV6TDVOU1BxYXNkT3FrbUtNWHhIUEpkWE1sSU5CLTRmMDNUYjk5emw2QkNhR21lNEpqNl9sVzVRckg3SnNFclJ3RGxMVEN6ckprOVpkY0RzTUVlS2Uxd2xwOEHSAXZBVV95cUxNWnNqSUN1RFV4M1RjM25GdDRIUDZSY1NCUGRYOTB2SWZVU2hFVlhnbk12dkZqNXFqWUpPM1lqZjlBTlFiUVZEZl9EcWo3bDJCZmNoX1RXWi0yd1lEck5vVFMyaHZBYkdtZ25NbEdoU0lzRmtuX1V3?oc=5",
+              "source": "MBC 뉴스",
+              "publishedAt": "2026-12-23T00:50:21.000Z",
               "kind": "news"
             },
             {
-              "title": "“밤중에 미군에 잡혀갈까 두려웠다”…그린란드 총리, 올해 초 트럼프 강제 합병 위협 심경 고백",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9icEl5amxtQjJIMDVyaTdpZVIzUFRpeVhzOGFFd0k0OFQyV1JmOWJxZzlEZFhPZFlRTkliVF8zazc0UzZLSkNkcVlBMkVsY1lBak1UTkR6QmlwT1pUb1NqSnpfV1hDQmtuTXc?oc=5",
-              "source": "https://www.sisaworld.kr/",
-              "publishedAt": "2026-12-21T14:13:04.000Z",
+              "title": "브라질 경찰, 전 대선후보 보우소나루 자택·사무실 압수수색",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9IcHN5R0RyU2haeVdxVHNxNmFaY1VUOTc5SVhyNTlSdkZjaDVabkt3ZVlwU3A3amozX1g3QmItZE5ZUmhrNS1WWTBia3MwVkJIQTZXdXQtS1YtMzA5Tmh1bmoxV1pfbDY5c1VYQXlOMUxMZ0nSAWZBVV95cUxPR1huQ0MyUnN0WTlTeHI4VEhhR3pnRjdGNEpwUU5kVGZxNGplU2ZBUHFSRjVKbHRlVVRJNjZkSUl0aHdNOVRfdUFTNy1zYjZHTXFLSTB6Y3A0U1B2UzlqS0l3Yzhoenc?oc=5",
+              "source": "동아일보",
+              "publishedAt": "2026-12-22T23:51:46.000Z",
               "kind": "news"
             },
             {
-              "title": "그린란드 총리 \"마두로처럼 미군에 잡혀갈까봐 겁났다\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TRGU3SzJEaFc0YnQ5SUZjRWkzZ3dhd3hJQ21lSEpOOVJQZURrLXJfdlRja3VpbW1qaEMxVkFmX2N4SFpYYURqRXFZTURIRF9wTThTN0R1RW1yS2PSAWBBVV95cUxOSEl6bGFYc2otUWdESjNqMVlVQ0QzMXFENkVZXzdDamd0Zy1fUC1TU3lvNVNmUkZqZnE3R0tNaFlkMnc1SHpmUlQtcDJSTEtTWGlETVE0aXpUdkJRWmttOWg?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-21T14:00:35.000Z",
+              "title": "브라질 경찰, 전 대선후보 플라비우 보우소나루 자택·사무실 압수수색",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBvYW0ybTJQTmh3UUlQRVBidzVmc1NCX05Qa1c5cDkydEljXzB3cWZaZDlMcmtqVmJjT1ctWGFjc2ZFTU5vVzBrVmdwdWktbVhLMHBQeTZVdTdLT2xwYl9IcjZMMkRuZw?oc=5",
+              "source": "싱글리스트",
+              "publishedAt": "2026-12-22T22:29:23.000Z",
               "kind": "news"
             },
             {
-              "title": "트럼프에 떤 그린란드 총리…\"미군이 잡아갈까봐 두려웠다\"",
-              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE50ZFQ4cGxTSjVOREx2QmNubXpVN3BabDdHWUVvVUViOVljNnphOVdlM3haendOcktWaElyOUdTOUpoeVhtRHB1WWx6YldzNnNQRnRj?oc=5",
+              "title": "브라질 경찰, 대선 불복 美도피 보우소나루 압수수색 영장",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1WU05aZ0tVcEdJSXUxMklRVWU4UU5Tdm8zbFA5UmZmSlBNQWQzcTR2cXIxU043MGNsb2haVmhhTXpiU2c0M1N5ODZzczJmSHJvYjkwSGhMV3Q5TjVI?oc=5",
               "source": "뉴스1",
-              "publishedAt": "2026-12-21T12:12:07.000Z",
+              "publishedAt": "2026-12-22T13:23:08.000Z",
+              "kind": "news"
+            }
+          ]
+        },
+        {
+          "title": "‘샤넬백’ 든 로드리게스…트럼프가 베네수엘라 맡긴 이유",
+          "summary": "",
+          "whyItMatters": "",
+          "headlines": [
+            {
+              "title": "델시 로드리게스 옆의 샤넬백… 트럼프가 그녀를 베네수엘라의 대리인으로 점찍은 이유",
+              "source": "조선일보"
+            },
+            {
+              "title": "트럼프가 택한 베네수엘라 임시대통령, 왜 로드리게스였나",
+              "source": "재경일보"
+            }
+          ],
+          "span": "12.24",
+          "days": 1,
+          "hasPress": false,
+          "sourceCount": 3,
+          "articleCount": 3,
+          "articles": [
+            {
+              "title": "델시 로드리게스 옆의 샤넬백… 트럼프가 그녀를 베네수엘라의 대리인으로 점찍은 이유",
+              "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSFZyQlM1bzMybUJqR2oxNXFqdnhRVFRqQTdKR1pyOFBvSGlwelgtZC1pMldfNHUyQU9GQ1dQWGJISHlucHJjSXAwTEJ0U0Y0VlMyM3VKLWFaUVVTeGtrQVpPdF9saWNROENHRk9lcDJ3VmNRSm5Jb0VxMzNZV254cWRseWk?oc=5",
+              "source": "조선일보",
+              "publishedAt": "2026-12-24T02:17:56.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "‘샤넬백’ 든 로드리게스…트럼프가 베네수엘라 맡긴 이유",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9DcTQ3ZnZSdE5hTG5PWkd1M1NZLXJGRER3aTBPR3Jxd1pIdjRBY3I5NFlqSjdjeXZfbnpPSDJsc3l2X1QzTUJRTlU5LUtVdThieVd2UA?oc=5",
+              "source": "JTBC",
+              "publishedAt": "2026-12-23T22:33:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "트럼프가 택한 베네수엘라 임시대통령, 왜 로드리게스였나",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9BbzVxdlJqYTJHQkY0Tk9ya3RaSElKdVVlWk52Q3hLQjdmbTJiTUEydWNfVXFPVWZhcll6VzhGaS0zemtTUjItYk9xaw?oc=5",
+              "source": "재경일보",
+              "publishedAt": "2026-12-23T21:36:00.000Z",
               "kind": "news"
             }
           ]
@@ -689,44 +738,44 @@
           ]
         },
         {
-          "title": "브라질 경찰, 전 대선후보 보우소나루 자택 등 압수수색",
+          "title": "\"미군에 잡혀갈까 두려웠다\"…그린란드 총리 떨게 한 트럼프 위협 [지금이뉴스]",
           "summary": "",
           "whyItMatters": "",
           "headlines": [
             {
-              "title": "브라질 경찰, 전 대선후보 보우소나루 자택·사무실 압수수색",
-              "source": "동아일보"
+              "title": "그린란드 총리 \"마두로처럼 미군에 잡혀갈까봐 겁났다\"",
+              "source": "연합뉴스"
             },
             {
-              "title": "브라질 경찰, 대선 불복 美도피 보우소나루 압수수색 영장",
+              "title": "트럼프에 떤 그린란드 총리…\"미군이 잡아갈까봐 두려웠다\"",
               "source": "뉴스1"
             }
           ],
-          "span": "12.22~12.23",
+          "span": "12.21~12.23",
           "days": 2,
           "hasPress": false,
           "sourceCount": 3,
           "articleCount": 3,
           "articles": [
             {
-              "title": "브라질 경찰, 전 대선후보 보우소나루 자택 등 압수수색",
-              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fS242UmtRWm5fRjNJNFpBZmpZRUV6TDVOU1BxYXNkT3FrbUtNWHhIUEpkWE1sSU5CLTRmMDNUYjk5emw2QkNhR21lNEpqNl9sVzVRckg3SnNFclJ3RGxMVEN6ckprOVpkY0RzTUVlS2Uxd2xwOEHSAXZBVV95cUxNWnNqSUN1RFV4M1RjM25GdDRIUDZSY1NCUGRYOTB2SWZVU2hFVlhnbk12dkZqNXFqWUpPM1lqZjlBTlFiUVZEZl9EcWo3bDJCZmNoX1RXWi0yd1lEck5vVFMyaHZBYkdtZ25NbEdoU0lzRmtuX1V3?oc=5",
-              "source": "MBC 뉴스",
-              "publishedAt": "2026-12-23T00:50:21.000Z",
+              "title": "\"미군에 잡혀갈까 두려웠다\"…그린란드 총리 떨게 한 트럼프 위협 [지금이뉴스]",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB2aXZqUmJoU2VROFBQTTNsbmlSNm13T3dKbFFJYWkwb3BDYmRoSmpwX2hJY2V2UkNYWUJta0hIUnVXcjFSNWVaQTZCU1NSVUIxd19kbjVEaTU0ODNaclBkcXlPRnpyR0EzaWxKSEd5UlNGSENJTWc?oc=5",
+              "source": "YTN",
+              "publishedAt": "2026-12-22T23:50:00.000Z",
               "kind": "news"
             },
             {
-              "title": "브라질 경찰, 전 대선후보 보우소나루 자택·사무실 압수수색",
-              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9IcHN5R0RyU2haeVdxVHNxNmFaY1VUOTc5SVhyNTlSdkZjaDVabkt3ZVlwU3A3amozX1g3QmItZE5ZUmhrNS1WWTBia3MwVkJIQTZXdXQtS1YtMzA5Tmh1bmoxV1pfbDY5c1VYQXlOMUxMZ0nSAWZBVV95cUxPR1huQ0MyUnN0WTlTeHI4VEhhR3pnRjdGNEpwUU5kVGZxNGplU2ZBUHFSRjVKbHRlVVRJNjZkSUl0aHdNOVRfdUFTNy1zYjZHTXFLSTB6Y3A0U1B2UzlqS0l3Yzhoenc?oc=5",
-              "source": "동아일보",
-              "publishedAt": "2026-12-22T23:51:46.000Z",
+              "title": "그린란드 총리 \"마두로처럼 미군에 잡혀갈까봐 겁났다\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TRGU3SzJEaFc0YnQ5SUZjRWkzZ3dhd3hJQ21lSEpOOVJQZURrLXJfdlRja3VpbW1qaEMxVkFmX2N4SFpYYURqRXFZTURIRF9wTThTN0R1RW1yS2PSAWBBVV95cUxOSEl6bGFYc2otUWdESjNqMVlVQ0QzMXFENkVZXzdDamd0Zy1fUC1TU3lvNVNmUkZqZnE3R0tNaFlkMnc1SHpmUlQtcDJSTEtTWGlETVE0aXpUdkJRWmttOWg?oc=5",
+              "source": "연합뉴스",
+              "publishedAt": "2026-12-21T14:00:35.000Z",
               "kind": "news"
             },
             {
-              "title": "브라질 경찰, 대선 불복 美도피 보우소나루 압수수색 영장",
-              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1WU05aZ0tVcEdJSXUxMklRVWU4UU5Tdm8zbFA5UmZmSlBNQWQzcTR2cXIxU043MGNsb2haVmhhTXpiU2c0M1N5ODZzczJmSHJvYjkwSGhMV3Q5TjVI?oc=5",
+              "title": "트럼프에 떤 그린란드 총리…\"미군이 잡아갈까봐 두려웠다\"",
+              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE50ZFQ4cGxTSjVOREx2QmNubXpVN3BabDdHWUVvVUViOVljNnphOVdlM3haendOcktWaElyOUdTOUpoeVhtRHB1WWx6YldzNnNQRnRj?oc=5",
               "source": "뉴스1",
-              "publishedAt": "2026-12-22T13:23:08.000Z",
+              "publishedAt": "2026-12-21T12:12:07.000Z",
               "kind": "news"
             }
           ]
@@ -770,38 +819,6 @@
               "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hVHE3LWEybURHY0J1bmR6ZkplOHRMSkh4Zl9pNG9nX2ZiSTZKc3pQdDVfbG0wbkloYklPSjZ2WjNQa2JHZ1R5RkhRNzJLUEx0Yy1paFlUS3lMOUXSAWBBVV95cUxNdW95SEJFV3hnLVVmbVRDNTdidzJZQUdmR1R5WkxNdDh6Qk8xVEpNWUhOSTFnLUVVbFV1WDFfSzVKc2NUemF1RVlsdEZHc2VnbG1kRHBSQXhIM3hDVHZKeEo?oc=5",
               "source": "연합뉴스",
               "publishedAt": "2026-12-19T14:47:26.000Z",
-              "kind": "news"
-            }
-          ]
-        },
-        {
-          "title": "美·브라질 '외교 갈등' 봉합…상대국 대사 상호인정 합의",
-          "summary": "",
-          "whyItMatters": "",
-          "headlines": [
-            {
-              "title": "美·브라질, 상대국 대사 상호인정 합의…외교갈등 봉합",
-              "source": "연합뉴스"
-            }
-          ],
-          "span": "12.23",
-          "days": 1,
-          "hasPress": false,
-          "sourceCount": 2,
-          "articleCount": 2,
-          "articles": [
-            {
-              "title": "美·브라질 '외교 갈등' 봉합…상대국 대사 상호인정 합의",
-              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCZXpHZVhNeE5LZ3lJUDN3bjVEa1U3V05HUmRObmdjQU9RYzYwcS1jU0FLaFZVZ0xhM2c3T050QnRLaFNZaGtqTjFsS3lKeWs4Ri1wdDk5MkFtNFhiX0ZKQkhaWUJ5WXZ6WWdtMXNUNWtNQUc5TjFWMtIBeEFVX3lxTFBCZXpHZVhNeE5LZ3lJUDN3bjVEa1U3V05HUmRObmdjQU9RYzYwcS1jU0FLaFZVZ0xhM2c3T050QnRLaFNZaGtqTjFsS3lKeWs4Ri1wdDk5MkFtNFhiX0ZKQkhaWUJ5WXZ6WWdtMXNUNWtNQUc5TjFWMg?oc=5",
-              "source": "뉴시스",
-              "publishedAt": "2026-12-23T05:01:54.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "美·브라질, 상대국 대사 상호인정 합의…외교갈등 봉합",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9aaEV6a25qYVdlOUdEN1FveGFUUGQ4cGpWNi15YWxjZ2FYQ0NBaGdLMTZsMUpCNTY1dGpOWnJzVkRnMGhtaW5Pc3VnNk5XYzBZOWNCQXBRVTBVNWPSAWBBVV95cUxQYUN6d21pTlZ5WWVyVmtBZWFuWlJFTzlpZlItdDhoNzRPUTdFUUtGbVJBX1BOS19yZU1Xb05oazI3NE95dTZJZ1RMajAxeVdKTEptZk9hRWc0c2hlWnRibDM?oc=5",
-              "source": "연합뉴스",
-              "publishedAt": "2026-12-23T02:08:48.000Z",
               "kind": "news"
             }
           ]
